@@ -1,21 +1,21 @@
 ---
-title: "Iris Studio: Cave explorer"
+title: "Iris Studio: Caves"
 description: "Look at the caves of a whole region, design rooms, tunnels and pillars, fill them with water or lava and decide where they appear"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, caves, carving, pillars"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The **Cave explorer** shows what lies below your land and lets you change its shape. Open it in the list on the left or press `F1`. It has two tabs:
+Studio shows what lies below your land and lets you change its shape. It does that in two places:
 
-| Tab | What you do there |
+| Place | What you do there |
 |---|---|
-| **Region caves** | Look at all caves below one region of 512 by 512 blocks |
-| **Cave design** | Shape one kind of cave and decide where it is used |
+| **Views → Caves**, key `C` | Look at all caves below one region of 512 by 512 blocks with **Region caves**, the first entry of the list, or at a single cave of the pack |
+| **Pack → Caves → the cave → Design** | Shape one kind of cave and decide where it is used. **Edit in Pack**, or `E`, leads there from the picture of a cave |
 
-Two things make a cave. The **cave file** is the shape: rooms, tunnels, pillars, depth and fluids. The [cave biome](/iris/studio/01-concepts#cave) is the look: the blocks of the walls, the plants, the pools and the creatures. Every shape can appear with every look.
+Two things make a cave. The **cave** in the pack is the shape: rooms, tunnels, pillars, depth and fluids. The [cave biome](/iris/studio/01-concepts#cave) is the look: the blocks of the walls, the plants, the pools and the creatures. Every shape can appear with every look.
 
 ## Region caves
 
@@ -24,42 +24,42 @@ Two things make a cave. The **cave file** is the shape: rooms, tunnels, pillars,
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/cave-region-editor.webm" aria-label="Turning the caves of a region, cutting them open from above and switching to a flat section" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Hold the right mouse button and drag to turn the view. Scroll to zoom. Hold the left button and drag to move.
+1. Press `C` and click **Region caves** in the list. Hold the right mouse button and drag to turn the picture. Scroll to zoom. Hold the left button and drag to move.
 2. Rock is invisible here. What you see is the empty space: mint is air, blue is water, orange is lava.
 3. Drag the top number of the **Y** ruler down. The caves above that height disappear and you look into the ones below.
 4. Click **Section** for a flat cut that is one block thick. **X**, **Y** and **Z** below it choose the direction, and the ruler on the right moves the cut. **3D** brings the caves back.
 5. Click **All** to remove the cuts.
 
-![The tab Region caves with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/cave-region-screen.webp)
+![The picture Region caves with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/cave-region-screen.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Region caves**, **Cave design** | The two tabs |
+| 1 | List | **Region caves**, and below it every cave of the pack |
 | 2 | **X**, **Z**, **Seed** | Which region you see, and the seed of the world |
-| 3 | **West region**, **North region**, **South region**, **East region**, **Rivers in this region**, **Refresh region**, **Pop out Region caves**, **Pair desktop preview**, **Live region** | The same buttons as in [3D world](/iris/studio/51-world-3d) |
+| 3 | **West region**, **North region**, **South region**, **East region**, **Rivers in this region**, **Refresh region** | The same buttons as in the [3D world](/iris/studio/51-world-3d). **Live region** and **Pop out Region caves** are here, too |
 | 4 | Rulers **X**, **Y** and **Z** | Cut the picture from any side. Drag one of the two numbers of a ruler |
 | 5 | **Fit view**, **3D**, **Section** | Brings all caves into view, and switches between the caves and a flat cut |
 | 6 | **Frame selection**, **All** | Zooms to the part that is left after cutting, and removes the cuts |
 | 7 | **Opening**, **Water**, **Lava** | The colors |
-| 8 | **Cave templates** | Makes a [new cave](#make-a-cave) |
+| 8 | **Save picture** | Saves what you see as an image |
 
-**Save region PNG** at the bottom right saves the picture. **No enclosed air or fluid in the loaded terrain.** means that this region has no caves.
+**No enclosed air or fluid in the loaded terrain.** means that this region has no caves.
 
-The picture also shows the water of **Hydrology**: [grottos and sinking rivers](/iris/studio/60-hydrology#coasts-and-caves-with-water), which exist without a cave file, and the pools and streams on cave floors. For the pictures on this page **Enable hydrology** is **False**, so only the caves of cave files show.
+The picture also shows the [water settings](/iris/studio/60-hydrology) at work: [grottos and sinking rivers](/iris/studio/60-hydrology#coasts-and-caves-with-water), which exist without a cave in the pack, and the pools and streams on cave floors. For the pictures on this page **Enable hydrology** is off, so only the caves of the pack show.
 
 | Cut from above | **Section** |
 |---|---|
 | ![Caves of a region with the upper part cut away](https://media.volmitsoftware.com/iris-assets/studio/world/cave-region-cut.webp) | ![A flat cut through rock and caves](https://media.volmitsoftware.com/iris-assets/studio/world/cave-section.webp) |
 
-Use this tab to answer the questions a single cave cannot answer: Are there too many? Do they connect? Is there a layer without any? To walk through a cave, cut the land open in [3D world](/iris/studio/51-world-3d) and use **Pick starting block** on its floor.
+Use this picture to answer the questions a single cave cannot answer: Are there too many? Do they connect? Is there a layer without any? To walk through a cave, cut the land open in the [3D world](/iris/studio/51-world-3d) and use **Pick starting block** on its floor.
 
 ## Cave design
 
-![The tab Cave design with nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/cave-design-screen.webp)
+![The Design tab of a cave with nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/cave-design-screen.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | List | Every cave file of the project. `caves/noise/` holds [noise caves](#noise-caves), which have other settings |
+| 1 | List | Every cave of the pack. Some of them are [noise caves](#noise-caves), which have other settings |
 | 2 | **Cave templates** | Makes a [new cave](#make-a-cave) |
 | 3 | **Assign cave** | Decides [where the cave is used](#decide-where-it-appears). The button beside it saves a picture |
 | 4 | **Across X**, **Across Z**, **From above**, **3D cutaway** | How the sample is cut: along the X axis, along the Z axis, level like a floor plan, or as a block you can turn |
@@ -69,7 +69,7 @@ Use this tab to answer the questions a single cave cannot answer: Are there too 
 | 8 | **Shape**, **Limits**, **Fluids**, **Position** | Groups of settings |
 | 9 | Settings | The values of the open tab |
 
-The sample is a cube of 64 blocks. When it is solid rock, the line **No openings in this sample. Move the sample or change the depth.** appears. Move it on the tab [Position](#position-of-the-sample).
+The sample is a cube of 64 blocks. When it is solid rock, the line **No openings in this sample.** appears. Move the sample on the tab [Position](#position-of-the-sample), or give the cave another depth.
 
 <div class="studio-demo">
 <p><strong>Look at one cave from all sides</strong></p>
@@ -90,7 +90,7 @@ The sample is a cube of 64 blocks. When it is solid rock, the line **No openings
 
 ### See the cave with its plants and pools
 
-**Shown in** starts with a biome that uses this cave, or with **Cave map** when the whole dimension uses it. Choose another biome to see the same shape with other walls, plants, objects and pools. The look itself belongs to the biome: change its blocks in [Palettes](/iris/studio/53-palettes), its plants in [Geography](/iris/studio/52-geography#a-biome) and its pools in [Hydrology](/iris/studio/60-hydrology#cave-pools-and-crevasses-of-one-biome).
+**Shown in** starts with a biome that uses this cave, or with **Cave map** when the whole dimension uses it. Choose another biome to see the same shape with other walls, plants, objects and pools. The look itself belongs to the biome: open the cave biome in **Pack → Biomes → Design** and change its blocks on [Materials](/iris/studio/53-palettes), its plants on [Geography](/iris/studio/52-geography#a-biome) and its pools on [Water](/iris/studio/60-hydrology#cave-pools-and-crevasses-of-one-biome).
 
 ## Make a cave
 
@@ -99,12 +99,14 @@ The sample is a cube of 64 blocks. When it is solid rock, the line **No openings
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/cave-new-editor.webm" aria-label="Choosing the template Pillar halls, naming it, assigning it to the dimension and looking at it below the land" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Cave templates** and choose **Pillar halls**.
-2. Type `amber-halls` in **Resource key**, which is the name of the file, and click **Create cave**.
-3. The cave opens in **Cave design**. It exists now, and nothing uses it yet.
-4. Click **Assign cave** and choose `dimensions/amber-hills.json`.
+1. Open **Pack**, click **New**, the plus beside the search, and choose **Cave**.
+2. Type `Amber halls` in **Name**. Click **Start with** and choose **Pillar halls**.
+3. Click **Create**, then the tab **Design**. The cave exists now, and nothing uses it yet.
+4. Click **Assign cave** and choose your dimension.
 5. Leave **ADD** selected and click **Assign cave**.
-6. Open **Region caves**. The halls lie below the land.
+6. Press `C` and click **Region caves**. The halls lie below the land.
+
+Once you have a cave, **Cave templates** on its tab **Design** makes the next one.
 
 There are eleven templates, from wide halls with pillars to a net of tunnels. [The eleven layouts](/iris/studio/36-wizard-underground#the-eleven-layouts) shows a picture of each with its size and depth. After creating a cave you can change everything.
 
@@ -118,7 +120,7 @@ A cave belongs to the dimension, to a region or to a biome. The dimension puts i
 | **REPLACE** | Removes the caves from above and uses only the list of this file |
 | **DISABLE** | Removes the caves from above and leaves out this list, too. [Noise caves](#noise-caves) stay |
 
-The rows below the sample name every file that uses the cave. Click one to open it. **Decorate** and **Carving enabled** for the whole world are in [Geography](/iris/studio/52-geography#the-switches): with **Carving enabled** off there are no caves at all.
+The tab [Uses](/iris/studio/64-pack-references) names everything that uses the cave. **Decorate** and **Carving enabled** for the whole world are in [Geography](/iris/studio/52-geography#the-switches): with **Carving enabled** off there are no caves at all.
 
 ## Rooms
 
@@ -241,7 +243,7 @@ The tab **Limits** decides at which height a cave may lie. The numbers are heigh
 | **Cover** | Rock that stays between cave and surface, 0 to 128 blocks | 8 | Has no effect with **Opens to surface** |
 | **Ceiling fade** | How many blocks the cave needs to close below that rock, 0 to 128 | 8 | 0 gives flat ceilings |
 | **Priority** | Which cave wins where two cross, for biome and fluids | 0 | The higher number wins |
-| **Set explicit seed** | Fixes the pattern of this cave | off | Without it the pattern follows the name of the file, so renaming the file moves the rooms |
+| **Set explicit seed** | Fixes the pattern of this cave | off | Without it the pattern follows the name of the cave, so renaming the cave moves the rooms |
 | **Biome** | A cave biome for the walls of this cave, wherever it is | none | Without one the cave takes the biome of the place |
 
 ## Water and lava in caves
@@ -252,7 +254,7 @@ The tab **Fluids** fills the lowest part of a cave.
 
 | **Allow fluid** off | **Allow fluid** on, **Fluid level** `-18`, **Fluid requires floor** off |
 |---|---|
-| ![A hall with pillars and one small pool of its biome](https://media.volmitsoftware.com/iris-assets/studio/world/halls-start.webp) | ![The same hall with a lake between the pillars](https://media.volmitsoftware.com/iris-assets/studio/world/halls-water.webp) |
+| ![A hall with pillars and some small pools of its biome](https://media.volmitsoftware.com/iris-assets/studio/world/halls-start.webp) | ![The same hall with a lake between the pillars](https://media.volmitsoftware.com/iris-assets/studio/world/halls-water.webp) |
 
 | Setting | What it does | Start |
 |---|---|---|
@@ -267,7 +269,7 @@ The tab **Fluids** fills the lowest part of a cave.
 
 Lava wins below its level, also over water. When a deep cave is full of lava, lower **Lava level** or switch **Allow lava** off.
 
-Pools with plants, rims and lids are another setting. They belong to the cave biome and are in [Hydrology](/iris/studio/60-hydrology#cave-pools-and-crevasses-of-one-biome).
+Pools with plants, rims and lids are another setting. They belong to the cave biome, on its tab [Water](/iris/studio/60-hydrology#cave-pools-and-crevasses-of-one-biome).
 
 ## Position of the sample
 
@@ -282,7 +284,7 @@ The tab **Position** moves the cube that you see. It changes nothing in the worl
 
 ## Noise caves
 
-Some files, all those in `caves/noise/`, have the tabs **Profile**, **Modules** and **Position** instead. They carve wherever a [noise](/iris/studio/01-concepts#noise) is strong enough, which gives irregular holes and pockets without clear rooms. The template **Noise network** makes one. A place has at most one noise cave and any number of shaped ones.
+Some caves have the tabs **Profile**, **Modules** and **Position** instead. They carve wherever a [noise](/iris/studio/01-concepts#noise) is strong enough, which gives irregular holes and pockets without clear rooms. The template **Noise network** makes one. A place has at most one noise cave and any number of shaped ones.
 
 | Setting | What it does | What changes |
 |---|---|---|
@@ -293,15 +295,15 @@ Some files, all those in `caves/noise/`, have the tabs **Profile**, **Modules** 
 | **Warp**, **Warp strength** | Bends both | Higher gives twisted shapes |
 | **Threshold bias** | How much stronger the noise has to be before rock is carved | Higher leaves more rock |
 | **Sample step**, **Adaptive sampling** | How finely Iris calculates | Speed against detail |
-| **Profile settings** | Opens every other value in the editor | |
+| **Profile settings** | Opens every other value on the tab **Settings** | |
 
 A **module** adds one more noise in a band of heights. **Add module** asks for its style, and then **Weight**, **Threshold**, **Invert**, **Bottom offset** and **Top offset** say how strong it is and where it applies. [Noise profiles](/iris/15-caves-carving#configure-an-inline-noise-profile) explains each value.
 
 ## Sketch and Iris
 
-The browser draws a sketch. The line below the sample says so: **Shape sketch · approximate spacing, openings and fluids. Sample in Iris for generated caves.** Sizes, pillars and fluids are close, the exact place of each room is not.
+The browser draws a sketch. The line below the sample says so: **Iris noise · sketched caves**. The patterns are the ones of the game. Sizes, pillars and fluids are close, the exact place of each room is not.
 
-The [desktop app](/iris/studio/73-desktop-app) and a [paired browser](/iris/studio/50-maps#get-exact-maps) have more buttons:
+The [desktop app](/iris/studio/73-desktop-app) and a [browser linked to it](/iris/studio/50-maps#get-exact-maps) have more buttons:
 
 | Name | What it does |
 |---|---|
@@ -311,12 +313,12 @@ The [desktop app](/iris/studio/73-desktop-app) and a [paired browser](/iris/stud
 | **Density** | Shows how close the rock is to being carved. Blue is low, red is high |
 | **Difference** | Compares the two: mint is in both, gold only in this design, pink only in the combined caves |
 
-**Difference** answers why a cave looks different in the game: pink areas come from another cave file.
+**Difference** answers why a cave looks different in the game: pink areas come from another cave.
 
 ## In the game
 
-New shapes appear in chunks that did not exist before. Explored land keeps its caves. On a server, `/iris goto cave amber-halls` takes you to a cave made by the file `amber-halls`.
+New shapes appear in chunks that did not exist before. Explored land keeps its caves. On a server, `/iris goto cave amber-halls` takes you to a cave with the name **Amber halls**. The command takes the name of the file, which Studio makes from it.
 
 - [Caves and carving](/iris/15-caves-carving) explains how Iris combines cave files.
-- [Subterrain features](/iris/15b-subterrain-features) covers finished rooms such as **Frozen wave**, which are not made of cave files. The [project wizard](/iris/studio/36-wizard-underground#underground-landmarks) adds them.
+- [Subterrain features](/iris/15b-subterrain-features) covers finished rooms such as **Frozen wave**, which are not made of these caves. The [project wizard](/iris/studio/36-wizard-underground#underground-landmarks) adds them.
 - [Settings of caves](/iris/studio/settings/caves) lists every value with its limits.

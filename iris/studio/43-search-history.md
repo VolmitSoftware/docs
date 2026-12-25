@@ -2,23 +2,23 @@
 title: "Iris Studio: Search, undo and history"
 description: "Find anything in a project, take changes back, name versions and recover a draft"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, search, undo, history, versions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A pack can have hundreds of files. This page shows how to find the one you need, how to take a change back and how to return to the state your project had last week.
+A pack can hold hundreds of things. This page shows how to find the one you need, how to take a change back and how to return to the state your project had last week.
 
 ## Search everywhere
 
 <div class="studio-demo">
-<p><strong>Find a file and a setting</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/search-editor.webm" aria-label="Opening the search with the keyboard, finding files with flower and jumping to landChance" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Find a biome and a setting</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/search-editor.webm" aria-label="Opening the search with the keyboard, finding everything with flower and jumping to landChance" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Press `Ctrl` + `K` (on a Mac `Command` + `K`), or click **Search everywhere** at the top right.
-2. Type `flower`. The list shows every file and setting with this word.
+2. Type `flower`. The list shows everything with this word: biomes, plants, settings.
 3. Click **Settings** and type `landChance`.
 4. Press `Enter` to open the marked line. The dimension opens with `landChance` marked.
 
@@ -27,26 +27,26 @@ A pack can have hundreds of files. This page shows how to find the one you need,
 | | Name | What it does |
 |---|---|---|
 | 1 | The field | A part of a word is enough. Capitals, spaces, `_`, `-`, `.` and `/` make no difference: `oak beach` finds `oak-beach` |
-| 2 | **All**, **Files**, **Settings**, **Actions** | Where to look |
-| 3 | The results | The name, and below it the file or the place inside the file |
+| 2 | **All**, **Names**, **Settings**, **Actions** | Where to look |
+| 3 | The results | The name, and below it what it is, or where the setting is |
 | 4 | The keys | Arrows choose, `Enter` opens, `Esc` closes |
 
 | Tab | What it finds |
 |---|---|
-| **Files** | Every file of the pack by its path. With an empty field, the files you opened last come first |
-| **Settings** | Every setting in every file, by its name, its place or its value. Type `oak_stairs` to find each place that uses this block |
-| **Actions** | Every view, and actions such as **New resource**, **History**, **Export dimension** or **Theme** |
+| **Names** | Everything in the pack by its name and its kind. With an empty field, what you opened last comes first. If you paste a key such as `hot/beach`, that entry is at the top |
+| **Settings** | Every setting in the whole pack, by its name, its place or its value. Type `oak_stairs` to find each place that uses this block |
+| **Actions** | Every view and every layer of the map, and actions such as **History**, **Export dimension** or **Theme** |
 
-**Settings** finds what is written in the files. To find a setting that a file could have but does not, open the file first, search under **Settings** and click **Available keys**. Studio then looks through [everything the open file accepts](/iris/studio/41-edit-settings#find-a-setting-that-sits-inside-others).
+**Settings** finds what is set. To find a setting that a biome could have but does not, open the biome first, search under **Settings** and click **Available keys**. Studio then looks through [everything the open entry accepts](/iris/studio/41-edit-settings#find-a-setting-that-sits-inside-others).
 
 ## Undo and redo
 
 **Undo** and **Redo** are at the top right. The keys are `Ctrl` + `Z` and `Ctrl` + `Shift` + `Z`.
 
-- They work for every change: a number, a deleted file, a renamed biome, a whole template that you added.
-- One step is one action. If renaming a biome changed five files, one **Undo** puts all five back.
+- They work for every change: a number, a deleted tree, a renamed biome, a whole template that you added.
+- One step is one action. If renaming a biome changed four regions, one **Undo** puts all of them back.
 - They still work after you close the project and open it again.
-- They only change files. They do not move the map or close tabs.
+- They only change the pack. They do not move the map or close tabs.
 
 If you undo something and then make a different change, the steps you took back are gone. A version with a name stays, so name a version before you try something big.
 
@@ -59,7 +59,7 @@ Studio keeps a list of all your changes. Each one is called a revision.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/history-editor.webm" aria-label="Changing two settings, undoing and redoing one, naming a version and restoring the first revision" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open `dimensions/amber-hills.json`. Set `landChance` to `0.3` and `fluidHeight` to `80`, each with `Enter`.
+1. Open **Pack → Dimension** and click **Settings**. Set `landChance` to `0.3` and `fluidHeight` to `80`, each with `Enter`.
 2. Click **Undo**. The sea level is 63 again. Click **Redo**. It is 80.
 3. Click **History**, the clock at the top.
 4. Click **Name version**, type `High sea level` and click **Save version**.
@@ -73,7 +73,7 @@ Studio keeps a list of all your changes. Each one is called a revision.
 | **Name version** | Gives the current state a name |
 | **Previous revision**, **Next revision** | The same as undo and redo |
 | **Named versions** | The versions you named. They stay until you remove the name |
-| **Revisions** | Every change, newest first, with its time and the file it changed. The marked one is where you are |
+| **Revisions** | Every change, newest first, with its time and what it changed. The marked one is where you are |
 | Pencil | Names this revision |
 | Two arrows | Compares it with your project, the same as a click on the line |
 
@@ -81,19 +81,19 @@ Studio keeps a list of all your changes. Each one is called a revision.
 
 ![Comparing the first revision with the current one](https://media.volmitsoftware.com/iris-assets/studio/workspace/history-compare.webp)
 
-The panel lists the files that are different, each with **Added**, **Removed** or **Changed**. Click a file to see its settings before and after. Objects and pictures are shown as pictures. If there are many changes, **Show more changes** shows the rest.
+The panel lists what is different, each with **Added**, **Removed** or **Changed**. Click an entry to see its settings before and after. Objects and pictures are shown as pictures. A long list has the field **Find change** above it. If one entry has many changes, **Show more changes** shows the rest.
 
 | Name | What it does |
 |---|---|
 | **Restore version** | Brings the whole project back to this revision |
-| **Restore this file** | Brings back only the marked file. Other files stay as they are |
+| **Restore** and a name, for example **Restore Meadows** | Brings back only the marked entry. Everything else stays as it is |
 | **Open as copy** | Opens the revision as a project of its own, so that you can look around in it |
 | **Save version ZIP** | Downloads the revision as a pack |
 | **Close** | Changes nothing |
 
 If you click the revision you are at, the panel compares it with the one before. That is how you see what your last change did.
 
-> The history stays on this device and in this project. A ZIP, a template and a duplicate hold only the current files.
+> The history stays on this device and in this project. A ZIP, a template and a duplicate hold only the pack as it is now.
 {.is-info}
 
 ## Saving

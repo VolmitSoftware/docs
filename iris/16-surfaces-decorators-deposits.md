@@ -2,14 +2,14 @@
 title: "Surfaces, Decorators & Deposits"
 description: "Iris documentation: Surfaces, Decorators & Deposits"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Three systems dress the terrain once its shape exists. Biome `layers` decide what the top few blocks of each column are made of. The dimension `rockPalette` fills everything below. Decorators scatter a single block or stack on top of a surface: grass, flowers, cane, lily pads, cave vines. Deposits stamp shaped clumps of ore and stone into existing solid hosts.
 
-The [Palettes](/iris/studio/53-palettes) view of Iris Studio shows the layers of a biome as blocks. The settings list for the [surface](/iris/studio/settings/surface) has every key with its default and its limits.
+The [Materials](/iris/studio/53-palettes) view of Iris Studio shows the layers of a biome as blocks. The settings list for the [surface](/iris/studio/settings/surface) has every key with its default and its limits.
 
 ## Material selection
 
@@ -291,10 +291,9 @@ A reusable snippet at `snippet/decorator/bush.json`, using an air-weighted palet
 {
   "chance": 0.03,
   "style": {
-    "style": "CLOVER_HERMITE",
-    "zoom": 0.52,
-    "exponent": 2.5,
-    "axialFracturing": true
+    "style": "SIMPLEX",
+    "zoom": 1.25,
+    "exponent": 2.5
   },
   "slopeCondition": { "maximumSlope": 5 },
   "palette": [

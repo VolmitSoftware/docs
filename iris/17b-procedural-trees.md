@@ -2,14 +2,14 @@
 title: "Procedural Trees"
 description: "Write recipes for living and dead trees, with crowns, roots, leaf decay and tree felling"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
 A tree is a [recipe](/iris/17-procedural-objects) that sets `rootRole`. The role it names is the wood that has to reach the ground. Everything else is made of the same parts as other recipes, and a biome or region places it in the same way.
 
-You can grow a tree with a live preview in the [Object designer](/iris/studio/55-object-designer) of Iris Studio. The settings list for [recipe parts](/iris/studio/settings/procedural-parts) has every key with its default and its limits.
+You can grow a tree with a live preview in the [recipe editor](/iris/studio/55-object-designer) of Iris Studio. The settings list for [recipe parts](/iris/studio/settings/procedural-parts) has every key with its default and its limits.
 
 ## Grow a broadleaf tree
 

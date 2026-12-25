@@ -2,15 +2,15 @@
 title: "Settings: Expressions"
 description: "A formula that works like a noise style"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, expressions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-An expression is a formula that gives a number for every place in the world. You need it when no noise style does what you want, for example to mix two of them.
+An expression is a formula that gives a number for every place in the world. You need it when no noise style does what you want, for example to mix two of them. Studio calls it a [noise design](/iris/studio/69-noise-designer). You find it under **Pack → Noise designs**.
 
-Studio edits it in [Noise](/iris/studio/58-noise). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
+Studio shows it in [Noise atlas](/iris/studio/68-noise-atlas) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
 
 ## Example {#example}
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Stony Peaks"
 description: "Iris biome atlas entry for vanilla/stony_peaks in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,7 +22,7 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`spikes` makes rounded humps with narrow creases between them. See [Generators and noise](/iris/14-generators-noise).
 
 Both packs use the same generator links: `spikes` (23..200); combined authored contribution `23..200` blocks relative to fluid height.
 
@@ -35,7 +35,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `vanilla/stony_peaks` | Mountain | 52 | 144 / 28 | 11 / 2.25 / 416 | 0.18 / 0.5 | `SIMPLEX` / `SIMPLEX` |
+| `vanilla/stony_peaks` | Mountain | 38 | 112 / 52 | 4 / 2.25 / 416 | 0.2 / 1 | `SIMPLEX` / `SIMPLEX` |
 
 Stony Peaks uses `SIMPLEX` density noise.
 

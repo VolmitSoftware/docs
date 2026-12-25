@@ -2,7 +2,7 @@
 title: "Iris Studio: Changes on a server"
 description: "Send your changes to a server, take over changes from it and go back to an older pack"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, server, apply, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,21 +18,21 @@ Writing needs a code with the right **Apply enabled**. Make it in the server con
 iris studio editor pack=pine-coast apply=true
 ```
 
-Before you apply, close the in-game Studio on the server if it is open. [Server diagnostics](/iris/studio/72-server-monitor) tells you whether the pack is free.
+Before you apply, close the in-game Studio on the server if it is open. The page [Monitor](/iris/studio/72-server-monitor) tells you whether the pack is free.
 
 <div class="studio-demo">
 <p><strong>Apply a change</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/apply-editor.webm" aria-label="Changing the rarity of a biome, opening Review Apply, checking the difference and applying it to the server" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Change something. In the film, [`rarity`](/iris/studio/settings/biomes#rarity) of the biome `biomes/frozen/hills.json` goes from `1` to `3`, so the biome turns up less often.
-2. Click **Server snapshot** at the bottom. It says **1 local file change**.
+1. Change something. In the film, [`rarity`](/iris/studio/settings/biomes#rarity) of a biome goes from `1` to `3`, so the biome turns up less often.
+2. Click **Iris** in the sidebar, then **Server changes**. The page says **1 local change**.
 3. Click **Review Apply**.
 4. Read the list of files. Click a file to see what changes in it. The value before the arrow is the one on the server, the value after it is yours.
 5. Tick **Replace these files on the server**.
 6. Click **Apply to server**.
 
-![The Review Apply panel with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/review-apply.webp)
+![The outgoing changes with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/review-apply.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -54,7 +54,7 @@ Studio sends up to 12 MiB of changed files at once. For more, [save a ZIP](/iris
 
 | Studio shows | What it means | Next step |
 |---|---|---|
-| No **Review Apply** in the panel | The connection is **Read only**, or your draft has no changes | Read-only: make a code with `apply=true` in the console. No changes: there is nothing to send |
+| No **Review Apply** on the page | The connection is **Read only**, or your draft has no changes | Read-only: make a code with `apply=true` in the console. No changes: there is nothing to send |
 | **Review Apply** is gray | Iris and Studio have different versions, or **Check for updates** found another state on the server | Install the same version of both, or take over the changes from the server first |
 | **Fix the highlighted fields and project errors before applying.** | A field holds a value that is not allowed, or a file names something that does not exist | Fix the entries in the list. [Project issues](/iris/studio/45-check-export) explains them |
 | **Close in-game Studio and any active engine using this pack before applying.** | A world on the server generates directly from this folder, or the in-game Studio is open | Close it and apply again |
@@ -78,7 +78,7 @@ Other people can edit the pack on the server while you work. **Check for updates
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/update-editor.webm" aria-label="Checking for updates, looking at three incoming files, one of them a conflict, and importing two of them" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Server snapshot**, then **Check for updates**.
+1. Open **Iris → Server changes** and click **Check for updates**.
 2. If nothing changed, Studio says **Your draft includes the latest server changes.** You are done.
 3. Otherwise you see the list **Incoming changes**. Click the compare button at the end of a line to see the difference. The value before the arrow is in your draft, the value after it is on the server.
 4. Tick the files you want to take over. Click a file name to add or remove its tick.

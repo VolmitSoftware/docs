@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -23,16 +23,21 @@ These work the same wherever you meet them.
 | **Clear …** | Empties the field. |
 | **Close** | Closes the window. |
 | **Dock Preview** | Brings the preview back from its own window into the main window. |
+| **Download** | Opens the menu with the files that you can save from a 3D view. |
 | **Duplicate …** | Puts a copy of the entry after it. |
 | **Expand preview** | Opens the preview over the whole panel. |
 | **Fit preview** | Moves the picture so that all of it is visible. |
+| **Iris object** | Saves the blocks inside your cuts as an `.iob` file, which you can import into **Objects**. |
 | **Move … down** | Moves the entry one place down in its list. |
 | **Move … up** | Moves the entry one place up in its list. |
 | **Next sample** | Shows another version, made with another seed. |
+| **Picture** | Saves what you see as a PNG file. |
 | **Pop out Preview** | Moves the preview into a window of its own. |
 | **Remove …** | Takes the entry out of its list. |
 | **Save as template** | Keeps a copy in **My templates**, so that you can use it again in this pack or in another one. |
+| **Save picture** | Saves what you see as a PNG file. A view of openings has no blocks to save. |
 | **Save preview PNG** | Saves the picture of the preview as a PNG file. |
+| **Schematic** | Saves the blocks inside your cuts as a `.schem` file for WorldEdit and Litematica. |
 
 ## Start screen {#start-screen}
 
@@ -55,9 +60,8 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Reload** | Loads the page again, after Studio could not load some of its files. |
 | **Retry save** | Tries to store the project again. |
 | **Save recovery ZIP** | Saves every file of the project as a ZIP, also when it has errors. **Open ZIP** opens it again. |
-| **Save sample PNG** | Saves the sample region as you see it as a PNG file. |
 | **Saving draft** | Studio waits until your last changes are stored before it closes the project. |
-| **Terrain** | Shows a sketch of the terrain with its main blocks, its height limits and its sea level. |
+| **Terrain** | Shows a picture of the terrain with its main blocks, its height limits and its sea level. |
 | **Unsaved draft** | Opens when Studio could not store your last changes on this computer. |
 | **Use …** | Opens the dimension wizard with this template. |
 
@@ -69,44 +73,37 @@ Explained on [The workspace](/iris/studio/40-workspace).
 |---|---|
 | **Agent access (MCP)** | Opens the window that lets programs on your computer read or edit the project. The desktop app has it. |
 | **Block textures unavailable** | Opens when Studio could not load the pictures of the blocks from Mojang. |
-| **Choose … resource** | Opens the list of files. It appears when the window is too narrow to show the list beside the view. |
+| **Choose from …** | Opens the list of what this view can show, in a narrow window. |
 | **Choose resource pack** | Takes the pictures from a resource pack or a Minecraft file on your computer. |
 | **Dark** | Light text on a dark screen. |
 | **Dismiss** | Closes the message. |
+| **Dock** | Brings the picture back from its own window into the main window. |
 | **Dock …** | Brings a view from its own window back into the main window. |
-| **Edit in Pack** | Opens the shown file in **Pack** on its **Design** tab. You change it there. |
-| **End preview link** | Ends the link between the browser and the desktop app. |
+| **Edit in Pack** | Opens the shown file in **Pack**, at the part that you see here. You change it there. Key `E`. |
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **History** | Opens the list of versions of the project. |
-| **Import .iob** | Opens the window that adds an object from an `.iob` file. |
-| **Import PNG** | Opens the window that adds a picture from a `.png` file. |
 | **Light** | Dark text on a light screen. |
-| **Manage resource** | Opens a window to rename, copy, save or delete the file. |
 | **Match system** | Takes light or dark from your computer. |
-| **New …** | Opens the window for a file of this kind, with the kind filled in. |
-| **New in …** | Adds a file that this view can edit. |
-| **New resource in …** | The kinds of files that this view can edit. |
+| **Open …** | Opens the file that has the problem, at the setting that causes it. |
+| **Open Pack** | Opens the list in **Pack** where you make the first one. |
 | **Overview** | Opens the page with all kinds of files in the pack and the state of the project. |
-| **Pack** | Shows the folders and files of the pack on the left. |
+| **Pop out …** | Moves this picture into a window of its own. The desktop app has it. |
 | **Projects** | Goes back to the start screen, after your last changes are stored. |
 | **Redo** | Makes the change again that you took back. |
-| **References** | Shows which files use this one, and which ones it uses. |
 | **Refresh** | Draws the map again. |
+| **Region caves** | Shows all caves below one region of 512 by 512 blocks. |
 | **Reload** | Loads the page of Studio again, after a part of it could not be loaded. |
 | **Reset zoom** | Goes back to the middle of the world, X 0 and Z 0, at 4 blocks per pixel. On **Rivers** it shows the whole square again. |
 | **Retry** | Tries to load the pictures again. |
-| **Search …** | Keeps the files whose name contains this word. |
+| **Search …** | Keeps the entries whose name contains this word. |
 | **Search everywhere** | Finds files, settings and actions. `Ctrl` + `K`, or `Command` + `K` on a Mac, opens it too. |
-| **Select resource** | Shows the files that this view can edit, to pick one. |
-| **Server snapshot** | Appears while a server is connected, and opens the window with the state of both copies. |
-| **Settings** | Opens the file with all its settings. |
 | **Shortcuts** | Shows all keys. `/` opens it too. |
+| **Show in Views** | Goes to the view that shows this file. Key `V`. |
 | **Textures offline** | Appears when the pictures of the blocks could not be loaded, and opens the window to load them. |
 | **Theme** | Opens the choice between light and dark. |
 | **Toggle sidebar** | Hides the list on the left, or shows it again. |
 | **Undo** | Takes the last change back. |
 | **Unsaved** | Appears when your last changes could not be stored, and opens the window to rescue them. |
-| **Views** | Shows the list of views on the left. |
 
 ## Files and resources {#files-and-resources}
 
@@ -114,28 +111,32 @@ Explained on [The workspace](/iris/studio/40-workspace).
 
 | On screen | What it does |
 |---|---|
-| **Choose snippet type** | Picks a snippet, a small part of a file that other files share, as the kind. |
-| **Collapse folders** | Closes all folders of the list. |
-| **Copy current settings** | Fills the file with the settings that you had open. |
-| **Create …** | Makes the file and opens it. |
-| **Create structure** | Writes the structure and the recipes of its buildings into the pack and opens it. |
-| **Delete** | Asks before the file is taken out of the pack, and shows what still uses it. |
-| **Delete resource** | Takes the file out of the pack. **Undo** brings it back. |
+| **Back to Pack** | Goes back to the list of kinds. |
+| **By name** | Sorts the list by the alphabet. |
+| **By use** | Puts what the pack uses most at the top. The number says how many settings use it. |
+| **Choose start** | Opens the list **Start with**. |
+| **Choose type** | Opens the list **Shared settings**, where you pick which setting the file holds. |
+| **Create** | Makes the file and opens it. |
+| **Delete** | Asks before the file is taken out of the pack, and says how many links would lead nowhere. |
+| **Delete …** | Takes the file out of the pack. **Undo** brings it back. |
 | **Duplicate** | Makes a copy of the file under another name. |
-| **Import .iob** | Asks for an object file (`.iob`) on your computer and copies it into the pack. |
-| **Import PNG** | Asks for a PNG on your computer and copies it into the pack. |
-| **Layout templates** | A window that makes a structure from a ready one: a stone circle, a hamlet, a border fort or a crypt. |
+| **Import image** | Asks for a PNG on your computer and copies it into the pack. |
+| **Import object** | Asks for an object file (`.iob`) on your computer and copies it into the pack. |
 | **My templates** | Shows the parts that you have kept as templates. |
-| **New key** | The new name of the file, without its ending. |
-| **New resource** | Opens the window that adds a file to the pack. You choose its kind and its name. |
-| **New template** | Starts a procedural object or a structure from a ready one, such as a cottage, a hamlet or a crypt. |
+| **Name** | The name that you see in Studio. The file name is made from it. |
+| **New …** | Opens the window that makes a new one of this kind. There you give it a name and choose how it starts. |
+| **New** | Asks what you want to make and opens the window for it. |
+| **New resource** | Opens the window with all kinds of things that a pack can hold. Click one to make it. |
+| **Open …** | Opens the file in the editor. |
 | **Rename** | Gives the file this name and changes it in every file that uses it. |
-| **Required fields only** | Fills in what the file must have and nothing else. |
-| **Resource key** | The name of the file, without its ending. A `/` puts it in a folder. |
-| **Search pack** | Keeps the files whose path contains this word, in all folders. |
-| **Snippet type** | The kinds of parts that can be a file of their own. |
-| **Starter settings** | Fills the file with values that work from the start. |
-| **Template settings** | Fills the file with the settings of the template. |
+| **Save file** | Saves this one file to your computer. |
+| **Search …** | Searches the names in this list. |
+| **Search pack** | Searches the names in the whole pack. |
+| **Shared settings** | The settings that can be a file of their own, so that several places share them. |
+| **Show …** | Shows files of one type. The button has the name of the type that you see. |
+| **Show All** | Shows files of every type. The button is there when the list has more than one type. |
+| **Spawn templates** | Opens the window that makes a creature together with its spawner and, if you want, its loot and a marker. |
+| **Start with** | What the new file contains at the beginning, for example a ready template or only what it needs. |
 | **Use for preview** | Makes this the dimension that all views show. It appears for the other dimensions of a pack. |
 
 ## Settings tab {#settings-tab}
@@ -181,7 +182,6 @@ Explained on [Edit settings](/iris/studio/41-edit-settings).
 | **Move up** | Moves the entry one place up in its list. |
 | **Open …** | Opens the file that this setting names. |
 | **Open editors** | Lists every open file, also those whose tab does not fit on the screen. |
-| **Open resource** | Opens the file that this setting names. |
 | **Property name** | The name of the property, as it stands in the file. |
 | **Remove …** | Takes the setting or the entry out of the file. For a setting, the default of Iris counts again. |
 | **Rename** | Writes the other name into the file. The value stays. |
@@ -196,8 +196,8 @@ Explained on [Edit settings](/iris/studio/41-edit-settings).
 | **Select …** | The free space behind a number or a switch. A click selects the setting, and turns a switch on or off. |
 | **Select variant** | Picks one variant of the recipe for this entry, or leaves the choice among all of them. |
 | **Selection** | Shows the text of the part that you have open. |
-| **Set** | Writes the text you typed into the file. **Enter** or a click elsewhere does the same. |
 | **Set …** | Lists only the settings that the file has. The number counts them. |
+| **Set** | Writes the text you typed into the file. **Enter** or a click elsewhere does the same. |
 | **Set … to …** | Writes this number into the setting. Shown when only a few numbers are allowed. |
 | **Set only** | Lists only the settings that the file already has. |
 | **Set text** | Writes the text from the window into the file. |
@@ -291,10 +291,10 @@ Explained on [Search and history](/iris/studio/43-search-history).
 | **Actions** | Searches what Studio can do, such as opening a view. |
 | **All** | Searches everything at once. |
 | **Available keys** | Searches the settings that the open file could have too. |
-| **Files** | Searches the names of files. |
+| **Names** | Searches the names in the pack. |
 | **Open … in …** | Opens the file or the setting, or does the action. |
 | **Search everywhere** | Finds files, settings and actions in one field. |
-| **Search files, settings and actions** | A part of a file name, of a setting, of its value or of an action. |
+| **Search pack, settings and actions** | A part of a name, of a setting, of its value or of an action. |
 | **Settings** | Searches the settings that your files have, and their values. |
 
 ## History {#history}
@@ -304,13 +304,13 @@ Explained on [Search and history](/iris/studio/43-search-history).
 | On screen | What it does |
 |---|---|
 | **Compare …** | Opens the window with everything that is different in that version. |
-| **Find changed file** | Keeps the files whose name contains this word. |
+| **Find change** | Keeps the files whose name contains this word. |
 | **Name …** | Gives that version a name. |
 | **Name version** | Gives the present state a name. A named version stays in the list, also after **Undo** and other changes. |
 | **Next revision** | Goes one step forward again, like **Redo**. |
 | **Open as copy** | Opens that version as a project of its own. |
 | **Previous revision** | Goes one step back, like **Undo**. |
-| **Restore this file** | Brings back the marked file and leaves the others as they are. |
+| **Restore …** | Brings back the marked file and leaves the others as they are. |
 | **Restore version** | Brings the whole project back to that version. **Undo** returns to where you were. |
 | **Review …** | Opens the window with everything that is different in that version. |
 | **Revision …** | What is different between that version and your project, file by file. |
@@ -340,8 +340,7 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Import template ZIP** | Adds a template from a ZIP file on your disk to this list, in the collection **Imported**. |
 | **Iris templates** | Lists ready files from the packs of Iris that you can copy into your project. |
 | **My templates** | Lists the templates that you saved on this device, with their collection and the number of files. |
-| **New dimension key** | The key of the dimension that you create, which is also its file name. |
-| **New resource key** | The key of the copy, which is also its file name. A key that is taken already is not allowed. |
+| **Name** | The name of the copy, or of the project that you make from the template. |
 | **Open template …** | Opens the template to look at its files and add it to the project. |
 | **Organize** | Opens the window where you change the collection of the template or delete it. |
 | **Organize …** | Changes the collection of the template, or deletes it. |
@@ -369,19 +368,17 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Choose replacement** | Picks a file that exists to use instead. |
 | **Compile .iris** | Packs the files that the dimension uses into one `.iris` file for a server. |
 | **Create missing resource** | Opens the window for a new file with the missing name filled in. |
-| **Design observations** | Notes about things that are allowed and may still surprise you. |
 | **Design observations (…)** | Opens the notes about things that are allowed and may still surprise you. |
+| **Design observations** | Notes about things that are allowed and may still surprise you. |
 | **Export dimension** | Opens the page with all ways to save the pack. |
 | **Export pack folder** | Writes the pack as a folder on your computer. |
-| **Files with unlisted keys (…)** | Opens the list of files with names of settings that Iris does not know. |
 | **Filter results** | Keeps the lines that contain this word. |
-| **Geography** | Opens the view **Geography**. |
+| **Geography** | Opens the dimension in **Pack** with its settings for land, sea and regions. |
 | **Git handoff** | Opens the window that saves the pack as a Git repository in one file, with a single version in it. |
 | **Hide ignored** | Takes the hidden warnings out of the list again. |
 | **History** | Opens the list of versions of the project. |
 | **Ignore warning** | Hides this warning until you close the project. |
 | **Include objects** | Puts trees, rocks and other objects into the datapack. |
-| **Inspect references** | Opens the view that lists which file uses which. |
 | **Iris report** | What Iris found: errors that stop it, warnings, and parts that it left out. |
 | **Issue** | The whole text of an issue that belongs to no file. |
 | **Manage ignored warnings** | Opens the list of issues. The warnings that you hid can be shown again there. |
@@ -389,10 +386,8 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Minify JSON** | Leaves out spaces and line breaks, which makes the file smaller and harder to read. |
 | **My templates** | Shows the parts that you have kept as templates. |
 | **Namespace** | The first part of the names in the datapack, such as `iris_export`. |
+| **New noise design** | Opens the window for a noise design, a noise that you put together from other noises. |
 | **New resource** | Opens the window that adds a file. |
-| **Outside the dimension graph** | Files that nothing in the dimension uses. A click opens one. |
-| **Outside the dimension graph (…)** | Opens the list of files that nothing in the dimension uses. |
-| **Pack references** | Opens the view that lists which file uses which. |
 | **Project issues** | Opens the list of all errors, with a search field. A click on an error opens the file at the right place. The symbol appears when there are errors or warnings. |
 | **Region screenshot** | Opens a 3D picture of the present region, 512 by 512 blocks. **Save region PNG** below it saves the picture. |
 | **Repair** | Opens the window for a name that leads to no file. |
@@ -407,7 +402,10 @@ Explained on [Check and export](/iris/studio/45-check-export).
 | **Save ZIP** | Saves the whole pack as a ZIP. It works when the project has no errors. |
 | **Show ignored (…)** | Adds the warnings that you have hidden to the list. |
 | **Show more messages** | Adds the next 24 messages. |
+| **Unlisted keys (…)** | Opens the list of files with names of settings that Iris does not know, often a typing mistake. |
 | **Unlisted keys** | Files with names of settings that Iris does not know, often a typing mistake. |
+| **Unused (…)** | Opens the list of files that nothing in the pack uses. |
+| **Unused** | Files that nothing in the pack uses. Click one to open it. |
 | **Update all … matching references** | Corrects every place that names the missing file, instead of this one alone. |
 | **Validate with Iris** | Lets Iris check the pack in a temporary copy. |
 
@@ -428,7 +426,6 @@ Explained on [Project and Foundation](/iris/studio/30-wizard-project).
 | **Foundation** | Opens the step where you pick the landscape that your world starts from. |
 | **Geography** | Opens the step for the height and width of the land and for the seeds. |
 | **Grid** | Draws grid lines over the map. |
-| **Identifier** | The name of the pack and of its dimension file, in lowercase letters, digits, underscores or hyphens. It follows the name until you change it. |
 | **Materials** | Opens the step for the top block, the rock below it and the ores. |
 | **Next** | Goes to the step after this one. |
 | **Project** | Opens the step for the name, identifier, author and description. |
@@ -477,14 +474,13 @@ Explained on [Regions and Biomes](/iris/studio/33-wizard-regions-biomes).
 |---|---|
 | **Add biome** | Adds a biome with the identifier above and the landscape you picked. Works only when the identifier is valid and not taken. |
 | **Add region** | Adds a region with the identifier above. Works only when the identifier is valid and not taken. |
-| **Biome identifier** | The file name of a biome of your own. Pick its landscape with the buttons below. |
+| **Biome name** | The name that people see. At least two characters. |
 | **Clear regions** | Takes every ready-made region out of your selection. |
 | **Find a region or biome** | Shows only the regions that have these words in their name or in one of their biomes. |
 | **Rainfall** | How much rain and how many ponds a region with the climate **Default** gets, from 0 to 16. |
-| **Region identifier** | The file name of a region of your own. Lowercase letters, digits, underscores or hyphens. |
+| **Region name** | The name that people see. At least two characters. |
 | **Reset …** | Puts that region back to the land biomes it gets on its own. |
 | **Restore defaults** | Selects the regions that belong to your foundation again and empties the search. |
-| **Starter** | The climate of the starter region. **Default** takes the number from **Rainfall**. |
 | **Toggle … in …** | Puts this land biome into the region or takes it out. Each region keeps at least one. |
 
 ## Create dimension: Materials {#create-dimension-materials}
@@ -519,7 +515,6 @@ Explained on [Water](/iris/studio/35-wizard-water).
 | **Seabed layers** | The blocks of the seabed, picked from ready-made layers. |
 | **Shallow depth** | How many blocks below sea level the highest part of the seabed lies. |
 | **Shore layers** | The blocks of the shore, picked from ready-made layers. |
-| **Starter** | How wet the starter biome is and whether streams and ponds start in it. **Inherit region** follows its region. |
 | **Streams and rivers** | Fills streams and rivers with water or lava. |
 | **World seed** | The seed of the preview. It is not saved in the pack. |
 
@@ -561,14 +556,14 @@ Explained on [Structures](/iris/studio/38-wizard-structures).
 | **Clear landmarks** | Takes every landmark set out of the world. |
 | **… container loot** | Fills containers that have no loot table of their own with the loot of the ready-made pack. |
 | **Generated buildings, ruins and dungeons** | Keeps the structures that the ready-made regions bring with them. |
-| **Import a fixed model (.iob)** | Opens a `.iob` object from your disk and adds it to the world. |
+| **Import a fixed model** | Opens a `.iob` object from your disk and adds it to the world. |
 | **Model …** | Shows another model of the same set. |
 | **Night spawner with zombie drops** | Lets zombies that drop iron nuggets appear at night. |
 | **None** | Builds the world without a structure kit. |
 | **Overworld** | Lists the landmarks of the Overworld pack. |
 | **Remove model** | Takes your imported model out of the world. |
 | **Remove set** | Takes the shown set of models out of your selection. |
-| **Replace landmark.iob** | Opens another `.iob` object from your disk in place of the imported one. |
+| **Replace the fixed model** | Opens another `.iob` object from your disk in place of the imported one. |
 | **Retry placement preview** | Draws the map again after an error. |
 | **Review region** | Goes to the **Review** step and shows the region there that you picked on the map. |
 | **Spacing in chunks** | The distance between two structures in chunks, from 9 to 4096. |
@@ -584,52 +579,39 @@ Explained on [Review](/iris/studio/39-wizard-review).
 
 | On screen | What it does |
 |---|---|
-| **Hide files** | Closes the list of files. |
-| **Review files** | Lists every file that the pack will contain. |
+| **Hide names** | Shows only how many files of each kind there are. |
+| **Show names** | Lists the names of all files that the new pack will have. |
 
-## Views and map {#views-and-map}
+## Map {#map}
 
-Explained on [The maps](/iris/studio/50-maps).
+Explained on [Maps](/iris/studio/50-maps).
 
 | On screen | What it does |
 |---|---|
-| **Biomes** | A map with the biome at each spot. **Noise** and **Both** beside it show the noise that picks the biomes. Key `1`. |
+| **Biomes** | Colors the map by biome. **Noise** beside it shows the noise that picks the biomes, and **Both** shows the two together. |
 | **Block X** | The place in the middle of the map, counted to the east. |
 | **Block Z** | The place in the middle of the map, counted to the south. |
 | **Blocks per pixel** | How many blocks one dot of the map covers. A smaller number zooms in. |
-| **Cave land** | A map with the cave biome below each spot. Key `8`. |
 | **Clear highlight** | Shows all colors of the map again instead of only the entry you picked. |
 | **Clear selection** | Drops the area that you dragged on the map. The numbers count the whole view again. |
-| **Dimension regions** | Opens the list of regions in the dimension, where you set how common each one is. |
-| **Edit …** | Opens the file of this biome or region. |
-| **Edit …Biomes** | Opens this list of biomes in the region. |
-| **Edit hydrology** | Opens the water settings of the dimension in the **Hydrology** view. |
-| **Edit regions** | Opens the list of regions in the dimension. |
-| **End preview link** | Ends the link between the browser and the desktop app. |
+| **Dock** | Brings the picture back from its own window into the main window. |
+| **Draw with Iris** | Draws the map with Iris itself. The desktop app has it. A second click goes back to the faster map of Studio. |
 | **Go to position** | Closes the window and draws the map there. |
-| **Height** | A map of how high the ground is. Key `3`. |
 | **Hide legend** | Hides the column with the legend. The **Legend** button on the map brings it back. |
-| **Land biomes** | A map with the land biome that each spot would get, also where the sea is. Key `6`. |
 | **Legend** | Shows or hides the list of colors with the share that each one has of the map. |
+| **Map layer** | The list of all maps with their keys. In a narrow window a button with this name opens it. |
 | **Map legend** | The colors of the map and the share of each one. |
 | **Map position** | The place, the zoom and the seed of the map. |
-| **Open regions/….json** | Opens the file of this region. |
-| **Open world settings** | Opens the dimension file. |
 | **Position** | Opens the window for the place, the zoom and the seed of the map. |
 | **Preview a region** | The region whose biomes fill the whole map. **Whole dimension** goes back to all regions. |
-| **Preview region** | Opens a list of regions. The map then shows only the biomes of the one you pick. |
 | **Refresh** | Draws the map again. |
-| **Refresh water** | Works out the water of this map again. |
-| **Regions** | A map with the region at each spot. Key `2`. |
 | **Reset zoom** | Goes back to X 0 and Z 0 at 4 blocks per pixel. |
-| **Rivers** | A map of the streams, rivers, ponds and lakes. Key `4`. |
 | **Save map** | Saves the map as a picture. |
-| **Sea biomes** | A map with the sea biome that each spot would get, also where the land is. Key `7`. |
 | **Selection** | What lies in the square that you have drawn on the map. |
 | **Show surface materials** | Colors the water map by the blocks on the surface. |
 | **Show water features** | Colors the water map by the kind of water, such as rivers and lakes. |
-| **Use bundled Iris** | Draws the map with Iris itself instead of the quick sketch. The desktop app has it. |
-| **View in 3D** | Opens the region at your selection, or at the center of the map, in the **3D world** view. |
+| **View in 3D** | Opens the region around this place in the view **3D world**. Without a place, it is the region at your selection or at the center of the map. |
+| **Whole dimension** | Opens a list of regions. The map then shows only the biomes of the one you pick, and the button has its name. |
 | **World seed** | The number that decides which version of the world you see. |
 | **Zoom in** | Halves the number of blocks per pixel. |
 | **Zoom out** | Doubles the number of blocks per pixel. |
@@ -640,7 +622,6 @@ Explained on [3D world](/iris/studio/51-world-3d).
 
 | On screen | What it does |
 |---|---|
-| **3D world** | The land in 3D, to fly over and walk through. Key `5`. |
 | **East region** | Goes to the region next to this one in the east, 512 blocks away. |
 | **Exit walk** | Stops walking and goes back to the view of the whole region. `Esc` does the same. |
 | **Field of view** | How wide you see while you walk, from 40 to 115 degrees. |
@@ -649,11 +630,9 @@ Explained on [3D world](/iris/studio/51-world-3d).
 | **Live region** | Opens or closes a panel beside the editor that shows the region and follows your changes. |
 | **North region** | Goes to the region next to this one in the north, 512 blocks away. |
 | **Pick starting block** | Lets you click a block and start walking there. A second click on the button turns this off. |
-| **Pop out 3D world** | Moves the 3D world into a window of its own. |
 | **Refresh region** | Makes the region again from the pack as it is. |
 | **Rivers in this region** | Opens the map **Rivers** with this region in its center. |
 | **Save region PNG** | Saves the region as you see it as a PNG file. |
-| **Save walk PNG** | Saves what you see while you walk as a PNG file. |
 | **Seed** | The world seed of all previews. The region is drawn again when you change it. |
 | **South region** | Goes to the region next to this one in the south, 512 blocks away. |
 | **Surface** | Removes the cuts along X, Y and Z, so that you see everything again. |
@@ -681,22 +660,18 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Add children** | Opens a list, where you pick a biome that grows in patches inside this one. |
 | **Add generator** | Opens the list **Generators** and adds your choice, with ground 2 to 8 blocks above sea level. |
 | **Add ground cover** | Opens the list **Ground cover** and adds your choice to the biome. |
-| **Add region** | Writes the region, adds it to the dimension and opens it. |
 | **Add regions** | Opens a list, where you pick a region for the dimension. |
 | **Align height** | Sets the shift so that the middle of your terrain is as high as the middle of the neighbor biome in the line below. |
 | **All decorators** | Opens the full list of small plants and blocks in the **Settings** tab. |
 | **All settings of … …** | Opens this entry in the **Settings** tab, with every setting it can have. |
 | **Apply limits** | Writes the limits into the dimension. Works only when you changed something and no problem is left. |
-| **Biome key** | The file name of the biome. Lowercase letters, digits, underscores or hyphens, and not taken yet. In the window **Create biome** it follows the name until you change it. |
-| **Biome name** | The name that people see. At least two characters. |
 | **Biome only** | Covers the whole preview with your biome. |
-| **Biomes** | The biomes that this biome or region uses there. The button beside it adds one from a list. |
 | **… biomes** | The list where you pick a biome of that kind for the region. |
 | **Blocks** | The blocks of the plant, each with its weight. |
 | **Branching oak** | Makes an oak under the name you typed and places it in this biome. You can edit it as a procedural object. |
 | **Broken tips** | How roughly those columns end. 0 keeps their tips whole, and higher numbers make them shorter and rougher. |
 | **Build limits** | The lowest and the highest block of the world. Opens the window where you change them, the sea level and the logical height. |
-| **Cave** | Shows the cave biomes of the region in the sketch. |
+| **Cave** | Shows the cave biomes of the region on the map. |
 | **Cave growth** | The list where you pick what grows on the floor, walls or ceiling of the cave. |
 | **Caves** | The list where you pick a cave biome for the region. |
 | **Ceiling** | The height where the world ends, as a multiple of 16. The highest block lies one below it. |
@@ -708,39 +683,35 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Close choices** | Goes back to the settings of the biome without a choice. |
 | **Cover …** | Shows or hides the settings of this plant or block. The number is its chance. |
 | **Create biome** | Opens the window where you put a biome together from ready-made parts. The button there writes it into the region and opens it. |
-| **Create generator** | Creates the generator under the key you typed and adds it to the biome. |
 | **Create region** | Opens the window where you add a region to the open dimension, with a first land biome and a choice for rain and ponds. |
 | **Create spawn group** | Opens a window that sets up a creature with its spawner and places it in the open dimension, region or biome. |
+| **Create terrain shape** | Opens the window for a new terrain shape and adds it to the biome. |
 | **Deep** | Sets the world to Y -256 to 319. |
 | **Edit … list** | Opens the list in the **Settings** tab. |
-| **Edit cave water** | Opens this cave biome in the view **Hydrology**, where you change its pools and crevasses. |
-| **Edit hydrology** | Opens this file in the view **Hydrology**, where you change its water. |
-| **Edit material layers** | Opens this file in the view **Palettes**, where you change its blocks. |
-| **Edit noise …** | Opens the generator of this terrain in the view **Noise**. |
+| **Edit noise …** | Opens this terrain shape on its **Design** tab. |
 | **Elevation shift** | Raises or lowers the whole shape by this many blocks. |
 | **Enable hydrology in …** | Also turns on rivers, ponds and lakes in that dimension. Only shown while they are off. |
-| **Entities and loot** | Opens the view for spawners, entities, loot tables and markers. |
 | **First land biome** | The biome that the region starts with. Other regions that use this biome keep it. |
+| **Fit map** | Moves the map back to the center of the world and to its first zoom. |
 | **Fit sea level** | Moves the sea level to the closest height that fits. Only shown while it lies outside the limits. |
-| **Fit sketch** | Moves the sketch back to the center of the world and to its first zoom. |
 | **Floor** | The lowest block of the world, as a multiple of 16. |
 | **Fluid profile** | The fluid that fills rivers and ponds in the biome. **Inherit** leaves it to the region and the dimension. |
 | **Gap** | How many blocks above the floor and below the ceiling of the cave stay free. Only on walls. |
-| **Generators** | The list where you pick a generator, the file that shapes the ground of the biome. |
-| **Geography** | The layout of the world: land and sea, sizes, regions and heights. Key `9`. |
+| **Generators** | The list where you pick a terrain shape, the file that shapes the ground of the biome. |
 | **Ground cover** | The small plants on the ground, such as ferns or wildflowers. |
 | **In region** | Shows your biome in the preview together with the other biomes of the region. |
 | **Into the ground** | How many blocks the legs go on below the surface of the ground. |
-| **Land** | Above the sketch, this shows the land biomes. As a list, it adds a land biome to the region. |
+| **Land** | Above the map, this shows the land biomes. As a list, it adds a land biome to the region. |
 | **Land region** | The region that the biome is added to. |
 | **Linked policy** | Opens the link to a shared water policy in the **Settings** tab. Shown in place of the numbers when the file has such a link. |
-| **Locate …** | Opens that region or biome. The number is its share of the sketch. |
+| **Locate …** | Opens that region or biome. The number is its share of the map. |
 | **Logical height** | How high Minecraft can teleport players, in blocks counted from the floor. |
 | **Longest** | For a stack in a cave, the most blocks it can have. For the legs under an object, the most blocks they reach down. 0 sets no limit. |
 | **Lower …** | Moves the floor or the ceiling down to the next multiple of 16. |
 | **Measure preview** | Lets you drag a box over the map to see what lies in it. A right-click clears the box. |
 | **Minecraft biome** | The biome that Minecraft takes this place for. |
-| **Move up …** | Moves the entry one place up in its list. |
+| **Move up … …** | Moves the entry one place up in its list. |
+| **Name** | The name of what you make, such as a region, a biome or a tree. The file name is made from it. |
 | **Object …** | An object that this biome places. A click shows its settings below the row. |
 | **Object** | What stands in the biome: a generated tree, a boulder or another generated object. |
 | **Percent of height** | Reads **Stack** as a percentage of the cave height instead of blocks. Only in cave biomes. |
@@ -753,12 +724,10 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Random length** | Makes legs shorter by chance, always by fewer blocks than this number. |
 | **Reach** | How many blocks the object looks up or down for solid ground to rest on. |
 | **Recipe …** | A recipe that this biome places. A click shows its settings below the row. |
-| **Region key** | The file name of the region. It follows the name until you change it. Lowercase letters, digits, underscores or hyphens, and not taken yet. |
-| **Region name** | The name that people see. At least two characters. |
 | **Regions** | The list where you pick a region for the dimension. |
 | **Reset elevation shift** | Sets the elevation shift back to 0. |
 | **Rooms** | The list where you pick a biome that grows in patches inside this cave biome. |
-| **Sea** | Above the sketch, this shows the sea biomes. As a list, it adds a sea biome to the region. |
+| **Sea** | Above the map, this shows the sea biomes. As a list, it adds a sea biome to the region. |
 | **Sea level** | The height of the water surface. |
 | **Sea level Y** | Moves the sea level between the lowest and the highest height that it can have. |
 | **Search models, caves and spawners** | Filters the files below by name. Click a file to place it in the open dimension, region or biome. |
@@ -778,22 +747,20 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Terrain** | The shape of the ground, such as rolling hills, dunes or a mesa. A change puts the elevation shift back to 0. |
 | **Tip** | Other blocks for the end of a stack, such as the leaves at the top of bamboo. |
 | **Tip from** | How far along the stack the tip starts. 1 is only the last block, and 0.5 the second half. |
-| **Tree key** | The name of the tree to make, also its file name. The two buttons below create it. |
 | **Underground** | The caves below the biome. Any choice but **None** turns on carving in the dimension. |
 | **Use a local height range** | Gives this dimension limits of its own in place of the shared ones. The shared snippet stays as it is. |
 | **Use full height for teleportation** | Makes the logical height as large as the world, so that Minecraft can teleport players to every height. |
-| **Use rarity for …** | Takes the weight off this entry. When no entry has a weight, the rarity in each file decides again how often it is picked. |
+| **Use rarity for … …** | Takes the weight off this entry. When no entry has a weight, the rarity in each file decides again how often it is picked. |
 | **Vanilla biome** | The Minecraft biome that decides which vanilla structures can appear here. Without a choice, it is the one in **Biome**. |
-| **View map** | Opens the map **Regions** for a dimension or the map **Biomes** for a region. |
 | **Water plants** | The plants in the water of the biome. **Inherit** leaves them to the region and the dimension, **None** keeps the water bare. |
 | **Water policy** | How wet the biome is and whether streams and ponds start in it. **From climate** takes the numbers of **Climate**. |
 | **Y offset** | How many blocks the object moves up, or down with a negative number. |
 
 Settings of the pack that you can change here: [Biome zoom](/iris/studio/settings/dimensions#biomeZoom), [Biome](/iris/studio/settings/a-z#key-biome), [Carving enabled](/iris/studio/settings/dimensions#carvingEnabled), [Carving support](/iris/studio/settings/object-placement#objectplacement-carvingSupport), [Cave biome zoom](/iris/studio/settings/regions#caveBiomeZoom), [Chance](/iris/studio/settings/a-z#key-chance), [Continent zoom](/iris/studio/settings/dimensions#continentZoom), [Continental style](/iris/studio/settings/dimensions#continentalStyle), [Decorate](/iris/studio/settings/dimensions#decorate), [Density](/iris/studio/settings/object-placement#objectplacement-density), [Environment](/iris/studio/settings/dimensions#environment), [Generator](/iris/studio/settings/biomes#biomegeneratorlink-generator), [Headroom](/iris/studio/settings/a-z#key-headroom), [Land biome zoom](/iris/studio/settings/regions#landBiomeZoom), [Land chance](/iris/studio/settings/dimensions#landChance), [Land zoom](/iris/studio/settings/dimensions#landZoom), [Max](/iris/studio/settings/a-z#key-max), [Min](/iris/studio/settings/a-z#key-min), [Mirror](/iris/studio/settings/object-placement#objectplacement-mirror), [Mode](/iris/studio/settings/a-z#key-mode), [Name](/iris/studio/settings/a-z#key-name), [Objects](/iris/studio/settings/a-z#key-objects), [Rarity](/iris/studio/settings/a-z#key-rarity), [Region style](/iris/studio/settings/dimensions#regionStyle), [Region zoom](/iris/studio/settings/dimensions#regionZoom), [Sea biome zoom](/iris/studio/settings/regions#seaBiomeZoom), [Sea zoom](/iris/studio/settings/dimensions#seaZoom), [Shore biome zoom](/iris/studio/settings/regions#shoreBiomeZoom), [Wall band](/iris/studio/settings/surface#decorator-wallBand).
 
-## Palettes {#palettes}
+## Materials {#materials}
 
-Explained on [Palettes](/iris/studio/53-palettes).
+Explained on [Materials](/iris/studio/53-palettes).
 
 | On screen | What it does |
 |---|---|
@@ -814,11 +781,8 @@ Explained on [Palettes](/iris/studio/53-palettes).
 | **Min thickness** | The fewest blocks this layer is thick. |
 | **Only this layer** | Shows the selected layer alone in the preview. A second click shows all layers again. |
 | **Open snippet** | Opens the shared file that holds this layer. |
-| **Palettes** | The blocks of the ground, layer by layer. Key `P`. |
 | **Replace with …** | Removes all layers of this stack and puts the layers of the template in their place. |
 | **Resample** | Draws the preview again with other random numbers. The pack stays as it is. |
-| **Save palette image** | Saves the picture of the layers as a PNG file. |
-| **Save preview** | Saves the model in this separate window as a PNG file. |
 | **Weight** | How often this block is picked compared with the others in the layer. |
 
 ## Objects {#objects}
@@ -831,89 +795,90 @@ Explained on [Objects](/iris/studio/54-objects).
 | **All references** | Lists every file that uses this object. Shown when more than 8 places use it. |
 | **Chance per chunk** | How likely a chunk gets the object at all, from 0 for never to 1 for always. |
 | **Clear highlight** | Shows all blocks of the model the same again. |
-| **Create …** | Creates the recipe under the key that you typed. Shown when **procedural** is chosen. |
 | **Density per chunk** | How often Iris tries to place the object in a chunk that the chance picked. Only while **Spacing** is 0. |
 | **Filter materials** | Shows only blocks of the model whose name has this text. |
 | **Fit object** | Puts the camera back to its first angle and makes the object fill the view. |
 | **Fit region** | Moves the view back so that the whole region is visible. |
 | **Focus changed blocks** | Moves the view to a spot where the object changed the land. Studio first draws the land without the object, to compare. |
 | **Highest headroom** | The highest cave, in blocks from floor to ceiling, where the object can go. |
-| **Import .iob** | Adds an object file (`.iob`) from your disk to the pack, under a key that you type. |
+| **Import object** | Opens the window that adds an object file (`.iob`) from your disk to the pack. |
 | **Inspect block** | Opens the highlighted block in the block browser, with its states. |
 | **Lowest headroom** | The lowest cave, in blocks from floor to ceiling, where the object can go. |
-| **Next models** | Shows the next objects in the strip. |
 | **Object** | Shows the model alone. |
 | **Object placement** | Sets how often and how the object appears in that biome or region, next to a preview of the land with it. |
-| **objects** | Adds a finished `.iob` file. **procedural** next to it creates a recipe instead. |
-| **Objects** | Saved models, such as trees and rocks, and where they stand. Key `O`. |
 | **Original** | Shows the land without the object, to compare. |
-| **Place … in a biome or region** | The biome or region that gets the object. |
+| **Place …** | The biome or region that gets the object. |
+| **Place … #…** | The biome or region that gets this one variant. |
 | **Place object** | Asks for a biome or region, then opens the window where you try the object out there. |
 | **Placed** | Shows the land with the object. **Original** shows it without, and **Object** shows the model alone. |
-| **Previous models** | Shows the objects before these in the strip. |
-| **Render model** | Lets Iris itself build the model for the preview. Only in the desktop app or with a paired desktop preview. |
-| **Replace object** | Puts another `.iob` file from your disk in the place of this one. The key and all references stay. |
+| **Render model** | Lets Iris itself build the model for the preview. Only in the desktop app or in a browser linked to it. |
+| **Replace object** | Puts another `.iob` file from your disk in the place of this one. The name and all links to it stay. |
 | **Retry placement preview** | Builds the preview again after an error. |
-| **Save file** | Saves this object as an `.iob` file on your disk. |
-| **Save model image** | Saves the object as you see it as a PNG file. |
 | **Spacing** | The least distance in blocks between two of these objects. 0 uses the density instead. |
-| **View …** | Shows this object in the preview above. |
 | **Waterlog supported blocks** | Fills blocks that can hold water, such as stairs and fences, where they stand in water. |
 | **Y offset** | How many blocks the object moves up, or down with a negative number. |
 
-## Object designer {#object-designer}
+## Recipe editor {#recipe-editor}
 
-Explained on [Object designer](/iris/studio/55-object-designer).
+Explained on [Recipe editor](/iris/studio/55-object-designer).
 
 | On screen | What it does |
 |---|---|
 | **Add child** | Opens **Add part** for a part that belongs to the selected one. |
+| **Add layer** | Puts an empty layer on top of the one you see. |
 | **Add param** | Adds a named number that several parts can share. Iris rolls it once for each variant. |
 | **Add part** | Opens the list of shapes, snippets, saved parts and other recipes that you can add to the object. |
 | **Add role** | Adds a material under a name that parts can use. Names that built parts already ask for are in the list. |
 | **Add root** | Opens **Add part** for a part at the top of the tree, which grows on no other part. |
+| **Add symbol** | Adds a symbol to the legend and chooses it. Then set its role and its form below. |
 | **Add theme** | Adds a set of materials. Iris draws one of the themes for each variant. |
 | **All part settings** | Opens the selected part in the **Settings** tab, with every setting it can have. |
 | **All references** | Lists every file that uses this object. Shown when more than 8 places use it. |
 | **All settings of …** | Opens this entry in the **Settings** tab, with every setting it can have. |
+| **Change character** | Gives the symbol another character, in the legend and in every row. |
+| **Character** | The character that stands for the symbol in the rows. |
 | **Child** | Puts the added part under the selected one, so that it grows on it. |
-| **Choose a recipe** | Picks the procedural object whose parts are copied in. |
+| **Choose a recipe** | Picks the recipe whose parts are copied in. |
 | **Choose object** | Picks the object from the pack that the part places. |
 | **Choose snippet** | Picks the snippet file that becomes the part. |
 | **Clear highlight** | Shows all blocks of the model the same again. |
-| **Create procedural object** | Creates the procedural object under the key you typed and opens it. |
 | **Decay** | How worn the preview looks, from 0 to 100%. It does not change the file. |
+| **Duplicate layer** | Puts a copy of this layer on top of it. |
 | **Duplicate part** | Adds a copy of the selected part, with everything on it, at the end of the same list. |
+| **Erase** | Your next clicks empty the cells. The part leaves what is there as it is. |
 | **Filter materials** | Shows only blocks of the model whose name has this text. |
 | **Forget …** | Deletes that saved part from your library. Objects that already use it keep their copy. |
-| **Generate variants** | Lets Iris build all variants in place of the sketch. Needs the desktop app or a linked desktop preview. |
-| **Insert another recipe** | Copies the parts of another procedural object into this one, with the materials and params they need. |
+| **Generate variants** | Lets Iris build all variants in place of the sketch. Only in the desktop app or in a browser linked to it. |
+| **Insert another recipe** | Copies the parts of another recipe into this one, with the materials and params they need. |
 | **Inspect block** | Opens the highlighted block in the block browser, with its states. |
+| **Layer** | The layer you see and draw in. The lowest one is number 1. |
+| **Layer above** | Goes one layer up. |
+| **Layer below** | Goes one layer down. |
 | **Limb tips** | Puts the added part at the tip of every branch that the selected part grows, such as a clump of leaves. |
 | **Material role** | The name of the role. Parts use it to ask for their blocks. |
 | **Materials** | Shows which blocks each role of the object uses, and the decorations on it. |
 | **Move part** | Moves the selected part, with everything on it, under another part or to the top of the tree. |
 | **Mutate** | Changes the numbers of all parts at random by up to 20 percent. The locked ones stay. |
-| **New template** | Opens the list of ready-made objects and makes a procedural object from the one you pick. |
+| **New template** | Opens the list of ready-made objects and makes a recipe from the one you pick. |
 | **Next variants** | Shows the four variants after these. |
-| **Object designer** | The parts of a recipe, with the finished model beside them. Key `D`. |
 | **Object placement** | Sets how often and how the object appears in that biome or region, next to a preview of the land with it. |
 | **Object templates** | Picks a ready-made object to start from, such as an oak, a palm, a bush, a boulder or a stone arch. |
-| **Objects** | The objects that this part can place. One of them is drawn for each version. |
 | **Only this subtree** | Previews only the selected part and what grows on it. The button reads **Subtree**. |
 | **Option** | Adds the part as one more alternative. One of the alternatives grows at that place. |
 | **Other name** | Lets you type a name that is not in the list. |
 | **Params** | Shows the named numbers that several parts can share. |
 | **Part name** | The name of the part in your library. It has to be one that the library does not have yet. |
 | **Parts** | Shows the settings of the part that is selected in the tree. |
+| **Pick symbol** | Your next click in the layer chooses the symbol that is there and does not draw. |
 | **Place #…** | Like **Place object**, but only for the variant that the preview shows. |
-| **Place … in a biome or region** | The biome or region that gets the object. |
 | **Place object** | Asks for a biome or region, then opens the window where you try the object out there. |
 | **Placement** | Shows where the object is used and which blocks it needs. You can place it in a biome or region here. |
 | **Preview seed** | Another seed for the preview only. The recipe keeps its own. |
 | **Previous variants** | Shows the four variants before these. |
 | **Recipe seed** | The number that all variants come from. The same seed and settings always give the same variants. |
+| **Remove layer** | Takes this layer out. The ones above it move down. |
 | **Remove part** | Deletes the selected part with everything on it. The last root part stays. |
+| **Remove symbol** | Takes the symbol out of the legend and empties its cells in every layer. |
 | **Rename …** | Gives this role, param or theme another name, everywhere in the recipe. |
 | **Reset decay** | Shows the decay that the file sets again. |
 | **Reset preview** | Goes back to the seed of the recipe. |
@@ -935,11 +900,11 @@ Settings of the pack that you can change here: [Variants](/iris/studio/settings/
 
 ## Compare objects {#compare-objects}
 
-Explained on [Object designer](/iris/studio/55-object-designer).
+Explained on [Recipe editor](/iris/studio/55-object-designer).
 
 | On screen | What it does |
 |---|---|
-| **Compare objects** | Two models side by side. Key `F2`. |
+| **Compare** | Shows two models side by side. A second click ends the comparison. |
 | **Left model** | Picks the object on the left side, fixed or procedural. |
 | **Left next** | Shows the next variant on the left. Only for procedural objects. |
 | **Left previous** | Shows the previous variant on the left. Only for procedural objects. |
@@ -949,15 +914,6 @@ Explained on [Object designer](/iris/studio/55-object-designer).
 | **Right next** | Shows the next variant on the right. Only for procedural objects. |
 | **Right previous** | Shows the previous variant on the right. Only for procedural objects. |
 | **Swap sides** | Puts the left object on the right and the right one on the left, each with its variant. |
-
-## Procedural {#procedural}
-
-Explained on [Procedural](/iris/studio/56-procedural).
-
-| On screen | What it does |
-|---|---|
-| **New template** | Makes a recipe from a ready template. |
-| **Procedural** | Recipes that grow trees, rocks and houses in many versions. Key `T`. |
 
 ## Blocks and mods {#blocks-and-mods}
 
@@ -970,15 +926,12 @@ Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
 | **All mod settings** | Opens this mod in the **Settings** tab. |
 | **All references** | Lists every file that uses this block. Shown when more than 12 places use it. |
 | **Biome / …** | An object that the mod adds to this biome. A click opens it in the **Settings** tab. |
-| **Biomes** | Rules that swap biomes of the pack for others. |
 | **Block rule …** | Opens this rule in the **Settings** tab. |
-| **Blocks and mods** | Blocks with names of their own, and lists of changes to a pack. Key `U`. |
 | **Choose a biome** | The biome that goes into the region, or that gets the object. |
 | **Choose a region** | The region that gets the biome or the object. |
 | **Choose an object** | The object that the biome or region also places. |
 | **Choose backup** | Picks the block that Iris uses when it cannot create the first one. |
 | **Clear backup** | Takes the backup block out of the file. |
-| **Create block** | Creates the block file under the key that you typed, and opens it. |
 | **Density** | How many of the object to place in a chunk that passes the chance. |
 | **Dimension** | The dimension that the mod is made for. Empty means any dimension. |
 | **Edit block and states** | Opens the block browser, where you pick the Minecraft block and the states behind this pack block. |
@@ -988,12 +941,11 @@ Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
 | **Match blocks** | The blocks that the rule replaces. |
 | **New block** | Opens the window that creates another block of the pack. |
 | **Objects** | Rules that swap objects of the pack for others, or the objects that a placement adds. |
-| **Open blocks/….json** | Opens the pack block that this one is based on. |
+| **Open …** | Opens the block with the same name in **Minecraft blocks**, where its tool, drops and growth are set. |
 | **Open linked backup** | Opens the backup in the **Settings** tab. Shown when it is a link instead of a block. |
 | **Place object in …** | Adds an object to a biome or region without a change to its file. You pick the place first and then the object. |
 | **Placement settings ….…** | Opens all settings of this placement in the **Settings** tab. |
 | **Region / …** | An object that the mod adds to this region. A click opens it in the **Settings** tab. |
-| **Regions** | Rules that swap regions of the pack for others. |
 | **Replace blocks** | Adds a rule that swaps one block for another. You pick both in the block browser. |
 | **Replace with** | What takes the place of the entry that you picked first. |
 | **Replacement** | The biome, region or object that takes the place of the one that the rule finds. |
@@ -1001,25 +953,21 @@ Explained on [Blocks and mods](/iris/studio/57-blocks-mods).
 | **Sea level** | The sea level that the mod sets for the dimension. −1 keeps the one it has. |
 | **Tile data** | Opens the extra data that this block carries besides its states, in the **Settings** tab. |
 
-Settings of the pack that you can change here: [Biome](/iris/studio/settings/a-z#key-biome), [Chance](/iris/studio/settings/surface#decorator-chance), [Debug](/iris/studio/settings/blocks#debug), [Inject regions](/iris/studio/settings/mods#injectRegions), [Name](/iris/studio/settings/mods#mods-name), [Region](/iris/studio/settings/mods#modbiomeinjector-region), [Remove biomes](/iris/studio/settings/mods#removeBiomes), [Remove objects](/iris/studio/settings/mods#removeObjects), [Remove regions](/iris/studio/settings/mods#removeRegions), [Replace type only](/iris/studio/settings/mods#modnoisestylereplacer-replaceTypeOnly), [Style](/iris/studio/settings/a-z#key-style), [Weight](/iris/studio/settings/blocks#weight).
+Settings of the pack that you can change here: [Biome](/iris/studio/settings/a-z#key-biome), [Chance](/iris/studio/settings/surface#decorator-chance), [Debug](/iris/studio/settings/blocks#debug), [Inject regions](/iris/studio/settings/mods#injectRegions), [Name](/iris/studio/settings/mods#mods-name), [Region](/iris/studio/settings/mods#modbiomeinjector-region), [Remove biomes](/iris/studio/settings/mods#removeBiomes), [Remove objects](/iris/studio/settings/mods#removeObjects), [Remove regions](/iris/studio/settings/mods#removeRegions), [Replace type only](/iris/studio/settings/mods#modnoisestylereplacer-replaceTypeOnly), [Weight](/iris/studio/settings/blocks#weight).
 
-## Noise {#noise}
+## Terrain shapes {#terrain-shapes}
 
-Explained on [Noise](/iris/studio/58-noise).
+Explained on [Terrain shapes](/iris/studio/58-noise).
 
 | On screen | What it does |
 |---|---|
 | **2D** | Shows the noise as a flat picture seen from above. |
 | **3D** | Shows the noise as a relief. Drag with the right button to turn it. |
 | **3D height** | How tall the relief looks in **3D**. It does not change the noise. |
-| **Add constant** | Adds the variable with the value 1. You change the value in the list. |
 | **Add fracture** | Picks a noise style that distorts the selected layer. |
-| **Add functions** | Picks a noise style and adds it as a function that the formula can call, for example `sample1`. |
 | **Add layer** | Picks a noise style and adds it as a layer after the last one. |
 | **Add style warp** | Picks a noise style that distorts the pattern of this style. |
-| **Add terrain band** | Adds this generator with that height range to the biome. |
-| **Add variable** | Names a number that the formula can use. |
-| **Add variables** | Opens a window that adds a named number to the formula. |
+| **Add terrain band** | Adds this terrain shape with that height range to the biome. |
 | **Cancel connection** | Stops the move and leaves the branch where it is. |
 | **Cell frequency** | Breaks the style into cells of one value each. Higher numbers make smaller cells, 0 makes none. |
 | **Cell zoom** | How large the cells are. Shown when **Cell frequency** is above 0. |
@@ -1031,54 +979,135 @@ Explained on [Noise](/iris/studio/58-noise).
 | **Combine** | How the layers become one value: their average, weighted by opacity, or all of them multiplied. |
 | **Connect to noise …** | Puts the moved branch under that layer, which it then distorts. |
 | **Connect to output** | Makes the moved branch a layer of its own at the top of the tree. |
-| **Create expression** | Creates the expression under the key you typed. In a list of expressions it first opens the window for that. |
 | **Create heightmap** | Turns the area in the picture into a PNG and opens the window that makes an image map from it. |
 | **Create image map** | Makes a PNG from the noise on screen and an image map that covers the same area of the world. |
 | **Create map** | Writes the picture and the image map into the pack and opens the map. |
-| **Edit expression** | Opens the expression that the layer reads. |
 | **Edit image map** | Opens the image map that the layer reads. |
+| **Edit noise design** | Opens the noise design that the layer reads. |
 | **Fit range** | Spreads the colors over the values in the picture, from the lowest to the highest. The noise itself stays the same. |
 | **Formula** | The arithmetic that gives the value at each place. `x` and `y` stand for X and Z in the world. |
 | **Inherit seed** | Removes the seed of the style, so that it follows the seed of the layer again. |
 | **Interpolation** | How the heights are blended where biomes meet, picked from a [list](/iris/studio/settings/noise#values-interpolationmethod). |
 | **Layer** | Shows the tree of noise layers and the settings of the selected one. |
-| **Map key** | The name of the image map, also the name of its picture in `images`. |
-| **Maximum offset** | The highest ground that this generator makes, in blocks from sea level. |
+| **Maximum offset** | The height of the ground where the noise is 1, in blocks from sea level. |
 | **Measure area** | Lets you drag a rectangle over the flat picture. The numbers below it then count only that area. |
-| **Minimum offset** | The lowest ground that this generator makes, in blocks from sea level. Negative numbers lie below it. |
+| **Minimum offset** | The height of the ground where the noise is 0, in blocks from sea level. Negative numbers lie below it. |
 | **Move branch…** | Lets you pick another place in the tree for the selected layer and everything under it. |
-| **New expression** | Opens a window that makes an expression, a noise from a formula. It starts with a formula for rings. |
-| **Noise** | The shape of hills, drawn as gray pictures and as land. Key `N`. |
+| **New noise design** | Opens the window for a noise design, a noise that you put together from other noises. |
 | **Noise output** | The result of all layers. Opens **Output**. |
 | **Noise styles** | Picks a noise style. Each one has a picture of its pattern. |
 | **Open biome** | Opens the biome in its settings and leaves the height range as it was. |
-| **Output** | Shows the settings of the whole generator: how the layers combine, the interpolation and the cliffs. |
+| **Output** | Shows the settings of the whole terrain shape: how the layers combine, the interpolation and the cliffs. |
 | **Preview seed** | The world seed that the preview uses. It does not change the file. |
 | **Remove noise** | Deletes the selected layer with everything under it. |
 | **Remove warp …** | Takes out that warp. The warp below it moves up into its place. |
 | **Reset cliff source** | Removes the noise that you chose for the height of the cliffs. |
-| **Reset view** | Takes the preview back to X 0, Z 0 and a width of 512 blocks, and clears the measured area. |
-| **Sample with Iris** | Lets Iris compute the picture. The button is there with a linked desktop preview, or after an error in the desktop app. |
+| **Reset view** | Takes the picture back to X 0, Z 0 and a width of 512 blocks, and clears the measured area. |
+| **Sample with Iris** | Lets Iris compute the picture. The button is there for a noise that needs a running world, in a browser that is linked to the desktop app. |
 | **Save noise image** | Saves the picture of the noise as a PNG on your disk. |
 | **Select noise …** | Selects that layer and shows its settings. |
 | **Set style seed** | Gives the style a seed of its own, which starts as the seed of the layer. |
 | **Settings for layer** | Opens the selected layer in the settings of the file. |
-| **Solo** | Previews only the selected layer, without the others. Studio draws it as a sketch. |
+| **Solo** | Shows only the selected layer in the picture. The world still uses all of them. |
 | **Span in blocks** | How many blocks the preview is wide, from 4 to 65536. |
 | **Strength** | How far the warp pushes the pattern out of place. Higher numbers distort it more. |
 | **Style exponent** | The power that every value of the style is raised to. Above 1 lowers the middle values, below 1 lifts them. |
+| **Style octaves** | How many finer copies of the pattern lie on top of it, from 1 to 16. More make the ground rougher. |
 | **Style seed** | The seed of this style alone. Give several styles the same seed to line up their patterns. |
 | **Style zoom** | How large the pattern of the style is. 2 makes its shapes twice as wide. |
-| **Terrain band** | Sets how far this generator moves the ground of the chosen biome above or below sea level. |
-| **Update terrain band** | Writes the changed height range into the biome, which already uses this generator. |
-| **Use … in a biome** | Picks the biome whose ground this generator shapes. |
-| **Use in biome** | Asks for a biome and a height range, and lets this generator shape the ground there. |
-| **Value** | The number that the variable stands for. |
-| **Variable name** | The word that stands for the number in the formula. It starts with a letter and has no spaces. |
+| **Terrain band** | Sets how far this terrain shape moves the ground of the chosen biome above or below sea level. |
+| **Update terrain band** | Writes the changed height range into the biome, which already uses this terrain shape. |
+| **Use … in a biome** | Picks the biome whose ground this terrain shape makes. |
+| **Use in biome** | Asks for a biome and a height range, and lets this terrain shape make the ground there. |
 | **View** | Shows which seed, place and width the preview uses. |
 | **Warp … settings** | Opens that warp in the settings of the file. |
 
-Settings of the pack that you can change here: [Bezier](/iris/studio/settings/generators#noisegenerator-bezier), [Cell fracture height](/iris/studio/settings/generators#cellFractureHeight), [Cell fracture shuffle](/iris/studio/settings/generators#cellFractureShuffle), [Cell fracture zoom](/iris/studio/settings/generators#cellFractureZoom), [Cell percent size](/iris/studio/settings/generators#cellPercentSize), [Cliff height max](/iris/studio/settings/generators#cliffHeightMax), [Cliff height min](/iris/studio/settings/generators#cliffHeightMin), [Enabled](/iris/studio/settings/generators#noisegenerator-enabled), [Exponent](/iris/studio/settings/a-z#key-exponent), [Horizontal scale](/iris/studio/settings/noise#interpolator-horizontalScale), [Negative](/iris/studio/settings/generators#noisegenerator-negative), [Octaves](/iris/studio/settings/generators#noisegenerator-octaves), [Offset X](/iris/studio/settings/a-z#key-offsetX), [Offset Y](/iris/studio/settings/generators#noisegenerator-offsetY), [Offset Z](/iris/studio/settings/a-z#key-offsetZ), [Opacity](/iris/studio/settings/a-z#key-opacity), [Parametric](/iris/studio/settings/generators#noisegenerator-parametric), [Seed](/iris/studio/settings/a-z#key-seed), [Sin centered](/iris/studio/settings/generators#noisegenerator-sinCentered), [Surface detail](/iris/studio/settings/generators#surfaceDetail), [Zoom](/iris/studio/settings/a-z#key-zoom).
+Settings of the pack that you can change here: [Bezier](/iris/studio/settings/generators#noisegenerator-bezier), [Cell fracture height](/iris/studio/settings/generators#cellFractureHeight), [Cell fracture shuffle](/iris/studio/settings/generators#cellFractureShuffle), [Cell fracture zoom](/iris/studio/settings/generators#cellFractureZoom), [Cell percent size](/iris/studio/settings/generators#cellPercentSize), [Cliff height max](/iris/studio/settings/generators#cliffHeightMax), [Cliff height min](/iris/studio/settings/generators#cliffHeightMin), [Enabled](/iris/studio/settings/generators#noisegenerator-enabled), [Exponent](/iris/studio/settings/a-z#key-exponent), [Horizontal scale](/iris/studio/settings/noise#interpolator-horizontalScale), [Negative](/iris/studio/settings/generators#noisegenerator-negative), [Octaves](/iris/studio/settings/a-z#key-octaves), [Offset X](/iris/studio/settings/a-z#key-offsetX), [Offset Y](/iris/studio/settings/generators#noisegenerator-offsetY), [Offset Z](/iris/studio/settings/a-z#key-offsetZ), [Opacity](/iris/studio/settings/a-z#key-opacity), [Parametric](/iris/studio/settings/generators#noisegenerator-parametric), [Seed](/iris/studio/settings/a-z#key-seed), [Sin centered](/iris/studio/settings/generators#noisegenerator-sinCentered), [Surface detail](/iris/studio/settings/generators#surfaceDetail), [Zoom](/iris/studio/settings/a-z#key-zoom).
+
+## Noise atlas {#noise-atlas}
+
+Explained on [Noise atlas](/iris/studio/68-noise-atlas).
+
+| On screen | What it does |
+|---|---|
+| **2D** | Shows the noise as a flat picture seen from above. Above the wall, it shows all pictures flat. |
+| **3D** | Shows the noise as a relief. Drag with the right button to turn it. Above the wall, it shows all pictures as a relief. |
+| **3D height** | How tall the relief looks in **3D**. It does not change the noise. |
+| **All** | Shows all pictures again. The number says how many there are. |
+| **All families** | Opens the list of families in a narrow window. The button then has the name of the family that you see. |
+| **Copy name** | Copies the name, so that you can paste it into a setting or a message. |
+| **Fit range** | Spreads the colors over the values in the picture, from the lowest to the highest. The noise itself stays the same. |
+| **Larger pictures** | Shows fewer and larger pictures. |
+| **New noise design** | Makes a noise design from this style with the zoom, octaves and exponent that you set. Studio goes to **Pack** and asks for a name. Only for styles. |
+| **New terrain shape** | Makes a terrain shape from this style with the zoom, octaves, exponent and seed that you set. Studio goes to **Pack** and asks for a name. Only for styles. |
+| **Next noise** | Opens the picture after this one. Only pictures that match your search and family count. |
+| **Noise families** | The groups that the pictures are sorted into. **Terrain shapes** and **Noise designs** come from your pack. |
+| **Previous noise** | Opens the picture before this one. Only pictures that match your search and family count. |
+| **Reset view** | Takes the picture back to X 0, Z 0 and a width of 512 blocks, and clears the measured area. |
+| **Save noise image** | Saves the picture of the noise as a PNG on your disk. |
+| **Search noise** | Keeps the pictures whose name or description contains your text. |
+| **Smaller pictures** | Puts more pictures side by side. |
+| **Span** | How many blocks the picture is wide, from 4 to 65536. |
+| **X** | The X coordinate in the middle of the picture. |
+| **Z** | The Z coordinate in the middle of the picture. |
+
+Settings of the pack that you can change here: [Exponent](/iris/studio/settings/a-z#key-exponent), [Octaves](/iris/studio/settings/a-z#key-octaves), [Seed](/iris/studio/settings/a-z#key-seed), [Zoom](/iris/studio/settings/a-z#key-zoom).
+
+## Noise designer {#noise-designer}
+
+Explained on [Noise designer](/iris/studio/69-noise-designer).
+
+| On screen | What it does |
+|---|---|
+| **2D** | Shows the noise as a flat picture seen from above. |
+| **3D** | Shows the noise as a relief. Drag with the right button to turn it. |
+| **3D height** | How tall the relief looks in **3D**. It does not change the noise. |
+| **Add constant** | Adds the variable with the value 1. You change the value in the list. |
+| **Add functions** | Picks a noise style and adds it as a function that the formula can call, for example `sample1`. |
+| **Add noise** | Opens the list of noise styles. The new noise is mixed into the selected node, or into the result. |
+| **Add operation** | Opens the list of operations, numbers and positions. Each picture shows what it makes of your noise. The new one goes behind the selected node, or before the result. |
+| **Add variable** | Names a number that the formula can use. |
+| **Add variables** | Opens a window that adds a named number to the formula. |
+| **All nodes** | Goes back to the list of nodes, in a narrow window. |
+| **All settings** | Opens this noise in the **Settings** tab. |
+| **Another seed** | Picks a seed that no other noise of the design has. |
+| **Apply formula** | Takes over the formula that you typed, and draws the boxes and lines again. |
+| **Arrange** | Puts all boxes in order, from left to right. It stays on until you move a box yourself. |
+| **Center X** | The X coordinate in the middle of the large picture. |
+| **Center Z** | The Z coordinate in the middle of the large picture. |
+| **Connect …** | Picks what goes into this input: a node of the design, a new noise, a number or a position. |
+| **Connect a noise** | Picks what goes into this empty input. |
+| **Delete** | Removes this node. The line that came in goes on to the next node. |
+| **Disconnect …** | Takes the line off this input, which then has its number again. |
+| **Duplicate** | Makes a copy of this node with the same settings. |
+| **Edit …** | Selects that node and shows its settings. |
+| **Enlarge the result** | Gives the whole space to the picture of the result. |
+| **Fit to 0-1** | Adds a node that brings all values between 0 and 1. The button is there when some lie outside. |
+| **Image map** | Uses an image map of the pack in place of a noise style. |
+| **Insert** | The operations that can go into the line. Each picture shows what it makes of your noise. |
+| **Insert before …** | Puts an operation into the line before this input. |
+| **Noise design** | Uses another noise design of the pack in place of a noise style. |
+| **Noise style** | Uses a noise style again in place of the noise design or image map. |
+| **Operation** | What this node does with its inputs. Opens the list of operations. The lines stay. |
+| **Reset view** | Takes the picture back to X 0, Z 0 and a width of 512 blocks, and clears the measured area. |
+| **Result** | The end of the design. Shows its settings. |
+| **Save noise image** | Saves the picture of the noise as a PNG on your disk. |
+| **Select …** | Selects this node. Its settings appear on the right. |
+| **Set seed** | Gives this noise a seed of its own. |
+| **Show all nodes** | Moves the canvas so that every box is visible. |
+| **Show the nodes** | Brings the canvas back beside the picture. |
+| **Show the result** | Ends **Solo**, so that the large picture shows the result again. |
+| **Solo** | Shows this node alone in the large picture. A second click shows the result again. |
+| **Span** | How many blocks the large picture is wide, from 4 to 65536. |
+| **Stream** | The map of the world that this node reads, such as the height of the land. |
+| **Use as terrain shape** | Makes a terrain shape from the design. If one uses the design already, it opens. If several do, you choose one. |
+| **Use own settings** | Copies the shared setting into this design. From then on a change to the shared one no longer reaches this node. |
+| **Value** | The number that the variable stands for. The number that this node gives. On a node that reads the world, it is the value that Iris fills in, such as the sea level. |
+| **Variable name** | The word that stands for the number in the formula. It starts with a letter and has no spaces. |
+| **Zoom in** | Makes the boxes on the canvas larger. |
+| **Zoom out** | Makes the boxes on the canvas smaller. |
+
+Settings of the pack that you can change here: [Name](/iris/studio/settings/a-z#key-name), [Seed](/iris/studio/settings/noise#generatorstyle-seed).
 
 ## Image maps {#image-maps}
 
@@ -1093,42 +1122,40 @@ Explained on [Image maps](/iris/studio/59-image-maps).
 | **Assign …** | Asks which block, region or biome that color stands for. |
 | **Assign target** | Asks which block, region or biome the selected color stands for. |
 | **Bind to dimension** | Opens a window that puts the map to use in the chosen dimension, for example as terrain height, mask or biomes. |
-| **Binding key** | The name of the map inside the dimension. Each binding of a dimension needs its own. |
 | **Binding name** | The name of the binding. Bindings that use it as a mask follow when you change it. |
 | **Center source** | Sets **Source pixel** to the middle of the picture, so that the middle lies on the world origin. |
 | **Choose biomes** | Picks the biome that the color stands for. |
 | **Choose dimension** | Picks the dimension whose bindings you see and change here. |
+| **Choose image** | The PNG that the map reads. Click it for the list of pictures in the pack. |
 | **Choose regions** | Picks the region that the color stands for. |
 | **Chunks** | Draws the chunk borders, every 16 blocks, over the world picture. |
 | **Close samples** | Hides the picture that Iris sampled. |
 | **Create image map** | Opens a window that makes an image map from the open PNG, with a name and a type. |
 | **Create map** | Writes the image map into the pack and opens it. The middle of the picture lies on X 0, Z 0. |
 | **Fallback target** | The block, region or biome for places where the settings ask for a fallback, such as an unknown color. |
-| **Image maps** | Pictures that decide heights, biomes or blocks. Key `I`. |
-| **Import PNG** | Opens a window that adds a PNG from your disk to the pack. |
+| **Import image** | Opens a window that adds a PNG from your disk to the pack. |
 | **Invert mask** | Turns the mask around, so that it lets through what it blocked before. |
 | **Legend color** | Sets the color for the legend with sliders, swatches or a hex value. |
 | **Legend targets** | What you assign to the colors: surface blocks, regions or biomes. |
 | **Map colors** | Opens **Legend**, where every color gets its block, region or biome. |
-| **Map key** | The name of the image map, also its file name in `image-maps`. `/` puts it into a folder. |
 | **Map type** | What the pixels stand for, such as heights, a mask or colors. Only the types that fit the PNG are listed. |
 | **Mask binding** | Picks the mask from those that the dimension binds. |
+| **Name** | The name of the image map. The file name is made from it. |
 | **Regions grid** | Draws a line every 512 blocks over the world picture, where one region file ends. |
 | **Remove binding** | Takes the map out of the dimension and keeps its file. A mask that is still in use cannot be removed. |
+| **Replace image** | Asks for a PNG on your disk and shows it with the number of maps that use the old one. |
 | **Replace in draft** | Puts the chosen PNG in place of the old one. Every map that uses the picture changes with it. |
-| **Replace PNG** | Asks for a PNG on your disk and shows it with the number of maps that use the old one. |
 | **Reset view** | Takes the world picture back to its first place and zoom. |
 | **Sample with Iris** | Lets Iris read the map over the area of the world picture and shows the result below it. Not for color maps. |
 | **Save interpretation** | Saves the picture under **World sampling** as a PNG on your disk. |
 | **Save source** | Saves the PNG that the map reads to your disk. |
-| **Select PNG** | The PNG that the map reads. Opens the list of pictures in the pack. |
 | **World boundary** | Shows the border of the world on the picture, if the dimension sets one. |
 
 Settings of the pack that you can change here: [Alpha](/iris/studio/settings/image-maps#alpha), [Blocks per pixel](/iris/studio/settings/image-maps#blocksPerPixel), [Clamp](/iris/studio/settings/image-maps#clamp), [Color tolerance](/iris/studio/settings/image-maps#colorTolerance), [Curve exponent](/iris/studio/settings/image-maps#curveExponent), [Fallback value](/iris/studio/settings/image-maps#fallbackValue), [Falloff](/iris/studio/settings/a-z#key-falloff), [Inverted](/iris/studio/settings/a-z#key-inverted), [Maximum height](/iris/studio/settings/image-maps#maximumHeight), [Minimum height](/iris/studio/settings/image-maps#minimumHeight), [Mirror X](/iris/studio/settings/image-maps#mirrorX), [Mirror Z](/iris/studio/settings/image-maps#mirrorZ), [Operation](/iris/studio/settings/image-maps#imagemapmask-operation), [Out of bounds](/iris/studio/settings/image-maps#outOfBounds), [Rotation](/iris/studio/settings/image-maps#rotation), [Sampling](/iris/studio/settings/image-maps#sampling), [Smoothing radius](/iris/studio/settings/image-maps#smoothingRadius), [Threshold](/iris/studio/settings/a-z#key-threshold), [Unknown color](/iris/studio/settings/image-maps#unknownColor), [Vertical offset](/iris/studio/settings/image-maps#verticalOffset).
 
-## Hydrology {#hydrology}
+## Water {#water}
 
-Explained on [Hydrology](/iris/studio/60-hydrology).
+Explained on [Water](/iris/studio/60-hydrology).
 
 | On screen | What it does |
 |---|---|
@@ -1144,7 +1171,6 @@ Explained on [Hydrology](/iris/studio/60-hydrology).
 | **Carve grottos** | Turns on sea caves that run from the sea into tall rock at the coast. |
 | **Carve sea inlets** | Turns on arms of the sea that wind inland from low coasts. |
 | **Catchment** | How much land, in square blocks, a river must drain to get this size. |
-| **Cave explorer** | Opens the view **Cave explorer**. |
 | **Cave room** | Shows a cave room with its pools and crevasses. |
 | **Change …** | Copies these blocks from the region or the dimension into this file, so that you can change them here. |
 | **Channel** | Shows a piece of a river with its bed, shore and bank. |
@@ -1168,7 +1194,6 @@ Explained on [Hydrology](/iris/studio/60-hydrology).
 | **Fluids only** | Hides the caves without water, so that only enclosed water and lava stay. A second click brings them back. |
 | **… from …** | Opens the file that this value or these blocks come from. |
 | **Generate springs** | Turns on small sources in cave walls, from which water or lava flows. |
-| **Hydrology** | All settings of rivers, ponds, lakes and coasts. Key `H`. |
 | **Inherit …** | Removes this value from the file, so that the region or the dimension decides again. |
 | **Inherit all** | Removes every water setting of this file, so that the region or the dimension decides again. |
 | **… inherited** | Shows that the file has no value of its own here. Change the value to give it one. |
@@ -1192,12 +1217,12 @@ Explained on [Hydrology](/iris/studio/60-hydrology).
 | **Remove crevasses** | Removes the crevasses of this file, so that the region or the dimension decides again. |
 | **Retry region** | Makes the region again after an error. |
 | **Rivers map** | Opens the map **Rivers**, at the same place when the preview shows a map or a region. |
-| **Sample water** | Draws the water map in Studio desktop. Only shown while a desktop is connected. |
+| **Room biome** | The cave biome that the cave room is shown in. **Bare stone** shows it without one. |
+| **Sample water** | Lets Iris draw the water map. Only in the desktop app or in a browser linked to it. |
 | **Save water image** | Saves the preview or the water map as a PNG file. |
 | **Seal cave roofs below water** | Keeps caves from opening under rivers and ponds, so that the water cannot drain into them. |
 | **Seam material** | The blocks that lie where this fluid meets another one. |
 | **Shore width** | The width in blocks of the shore biome along the water. 0 places no shore biome. |
-| **Shown in** | The cave biome that the cave room is shown in. **Bare stone** shows it without one. |
 | **Side cracks** | The chance that a side crack splits off, from 0 to 1. |
 | **Sink side rivers** | Turns on side rivers that run into a cave and drop underground. |
 | **Smallest** | The smallest surface of a cave pool, in square blocks. |
@@ -1207,7 +1232,9 @@ Explained on [Hydrology](/iris/studio/60-hydrology).
 | **Tip** | Other blocks for the end of a stack. |
 | **Tip from** | How far along the stack the tip starts. 1 is only the last block, and 0.5 the second half. |
 | **Use bed** | Removes the blocks of the rocks, so that they are made of the blocks of the bed. |
-| **Use biome …** | Removes these blocks, so that the layers of the biome stay in this place. |
+| **Use biome bank** | Removes the blocks of the bank, so that the biome decides them. |
+| **Use biome bed** | Removes the blocks of the bed, so that the biome decides them. |
+| **Use biome shore** | Removes the blocks of the shore, so that the biome decides them. |
 | **View in 3D** | Opens the view **3D world** with the region at the center of the map or in your selection. |
 | **Water density** | The share of possible rivers, ponds, lakes and cave water that is kept. 0.5 keeps half of them. |
 | **Water plants** | The list where you pick a plant that grows in or on the water. |
@@ -1216,9 +1243,9 @@ Explained on [Hydrology](/iris/studio/60-hydrology).
 
 Settings of the pack that you can change here: [Allow gravity blocks](/iris/studio/settings/water#hydrologymaterials-allowGravityBlocks), [Along channels](/iris/studio/settings/water#pondseeded-alongChannels), [Angle](/iris/studio/settings/water#hydrologymeander-angle), [Arm size](/iris/studio/settings/water#hydrologyriverbed-armSize), [Arms](/iris/studio/settings/a-z#key-arms), [Bank band](/iris/studio/settings/a-z#key-bankBand), [Bank noise](/iris/studio/settings/water#hydrologydeformation-bankNoise), [Bank slope](/iris/studio/settings/water#hydrologydeformation-bankSlope), [Bank style](/iris/studio/settings/a-z#key-bankStyle), [Bank](/iris/studio/settings/water#hydrologymaterials-bank), [Bars](/iris/studio/settings/water#hydrologytier-bars), [Bed](/iris/studio/settings/a-z#key-bed), [Bend asymmetry](/iris/studio/settings/water#hydrologytier-bendAsymmetry), [Bend length](/iris/studio/settings/water#hydrologymeander-bendLength), [Biome](/iris/studio/settings/a-z#key-biome), [Breach depth](/iris/studio/settings/water#hydrologydrainage-breachDepth), [Cascades](/iris/studio/settings/water#hydrologytier-cascades), [Chance](/iris/studio/settings/a-z#key-chance), [Channel spacing](/iris/studio/settings/water#pondseeded-channelSpacing), [Clean shores](/iris/studio/settings/water#hydrologytier-cleanShores), [Climate zones](/iris/studio/settings/water-policy#hydrologypolicy-climateZones), [Climate](/iris/studio/settings/water#hydrology-climate), [Cover cuts](/iris/studio/settings/water#hydrologytier-coverCuts), [Crust cover](/iris/studio/settings/water-policy#cavepoolpolicy-crustCover), [Crust](/iris/studio/settings/water-policy#cavepoolpolicy-crust), [Cut reach per width](/iris/studio/settings/water#hydrologycontour-cutReachPerWidth), [Cut reach](/iris/studio/settings/water#hydrologycontour-cutReach), [Deep fluid](/iris/studio/settings/water-underground#cavepools-deepFluid), [Density](/iris/studio/settings/a-z#key-density), [Depth ratio](/iris/studio/settings/water#hydrologytier-depthRatio), [Depth](/iris/studio/settings/a-z#key-depth), [Drop](/iris/studio/settings/water-underground#sinkingrivers-drop), [Dry drawdown](/iris/studio/settings/water#hydrologyponds-dryDrawdown), [Dry rainfall](/iris/studio/settings/water#hydrologyclimate-dryRainfall), [Dryness](/iris/studio/settings/water#hydrologyclimate-dryness), [Edge](/iris/studio/settings/water#hydrologytier-edge), [Fall height](/iris/studio/settings/water-underground#sinkingrivers-fallHeight), [Falls](/iris/studio/settings/water#hydrologytier-falls), [Fatness](/iris/studio/settings/water#hydrologymeander-fatness), [Fill epsilon](/iris/studio/settings/water#hydrologydrainage-fillEpsilon), [Fill](/iris/studio/settings/water-policy#crevassebottom-fill), [Flare](/iris/studio/settings/water#hydrologyestuary-flare), [Floodplain](/iris/studio/settings/water#hydrologytier-floodplain), [Floor](/iris/studio/settings/water-policy#crevassebottom-floor), [Fluid palette](/iris/studio/settings/dimensions#fluidPalette), [Freeboard](/iris/studio/settings/a-z#key-freeboard), [Growth](/iris/studio/settings/water#hydrologysource-growth), [Half width](/iris/studio/settings/water#hydrologytier-halfWidth), [Hall radius](/iris/studio/settings/water-underground#sinkingrivers-hallRadius), [Head half width](/iris/studio/settings/water-underground#seainlets-headHalfWidth), [Head relief](/iris/studio/settings/water#hydrologydrainage-headRelief), [Headroom](/iris/studio/settings/a-z#key-headroom), [Inlet chance](/iris/studio/settings/water-underground#cavepools-inletChance), [Inset](/iris/studio/settings/water#hydrologytier-inset), [Irregularity](/iris/studio/settings/water#hydrologymeander-irregularity), [Keep](/iris/studio/settings/water#pondnatural-keep), [Lean](/iris/studio/settings/water#hydrologyriverbed-lean), [Length](/iris/studio/settings/a-z#key-length), [Lid cover](/iris/studio/settings/water-policy#crevasses-lidCover), [Lid](/iris/studio/settings/water-policy#crevasses-lid), [Link chance](/iris/studio/settings/a-z#key-linkChance), [Lowest Y](/iris/studio/settings/water-underground#sinkingrivers-lowestY), [Max area](/iris/studio/settings/a-z#key-maxArea), [Max depth](/iris/studio/settings/a-z#key-maxDepth), [Max fill](/iris/studio/settings/water#hydrologydeformation-maxFill), [Max raise](/iris/studio/settings/water#ponddams-maxRaise), [Max slope](/iris/studio/settings/water#pondseeded-maxSlope), [Meander width](/iris/studio/settings/water-underground#seainlets-meanderWidth), [Min area](/iris/studio/settings/a-z#key-minArea), [Min depth](/iris/studio/settings/water#pondnatural-minDepth), [Min half width](/iris/studio/settings/water#hydrologybars-minHalfWidth), [Min head keep](/iris/studio/settings/water#hydrologydrainage-minHeadKeep), [Min length](/iris/studio/settings/water#hydrologysource-minLength), [Mouth half width](/iris/studio/settings/water-underground#seainlets-mouthHalfWidth), [Mouth width](/iris/studio/settings/water-underground#grottos-mouthWidth), [Name](/iris/studio/settings/a-z#key-name), [Noise](/iris/studio/settings/water#hydrologybed-noise), [Outer slope](/iris/studio/settings/water#hydrologyvalley-outerSlope), [Overgrown](/iris/studio/settings/water#hydrologyriverbed-overgrown), [Passages](/iris/studio/settings/water-underground#hydrologyunderground-passages), [Plain per width](/iris/studio/settings/water#hydrologyvalley-plainPerWidth), [Plain](/iris/studio/settings/water#hydrologyvalley-plain), [Pond density](/iris/studio/settings/water-policy#hydrologypolicy-pondDensity), [Ponds](/iris/studio/settings/a-z#key-ponds), [Prefetch rings](/iris/studio/settings/water#hydrology-prefetchRings), [Radius](/iris/studio/settings/a-z#key-radius), [Rainfall](/iris/studio/settings/water-policy#hydrologypolicy-rainfall), [Reach per width](/iris/studio/settings/water#hydrologyvalley-reachPerWidth), [Reach](/iris/studio/settings/a-z#key-reach), [Rim width](/iris/studio/settings/water-policy#cavepoolpolicy-rimWidth), [Rim](/iris/studio/settings/water-policy#cavepoolpolicy-rim), [Riverbed](/iris/studio/settings/water#hydrologytier-riverbed), [Rock](/iris/studio/settings/water#hydrologymaterials-rock), [Rocks](/iris/studio/settings/a-z#key-rocks), [Roughness](/iris/studio/settings/a-z#key-roughness), [Roundness](/iris/studio/settings/water#pondshore-roundness), [Run](/iris/studio/settings/water#hydrologyfalls-run), [Seam](/iris/studio/settings/water#fluidprofile-seam), [Shape](/iris/studio/settings/a-z#key-shape), [Shelf](/iris/studio/settings/water#pondshore-shelf), [Shore biomes](/iris/studio/settings/water-policy#hydrologypolicy-shoreBiomes), [Shore depth](/iris/studio/settings/water#hydrologymaterials-shoreDepth), [Shore](/iris/studio/settings/a-z#key-shore), [Size](/iris/studio/settings/a-z#key-size), [Skew](/iris/studio/settings/water#hydrologymeander-skew), [Slope](/iris/studio/settings/water#hydrologyvalley-slope), [Smoothing](/iris/studio/settings/water#hydrologymeander-smoothing), [Spacing](/iris/studio/settings/a-z#key-spacing), [Spread degrees](/iris/studio/settings/water#hydrologydelta-spreadDegrees), [Spread](/iris/studio/settings/water#hydrologycontour-spread), [Steep slope](/iris/studio/settings/water#hydrologymeander-steepSlope), [Step height](/iris/studio/settings/water#hydrologytier-stepHeight), [Steps](/iris/studio/settings/water-policy#cavepoolpolicy-steps), [Stream chance](/iris/studio/settings/a-z#key-streamChance), [Streams](/iris/studio/settings/water-policy#hydrologypolicy-streams), [Taper](/iris/studio/settings/a-z#key-taper), [Transition](/iris/studio/settings/water#hydrologyclimate-transition), [Valley](/iris/studio/settings/water#hydrologytier-valley), [Variation](/iris/studio/settings/a-z#key-variation), [Walls](/iris/studio/settings/water-policy#crevasses-walls), [Wander](/iris/studio/settings/water#hydrologyriverbed-wander), [Water](/iris/studio/settings/water#hydrologyriverbed-water), [Wavelength](/iris/studio/settings/water#hydrologymeander-wavelength), [Wetness thinning](/iris/studio/settings/water#hydrologydrainage-wetnessThinning), [Width factor](/iris/studio/settings/water#hydrologytier-widthFactor), [Width variation](/iris/studio/settings/a-z#key-widthVariation), [Width](/iris/studio/settings/water-policy#crevasses-width), [Wobble](/iris/studio/settings/water#hydrologycontour-wobble).
 
-## Entities and loot {#entities-and-loot}
+## Creatures and loot {#creatures-and-loot}
 
-Explained on [Entities and loot](/iris/studio/61-entities-loot).
+Explained on [Creatures and loot](/iris/studio/61-entities-loot).
 
 | On screen | What it does |
 |---|---|
@@ -1238,9 +1265,9 @@ Explained on [Entities and loot](/iris/studio/61-entities-loot).
 | **Choose a drop** | Picks the item that goes into the loot table. |
 | **Choose an entity** | Picks the entity that the entry spawns. |
 | **Chunk limit** | How many creatures of the same category one chunk may hold before the spawner stops adding more. |
-| **Create entity** | Creates the entity under the key you typed and adds it to the spawner. |
+| **Create creature** | Opens the window for a new creature and adds it to the spawner. |
 | **Create linked resources** | Writes the files of the group into the pack, links them to each other and opens the spawner or marker. |
-| **Create spawn group** | Opens a window that makes an entity with its spawner and, if you want, its loot and a marker. |
+| **Create spawn group** | Opens a window that makes a creature together with its spawner and, if you want, its loot and a marker. |
 | **Creature** | The kind of mob that spawns. |
 | **Day** | Limits the ongoing spawns to the hours from 6 to 18. |
 | **Drop item** | The item that the creature drops in place of its vanilla drops. |
@@ -1253,7 +1280,6 @@ Explained on [Entities and loot](/iris/studio/61-entities-loot).
 | **Edit Main hand** | Opens the settings of that item, such as its enchantments and durability. |
 | **Edit Off hand** | Opens the settings of that item, such as its enchantments and durability. |
 | **End hour** | The hour of the Minecraft day until which the mobs can spawn, from 0 to 24. |
-| **Entities and loot** | Creatures, when they appear, and what lies in chests. Key `E`. |
 | **Entity …** | The entity that this entry spawns. |
 | **helmet · …** | The item in this slot comes from a snippet file. Opens the slot in the settings of the entity. |
 | **Initial population** | Spawns the creatures once, when a chunk is ready. When it is off, they keep spawning in the hours shown below. |
@@ -1271,6 +1297,7 @@ Explained on [Entities and loot](/iris/studio/61-entities-loot).
 | **Maximum rate per chunk** | How often the spawner may spawn at most in one chunk. Opens the amount and the time in the settings. |
 | **Min** | The fewest mobs that spawn at a time. |
 | **Minimum picks** | The smallest number of items that Iris picks from the table at a time. |
+| **Name** | The name that all files of the group get. |
 | **Name tag** | The name shown over the creature. Empty gives it none. |
 | **New resource** | Opens a window that makes a file of any type. |
 | **Night** | Limits the ongoing spawns to the hours from 18 to 6. |
@@ -1279,17 +1306,16 @@ Explained on [Entities and loot](/iris/studio/61-entities-loot).
 | **Place spawner** | Picks the dimension, region or biome where the spawner works. |
 | **Position** | Where the mobs appear: on the ground, in caves, under water or on beaches. |
 | **Spawn in** | The dimension, region or biome that gets the spawner. |
-| **Spawn key** | The name that all files of the group get, with `/` between folders. |
 | **Start hour** | The hour of the Minecraft day from which the mobs can spawn, from 0 to 24. |
 | **Table rarity** | Lowers the chance of every item in the table: at 2, each one is half as likely. |
 | **Tag placement block** | Asks for an object placement and a block. One block of that type in each placed object then gets the marker. |
 | **Use object marker** | Spawns the creatures at a marked block of an object. After creation you pick that block with **Tag placement block**. |
 
-Settings of the pack that you can change here: [Ai](/iris/studio/settings/entities#ai), [Aware](/iris/studio/settings/entities#aware), [Baby](/iris/studio/settings/entities#baby), [Boots](/iris/studio/settings/entities#boots), [Chestplate](/iris/studio/settings/entities#chestplate), [Custom name visible](/iris/studio/settings/entities#customNameVisible), [Empty above](/iris/studio/settings/markers#emptyAbove), [Exhaustion chance](/iris/studio/settings/markers#exhaustionChance), [Glowing](/iris/studio/settings/entities#glowing), [Gravity](/iris/studio/settings/entities#gravity), [Group](/iris/studio/settings/spawners#group), [Helmet](/iris/studio/settings/entities#helmet), [Invulnerable](/iris/studio/settings/entities#invulnerable), [Keep entity](/iris/studio/settings/entities#keepEntity), [Leggings](/iris/studio/settings/entities#leggings), [Main hand](/iris/studio/settings/entities#mainHand), [Name](/iris/studio/settings/a-z#key-name), [Off hand](/iris/studio/settings/entities#offHand), [Pickup items](/iris/studio/settings/entities#pickupItems), [Rarity](/iris/studio/settings/a-z#key-rarity), [Removable](/iris/studio/settings/entities#removable), [Remove on change](/iris/studio/settings/markers#removeOnChange), [Replace vanilla drops](/iris/studio/settings/loot#blockdrops-replaceVanillaDrops), [Silent](/iris/studio/settings/entities#silent), [Spawners](/iris/studio/settings/markers#spawners), [Surface](/iris/studio/settings/entities#surface), [Type](/iris/studio/settings/a-z#key-type), [Weather](/iris/studio/settings/a-z#key-weather).
+Settings of the pack that you can change here: [Ai](/iris/studio/settings/entities#ai), [Aware](/iris/studio/settings/entities#aware), [Baby](/iris/studio/settings/entities#baby), [Boots](/iris/studio/settings/entities#boots), [Chestplate](/iris/studio/settings/entities#chestplate), [Custom name visible](/iris/studio/settings/entities#customNameVisible), [Empty above](/iris/studio/settings/markers#emptyAbove), [Exhaustion chance](/iris/studio/settings/markers#exhaustionChance), [Glowing](/iris/studio/settings/entities#glowing), [Gravity](/iris/studio/settings/entities#gravity), [Group](/iris/studio/settings/spawners#group), [Helmet](/iris/studio/settings/entities#helmet), [Invulnerable](/iris/studio/settings/entities#invulnerable), [Keep entity](/iris/studio/settings/entities#keepEntity), [Leggings](/iris/studio/settings/entities#leggings), [Main hand](/iris/studio/settings/entities#mainHand), [Off hand](/iris/studio/settings/entities#offHand), [Pickup items](/iris/studio/settings/entities#pickupItems), [Rarity](/iris/studio/settings/a-z#key-rarity), [Removable](/iris/studio/settings/entities#removable), [Remove on change](/iris/studio/settings/markers#removeOnChange), [Replace vanilla drops](/iris/studio/settings/loot#blockdrops-replaceVanillaDrops), [Silent](/iris/studio/settings/entities#silent), [Spawners](/iris/studio/settings/markers#spawners), [Surface](/iris/studio/settings/entities#surface), [Type](/iris/studio/settings/a-z#key-type), [Weather](/iris/studio/settings/a-z#key-weather).
 
-## Cave explorer {#cave-explorer}
+## Caves {#caves}
 
-Explained on [Cave explorer](/iris/studio/62-cave-explorer).
+Explained on [Caves](/iris/studio/62-cave-explorer).
 
 | On screen | What it does |
 |---|---|
@@ -1309,15 +1335,13 @@ Explained on [Cave explorer](/iris/studio/62-cave-explorer).
 | **Bottom offset** | The lowest height where the module works, in blocks above the bottom of the world. |
 | **Break pillars vertically** | Lets the pillars change with height, so that they lean, pinch and break off. |
 | **Cave assignment** | The window where you choose how the file combines its caves with the ones that it inherits. |
-| **Cave design** | Shows a single kind of cave with its settings. |
-| **Cave explorer** | The caves below the land, cut open. Key `F1`. |
+| **Cave biome** | The cave biome whose blocks and plants the picture shows. **Cave map** takes the one that lies there in the world. |
 | **Cave slice** | Moves the cut through the 64 layers of the sample. |
 | **Cave templates** | Opens the list of ready-made caves. Your choice becomes a file of its own, and a window asks for its name. |
 | **Combined** | Shows all caves of the pack together. Only shown after **Combined carving**. |
-| **Combined carving** | Lets Iris make all caves of the pack together at the center you set in **Position**. Only with Studio desktop. |
+| **Combined carving** | Lets Iris make all caves of the pack together at the center you set in **Position**. Only in the desktop app or in a browser linked to it. |
 | **Continuous pillars** | Makes the pillars run straight from the floor to the ceiling. |
 | **Cover** | How many blocks of ground stay between the cave and the surface. |
-| **Create cave** | Writes the cave that you picked from the templates under the name you entered. |
 | **Density** | Colors each spot by the noise of the cave: blue is low and red is high. |
 | **Design** | Shows this cave alone. |
 | **Detail** | The noise that is blended into the main shape. |
@@ -1342,17 +1366,15 @@ Explained on [Cave explorer](/iris/studio/62-cave-explorer).
 | **Origin** | Moves the sample to 0, 0, 0 and sets the seed offset to 0. |
 | **Pillar forms** | The list with a picture of each pillar shape, where you pick one to add. |
 | **Place …** | The list where you pick the dimension, region or biome that gets this cave. |
-| **Pop out Region caves** | Moves the caves of the region into a window of its own. |
 | **Previous slice** | Moves the cut back by one block. |
 | **Profile settings** | Opens the noise profile in the **Settings** tab. |
 | **Range** | The noise that picks a value between the smallest and the largest one. |
-| **Region caves** | Shows all caves below one region of 512 by 512 blocks. |
 | **Remove cavern** | Takes the rooms out of the cave. Only shown when it also has tunnels. |
 | **Remove pillars** | Takes the pillars out of the rooms. |
 | **Remove tunnel** | Takes the tunnels out of the cave. Only shown when it also has rooms. |
 | **Room** | The noise that shapes the rooms. |
 | **Round tunnel** | Removes the height, so that the tunnels are as high as they are wide. |
-| **Sample design** | Lets Iris make this cave at the center you set in **Position**. Only with Studio desktop. |
+| **Sample design** | Lets Iris make this cave at the center you set in **Position**. Only in the desktop app or in a browser linked to it. |
 | **Save cave image** | Saves the picture of the cave as a PNG file. |
 | **Section** | Shows a flat slice through the caves, one block thick. |
 | **Seed from cave key** | Removes the seed, so that it comes from the file name of the cave. |
@@ -1374,9 +1396,9 @@ Explained on [Cave explorer](/iris/studio/62-cave-explorer).
 
 Settings of the pack that you can change here: [Adaptive sampling](/iris/studio/settings/caves#caveprofile-adaptiveSampling), [Allow fluid](/iris/studio/settings/a-z#key-allowFluid), [Allow lava](/iris/studio/settings/a-z#key-allowLava), [Allow surface break](/iris/studio/settings/caves#caveprofile-allowSurfaceBreak), [Base weight](/iris/studio/settings/caves#caveprofile-baseWeight), [Coverage](/iris/studio/settings/a-z#key-coverage), [Detail weight](/iris/studio/settings/caves#caveprofile-detailWeight), [Enabled](/iris/studio/settings/a-z#key-enabled), [Fluid level](/iris/studio/settings/caves#fluidLevel), [Fluid requires floor](/iris/studio/settings/a-z#key-fluidRequiresFloor), [Fluid](/iris/studio/settings/a-z#key-fluid), [Invert](/iris/studio/settings/caves#cavefieldmodule-invert), [Lava level](/iris/studio/settings/caves#lavaLevel), [Max](/iris/studio/settings/a-z#key-max), [Min](/iris/studio/settings/a-z#key-min), [Opens to surface](/iris/studio/settings/caves#opensToSurface), [Pillars](/iris/studio/settings/caves#cavecavern-pillars), [Priority](/iris/studio/settings/a-z#key-priority), [Ring](/iris/studio/settings/caves#cavepillars-ring), [Sample step](/iris/studio/settings/caves#caveprofile-sampleStep), [Seed](/iris/studio/settings/caves#seed), [Style](/iris/studio/settings/a-z#key-style), [Surface clearance](/iris/studio/settings/a-z#key-surfaceClearance), [Terraces](/iris/studio/settings/caves#cavecavern-terraces), [Threshold bias](/iris/studio/settings/caves#caveprofile-thresholdBias), [Threshold](/iris/studio/settings/caves#cavefieldmodule-threshold), [Warp strength](/iris/studio/settings/caves#caveprofile-warpStrength), [Warp](/iris/studio/settings/caves#cavetunnel-warp), [Weight](/iris/studio/settings/a-z#key-weight).
 
-## Jigsaw replay {#jigsaw-replay}
+## Structures {#structures}
 
-Explained on [Jigsaw](/iris/studio/63-jigsaw).
+Explained on [Structures](/iris/studio/63-jigsaw).
 
 | On screen | What it does |
 |---|---|
@@ -1384,31 +1406,29 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 | **Add theme** | Adds a theme with weight 1. Each assembly draws one theme, and pieces can be limited to certain themes. |
 | **Allow river crossings** | Lets the structure cover rivers, ponds and lakes. Otherwise Iris skips a place with more than 10% of such water. |
 | **Allow submerged starts** | Lets the structure generate where its start is under water. Otherwise Iris skips such a place. |
-| **Assemble** | Builds the structure with the assembly seed. Iris does it in the desktop app or through a linked one, otherwise Studio draws a sketch. |
+| **Assemble** | Builds the structure with the assembly seed. In the desktop app or in a browser linked to it, Iris does it. Otherwise Studio draws a sketch. |
 | **Assembly seed** | The number that decides which pieces the preview draws. It does not change the file. |
 | **Assembly timeline** | Goes to any step of the assembly. The picture shows what stands at that step. |
 | **Block replacements** | Opens the list of blocks that Iris swaps for others in every piece of this structure. |
 | **Cave clearance** | How many blocks of open height the cave needs at the anchor. Only for cave anchors. |
-| **Create jigsaw piece** | Creates the piece under the key you typed and opens it. |
-| **Create jigsaw pool** | Creates the pool under the key you typed and opens it. |
 | **Create structure** | Writes the structure with its pools, pieces and objects into the pack and opens it here. |
 | **Cutaway** | Cuts the model off at half its height, so that you can look inside. |
 | **Decay** | How worn the structure looks in the preview, from 0 to 100%. It does not change the file. |
-| **Edit pool …** | Opens the start pool in **Jigsaw connections**. |
+| **Edit pool …** | Opens the start pool in its own editor. |
 | **Failed branch** | What happens when no piece fits an open connector: the whole assembly fails, or only that branch ends. |
 | **Filter graph** | Lists only the pools and pieces with this text in their file name. |
 | **Final layout** | Goes to the last step, which shows the finished structure. |
-| **Jigsaw replay** | A structure being put together, step by step. Key `J`. |
 | **Loot** | Opens the loot settings of this structure. |
+| **Missing … …** | The pool or piece of this step, which the pack does not have. |
 | **Missing …** | A pool or piece that the structure names but the pack does not have. |
-| **New jigsaw piece** | Opens a window that makes a piece. Add it to a pool before the structure can use it. |
-| **New jigsaw pool** | Opens a window that makes a pool. A connector or another pool has to name it before the structure uses it. |
+| **Name** | The name of the structure. Its pools, pieces and objects get the same name. |
+| **New piece** | Opens the window that makes a piece. Add it to a pool before the structure can use it. |
+| **New pool** | Opens the window that makes a pool. A connector or another pool has to name it before the structure uses it. |
 | **Next** | Goes one step on in the assembly. |
 | **Next piece** | Jumps to the next step that places a piece. |
 | **Next rejection** | Jumps to the next step where a piece did not fit. The reason is below the picture. |
 | **Next seed** | Adds one to the assembly seed, which gives another layout of the same structure. |
 | **Open …** | Opens that object of the layout in its own editor. |
-| **Pair desktop preview** | Links the browser with the desktop app on this computer. A layout needs it, because only Iris can build one. |
 | **Place …** | Picks the dimension, region or biome where the structure generates. |
 | **Place below ground** | Also places the structure underground in the dimension of the pack. When it is off, add a placement under **Placement**. |
 | **Place on the surface** | Also places the structure on the ground of the dimension of the pack. When it is off, add a placement under **Placement**. |
@@ -1418,27 +1438,25 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 | **Remove from …** | Stops the structure from generating through this placement. The structure itself stays in the pack. |
 | **Reset decay** | Shows the decay that the structure sets again. |
 | **Retry placement preview** | Draws the map again after an error. |
-| **Sample placements** | Asks the paired desktop app for the places where Iris itself starts the structure. |
-| **Save preview** | Saves the structure or piece in this separate window as a PNG file. |
+| **Sample placements** | Asks Iris for the places where the structure starts. Only in the desktop app or in a browser linked to it. |
 | **Save structure image** | Saves the picture of the structure at the current step as a PNG on your disk. |
 | **Search attempts** | How many columns of the chunk Iris searches for a cave before it gives up. Only for cave anchors. |
 | **Spacing in chunks** | The side of a grid cell. Each cell gets one try at most, so a larger number makes the structure rarer. |
 | **Start** | Goes to the first step of the assembly. |
 | **Start pool** | Builds the structure from jigsaw pieces that begin with a pool. This removes the layout from the structure. |
-| **Structure key** | The name of the structure, with `/` between folders. Its pools, pieces and objects go into folders of the same name. |
 | **Structure templates** | Opens a window that makes a complete structure from a template: a dungeon, tunnels or a settlement. |
 | **Theme …** | The name of that theme. Pieces refer to it under **Allowed themes**. |
-| **Use sketch** | Goes back to the map that Studio works out on its own. |
+| **Use sketch** | Goes back to the places that Studio works out on its own. |
 | **Vertical step** | How many blocks Iris moves between two checks in a column, so 1 checks every block. Only for cave anchors. |
 | **View in 3D** | Opens the region that you picked on the map in the **3D world** view. |
 | **Workcell label** | The name of the workcell in Jigsaw Studio, the editor of Iris inside the game. Without one it reads `Spatial`. |
 | **World seed** | The seed of the world that the map and all other previews show. |
 
-Settings of the pack that you can change here: [Anchor](/iris/studio/settings/structure-placement#structureplacement-anchor), [Cave biomes](/iris/studio/settings/structure-placement#structureplacement-caveBiomes), [Channel](/iris/studio/settings/jigsaw-pieces#jigsawconnector-channel), [Collidable](/iris/studio/settings/jigsaw-pieces#collidable), [Compatibility](/iris/studio/settings/structures#compatibility), [Density](/iris/studio/settings/structure-placement#structureplacement-density), [Direction](/iris/studio/settings/jigsaw-pieces#jigsawconnector-direction), [Display name](/iris/studio/settings/a-z#key-displayName), [Distribution](/iris/studio/settings/structure-placement#structureplacement-distribution), [Joint](/iris/studio/settings/jigsaw-pieces#jigsawconnector-joint), [Max height](/iris/studio/settings/structure-placement#structureplacement-maxHeight), [Maximum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumDepth), [Maximum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumPlacements), [Min height](/iris/studio/settings/structure-placement#structureplacement-minHeight), [Minimum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumDepth), [Minimum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumPlacements), [Mode](/iris/studio/settings/a-z#key-mode), [Name](/iris/studio/settings/jigsaw-pieces#jigsawconnector-name), [Placement ID](/iris/studio/settings/structure-placement#structureplacement-placementId), [Placement priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-placementPriority), [Pool](/iris/studio/settings/jigsaw-pieces#jigsawconnector-pool), [Require caps](/iris/studio/settings/structures#requireCaps), [Ring count](/iris/studio/settings/structure-placement#structureplacement-ringCount), [Ring distance](/iris/studio/settings/structure-placement#structureplacement-ringDistance), [Ring spread](/iris/studio/settings/structure-placement#structureplacement-ringSpread), [Rotatable](/iris/studio/settings/jigsaw-pieces#rotatable), [Salt](/iris/studio/settings/structure-placement#structureplacement-salt), [Selection priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-selectionPriority), [Separation](/iris/studio/settings/structure-placement#structureplacement-separation), [Start pool](/iris/studio/settings/a-z#key-startPool), [Terminal](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-terminal), [Terrain](/iris/studio/settings/a-z#key-terrain), [Top](/iris/studio/settings/jigsaw-pieces#jigsawconnector-top), [Underground](/iris/studio/settings/structure-placement#structureplacement-underground), [Weight](/iris/studio/settings/a-z#key-weight).
+Settings of the pack that you can change here: [Anchor](/iris/studio/settings/structure-placement#structureplacement-anchor), [Cave biomes](/iris/studio/settings/structure-placement#structureplacement-caveBiomes), [Channel](/iris/studio/settings/jigsaw-pieces#jigsawconnector-channel), [Collidable](/iris/studio/settings/jigsaw-pieces#collidable), [Compatibility](/iris/studio/settings/structures#compatibility), [Density](/iris/studio/settings/structure-placement#structureplacement-density), [Direction](/iris/studio/settings/jigsaw-pieces#jigsawconnector-direction), [Display name](/iris/studio/settings/a-z#key-displayName), [Distribution](/iris/studio/settings/structure-placement#structureplacement-distribution), [Joint](/iris/studio/settings/jigsaw-pieces#jigsawconnector-joint), [Max height](/iris/studio/settings/structure-placement#structureplacement-maxHeight), [Maximum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumDepth), [Maximum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-maximumPlacements), [Min height](/iris/studio/settings/structure-placement#structureplacement-minHeight), [Minimum depth](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumDepth), [Minimum placements](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-minimumPlacements), [Mode](/iris/studio/settings/a-z#key-mode), [Placement ID](/iris/studio/settings/structure-placement#structureplacement-placementId), [Placement priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-placementPriority), [Pool](/iris/studio/settings/jigsaw-pieces#jigsawconnector-pool), [Require caps](/iris/studio/settings/structures#requireCaps), [Ring count](/iris/studio/settings/structure-placement#structureplacement-ringCount), [Ring distance](/iris/studio/settings/structure-placement#structureplacement-ringDistance), [Ring spread](/iris/studio/settings/structure-placement#structureplacement-ringSpread), [Rotatable](/iris/studio/settings/jigsaw-pieces#rotatable), [Salt](/iris/studio/settings/structure-placement#structureplacement-salt), [Selection priority](/iris/studio/settings/jigsaw-pieces#jigsawconnector-selectionPriority), [Separation](/iris/studio/settings/structure-placement#structureplacement-separation), [Start pool](/iris/studio/settings/a-z#key-startPool), [Terminal](/iris/studio/settings/jigsaw-pieces#jigsawpiecerules-terminal), [Terrain](/iris/studio/settings/a-z#key-terrain), [Top](/iris/studio/settings/jigsaw-pieces#jigsawconnector-top), [Underground](/iris/studio/settings/structure-placement#structureplacement-underground), [Weight](/iris/studio/settings/a-z#key-weight).
 
-## Jigsaw connections {#jigsaw-connections}
+## Building parts {#building-parts}
 
-Explained on [Jigsaw](/iris/studio/63-jigsaw).
+Explained on [Structures](/iris/studio/63-jigsaw).
 
 | On screen | What it does |
 |---|---|
@@ -1446,6 +1464,7 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 | **Add piece** | Picks a piece and adds it to the pool with weight 1 and chance 1. |
 | **Check matches** | Shows which pieces of the pool fit this connector, and why the others do not. |
 | **Choose theme** | Opens the themes of all structures and limits the piece to the one you pick. A piece can have several. |
+| **Create piece** | Opens the window for a new piece and adds it to the pool. |
 | **Duplicate member** | Adds a copy of the selected entry at the end of the pool. |
 | **Edit …** | Opens the piece of the selected entry. |
 | **Edit entry …** | Opens the entries of the pool in its settings. For an entry that this view cannot show. |
@@ -1455,17 +1474,15 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 | **End branch** | An entry without a piece, which ends the branch. Select it to change its weight and chance. |
 | **Fallback …** | The pool that Iris tries after the one above. Opens that pool. |
 | **Fixed object** | The `.iob` object that the piece is made of. |
-| **Import .iob** | Opens a window that adds an `.iob` file from your disk to the pack and uses it for this piece. |
-| **Inspect …** | Opens the fallback pool. |
-| **Inspect model** | Opens the object of the piece in **Objects**. |
-| **Jigsaw connections** | The pieces of a structure and what fits where. Key `F4`. |
+| **Import object** | Opens a window that adds an `.iob` file from your disk to the pack and uses it for this piece. |
 | **Missing …** | A pool that is named here but that the pack does not have. |
+| **Missing Fallback …** | The pool that Iris tries next, which the pack does not have. |
+| **Missing Pool …** | The pool that the connector draws from, which the pack does not have. |
 | **Missing piece** | An entry that names no piece yet. Select it to choose one. |
 | **Move on grid** | Moves the selected connector to the next place you click in the picture. Its height stays. |
-| **objects** | Sets an `.iob` object as the kind of file to add. This is the kind that a piece can use. |
 | **Piece settings** | Shows the settings of the piece, where you choose its object. |
 | **Pool …** | The pool that the connector draws from. Opens that pool. |
-| **Replay …** | Goes back to the replay of the structure that you opened last. |
+| **Replay …** | Goes back to the structure that you opened last. |
 | **Save structure image** | Saves the picture of the piece as a PNG on your disk. |
 | **Snap to face** | Moves the connector to the middle of the side it points to and sets its top to match. |
 | **Structure templates** | Opens a window that makes a complete structure from a template: a dungeon, tunnels or a settlement. |
@@ -1476,15 +1493,16 @@ Explained on [Jigsaw](/iris/studio/63-jigsaw).
 
 Settings of the pack that you can change here: [Chance](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-chance), [Fallback](/iris/studio/settings/jigsaw-pools#fallback), [Mandatory fallback](/iris/studio/settings/jigsaw-pools#mandatoryFallback), [Piece](/iris/studio/settings/jigsaw-pools#jigsawpieceentry-piece).
 
-## Pack references {#pack-references}
+## Uses {#uses}
 
-Explained on [Pack references](/iris/studio/64-pack-references).
+Explained on [Uses](/iris/studio/64-pack-references).
 
 | On screen | What it does |
 |---|---|
-| **Edit … …** | Opens the setting that names the other file. |
-| **Filter references** | Keeps the links that have this word in one of their files or in the setting. |
-| **Pack references** | Which file uses which. Key `F5`. |
+| **Edit …** | Opens the setting that names the other file. |
+| **Filter uses** | Keeps the links that have this word in the name of the file or of the setting. |
+| **Open …** | Opens the other file. |
+| **Repair** | Opens the window for a name that leads to no file. |
 
 ## Pregeneration {#pregeneration}
 
@@ -1492,8 +1510,8 @@ Explained on [Pregeneration](/iris/studio/65-pregeneration).
 
 | On screen | What it does |
 |---|---|
+| **Export dimension** | Opens the page with all ways to save the pack. Shown in the browser, where a trial cannot run. |
 | **Generate …** | Starts the trial. The button says how many chunks it makes. |
-| **Pregeneration** | A trial that makes a square of chunks with Iris in a temporary world. Key `F9`. |
 | **Radius in chunks** | How many chunks to go in each direction from the middle. |
 
 ## Iris checks {#iris-checks}
@@ -1504,35 +1522,12 @@ Explained on [Iris checks](/iris/studio/66-iris-checks).
 |---|---|
 | **Chunk X** | The chunk to make, counted to the east. One chunk is 16 blocks wide. |
 | **Chunk Z** | The chunk to make, counted to the south. |
-| **Connect preview** | Makes the link. |
-| **Desktop connected** | Previews come from the desktop app. A click ends the link. |
-| **Desktop preview** | The code and the state of the link with the browser. |
-| **Done** | Closes the window. The link stays. |
-| **Export dimension ZIP** | Opens the page with all ways to save the pack. |
 | **Generate chunk** | Makes this one chunk with Iris. |
 | **Generate region 32 × 32** | Makes the region of 512 by 512 blocks around this chunk. |
-| **Iris checks** | Makes a chunk or a region with Iris and shows it block by block. |
-| **Pair desktop preview** | Links the browser with the desktop app on this computer, so that previews come from Iris itself. |
-| **Preview code** | The code that the desktop app shows after **Share preview**. |
-| **Preview link** | Shows the code and the state of the link with the browser. |
-| **Save screenshot** | Saves the generated chunk as you see it as a PNG file. |
-| **Share preview** | Makes a code that lets Studio in a browser on this computer use the Iris of the desktop app. |
 | **Show chunk** | Shows the chunk again. |
 | **Show region** | Shows the region again. |
 | **Slice at …** | The position of the cut along that axis. Type a number to move it there. |
-| **Stop sharing** | Ends the link with the browser. |
-| **Update desktop** | The linked desktop app is too old for this preview. A click ends the link. |
-| **View biome sketch** | Opens the map **Biomes**, which works without Iris. |
-
-## Load views {#load-views}
-
-Explained on [Load views](/iris/studio/67-load-views).
-
-| On screen | What it does |
-|---|---|
-| **Decorator Load** | A map of how many plants and other small things your biomes ask for. Key `F7`. |
-| **Layer Load** | A map of how many layers the ground of your biomes has. Key `F8`. |
-| **Object Load** | A map of how many objects your biomes ask for. Key `F6`. |
+| **World seed** | The number that decides which version of the world you see. |
 
 ## Server connection {#server-connection}
 
@@ -1540,19 +1535,14 @@ Explained on [Connect a server](/iris/studio/70-connect-server).
 
 | On screen | What it does |
 |---|---|
-| **Cancel pregeneration** | Ends the pregeneration on the server. Finished chunks stay. |
+| **Connect** | Opens the page **Connection**. |
 | **Connect to server** | Links Studio with a server, so that you can open a pack that lies there. |
 | **Connecting…** | Stands on the button while Studio fetches the pack. |
 | **Disconnect** | Ends the connection. Your copy of the pack stays open. |
 | **Open .pair file** | Takes the code from a file that the server wrote. |
 | **Open server draft** | Connects and opens a copy of the pack of the server. The server keeps its files as they are. |
 | **Open Studio desktop** | Starts the desktop app for the connection. |
-| **Pause** | Holds the pregeneration on the server. |
-| **Resume** | Lets a paused pregeneration go on. |
-| **Retry** | Asks the server for its state again. |
 | **Retry snapshot** | Fetches the pack again after a failed try. The connection is still open. |
-| **Server diagnostics** | Whether the pack is in use on the server, its last check, and a running pregeneration. |
-| **Server snapshot** | The connection in detail: the address, what it may do, and the changes on both sides. |
 | **Studio code** | The code that the server gives you. It works once, for ten minutes. |
 
 ## Server changes {#server-changes}
@@ -1572,9 +1562,20 @@ Explained on [Server changes](/iris/studio/71-server-changes).
 | **Replace these files on the server** | Your confirmation. **Apply to server** works after you turn it on. |
 | **Review Apply** | Lists every file that would change on the server, before anything is sent. |
 
+## Server monitor {#server-monitor}
+
+Explained on [Watch a server](/iris/studio/72-server-monitor).
+
+| On screen | What it does |
+|---|---|
+| **Cancel pregeneration** | Ends the pregeneration on the server. Finished chunks stay. |
+| **Pause** | Holds the pregeneration on the server. |
+| **Resume** | Lets a paused pregeneration go on. |
+| **Retry** | Asks the server for its state again. |
+
 ## Agent access {#agent-access}
 
-Explained on [Agent access](/iris/studio/74-mcp).
+Explained on [Connect an assistant](/iris/studio/74-mcp).
 
 | On screen | What it does |
 |---|---|
@@ -1582,3 +1583,15 @@ Explained on [Agent access](/iris/studio/74-mcp).
 | **Edit draft** | Programs can also change the files of the project. **Undo** takes their changes back. |
 | **Off** | Ends the access. No program can reach the project. |
 | **Read only** | Programs can look at the project, its problems and preview pictures, and change nothing. |
+
+## Desktop app {#desktop-app}
+
+Explained on [Desktop app](/iris/studio/73-desktop-app).
+
+| On screen | What it does |
+|---|---|
+| **Connect preview** | Makes the link. |
+| **End preview link** | Ends the link between the browser and the desktop app. |
+| **Preview code** | The code that the desktop app shows after **Share preview**. |
+| **Share preview** | Makes a code that lets Studio in a browser on this computer use the Iris of the desktop app. |
+| **Stop sharing** | Ends the link with the browser. |

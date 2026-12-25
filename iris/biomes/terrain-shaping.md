@@ -2,15 +2,27 @@
 title: "Biome Terrain Shaping"
 description: "Shared 3D terrain profiles and protected terrain in the built-in Iris packs"
 published: true
-date: 2026-12-24T16:43:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biomes, terrain, overworld, underworld"
 editor: markdown
 dateCreated: 2026-09-08T07:14:15.291Z
 ---
-Overworld and Underworld explicitly configure 224 terrain identities. There are 201 active profiles and 23 protected identities.
+Overworld and Underworld configure `terrain3D` for 221 terrain identities. There are 198 active profiles and 23 protected identities.
 These settings cover region-selected land biomes, their ordinary children, and the floating-only Glass Shard child. Each paired atlas entry gives its dimensions and exact density and crack noise styles.
 
-Both packs use `surfaceDetail: 0.5` on nonflat terrain generators to smooth small surface variations.
+`temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. Their height generators alone shape the ground.
+
+## Ground height
+
+A height generator decides how high the ground lies. Each biome lists its generators with a `min` and a `max` in blocks above the water line. The noise of the generator picks a height between the two at every column, over the full range. If a biome lists several generators, their heights are added.
+
+Where two biomes meet, the range of one generator fades out and the range of the other fades in. A biome that does not list a generator counts as `0` to `0` for it. Shores list only a range close to the water line, most of them `plain` at `-5` to `1`. Inland hills therefore fade out toward the coast and end in a low beach.
+
+All land generators blend with the `ROUND` interpolator at `horizontalScale: 52`. `ROUND` averages the ground in a circle, so the slope between two biomes is soft and looks the same in every direction. The sea floors, `underwater` and `atolls`, use `ROUND` at `24`, so the sea reaches its depth over a shorter distance.
+
+Flat ground comes from the generator noise. `plain`, `upland`, `woodland`, `steppe`, `prairie`, `moor`, `fen`, `marsh`, `jungle` and `frost-polygons` all start from the same `PLATEAU` layer: wide level shelves joined by gentle ramps. Neighboring biomes that use these generators share the shelves, so level ground continues across their border. The second layer of each generator adds its own small shapes on top.
+
+`surfaceDetail` is `0` on the generators of flat and gentle land. This removes bumps of one or two blocks, so you can build on that ground without leveling it first. `marsh`, `jungle`, `dales`, `mushroom-caps`, `spikes`, `atolls` and `magnetics/mycelium` use `0.5`. Mountains, cliffs and rocky land use `1`, which keeps every edge. [Generators and noise](/iris/14-generators-noise) explains all of these settings.
 
 ## Terrain profiles
 
@@ -19,32 +31,29 @@ Horizontal scale controls feature width. Vertical scale controls how quickly den
 
 | Profile | Biomes | Default density noise | Intended terrain |
 |---|---:|---|---|
-| Cliff | 15 | `IRIS_HALF` | Pronounced overhangs and narrow cracks through steep cliffs. |
-| Forest | 30 | `PERLIN` | Broad undercuts beneath elevated forests and their taller children, without a separate crack field. |
+| Cliff | 15 | `SIMPLEX` | Pronounced overhangs and narrow cracks through steep cliffs. |
+| Forest | 30 | `SIMPLEX` | Broad undercuts beneath elevated forests and their taller children, without a separate crack field. |
 | Fungal | 6 | `NOWHERE` | Rounded shelves beneath fungal forests and their raised variants, without separate cracks. |
 | Glacial | 8 | `SIMPLEX` | Ice and rock shelves with crevasses in cold peaks. |
-| Hills | 45 | `PERLIN` | Broad rock shelves on wooded hills, without separate cracks. |
-| Lowland | 41 | `PERLIN` | Small recesses on dry slopes, without separate cracks. Broad plains retain low relief. |
+| Hills | 45 | `SIMPLEX` | Broad rock shelves on wooded hills, without separate cracks. |
+| Lowland | 38 | `SIMPLEX` | Small recesses on dry slopes, without separate cracks. Broad plains retain low relief. |
 | Magnetic | 6 | `HEXAGON` | Ground-level recesses below the independent floating-island system, without separate cracks. |
-| Mesa | 12 | `NOWHERE` | Undercut plateau rims and fractures through layered badlands. |
-| Mountain | 12 | `IRIS_HALF` | Large projecting shelves and sparse fissures across mountain faces. |
+| Mesa | 12 | `SIMPLEX` | Undercut plateau rims and fractures through layered badlands. |
+| Mountain | 12 | `SIMPLEX` | Large projecting shelves and sparse fissures across mountain faces. |
 | Prismatic | 16 | `HEXAGON` | Projecting terraces and cracks across all sixteen color families. |
 | Sandstone | 4 | `NOWHERE` | Rocky desert benches and occasional incised cuts. |
-| Sculptural | 4 | `IRIS_HALF` | Large recesses and shelves in Estranged and amethyst terrain. |
+| Sculptural | 4 | `SIMPLEX` | Large recesses and shelves in Estranged and amethyst terrain. |
 | Volcanic | 2 | `HEXAGON` | Broken volcanic slopes with recesses and narrow fissures. |
 
-Hills and Forest profiles use `NOWHERE` in tropical and swamp biomes, and `SIMPLEX` in frozen biomes. Their Estranged, Ether, and Magic Forest variants use `IRIS_HALF`.
-Cliff and Mountain profiles use `NOWHERE` in Hot, Savanna, and Tropical biomes.
-Stony Peaks uses `SIMPLEX` density noise at horizontal scale 144 and vertical scale 28.
-Magnetic Noise uses `IRIS_HALF`, and Magnetic Mycelium uses `NOWHERE`. The paired biome tables list each override.
+Some profiles use `NOWHERE` density noise where the table names `SIMPLEX`: the Hills and Forest profiles in Tropical and Swamp biomes, the Cliff and Mountain profiles in Hot, Savanna, and Tropical biomes, and `vanilla/wooded_badlands`.
+`mesa/valleys` uses `SIMPLEX` instead of the `NOWHERE` of the other Sandstone profiles. Magnetic Noise uses `SIMPLEX`, and Magnetic Mycelium uses `NOWHERE`. The paired biome tables list each override.
 
-`PERLIN` supplies 79 density profiles, `NOWHERE` 43, and `IRIS_HALF` 31. `HEXAGON` and `SIMPLEX` each supply 22.
-Density amplitudes range from 10 blocks for Lowland profiles to 56 blocks for Cliff profiles.
-Horizontal density scales range from 144 to 280 blocks, and vertical scales range from 24 to 36 blocks. Most profiles use longer scales for broad shelves and recesses while retaining their displacement amplitudes.
+`SIMPLEX` supplies 145 density profiles, `NOWHERE` 31, and `HEXAGON` 22.
+Density amplitudes range from 10 blocks for Lowland profiles to 48 blocks for Cliff profiles.
+Horizontal density scales range from 112 to 280 blocks, and vertical scales range from 24 to 56 blocks. Long scales make broad shelves and recesses, and the amplitude decides how far they stick out.
 
-The separate crack field is active in 73 profiles. All 124 Lowland, Hills, Forest, Fungal, and Magnetic profiles disable it.
-The 16 Mesa and Sandstone profiles use `PERLIN` crack noise. The other 57 active crack fields use `SIMPLEX`.
-Active crack depths range from 7 to 14 blocks, with horizontal scales from 336 to 416 blocks and half-widths from 2 to 2.25 blocks.
+The separate crack field is active in 71 profiles, all with `SIMPLEX` noise. The Lowland, Hills, Forest, Fungal, and Magnetic profiles disable it, and so do `frozen/hills-extended` and `tropical/mountain-plains`.
+Active crack depths range from 2 to 6 blocks, with horizontal scales from 336 to 416 blocks and half-widths from 2 to 2.25 blocks.
 
 Every active profile starts its elevation fade above fluid level plus 8 blocks. Full elevation strength starts 24 blocks above that threshold.
 The slope gate further reduces deformation on gentle terrain. The atlas tables give both the starting slope and the slope for full strength.

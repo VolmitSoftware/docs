@@ -2,7 +2,7 @@
 title: "Iris Studio: All settings"
 description: "Every setting of every file in a pack, and how to read the lists"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,25 +16,25 @@ Looking for one name? [Settings from A to Z](/iris/studio/settings/a-z) lists ev
 
 Each kind of file has a folder of its own, and a page of its own here. If the words are unknown to you, read [the ideas behind a world](/iris/studio/01-concepts) first.
 
-| Folder | What is in it | Settings | Where Studio edits it |
+| Folder | What is in it | Settings | Where Studio shows it |
 |---|---|---|---|
-| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 133 | [Geography](/iris/studio/52-geography), [Palettes](/iris/studio/53-palettes), [Hydrology](/iris/studio/60-hydrology) |
-| [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Blocks and mods](/iris/studio/57-blocks-mods) |
-| [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Cave explorer](/iris/studio/62-cave-explorer) |
-| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 129 | [Geography](/iris/studio/52-geography), [Palettes](/iris/studio/53-palettes), [Hydrology](/iris/studio/60-hydrology) |
-| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 32 | [Entities and loot](/iris/studio/61-entities-loot) |
-| [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise](/iris/studio/58-noise) |
-| [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise](/iris/studio/58-noise) |
+| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 133 | [Materials](/iris/studio/53-palettes) |
+| [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Settings](/iris/studio/41-edit-settings) |
+| [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
+| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 129 | [Materials](/iris/studio/53-palettes) |
+| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 33 | [Settings](/iris/studio/41-edit-settings) |
+| [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
+| [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
-| [`jigsaw-pieces`](/iris/studio/settings/jigsaw-pieces) | One building block of a structure, with its connectors | 23 | [Jigsaw connections](/iris/studio/63-jigsaw) |
-| [`jigsaw-pools`](/iris/studio/settings/jigsaw-pools) | A list of pieces to choose from while a structure is built | 7 | [Jigsaw connections](/iris/studio/63-jigsaw) |
-| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Entities and loot](/iris/studio/61-entities-loot) |
-| [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Entities and loot](/iris/studio/61-entities-loot) |
-| [`mods`](/iris/studio/settings/mods) | A list of changes to the rest of a pack | 30 | [Blocks and mods](/iris/studio/57-blocks-mods) |
-| [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Procedural](/iris/studio/56-procedural), [Compare objects](/iris/studio/55-object-designer), [Object designer](/iris/studio/55-object-designer) |
-| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 29 | [Geography](/iris/studio/52-geography), [Hydrology](/iris/studio/60-hydrology) |
-| [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Entities and loot](/iris/studio/61-entities-loot) |
-| [`structures`](/iris/studio/settings/structures) | A building or village made of many pieces | 24 | [Procedural](/iris/studio/56-procedural), [Jigsaw replay](/iris/studio/63-jigsaw), [Jigsaw connections](/iris/studio/63-jigsaw) |
+| [`jigsaw-pieces`](/iris/studio/settings/jigsaw-pieces) | One building block of a structure, with its connectors | 23 | [Structures](/iris/studio/63-jigsaw) |
+| [`jigsaw-pools`](/iris/studio/settings/jigsaw-pools) | A list of pieces to choose from while a structure is built | 7 | [Structures](/iris/studio/63-jigsaw) |
+| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
+| [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
+| [`mods`](/iris/studio/settings/mods) | A list of changes to the rest of a pack | 30 | [Settings](/iris/studio/41-edit-settings) |
+| [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
+| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 29 | [Settings](/iris/studio/41-edit-settings) |
+| [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
+| [`structures`](/iris/studio/settings/structures) | A building or village made of many pieces | 24 | [Structures](/iris/studio/63-jigsaw) |
 
 ## Parts that many files share {#shared}
 
@@ -43,13 +43,13 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | Page | What is in it | Settings |
 |---|---|---|
 | [Numbers, ranges and positions](/iris/studio/settings/values) | Small values that many files share | 19 |
-| [Noise and blending](/iris/studio/settings/noise) | Noise styles, ranges with noise, and how heights are blended | 19 |
+| [Noise and blending](/iris/studio/settings/noise) | Noise styles, ranges with noise, and how heights are blended | 20 |
 | [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 59 |
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 113 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 77 |
-| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles and dungeons made from rules | 170 |
-| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 181 |
-| [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 113 |
+| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles and dungeons made from rules | 184 |
+| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 183 |
+| [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 155 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
 | [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, sinking rivers, sea inlets and sea caves | 56 |
 | [Water of a biome or region](/iris/studio/settings/water-policy) | How wet an area is, and which water it may have | 42 |

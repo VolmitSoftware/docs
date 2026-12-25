@@ -1,22 +1,24 @@
 ---
-title: "Iris Studio: Object designer"
+title: "Iris Studio: Recipe editor"
 description: "Design a tree, a rock or a house from parts, and compare two models side by side"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The **Object designer** is the workbench for [recipes](/iris/studio/56-procedural): you put an object together from parts such as stems, clumps and boxes, and see it grow while you type. Press `D` or click **Object designer** in the list on the left. **Procedural**, key `T`, opens the same tool.
+The recipe editor is the workbench for [recipes](/iris/studio/56-procedural): you put an object together from parts such as stems, clumps and boxes, and see it grow while you type.
+
+It is the tab **Design** of a recipe. You find recipes in **Pack** by what they grow: **Trees**, **Plants and rocks**, **Recipes** and **Building parts**. From the picture of a recipe in **Views → Objects**, **Edit in Pack** or `E` leads there.
 
 You work with parts here, not with single blocks. To build something block by block, build it in Minecraft, save it with the [Iris wand](/iris/19-objects#2-building-and-selecting-in-game) and bring it in on the [Objects](/iris/studio/54-objects#import-your-own-object) page.
 
-This page explains the tool. [Procedural](/iris/studio/56-procedural) shows with pictures what each part and each setting looks like.
+This page explains the editor. [Recipes](/iris/studio/56-procedural) shows with pictures what each part and each setting looks like.
 
-## The tool at a glance
+## The editor at a glance
 
-![The Object designer with a red mushroom open and eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer.webp)
+![The recipe editor with a red mushroom open and eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -41,9 +43,9 @@ The [templates](/iris/studio/56-procedural#grow-your-first-tree) are the quick w
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-build-editor.webm" aria-label="An empty recipe gets a stem and a flat half ball on top of it, the shape of a giant mushroom" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Object designer** and click the plus beside the search field above the list.
-2. Type `fungi/red-cap` under **Resource key**. This is the name of the recipe in the pack, and the part before the slash becomes a folder.
-3. Click **Required fields only**, then **Create procedural object**. The recipe is empty, and the preview says **Add at least one root part.**
+1. Open **Pack**, click **New**, the plus beside the search, and choose **Recipe**.
+2. Type `Red cap` in **Name**.
+3. Click **Start with**, choose **Required fields only** and click **Create**. The recipe is empty, and the preview says **Add at least one root part.**
 4. Click **Add root**, the plus beside **Hierarchy**, and choose **Stem**. It becomes the stalk. Type `7` under **Length**.
 5. The stem is selected, so a child grows from its tip. Click **Add child**, the bent arrow, and choose **Blob**.
 6. Type `4` under **Radius** and `0` under **Depth**. The ball becomes half a ball that is flat below.
@@ -65,7 +67,7 @@ Studio saves the recipe in your project after every step. It has no **Save** but
 
 **Add root** and **Add child** open the same panel.
 
-![The Add part panel with the shapes, from Stem to Group](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-add.webp)
+![The Add part panel with the shapes, from Stem to Snippet](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-add.webp)
 
 [How a recipe is built](/iris/studio/56-procedural#how-a-recipe-is-built) says what each shape makes. A part arrives with values that already look like something, and the preview shows it at once. A **Group** arrives empty. The preview then says **add a shape or a child.** and draws nothing until you give the group a child or remove it.
 
@@ -103,7 +105,7 @@ Give a part a **Role** early on. Parts with the same role are made of the same b
 | **Frame selection** | Centers the picture on what the rulers leave |
 | **Surface** | Clears all three cuts |
 | **Fit object** | Puts the camera back to where it started and shows the whole object |
-| **Save model image** | Saves the picture as a PNG, with the cuts you made |
+| **Download** | [Saves the variant](/iris/studio/47-download-blocks) as a picture, a schematic or an object, with the cuts you made |
 
 Drag the end of a ruler to cut. Drag with the middle mouse button to move both ends together, which walks a slice through the object. With the ruler selected, the arrow keys move an end by one block, `Shift` makes it eight, and `Space` switches between the two ends.
 
@@ -187,31 +189,31 @@ Every click and every number is one step. `Ctrl` + `Z` takes the last one back, 
 
 ## Compare objects
 
-**Compare objects**, key `F2`, shows two models beside each other and counts their blocks. Use it to see what a change did, to pick the better of two trees, or to check how much larger one is.
+**Compare** in **Views → Objects** shows two models beside each other and counts their blocks. Use it to see what a change did, to pick the better of two trees, or to check how much larger one is.
 
 <div class="studio-demo">
 <p><strong>Two oaks side by side</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/compare-two-editor.webm" aria-label="Two oak models are chosen, the right one is turned, and the sides are swapped" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Compare objects**. The model on the left is the one you had open.
+1. Press `O` for **Views → Objects**, choose a tree in the list and click **Compare**. The tree is on the left.
 2. Click the name on the right and choose a model. The list has every saved object and every recipe of the pack, and the search field narrows it.
 3. Turn and cut each side as you like. They move separately.
 4. Read the table below. **Change** is the number on the right minus the number on the left.
 5. Click a block in the table to see it alone, with its [states](/iris/studio/01-concepts#block-state).
 
-![The Compare objects view with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/compare.webp)
+![Two trees side by side with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/compare.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Left model** | Chooses the model on the left |
+| 1 | **Left model** | Chooses the model on the left. A click in the list does the same |
 | 2 | **Swap sides** | Exchanges left and right |
 | 3 | **Right model** | Chooses the model on the right |
-| 4 | **Open Right model** | Opens the model in its own view. Both sides have this button |
+| 4 | **Open Right model** | Opens the editor of the model. Both sides have this button |
 | 5 | Size | Width, height and depth, the number of blocks, and where the model comes from: **IOB** is a saved object, **Sketch** a recipe that Studio drew, **Iris** a recipe that Iris built |
 | 6 | **… block states** | How many different blocks both models have together |
 | 7 | **Left**, **Right**, **Change** | How often each block appears |
 
 For a recipe, two arrows below the preview change the variant. **#0** is the first one. Drag the line between the two sides to give one more room, and the line above the table to make the pictures taller.
 
-To compare two versions of the same recipe, copy it before you change it: **Manage resource** above the preview, then **Duplicate**.
+To compare two versions of the same recipe, copy it before you change it: **Manage resource**, the three dots at the top right of the open recipe, then **Duplicate**. Click **Compare** again to see one model alone.

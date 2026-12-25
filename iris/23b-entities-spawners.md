@@ -2,14 +2,14 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-24T19:10:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
 Entities describe a mob and its gear. Spawners decide when and where those entities appear. Ambient effects are the sounds, particles and potions a biome applies to players standing in it. Loot tables are [23 - Loot](/iris/23-loot). Pinning a spawner to a block inside a placed object is [23c - Markers](/iris/23c-markers).
 
-The [Entities and loot](/iris/studio/61-entities-loot) view of Iris Studio edits both. The settings lists for [entities](/iris/studio/settings/entities) and [spawners](/iris/studio/settings/spawners) have every key with its default and its limits.
+Iris Studio has an [editor for both](/iris/studio/61-entities-loot). The settings lists for [entities](/iris/studio/settings/entities) and [spawners](/iris/studio/settings/spawners) have every key with its default and its limits.
 
 ## Entities and spawners
 

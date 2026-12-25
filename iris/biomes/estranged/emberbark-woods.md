@@ -2,7 +2,7 @@
 title: "Biome Atlas — Emberbark Woods"
 description: "Iris biome atlas entry for estranged/emberbark-woods in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -31,9 +31,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`woodland` makes broad level shelves with soft hills on top. `old-hills` adds wide, smooth hills. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `smooth-dunes` (5..12), `rare-hills` (0..38); combined authored contribution `5..50` blocks relative to fluid height.
+Both packs use the same generator links: `woodland` (9..31), `old-hills` (0..60); combined authored contribution `9..91` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -44,8 +44,8 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `estranged/emberbark-woods` | Hills | 18 | 160 / 40 | None | 0.28 / 0.68 | `IRIS_HALF` / None |
-| `estranged/emberbark-poplar-grove` | Hills | 18 | 160 / 40 | None | 0.28 / 0.68 | `IRIS_HALF` / None |
+| `estranged/emberbark-woods` | Hills | 18 | 160 / 40 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `estranged/emberbark-poplar-grove` | Hills | 18 | 160 / 40 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -75,7 +75,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 
 Its rarity is `3`. In the immediate parent selection it receives `1` of `2` slots (50.00%). Both packs retain the same child-list order and use a shrink factor of `2`. These weights describe selection slots, not a guaranteed percentage of terrain area.
 
-**Shared terrain:** `smooth-dunes` (5..12), `rare-hills` (0..38), relative to fluid height. The 3D profile uses amplitude `18`, horizontal scale `160`, vertical scale `40`, and `IRIS_HALF` density noise. Crack depth is `0`. The slope gate starts at `0.28` and fades across `0.4`. Terrain, layer thicknesses, and selection settings match between packs.
+**Shared terrain:** `woodland` (9..31), `old-hills` (0..60), relative to fluid height. The 3D profile uses amplitude `18`, horizontal scale `160`, vertical scale `40`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
 
 **Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:allium`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `estranged_emberbark_poplar_grove`, with temperature `0.8` and humidity `0.7`. The `minecraft:forest` derivative supplies native ecology, and `minecraft:forest` governs native structure biome matching.
 

@@ -1,67 +1,71 @@
 ---
 title: "Iris Studio: Maps"
-description: "Read the map views of Iris Studio, move around in them, measure land and get from a place to the file that made it"
+description: "Read the map of Iris Studio, switch its layers, measure land and get from a place to the settings that made it"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, maps, biomes, regions, height, rivers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The maps show your dimension from straight above, thousands of blocks at a time. Use them to check where land and sea lie, how large the biomes are and where the rivers run, before you look at single hills in [3D world](/iris/studio/51-world-3d).
+The map shows your dimension from straight above, thousands of blocks at a time. Use it to check where land and sea lie, how large the biomes are and where the rivers run, before you look at single hills in [3D world](/iris/studio/51-world-3d).
 
-Seven views are maps. They share one position, so you can switch between them and look at the same place in a different way.
+Open it with **Views**, **Map**, or press `M`. The tabs above it are its layers. All of them show the same place, each in a different way.
 
-| View | Key | What it shows | Open it to answer |
+| Layer | Key | What it shows | Open it to answer |
 |---|---|---|---|
 | **Biomes** | `1` | The [biome](/iris/studio/01-concepts#biome) at each spot, in the color of the biome, with the water on top | What does a player walk through here? Are my forests too big? |
 | **Regions** | `2` | The [region](/iris/studio/01-concepts#region) each spot belongs to | Which list of biomes is in charge here? |
 | **Height** | `3` | How high the ground is, from dark blue deep water over green lowland to brown hills and white peaks | Where are the mountains? How deep is the sea? |
-| **Rivers** | `4` | The water of one square of 512 by 512 blocks: streams, rivers, falls, ponds, lakes, and water in caves | Why is there no river here? What feeds this lake? |
-| **Land biomes** | `6` | The land biome each spot would get, also where the sea is | Would my desert be here if the sea were gone? |
-| **Sea biomes** | `7` | The sea biome each spot would get, also where the land is | Which ocean is this coast going to touch? |
-| **Cave land** | `8` | The cave biome under each spot | Which caves are below this forest? |
+| **Rivers** | `4` | The water: streams, rivers, falls, ponds, lakes, and water in caves | Why is there no river here? What feeds this lake? |
+| **Land** | `6` | The land biome each spot would get, also where the sea is | Would my desert be here if the sea were gone? |
+| **Sea** | `7` | The sea biome each spot would get, also where the land is | Which ocean is this coast going to touch? |
+| **Caves** | `8` | The cave biome under each spot | Which caves are below this forest? |
 
-The keys work while you are not typing in a field or working in the settings of a file. Press `/` or click **Shortcuts** at the bottom right for the list of all keys.
+Three more layers follow after a line: **Object load**, **Decorator load** and **Layer load**. They show how much your pack asks Iris to place where, and have [their own page](/iris/studio/67-load-views). In a narrow window the tabs are behind one button with the name of the open layer.
 
-## One place in six maps
+The keys work while you are not typing in a field or working in the settings of an entry. Press `/` or click **Shortcuts** at the bottom right for the list of all keys.
+
+## One place in six layers
 
 <div class="studio-demo">
-<p><strong>Switch between the maps</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-layers-editor.webm" aria-label="Going through Regions, Height, Land biomes, Sea biomes and Cave land at the same position" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Switch between the layers</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-layers-editor.webm" aria-label="Going through the layers Regions, Height, Land, Sea and Caves at the same position" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Biomes**. You see what a player sees from above.
-2. Open **Regions**. The patches are larger. Each region has its own lists of land, sea, shore and cave biomes, and the biomes on the first map come from those lists.
-3. Open **Height**. Compare the brown areas with the biomes to see which ones make mountains.
-4. Open **Land biomes**, then **Sea biomes**. Neither knows about the coast. The dimension first decides whether a spot is land or sea, and then takes the biome from one of these two maps. The patches of [child biomes](/iris/studio/52-geography#a-biome) do not show in these two maps, only in **Biomes**.
-5. Open **Cave land** for the biomes that paint the caves.
+1. Click **Biomes** above the map. You see what a player sees from above.
+2. Click **Regions**. The patches are larger. Each region has its own lists of land, sea, shore and cave biomes, and the biomes on the first layer come from those lists.
+3. Click **Height**. Compare the brown areas with the biomes to see which ones make mountains.
+4. Click **Land**, then **Sea**. Neither knows about the coast. The dimension first decides whether a spot is land or sea, and then takes the biome from one of these two layers. The patches of [child biomes](/iris/studio/52-geography#a-biome) do not show in these two layers, only in **Biomes**.
+5. Click **Caves** for the biomes that paint the caves.
 
 | **Biomes** | **Regions** |
 |---|---|
-| ![Biomes with coasts, rivers and ponds](https://media.volmitsoftware.com/iris-assets/studio/world/layer-biomes.webp) | ![The same place in the Regions map](https://media.volmitsoftware.com/iris-assets/studio/world/layer-regions.webp) |
+| ![Biomes with coasts, rivers and ponds](https://media.volmitsoftware.com/iris-assets/studio/world/layer-biomes.webp) | ![The same place in the layer Regions](https://media.volmitsoftware.com/iris-assets/studio/world/layer-regions.webp) |
 
-| **Height** | **Land biomes** |
+| **Height** | **Land** |
 |---|---|
-| ![The same place in the Height map](https://media.volmitsoftware.com/iris-assets/studio/world/layer-height.webp) | ![The same place in the Land biomes map](https://media.volmitsoftware.com/iris-assets/studio/world/layer-land-biomes.webp) |
+| ![The same place in the layer Height](https://media.volmitsoftware.com/iris-assets/studio/world/layer-height.webp) | ![The same place in the layer Land](https://media.volmitsoftware.com/iris-assets/studio/world/layer-land-biomes.webp) |
 
-| **Sea biomes** | **Cave land** |
+| **Sea** | **Caves** |
 |---|---|
-| ![The same place in the Sea biomes map](https://media.volmitsoftware.com/iris-assets/studio/world/layer-sea-biomes.webp) | ![The same place in the Cave land map](https://media.volmitsoftware.com/iris-assets/studio/world/layer-cave-land.webp) |
+| ![The same place in the layer Sea](https://media.volmitsoftware.com/iris-assets/studio/world/layer-sea-biomes.webp) | ![The same place in the layer Caves](https://media.volmitsoftware.com/iris-assets/studio/world/layer-cave-land.webp) |
 
 ## The parts of a map
 
-![The Biomes map with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/map-screen.webp)
+![The map with nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/map-screen.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | Toolbar | Refreshes the map and switches lines, shading and water. [More below](#the-toolbar) |
-| 2 | **Local sketch** | Says who calculated the map. [More below](#sketch-or-exact) |
-| 3 | **Zoom in**, **Zoom out**, **Position**, **Legend** | Zooms, jumps to coordinates and shows or hides the panel on the right. The number is the [scale](#move-zoom-and-jump) |
-| 4 | Readout | The name, X and Z of the spot under the pointer. **Height** adds Y, the height of the ground |
-| 5 | Map center | X and Z of the middle of the map |
-| 6 | **Edit assignments** | Opens the lists that decide what grows where. [More below](#the-panel-on-the-right) |
-| 7 | List of what is in view | Every biome or region on the visible map and its share of the area |
+| 2 | Layers | The tabs from **Biomes** to **Layer load** |
+| 3 | **Edit in Pack** | Opens the thing you clicked, ready to be changed. [More below](#from-the-map-to-the-settings) |
+| 4 | **Iris  ·  sketched rivers** | Says who calculated the map. [More below](#sketch-or-exact) |
+| 5 | **Zoom in**, **Zoom out**, **Position**, **Legend** | Zooms, jumps to coordinates and shows or hides the panel on the right. The number is the [scale](#move-zoom-and-jump) |
+| 6 | Readout | The name, X and Z of the spot under the pointer. On the layer **Height** also Y, the height of the ground |
+| 7 | Map center | X and Z of the middle of the map |
+| 8 | The place you clicked | What is there, and what belongs to it. [More below](#from-the-map-to-the-settings) |
+| 9 | Legend | Every biome or region on the visible map and its share of the area |
 
 ## Move, zoom and jump
 
@@ -89,7 +93,7 @@ The keys work while you are not typing in a field or working in the settings of 
 
 ### Position
 
-![The Map position dialog with eight numbered fields](https://media.volmitsoftware.com/iris-assets/studio/world/map-position.webp)
+![The panel Map position with seven numbered fields](https://media.volmitsoftware.com/iris-assets/studio/world/map-position.webp)
 
 | | Name | What it does | Start with |
 |---|---|---|---|
@@ -97,10 +101,9 @@ The keys work while you are not typing in a field or working in the settings of 
 | 2 | **Block X** | East and west. Larger numbers are further east. From -30,000,000 to 30,000,000 | The place that the project wizard showed |
 | 3 | **Block Z** | North and south. Larger numbers are further south. Same limits | As above |
 | 4 | **Blocks per pixel** | The scale, from `0.25` (close) to `64` (far) | `1` |
-| 5 | **Grid**, **Shading**, **Borders**, **Water** | The same switches as in the toolbar | On |
+| 5 | **Grid**, **Shading**, **Borders**, **Water** | The same switches as in the toolbar. When Iris draws the map, **Picks**, **Noise** and **Both** stand before them. [More below](#who-calculated-the-map) | On |
 | 6 | **Go to position** | Draws the map at these values. **Reset zoom** beside it goes to X 0, Z 0 at scale `4` | |
 | 7 | **Save map** | Saves the map as a PNG picture | |
-| 8 | **Pair desktop preview** | Lets the browser use the Iris of a desktop app on the same computer. [More below](#sketch-or-exact) | |
 
 ### Try another seed
 
@@ -128,14 +131,14 @@ The seed belongs to your preview. It is not saved in the pack. A server uses the
 | | Name | Key | What it does |
 |---|---|---|---|
 | 1 | **Refresh** | `R` | Draws the map again. Changes to your files redraw it by themselves, so you need this only when a drawing was stopped |
-| 2 | **Reset zoom** | | Goes to X 0, Z 0 at scale `4`. In **Rivers** it centers the square you are in |
+| 2 | **Reset zoom** | | Goes to X 0, Z 0 at scale `4`. On the layer **Rivers** it centers the square you are in |
 | 3 | **Grid** | `G` | Lines at fixed coordinates. The lines are 512 blocks apart, 16 blocks when you are very close and 2,048 when you are far out |
 | 4 | **Shading** | `S` | Light from the northwest, so that slopes stand out. Flat ground keeps its color |
 | 5 | **Borders** | `B` | Dark lines where one region ends and the next begins |
-| 6 | **Water** | `W` | Paints seas, rivers and ponds over the biome colors. Only in **Biomes** |
+| 6 | **Water** | `W` | Paints seas, rivers and ponds over the biome colors. Only on the layer **Biomes** |
 | 7 | **Overview** | | Leaves the map for the summary of the project |
 
-The switches change the picture only. They do not touch your files.
+The switches change the picture only. They do not touch your pack.
 
 | All on | **Shading** off |
 |---|---|
@@ -147,68 +150,73 @@ The switches change the picture only. They do not touch your files.
 
 With **Water** off you see the color of the sea biomes, which is how you check that the ocean has the right one.
 
-## The panel on the right
+## From the map to the settings
 
-### What is in view
-
-The lower list names every biome on the visible map with its share of the area. Zoom out first: a map that covers 5,000 blocks tells you more about the shares than one that covers 500.
+This is the shortest way from "I do not like this hill" to the setting that made it.
 
 <div class="studio-demo">
-<p><strong>Find a biome and open its file</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-highlight-editor.webm" aria-label="Highlighting one biome on the map, clearing the highlight and opening the file of a biome" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Click a place and change what is there</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-place-editor.webm" aria-label="Clicking a hill on the map, reading the panel of that place and opening the biome with Edit in Pack" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click the hill. A small frame marks the place, and a panel on the right shows its coordinates.
+2. Read the list in the panel. It names the dimension, the region and the biome of this place, the cave biome below it, and the objects, recipes and structures that they place there.
+3. Click the entry that you want to change. The biome is already chosen.
+4. Click **Edit in Pack** above the map, or press `E`. The entry opens on **Design**, with its picture beside it.
+5. Change something, then click **Show in Views** or press `V`. For a region or the dimension you are back on the map, for a biome in [Materials](/iris/studio/53-palettes). Click **Map** or press `M` to see the same place again.
+
+What **Edit in Pack** opens depends on the layer. On **Regions** a click chooses the region instead of the biome, on **Caves** the cave biome. On **Rivers** the button opens [the water](/iris/studio/60-hydrology) of the dimension. Before the first click it opens the dimension.
+
+**View in 3D** in the panel shows the square of land around the place in [3D world](/iris/studio/51-world-3d). **Clear place** closes the panel.
+
+## The legend
+
+The legend names every biome on the visible map with its share of the area. Zoom out first: a map that covers 5,000 blocks tells you more about the shares than one that covers 500.
+
+<div class="studio-demo">
+<p><strong>Find a biome on the map</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-highlight-editor.webm" aria-label="Highlighting one biome on the map, clearing the highlight and opening the biome in Pack" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Click **Golden Poplar Grove** in the list. All other biomes fade.
-2. Click **Clear highlight**, or press `Escape`, to bring the colors back. Clicking the name again does the same.
-3. Click the pencil beside a name. Its file opens in the editor, with all settings and a preview.
-4. Go back to **Biomes** and click a spot on the map itself. The file of that biome opens.
+2. Click **Edit in Pack**. The chosen row counts like a click on the map, so this biome opens.
+3. Press `M` to come back. Click **Clear highlight**, or press `Escape`, to bring the colors back. Clicking the name again does the same.
 
 ![One biome highlighted on the map](https://media.volmitsoftware.com/iris-assets/studio/world/map-highlight.webp)
-
-This is the shortest way from "I do not like this hill" to the setting that made it: click the hill, and [change its settings](/iris/studio/41-edit-settings).
-
-### Edit assignments
-
-**Biomes** and **Regions** have a second list above the first. It opens the lists that put biomes and regions on the map.
-
-| Name | What it opens |
-|---|---|
-| **Dimension regions** | The list of regions in the dimension file |
-| The names below it | One region each, with its lists of land, sea, shore and cave biomes |
 
 How a region takes its place on the map, and how rarity and weight share out the area, is on [Geography](/iris/studio/52-geography#regions-and-their-shares).
 
 ### Look at one region alone
 
-In **Regions**, click **Preview region** and choose a region. The map then shows the biomes as if the whole world were made of that region. Use it to judge the size and mix of its biomes without searching for a place where the region is large enough.
+On the layer **Regions**, click **Whole dimension** above the list and choose a region. The map then shows the biomes as if the whole world were made of that region. Use it to judge the size and mix of its biomes without searching for a place where the region is large enough.
 
-| All regions | Only `wild/orchards` |
+| All regions | Only **Golden orchards** |
 |---|---|
-| ![The Regions map](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-all.webp) | ![The biomes of the region wild/orchards on the whole map](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-one.webp) |
+| ![The layer Regions](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-all.webp) | ![The biomes of the region Golden orchards on the whole map](https://media.volmitsoftware.com/iris-assets/studio/world/map-region-one.webp) |
 
-To go back, click **Preview region** again and choose **Whole dimension**. Opening another map also ends it.
+To go back, click the button again, which now has the name of the region, and choose **Whole dimension**. Opening another layer also ends it.
 
 ## Measure an area
 
 <div class="studio-demo">
 <p><strong>Measure a piece of the map</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-measure-editor.webm" aria-label="Dragging a frame on the Biomes map and on the Height map and reading the numbers" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-measure-editor.webm" aria-label="Dragging a frame on the layers Biomes and Height and reading the numbers" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Hold the left mouse button and drag a frame over the map.
 2. Read the panel. It shows the size of the frame in blocks and counts only what lies inside: **13 in view** at the top of the list turns into **12 in selection**, and the shares change.
-3. Open **Height** and drag a frame there. The panel lists the lowest and highest ground, the mean, and how much of the land lies in each band of heights.
-4. Right-click the map to remove the frame.
+3. Click **Height** and drag a frame there. The panel lists the lowest and highest ground, the mean, and how much of the land lies in each band of heights.
+4. Right-click the map, or click **Clear selection**, to remove the frame.
 
-![A frame on the Height map with the measured heights on the right](https://media.volmitsoftware.com/iris-assets/studio/world/map-measure.webp)
+![A frame on the layer Height with the measured heights on the right](https://media.volmitsoftware.com/iris-assets/studio/world/map-measure.webp)
 
 A useful check: the highest number in **Height** should stay well below the top of your world, so that trees and buildings have room. The top of the world is set in [Build limits](/iris/studio/52-geography#build-limits).
 
 ## Rivers
 
-The **Rivers** map is different from the others. It always shows one square of 512 by 512 blocks, the same square that [3D world](/iris/studio/51-world-3d) builds. The land is dark so that the water stands out.
+The layer **Rivers** is different from the others. At one block per pixel it shows a square of 512 by 512 blocks, the same square that [3D world](/iris/studio/51-world-3d) builds. Zoom out to see more of the land. The land is dark so that the water stands out.
 
-![The Rivers map with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/map-rivers.webp)
+![The layer Rivers with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/map-rivers.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -216,34 +224,47 @@ The **Rivers** map is different from the others. It always shows one square of 5
 | 2 | **Water features** | The kinds of water with their colors and shares. Click one to fade everything else |
 | 3 | **Surface materials** | The blocks the water is made of, such as water or lava. The palette button beside it paints the map in the colors of those blocks |
 | 4 | **View in 3D** | Opens this square in **3D world** |
-| 5 | **Edit hydrology** | Opens [Hydrology](/iris/studio/60-hydrology), where all water settings are |
-| 6 | **Refresh water** | Plans the water again |
+
+**Edit in Pack** above the map opens [the water settings](/iris/studio/60-hydrology) of the dimension. **Refresh** in the toolbar plans the water again.
 
 <div class="studio-demo">
 <p><strong>From the water map to the land</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-rivers-editor.webm" aria-label="Highlighting the ponds on the Rivers map and opening the same square in 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/map-rivers-editor.webm" aria-label="Highlighting the ponds on the layer Rivers and opening the same square in 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Rivers**, then **Position**. Type `1280` in **Block X** and `256` in **Block Z** and click **Go to position**.
+1. Click **Rivers**, then **Position**. Type `256` in **Block X** and `1280` in **Block Z** and click **Go to position**.
 2. Click **Pond** in the list. Only the ponds stay bright. Click it again to clear.
 3. Click **View in 3D**. The same square opens as blocks. **Rivers in this region** in the 3D view takes you back.
 
-A dimension without water settings has an empty Rivers map. [Hydrology](/iris/studio/60-hydrology) shows how to switch water on.
+A dimension without water settings has an empty layer **Rivers**. [Water](/iris/studio/60-hydrology) shows how to switch it on.
 
 ## Sketch or exact
 
-The label at the top left of a map tells you where the picture comes from.
+The browser draws the map with the same noise code as Iris. With the same seed, regions, biomes, coasts and heights lie where the finished world has them. You can note coordinates on the map and go there in the game.
+
+Three things need Iris itself, and the map in the browser leaves them out or sketches them:
+
+- **Rivers, ponds and lakes.** They have the amount, width and kind that you set, run through the valleys and join each other, but the finished world has other courses. Do not take the place for a bridge from them.
+- **Terrain in three dimensions**, such as overhangs that a biome asks for with [`terrain3D`](/iris/47-volumetric-terrain). The map shows the ground without them.
+- **The terrain transform** of a dimension, with which [another program](/iris/11-dimensions#external-terrain-transforms) changes the land once more.
+
+### Who calculated the map
+
+The label at the top left of the map tells you what is missing.
 
 | Label | What it means |
 |---|---|
-| **Local sketch** | Studio drew the map in your browser from the settings. Regions, biomes, coasts and heights have their real size, share and character, but lie in other places than in the finished world. Take coordinates for `/tp` or a fixed building from an exact map or from the game |
-| **Draft sketch** | The desktop app drew the same kind of sketch first. While it says **Loading Iris…**, the exact map is on its way |
-| **Iris · Desktop** | Iris itself calculated the map. This is what the game generates |
-| **Planning water…**, **Partial coverage** | The Rivers map is not finished yet, or was stopped |
+| **Iris** | Everything on this layer is what the game generates |
+| **Iris  ·  sketched rivers** | The land is exact. The water, and the valleys it cuts, are a sketch |
+| **Iris  ·  no 3D terrain**, **no terrain transform** | On the layer **Height**: the pack uses one of the two and the browser leaves it out |
+| **Refining…** | The app shows a quick map first, and the finished one is on its way |
+| **Planning water…** | Iris is still working out where the water runs |
+| **Partial coverage** | The layer **Rivers** was stopped before it was finished |
+| **Some rivers are missing** | An exact map shows so much land that Iris leaves out rivers it has not planned yet. Zoom in, or open **Rivers** for this place first |
 
-The line **Offline assignment sketch** in the panel says the same about the lists: the shares come from the sketch. With an exact map the line is **Noise by rarity or list weight**, and three buttons appear. **Picks** shows the finished map, **Noise** the pattern that chooses, and **Both** puts one over the other. Charts below them compare the share each entry should have (**Weight**) with the share it has in view (**In view**).
+When the desktop app draws **Biomes** or **Regions** with its own Iris, the panel on the right has a second part with three buttons. The first shows the finished map, **Noise** the pattern that chooses, and **Both** puts one over the other. The charts below them compare the share that each entry should have (**Weight**) with the share it has in view (**In view**).
 
-Water follows the same rule. Rivers run through the valleys of the sketch and join each other, ponds and lakes lie in its hollows, and amount, width and kind are the ones you set. The finished world has other courses. **Biomes** leaves out what would be too small to see:
+The layer **Biomes** leaves out water that would be too small to see:
 
 | Water | Shows up to |
 |---|---|
@@ -253,12 +274,12 @@ Water follows the same rule. Rivers run through the valleys of the sketch and jo
 
 ### Get exact maps
 
-The [desktop app](/iris/studio/73-desktop-app) has Iris built in and needs no server. **Rivers** is exact there from the start. For the other maps, click **Use bundled Iris** at the bottom left of the map.
+The [desktop app](/iris/studio/73-desktop-app) has Iris built in and needs no server. **Rivers** is exact there from the start. For the other layers, click **Draw with Iris** at the bottom left of the map.
 
 A browser can borrow the Iris of a desktop app that runs on the same computer:
 
 1. Save your project as a ZIP in the browser and open that ZIP in the desktop app. Both sides need the same files.
-2. In the desktop app, open **Position** on a map and click **Share preview**. A code appears. It works once, for ten minutes.
-3. In the browser, open **Position** and click **Pair desktop preview**. Paste the code into **Preview code** and click **Connect preview**.
+2. In the desktop app, open **Iris** in the sidebar, then **Connection**, and click **Share preview**. A code appears. It works once, for ten minutes.
+3. In the browser, open **Iris**, then **Connection**. Paste the code into **Preview code** and click **Connect preview**.
 
-The label changes to **Iris · Desktop**. Editing the project on either side ends the link, because the two no longer hold the same files. **End preview link** in **Position** ends it by hand.
+The rivers on the map are now the ones of the finished world, and **sketched rivers** disappears from the label. Editing the project on either side ends the link, because the two no longer hold the same files. **End preview link** on the page **Connection** ends it by hand.

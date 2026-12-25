@@ -2,15 +2,15 @@
 title: "Settings: Image maps"
 description: "A picture that decides heights, biomes or regions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, image-maps"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-An image map turns a PNG into a part of the world: a height map, a drawing of biomes, or a mask. The file says which picture it is, how many blocks a pixel covers, and what the colors mean.
+An image map turns a PNG into a part of the world: a height map, a drawing of biomes, or a mask. The file says which picture it is, how many blocks a pixel covers, and what the colors mean. In Studio you change it under **Pack → Image maps**, see [Image maps](/iris/studio/59-image-maps).
 
-Studio edits it in [Image maps](/iris/studio/59-image-maps). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Image maps](/iris/37-image-maps).
+Studio shows it in [Image maps](/iris/studio/59-image-maps) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Image maps](/iris/37-image-maps).
 
 ## Example {#example}
 

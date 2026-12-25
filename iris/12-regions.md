@@ -2,14 +2,14 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A region selects the biomes and content allowed in part of a dimension. Files live at `regions/<loadKey>.json`. Each region defines land, sea, shore, and cave biome lists, their zoom levels, and the shoreline band width.
 
-The [Geography](/iris/studio/52-geography) view of Iris Studio arranges regions and their biomes next to a map. The settings list for [regions](/iris/studio/settings/regions) has every key with its default and its limits.
+The [Geography](/iris/studio/52-geography) editor of Iris Studio arranges regions and their biomes next to a map. The settings list for [regions](/iris/studio/settings/regions) has every key with its default and its limits.
 
 ## Region and biome selection
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Mountains"
 description: "Iris biome atlas entry for tundra/mountains in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,9 +24,9 @@ The `tundra` region intentionally lists `tundra/mountains` twice. Those two dire
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`steppe` makes level shelves with low, stretched hills. `ranges` adds long mountain chains with wide level valleys. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `mountain` (66..89); combined authored contribution `66..89` blocks relative to fluid height.
+Both packs use the same generator links: `steppe` (20..42), `ranges` (0..230); combined authored contribution `20..272` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -37,7 +37,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `tundra/mountains` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
+| `tundra/mountains` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.

@@ -2,7 +2,7 @@
 title: "Hot Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for hot/sea/ocean"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -21,9 +21,9 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Terrain and generator
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`underwater` makes soft hills and hollows on the bottom. See [Generators and noise](/iris/14-generators-noise).
 
-`mountain` maps to `-32..-10` relative to the dimension fluid height.
+`underwater` maps to `-32..-10` relative to the dimension fluid height. It makes soft hills and hollows on the bottom.
 
 ## Overworld treatment
 

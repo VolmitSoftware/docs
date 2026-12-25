@@ -2,15 +2,15 @@
 title: "Settings: Biomes"
 description: "One kind of landscape: ground, height, plants, objects"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A biome file describes one kind of landscape: how high the ground is, which blocks it is made of, and what grows on it. It is the file that you will open most often.
+A biome file describes one kind of landscape: how high the ground is, which blocks it is made of, and what grows on it. It is the file that you will open most often. In Studio you change it under **Pack → Biomes**, see [Geography](/iris/studio/52-geography) and [Materials](/iris/studio/53-palettes).
 
-Studio edits it in [Geography](/iris/studio/52-geography), [Palettes](/iris/studio/53-palettes) and [Hydrology](/iris/studio/60-hydrology). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Biomes](/iris/13-biomes).
+Studio shows it in [Materials](/iris/studio/53-palettes) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Biomes](/iris/13-biomes).
 
 ## Example {#example}
 
@@ -86,7 +86,7 @@ The file `biomes/meadow.json`:
 | **Biome scatter**<br>`biomeScatter`{#biomeScatter} | More Minecraft biomes whose colors are mixed into this one, spread by [`biomeStyle`](#biomeStyle). | List. Each entry: [minecraft biome](/iris/studio/80-settings#worldgen-biome) | Empty |
 | **Biome sky scatter**<br>`biomeSkyScatter`{#biomeSkyScatter} | Minecraft biomes for the space above the ground, so that tree leaves can have other colors than the grass below them. | List. Each entry: [minecraft biome](/iris/studio/80-settings#worldgen-biome) | Empty |
 | **Child shrink factor**<br>`childShrinkFactor`{#childShrinkFactor} | How much smaller a child biome is than this biome. 1.5 makes the patches smaller, and values between 1 and 3 look best. | Number | `1.5` |
-| **Child style**<br>`childStyle`{#childStyle} | The noise that decides where the child biomes lie inside this biome, and what shape their patches have. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
+| **Child style**<br>`childStyle`{#childStyle} | The noise that decides where the child biomes lie inside this biome, and what shape their patches have. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
 | **Children**<br>`children`{#biomes-children} | Biomes that grow as patches inside this one, as names or as a biome with a weight. A child can have children of its own, up to four steps deep. With plain names this biome stays in the draw by itself. With weights it only stays when you list it too. | List. Each entry: name of a file in [`biomes`](#settings) or [biome with a weight](#biomeentry) | Empty |
 | **Carving biome**<br>`carvingBiome`{#carvingBiome} | Adds another biome to the biomes that this pack uses. It does not change the caves below this biome: cave biomes come from the `caveBiomes` of the region. | Name of a file in [`biomes`](#settings) | Empty |
 | **Cave min depth below surface**<br>`caveMinDepthBelowSurface`{#caveMinDepthBelowSurface} | How many blocks below the ground a cave has to be before this biome can be used in it. | Whole number, 0 to 256 | `0` |
@@ -195,11 +195,11 @@ Used by [Floating child biomes](#floatingChildBiomes).
 |---|---|---|---|
 | **Biome**<br>`biome`{#floatingchildbiomes-biome} | The biome that covers the island: its layers, plants and objects, and its hills when [`topShapeMode`](#floatingchildbiomes-topShapeMode) is `BIOME`. Leave it empty to use the biome below. | Name of a file in [`biomes`](#settings) | Empty |
 | **Rarity**<br>`rarity`{#floatingchildbiomes-rarity} | How rare this entry is among the others of the same biome. 1 is the most common. | Whole number, 1 to 512 | `1` |
-| **Footprint style**<br>`footprintStyle`{#floatingchildbiomes-footprintStyle} | The noise that decides where an island is. `SIMPLEX` makes smooth blobs, `CELLULAR` sharp pieces, `VASCULAR` long strips and `FRACTAL_FBM_SIMPLEX` large uneven areas. The zoom of the style sets the size: 1 makes blobs of about 100 blocks. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
+| **Footprint style**<br>`footprintStyle`{#floatingchildbiomes-footprintStyle} | The noise that decides where an island is. `SIMPLEX` makes smooth blobs, `CELLULAR` sharp pieces, `VASCULAR` long strips and `CLOUDS` large uneven areas. The zoom of the style sets the size: 1 makes blobs of about 100 blocks. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
 | **Footprint threshold**<br>`footprintThreshold`{#floatingchildbiomes-footprintThreshold} | How much of the world has no island, from 0 to 1. At 0 there is an island everywhere, at 0.5 over about half of the land, at 0.8 over about a fifth, and at 1 nowhere. | Number, 0 to 1 | `0.5` |
 | **Edge taper width**<br>`edgeTaperWidth`{#floatingchildbiomes-edgeTaperWidth} | Over how many blocks the edge of the island gets thicker. A small number makes a sharp edge, a large one a round underside. | Whole number, 2 to 32 | `10` |
 | **Edge taper exponent**<br>`edgeTaperExponent`{#floatingchildbiomes-edgeTaperExponent} | The shape of the edge. Below 1 it is full and round, above 1 the rim stays thin for longer. | Number, 0.25 to 4 | `1` |
-| **Edge taper variation style**<br>`edgeTaperVariationStyle`{#floatingchildbiomes-edgeTaperVariationStyle} | The noise that makes the edge wider in some places and narrower in others. Wide, smooth styles such as `SIMPLEX` and `PERLIN` look natural. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX", "zoom": 0.18}` |
+| **Edge taper variation style**<br>`edgeTaperVariationStyle`{#floatingchildbiomes-edgeTaperVariationStyle} | The noise that makes the edge wider in some places and narrower in others. A large `SIMPLEX` looks natural. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX", "zoom": 0.18}` |
 | **Edge taper variation amplitude**<br>`edgeTaperVariationAmplitude`{#floatingchildbiomes-edgeTaperVariationAmplitude} | How many blocks [`edgeTaperVariationStyle`](#floatingchildbiomes-edgeTaperVariationStyle) adds or takes away at most. 0 keeps the edge the same everywhere. The edge always stays between 2 and 32 blocks wide. | Number, 0 to 8 | `0` |
 | **Picker style**<br>`pickerStyle`{#floatingchildbiomes-pickerStyle} | The noise that decides which entry can make an island at a spot when there are several. Give the style a large zoom, such as 4 for areas of about 400 blocks. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
 | **Altitude style**<br>`altitudeStyle`{#floatingchildbiomes-altitudeStyle} | The noise that raises and lowers the island, so that it does not lie on one level. Give the style a large zoom, such as 2 for patches of about 200 blocks, so that an island stays at about one height. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
@@ -211,14 +211,14 @@ Used by [Floating child biomes](#floatingChildBiomes).
 | **Max top height**<br>`maxTopHeight`{#floatingchildbiomes-maxTopHeight} | The highest that hills on the island can be above its base, in blocks. | Whole number, 0 to 512 | `40` |
 | **Top shape style**<br>`topShapeStyle`{#floatingchildbiomes-topShapeStyle} | The noise for the hills on top when [`topShapeMode`](#floatingchildbiomes-topShapeMode) is `NOISE`. A small zoom makes sharp peaks and a large zoom gentle hills. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
 | **Top shape amp**<br>`topShapeAmp`{#floatingchildbiomes-topShapeAmp} | How high the hills of [`topShapeStyle`](#floatingchildbiomes-topShapeStyle) are. 0 is flat and 1 reaches [`maxTopHeight`](#floatingchildbiomes-maxTopHeight). | Number, 0 to 1 | `1` |
-| **Bottom style**<br>`bottomStyle`{#floatingchildbiomes-bottomStyle} | The noise for the rock that hangs below the island. `VASCULAR` looks like roots, `FRACTAL_RM_SIMPLEX` like crystals, `CELLULAR` jagged, `PERLIN` like a smooth bowl and `SIMPLEX` like soft lobes. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
+| **Bottom style**<br>`bottomStyle`{#floatingchildbiomes-bottomStyle} | The noise for the rock that hangs below the island. `VASCULAR` looks like roots, `FRACTAL_RM_SIMPLEX` like crystals, `CELLULAR` jagged and `SIMPLEX` like smooth bowls. The zoom of the style sets the size. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
 | **Bottom depth min**<br>`bottomDepthMin`{#floatingchildbiomes-bottomDepthMin} | The fewest blocks that rock hangs below the base. | Whole number, 0 to 512 | `4` |
 | **Bottom depth max**<br>`bottomDepthMax`{#floatingchildbiomes-bottomDepthMax} | The most blocks that rock hangs below the base. | Whole number, 0 to 512 | `20` |
 | **Bottom exponent**<br>`bottomExponent`{#floatingchildbiomes-bottomExponent} | How the hanging rock is spread. Above 1 most of it is short with a few long spikes, below 1 most of it is long, and 1 is even. | Number, 0.1 to 8 | `1` |
 | **Bottom palette mode**<br>`bottomPaletteMode`{#floatingchildbiomes-bottomPaletteMode} | Which blocks the underside is made of: the usual layers, the same as the top, or the ones of [`bottomPalette`](#floatingchildbiomes-bottomPalette). | `DEPTH`, `MIRROR_TOP` or `CUSTOM`, see [what they do](#values-floatingbottompalettemode) | `DEPTH` |
 | **Bottom palette**<br>`bottomPalette`{#floatingchildbiomes-bottomPalette} | The layers of the underside when [`bottomPaletteMode`](#floatingchildbiomes-bottomPaletteMode) is `CUSTOM`. | List. Each entry: [layer of the ground](#biomepalettelayer) | Empty |
 | **Max thickness**<br>`maxThickness`{#floatingchildbiomes-maxThickness} | The most blocks from the top to the bottom of an island at any spot. | Whole number, 1 to 512 | `96` |
-| **Wall warp style**<br>`wallWarpStyle`{#floatingchildbiomes-wallWarpStyle} | Noise that bends the sides of the island from layer to layer. Leave it out for straight sides. `SIMPLEX` with a zoom of 0.25 bends them gently, `FRACTAL_FBM_SIMPLEX` with 0.4 makes them craggy. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
+| **Wall warp style**<br>`wallWarpStyle`{#floatingchildbiomes-wallWarpStyle} | Noise that bends the sides of the island from layer to layer. Leave it out for straight sides. `SIMPLEX` with a zoom of 0.25 bends them gently, `CLOUDS` with 0.4 makes them craggy. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
 | **Wall warp amplitude**<br>`wallWarpAmplitude`{#floatingchildbiomes-wallWarpAmplitude} | How many blocks [`wallWarpStyle`](#floatingchildbiomes-wallWarpStyle) moves the sides. 4 to 8 look natural, and 16 or more bend them a lot. | Number, 0 to 64 | `6` |
 | **Carve style**<br>`carveStyle`{#floatingchildbiomes-carveStyle} | Noise that cuts holes into the inside of the island. Leave it out for solid rock. `CELLULAR` with a zoom of 0.3 makes bubbles, `VASCULAR` with 0.25 makes narrow tunnels. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
 | **Carving**<br>`carving`{#floatingchildbiomes-carving} | A cave biome, or the id of an entry in the carving list of the dimension, whose noise cave hollows the island. It is used instead of [`carveStyle`](#floatingchildbiomes-carveStyle). | Name of a file in [`biomes`](#settings) or a name from `dimensions/carving.id` | Empty |

@@ -2,7 +2,7 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -67,7 +67,7 @@ Size and height are the usual measures of a room. Share is how much of the rock 
 
 How often you meet a room follows from the share. With **Pillar halls** each hall stands alone, with solid rock on every side. With **Flooded chambers** there is a room almost everywhere.
 
-> The depths fit a world from Y -64 to 319. If you raise the floor in [World settings](/iris/studio/31-wizard-world), part of the caves falls away. If you make the world deeper, the ground below Y -58 stays solid until you change the depth in the [Cave explorer](/iris/studio/62-cave-explorer).
+> The depths fit a world from Y -64 to 319. If you raise the floor in [World settings](/iris/studio/31-wizard-world), part of the caves falls away. If you make the world deeper, the ground below Y -58 stays solid until you change the depth of the [cave](/iris/studio/62-cave-explorer).
 {.is-info}
 
 ## Look at the caves
@@ -90,13 +90,13 @@ A cave has a biome too, which decides its blocks, plants and creatures. Regions 
 
 | Only the starter region | With regions from the library |
 |---|---|
-| ![A hall of bare rock with grass on the floor](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-pillar-halls.webp) | ![The same hall with vines, moss, small pools and pale stone](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-dressed.webp) |
+| ![A hall of bare rock with pillars](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-pillar-halls.webp) | ![The same hall with vines, moss, small pools and pale stone](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-dressed.webp) |
 
 The list **Regional cave biomes** at the end of the step names the cave biomes of each region. It is there to read. To add or remove one, open the region in [Geography](/iris/studio/52-geography) after creating the project.
 
 ![The regions with the names of their cave biomes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/underground-regions.webp)
 
-In a dimension with the starter region only, the caves use the starter biome, so grass grows on their floors. Give the region a cave biome later to change that.
+In a dimension with the starter region only, the caves stay bare rock. Give the region a cave biome later to change that.
 
 ## Underground landmarks
 
@@ -124,10 +124,8 @@ The line below each name shows between which heights the room lies and in which 
 | **Lava lamp tubes** | A long tube of basalt with lava | Warped canopy |
 | **Ember vaults** | A domed room of blackstone | Emberbark wastes |
 | **Ember arches** | Basalt arches with magma | Emberbark wastes |
-| **Frost vaults** | A domed room of quartz | Soul glass barrens |
-| **Sulfur colonnades** | A yellow hall of pillars around a pool of lava | Basalt rift |
 
-The last five belong to the Underworld.
+The last three belong to the Underworld.
 
 ## Every setting of the step
 
@@ -147,4 +145,4 @@ Two foundations add something. Cavernous and Underworld have a second layer of r
 
 ## Change it later
 
-The [Cave explorer](/iris/studio/62-cave-explorer) (key `F1`) opens `caves/halls.json` after you create the project. Width, height, depth, the space between pillars, their forms, water and lava all have their own fields there, and you can add a second layout beside the first. [Caves and carving](/iris/15-caves-carving) explains every field, and [Underground rooms](/iris/15b-subterrain-features) explains the landmarks.
+After **Create project**, the cave is under **Pack → Caves** with the name **Halls**. Its tab **Design** is the [cave editor](/iris/studio/62-cave-explorer). Width, height, depth, the space between pillars, their forms, water and lava all have their own fields there, and you can add a second layout beside the first. [Caves and carving](/iris/15-caves-carving) explains every field, and [Underground rooms](/iris/15b-subterrain-features) explains the landmarks.

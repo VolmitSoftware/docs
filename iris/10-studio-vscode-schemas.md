@@ -2,7 +2,7 @@
 title: "Studio & VSCode Schemas"
 description: "Iris documentation: Studio & VSCode Schemas"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -80,7 +80,7 @@ Studio settings live in `iris.json` under `studio`:
 - Run `/iris studio hotload` or `/iris studio refresh` to request a reload of the open Studio pack without another file edit. Wait for `Studio hotloaded.` before inspecting new terrain. The command reports failure if Studio is unavailable or the pack cannot reload. Bukkit targets the active Studio project from either a player or the console; modded servers target the caller's open Studio.
 - Edit the active server's authoring folder under `plugins/Iris/packs/<pack>` on Bukkit. A separate checkout or another server's pack copy is not watched. Normal editor saves, file replacements, and FTP uploads are detected; temporary files and `.iris` output are ignored.
 - Studio groups related saves and skips unchanged contents. The manual command reads the files again even if their dates and sizes match.
-- Studio checks a copy of the edit and tries to start a generator before switching. If the check fails, the current generator keeps running. Correct the error in the authoring pack and save again. Duplicate generator warnings can appear after the switch.
+- Studio checks a copy of the edit and tries to start a generator before switching. If the check fails, the current generator keeps running. Correct the error in the authoring pack and save again.
 - If terrain capture rejects an update before activation, the current pack stays active. In a versioned Studio, saving a newer valid edit replaces the waiting edit. Restoring the active files clears the waiting change.
 - Height, environment, dimension key, generated dimension type, and coordinate scale cannot hotload. Close and reopen Studio after changing them. New or changed required registry definitions can require a server restart. See [11 - Dimensions](/iris/11-dimensions).
 - Existing chunks keep their terrain. On Bukkit, changes blend across `generator.generationTransitionWidthBlocks` when `studio.blendChanges` is true; inspect new chunks beyond that transition to see the edited pack. To inspect sharp cutoffs, set `studio.blendChanges` to false in `iris.json`, reload the settings or wait for settings hotload, then save a pack edit and enter adjacent new chunks. Fabric, Forge and NeoForge Studio generate direct cutoffs.

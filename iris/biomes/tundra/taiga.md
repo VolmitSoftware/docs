@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Taiga"
 description: "Iris biome atlas entry for tundra/taiga in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,9 +28,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`steppe` makes level shelves with low, stretched hills. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (34..42); combined authored contribution `34..42` blocks relative to fluid height.
+Both packs use the same generator links: `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -41,8 +41,8 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `tundra/taiga` | Hills | 22 | 256 / 30 | None | 0.18 / 0.50 | `PERLIN` / None |
-| `tundra/russet-poplar-woods` | Hills | 22 | 256 / 30 | None | 0.18 / 0.50 | `PERLIN` / None |
+| `tundra/taiga` | Hills | 22 | 256 / 30 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `tundra/russet-poplar-woods` | Hills | 22 | 256 / 30 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -70,7 +70,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 
 Its rarity is `3`. In the immediate parent selection it receives `1` of `4` slots (25.00%). Both packs retain the same child-list order and use a shrink factor of `2.4`. These weights describe selection slots, not a guaranteed percentage of terrain area.
 
-**Shared terrain:** `plain` (34..42), relative to fluid height. The 3D profile uses amplitude `22`, horizontal scale `256`, vertical scale `30`, and `PERLIN` density noise. Crack depth is `0`. The slope gate starts at `0.18` and fades across `0.32`. Terrain, layer thicknesses, and selection settings match between packs.
+**Shared terrain:** `steppe` (20..42), relative to fluid height. The 3D profile uses amplitude `22`, horizontal scale `256`, vertical scale `30`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
 
 **Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:cornflower`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `tundra_russet_poplar_woods`, with temperature `0.45` and humidity `0.65`. The `minecraft:old_growth_spruce_taiga` derivative supplies native ecology, and `minecraft:taiga` governs native structure biome matching.
 

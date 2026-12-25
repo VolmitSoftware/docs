@@ -2,15 +2,15 @@
 title: "Iris Studio: Iris checks"
 description: "Generate one chunk or one region of your dimension with Iris and look inside"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, chunks, region, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Iris checks** generates a piece of your dimension with Iris, the same program that makes the land on a server, and shows it block by block. Use it when you want to know what really comes out at one place: which blocks lie on top of each other, whether a cave opens there, or whether Iris can use your files at all.
+**Iris checks** generates a piece of your dimension with Iris, the same program that makes the land on a server, and shows it block by block. You find it on the side **Iris** of the sidebar. Use it when you want to know what really comes out at one place: which blocks lie on top of each other, whether a cave opens there, or whether Iris can use your files at all.
 
-The view has two checks. Both work in a temporary world, so nothing of your project changes.
+The page has two checks. Both work in a temporary world, so nothing of your project changes.
 
 | Check | What it makes | Use it for |
 |---|---|---|
@@ -22,8 +22,8 @@ The view has two checks. Both work in a temporary world, so nothing of your proj
 The checks need Iris. There are three cases:
 
 - **Desktop app:** Iris is part of the app. The checks run on your computer without any setup.
-- **Browser on the same computer as the desktop app:** the browser asks the app to generate. Click **Pair desktop preview** and follow [Share the preview with the browser](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). The line **Desktop connected** shows that it works.
-- **Browser alone:** the view offers **Export dimension ZIP** and **View biome sketch**. The [3D world](/iris/studio/51-world-3d) draws a sketch of the land in the browser.
+- **Browser on the same computer as the desktop app:** the browser asks the app to generate. The page then asks for a **Preview code**. [Share the preview with the browser](/iris/studio/73-desktop-app#share-the-preview-with-the-browser) shows where it comes from. The first line of the side **Iris** says **Iris on Studio desktop** when it works.
+- **Browser alone:** the checks need the app. The [map](/iris/studio/50-maps) and the [3D world](/iris/studio/51-world-3d) work without it. They draw the land as Iris makes it, and rivers, ores and structures as a sketch.
 
 ## Check one chunk
 
@@ -32,8 +32,8 @@ The checks need Iris. There are three cases:
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/checks-editor.webm" aria-label="Opening Iris checks, generating one chunk, reading the list of its blocks and cutting it at height 20 to show a cave" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Iris checks** under **Generation** in the list on the left.
-2. Enter the place. The film uses `8` in **Chunk X** and `30` in **Chunk Z**. Both are block positions divided by 16.
+1. Click **Iris** in the sidebar, then **Iris checks**.
+2. Enter the place. The film uses `28` in **Chunk X** and `31` in **Chunk Z**. Both are block positions divided by 16.
 3. Click **Generate chunk**. The first time takes several seconds, because Iris loads your pack.
 4. Turn the chunk with the right mouse button.
 5. Scroll down to the list of blocks. Click one to read about it.
@@ -48,6 +48,8 @@ The checks need Iris. There are three cases:
 | 3 | The slider **Y** | Cuts the picture from above and from below. The sliders **X** and **Z** cut it from the sides |
 | 4 | **Slice at Y** | Cuts at an exact height |
 | 5 | The line with the numbers | Position, seed, height of the world in blocks and the number of different blocks. The blocks themselves follow below |
+
+The button with the arrow at the bottom right of the picture, **Download**, saves the chunk as a picture, a schematic or an object. [Download blocks](/iris/studio/47-download-blocks) explains the files.
 
 ## Check a region
 
@@ -73,7 +75,7 @@ A region is numbered like the chunks: region 0, 0 holds the chunks 0 to 31, regi
 ## Read the result
 
 - **You see land.** Iris can load and use your files at this place.
-- **The view shows an error.** Iris stopped. The text names the file or the setting. Fix it and click the button again. **Project issues** in the top bar lists mistakes that Studio finds without Iris.
-- **The land differs from the map.** The map in the browser is a sketch. What you see here is what a server generates with the same version of Iris, the same pack and the same seed.
+- **The page shows an error.** Iris stopped. The text names the file or the setting. Fix it and click the button again. **Project issues** in the top bar lists mistakes that Studio finds without Iris.
+- **The rivers differ from the map.** The map in the browser sketches them. What you see here is what a server generates with the same version of Iris, the same pack and the same seed.
 
 One chunk tells you about one place. A dimension can still have trouble somewhere else, for example in a biome that is rare. To check a pack as a whole, use [Validate with Iris](/iris/studio/73-desktop-app#check-and-build-with-iris). To try many chunks in a row, use [Pregeneration](/iris/studio/65-pregeneration).

@@ -1,20 +1,20 @@
 ---
-title: "Iris Studio: Load views"
-description: "Read the Object Load, Decorator Load and Layer Load maps and find the biome that asks for the most work"
+title: "Iris Studio: Load layers"
+description: "Read the map layers Object load, Decorator load and Layer load and find the biome that asks for the most work"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, load, objects, decorators, layers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The three load views color your map by the amount of things you put into each biome. Use them when one part of the world takes longer to appear than the rest, or when you have built several biomes and want to see which one is overloaded.
+Three layers of the [map](/iris/studio/50-maps) color your world by the amount of things you put into each biome. Use them when one part of the world takes longer to appear than the rest, or when you have built several biomes and want to see which one is overloaded.
 
-| View | Key | What it looks at |
+| Layer | Key | What it looks at |
 |---|---|---|
-| **Object Load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins |
-| **Decorator Load** | `F7` | [Decorators](/iris/studio/01-concepts#decorator): grass, flowers, mushrooms, single blocks on the ground |
-| **Layer Load** | `F8` | [Layers](/iris/studio/01-concepts#layer): grass, dirt, stone and whatever lies below |
+| **Object load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins |
+| **Decorator load** | `F7` | [Decorators](/iris/studio/01-concepts#decorator): grass, flowers, mushrooms, single blocks on the ground |
+| **Layer load** | `F8` | [Layers](/iris/studio/01-concepts#layer): grass, dirt, stone and whatever lies below |
 
 They read your settings. They do not measure time, so the same color can cost more on one server than on another.
 
@@ -22,32 +22,31 @@ They read your settings. They do not measure time, so the same color can cost mo
 
 <div class="studio-demo">
 <p><strong>From a red spot to the setting</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/load-clip-editor.webm" aria-label="Opening the Object Load view, pointing at a red place and opening the biome with the most objects" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/load-clip-editor.webm" aria-label="Opening the layer Object load, clicking a red place and opening the biome with the most objects" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Object Load** at the end of the list on the left.
-2. Point at a red place. The line at the bottom names the biome.
-3. Find this biome in the list on the right. The list also shows how much of the map each biome covers.
-4. Click the pencil next to the biome to open it, and go to its `objects`.
+1. Press `M`, then click **Object load** at the end of the tabs above the map.
+2. Click a red place. The panel on the right names the biome.
+3. Click **Edit in Pack**, or press `E`. The biome opens.
+4. Go to **Vegetation and objects** on the part [Geography](/iris/studio/52-geography#the-other-settings-of-a-biome) of the tab **Design**. The tab **Settings** has the same entries under `objects` and `decorators`.
 
-![The Decorator Load view with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/load.webp)
+![The layer Decorator load with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/load.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The three views | Switch between them with the keys `F6`, `F7` and `F8` |
+| 1 | The three layers | Switch between them with the keys `F6`, `F7` and `F8` |
 | 2 | The map | Each biome has one color for its load. Drag with the middle mouse button to move the map, scroll to zoom |
-| 3 | **Local sketch** | The browser counts for itself. With a [connected desktop app](/iris/studio/73-desktop-app) Iris does it |
-| 4 | **… in view** | The biomes on the map. The colored squares are the colors of the biomes on the **Biomes** map. They are *not* the load colors |
+| 3 | The legend | The biomes on the map and their share of it. The colored squares are the colors of the biomes on the layer **Biomes**. They are *not* the load colors |
 
 ### What the colors mean
 
 Studio adds up one number for each biome:
 
-| View | The number behind the color |
+| Layer | The number behind the color |
 |---|---|
-| **Object Load** | `density` × `chance` of every object entry. This is about the number of tries per chunk |
-| **Decorator Load** | `chance` of every decorator. A plant that grows several blocks tall counts with its `stackMax` |
-| **Layer Load** | The number of layers |
+| **Object load** | `density` × `chance` of every object entry. This is about the number of tries per chunk |
+| **Decorator load** | `chance` of every decorator. A plant that grows several blocks tall counts with its `stackMax` |
+| **Layer load** | The number of layers |
 
 For example, a biome with two object entries, one with `density` 3 and `chance` 0.4 and one with `density` 1 and `chance` 0.05, has 1.2 + 0.05 = 1.25 tries per chunk.
 
@@ -62,35 +61,35 @@ The color compares this number with the heaviest biome of your dimension:
 
 Colors in between are mixed, so an olive place lies between green and orange. The heaviest biome is always red, also in a small and fast pack. Green means *much less than the heaviest one*, not *little*.
 
-The same piece of land in all three views:
+The same piece of land in all three layers:
 
-| **Object Load** | **Decorator Load** | **Layer Load** |
+| **Object load** | **Decorator load** | **Layer load** |
 |---|---|---|
-| ![A map with a red forest, olive and gray areas](https://media.volmitsoftware.com/iris-assets/studio/generators/load-object.webp) | ![A map that is mostly green, with a red strip](https://media.volmitsoftware.com/iris-assets/studio/generators/load-decorator.webp) | ![A map that is mostly orange and red](https://media.volmitsoftware.com/iris-assets/studio/generators/load-layer.webp) |
+| ![A gray sea between green land, with two small red forests](https://media.volmitsoftware.com/iris-assets/studio/generators/load-object.webp) | ![The same place with olive and green land and several red and orange areas](https://media.volmitsoftware.com/iris-assets/studio/generators/load-decorator.webp) | ![The same place with orange, red and light green land and a green sea](https://media.volmitsoftware.com/iris-assets/studio/generators/load-layer.webp) |
 
 The number does not know how large an object is. A meadow with ten bushes per chunk is redder than a forest with two giant trees. So read the red color as *look here*, and then look at the entries of the biome.
 
 ### Colors with the desktop app
 
-With a [connected desktop app](/iris/studio/73-desktop-app) Iris draws the map. Each view then has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome. A plant that grows several blocks tall counts once.
+When Iris itself draws the map, after a click on **Draw with Iris** in the [desktop app](/iris/studio/73-desktop-app), each layer has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome. A plant that grows several blocks tall counts once.
 
 ## What the numbers do to a server
 
 Iris does this work once, when a piece of the world is made. Land that exists already does not get slower. Players notice it when they walk or fly into land where nobody has been: chunks appear later, and with many players at once the server falls behind. [Pregeneration](/iris/studio/65-pregeneration) moves this work to a time when nobody waits for it.
 
-| View | What Iris does for each entry | What makes it more work |
+| Layer | What Iris does for each entry | What makes it more work |
 |---|---|---|
-| **Object Load** | For each try it searches a place, turns the object and writes each of its blocks | More tries, and larger objects. A tree of 2000 blocks is 2000 blocks to write, a bush is ten |
-| **Decorator Load** | It rolls once for each column of blocks. A chunk has 256 columns | More entries. Each one is another 256 rolls per chunk, also if its chance is small |
-| **Layer Load** | It goes through the layers in each column and chooses a block for each position | More layers, and thicker ones |
+| **Object load** | For each try it searches a place, turns the object and writes each of its blocks | More tries, and larger objects. A tree of 2000 blocks is 2000 blocks to write, a bush is ten |
+| **Decorator load** | It rolls once for each column of blocks. A chunk has 256 columns | More entries. Each one is another 256 rolls per chunk, also if its chance is small |
+| **Layer load** | It goes through the layers in each column and chooses a block for each position | More layers, and thicker ones |
 
-The three views leave out [caves](/iris/studio/62-cave-explorer), [rivers and lakes](/iris/studio/60-hydrology), [structures](/iris/studio/63-jigsaw) and [noise](/iris/studio/58-noise). These cost time too.
+The three layers leave out [caves](/iris/studio/62-cave-explorer), [rivers and lakes](/iris/studio/60-hydrology), [structures](/iris/studio/63-jigsaw) and [noise](/iris/studio/58-noise). These cost time too.
 
 Afterwards, plants and trees also cost a little on each player's computer, because there is more to draw.
 
 ## Lower a high number
 
-### Object Load
+### Object load
 
 Open the biome and go to its `objects`. [Objects](/iris/studio/54-objects) explains how entries are made.
 
@@ -101,7 +100,7 @@ Open the biome and go to its `objects`. [Objects](/iris/studio/54-objects) expla
 | `place` | The objects of this entry | Put all sizes of one tree into *one* entry. Ten entries with one tree each ask for ten times as many tries |
 | The object | Its size | A tree with a hollow trunk or fewer leaves has fewer blocks |
 
-### Decorator Load
+### Decorator load
 
 Go to `decorators` in the biome.
 
@@ -109,7 +108,7 @@ Go to `decorators` in the biome.
 |---|---|---|
 | `chance` | The share of the ground that gets this plant | 0.1 is one column in ten. Above 0.5 the ground is covered |
 | `palette` | The blocks of this entry | Several flowers can share one entry. Iris then rolls once for all of them. The color does not show this: one entry with `chance` 0.3 counts as much as three with 0.1. Flowers that should grow in different spots need entries of their own |
-| `stackMax` | The greatest height, for sugar cane, bamboo or kelp | Fewer blocks, and a smaller number in this view |
+| `stackMax` | The greatest height, for sugar cane, bamboo or kelp | Fewer blocks, and a smaller number on this layer |
 
 Here is a forest (1) with twelve plants, a steppe (2) with five and a meadow (3) with two. On the right each plant of the forest has a fifth of the chance:
 
@@ -119,6 +118,6 @@ Here is a forest (1) with twelve plants, a steppe (2) with five and a meadow (3)
 
 Now the steppe is the heaviest biome, so it is the red one. Its plants are the same as before.
 
-### Layer Load
+### Layer load
 
-Go to `layers` in the biome. Put blocks that mix with each other into the `palette` of one layer, and use a second layer only for something that lies *below*. [Palettes](/iris/studio/53-palettes) shows how to mix blocks.
+Go to `layers` in the biome. Put blocks that mix with each other into the `palette` of one layer, and use a second layer only for something that lies *below*. [Materials](/iris/studio/53-palettes) shows how to mix blocks.

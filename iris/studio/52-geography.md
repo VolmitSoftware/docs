@@ -2,31 +2,33 @@
 title: "Iris Studio: Geography"
 description: "Decide how large continents, regions and biomes are, which biomes a region has, how high the land rises and where the world ends"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, geography, regions, biomes, terrain, world height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Geography** is the view for the layout of your world: how much of it is land, how large the regions and biomes are, which biomes live next to each other and how high they rise. It edits the same values as the [project wizard](/iris/studio/32-wizard-geography) and many more. Open it in the list on the left or press `9`.
+**Geography** is the editor for the layout of your world: how much of it is land, how large the regions and biomes are, which biomes live next to each other and how high they rise. It edits the same values as the [project wizard](/iris/studio/32-wizard-geography) and many more.
 
-## The parts of the view
+It is a tab below **Design** of three kinds of files: the dimension, a region and a biome. Click **Pack** at the top of the list on the left, open **Dimension**, **Regions** or **Biomes**, choose an entry and click **Design**, then **Geography**. A click on a place in the [map](/iris/studio/50-maps#from-the-map-to-the-settings) followed by **Edit in Pack** leads there, too.
 
-![The Geography view with eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/geo-screen.webp)
+## The parts of the editor
+
+![The Geography tab of a dimension with eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/geo-screen.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | List | The dimension first, then its regions, then its biomes. What you choose here decides what the rest of the view shows |
-| 2 | **Create region** | Makes a [new region](#add-a-region). A region has **Create biome** in this place |
-| 3 | **View map** | Opens the **Regions** map, or **Biomes** when a region is open |
-| 4 | **Fit sketch** | Goes back to the start position of the small map |
+| 1 | List | Everything in the pack, sorted by kind. What you choose here decides what the editor shows |
+| 2 | **Geography**, **Materials**, **Water** | The three editors of a dimension. [Materials](/iris/studio/53-palettes) has the blocks of the ground, [Water](/iris/studio/60-hydrology) the rivers and ponds |
+| 3 | **Create region** | Makes a [new region](#add-a-region). A region has **Create biome** in this place |
+| 4 | **Fit map** | Goes back to the start position of the small map |
 | 5 | **Save as template** | Keeps this file as a [template](/iris/studio/44-projects-templates) for other projects |
-| 6 | Map | A sketch of 3,072 by 3,072 blocks. Scroll to zoom, hold the middle mouse button and drag to move |
-| 7 | **Name** | The name people read. The file keeps its own name |
+| 6 | Map | A piece of 3,072 by 3,072 blocks. Scroll to zoom, hold the middle mouse button and drag to move |
+| 7 | **Name** | The name people read, here and in the game. The file keeps its own name |
 | 8 | Legend | The regions or biomes in view and their share. Click one to open it |
-| 9 | **Edit material layers**, **Edit hydrology** | Opens [Palettes](/iris/studio/53-palettes) or [Hydrology](/iris/studio/60-hydrology) for this file |
-| 10 | **Regions** | Which regions the world has, and how much of each |
-| 11 | **World settings**, **Geography** | Build limits, switches and the size of everything |
+| 9 | **Regions** | Which regions the world has, and how much of each |
+| 10 | **World settings**, **Geography** | Build limits, switches and the size of everything |
+| 11 | **Show in Views** | Opens the large [map](/iris/studio/50-maps). For a biome it opens its [materials](/iris/studio/53-palettes) |
 
 The dimension, a region and a biome each have their own settings. This page takes them in that order.
 
@@ -37,10 +39,10 @@ The dimension, a region and a biome each have their own settings. This page take
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/geo-land-editor.webm" aria-label="Typing a smaller land chance in Geography, looking at the Biomes map and undoing the change" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Geography**. The dimension is selected.
+1. Open **Pack → Dimension** and click **Design**, then **Geography**.
 2. Scroll down in the panel on the right to the group **Geography**.
 3. Type `0.35` in **Land chance** and press `Enter`.
-4. Open **Biomes**. The seas have joined and the land has broken into islands.
+4. Click **Show in Views** and choose the layer **Biomes**. The seas have joined and the land has broken into islands.
 5. Press `Ctrl` + `Z` to take it back.
 
 | **Land chance** `0.35` | `0.68` | `0.95` |
@@ -86,11 +88,11 @@ A player walks about 4 blocks in a second. A biome that is 100 blocks wide is be
 | **Biome zoom** | Size of all biomes | 1 | Multiplies the next two and the zooms of each region |
 | **Land zoom** | Size of the land biomes only | 1 | Forests and plains grow, the sea stays |
 | **Sea zoom** | Size of the sea biomes only | 1 | Oceans of one kind get larger |
-| **Region style** | The [noise](/iris/studio/01-concepts#noise) that draws the regions | CELLULAR_IRIS_DOUBLE | Changes the shape of their borders and which regions meet |
+| **Region style** | The [noise](/iris/studio/01-concepts#noise) that draws the regions | CELLULAR_IRIS | Changes the shape of their borders and which regions meet |
 | **Continental style** | The noise that draws the coast | NOWHERE_CELLULAR | Changes the shape of continents |
-| **Cave biomes** | The noise that spreads the cave biomes | CELLULAR_IRIS_DOUBLE | Changes the shape of cave areas |
+| **Cave biomes** | The noise that spreads the cave biomes | CELLULAR_IRIS | Changes the shape of cave areas |
 
-The start values are those of the templates. **Terrain scale** in the [project wizard](/iris/studio/32-wizard-geography) multiplies the first one. **Blank** starts with 1 in every zoom. All zooms go from 0.0001 to 512. [Noise](/iris/studio/58-noise) shows what each style looks like.
+The start values are those of the templates. **Terrain scale** in the [project wizard](/iris/studio/32-wizard-geography) multiplies the first one. **Blank** starts with 1 in every zoom. All zooms go from 0.0001 to 512. The [noise atlas](/iris/studio/68-noise-atlas) shows what each style looks like.
 
 ## Regions and their shares
 
@@ -99,7 +101,7 @@ The list **Regions** decides which regions exist. A region that is not in this l
 | Name | What it does |
 |---|---|
 | **Add regions** (plus) | Adds a region of the project to the list |
-| **Edit regions list** (pencil) | Opens the list in the editor |
+| **Edit regions list** (pencil) | Opens the list on the tab **Settings** |
 | Name of a region | Opens the region |
 | Number after **×** | The [weight](/iris/studio/01-concepts#rarity-and-weight) of the region, 1 to 1,000 |
 | **Use rarity for regions 1** (arrow) | Removes the weight again. Appears once an entry has one |
@@ -108,18 +110,18 @@ The list **Regions** decides which regions exist. A region that is not in this l
 
 A list works in one of two ways, and the line below it says which one:
 
-- **Using rarity.** Every region brings its own **Rarity**. This is how a list starts. A rarity of 2 gives half as much land as a rarity of 1.
-- **Weights apply to the entire list.** As soon as one entry has a number, all of them count by weight and rarity is ignored. Entries without a number count as 1.
+- **By rarity.** Every region brings its own **Rarity**. This is how a list starts. A rarity of 2 gives half as much land as a rarity of 1.
+- **By weight.** As soon as one entry has a number, all of them count by weight and rarity is ignored. Entries without a number count as 1.
 
-| All three regions equal | `starter` with a weight of 4 |
+| All three regions equal | **Starter** with a weight of 4 |
 |---|---|
 | ![Three regions of about the same share](https://media.volmitsoftware.com/iris-assets/studio/world/share-start.webp) | ![One region covers most of the map](https://media.volmitsoftware.com/iris-assets/studio/world/share-weight.webp) |
 
-With the weights 4, 1 and 1, `starter` gets four of six parts, about 67 % of the land. The legend shows the share in the visible piece, which differs a little from place to place.
+With the weights 4, 1 and 1, **Starter** gets four of six parts, about 67 % of the land. The legend shows the share in the visible piece, which differs a little from place to place.
 
 **The order matters too.** The noise that draws the regions gives each place a number from low to high, and the list is spread over these numbers from the first entry to the last. With the start style the borders stay the same and the regions trade places:
 
-| `starter`, `wild/orchards`, `wild/redwoods` | `wild/redwoods` first |
+| **Starter**, **Golden orchards**, **Redwood foothills** | **Redwood foothills** first |
 |---|---|
 | ![Three regions](https://media.volmitsoftware.com/iris-assets/studio/world/share-start.webp) | ![The same borders with the regions in other places](https://media.volmitsoftware.com/iris-assets/studio/world/share-order.webp) |
 
@@ -132,22 +134,22 @@ With a smooth **Region style** such as `SIMPLEX`, entries that stand next to eac
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/geo-region-editor.webm" aria-label="Creating the region Pine Coast with a taiga biome and a cold climate and raising its weight" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Choose the dimension in the list and click **Create region**.
-2. Type `Pine Coast` in **Region name**. Studio fills in `pine-coast` as **Region key**, which is the name of the file.
-3. Click **First land biome** and choose `tundra/taiga`. The region needs at least one land biome.
+1. Open **Geography** of the dimension and click **Create region**.
+2. Type `Pine Coast` in **Name**.
+3. Click **First land biome** and choose **Tundra Taiga**. The region needs at least one land biome.
 4. Choose **Polar** under **Rainfall and ponds**.
-5. Click **Add region**. Its own page opens.
+5. Click **Create region**. Its own page opens.
 6. Go back to the dimension and type `3` in the number behind the region.
 
-The biome is shared, not copied. When you change `tundra/taiga` later, it changes in every region that uses it.
+The biome is shared, not copied. When you change **Tundra Taiga** later, it changes in every region that uses it.
 
 ## A region
 
 ![The settings of a region](https://media.volmitsoftware.com/iris-assets/studio/world/geo-region-screen.webp)
 
-**Land**, **Sea** and **Cave** above the map choose which of its biomes the map shows. **Create biome** makes a [new biome](#create-a-biome) for this region.
+Open it with **Pack → Regions → the region → Design → Geography**. **Land**, **Sea** and **Cave** above the map choose which of its biomes the map shows. **Create biome** makes a [new biome](#create-a-biome) for this region.
 
-The four lists hold the biomes. They have the same buttons, weights and order as the list of regions.
+The four lists hold the biomes. They have the same buttons, weights and order as the list of regions. The plus of a list adds a biome the project already has. **Create biome** at the bottom of that list makes an empty one: give it a name, choose what it starts with, and it joins the list.
 
 | List | Where these biomes appear | If it is empty |
 |---|---|---|
@@ -159,8 +161,8 @@ The four lists hold the biomes. They have the same buttons, weights and order as
 | Setting | What it does | Start | What changes |
 |---|---|---|---|
 | **Rarity** | How seldom the region is, 1 to 128 | 1 | 2 gives half as much land. Has no effect when the list in the dimension uses weights |
-| **Land biome zoom** | Size of its land biomes | 3 in a template, 1 in a region you create here | Multiplies **Biome zoom** and **Land zoom** of the dimension |
-| **Sea biome zoom** | Size of its sea biomes | 3 in a template, 1 in a region you create here | As above, with **Sea zoom** |
+| **Land biome zoom** | Size of its land biomes | 3 to 4.5 in a template, 1 in a region you create here | Multiplies **Biome zoom** and **Land zoom** of the dimension |
+| **Sea biome zoom** | Size of its sea biomes | 3 to 6 in a template, 1 in a region you create here | As above, with **Sea zoom** |
 | **Shore biome zoom** | Size of its shore biomes | 1 | Higher gives long stretches of one kind of beach |
 | **Cave biome zoom** | Size of its cave biomes | 1 | Higher gives larger caves of one kind |
 | **Shore width** | Smallest width of the beach in blocks, 0 to 64 | 0 | Higher keeps a beach on steep coasts, too |
@@ -187,47 +189,46 @@ With a width of 0 the height of the land decides alone: the shore begins one blo
 | **Arid** | 0.11 | 0.16 |
 | **Volcanic** | 0.05 | 0 |
 
-More rain gives more and larger streams, and a higher pond density gives more ponds. Both work only when the dimension has water switched on. [Hydrology](/iris/studio/60-hydrology#rules-for-one-region-or-biome) has the other water rules of a region.
+More rain gives more and larger streams, and a higher pond density gives more ponds. Both work only when the dimension has water switched on. The tab [Water](/iris/studio/60-hydrology#rules-for-one-region-or-biome) has the other water rules of a region.
 
 ## A biome
 
 ![The settings of a biome with its terrain on the left](https://media.volmitsoftware.com/iris-assets/studio/world/geo-biome-screen.webp)
 
-The preview on the left builds the biome on its own. **Preview Layers**, **Preview Height map**, **Preview Rivers map** and **Preview 3D terrain** switch it, **Next sample** shows another piece of land, **Fit preview** shows the whole piece again and **Save preview PNG** saves the picture. The camera works as in [3D world](/iris/studio/51-world-3d).
+Open it with **Pack → Biomes → the biome → Design → Geography**. The preview on the left builds the biome on its own. **Preview Layers**, **Preview Height map**, **Preview Rivers map** and **Preview 3D terrain** switch it, **Next sample** shows another piece of land, **Fit preview** shows the whole piece again and **Save preview PNG** saves the picture. The camera works as in [3D world](/iris/studio/51-world-3d).
 
 ### Terrain offsets
 
 A biome says how high its land is. It names a [generator](/iris/studio/01-concepts#generator), which has the shape of the hills, and two numbers: the lowest and the highest ground, counted from the sea level.
 
-| `min` 3, `max` 32 | `min` 3, `max` 90 | `min` 28, `max` 32 |
+| **Min** 3, **Max** 32 | **Min** 3, **Max** 90 | **Min** 28, **Max** 32 |
 |---|---|---|
 | ![Rolling hills](https://media.volmitsoftware.com/iris-assets/studio/world/offset-start.webp) | ![Higher and steeper hills in the same places](https://media.volmitsoftware.com/iris-assets/studio/world/offset-max.webp) | ![A high plateau, almost flat](https://media.volmitsoftware.com/iris-assets/studio/world/offset-min.webp) |
 
 | Setting | What it does | What changes |
 |---|---|---|
-| **Terrain 1** and the name of the generator | Which shape the ground follows | Another generator gives other hills |
-| **min** | Lowest ground in blocks above the sea. A negative number lies under water | Raise it to lift the valleys |
-| **max** | Highest ground | Raise it for mountains. The same number as `min` gives a flat plain |
-| **Edit noise 1** | Opens the generator in [Noise](/iris/studio/58-noise) | Width and roughness of the hills. Other biomes with this generator change, too |
+| **Generator** | Which shape the ground follows | Another generator gives other hills |
+| **Min** | Lowest ground in blocks above the sea. A negative number lies under water | Raise it to lift the valleys |
+| **Max** | Highest ground | Raise it for mountains. The same number as **Min** gives a flat plain |
+| **Edit noise 1** | Opens the [terrain shape](/iris/studio/58-noise) | Width and roughness of the hills. Other biomes with this generator change, too |
 | **Add generator** | Adds a second shape on top, from 2 to 8 blocks | The numbers add up. Use a small one for bumps on a wide hill |
 
-Where two biomes meet, Iris blends their heights, so there is no wall between a plain and a mountain. A large difference needs a wide blend, which you set in the generator. [Biomes](/iris/13-biomes#height-generators) in the Iris guide has the details.
+The shape uses the whole range: its lowest places reach **Min** and its highest places **Max**. Where two biomes meet, Iris blends their heights, so there is no wall between a plain and a mountain. A large difference needs a wide blend, which you set in the [generator](/iris/studio/58-noise). [Biomes](/iris/13-biomes#height-generators) in the Iris guide has the details.
 
-Overhanging rock and arches are the setting `terrain3D` of a biome. [Volumetric terrain](/iris/47-volumetric-terrain) explains the values.
+Overhanging rock and arches are the setting `terrain3D` of a biome, on its tab **Settings**. [Volumetric terrain](/iris/47-volumetric-terrain) explains the values.
 
 ### The other settings of a biome
 
 | Setting | What it does | Start |
 |---|---|---|
-| **Vegetation and objects** | Plants, trees and rocks of this biome. **Add ground cover** offers **Wildflowers**, **Forest ferns**, **Mushrooms**, **Desert scrub**, **Meadow grass** and **Crimson roots**. [Vegetation](/iris/studio/37-wizard-vegetation) explains them | none |
-| **Edit material layers** | The blocks of the ground, in [Palettes](/iris/studio/53-palettes) | |
+| **Vegetation and objects** | Plants, trees and rocks of this biome. **Add ground cover** offers **Wildflowers**, **Forest ferns**, **Mushrooms**, **Desert scrub**, **Meadow grass** and **Crimson roots**. Each tree or rock has a row with its chance; click it to change where it stands. [Vegetation](/iris/studio/37-wizard-vegetation) explains the plants, [Objects](/iris/studio/54-objects#place-an-object-in-a-biome) the placements | none |
 | **Rarity** | How seldom it is in the lists of its regions, 1 to 512 | 1 |
 | **Biome** | The Minecraft biome players are in: weather, color of grass and water, and which animals the game adds | `the_void` |
 | **Vanilla biome** | The biome that structures of Minecraft check before they appear, such as a desert temple | Same as **Biome** |
-| **caves** | Caves that only this biome has | none |
+| **Caves** | Caves that only this biome has | none |
 | **Children** | Biomes that appear as islands inside this one, such as a clearing in a forest. In a cave biome the list is called **Rooms** | none |
 | **Shrink** | Size of the children, compared with this biome. Higher gives smaller patches. Appears with the first child | 1.5 |
-| **Child** | The noise that places the children | CELLULAR_IRIS_DOUBLE |
+| **Child** | The noise that places the children | CELLULAR_IRIS |
 | **Local climate** | As for a [region](#local-climate). The biome wins over its region | |
 
 ### Create a biome
@@ -237,9 +238,9 @@ Overhanging rock and arches are the setting `terrain3D` of a biome. [Volumetric 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/geo-biome-editor.webm" aria-label="Creating the biome Amber Mesa from the Badlands start and looking at it in its region" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Choose a region in the list and click **Create biome**.
+1. Open **Geography** of a region and click **Create biome**.
 2. Click **Badlands**. The form fills in and the preview shows a sandstone mesa.
-3. Type `Amber Mesa` in **Biome name**. The **Biome key** fills itself in.
+3. Type `Amber Mesa` in **Name**.
 4. Click **In region** to see it between the other biomes of the region.
 5. Click **Create biome**. Studio writes the biome with its generator and plants, and adds it to the region.
 
@@ -249,7 +250,7 @@ Overhanging rock and arches are the setting `terrain3D` of a biome. [Volumetric 
 |---|---|
 | **Forest**, **Meadow**, **Swamp**, **Jungle**, **Tundra**, **Badlands**, **Ash fields** | Fill in the whole form. Change what you like afterwards |
 | **Biome only**, **In region** | Shows the biome alone or mixed with the others |
-| **Biome name**, **Biome key** | Its name, and the name of its file |
+| **Name** | Its name. Studio makes the name of the file from it |
 | **Land region** | The region that gets it |
 | **Terrain** | The shape, see the table below |
 | **Elevation shift** | Moves the whole biome up or down. **Align height** matches the middle of its heights to its neighbor. That can push the low parts of a tall biome below the sea, so look at the preview. The button beside it goes back to 0 |
@@ -271,7 +272,7 @@ Overhanging rock and arches are the setting `terrain3D` of a biome. [Volumetric 
 | **River valley** | -5 to 22 |
 | **Coastal cliffs** | -7 to 56 |
 
-The line under **Elevation shift** compares the heights, for example **Terrain Y 75–131 · starter Y 66–95**. A difference of more than about 60 blocks makes a steep edge between two biomes.
+The line under **Elevation shift** compares the heights, for example **Terrain Y 75–131 · Rolling hills Y 66–95**. A difference of more than about 60 blocks makes a steep edge between two biomes.
 
 ## World settings
 
@@ -305,11 +306,11 @@ Every biome counts its height from the sea level. When you raise the sea by 10 b
 |---|---|---|---|
 | **Choose environment** | **NORMAL**, **NETHER**, **THE_END** or **CUSTOM** | **NORMAL** | Sky, light, beds and raids follow that Minecraft dimension. The terrain stays the same |
 | **Decorate** | Whether plants grow | on | Off removes grass, flowers and water plants. Trees and other objects stay |
-| **Carving enabled** | Whether Iris digs caves | on | Off fills every cave, also those of single biomes. See [Cave explorer](/iris/studio/62-cave-explorer) |
+| **Carving enabled** | Whether Iris digs caves | on | Off fills every cave, also those of single biomes. See [Caves](/iris/studio/62-cave-explorer) |
 
-## What the sketch shows
+## How exact the small map is
 
-The small map says **Estimate**: Studio draws it from your settings in the browser. Shares, sizes and neighbors follow your rules, and the exact borders come from Iris. [Sketch or exact](/iris/studio/50-maps#sketch-or-exact) explains how to see the exact map.
+The line below the map ends with the seed and names who drew it. **Iris** means that every border lies where Iris puts it in the game. The map shows regions and biomes only, without rivers. [Sketch or exact](/iris/studio/50-maps#sketch-or-exact) explains the maps that Studio has to sketch.
 
 ## Everything in the game
 

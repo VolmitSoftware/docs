@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Design the rivers, ponds, lakes, sea and beaches of a dimension in the Water step"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, wizard, water, rivers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -49,7 +49,7 @@ The preview on the right follows every change after a moment. It opens at the pl
 
 When you zoom far out, the map leaves out small things. **Cascade** and **Waterfall** go first, then **Sea inlet**, **Grotto** and **Sinking river**. Zoom in and they come back.
 
-The browser calculates a quick sketch, which is why the line says **Approximate water sketch**. Its rivers run downhill through valleys and join each other, and it shows how much water of each kind there is. In the finished world Iris works out the exact course of every river and the shape of its bed and shores. The [desktop app](/iris/studio/73-desktop-app) shows those.
+The browser knows the land, but it calculates the water with a quick sketch of its own, which is why the line says **sketched rivers**. These rivers run downhill through valleys and join each other, and it shows how much water of each kind there is. In the finished world Iris works out the exact course of every river and the shape of its bed and shores. The [desktop app](/iris/studio/73-desktop-app) shows those.
 
 ## Set how much water there is
 
@@ -66,9 +66,9 @@ The browser calculates a quick sketch, which is why the line says **Approximate 
 
 | Density 0 | Density 0.2 |
 |---|---|
-| ![Hills without any water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-none.webp) | ![The same hills with one river](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-low.webp) |
+| ![Hills without any water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-none.webp) | ![The same hills with a wide river, a few streams and one pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-low.webp) |
 | **Density 0.5** | **Density 1** |
-| ![The same hills with a river, a few streams and a pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-half.webp) | ![The same hills with more streams and several ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-full.webp) |
+| ![The same hills with a longer river, more streams and three ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-half.webp) | ![The same hills with thin streams on every side as well](https://media.volmitsoftware.com/iris-assets/studio/wizard2/density-full.webp) |
 
 | **Streams and rivers** on lava | **Ponds and lakes** on lava |
 |---|---|
@@ -118,15 +118,15 @@ Each pair shows the same piece of land in **Map**, without and with one template
 
 | Without a template | With **Mountain stream** |
 |---|---|
-| ![A map with a few short streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-mountain-stream-off.webp) | ![The same map with longer streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-mountain-stream-on.webp) |
+| ![A map with rivers and a few streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-mountain-stream-off.webp) | ![The same map with more and longer streams beside the rivers](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-mountain-stream-on.webp) |
 
 The streams begin higher up the slopes, so they are longer and there are more of them.
 
 | Without a template | With **River delta** |
 |---|---|
-| ![A river that ends in one wide bay](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-river-delta-off.webp) | ![The same river split into three arms before the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-river-delta-on.webp) |
+| ![A river that ends in one wide bay](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-river-delta-off.webp) | ![The same river split into two arms with land between them](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-river-delta-on.webp) |
 
-One wide mouth turns into three arms with land between them. This land is low and flat: **Low offset** is 1 and **High offset** is 6 in [Geography](/iris/studio/32-wizard-geography).
+One wide mouth turns into separate arms with land between them. This land is low and flat: **Low offset** is 1 and **High offset** is 6 in [Geography](/iris/studio/32-wizard-geography).
 
 | Without a template | With **Winding river** |
 |---|---|
@@ -136,33 +136,33 @@ The water fills a little more than half of the bed, and its width changes all al
 
 | Without a template | With **Lake country** |
 |---|---|
-| ![A large pond on a river, in the color of ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-lake-country-off.webp) | ![The same water in the darker color of lakes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-lake-country-on.webp) |
+| ![Water in hollows of different sizes, all in the color of ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-lake-country-off.webp) | ![The same water, with the largest hollow in the darker color of lakes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-lake-country-on.webp) |
 
-The water in a large hollow counts as **Lake** instead of **Pond**. In the finished world a lake also gets the wide shallow edge.
+The water in a large hollow counts as **Lake** instead of **Pond**. In the finished world a lake also gets the wide shallow edge. This land has wide hollows, because **Terrain scale** is 3 in [Geography](/iris/studio/32-wizard-geography).
 
 | Without a template | With **Oases** |
 |---|---|
-| ![Land with streams, a river and a tunnel below the ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-off.webp) | ![The same land with fewer streams and three ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-on.webp) |
+| ![Land with rivers, a few streams and a tunnel below the ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-off.webp) | ![The same land with smaller rivers, fewer streams and a new pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-on.webp) |
 
-The land gets drier, so there are fewer streams. Small ponds appear in the dry land.
+The land gets drier, so the rivers are smaller and there are fewer streams. Small ponds appear in the dry land.
 
 | Without a template | With **Tidal caves** |
 |---|---|
-| ![Coasts with a few arms of the sea and two sea caves](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-off.webp) | ![The same coasts with many arms of the sea and a wide, branching sea cave](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-on.webp) |
+| ![A coast with a river mouth and three arms of the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-off.webp) | ![The same coast with a branching sea cave between two arms of the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-on.webp) |
 
-There are more arms of the sea in teal. The sea caves in purple are wider and have more side passages.
+A sea cave with side passages appears behind the coast, in purple. The arms of the sea, in teal, lie in other places.
 
 | Without a template | With **Sinking rivers** |
 |---|---|
-| ![A river with two streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-off.webp) | ![The same river with pink tunnels below the ground that end in a round hall](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-on.webp) |
+| ![A river with a few streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-off.webp) | ![The same river with pink tunnels below the ground that end in a round hall](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-on.webp) |
 
 Pink is a river below the ground. The round end is the hall with its lake. You see both through the hills.
 
-**Underground river** changes nothing on this map, because its pools lie in caves. Choose a cave layout in [Underground](/iris/studio/36-wizard-underground) and open **Region caves** there. The pools are the small blue spots on the floors of the caves. The view **Cave room** in [Hydrology](/iris/studio/60-hydrology) shows one of them up close.
+**Underground river** changes nothing on this map, because its pools lie in caves. Choose a cave layout in [Underground](/iris/studio/36-wizard-underground) and open **Region caves** there. The pools are the small blue spots on the floors of the caves. The picture **Cave room** in [Water](/iris/studio/60-hydrology) shows one of them up close.
 
 ### What they do to a river bed
 
-**Mountain stream** and **Winding river** also change what you see in a cut through the water. This is what Studio shows later in the [Hydrology](/iris/studio/60-hydrology) view:
+**Mountain stream** and **Winding river** also change what you see in a cut through the water. This is what Studio shows later under **Pack → [Water](/iris/studio/60-hydrology)**:
 
 | A stream | A stream with **Mountain stream** |
 |---|---|
@@ -176,13 +176,13 @@ And this is land that Iris made with them. You find these samples on the start p
 
 | Rolling hills, with **Winding river** | Continental, with **River delta** and **Sinking rivers** |
 |---|---|
-| ![A river that winds past cherry trees and through a walled town](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-rolling-hills.webp) | ![A wide river that splits into arms between wooded hills](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-continental.webp) |
+| ![A river that winds through green hills, with cherry trees, golden poplars and a walled town behind it](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-rolling-hills.webp) | ![A river that runs past a walled town into a wide sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-continental.webp) |
 
 | Archipelago, with **Tidal caves** | Frozen, with **Mountain stream** and **Sinking rivers** |
 |---|---|
-| ![Green islands with wide sandy coasts in a deep blue sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-archipelago.webp) | ![Snowy land with streams, small lakes and a frozen sea behind it](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-frozen.webp) |
+| ![Sandy islands in a deep blue sea, one of them with a forest and a walled town](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-archipelago.webp) | ![A snowy forest below a white mountain, between a frozen sea and a frozen lake](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-frozen.webp) |
 
-A switched-off template does not remove a kind of water. Iris then uses its own values. Land with rivers still gets some that sink into the ground, and a coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off in [Hydrology](/iris/studio/60-hydrology) after creating the project.
+A switched-off template does not remove a kind of water. Iris then uses its own values. Land with rivers still gets some that sink into the ground, and a coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off under **Pack → [Water](/iris/studio/60-hydrology)** after creating the project.
 
 All values of a template go into the `hydrology` part of `dimensions/<identifier>.json`. [Hydrology](/iris/36-rivers) lists every field.
 
@@ -195,15 +195,15 @@ All values of a template go into the `hydrology` part of `dimensions/<identifier
 
 1. Scroll to **Biome water policies**. There is one row for the starter biome and one for each biome you added in [Biomes](/iris/studio/33-wizard-regions-biomes).
 2. Click the choice in the row, which is **Inherit region** at the start.
-3. Choose **Wetlands**. More rain falls, so the rivers get wider, and there are more ponds.
-4. Choose **Oasis** the same way. The rivers and streams disappear, and many ponds take their place.
+3. Choose **Wetlands**. More rain falls, so the rivers get much wider.
+4. Choose **Oasis** the same way. The rivers and streams disappear, and ponds take their place.
 5. Choose **No local sources**. The biome is left without water of its own.
 
 | Inherit region | Wetlands | Dry uplands |
 |---|---|---|
-| ![A river, a few streams and two ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-inherit-region.webp) | ![A wide river, many streams and more ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-wetlands.webp) | ![A thin river and one stream, and no ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-dry-uplands.webp) |
+| ![Two rivers, a few streams and a pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-inherit-region.webp) | ![The same rivers, much wider, with more streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-wetlands.webp) | ![Thin rivers with hardly any streams, and no ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-dry-uplands.webp) |
 | **Oasis** | **No local sources** | **Headwaters** |
-| ![Many ponds and no streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-oasis.webp) | ![No water at all](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-no-local-sources.webp) | ![A wide river and a few streams, and no ponds](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-headwaters.webp) |
+| ![Four ponds and no streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-oasis.webp) | ![No water at all](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-no-local-sources.webp) | ![Wide rivers with a few streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/policy-headwaters.webp) |
 
 | Policy | What it does | Values it writes |
 |---|---|---|
@@ -231,7 +231,7 @@ A policy decides where water begins. A river that begins in a wet biome still fl
 
 | No sea biomes | With sea and shore biomes |
 |---|---|
-| ![Green hills with a river and streams, and no sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-off.webp) | ![The same hills between two seas with sandy beaches, and narrow arms of the sea that reach into the land](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-on.webp) |
+| ![Green hills with a river and streams, and no sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-off.webp) | ![The same hills beside a wide sea with a sandy beach and a small island, and a river that flows into the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-on.webp) |
 
 ![The Ocean and shore settings with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-panel.webp)
 
@@ -267,13 +267,13 @@ Each choice is a stack of blocks from the surface down, mixed at random. These p
 | ![A black beach](https://media.volmitsoftware.com/iris-assets/studio/wizard2/shore-volcanic-stone.webp) | ![A white beach](https://media.volmitsoftware.com/iris-assets/studio/wizard2/shore-glacial-shelf.webp) | ![A beach of sand mixed with gravel](https://media.volmitsoftware.com/iris-assets/studio/wizard2/shore-reef-bed.webp) |
 | Blackstone, basalt and some magma over smooth basalt and deepslate | Snow and packed ice over packed and blue ice, then stone | Sand, gravel and clay over sandstone |
 
-You can mix your own blocks later in [Palettes](/iris/studio/53-palettes).
+You can mix your own blocks later in [Materials](/iris/studio/53-palettes).
 
 ### A sea of lava
 
 | **Ocean water** | **Ocean lava** |
 |---|---|
-| ![A blue sea with a sandy beach](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-on.webp) | ![The same sea and its narrow arms filled with lava](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-lava.webp) |
+| ![A blue sea with a sandy beach](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-on.webp) | ![The same sea and the mouth of the river filled with lava](https://media.volmitsoftware.com/iris-assets/studio/wizard2/coast-lava.webp) |
 
 The rivers and ponds keep their own settings. The mouths of the rivers, the narrow arms of the sea and the sea caves fill with the same as the sea. For a world without any water, choose lava in all three places.
 
@@ -297,4 +297,4 @@ The height of the water comes from **Sea level** in [World settings](/iris/studi
 
 ## Change it later
 
-After **Create project**, all of this is in the [Hydrology](/iris/studio/60-hydrology) view (key `H`), with many more settings: width and depth of every river size, banks, water plants, waterfalls, caves under the sea. The button **Water templates** there offers the same eight templates. The sea and its beach are ordinary biomes, so their blocks and heights are in [Palettes](/iris/studio/53-palettes) and [Geography](/iris/studio/52-geography).
+After **Create project**, all of this is under **Pack → [Water](/iris/studio/60-hydrology)**, with many more settings: width and depth of every river size, banks, water plants, waterfalls, caves under the sea. The button **Water templates** there offers the same eight templates. The sea and its beach are ordinary biomes. Open them under **Pack → Biomes**, where **Design** has a tab [Materials](/iris/studio/53-palettes) for their blocks and a tab [Geography](/iris/studio/52-geography) for their heights.

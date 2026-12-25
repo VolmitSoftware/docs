@@ -2,15 +2,15 @@
 title: "Settings: Structures"
 description: "A building or village made of many pieces"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structures"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A structure file says how a building or a village is put together, from a start pool of pieces or from the rules of a layout. Biomes, regions and the dimension place it.
+A structure file says how a building or a village is put together, from a start pool of pieces or from the rules of a layout. Biomes, regions and the dimension place it. In Studio you find [structures](/iris/studio/63-jigsaw) under **Pack → Castles**, **Dungeons**, **Towns** or **Structures**, depending on their layout.
 
-Studio edits it in [Procedural](/iris/studio/56-procedural), [Jigsaw replay](/iris/studio/63-jigsaw) and [Jigsaw connections](/iris/studio/63-jigsaw). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Structures overview](/iris/18-structures-overview).
+Studio shows it in [Structures](/iris/studio/63-jigsaw) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Structures overview](/iris/18-structures-overview).
 
 ## Example {#example}
 

@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -29,7 +29,7 @@ overworld/
   dimensions/overworld.json      # root dimension, load key: overworld
   regions/*.json                 # frozen, hot, temperate, tropical, ...
   biomes/<folder>/*.json         # temperate/, hot/, carving/, vanilla/, ...
-  generators/*.json              # plain, mountain, ocean, rare-hills, ...
+  generators/*.json              # plain, woodland, mountain, rare-hills, ...
   loot/...                       # global-clutter, temperate/food, ...
   objects/...                    # .iob schematics
   procedural/...                 # recipes: trees/, buildings/, ruins/, ...
@@ -75,7 +75,7 @@ Save this complete biome as `packs/my-overworld/biomes/tutorial/meadow.json`:
     }
   ],
   "generators": [
-    { "generator": "plain", "min": 18, "max": 24 }
+    { "generator": "plain", "min": 34, "max": 40 }
   ],
   "decorators": ["snippet/decorator/flowers/wildflowers"]
 }
@@ -83,7 +83,7 @@ Save this complete biome as `packs/my-overworld/biomes/tutorial/meadow.json`:
 
 Every piece of this is chosen so the result is unmistakable in game:
 
-- `generators` reuses the fork's existing `generators/plain.json`, an `IRIS_DOUBLE` composite behind a `BILINEAR_STARCAST_9` interpolator. `min` 18 / `max` 24 instead of the 4-to-10 band the bundled plains uses. Those are offsets from `fluidHeight`, which the overworld sets to 50, so this meadow sits roughly 68 to 74 blocks up against ordinary plains at 54 to 60. The height difference is what makes it visible from a distance.
+- `generators` reuses the fork's existing `generators/plain.json`: wide level shelves from the `PLATEAU` style, blended into the neighbors by a `ROUND` interpolator. The band is `min` 34 and `max` 40, where the bundled plains use 7 to 23. Both numbers count from `fluidHeight`, which the overworld sets to 50, so this meadow lies between Y 84 and 90 and ordinary plains between Y 57 and 73. The height difference makes it visible from a distance.
 - `layers` are **thicknesses**, not Y coordinates: one block of grass over three blocks of dirt, with the dimension rock palette filling everything below.
 - `decorators` uses a snippet reference. Any field whose type is a snippet type accepts the string form `snippet/<type>/<name>`, and the fork already contains `snippet/decorator/flowers/wildflowers.json`.
 - `rarity` 1 makes it as common as the region's other biomes so you do not have to search for it later.
@@ -145,7 +145,7 @@ From `dimensions/overworld.json`:
 | `carving` | one deep-dark band at world Y -250 to -175 | Depth-banded cave biome |
 | `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 
-Also present: region/continental/biome noise styles, 11 noise ores that form the bedrock and stone bands, 33 dimension deposits, the `hydrology` block with its `water` and `lava` fluid profiles ([36 - Hydrology](/iris/36-rivers)), and a large body of per-biome tuning. Non-flat terrain generators set `surfaceDetail: 0.5` to halve local surface roughness without touching generator seeds; mirror that into the paired Underworld generators if you fork both.
+Also present: region/continental/biome noise styles, 11 noise ores that form the bedrock and stone bands, 33 dimension deposits, the `hydrology` block with its `water` and `lava` fluid profiles ([36 - Hydrology](/iris/36-rivers)), and a large body of per-biome tuning. The generators of flat and gentle land set `surfaceDetail: 0`, which removes bumps of one or two blocks; mirror a change of it into the paired Underworld generators if you fork both.
 
 Ore passes set `surfaceReplaceableBlocks` to `minecraft:stone`, so buried and cave-wall candidates keep their full host lists but an exterior terrain-surface candidate cannot replace soil, themed stone, glass, ice, or decorative strata. A biome can widen that with `surfaceOreReplaceableBlocks` — `["minecraft:stone", "minecraft:sand"]` permits sand exposure in that biome only.
 
@@ -169,12 +169,12 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 `biomes/temperate/plains.json` is a representative biome:
 
 - `derivative` and `vanillaDerivative` are both `minecraft:plains`
-- `generators` is `[{ "generator": "plain", "min": 4, "max": 10 }]`: 4 to 10 blocks above sea level
+- `generators` is `[{ "generator": "plain", "min": 7, "max": 23 }]`: 7 to 23 blocks above sea level
 - `layers` is one block of grass over two blocks of dirt, then mixed bands of coarse dirt and stone. The dimension rock palette fills below
 - `objects` lists `snippet/object-placer/...` files that place `clutter/...` and `trees/oak/...` keys, clutter at a chance of 1 percent or less
-- `decorators` mix grass with shared snippets. `snippet/decorator/flowers/meadow-mix-c0-004` varies its flowers with a `TRIOCTAVE_SIMPLEX` style and a `STATIC` fracture
+- `decorators` mix grass with shared snippets. `snippet/decorator/flowers/meadow-mix-c0-004` varies its flowers with a `SIMPLEX` style at 3 octaves and a `STATIC` fracture
 
-`generators/plain.json` is the height source both that biome and your meadow use: a single `IRIS_DOUBLE` composite layer behind a `BILINEAR_STARCAST_9` interpolator at horizontal scale 12.
+`generators/plain.json` is the height source both that biome and your meadow use: a `PLATEAU` layer at zoom 3 with a trace of `SIMPLEX` on top, behind a `ROUND` interpolator at horizontal scale 52.
 
 ## Edit terrain and content
 

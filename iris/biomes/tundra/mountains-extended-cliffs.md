@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest Cliffs"
 description: "Iris biome atlas entry for tundra/mountains-extended-cliffs in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,9 +22,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`faults` makes level blocks shifted up and down along long straight breaks. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `smooth-dunes` (97..132), `mountain` (8..14); combined authored contribution `105..146` blocks relative to fluid height.
+Both packs use the same generator links: `faults` (27..190); combined authored contribution `27..190` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -35,7 +35,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `tundra/mountains-extended-cliffs` | Cliff | 56 | 224 / 30 | 14 / 2.25 / 336 | 0.12 / 0.4 | `IRIS_HALF` / `SIMPLEX` |
+| `tundra/mountains-extended-cliffs` | Cliff | 44 | 160 / 48 | 5 / 2.25 / 336 | 0.2 / 1 | `SIMPLEX` / `SIMPLEX` |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.

@@ -2,14 +2,14 @@
 title: "Hydrology"
 description: "Rivers, streams, ponds, lakes, sea inlets, grottos, sinking rivers and cave pools that follow the terrain: the dimension's hydrology settings, wet and dry climate zones, terrain shaping, bank styles and materials"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-22T00:00:00.000Z
 ---
 Iris hydrology places water where rain would collect. Every hollow in the terrain fills until it spills, every column drains downhill to the sea, and the flow gathers into streams, rivers and major rivers that step down through every elevation. Hollows become ponds and lakes at their own height, streams link ponds into chains, the ground is reshaped into beds, shores and banks that hold the water in, and below the surface the sea runs inland through cliff coasts as flooded inlets while carved caves collect pools on their floors. The dimension owns the settings under `hydrology`, described on this page; regions and biomes adjust them with [`hydrologyPolicy`](/iris/36b-river-policy), and [36c - Water Inspection](/iris/36c-river-inspection) covers `/iris find river`, the Studio water view and validation.
 
-The [Hydrology](/iris/studio/60-hydrology) view of Iris Studio draws the water while you change it. The settings lists for [water](/iris/studio/settings/water) and [water below ground and at the coast](/iris/studio/settings/water-underground) have every key with its default and its limits.
+The [Water](/iris/studio/60-hydrology) editor of Iris Studio draws the water while you change it. The settings lists for [water](/iris/studio/settings/water) and [water below ground and at the coast](/iris/studio/settings/water-underground) have every key with its default and its limits.
 
 ## Workflow
 

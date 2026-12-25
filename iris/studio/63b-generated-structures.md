@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles and dungeons that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-24T20:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -33,7 +33,7 @@ Everything on this page happens in **Pack**. The structure and each of its build
 </div>
 
 1. Open **Pack** and click the plus, **New**.
-2. Click **Recipe** and type `Cottage` under **Name**.
+2. Click **Recipe** and type `Hill cottage` under **Name**.
 3. Click **Start with**, choose **Cottage** and click **Create**.
 4. The house opens in the **Design** tab. The small pictures are the eight variants of the recipe. Click one to look at it.
 5. Click the pencil beside **Storeys**, type `2` under **Minimum value** and `3` under **Maximum value**, and click **Apply Storeys**.
@@ -283,7 +283,7 @@ Villagers, guards and monsters come with the buildings. Give a room a piece of f
 
 The browser draws a picture of every object a structure names, and of the walls, rooms and corridors that Iris builds for it. The slider **Decay** above the pictures shows the objects older, and the file stays as it is.
 
-The plan itself comes from Iris, so it needs the [desktop app](/iris/studio/73-desktop-app). Open the project there, or click **Connect Iris** in the browser. The structure then appears as a whole:
+The plan itself comes from Iris, so it needs the [desktop app](/iris/studio/73-desktop-app). Open the project there, or [link your browser to the app](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). The structure then appears as a whole, in **Pack** and under **Views → Structures**:
 
 - **Footprint** shows it from above, **Textured model** in blocks.
 - **Outside** and **Level 1**, **Level 2** and so on show the floors of a dungeon.

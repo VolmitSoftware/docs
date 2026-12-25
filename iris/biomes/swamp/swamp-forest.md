@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Forest"
 description: "Iris biome atlas entry for swamp/swamp-forest in Overworld and Underworld"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,9 +22,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`fen` makes level shelves with small soft mounds. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (1..4); combined authored contribution `1..4` blocks relative to fluid height.
+Both packs use the same generator links: `fen` (6..10); combined authored contribution `6..10` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -70,7 +70,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 This child-only biome is selected from `swamp/swamp-forest`, not from a region list. Its rarity is `2`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
 
-**Shared terrain:** `plain` (-6..-7); combined authored contribution `-6..-7` blocks relative to fluid height.
+**Shared terrain:** `underwater` (-7..-6); combined authored contribution `-7..-6` blocks relative to fluid height. `underwater` makes soft hills and hollows on the bottom.
 
 - **Overworld:** `minecraft:swamp` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:brown_concrete_powder`, `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`; 1 object placement rule(s) drawing from 12 object key(s), including `trees/willow/t1`, `trees/willow/t2`, `trees/willow/t3`, `trees/willow/t4`, `trees/willow/t5`, `trees/willow/t6`, `trees/willow/t7`, and 5 more. 4 decorator rule(s) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:large_fern`.
 - **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`, `minecraft:nether_quartz_ore`; 1 object placement rule(s) drawing from 12 object key(s), including `underworld/warped/trees/willow/t1`, `underworld/warped/trees/willow/t2`, `underworld/warped/trees/willow/t3`, `underworld/warped/trees/willow/t4`, `underworld/warped/trees/willow/t5`, `underworld/warped/trees/willow/t6`, `underworld/warped/trees/willow/t7`, and 5 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`.

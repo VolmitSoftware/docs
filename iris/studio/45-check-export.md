@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -26,8 +26,8 @@ Click it to see the list.
 
 | Name | What it does |
 |---|---|
-| **Filter results** | Finds messages by file or word |
-| A message | Click it to go to the setting it is about |
+| **Filter results** | Finds messages by a name or a word |
+| A message | The upper line says what is wrong, the lower one where. Click it to go to that setting |
 | **Repair** | Helps with a [missing file](#repair-a-missing-file) |
 | The crossed-out eye | **Ignore warning**. Hides it until you close the project |
 | **Show ignored** | Shows the hidden ones, where **Restore warning** brings them back |
@@ -36,44 +36,44 @@ Errors cannot be ignored.
 
 ## Repair a missing file
 
-The most common error is a file that points at another file which is not there, for example because it was deleted.
+The most common error is a setting that names something which is not there, for example because it was deleted.
 
 <div class="studio-demo">
 <p><strong>Repair a region that lost a biome</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/repair-editor.webm" aria-label="Opening the error, choosing another biome and applying the replacement" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click the red sign. The message reads **… needs biomes/temperate/meadows.json**.
+1. Click the red sign. The message reads **Needs biome Meadows · Temperate**.
 2. Click **Repair**.
-3. Click **Choose replacement** and pick another biome, here `temperate/flower-forest`.
+3. Click **Choose replacement** and pick another biome, here **Temperate Flower Forest**.
 4. Click **Apply replacement**.
 
 ![The Repair reference panel](https://media.volmitsoftware.com/iris-assets/studio/workspace/repair-panel.webp)
 
 | Name | What it does |
 |---|---|
-| **Used by** | The places that point at the missing file |
-| **Update all … matching references** | Changes every place that points at it. It is there when more than one place does |
-| **Choose replacement** | Uses another file |
-| **Create missing resource** | Makes a file with the missing name. Everything that pointed at it works again |
+| **Used by** | The places that need the missing entry |
+| **Update all … matching references** | Changes every place that needs it. It is there when more than one place does |
+| **Choose replacement** | Uses something else |
+| **Create missing resource** | Makes a new entry with the missing name. Every place that needs it works again |
 
-If you deleted the file by mistake, **Undo** is quicker.
+If you deleted the entry by mistake, **Undo** is quicker.
 
 ## Errors and what to do
 
 | Message | What it means | What to do |
 |---|---|---|
-| **… needs …** | A setting names a file that does not exist | Click **Repair** |
-| **… needs a region** | A dimension has no region, so it has no land | Open the dimension and add an entry to `regions` |
-| **… needs land biomes** | A region has no biome for land | Open the region and add an entry to `landBiomes` |
-| **… must be one of …** | A number that is not allowed here | Click the message and choose one of the listed numbers |
+| **Needs …** | A setting names something that does not exist | Click **Repair** |
+| **Needs a region** | A dimension has no region, so it has no land | Open the dimension and add an entry to `regions` |
+| **Needs land biomes** | A region has no biome for land | Open the region and add an entry to `landBiomes` |
+| **Must be one of …** | A number that is not allowed here | Click the message and choose one of the listed numbers |
 | **Cannot read …** | The file is not valid JSON. This happens with packs that were edited by hand | Open the file in a text editor, fix the place it names and open the pack again |
-| **… must contain a JSON object** | The file is empty or holds something else | The same |
-| **… creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
+| **Must contain a JSON object** | The file is empty or holds something else | The same |
+| **Creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
 | **minPicked exceeds maxPicked** and similar | The smallest number is above the largest | Swap them or change one |
 | **logicalHeight must be between 0 and …**, **dimensionHeight needs a range …** | The height of the world, its logical height and the sea level do not fit together | Click the message, then **Edit build limits** |
 | **… is not a tunnel or cavern.** | An underground river needs a cave that is a tunnel or a cavern | Choose another cave |
-| A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Hydrology](/iris/studio/60-hydrology) explains the settings |
+| A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Water](/iris/studio/60-hydrology) explains the settings |
 | A message about `imageMaps` | A picture that shapes the land is missing or has the wrong type | Click it. See [Image maps](/iris/studio/59-image-maps) |
 
 ## Warnings and what to do
@@ -82,12 +82,12 @@ A warning never stops an export.
 
 | Message | What it means | What to do |
 |---|---|---|
-| **… Unlisted keys: …** | The file has settings that this version of Iris does not know. Iris ignores them | Nothing. If you typed the name yourself, look for a typing mistake |
-| **… has an unlisted value …** | A name that is not in the list, for example a creature of a mod | Check the spelling, or leave it if the mod is on the server |
-| **… is outside the suggested range** | The number is allowed but unusual | Look at the preview. If it looks right, leave it |
+| **Unlisted keys: …** | The entry has settings that this version of Iris does not know. Iris ignores them | Nothing. If you typed the name yourself, look for a typing mistake |
+| **Has an unlisted value …** | A name that is not in the list, for example a creature of a mod | Check the spelling, or leave it if the mod is on the server |
+| **Is outside the suggested range** | The number is allowed but unusual | Look at the preview. If it looks right, leave it |
 | **… is outside the block catalog** | Neither Minecraft nor a mod that Studio knows has a block of this name | Check the spelling or choose another block |
 | **… has no listed state …** | The block does not have this state, for example after you changed the block but not its states | Open the block and choose the state again |
-| **Unused resources refer to …** | A file that nothing uses points at a file that is missing | Delete the unused file or repair it |
+| **Unused resources refer to …** | Something that nothing uses needs a thing that is missing | Delete the unused entry or repair it |
 
 ## Project health
 
@@ -98,7 +98,7 @@ A warning never stops an export.
 | | Name | What it does |
 |---|---|---|
 | 1 | The buttons | The [ways to export](#export) your pack |
-| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with **Review issues** and **Inspect references** below |
+| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with the first ones and **Review issues** below |
 | 3 | **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants) |
 
 There can be more groups. Click one to see what is in it.
@@ -106,8 +106,8 @@ There can be more groups. Click one to see what is in it.
 | Group | What it lists |
 |---|---|
 | **Block compatibility** | Blocks and states that are not in the block catalog |
-| **Files with unlisted keys** | Files with settings that Iris does not know |
-| **Outside the dimension graph** | Files that no dimension uses. They do no harm, and they are in the ZIP |
+| **Unlisted keys** | Entries with settings that Iris does not know |
+| **Unused** | Everything that the dimension does not use. It does no harm, and it is in the ZIP |
 
 If you ignored warnings, **Manage ignored warnings** brings you to them.
 
@@ -151,7 +151,7 @@ The new folder `amber-hills` holds the pack with one commit on the branch `main`
 
 ## Region screenshot
 
-**Region screenshot** makes a picture of a piece of land, 512 × 512 blocks. It uses the region and the seed you have open in the [3D world](/iris/studio/51-world-3d).
+**Region screenshot** makes a picture of a piece of land, 512 × 512 blocks. To save the blocks and not only a picture, use [Download](/iris/studio/47-download-blocks) in the 3D world. It uses the region and the seed you have open in the [3D world](/iris/studio/51-world-3d).
 
 ![A region ready for its picture](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-screenshot.webp)
 

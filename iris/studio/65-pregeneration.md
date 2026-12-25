@@ -2,7 +2,7 @@
 title: "Iris Studio: Pregeneration"
 description: "Generate a square of chunks as a trial in the desktop app, and prepare a whole world on a server"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, pregeneration, chunks, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,25 +12,25 @@ Minecraft makes land in chunks. A chunk is a square of 16 by 16 blocks, from the
 
 There are two places for it:
 
-- **In Studio**, the view **Pregeneration** generates a small square of chunks with Iris as a trial. The chunks go into a temporary world that is thrown away afterwards. Use it to find out whether your dimension generates without errors.
+- **In Studio**, the page **Pregeneration** on the side **Iris** generates a small square of chunks with Iris as a trial. The chunks go into a temporary world that is thrown away afterwards. Use it to find out whether your dimension generates without errors.
 - **On a server**, a command makes the land of a real world and keeps it. Studio can [show and pause that job](#pregenerate-a-world-on-a-server).
 
 ## Try it in Studio
 
-This view needs the [desktop app](/iris/studio/73-desktop-app), because the app contains Iris itself. The browser shows **Use Studio desktop for batch generation.** and offers to [export the pack](/iris/studio/45-check-export) instead.
+This page needs the [desktop app](/iris/studio/73-desktop-app), because the app contains Iris itself. The browser shows **Pregeneration runs in Studio desktop.** and offers to [export the dimension](/iris/studio/45-check-export) instead.
 
 <div class="studio-demo">
 <p><strong>Generate 25 chunks as a trial</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/server/pregen-editor.webm" aria-label="Opening the Pregeneration view, setting the radius to 2, generating 25 chunks and cutting the middle one open" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/server/pregen-editor.webm" aria-label="Opening the Pregeneration page, setting the radius to 2, generating 25 chunks and cutting the middle one open" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pregeneration** under **Generation** in the list on the left, or press `F9`.
+1. Click **Iris** in the sidebar, then **Pregeneration**, or press `F9`.
 2. Type `2` in **Radius in chunks**. The button changes to **Generate 25 chunks**.
 3. Click **Generate 25 chunks**. **Cancel** takes the place of the button, and the line beside it counts the finished chunks.
-4. Wait for the message **Generated 25 isolated chunks**. It also tells you how many seconds it took.
+4. Wait for the message **Generated 25 chunks in …**. It tells you how many seconds it took.
 5. Studio shows the chunk in the middle. Type `70` in **Slice at Y** to cut off everything above that height.
 
-![The Pregeneration view with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/pregen.webp)
+![The Pregeneration page with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/pregen.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -38,7 +38,7 @@ This view needs the [desktop app](/iris/studio/73-desktop-app), because the app 
 | 2 | **Chunk X**, **Chunk Z** | The chunk in the middle of the square |
 | 3 | **Radius in chunks** | How many chunks to go in each direction from the middle |
 | 4 | **Generate** | Starts the trial. The number says how many chunks it makes |
-| 5 | The map | A sketch of your biomes, until there is a chunk to show |
+| 5 | The chunk | The one in the middle, as soon as the trial is finished |
 
 ### The fields
 
@@ -92,7 +92,7 @@ Divide the number of chunks by the chunks per second that your server reaches. A
 
 ### Watch, pause and end it
 
-- In Studio: [connect to the server](/iris/studio/70-connect-server) with `pregen=true` and open [Server diagnostics](/iris/studio/72-server-monitor). It shows the progress, the speed and the time left, with buttons to pause, resume and cancel.
+- In Studio: [connect to the server](/iris/studio/70-connect-server) with `pregen=true` and open [Monitor](/iris/studio/72-server-monitor) on the side **Iris**. It shows the progress, the speed and the time left, with buttons to pause, resume and cancel.
 - On the server: `/iris pregen status` shows the same numbers. `/iris pregen pause` holds the job and `/iris pregen resume` goes on. `/iris pregen stop` ends it after the chunks in progress.
 
 Finished land stays in the world. If you start the same command again later, Iris passes over the chunks that exist. [Pregeneration](/iris/07-pregeneration) in the Iris manual has the details.

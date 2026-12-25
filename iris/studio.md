@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -72,38 +72,49 @@ If you have never made a world before, start with [Your first dimension](/iris/s
 
 - [Workspace *Sidebar, tabs and panels*](/iris/studio/40-workspace)
 - [Change settings *Edit, add and remove values*](/iris/studio/41-edit-settings)
-- [Blocks and references *Pick blocks and link files*](/iris/studio/42-blocks-references)
+- [Blocks and references *Pick blocks and link entries*](/iris/studio/42-blocks-references)
 - [Search and history *Find things and go back*](/iris/studio/43-search-history)
 - [Projects and templates *Keep, copy and reuse work*](/iris/studio/44-projects-templates)
 - [Check and export *Issues, ZIP and other formats*](/iris/studio/45-check-export)
 - [Shortcuts *Keys and mouse*](/iris/studio/46-shortcuts)
+- [Download blocks *Buildings and land for WorldEdit*](/iris/studio/47-download-blocks)
 {.links-list}
 
 ## Views
 
-- [Maps *Biomes, regions, height and rivers from above*](/iris/studio/50-maps)
+The side **Views** shows what your pack makes. Nothing changes there. The views of materials, objects, structures, caves and image maps are on the pages of their editors below.
+
+- [Map *Biomes, regions, height and rivers from above*](/iris/studio/50-maps)
 - [3D world *Fly and walk through the land*](/iris/studio/51-world-3d)
-- [Geography *Arrange regions and biomes*](/iris/studio/52-geography)
-- [Palettes *The blocks of the ground*](/iris/studio/53-palettes)
-- [Objects *Trees, rocks and other models*](/iris/studio/54-objects)
-- [Object designer *Build and compare models*](/iris/studio/55-object-designer)
-- [Procedural *Recipes for trees and buildings*](/iris/studio/56-procedural)
-- [Blocks and mods *Every block, and blocks from mods*](/iris/studio/57-blocks-mods)
-- [Noise *Draw the shape of the land*](/iris/studio/58-noise)
-- [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
-- [Hydrology *Rivers, lakes and coasts in detail*](/iris/studio/60-hydrology)
-- [Entities and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
-- [Cave explorer *Look inside the ground*](/iris/studio/62-cave-explorer)
-- [Jigsaw *Assemble towns from pieces*](/iris/studio/63-jigsaw)
-- [Generated structures *Houses, villages, castles and dungeons from rules*](/iris/studio/63b-generated-structures)
-- [Pack references *What uses what*](/iris/studio/64-pack-references)
-- [Load views *Estimates of how much a pack places where*](/iris/studio/67-load-views)
+- [Noise atlas *Every noise as a picture and as land*](/iris/studio/68-noise-atlas)
+- [Load layers *Estimates of how much a pack places where*](/iris/studio/67-load-views)
 {.links-list}
 
-## Server and desktop app
+## Editors in Pack
 
+The side **Pack** changes things. Each page shows the editor and the view that belongs to it.
+
+- [Geography *Arrange regions and biomes*](/iris/studio/52-geography)
+- [Terrain shapes *Draw the shape of the land*](/iris/studio/58-noise)
+- [Noise designer *Mix several noises into one*](/iris/studio/69-noise-designer)
+- [Materials *The blocks of the ground*](/iris/studio/53-palettes)
+- [Water *Rivers, lakes and coasts in detail*](/iris/studio/60-hydrology)
+- [Caves *Look inside the ground and shape it*](/iris/studio/62-cave-explorer)
+- [Objects *Trees, rocks and other models*](/iris/studio/54-objects)
+- [Recipe editor *Build a model from parts*](/iris/studio/55-object-designer)
+- [Recipes *Trees, rocks and buildings that vary*](/iris/studio/56-procedural)
+- [Structures *Assemble villages from pieces*](/iris/studio/63-jigsaw)
+- [Generated structures *Houses, villages, castles and dungeons from rules*](/iris/studio/63b-generated-structures)
+- [Creatures and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
+- [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
+- [Blocks and mods *Every block, and blocks from mods*](/iris/studio/57-blocks-mods)
+- [Uses *What needs what*](/iris/studio/64-pack-references)
+{.links-list}
+
+## Iris, server and desktop app
+
+- [Iris checks *Let Iris make a chunk or a region*](/iris/studio/66-iris-checks)
 - [Pregeneration *Make the world ahead of time*](/iris/studio/65-pregeneration)
-- [Iris checks *Let Iris test the pack*](/iris/studio/66-iris-checks)
 - [Connect a server *Link Studio to your server*](/iris/studio/70-connect-server)
 - [Server changes *Compare and apply*](/iris/studio/71-server-changes)
 - [Server monitor *Watch the server from Studio*](/iris/studio/72-server-monitor)

@@ -2,7 +2,7 @@
 title: "Shorelines"
 description: "Paired atlas reference for 17 direct shoreline roots"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas, shore"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -66,7 +66,7 @@ These four share the Hot region but differ in surface mix and vegetation, so the
 
 The general-purpose sand shores split into an exposed ocean treatment and two temperate variants; the oak beach carries its own object and vegetation treatment.
 
-**`ocean/shore/beach`: Ocean Beach.** `ocean` maps to `-30..-20` relative to the dimension fluid height. Overworld uses `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`, decorates with `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, and 10 more, and places none declared. Underworld uses `minecraft:basalt`, `minecraft:blackstone`, decorates with `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:basalt`, and places none declared.
+**`ocean/shore/beach`: Ocean Beach.** `underwater` maps to `-30..-20` relative to the dimension fluid height. Overworld uses `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`, decorates with `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, and 10 more, and places none declared. Underworld uses `minecraft:basalt`, `minecraft:blackstone`, decorates with `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:basalt`, and places none declared.
 
 **`temperate/shore/beach`: Temperate Beach.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:sand`, `minecraft:sandstone`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, `minecraft:air`, decorates with `minecraft:turtle_egg`, `minecraft:stone_button`, `minecraft:air`, `minecraft:sugar_cane`, and places `clutter/bincluster1`. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`, decorates with `minecraft:magma_block`, `minecraft:polished_blackstone_button`, `minecraft:air`, `minecraft:basalt`, and places `underworld/basalt/clutter/bincluster1`.
 

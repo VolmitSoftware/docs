@@ -2,15 +2,15 @@
 title: "Settings: Entities"
 description: "A mob with its name, equipment and abilities"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, entities"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-An entity file describes a mob: what kind it is, what it is called, what it wears, and what it drops. Spawners then say where and when it appears.
+An entity file describes a mob: what kind it is, what it is called, what it wears, and what it drops. Spawners then say where and when it appears. Studio calls it a [creature](/iris/studio/61-entities-loot). You find it under **Pack → Creatures**.
 
-Studio edits it in [Entities and loot](/iris/studio/61-entities-loot). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
+Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
 
 ## Example {#example}
 
@@ -45,6 +45,7 @@ The file `entities/fox.json`:
 | **Glowing**<br>`glowing`{#glowing} | Gives the mob a glowing outline. | `true` or `false` | `false` |
 | **Gravity**<br>`gravity`{#gravity} | Whether the mob falls down. | `true` or `false` | `true` |
 | **Invulnerable**<br>`invulnerable`{#invulnerable} | When true, only players in creative mode can hurt the mob. | `true` or `false` | `false` |
+| **Fireproof**<br>`fireproof`{#fireproof} | Fire and lava do not hurt this entity. | `true` or `false` | `false` |
 | **Silent**<br>`silent`{#silent} | When true, the mob makes no sounds. | `true` or `false` | `false` |
 | **Pickup items**<br>`pickupItems`{#pickupItems} | Whether the mob can pick up items. | `true` or `false` | `false` |
 | **Removable**<br>`removable`{#removable} | Whether the mob disappears when no player is near, as Minecraft does with most mobs. [`keepEntity`](#keepEntity) overrides it. | `true` or `false` | `true` |

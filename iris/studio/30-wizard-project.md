@@ -2,7 +2,7 @@
 title: "Iris Studio: Design steps, Project and Foundation"
 description: "How the twelve design steps of a dimension work, and what the first two of them set"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, reference, design steps"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -27,26 +27,25 @@ If you have never made a dimension, follow [Your first dimension](/iris/studio/1
 6. Click **Back** to go one step back.
 7. Click **Review** to jump to the last step. **Create project** there makes the files.
 
-![The Project step with ten numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard/project.webp)
+![The Project step with nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard/project.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | The list of steps | Opens any step. The blue row is the step you are in |
-| 2 | **Dimension name** | The name for people. See [Project](#project) |
-| 3 | **Identifier** | The name for files and commands |
-| 4 | **Author** | Your name for the readme file of the pack |
-| 5 | **Description** | A sentence for the readme file of the pack |
-| 6 | **Next** | Opens the following step. From the second step on, **Back** stands beside it |
-| 7 | **Review** | Jumps to the last step from anywhere |
-| 8 | **Cancel** | Closes the steps and throws the design away |
-| 9 | The picture | Shows what you are designing. See [The picture on the right](#the-picture-on-the-right) |
-| 10 | The files | The main files that **Create project** is going to make, with your identifier in them |
+| 2 | **Dimension name** | The name of your dimension. See [Project](#project) |
+| 3 | **Author** | Your name for the readme file of the pack |
+| 4 | **Description** | A sentence for the readme file of the pack |
+| 5 | **Next** | Opens the following step. From the second step on, **Back** stands beside it |
+| 6 | **Review** | Jumps to the last step from anywhere |
+| 7 | **Cancel** | Closes the steps and throws the design away |
+| 8 | The picture | Shows what you are designing. See [The picture on the right](#the-picture-on-the-right) |
+| 9 | The facts | The foundation, the height of the world and the sea, and how many regions and biomes there are |
 
 Only the name is something you have to fill in. Every other setting has a start value, so you can go from **Project** to **Review** and still get a complete dimension.
 
 | Step | What you decide there |
 |---|---|
-| 1. **Project** | Name, identifier, author, description |
+| 1. **Project** | Name, author, description |
 | 2. **Foundation** | The landscape you start from |
 | 3. [**World settings**](/iris/studio/31-wizard-world) | Height of the world, sea level, sky |
 | 4. [**Geography**](/iris/studio/32-wizard-geography) | Height of the land, size of land and sea |
@@ -63,14 +62,7 @@ Only the name is something you have to fill in. Every other setting has a start 
 
 A field that is empty, or whose number is outside a fixed range such as 0 to 1, gets the line **Check this number** below it. For other rules, for example a mountain that is higher than the sky, a yellow sentence says what to change. The yellow sentences also name the fields to check. You see them in **World settings**, **Geography**, **Water** and **Review**. Until you solve it the picture shows a stock terrain sketch, and **Create project** waits.
 
-The name and the identifier have messages of their own. They stand below their fields in **Project** and again on **Review**:
-
-| Message | What to do |
-|---|---|
-| **Use at least two characters for the name.** | Type a name with two or more characters |
-| **Use 1–64 lowercase letters, digits, underscores or hyphens for the identifier.** | Take out capital letters, spaces and other signs |
-
-The picture works without a name, so you can look around first and choose the name at the end.
+The name has a message of its own, **Use at least two characters for the name.** It stands below the field in **Project** and again on **Review**. The picture works without a name, so you can look around first and choose the name at the end.
 
 ### What is kept when you leave
 
@@ -126,7 +118,7 @@ Below the picture stand the foundation, the lowest and the highest block of the 
 
 Maps and **3D** open at the place nearest to X 0, Z 0 where Studio finds enough land and several biomes. Another foundation or another **World seed** can open another place. After you have moved or zoomed the map once, it stays where you put it, in every step.
 
-> **Offline estimate** means that Studio draws the map itself, quickly, from your settings. Regions, biomes and seas have about the size and the share they get in the finished world. A single border, hill or river can lie in another place. Rivers, ponds and lakes are in **3D** and on the maps of the step [Water](/iris/studio/35-wizard-water). The map **Height** shows only the beds they cut into the land. The [desktop app](/iris/studio/73-desktop-app) shows the finished land.
+> **Iris** below a map means that the picture comes from the same calculation as the finished world. With the same seed, regions, biomes, coasts and hills lie where the map shows them. **Sketched rivers** behind it means that Studio drew the water itself, so a river can run somewhere else in the finished world. **No 3D terrain** means that the design has rock that hangs over or stands apart, and the picture leaves it out. Rivers, ponds and lakes are in **3D** and on the maps of the step [Water](/iris/studio/35-wizard-water). The map **Height** shows only the beds they cut into the land. The [desktop app](/iris/studio/73-desktop-app) shows the finished land with its rivers.
 {.is-info}
 
 ### 3D land
@@ -154,14 +146,15 @@ The first step names your dimension. Nothing here changes the land.
 
 | Name on screen | What it does | Start value and limits | What it affects | Where it is stored |
 |---|---|---|---|---|
-| **Dimension name** | The name people read, for example `Amber Hills` | Empty. At least 2 characters | The title of the project in Studio | `name` in `dimensions/<identifier>.json` |
-| **Identifier** | The name that files, commands and servers use, for example `amber-hills` | Follows the name until you type your own. 1 to 64 characters: small letters, digits, hyphens and underscores | The folder of the pack, the name of the ZIP and the name of the dimension file | The file name `dimensions/<identifier>.json` |
+| **Dimension name** | The name people read, for example `Amber Hills` | Empty. At least 2 characters | The title of the project in Studio, and its identifier | `name` in `dimensions/<identifier>.json` |
 | **Author** | Who made it | Empty. Optional | Only the readme | `README.txt` |
 | **Description** | What it is | Empty. Optional | Only the readme | `README.txt` |
 
 `README.txt` is made only when you fill in **Author** or **Description**. Iris does not read it. It is for the people you give the pack to.
 
-> Choose the identifier with care. A server remembers a world together with the identifier of its dimension, so a different identifier means a different dimension. The name can change at any time.
+Studio makes the *identifier* from the name: `Amber Hills` becomes `amber-hills`. Files, commands and servers use it. It is the folder of the pack, the name of the ZIP and the name of the dimension file.
+
+> Choose the name with care. A server remembers a world together with the identifier of its dimension, so a different identifier means a different dimension. After **Create project** you can still change the name that players read, and the identifier stays. See [Rename a project](/iris/studio/44-projects-templates#rename-a-project).
 {.is-warning}
 
 ## Foundation
@@ -185,13 +178,13 @@ All pictures show 512 by 512 blocks generated by Iris. *Regions* in this table a
 | Foundation | Picture | What it contains |
 |---|---|---|
 | **Blank** | ![Blank: a flat field of grass](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-blank.webp =300x) | "Four starter resources". A flat field of grass on stone, 96 blocks above the sea. One region, one biome, no caves, trees or water. It has no ores until you change something about the land, see [Deposits](/iris/studio/34-wizard-materials#deposits). For building everything yourself |
-| **Rolling hills** | ![Rolling hills: cherry trees, redwoods and a winding river](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-rolling-hills.webp =300x) | "Orchards and redwood foothills". Gentle grass hills with **Golden orchards** and **Redwood foothills**, and a winding river. No caves |
-| **Desert** | ![Desert: red mesas, orange sand and a lake](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-desert.webp =300x) | "Sand dunes over sandstone". Dunes with **Oasis country** and **Painted mesas**. Caves with pillars, very little rain |
-| **Frozen** | ![Frozen: snow mountains and ice](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-frozen.webp =300x) | "Glaciers and packed ice". Snow ridges with **Blue ice fields** and **Winter pines**. Caves, a mountain stream, rivers that sink into the ground, an ocean with shores |
-| **Volcanic** | ![Volcanic: dark basalt ridges with lava](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-volcanic.webp =300x) | "Basalt ridges and lava basins". Dark ridges with overhanging rock, **Cinder highlands** and **Magnetic badlands**. The ocean is lava. Magma tubes underground |
+| **Rolling hills** | ![Rolling hills: cherry trees, an orange forest, a walled town and a winding river](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-rolling-hills.webp =300x) | "Orchards and redwood foothills". Gentle grass hills with **Golden orchards** and **Redwood foothills**, and a winding river. No caves |
+| **Desert** | ![Desert: pale dunes with a walled town beside a lake](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-desert.webp =300x) | "Sand dunes over sandstone". Dunes with **Oasis country** and **Painted mesas**. Caves with pillars, very little rain |
+| **Frozen** | ![Frozen: white mountains, a snowy forest and ice on the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-frozen.webp =300x) | "Glaciers and packed ice". Snow ridges with **Blue ice fields** and **Winter pines**. Caves, a mountain stream, rivers that sink into the ground, an ocean with shores |
+| **Volcanic** | ![Volcanic: dark ridges around a sea of lava](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-volcanic.webp =300x) | "Basalt ridges and lava basins". Dark ridges with overhanging rock, **Cinder highlands** and **Magnetic badlands**. The ocean is lava. Magma tubes underground |
 | **Archipelago** | ![Archipelago: wooded islands with wide beaches](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-archipelago.webp =300x) | "Sandy islands and deep ocean". Mostly water, with small islands. **Coral keys**, **Bamboo headwaters** and **Willow floodplain**, tidal caves at the coast |
-| **Standard Overworld** | ![Standard Overworld: sea, a white peak and a pink forest](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-standard-overworld.webp =300x) | "Five climates and carved valleys". The closest to a normal Minecraft world: **Golden orchards**, **Redwood foothills**, **Willow floodplain**, **Alpine divide**, **Bamboo headwaters**, caves, rivers, an ocean with shores and extra trees |
-| **Continental** | ![Continental: rivers, a tall forest and a white mountain](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-continental.webp =300x) | "Vast landmasses and coasts". Large continents and large oceans with **Alpine divide**, **Redwood foothills**, **Painted mesas** and **Willow floodplain**. Caves, river deltas |
+| **Standard Overworld** | ![Standard Overworld: a pink and an orange forest between two bays](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-standard-overworld.webp =300x) | "Five climates and carved valleys". The closest to a normal Minecraft world: **Golden orchards**, **Redwood foothills**, **Willow floodplain**, **Alpine divide**, **Bamboo headwaters**, caves, rivers, an ocean with shores and extra trees |
+| **Continental** | ![Continental: a coast with tall trees and a river that passes a walled town](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-continental.webp =300x) | "Vast landmasses and coasts". Large continents and large oceans with **Alpine divide**, **Redwood foothills**, **Painted mesas** and **Willow floodplain**. Caves, river deltas |
 | **Skylands** | ![Skylands: meadows floating over low hills](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-skylands.webp =300x) | "Floating meadows over low hills". Low hills with islands in the sky above them. **Windcut spires** and **Bloomspire groves**. No ocean and no caves |
 | **Cavernous** | ![Cavernous: mushroom land with a field of blue and white crystals, the roof cut away](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-cavernous.webp =300x) | "Pillar halls and a vaulted roof". A world with a rock roof over the land. **Giant mushroom beds**, **Amethyst terraces** and **Magnetic badlands**, moss on deepslate, mushroom caves |
 | **Tropical** | ![Tropical: jungle, beaches and a town by the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard/foundation-tropical.webp =300x) | "Jungle canopy and warm shores". Islands and peninsulas with **Bamboo headwaters**, **Coral keys**, **Cinder highlands** and **Willow floodplain**. High jungle trees, wide beaches, much rain, rivers and caves |
@@ -207,14 +200,14 @@ The start values that differ most:
 | **Desert** | 4 to 42 | 0.94 | 1 | sand, sandstone | 3 / 18 |
 | **Frozen** | 10 to 78 | 0.68 | 1 | snow block, stone | 3 / 18 |
 | **Volcanic** | 8 to 116 | 0.68 | 1 | basalt, blackstone | 3 / 21 |
-| **Archipelago** | 1 to 27 | 0.31 | 0.48 | sand, stone | 4 / 30 |
+| **Archipelago** | 1 to 27 | 0.31 | 0.48 | sand, stone | 4 / 29 |
 | **Standard Overworld** | 2 to 36 | 0.68 | 1 | grass block, stone | 6 / 47 |
 | **Continental** | 4 to 68 | 0.83 | 2.6 | grass block, stone | 5 / 39 |
 | **Skylands** | 3 to 14 | 1 | 1 | grass block, stone | 3 / 12 |
 | **Cavernous** | 6 to 31 | 1 | 1 | moss block, deepslate | 4 / 30 |
-| **Tropical** | 1 to 49 | 0.57 | 0.81 | grass block, stone | 5 / 39 |
+| **Tropical** | 1 to 49 | 0.57 | 0.81 | grass block, stone | 5 / 38 |
 | **Fantasy** | 18 to 108 | 0.68 | 1.6 | moss block, calcite | 5 / 30 |
-| **Underworld** | 1 to 43 | 0.54 | 1 | crimson nylium, netherrack | 5 / 37 |
+| **Underworld** | 1 to 43 | 0.54 | 1 | crimson nylium, netherrack | 5 / 41 |
 
 The heights are those of the starter biome. The ready-made regions bring mountains, valleys and trees of their own. If you add one to **Blank**, its starter biome changes from the flat field to gentle hills, 3 to 32 blocks above the sea. [Geography](/iris/studio/32-wizard-geography) explains **Land chance** and **Terrain scale**.
 

@@ -2,18 +2,18 @@
 title: "Settings: Mods"
 description: "A list of changes to the rest of a pack"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, mods"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A mod file lists changes to a pack in one place: biomes to add or swap, objects to take out, another water level. Studio can write and check these files.
+A mod file lists changes to a pack in one place: biomes to add or swap, objects to take out, another water level. Studio can write and check these files. You find them under **Pack → Mods**, see [Blocks and mods](/iris/studio/57-blocks-mods).
 
 > Iris reads the files in `mods`, but it does not apply them when it generates a world. Change the biomes, regions and dimensions themselves when you want to see a result.
 {.is-warning}
 
-Studio edits it in [Blocks and mods](/iris/studio/57-blocks-mods). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Concepts and pack layout](/iris/05-concepts-pack-layout).
+Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Concepts and pack layout](/iris/05-concepts-pack-layout).
 
 ## Example {#example}
 

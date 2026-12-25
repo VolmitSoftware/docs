@@ -2,7 +2,7 @@
 title: "Iris Studio: Connect to a server"
 description: "Open the pack of a running server in Studio with a one-time code"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, server, pairing"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -28,7 +28,7 @@ You need the server, a pack in its `plugins/Iris/packs` folder and either the se
 2. Get the code:
    - **As a player**, click the first chat message, **Copy the Studio code for pine-coast**. That copies the code. The second message opens Studio in your browser.
    - **In the console**, look for the line that begins with `Studio code for pine-coast saved to`. It names a file such as `Iris/studio-1234567890.pair` in the `plugins` folder.
-3. On the start page of Studio, click **Connect to server**. If a project is open, click **Projects** (the folder at the top left) first.
+3. On the start page of Studio, click **Connect to server**. If a project is open, click **Iris** in the sidebar, then **Connection**, and **Connect to server** there. Studio keeps the open project.
 4. Paste the code into **Studio code**, or click **Open .pair file** and choose the file from the console.
 5. Check what Studio shows about the code: the pack, the address and what this connection is allowed to do.
 6. Click **Open server draft**. If the browser asks whether the page may reach devices on your local network, allow it.
@@ -64,7 +64,7 @@ You decide this on the server when you make the code. Add the words to the comma
 
 | Add to the command | Studio shows | What it allows | Who can make the code |
 |---|---|---|---|
-| nothing | **Read only** | Copy the pack, look for changes on the server and read the [diagnostics](/iris/studio/72-server-monitor) | The console and players with `iris.all` |
+| nothing | **Read only** | Copy the pack, look for changes on the server and watch it on the page [Monitor](/iris/studio/72-server-monitor) | The console and players with `iris.all` |
 | `pregen=true` | **Pregeneration control** | Also pause, resume and cancel a running [pregeneration](/iris/studio/01-concepts#pregeneration) | The console and players with `iris.all` |
 | `apply=true` | **Apply enabled** | Also write reviewed changes into the pack on the server | The console only |
 | `apply=true pregen=true` | **Apply and pregeneration control** | Both | The console only |
@@ -126,24 +126,28 @@ Iris answers on this port only while a code or a connection is open. If your hos
 
 ## While you are connected
 
-The bottom line of the workspace shows **Server snapshot**. Click it to see the connection:
+Click **Iris** in the sidebar. The first line says **Server** and the name of the pack, and three pages belong to it:
 
-![The Server snapshot panel with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/snapshot.webp)
+| Page | What it does |
+|---|---|
+| **Connection** | Shows the server, what this connection may do and when it ends. It lasts one hour. **Disconnect** is here too |
+| **Server changes** | Compares your draft with the pack on the server and sends your changes. See [Changes on a server](/iris/studio/71-server-changes) |
+| **Monitor** | Shows what Iris is doing on the server. See [Watch a server](/iris/studio/72-server-monitor) |
+
+![The page Server changes with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/snapshot.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | Address | The server you are connected to |
-| 2 | Access and end | What the connection may do and when it ends. It lasts one hour |
-| 3 | **Revision** | A short name for the state of the pack that you copied. Any change to a file on the server gives another one |
-| 4 | **Check for updates** | Compares your draft with the pack on the server. See [Changes on a server](/iris/studio/71-server-changes) |
-| 5 | **Disconnect** | Ends the connection. Your draft stays open |
-| 6 | **Server diagnostics** | Shows what Iris is doing. See [Watch a server](/iris/studio/72-server-monitor) |
+| 1 | Pack and address | The pack and the server you are connected to |
+| 2 | **Revision** | A short name for the state of the pack that you copied. Any change to a file on the server gives another one. The number of your own changes stands beside it |
+| 3 | **Check for updates** | Asks the server whether somebody changed the pack |
+| 4 | **Review Apply** | Shows what you would send. It is there when the connection may write and you changed something |
 
-Two more lines appear when they matter. If Iris and Studio have different versions, the panel shows both versions. Everything except applying still works. **Blocks not read** names plugins whose blocks Iris could not list.
+Two more lines appear when they matter. If Iris and Studio have different versions, the page shows both versions. Everything except applying still works. **Blocks not read** names plugins whose blocks Iris could not list.
 
 ## End the connection
 
-- In Studio, click **Server snapshot**, then **Disconnect**. Studio answers **Disconnected. Your local draft is still open.**
+- In Studio, open **Iris → Connection** and click **Disconnect**. Studio answers **Disconnected. Your local draft is still open.**
 - Closing the project also ends it. So does the hour running out.
 - On the server, run `/iris studio editor stop=true`. The server answers **Studio link closed.**
 

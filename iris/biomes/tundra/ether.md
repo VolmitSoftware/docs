@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Ether"
 description: "Iris biome atlas entry for tundra/ether in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,9 +22,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`upland` makes broad level shelves with small bumps. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `smooth-dunes` (52..60); combined authored contribution `52..60` blocks relative to fluid height.
+Both packs use the same generator links: `upland` (29..57); combined authored contribution `29..57` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -35,8 +35,8 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `tundra/ether` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `IRIS_HALF` / None |
-| `tundra/taiga-extended` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
+| `tundra/ether` | Forest | 24 | 128 / 44 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `tundra/taiga-extended` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -67,7 +67,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 This child-only biome is selected from `tundra/ether`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `13` of `14` slots (92.86%); later child hops are resolved separately.
 
-**Shared terrain:** `smooth-dunes` (45..97), `mountain` (8..14); combined authored contribution `53..111` blocks relative to fluid height.
+**Shared terrain:** `steppe` (20..42), `old-hills` (0..96); combined authored contribution `20..138` blocks relative to fluid height. `steppe` makes level shelves with low, stretched hills. `old-hills` adds wide, smooth hills.
 
 - **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 6 object placement rule(s) drawing from 35 object key(s), including `clutter/grave1`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, and 28 more. 8 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:wither_rose`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:large_fern`, `minecraft:tall_grass`, and 3 more.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 6 object placement rule(s) drawing from 35 object key(s), including `underworld/soul/clutter/grave1`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, and 28 more. 9 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.

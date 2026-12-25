@@ -2,14 +2,14 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A biome supplies terrain height, materials, decoration, placement and entity spawning. Files live at `biomes/<loadKey>.json`. Regions list root biomes. Roots can nest children, swap themselves out under carvings, and publish custom datapack biomes for colors, tags and mob spawns.
 
-In Iris Studio, [Geography](/iris/studio/52-geography) sets where a biome lies and [Palettes](/iris/studio/53-palettes) sets its blocks, both next to a picture of the result. The settings list for [biomes](/iris/studio/settings/biomes) has every key with its default and its limits.
+In Iris Studio, [Geography](/iris/studio/52-geography) sets where a biome lies and [Materials](/iris/studio/53-palettes) sets its blocks, both next to a picture of the result. The settings list for [biomes](/iris/studio/settings/biomes) has every key with its default and its limits.
 
 ## Biome selection and content
 
@@ -20,7 +20,7 @@ The biome fields control terrain shape, materials, and placed content:
 ```
 column (x, z)
   |
-  generators[]  ->  terrain height Y   (each link maps 0..1 noise into min..max, relative to fluidHeight)
+  generators[]  ->  terrain height Y   (each link maps noise into min..max, relative to fluidHeight)
   |
   terrain3D     ->  optional solid spans, overhangs and fissures around that height
   |
@@ -129,13 +129,13 @@ To stack a rare feature on top of a base shape, use two links with different gen
 ```json
 {
   "generators": [
-    { "generator": "smooth-dunes", "max": 12, "min": 5 },
-    { "generator": "rare-hills", "max": 40, "min": 0 }
+    { "generator": "woodland", "max": 29, "min": 7 },
+    { "generator": "rare-hills", "max": 44, "min": 0 }
   ]
 }
 ```
 
-Observable result: rolling dunes 5-12 above water, with occasional hills adding up to another 40. The bands add, so the biome's full range is 5 to 52. How the two shapes combine depends on their generators' interpolators. See [14 - Generators & Noise](/iris/14-generators-noise).
+Observable result: level shelves 7 to 29 blocks above water, with occasional hills adding up to another 44. The bands add, so the biome's full range is 7 to 73. Each link keeps its own shape and range, whatever interpolator the two generators use. See [14 - Generators & Noise](/iris/14-generators-noise).
 
 ## Volumetric biome terrain
 
@@ -174,7 +174,7 @@ Observable result: the surface sits 10 to 32 blocks below the water line. The co
   "vanillaDerivative": "minecraft:forest",
   "children": ["temperate/oak-forest-extended"],
   "childShrinkFactor": 1.5,
-  "childStyle": { "style": "CELLULAR_IRIS_DOUBLE" }
+  "childStyle": { "style": "CELLULAR_IRIS" }
 }
 ```
 
@@ -237,7 +237,7 @@ That is why a sea biome with `vanillaDerivative: "minecraft:plains"` gets no oce
 |-------|------|---------|--------------|
 | `children` | keys or weighted biomes | empty | Biome variants. Only lists made entirely of keys allow cycles through other biomes. A column resolves at most four child hops. Do not also list these in a region. |
 | `childShrinkFactor` | double | `1.5` | Scales the child selection noise. Higher means smaller child patches inside the parent. Useful range is roughly 1 to 3. |
-| `childStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Shape of the child patches. Cellular styles give distinct blobs. Simplex gives soft gradients. |
+| `childStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Shape of the child patches. Cellular styles give distinct blobs. Simplex gives soft gradients. |
 | `carvingBiome` | string | `""` | Registers the referenced biome as reachable so its custom identity and spawn mappings exist. It does **not** select a cave biome at runtime. Cave pick is region `caveBiomes` or dimension `carving[]`. See [15 - Caves & Carving](/iris/15-caves-carving) |
 | `caveMinDepthBelowSurface` | int 0-256 | `0` | When this biome is used as a cave biome, shallow columns fall back to the surface biome. The cutoff is this many blocks below the terrain surface. Raise it to keep a deep-cave palette out of shallow openings. |
 | `hydrologyPolicy` | `IrisHydrologyPolicy` or null | inherit | Adjusts the region and dimension hydrology policy wherever this biome is selected: rainfall, pond density, climate zones and their wetness bounds, stream and pond permissions, fluid, water plants, shore biomes, and, for a cave biome, its cave pools and crevasses. Unset values inherit from the biome this one grows inside as a child, then from the region and the dimension, and this biome's children inherit the values it sets; an explicitly empty `shoreBiomes` list clears the inherited list. See [36b - Hydrology Policy](/iris/36b-river-policy). |
@@ -248,13 +248,13 @@ Type: `IrisBiomeGeneratorLink`, available as the `generator-layer` snippet.
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `generator` | string | `"default"` | Load key under `generators/`. A missing or blank key resolves to `default`. An unresolvable key falls back to an empty generator, which contributes zero height. |
+| `generator` | string | `"default"` | Load key under `generators/`. A missing or blank key resolves to `default`. A key that no file matches falls back to an empty generator with noise 0, so the biome lies flat at the `min` of the link. |
 | `min` | int -2032..2032 | `0` | Bottom of this link height band, in blocks relative to `fluidHeight`. Required. A land biome whose links' `min` values add up to less than `0` keeps its own biome below the water line; see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line). |
 | `max` | int -2032..2032 | `0` | Top of the band. Required. |
 
-Each link clamps its generator output to 0..1 and maps it into `min`..`max`. Multiple links add, so a biome's total band is the sum of its links' bands. The final column height is clamped to the dimension's usable range.
+Each link maps its generator output into `min`..`max`: 0 lands at `min` and 1 at `max`. Nothing cuts off a value outside 0 to 1, so a generator with an `opacity` above 1 can rise past `max`. Multiple links add, so a biome's total band is the sum of its links' bands. The final column height is clamped to the dimension's usable range.
 
-The generator raw 0..1 shape and the band are combined through the generator interpolator. That interpolator is also what blends this biome heights into its neighbors. Generators that share an interpolator are averaged together. Generators with distinct interpolators add as independent layers. That behavior and its tuning live in [14 - Generators & Noise](/iris/14-generators-noise).
+Each generator fills its own band with its own noise, and the bands of all links are added. The `interpolator` of a generator blends its band into the neighboring biomes. A neighbor that does not link the generator counts as a band of 0 to 0. See [14 - Generators & Noise](/iris/14-generators-noise).
 
 ### Layers (block palettes)
 
@@ -413,7 +413,7 @@ A floating target does not need to be listed in a region. Iris registers every b
 |-------|-----------------|--------------|
 | `biome` | `""` | Target biome key. Empty, missing, or the parent own key means reuse the parent. |
 | `rarity` | `1` (1-512) | Relative share when several entries compete for a column. Lower is more common. |
-| `footprintStyle` | `SIMPLEX` | 2D outline noise. `CELLULAR` gives angular shards. `VASCULAR` gives branching strips. `FRACTAL_FBM_SIMPLEX` gives large irregular blankets. Fracture it for swirled silhouettes. |
+| `footprintStyle` | `SIMPLEX` | 2D outline noise. `CELLULAR` gives angular shards. `VASCULAR` gives branching strips. `CLOUDS` gives large irregular blankets. Fracture it for swirled silhouettes. |
 | `footprintThreshold` | `0.5` (0-1) | Minimum footprint sample that counts as island. `0.0` is a continuous sky blanket. `0.8` is sparse scattered islands. `1.0` produces nothing. |
 | `pickerStyle` | `SIMPLEX` | Chooses which entry owns a column when entries are not merged. Use a large zoom so each entry owns broad coherent regions. |
 | `altitudeStyle` | `SIMPLEX` | Varies the island base between the two height bounds. Large zoom keeps one island at one altitude. |
@@ -433,7 +433,7 @@ A floating target does not need to be listed in a region. Iris registers every b
 | `maxTopHeight` | `40` (0-512) | Ceiling on how far the top rises above the base. |
 | `topShapeStyle` | `SIMPLEX` | Heightmap used when the mode is `NOISE`. |
 | `topShapeAmp` | `1` (0-1) | Scales that noise-driven profile down. |
-| `bottomStyle` | `SIMPLEX` | Underside noise. `VASCULAR` gives drippy roots. `FRACTAL_RM_SIMPLEX` crystalline spikes. `PERLIN` smooth bowls. |
+| `bottomStyle` | `SIMPLEX` | Underside noise. `VASCULAR` gives drippy roots. `FRACTAL_RM_SIMPLEX` crystalline spikes. `SIMPLEX` smooth bowls. |
 | `bottomDepthMin` / `bottomDepthMax` | `4` / `20` (0-512) | Tail depth range below the base. |
 | `bottomExponent` | `1` (0.1-8) | Bias on tail depth. Above 1 makes deep tails rare spikes. Below 1 makes most of the underside deep. |
 | `maxThickness` | `96` (1-512) | Hard cap on total top-to-bottom thickness. |
@@ -499,7 +499,7 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
   "rarity": 2,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
-  "generators": [{ "min": 4, "max": 10, "generator": "plain" }],
+  "generators": [{ "min": 7, "max": 23, "generator": "plain" }],
   "biomeStyle": { "style": "SIMPLEX" },
   "wall": { "palette": [{ "block": "minecraft:stone" }, { "block": "minecraft:andesite" }] },
   "layers": [
@@ -512,7 +512,7 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
 }
 ```
 
-A shallow 4-10 band. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `objects` and `terrain3D`.
+A shallow band 7 to 23 blocks above the water. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `objects` and `terrain3D`.
 
 ### Parent with a child and a custom biome — `biomes/temperate/oak-forest.json`
 
@@ -529,8 +529,8 @@ A shallow 4-10 band. Four layers ending in a thick speckled dirt/stone blend so 
   }],
   "children": ["temperate/oak-forest-extended"],
   "generators": [
-    { "generator": "smooth-dunes", "max": 12, "min": 5 },
-    { "generator": "rare-hills", "max": 40, "min": 0 }
+    { "generator": "woodland", "max": 29, "min": 7 },
+    { "generator": "rare-hills", "max": 44, "min": 0 }
   ]
 }
 ```

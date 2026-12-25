@@ -2,14 +2,14 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A named cave is a JSON file under `caves/`. A dimension, region or biome lists the files to use. Noise profiles carve the underlying cave network. Tunnels and caverns open more space within it. Cave biomes supply floor, ceiling and wall materials, decorations and objects.
 
-The [Cave explorer](/iris/studio/62-cave-explorer) of Iris Studio shows a cave from the side and from the inside while you change it. The settings list for [caves](/iris/studio/settings/caves) has every key with its default and its limits.
+The [cave editor](/iris/studio/62-cave-explorer) of Iris Studio shows a cave from the side and from the inside while you change it. The settings list for [caves](/iris/studio/settings/caves) has every key with its default and its limits.
 
 ## Make a cave with pillars
 

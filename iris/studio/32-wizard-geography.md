@@ -2,7 +2,7 @@
 title: "Iris Studio: Geography"
 description: "Height of the land, size of land and sea, and the seeds, with pictures of what every value does"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, reference, design steps, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -189,9 +189,9 @@ The step covers the whole world with a few numbers. After **Create project** you
 | You want | Where |
 |---|---|
 | Different heights for each biome, ready-made shapes such as mesas and coastal cliffs | [Geography](/iris/studio/52-geography) in the workspace |
-| Bigger or smaller regions and biomes | **Region zoom** and **Land biome zoom** in the same view |
+| Bigger or smaller regions and biomes | **Region zoom** and **Land biome zoom** in the same place |
 | Overhanging rock and arches | [Terrain in the course](/iris/studio/12-course-terrain) |
-| Your own noise, the random pattern behind the hills | [Noise](/iris/studio/58-noise) |
+| Your own noise, the random pattern behind the hills | [Terrain shapes](/iris/studio/58-noise) |
 | A world drawn from a picture | [Image maps](/iris/studio/59-image-maps) |
 
 [Biomes](/iris/13-biomes#height-generators) in the Iris guide explains how the heights of neighboring biomes blend into each other.

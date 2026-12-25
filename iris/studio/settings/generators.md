@@ -2,15 +2,15 @@
 title: "Settings: Generators"
 description: "The noise that makes hills, plains and sea floors"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, generators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A generator is noise that makes the ground go up and down. Biomes use it by name and decide how high it reaches, so one generator can serve a flat biome and a mountain.
+A generator is noise that makes the ground go up and down. Biomes use it by name and decide how high it reaches, so one generator can serve a flat biome and a mountain. Studio calls it a [terrain shape](/iris/studio/58-noise). You find it under **Pack → Terrain shapes**.
 
-Studio edits it in [Noise](/iris/studio/58-noise). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
+Studio shows it in [Noise atlas](/iris/studio/68-noise-atlas) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
 
 ## Example {#example}
 
@@ -20,7 +20,7 @@ The file `generators/rolling.json`:
 {
   "seed": 7,
   "zoom": 2,
-  "interpolator": {"function": "HERMITE", "horizontalScale": 12},
+  "interpolator": {"function": "ROUND", "horizontalScale": 12},
   "composite": [
     {"style": {"style": "SIMPLEX"}, "opacity": 1, "zoom": 1.5},
     {"style": {"style": "SIMPLEX"}, "opacity": 0.25, "zoom": 0.3, "seed": 3}
@@ -40,7 +40,7 @@ The file `generators/rolling.json`:
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Seed**<br>`seed`{#seed} | A number that makes this generator different from others with the same settings. | Whole number | **Required.** Starts as `1` |
-| **Interpolator**<br>`interpolator`{#interpolator} | How this generator is blended where biomes with different heights meet. | [Blending](/iris/studio/settings/noise#interpolator) | **Required.** Starts as `{"function": "BILINEAR_STARCAST_6", "horizontalScale": 7}` |
+| **Interpolator**<br>`interpolator`{#interpolator} | How far and how smoothly the height range of this generator fades into biomes that give it another range or do not use it. Every generator keeps its own range and noise, whatever interpolator the others use. | [Blending](/iris/studio/settings/noise#interpolator) | **Required.** Starts as `{"function": "BILINEAR_STARCAST_6", "horizontalScale": 7}` |
 | **Zoom**<br>`zoom`{#zoom} | How wide the hills are. A higher number stretches everything. | Number, 0.001 or more | `1` |
 | **Opacity**<br>`opacity`{#opacity} | A number that the result is multiplied by. 0.5 makes everything half as high. | Number, 0 or more | `1` |
 | **Surface detail**<br>`surfaceDetail`{#surfaceDetail} | How much fine detail stays. 1 keeps all of it, 0 smooths everything between points that are 6 blocks apart. The large shapes stay the same. | Number, 0 to 1 | `1` |

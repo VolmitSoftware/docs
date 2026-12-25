@@ -2,7 +2,7 @@
 title: "Iris Studio: The words"
 description: "Dimension, region, biome, generator, palette, seed and every other word in Studio, explained with pictures"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, glossary, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -33,7 +33,7 @@ A part that nothing refers to is not built. A biome file, for example, only show
 
 A dimension is a whole Minecraft world with its own land, sky and rules. The Overworld, the Nether and the End are dimensions. In Studio one project is one dimension, and everything else in the project belongs to it.
 
-It sets what is true everywhere: the [world height](#world-height), the [sea level](#sea-level), how much of the map is land and which [regions](#region) exist. In Studio: the steps **World settings** and **Geography**, later the first file in **Views → Geography**. In Iris: [Dimensions](/iris/11-dimensions).
+It sets what is true everywhere: the [world height](#world-height), the [sea level](#sea-level), how much of the map is land and which [regions](#region) exist. In Studio: the steps **World settings** and **Geography**, later **Pack → Dimension**. In Iris: [Dimensions](/iris/11-dimensions).
 
 ### Region
 
@@ -41,9 +41,9 @@ A region is a large area with a character of its own, for example a wet lowland 
 
 ![The same piece of the map with five regions and with the biomes inside them](https://media.volmitsoftware.com/iris-assets/studio/learn/region-biome.webp)
 
-The blue, teal, purple and pink bands in the right picture are water, which Studio draws over the biomes. The view **Rivers** (`4`) lists what each of these colors means.
+The blue, teal, purple and pink bands in the right picture are water, which Studio draws over the biomes. The map layer **Rivers** (`4`) lists what each of these colors means.
 
-Regions are why a desert does not start in the middle of a snow field. Biomes that belong together sit in the same region. In Studio: the step **Regions**, and **Views → Regions** (`2`) for the map. In Iris: [Regions](/iris/12-regions).
+Regions are why a desert does not start in the middle of a snow field. Biomes that belong together sit in the same region. In Studio: the step **Regions**, later **Pack → Regions**, and **Views → Map** with the layer **Regions** (`2`). In Iris: [Regions](/iris/12-regions).
 
 > Minecraft also uses the word region for the files it saves the world in. Those are [region files](#region-file), 512 by 512 blocks each, and they have nothing to do with the regions you design.
 {.is-info}
@@ -65,7 +65,7 @@ A biome file does not say what kind of biome it is. The list in the region that 
 
 Rivers and lakes run through these biomes and bring their own beds and banks. [Water](/iris/studio/35-wizard-water) covers them.
 
-In Studio: the step **Biomes**, and **Views → Biomes** (`1`) for the map. In Iris: [Biomes](/iris/13-biomes).
+In Studio: the step **Biomes**, later **Pack → Biomes**, and **Views → Map** with the layer **Biomes** (`1`). In Iris: [Biomes](/iris/13-biomes).
 
 ### Rarity and weight
 
@@ -83,9 +83,9 @@ Studio starts with `1337`. Try other seeds while you design: a good design looks
 
 ### Generator
 
-A generator is the recipe for the shape of the ground. It gives every place on the map a number from 0 to 1. The biome turns that number into a height: 0 becomes the lowest ground you allow, 1 the highest.
+A generator is the recipe for the shape of the ground. It gives every place on the map a number, usually between 0 and 1. The biome turns that number into a height: 0 becomes the lowest ground you ask for, 1 the highest.
 
-Two biomes can share one generator. A plain may use it between 3 and 10 blocks above the sea and a mountain between 40 and 150. In Studio: **Views → Noise** (`N`). In the step **Geography**, **Low offset** and **High offset** set the two heights of the first biome, as long as the design has no ready-made regions. In Iris: [Generators and noise](/iris/14-generators-noise).
+Two biomes can share one generator. A plain may use it between 3 and 10 blocks above the sea and a mountain between 40 and 150. In Studio: **Pack → Terrain shapes**, and **Views → Noise atlas** (`N`) to look at them. In the step **Geography**, **Low offset** and **High offset** set the two heights of the first biome, as long as the design has no ready-made regions. In Iris: [Generators and noise](/iris/14-generators-noise).
 
 ### Noise
 
@@ -93,7 +93,7 @@ Noise is a pattern that looks random and still has soft shapes, like clouds. Iri
 
 ![A gray noise picture and the same noise as raised land](https://media.volmitsoftware.com/iris-assets/studio/learn/noise.webp)
 
-The style of the noise sets the look. Some are smooth, some are sharp, some make cells or streaks. The zoom sets the size: a higher zoom stretches the pattern, so hills get wider. [Noise](/iris/studio/58-noise) shows the styles side by side.
+The style of the noise sets the look. Some are smooth, some are sharp, some make cells or streaks. The zoom sets the size: a higher zoom stretches the pattern, so hills get wider. **Octaves** set how much fine detail lies on top. The [Noise atlas](/iris/studio/68-noise-atlas) shows all styles side by side.
 
 ### Interpolator
 
@@ -115,13 +115,13 @@ Both numbers are multiples of 16, and the ceiling itself is the first height tha
 
 ### Cave
 
-Caves are openings that Iris cuts out of the finished ground. A cave design sets their shape, and [cave biomes](#biome) cover their walls and floors. In Studio: the step **Underground** and **Views → Cave explorer** (`F1`). In Iris: [Caves](/iris/15-caves-carving).
+Caves are openings that Iris cuts out of the finished ground. A cave design sets their shape, and [cave biomes](#biome) cover their walls and floors. In Studio: the step **Underground**, later **Pack → Caves**, and **Views → Caves** (`C`) to look inside. In Iris: [Caves](/iris/15-caves-carving).
 
 ![A piece of land cut open. Below the lakes and forests, the rock is full of cave openings, with lava at the bottom](https://media.volmitsoftware.com/iris-assets/studio/learn/inside.webp)
 
 ### Hydrology
 
-Hydrology is the word for everything that is water inside the land: rivers, lakes, ponds, springs and the coast they run into. In Studio: the step **Water** and **Views → Hydrology** (`H`).
+Hydrology is the word for everything that is water inside the land: rivers, lakes, ponds, springs and the coast they run into. In Studio: the step **Water** and later **Pack → Water**. The map layer **Rivers** (`4`) shows the result.
 
 ## The blocks
 
@@ -137,7 +137,7 @@ A palette is a list of blocks to choose from. Every place in the world takes one
 
 A layer is a palette with a thickness. Layers are stacked from the surface down, for example one block of grass, then two of dirt, then one to three of dirt and coarse dirt. Below the last layer comes the rock of the dimension.
 
-![The Palettes view with the ground of a biome, its list of layers and the blocks of the chosen layer](https://media.volmitsoftware.com/iris-assets/studio/learn/layers.webp)
+![The Materials editor with the ground of a biome, its list of layers and the blocks of the chosen layer](https://media.volmitsoftware.com/iris-assets/studio/learn/layers.webp)
 
 | | Name | What it shows |
 |---|---|---|
@@ -145,7 +145,7 @@ A layer is a palette with a thickness. Layers are stacked from the surface down,
 | 2 | **Surface** | The layers, from the top down, with their thickness |
 | 3 | **Blocks** | The palette of the layer you clicked |
 
-In Studio: the step **Materials** and **Views → Palettes** (`P`). In Iris: [Surfaces](/iris/16-surfaces-decorators-deposits).
+In Studio: the step **Materials**, later a biome in **Pack** with **Design → Materials**, and **Views → Materials** (`P`) for the picture. In Iris: [Surfaces](/iris/16-surfaces-decorators-deposits).
 
 ### Deposit
 
@@ -163,7 +163,7 @@ An object is a model made of blocks that Iris places as a whole: a tree, a rock,
 
 ![The same land without and with plants and objects](https://media.volmitsoftware.com/iris-assets/studio/learn/plants.webp)
 
-There are two kinds. A saved object is a fixed copy of a build, in a file that ends in `.iob`. A procedural object is a recipe, and every tree made from it looks a little different. In Studio: **Views → Objects** (`O`) and **Views → Procedural** (`T`). In Iris: [Objects](/iris/19-objects) and [Object placement](/iris/20-object-placement).
+There are two kinds. A saved object is a fixed copy of a build, in a file that ends in `.iob`. A procedural object is a recipe, and every tree made from it looks a little different. In Studio: **Views → Objects** (`O`) shows both. **Pack** has them as **Trees**, **Plants and rocks**, **Objects** and **Recipes**. In Iris: [Objects](/iris/19-objects) and [Object placement](/iris/20-object-placement).
 
 ### Structure
 
@@ -171,11 +171,11 @@ A structure is made of several objects that belong together: a village, a castle
 
 ![The seven models that Studio's hamlet is made of: well, cottage, farmhouse, barn, pen, windmill and lamp](https://media.volmitsoftware.com/iris-assets/studio/learn/hamlet.webp)
 
-In Studio: the step **Structures** and **Views → Jigsaw replay** (`J`). In Iris: [Structures](/iris/18-structures-overview).
+In Studio: the step **Structures**, later **Pack → Castles**, **Towns**, **Dungeons** or **Structures**, and **Views → Structures** (`J`) for the picture. In Iris: [Structures](/iris/18-structures-overview).
 
 ### Jigsaw
 
-A jigsaw structure grows from one start piece. Each piece has connectors, which work like the knobs of a puzzle piece: a corridor ends in a connector, and another corridor or a room attaches there. The pieces that may attach come from a pool, a list with [weights](#rarity-and-weight). In Studio: **Views → Jigsaw connections** (`F4`). In Iris: [Jigsaw structures](/iris/21-jigsaw-structures).
+A jigsaw structure grows from one start piece. Each piece has connectors, which work like the knobs of a puzzle piece: a corridor ends in a connector, and another corridor or a room attaches there. The pieces that may attach come from a pool, a list with [weights](#rarity-and-weight). In Studio: **Pack → Building parts**. In Iris: [Jigsaw structures](/iris/21-jigsaw-structures).
 
 ## Creatures and treasure
 
@@ -189,15 +189,15 @@ A spawner says where and when mobs appear and how many. It can put animals into 
 
 ![The first animals of a spawner: a cow, a sheep and a pig, each with its smallest and largest number and its rarity](https://media.volmitsoftware.com/iris-assets/studio/learn/spawner.webp)
 
-This is not the spawner block with the small spinning mob in its cage. In Studio: **Views → Entities and loot** (`E`). In Iris: [Entities and spawners](/iris/23b-entities-spawners).
+This is not the spawner block with the small spinning mob in its cage. In Studio: **Pack → Spawns** for the rules and **Pack → Creatures** for the mobs. In Iris: [Entities and spawners](/iris/23b-entities-spawners).
 
 ### Loot table
 
-A loot table is a list of items with chances. Chests in your buildings are filled from it, and it can also decide what a mob or a block drops. You set how many entries are taken at least and at most. In Studio: **Views → Entities and loot** (`E`). In Iris: [Loot](/iris/23-loot).
+A loot table is a list of items with chances. Chests in your buildings are filled from it, and it can also decide what a mob or a block drops. You set how many entries are taken at least and at most. In Studio: **Pack → Loot**. In Iris: [Loot](/iris/23-loot).
 
 ### Marker
 
-A marker is a named spot inside an object, for example next to the bed of a house. It points to a [spawner](#spawner), so the villager appears in the house and not on the roof. In Iris: [Markers](/iris/23c-markers).
+A marker is a named spot inside an object, for example next to the bed of a house. It points to a [spawner](#spawner), so the villager appears in the house and not on the roof. In Studio: **Pack → Markers**. In Iris: [Markers](/iris/23c-markers).
 
 ## Where things are
 
@@ -219,13 +219,13 @@ In the 3D world you type these numbers behind **MCA region**, in **X** and **Z**
 
 ### Pregeneration
 
-Iris normally makes a chunk when the first player comes near it. Pregeneration makes a whole area ahead of time, so nobody has to wait for the land. In Studio: **Views → Pregeneration** (`F9`) in the [desktop app](/iris/studio/65-pregeneration). In Iris: [Pregeneration](/iris/07-pregeneration).
+Iris normally makes a chunk when the first player comes near it. Pregeneration makes a whole area ahead of time, so nobody has to wait for the land. In Studio: **Iris → Pregeneration** (`F9`) in the [desktop app](/iris/studio/65-pregeneration). In Iris: [Pregeneration](/iris/07-pregeneration).
 
 ## Files and projects
 
 ### Pack
 
-A pack is the folder with all files of a dimension. The folder has the name of the dimension, and inside there is one folder for each kind of file: `dimensions`, `regions`, `biomes`, `objects` and so on. Studio writes the files and Iris reads them. In Studio: the tab **Pack** in the workspace. In Iris: [Pack layout](/iris/05-concepts-pack-layout).
+A pack is the folder with all files of a dimension. The folder has the name of the dimension, and inside there is one folder for each kind of file: `dimensions`, `regions`, `biomes`, `objects` and so on. Studio writes the files and Iris reads them. In Studio: the side **Pack** in the workspace, which sorts the files by what they are and shows their names. In Iris: [Pack layout](/iris/05-concepts-pack-layout).
 
 ### Resource
 
@@ -233,11 +233,11 @@ A resource is one file of a pack, for example one biome or one loot table. Most 
 
 ### Key
 
-The key is the name that other files use for a resource. It is the path inside the folder, without the ending. The file `biomes/temperate/meadows.json` has the key `temperate/meadows`. When you rename a resource in Studio, Studio changes every place that uses the key.
+The key is the name that other files use for a resource. It is the path inside the folder, without the ending. The file `biomes/temperate/meadows.json` has the key `temperate/meadows`. Studio shows you names instead: that biome is called **Meadows**. You see the key only in **Source** and in the exported pack. When you rename something in Studio, the key and every place that uses it change too.
 
 ### Snippet
 
-A snippet is a part of a file that is kept on its own so that several files can share it, for example one flower mix for five forests. You change it once and all of them change. Snippets live in the folder `snippet`. In Iris: [Snippets](/iris/24-pack-mods-snippets).
+A snippet is a part of a file that is kept on its own so that several files can share it, for example one flower mix for five forests. You change it once and all of them change. Snippets live in the folder `snippet`. In Studio: **Pack → Shared settings**. In Iris: [Snippets](/iris/24-pack-mods-snippets).
 
 ### Template
 
@@ -253,7 +253,7 @@ A ZIP is one file with the whole pack inside. You use it as a backup, to move a 
 
 ### Sketch
 
-The browser shows land as a sketch: Studio works out the terrain itself in a few seconds. Sizes, heights and blocks match the finished world, and the places differ. It writes **Local sketch** on the maps and **Offline sketch** below the 3D picture. The [desktop app](/iris/studio/73-desktop-app) contains Iris and shows the land that Iris makes.
+In the browser, Studio works out the land with the same code as Iris. Regions, biomes, coasts and the height of the ground lie where the finished world has them. What runs through the ground and stands on it is a sketch: rivers, caves, trees and plants have the right kind, size and number, but other places. The line below the 3D picture then says **Iris ground · sketched details**. The [desktop app](/iris/studio/73-desktop-app) contains Iris itself and shows the finished land. [What a sketch leaves out](/iris/studio/51-world-3d#what-a-sketch-leaves-out) has the details.
 
 ### Schema version
 
@@ -261,6 +261,6 @@ The schema is the list of all settings that Iris knows, with their limits and st
 
 Each version of Studio carries the list of the Iris version with the same number. The start page shows it at the bottom left:
 
-![Iris Studio 4.4.0 / Minecraft 26.4.1](https://media.volmitsoftware.com/iris-assets/studio/learn/version.webp)
+![Iris Studio 5.0.0 / Minecraft 26.4.1](https://media.volmitsoftware.com/iris-assets/studio/learn/version.webp)
 
 Use the same version of Iris on your server. A dimension file also has a setting named `version`. That one is a number of your own, and it starts at 1.

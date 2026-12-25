@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -252,9 +252,9 @@ Tune this group in Studio with a fixed seed. Compare the same coordinates betwee
 | `seaZoom` | double | `1` | Same, for ocean biomes |
 | `continentZoom` | double | `1` | Scales the land/sea mask. Raise it for fewer, larger continents |
 | `biomeZoom` | double | `1` | Global multiplier over every biome selection stream. The quickest way to make all biomes uniformly bigger or smaller |
-| `regionStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Noise style that shapes region borders. Change it when region edges look too regular or too noisy. Give the style a `fracture` to bend the borders; see [generator style](/iris/14-generators-noise#generator-style) |
-| `continentalStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Noise style for the land/sea mask. This is what coastlines look like |
-| `landBiomeStyle` / `seaBiomeStyle` / `shoreBiomeStyle` / `caveBiomeStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS_DOUBLE` | Per-category biome border shapes. Cellular styles give patchwork borders. Simplex-family styles give organic blobs |
+| `regionStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Noise style that shapes region borders. Change it when region edges look too regular or too noisy. Give the style a `fracture` to bend the borders; see [generator style](/iris/14-generators-noise#generator-style) |
+| `continentalStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Noise style for the land/sea mask. This is what coastlines look like |
+| `landBiomeStyle` / `seaBiomeStyle` / `shoreBiomeStyle` / `caveBiomeStyle` | `IrisGeneratorStyle` | `CELLULAR_IRIS` | Per-category biome border shapes. Cellular styles give patchwork borders. Simplex-family styles give organic blobs |
 | `dimensionAngleDeg` | double | `0` | Rotates every input coordinate by this angle. Breaks up axis-aligned artifacts. Pick something off 45 and 90. The bundled overworld uses 69 |
 | `focus` | string | `""` | Forces the whole world to one biome load key, in the **land** role. A sea biome under `focus` generates as land, so sea and shore structure eligibility never runs. Testing only. Remove before packaging |
 | `focusRegion` | string | `""` | Forces the whole world to one region load key. Testing only. Remove before packaging |

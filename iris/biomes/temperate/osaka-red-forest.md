@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Osaka Red Forest"
 description: "Iris biome atlas entry for temperate/osaka-red-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,9 +24,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`woodland` makes broad level shelves with soft hills on top. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (4..7); combined authored contribution `4..7` blocks relative to fluid height.
+Both packs use the same generator links: `woodland` (7..29); combined authored contribution `7..29` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -37,7 +37,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `temperate/osaka-red-forest` | Lowland | 10 | 192 / 24 | None | 0.18 / 0.48 | `PERLIN` / None |
+| `temperate/osaka-red-forest` | Lowland | 10 | 192 / 24 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.

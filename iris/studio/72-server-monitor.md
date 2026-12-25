@@ -2,7 +2,7 @@
 title: "Iris Studio: Watch a server"
 description: "See what Iris is doing on a connected server and control a running pregeneration"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, server, pregeneration, diagnostics"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,23 +10,23 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 While Studio is [connected to a server](/iris/studio/70-connect-server), it can show you what Iris is doing there. Look here before you [apply changes](/iris/studio/71-server-changes), or to follow a long [pregeneration](/iris/studio/01-concepts#pregeneration) without opening the server console.
 
-## Open the diagnostics
+## Open the monitor
 
 <div class="studio-demo">
 <p><strong>Follow and pause a pregeneration</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/server/monitor-editor.webm" aria-label="The Server diagnostics panel with a running pregeneration that is paused and resumed" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/server/monitor-editor.webm" aria-label="The page Monitor with a running pregeneration that is paused and resumed" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Server snapshot** at the bottom of the workspace.
-2. Click **Server diagnostics**.
+1. Click **Iris** in the sidebar.
+2. Click **Monitor**.
 
-The panel asks the server again every three seconds while it is open. The line at the top shows the time of the last answer. If the server does not answer, the panel shows the reason and a **Retry** button.
+The page asks the server again every three seconds while it is open. The line at the top names the pack and the version of Iris on the server. If the server does not answer, the page shows the reason and a **Retry** button.
 
-![The Server diagnostics panel with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/diagnostics.webp)
+![The page Monitor with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/diagnostics.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Authoring pack** | Whether the pack on the server is free. See the next table |
+| 1 | **Pack** | Whether the pack on the server is free. See the next table |
 | 2 | **Last server validation** | How many errors and warnings Iris found when it last checked the pack, and when that was |
 | 3 | State and progress | **Running**, **Paused** or **Cancelling**, and how much is done |
 | 4 | Speed | Chunks per second. A chunk is a square of 16 by 16 blocks, from the bottom of the world to the top |
@@ -36,13 +36,13 @@ The panel asks the server again every three seconds while it is open. The line a
 
 ## Is the pack free?
 
-Applying changes needs all three lines under **Authoring pack** to say no:
+Applying changes needs the pack to be free. Three lines under **Pack** tell you:
 
 | Line | Free | Not free |
 |---|---|---|
-| Worlds | **No active engine using this pack** | **In use by a running engine**. A world generates directly from this folder. Worlds with a copy of their own do not count |
+| Worlds | **Not in use** | **In use by a running engine**. A world generates directly from this folder. Worlds with a copy of their own do not count |
 | In-game Studio | **In-game Studio closed** | **In-game Studio open**. Somebody has a Studio world open. Close it in the game with `/iris studio close` |
-| Server work | **No pending server operations** | **Server operation in progress**. Iris is making, updating or removing a world or a pack. Wait until it has finished |
+| Server work | No line | **Server operation in progress**. Iris is making, updating or removing a world or a pack. Wait until it has finished |
 
 ## Read the pregeneration
 
@@ -54,11 +54,11 @@ Pregeneration makes the land of a world before players get there. Studio shows t
 
 [Pregeneration](/iris/07-pregeneration) in the Iris manual explains every option. In Studio you read it like this:
 
-- **1013 of 35532 chunks** is what is done and what the job has to do in total. Chunks that existed before count as done.
+- **1029 of 35344 chunks** is what is done and what the job has to do in total. Chunks that existed before count as done.
 - **in flight** is the number of chunks that Iris is working on at this moment.
 - **failed** should be 0. Anything else means that a chunk could not be made. The server console tells you which one and why.
 
-**No active pregeneration job.** means that no job is running or that it is finished.
+**No job** means that no job is running or that it is finished.
 
 ## Pause, resume and cancel
 

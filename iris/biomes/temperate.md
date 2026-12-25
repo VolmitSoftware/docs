@@ -2,7 +2,7 @@
 title: "Temperate Biomes"
 description: "Navigation for the built-in temperate biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biomes, overworld, underworld, temperate"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -55,4 +55,4 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## 3D terrain coverage
 
-The paired packs explicitly configure 39 terrain identities in this family: 6 forest, 10 hills, 20 lowland, 3 protected. Each entry lists the numeric `terrain3D` settings for its root and children.
+The paired packs configure `terrain3D` for 36 identities in this family: 6 forest, 10 hills, 17 lowland, 3 protected. `temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. Each entry lists the numeric settings for its root and children.

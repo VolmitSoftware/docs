@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Add villages, dungeons, landmarks, loot and night creatures in the Structures step"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, wizard, structures, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -17,7 +17,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 | 1 | **Structure kit** | A building that connects itself from pieces |
 | 2 | **Generated buildings, ruins and dungeons** | Keeps the towns, castles and ruins of the regions from the library |
 | 3 | **Browse landmarks** | Finished models, such as a watchtower or a giant skull |
-| 4 | **Import a fixed model (.iob)** | A model of your own |
+| 4 | **Import a fixed model** | A model of your own |
 | 5 | **Spacing in chunks** | How far apart the kits and landmarks stand |
 | 6 | **Distribution** | A map with the places where they can stand |
 
@@ -47,7 +47,7 @@ A structure kit is a small set of pieces, such as a square, a path and a cottage
 
 A dungeon grows up to 3 pieces away from its first piece, a village up to 4. The dungeon and the tunnels lie between 10 blocks above the floor of the world and 16 blocks below sea level. The village stands on the ground.
 
-You can have one kit in this step. More of them, and other pieces, come later in [Jigsaw replay](/iris/studio/63-jigsaw).
+You can have one kit in this step. More of them, and other pieces, come later under **Pack → [Structures](/iris/studio/63-jigsaw)**.
 
 ### How far apart
 
@@ -75,20 +75,20 @@ The switch **Generated buildings, ruins and dungeons** keeps them all or removes
 
 | Kinds that share their places | Spacing |
 |---|---|
-| **Ruin** | 16 chunks |
-| **Stone circle**, **Henge**, **Graveyard**, **Temple**, **Camp** | 24 chunks |
-| **Hamlet** | 48 chunks |
-| **Walled town** | 48 chunks |
-| **Castle**, **Worn castle**, **Great castle**, **Monastery** | 56 chunks |
-| **Fort**, **Ruined fort**, **Stockade** | 56 chunks |
-| **Crypt**, **Chapel crypt** | 56 chunks |
-| **Town** | 64 chunks |
-| **Ruined town**, **Ruined walled town** | 72 chunks |
-| **Dungeon** | 128 chunks |
+| **Ruin** | 18 chunks |
+| **Stone circle**, **Henge**, **Graveyard**, **Temple**, **Camp**, **Manor** | 26 chunks |
+| **Hamlet** | 56 chunks |
+| **Crypt**, **Chapel crypt** | 64 chunks |
+| **Fort**, **Ruined fort**, **Stockade** | 66 chunks |
+| **Walled town** | 68 chunks |
+| **Castle**, **Worn castle**, **Great castle**, **Monastery** | 78 chunks |
+| **Dungeon** | 80 chunks |
+| **Ruined town**, **Ruined walled town** | 90 chunks |
+| **Town** | 96 chunks |
 
-Kinds in one row take turns: in every square of 24 by 24 chunks Iris picks a stone circle, a henge, a graveyard, a temple or a camp. No region has all of them. Giant mushroom beds, Magnetic badlands and the regions of the Underworld have none.
+Kinds in one row take turns: in every square of 26 by 26 chunks Iris picks a stone circle, a henge, a graveyard, a temple, a camp or a manor. No region has all of them. Magnetic badlands has only a dungeon.
 
-These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it in [Jigsaw replay](/iris/studio/63-jigsaw) after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
+These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it under **Views → [Structures](/iris/studio/63-jigsaw)** after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
 
 ## Add landmarks
 
@@ -138,10 +138,10 @@ All sets share one spacing. If you add three sets, Iris picks one of the three f
 
 ## Use a model of your own
 
-Iris saves models as `.iob` files. You can make one in the [Object designer](/iris/studio/55-object-designer), or save a building from a Minecraft world with [Objects](/iris/19-objects).
+Iris saves models as `.iob` files. You can build one from parts in the [recipe editor](/iris/studio/55-object-designer) and save it as an Iris object, or save a building from a Minecraft world with [Objects](/iris/19-objects).
 
-1. Click **Import a fixed model (.iob)** and choose the file.
-2. A picture of the model appears. **Replace landmark.iob** takes another file, and **Remove model** takes it out.
+1. Click **Import a fixed model** and choose the file.
+2. A picture of the model appears. **Replace the fixed model** takes another file, and **Remove model** takes it out.
 3. Decide how it appears. At the start each chunk of your own biomes gets it with a chance of 3 %, which is about one in every 33 chunks. That suits a rock or a dead tree.
 4. For a building, turn on **Build a jigsaw structure**. The model then follows **Spacing in chunks**, like a kit.
 
@@ -149,7 +149,7 @@ Iris saves models as `.iob` files. You can make one in the [Object designer](/ir
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Replace landmark.iob** | Chooses another file |
+| 1 | **Replace the fixed model** | Chooses another file |
 | 2 | **Remove model** | Takes the model out |
 | 3 | **Build a jigsaw structure** | Places it by spacing, not by chance |
 
@@ -162,7 +162,7 @@ Iris saves models as `.iob` files. You can make one in the [Object designer](/ir
 | 1 | **Overworld container loot**, or **Underworld container loot** | Fills chests and barrels that have no loot of their own |
 | 2 | **Night spawner with zombie drops** | Zombies at night that drop iron nuggets |
 
-For more creatures and your own loot tables, use [Entities and loot](/iris/studio/61-entities-loot) after creating the project.
+For more creatures and your own loot tables, use [Creatures and loot](/iris/studio/61-entities-loot) after creating the project.
 
 ## Every setting of the step
 
@@ -171,7 +171,7 @@ For more creatures and your own loot tables, use [Entities and loot](/iris/studi
 | **None**, **Basic dungeon**, **Branching tunnels**, **Modular settlement** | One kit, or none | None | Villages on the ground, or rooms below it | `structures/dungeon.json`, `tunnels.json` or `settlement.json`, with their pieces in `jigsaw-pieces/`, `jigsaw-pools/` and `objects/` |
 | **Generated buildings, ruins and dungeons** | Structures of the library regions | True | False leaves these regions without buildings, and makes the pack much smaller | `regions/wild/*.json`: `structures`, and `structures/generated/` |
 | **Browse landmarks** | Sets of finished models | None | One model per place, on the surface | `dimensions/<identifier>.json`: `structures`, and `structures/wild/` |
-| **Import a fixed model (.iob)** | Your own model | None | The model on your own biomes | `objects/landmark.iob`, and `objects` in `biomes/*.json` |
+| **Import a fixed model** | Your own model | None | The model on your own biomes | `objects/landmark.iob`, and `objects` in `biomes/*.json` |
 | **Build a jigsaw structure** | Spacing instead of chance | False | Fewer, evenly spread copies | `structures/landmark.json` |
 | **Spacing in chunks** | Width of the squares that get one structure each | 32, from 9 to 4096. Shown with a kit, a landmark or a jigsaw model | Half the number gives four times as many. It does not change the towns of the library regions | `dimensions/<identifier>.json`: `structures[].spacing`. `separation` is always 8 |
 | **World seed** | The world on the map. Shown in **Distribution** | 1337 | Other places on the map only | No file |
@@ -193,8 +193,8 @@ Villages, strongholds and temples of Minecraft are not part of this step. The se
 
 | I want | Where |
 |---|---|
-| Another spacing, or a structure in one biome only | [Jigsaw replay](/iris/studio/63-jigsaw) (key `J`), tab **Placement** |
-| A structure that levels the ground, or follows it | [Jigsaw replay](/iris/studio/63-jigsaw), tab **Placement** |
-| Other pieces in a kit | [Jigsaw replay](/iris/studio/63-jigsaw), and [Jigsaw structures](/iris/21-jigsaw-structures) |
-| Other houses in a town | [Procedural](/iris/studio/56-procedural), and [Procedural buildings](/iris/17c-procedural-buildings) |
-| Other things in the chests | [Entities and loot](/iris/studio/61-entities-loot) (key `E`) |
+| Another spacing, or a structure in one biome only | **Pack → [Structures](/iris/studio/63-jigsaw#place-it-in-the-world)**, tab **Placement** |
+| A structure that levels the ground, or follows it | The same tab |
+| Other pieces in a kit | **Pack → [Building parts](/iris/studio/63-jigsaw#change-what-is-drawn)**, and [Jigsaw structures](/iris/21-jigsaw-structures) |
+| Other houses in a town | **Pack → [Recipes](/iris/studio/56-procedural)**, and [Procedural buildings](/iris/17c-procedural-buildings) |
+| Other things in the chests | **Pack → [Loot](/iris/studio/61-entities-loot)** |

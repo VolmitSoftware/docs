@@ -2,7 +2,7 @@
 title: "Course 10: Check and Save"
 description: "Find mistakes before your players do, save the pack as a ZIP and keep versions you can go back to"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, course, check, export, history"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -13,7 +13,7 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 
 ## The words you need
 
-- **Reference**: one file naming another. The pine forest names the tree `trees/pine`. If that file is missing, the reference is broken.
+- **Reference**: one file naming another. The pine forest names the tree **Pine**. If the file of the tree is missing, the reference is broken.
 - **Error**: something that stops the pack from working. While there is an error, **Save ZIP** stays gray.
 - **Warning**: something that works but may not be what you want.
 - **Revision**: one step in the history of your project. Every change makes one.
@@ -22,21 +22,21 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 
 <div class="studio-demo">
 <p><strong>Find a broken reference and repair it</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/issues-editor.webm" aria-label="Deleting a generator, opening Project issues, looking at Repair and undoing the change" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/issues-editor.webm" aria-label="Deleting a terrain shape, opening Project issues, looking at Repair and undoing the change" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Look at the top right. A yellow triangle means warnings, a red sign means errors. No sign means that Studio found nothing. This is how Pine Coast looks when you have done all lessons.
-2. Break something on purpose to see an error. Click **Pack**, open the folder `generators` and click `hills.json`. Click the three dots at the top right of the file (**Manage resource**), then **Delete** and **Delete resource**.
-3. The red sign appears. Click it. **Project issues** opens and lists everything, the errors first. Without the generator `hills`, four biomes have lost their shape, which gives four errors.
-4. Read a line. It names the file and what is missing there. A click on the line opens the file at the setting that causes the error.
-5. Click **Undo** in the top bar. The generator is back and the sign is gone.
+2. Break something on purpose to see an error. Open **Pack → Terrain shapes → Hills**. Click the three dots at the top right (**Manage resource**), then **Delete** and **Delete terrain shape**.
+3. The red sign appears. Click it. **Project issues** opens and lists everything, the errors first. Without the terrain shape **Hills**, four biomes have lost their shape, which gives four errors.
+4. Read a line. It names the biome and what is missing there. A click on the line opens the biome at the setting that causes the error.
+5. Click **Undo** in the top bar. The terrain shape is back and the sign is gone.
 
 ![Project issues with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/issues.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | The count | Errors have to be fixed. Warnings are advice |
-| 2 | A line | Names the file and the problem. Click it to go there |
+| 2 | A line | Names the place and the problem. Click it to go there |
 | 3 | **Repair** | Lets you choose another file in place of the missing one, or make a new one |
 
 **Undo** takes the last change back, which is the quickest way out right after a mistake. **Repair** helps when the mistake is older.
@@ -49,12 +49,12 @@ Studio also has advice about the design. A biome without plants is no mistake, b
 
 The check in the browser looks at the files: names, numbers, references, blocks that exist. It does not run Iris. These things show only in the finished land:
 
-- where exactly a hill, a bay or a river lies
+- where exactly a river or a lake lies
 - whether a structure found enough level ground
 - whether a building looks right on a real slope
 - how creatures and chests behave
 
-The desktop app has Iris inside. It makes real chunks from your pack under **Views**, **Iris checks**, and reports what goes wrong. In the browser this view offers **Pair desktop preview**, which borrows the desktop app on the same computer. [Iris checks](/iris/studio/66-iris-checks) shows both. You can also skip this step, since your own server makes the same land in the next lesson.
+The desktop app has Iris inside. It makes real chunks from your pack under **Iris → Iris checks**, and reports what goes wrong. In the browser this page asks for a code, which connects it to the desktop app on the same computer. [Iris checks](/iris/studio/66-iris-checks) shows both. You can also skip this step, since your own server makes the same land in the next lesson.
 
 ## Save the pack
 
@@ -116,14 +116,14 @@ Studio remembers your steps while you work. A **named version** is a step you wa
 
 1. Click **History** in the top bar (the clock), then **Name version**.
 2. Type a name that tells you what was good, for example `Before the storm hills`. Click **Save version**.
-3. Try something wild. Click **Views** and **Geography**, then `biomes/highlands`. Type `272` in **Max** under **Terrain offsets** and press Enter. The highlands are twice as high.
-4. Open **History** again and click your version. You see which files are different and what changed in them.
+3. Try something wild. Open **Pack → Biomes → Highlands** and click **Design**, then **Geography**. Type `272` in **Max** under **Terrain offsets** and press Enter. The highlands are twice as high.
+4. Open **History** again and click your version. You see what is different and which settings changed.
 5. Click **Restore version** to bring the old state back. **Max** is `136` again.
 
 | Button | What it does |
 |---|---|
 | **Restore version** | Puts the old state in place of the present one. This is one more step in the history, so **Undo** takes it back |
-| **Restore this file** | Brings back only the file you have selected |
+| **Restore Highlands**, or the name of another entry | Brings back only the entry you have selected on the left |
 | **Open as copy** | Opens the old state as a project of its own |
 | **Save version ZIP** | Saves the old state as a ZIP |
 

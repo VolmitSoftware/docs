@@ -2,7 +2,7 @@
 title: "Iris Studio: Vegetation"
 description: "Choose the trees, flowers and ground plants of a dimension in the Vegetation step"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, wizard, plants, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -31,7 +31,7 @@ Each region from the library brings its own trees, grass, flowers, rocks and fal
 
 | True | False |
 |---|---|
-| ![Hills by the sea with tall dark redwoods, orange autumn trees and bushes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-on.webp) | ![The same hills with bare green and brown ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-off.webp) |
+| ![Hills with rivers, a forest of tall dark redwoods and a few orange trees](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-on.webp) | ![The same hills with bare green and brown ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-off.webp) |
 
 Leave it on for a finished landscape. Turn it off when you like the shape and the colors of the regions and want to plant them yourself. The files of the regions stay as they are, without the lists `objects`, `proceduralObjects` and `decorators` in their biomes.
 
@@ -108,7 +108,7 @@ Some foundations bring a ground plant without asking: short grass with Standard 
 
 - These trees do not grow under water. The more water you choose in [Water](/iris/studio/35-wizard-water), the fewer of them find a place.
 - Plants of the library regions belong to their biomes. If you take a region out in [Regions](/iris/studio/33-wizard-regions-biomes), its plants go with it.
-- **Regional vegetation and objects** also adds many files. [Review](/iris/studio/39-wizard-review) shows them under **Procedural** and **Objects**.
+- **Regional vegetation and objects** also adds many files. [Review](/iris/studio/39-wizard-review) counts them under **Trees**, **Plants and rocks**, **Objects** and **Recipes**.
 
 ## Everything this step leaves for later
 
@@ -116,9 +116,9 @@ The wizard makes one tree and one flower. After **Create project** you can chang
 
 | I want | Where |
 |---|---|
-| More or fewer trees | [Procedural](/iris/studio/56-procedural) (key `T`), tab **Placement**: **Chance** and **Density** |
-| Another kind of tree in one biome | [Procedural](/iris/studio/56-procedural), **New template**, then add it to the biome |
-| Roots, curved trunks, fruit, hanging leaves | [Procedural](/iris/studio/56-procedural), tab **Parts** |
-| Grass, ferns, mixed flowers, sugar cane, plants under water | The list of decorators of the biome, see [Surfaces and decorators](/iris/16-surfaces-decorators-deposits) |
-| Kelp, seagrass and lily pads in rivers and ponds | [Hydrology](/iris/studio/60-hydrology) (key `H`), button **Add water plant** |
-| Boulders, fallen logs and other saved models | [Objects](/iris/studio/54-objects) (key `O`) |
+| More or fewer trees | **Pack → Biomes**, then the biome, **Design** and [Geography](/iris/studio/52-geography): the numbers **Chance** and **Density** of the tree under **Vegetation and objects** |
+| Another kind of tree in one biome | **Pack → New → Tree** makes one from a [recipe](/iris/studio/56-procedural). Its tab **Placement** adds it to the biome |
+| Roots, curved trunks, fruit, hanging leaves | **Pack → Trees**, then the tree, **Design** and the tab [Parts](/iris/studio/56-procedural) |
+| Grass, ferns, mixed flowers, sugar cane, plants under water | **Add ground cover** in the [Geography](/iris/studio/52-geography) of the biome. [Surfaces and decorators](/iris/16-surfaces-decorators-deposits) explains every setting |
+| Kelp, seagrass and lily pads in rivers and ponds | **Pack → [Water](/iris/studio/60-hydrology)**, button **Add water plant** |
+| Boulders, fallen logs and other saved models | **Pack → Plants and rocks** and **Pack → Objects**, see [Objects](/iris/studio/54-objects) |

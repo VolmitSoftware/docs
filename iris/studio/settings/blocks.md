@@ -2,15 +2,15 @@
 title: "Settings: Blocks"
 description: "A block with a name of your own"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, blocks"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A block file gives a block with all its states a short name, so that palettes in many files can use it. Change the file, and all of them change.
+A block file gives a block with all its states a short name, so that palettes in many files can use it. Change the file, and all of them change. In Studio you change it under **Pack → Blocks**, see [Blocks and mods](/iris/studio/57-blocks-mods).
 
-Studio edits it in [Blocks and mods](/iris/studio/57-blocks-mods). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Concepts and pack layout](/iris/05-concepts-pack-layout).
+Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Concepts and pack layout](/iris/05-concepts-pack-layout).
 
 ## Example {#example}
 

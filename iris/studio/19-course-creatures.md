@@ -2,14 +2,14 @@
 title: "Course 9: Creatures and Loot"
 description: "Let foxes and sheep live on the coast, decide what they drop and fill the chest in the lookout"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, course, creatures, spawners, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 In this lesson foxes move into the pine forest, sheep graze in the meadow and the chest in the lookout gets something worth climbing for.
 
-![The foxes in Entities and loot: the list with their two files, and the settings of the spawner](https://media.volmitsoftware.com/iris-assets/studio/course2/spawner.webp)
+![The spawner of the foxes in Pack, with its hours, its creature and its settings](https://media.volmitsoftware.com/iris-assets/studio/course2/spawner.webp)
 
 ## The words you need
 
@@ -27,13 +27,13 @@ Minecraft also brings its own animals. The **Vanilla biome** of a biome decides 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/foxes-editor.webm" aria-label="Creating the spawn group Woodland foxes for the pine forest" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Entities and loot** in **Views**, or press `E`. Click **Create spawn group**.
+1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Spawn group**. Click **Spawn templates**. The window **Create spawn group** opens.
 2. Click **Woodland foxes**. The preset fills in the creature and the hours.
-3. Type `forest/foxes` in **Spawn key**.
-4. Click the file beside **Spawn in** and choose `biomes/pine-forest.json`.
+3. Type `Foxes` in **Name**.
+4. Click the row **Spawn in** and choose **Pine Forest**.
 5. Click **Create linked resources**.
 
-Studio makes two files that belong together. `entities/forest/foxes` is the fox. `spawners/forest/foxes` decides when it comes. The pine forest already points to the spawner.
+Studio makes two things that belong together, both named **Foxes**. The one under **Pack → Creatures** is the fox. The one under **Pack → Spawns** is the spawner, which decides when it comes. It opens on its tab **Design**. The pine forest already points to the spawner.
 
 ![The settings of the spawner with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/spawner-panel.webp)
 
@@ -56,13 +56,13 @@ Studio makes two files that belong together. `entities/forest/foxes` is the fox.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/sheep-editor.webm" aria-label="Creating grazing sheep with Replace vanilla drops and adding an item to their loot table" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Create spawn group** again and leave **Grazing sheep** selected.
-2. Type `meadow/sheep` in **Spawn key** and choose `biomes/meadow.json` beside **Spawn in**.
-3. Set **Replace vanilla drops** to **True**. A row named **Drop item** appears. It is the first item of the table, so leave the white wool in it. Click **Create linked resources**. This time you get a third file, `loot/meadow/sheep`.
-4. Click `loot/meadow/sheep` in the list. The table holds white wool, one to three pieces.
+1. Click **Create spawn group** above the spawner of the foxes and leave **Grazing sheep** selected.
+2. Type `Sheep` in **Name** and choose **Meadow** in the row **Spawn in**.
+3. Switch on **Replace vanilla drops**. A row named **Drop item** appears. It is the first item of the table, so leave the white wool in it. Click **Create linked resources**. This time you get a third part, a loot table.
+4. Open **Pack → Loot → Sheep drops** and click **Design**. The table holds white wool, one to three pieces.
 5. Click **Add item**, type `mutton` and choose it. Type `2` in **Maximum picks**, so that one sheep can drop both.
 
-> **Replace vanilla drops** means replace. These sheep drop only what is in your table. Leave the switch on **False** if the usual drops are fine.
+> **Replace vanilla drops** means replace. These sheep drop only what is in your table. Leave the switch off if the usual drops are fine.
 {.is-info}
 
 Only the sheep of your own spawner use the table. A sheep that Minecraft brings by itself drops what it always drops.
@@ -73,10 +73,10 @@ The tower has a chest on its top floor. It is empty until you say what belongs i
 
 <div class="studio-demo">
 <p><strong>A loot table for every chest</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/chest-editor.webm" aria-label="Creating the loot table chests/lookout and adding it to the dimension" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/chest-editor.webm" aria-label="Creating the loot table Lookout chest and adding it to the dimension" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. In **Entities and loot**, click **New resource** and choose **loot**. Type `chests/lookout` in **Resource key** and click **Create loot table**.
+1. Open **Pack → Loot** and click **New loot table**, the plus above the list. Type `Lookout chest` in **Name** and click **Create**. Click **Design**.
 2. The table starts with iron nuggets. Click **Add supplies** to get bread, torches and iron ingots as well.
 3. Type `4` in **Maximum picks**, `2` in **Minimum picks** and `8` in **Attempts**, each followed by Enter. With `1` in **Maximum picks**, a chest would hold one kind of item.
 
@@ -95,8 +95,8 @@ This is how the table decides what a chest holds:
 
 The table is ready, but no chest knows it yet. Tell the dimension to use it:
 
-4. Click **Pack**, then `pine-coast.json` in the folder `dimensions`. Type `loot` in **Find a setting** and click **Add** in the row **loot**.
-5. Click **Add** in the row **tables**. Studio fills in the first table of your pack, `chests/lookout`. If another name stands there, click it and choose `chests/lookout`.
+4. Open **Pack → Dimension** and click the tab **Settings**. Type `loot` in **Find a setting** and click **Add** in the row **loot**.
+5. Click **Add** in the row **tables**. Studio fills in one table of your pack. If it is not **Lookout chest**, click it and choose **Lookout chest**.
 
 This table now fills every chest that Iris places in Pine Coast. You can also give loot to one region or one biome. Their settings have the same row **loot**. **mode** says how the tables come together:
 
@@ -111,8 +111,8 @@ Chests in Minecraft's own shipwrecks and ruins keep the loot Minecraft gives the
 
 ## Check your work
 
-- **Entities and loot** lists `spawners/forest/foxes`, `entities/forest/foxes`, the three files under `meadow/sheep` and `loot/chests/lookout`.
-- Open each spawner. **Used by** names the biome it belongs to.
+- In **Pack**, **Creatures** and **Spawns** each list **Foxes** and **Sheep**. **Loot** lists **Sheep drops** and **Lookout chest**.
+- Open each spawner and its tab **Uses**. **Used by** names the biome it belongs to.
 - There is no **Project issues** sign at the top right.
 
 Save a ZIP and rename it to `pine-coast-9.zip`.

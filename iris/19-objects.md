@@ -2,7 +2,7 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ Configure where it generates in [20 - Object Placement](/iris/20-object-placemen
 
 Custom blocks from a content provider keep their qualified provider IDs when saved. CraftEngine furniture entities are not captured by direct previews. See [28 - Integrations](/iris/28-integrations).
 
-The [Objects](/iris/studio/54-objects) view of Iris Studio shows every saved object of a pack in 3D and places it in biomes. It needs no server.
+The [Objects](/iris/studio/54-objects) view of Iris Studio shows every saved object of a pack in 3D, and its editor places them in biomes. It needs no server.
 
 ## Capture and save an object
 

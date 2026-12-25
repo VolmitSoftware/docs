@@ -1,31 +1,36 @@
 ---
-title: "Iris Studio: Palettes"
+title: "Iris Studio: Materials"
 description: "Choose the blocks your land is made of, layer by layer"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, palettes, blocks, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A palette is a short list of blocks that Iris picks from, like the colors on a painter's board. The **Palettes** view decides what the ground of a [biome](/iris/studio/01-concepts#biome) is made of: the grass you walk on, the dirt below it and the stone below that. Press `P` or click **Palettes** in the list on the left to open it.
+A palette is a short list of blocks that Iris picks from, like the colors on a painter's board. Palettes decide what the ground of a [biome](/iris/studio/01-concepts#biome) is made of: the grass you walk on, the dirt below it and the stone below that.
 
-## The view
+Studio has two places for them:
 
-![The Palettes view with a biome open and eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes.webp)
+- **Views → Materials** shows the ground of every biome as a picture. Press `P` to open it and pick a biome in the list. **Edit in Pack**, or `E`, takes you to the editor of what you see.
+- **Pack → Biomes → the biome → Design → Materials** is the editor. The dimension has the same tab, and the palettes under **Shared settings** open there with **Design**.
+
+## The editor
+
+![The Materials tab of a biome with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | File list | Every file that holds a palette: biomes, dimensions and shared palettes from the `snippet` folder. **Search Palettes** narrows the list |
+| 1 | List | The biomes of your pack, by name |
 | 2 | **Surface**, **Sea water**, **Cave ceiling**, **Walls**, **Slabs** | The places in a biome that have blocks of their own. [Each one is explained below](#the-other-places-in-a-biome) |
 | 3 | Cross-section | A piece of ground, 22 by 14 blocks wide and up to 30 deep, cut out so that you see every layer |
-| 4 | **Only this layer**, **Resample**, **Save palette image** | Hides the other layers, rolls the picture again, saves it as a PNG |
+| 4 | **Only this layer**, **Resample** | Hides the other layers, and rolls the picture again |
 | 5 | **Add layer**, **Material templates** | Puts another layer at the bottom, or takes a finished stack |
 | 6 | Layers | The stack from top to bottom, with its blocks and its thickness. Click a layer to change it |
 | 7 | Layer | How thick the chosen layer is and how its blocks are spread |
 | 8 | **Blocks** | The blocks of the chosen layer, with the share each one gets |
 
-Hold the right mouse button on the cross-section to turn it, and scroll to come closer. The three sliders **X**, **Y** and **Z** cut slices off, so you can look inside. **Frame selection** and **Surface** bring the camera back.
+Hold the right mouse button on the cross-section to turn it, and scroll to come closer. The three sliders **X**, **Y** and **Z** cut slices off, so you can look inside. **Frame selection** and **Surface** bring the camera back, and **Download** saves the picture or [the blocks](/iris/studio/47-download-blocks).
 
 Every change is made in your project at once and can be undone with `Ctrl` + `Z`.
 
@@ -38,7 +43,7 @@ Iris covers the land from the top down. The first layer is the block under your 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-layers-editor.webm" aria-label="Adding a layer of dirt and a layer of andesite below the grass of a biome, setting their thickness and changing their order" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Palettes** and click `starter` in the list. This biome of the **Rolling hills** template has one layer: `grass_block`, one block thick.
+1. Open **Pack → Biomes → Rolling hills** and click **Design**, then **Materials**. This biome of the **Rolling hills** template has one layer: `grass_block`, one block thick.
 2. Click **Add layer**. The block picker opens. Type `dirt` in **Find a block**, click `dirt` and then **Use block**.
 3. Type `4` in **Max thickness** and `2` in **Min thickness**. Iris chooses a thickness between the two for every column. It changes slowly across the land, so a cut this small often looks even.
 4. Click **Add layer** again and choose `andesite`. Type `3` in both fields. A layer with the same number twice is equally thick everywhere.
@@ -85,7 +90,7 @@ A layer can hold several blocks. **Weight** says how many shares each one gets.
 | **Add material**, or the plus beside **Blocks** | Adds a block to the layer | | The block starts with weight 1 and takes its share from all the others |
 | **Weight** | The shares of this block | `1`, from 1 to 1000 | Only the ratio counts: 2 and 1 is the same as 20 and 10. The percentage above it shows the result |
 | The block itself | Opens the picker to swap it | | The weight stays |
-| **Block settings**, the pencil | Opens the entry in the pack, with the [states, the backup and the rest](/iris/studio/57-blocks-mods#a-block-with-a-backup) | | |
+| **Block settings**, the pencil | Opens the entry on the tab **Settings**, with the [states, the backup and the rest](/iris/studio/57-blocks-mods#a-block-with-a-backup) | | |
 | **Remove**, the cross | Takes the block out | | Its share goes to the others. The last block of a layer stays |
 
 > Choose blocks of similar brightness for a calm surface, such as grass with moss, or stone with andesite and tuff. A bright block in a dark mix stands out as dots from far away.
@@ -97,10 +102,10 @@ Weights say how much of each block there is. **Layer noise** and **Layer zoom** 
 
 | Name on screen | What it does | Starts with | What changes |
 |---|---|---|---|
-| **Layer noise** | The pattern that chooses between the blocks | `STATIC` | `STATIC` rolls a die for every spot. `SIMPLEX` and its relatives give soft patches, `CELLULAR` gives fields with clear borders |
+| **Layer noise** | The pattern that chooses between the blocks | `STATIC` | `STATIC` rolls a die for every spot. `SIMPLEX` and `PATCHES` give soft patches, `CELLULAR` gives fields with clear borders |
 | **Layer zoom** | How large the pattern is | `5` | Higher values give larger patches of one block, lower values finer grain. The thickness follows it too: a layer of 2 to 10 blocks gains or loses one about every 40 blocks at `5`, and every 5 blocks at `0.5` |
 
-To change the pattern, click **Layer noise**. The layer opens in the pack at its `style`. Click `STATIC` in the line **style**, type `SIMPLEX` in the search field and choose it. The 186 styles have pictures of their patterns, and [Noise](/iris/studio/58-noise) explains them.
+To change the pattern, click **Layer noise**. The tab **Settings** opens at the `style` of the layer. Click `STATIC` in the line `style`, type `SIMPLEX` in the search field and choose it. The 67 styles have pictures of their patterns. [Terrain shapes](/iris/studio/58-noise) explains them, and the [noise atlas](/iris/studio/68-noise-atlas) shows them side by side.
 
 ![The list of noise styles, each with a small picture of its pattern](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-noise.webp)
 
@@ -149,7 +154,7 @@ The same picker opens everywhere in Studio when a block is asked for.
 
 1. Click **Material templates**.
 2. Click **Replace with Sandstone**. **Append Sandstone** would keep your layers and put the sand below them.
-3. Click **3D world**, or press `5`, to see the biome in the land. The first piece of land has little of it. Type `1` in **X** and `-1` in **Z** beside **MCA region** to go to a place with more.
+3. Press `5` for the [3D world](/iris/studio/51-world-3d) to see the biome in the land. Most of the first piece of land belongs to it. Hold the right mouse button and drag to look at it from all sides.
 
 The layers are an ordinary copy. Change them like your own.
 
@@ -166,7 +171,7 @@ The land in the browser shows the same thing: one biome, seen from the same plac
 
 | Grass | **Glacial shelf** |
 |---|---|
-| ![Green hills with rivers in front of a forest](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-land-grass.webp) | ![The same hills covered in snow and ice](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-land-ice.webp) |
+| ![Green hills with rivers, and a small forest by the sea](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-land-grass.webp) | ![The same hills covered in snow and ice](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-land-ice.webp) |
 
 Only the ground changes. Trees and flowers keep growing on it, because they are set in [the plants of the biome](/iris/studio/17-course-plants). The color of grass and leaves and the weather come from the Minecraft biome it is based on, see [Biomes](/iris/13-biomes).
 
@@ -177,13 +182,13 @@ Only the ground changes. Trees and flowers keep growing on it, because they are 
 
 A layer can be limited to flat or to steep ground.
 
-1. Click the grass layer, then **Layer settings**. The layer opens in the pack.
-2. Click **Add** beside **slopeCondition**, and open it.
-3. Set **maximumSlope** to `2`.
+1. Click the grass layer, then **Layer settings**. The layer opens on the tab **Settings**.
+2. Click **Add** beside `slopeCondition`, and open it.
+3. Set `maximumSlope` to `2`.
 
 Where the ground is steeper than that, Iris skips the layer and the next one comes to the top. With stone below the grass you get green meadows and gray cliffs. Slope is the height the ground gains over a few blocks: `0` is flat, and the preset range from 0 to 10 lets every slope through. The cross-section leaves slopes out, so look at the result in **3D world**. [Surfaces](/iris/16-surfaces-decorators-deposits#palette-layer) describes the exact rule.
 
-| Grass on every slope | **maximumSlope** 2, stone below |
+| Grass on every slope | `maximumSlope` 2, stone below |
 |---|---|
 | ![Hills covered in grass](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-slope-any.webp) | ![The same hills with gray rock on the steep sides](https://media.volmitsoftware.com/iris-assets/studio/blocks/palettes-slope-flat.webp) |
 
@@ -206,7 +211,7 @@ Click a tab, then **Choose first block**. The cross-section appears with the fir
 
 ## Rock and water of the whole dimension
 
-Click your dimension in the list, `amber-hills` in the examples. It has two tabs.
+Open **Pack → Dimension → Design → Materials**. It has two tabs.
 
 | Tab | What it covers | Without a palette |
 |---|---|---|
@@ -217,12 +222,12 @@ A mix such as stone, andesite and tuff in **Base rock** with a wide pattern chan
 
 ## Share a palette between biomes
 
-A palette in the `snippet` folder can be used by many biomes. Change it once, and all of them follow.
+A palette under **Pack → Shared settings** can be used by many biomes. Change it once, and all of them follow.
 
-- Files in `snippet/biome-palette` hold one layer with a thickness. Biomes use them.
-- Files in `snippet/palette` hold blocks and a pattern without a thickness. Dimensions, recipes and structures use them.
+- A **Biome palette** holds one layer with a thickness. Biomes use it. The files are in `snippet/biome-palette`.
+- A **Palette** holds blocks and a pattern without a thickness. Dimensions, recipes and structures use it. The files are in `snippet/palette`.
 
-A layer that comes from such a file shows its path instead of the thickness fields. **Open snippet** goes to the shared file. **Inline layer** replaces the link with a copy, which you can then change for this biome alone. If the file does not exist, **Unresolved material references** stands below the cross-section, and [the check of the pack](/iris/studio/45-check-export) names it. [Blocks and references](/iris/studio/42-blocks-references) shows how to link a file, and [References](/iris/studio/64-pack-references) lists everything that uses it.
+A layer that comes from such a file shows its name instead of the thickness fields. **Open snippet** goes to the shared palette. **Inline layer** replaces the link with a copy, which you can then change for this biome alone. If the palette does not exist, **Unresolved material references** stands below the cross-section, and [the check of the pack](/iris/studio/45-check-export) names it. [Blocks and references](/iris/studio/42-blocks-references) shows how to link a palette, and its tab [Uses](/iris/studio/64-pack-references) lists everything that uses it.
 
 ## Where else palettes are used
 
@@ -232,7 +237,7 @@ The same list of blocks with weights and a pattern appears in many settings:
 |---|---|---|
 | Ground cover | Which flower or grass stands on a spot | [Plants](/iris/studio/17-course-plants) |
 | Ores and other deposits | Which ore a clump is made of | [Surfaces](/iris/16-surfaces-decorators-deposits#deposits) |
-| Recipes | The blocks of a tree, rock or house | [Procedural](/iris/studio/56-procedural#blocks-and-materials) |
+| Recipes | The blocks of a tree, rock or house | [Recipes](/iris/studio/56-procedural#blocks-and-materials) |
 | Placed objects | What a block of the object is replaced with | [Objects](/iris/studio/54-objects#swap-blocks-of-an-object) |
-| Rivers and lakes | Their bed and their fluid | [Hydrology](/iris/studio/60-hydrology) |
+| Rivers and lakes | Their bed and their fluid | [Water](/iris/studio/60-hydrology) |
 | Structures | Roads, walls and floors | [Structures](/iris/studio/18-course-structures) |

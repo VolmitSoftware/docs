@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mistveil Swamp"
 description: "Iris biome atlas entry for estranged/mistveil-swamp in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -30,9 +30,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`fen` makes level shelves with small soft mounds. `rare-hills` adds a few steep hills on otherwise level ground. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (2..8), `rare-hills` (0..24); combined authored contribution `2..32` blocks relative to fluid height.
+Both packs use the same generator links: `fen` (5..13), `rare-hills` (0..30); combined authored contribution `5..43` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 

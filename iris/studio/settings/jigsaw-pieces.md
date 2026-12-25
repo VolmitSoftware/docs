@@ -2,15 +2,15 @@
 title: "Settings: Jigsaw pieces"
 description: "One building block of a structure, with its connectors"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, jigsaw-pieces"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A piece is one part of a structure, such as a house or a stretch of road. It names the object to place and the connectors where other pieces can attach.
+A piece is one part of a structure, such as a house or a stretch of road. It names the object to place and the connectors where other pieces can attach. In Studio you find it under **Pack → Building parts**, see [Structures](/iris/studio/63-jigsaw).
 
-Studio edits it in [Jigsaw connections](/iris/studio/63-jigsaw). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Jigsaw resources](/iris/21b-jigsaw-resources).
+Studio shows it in [Structures](/iris/studio/63-jigsaw) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Jigsaw resources](/iris/21b-jigsaw-resources).
 
 ## Example {#example}
 

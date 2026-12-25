@@ -2,15 +2,15 @@
 title: "Iris Studio: Change settings"
 description: "How the settings list works and how to use every kind of control in it"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, settings, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-Everything in your dimension is a setting in some file: how high the hills are, which block the ground is made of, how rare a biome is. Every file shows its settings in the same list, so once you know this page you can change any of them. You cannot break anything for good. **Undo** takes back every change.
+Everything in your dimension is a setting: how high the hills are, which block the ground is made of, how rare a biome is. Everything in **Pack** shows its settings in the same list, on its tab **Settings**, so once you know this page you can change any of them. You cannot break anything for good. **Undo** takes back every change.
 
-To follow along, open the project from [Your first dimension](/iris/studio/10-first-dimension), click **Pack** and open `biomes/temperate/meadows.json`.
+To follow along, open the project from [Your first dimension](/iris/studio/10-first-dimension), open **Pack → Biomes → Meadows** and click the tab **Settings**.
 
 ## Read the list
 
@@ -19,7 +19,7 @@ To follow along, open the project from [Your first dimension](/iris/studio/10-fi
 | | Name | What it does |
 |---|---|---|
 | 1 | **Find a setting** | Shortens the list to names that contain your text |
-| 2 | **All** and **Set** | **All** shows every setting this file can have, **Set** only those that are written in the file. The numbers count them |
+| 2 | **All** and **Set** | **All** shows every setting a biome can have, **Set** only those that this one has. The numbers count them |
 | 3 | **Search nested** | Finds settings [deep inside](#find-a-setting-that-sits-inside-others) others |
 | 4 | **Add property** | Adds a setting that is not in the file yet |
 | 5 | The name | Click it to see [more about the setting](#see-more-about-a-setting) on the right |
@@ -91,7 +91,7 @@ Many numbers also have a slider. Click the name of the setting, and the slider a
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/slider-editor.webm" aria-label="Lowering landChance with the slider while two small maps show the difference, then applying it" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the dimension file, `dimensions/amber-hills.json`.
+1. Open **Pack → Dimension** and click **Settings**.
 2. Click the name `landChance`. It sets how much of your world is land.
 3. Drag the slider to the left. **Current** shows your world as it is, **Preview** as it would be.
 4. Click **Apply value** to use the number, or **Discard** to leave everything as it was.
@@ -134,7 +134,7 @@ Noise is a pattern of random numbers without hard jumps. Iris uses it to decide 
 
 ![The list of noise styles with a picture for each](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-noise.webp)
 
-Bright is a high number, dark a low one. In a style with large spots, a biome or a hill becomes large. In one with fine lines, it becomes thin and long. [Noise](/iris/studio/58-noise) goes further.
+Bright is a high number, dark a low one. In a style with large spots, a biome or a hill becomes large. In one with fine lines, it becomes thin and long. [Terrain shapes](/iris/studio/58-noise) goes further.
 
 ### List
 
@@ -181,27 +181,27 @@ A small arrow before a name means that more settings are inside. Click the name 
 | 2 | A setting inside | Works like any other |
 | 3 | A setting inside that is not set | **Add** writes it into the file |
 
-The line at the top shows where you are, for example **layers › #1 › palette**. **Add property** or **Add item** always adds at this place. The arrow in front goes up one level, and **Root** goes back to the start.
+The line at the top shows where you are, for example **Layers 1 › Palette**, the palette of the first layer. **Add property** or **Add item** always adds at this place. The arrow in front goes up one level, and **Root** goes back to the start.
 
 ### Another file
 
 ![Three regions in a list, each with a button that opens it](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-reference.webp)
 
-Some values are the name of another file. Click the name to choose a different one. The arrow out of a box opens the file. [Blocks and references](/iris/studio/42-blocks-references#choose-another-file) shows both.
+Some values name another entry of the pack. Click the name to choose a different one. The arrow out of a box opens the entry. [Blocks and references](/iris/studio/42-blocks-references#choose-something-else-in-the-pack) shows both.
 
 ### Range
 
-A range has a smallest and a largest value, such as the height of your world. In the settings list these are two settings, `min` and `max`. In the **Design** section of a file they stand next to each other as two numbers.
+A range has a smallest and a largest value, such as the height of your world. In the settings list these are two settings, `min` and `max`. On the tab **Design** they stand next to each other as two numbers.
 
 ![The height of a dimension with min and max](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-range.webp)
 
 ### Expression
 
-An expression is a formula that gives a number for each place in the world. Expressions are files of their own.
+An expression is a formula that gives a number for each place in the world. Expressions are under **Pack → Noise designs**. The tab **Design** shows the formula as boxes with lines between them, and the picture it makes.
 
-![A formula and its picture](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-expression.webp)
+![Two noises and a blend as boxes, with the land they make](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-expression.webp)
 
-Type into **Formula**, and the picture follows. `x` and `y` are the position on the map, in blocks. **Formula templates** has working examples: **Rings**, **Ripples**, **Ridges**, **Terraces** and **Island**. Click one and change its numbers. Under **Variables** you can give a number a name, and under **Functions** you can use a noise style in the formula. [Noise](/iris/studio/58-noise) explains where to use the result.
+The same design stands as text under **Formula** on the right. Change a box and the text follows. Change the text, click **Apply formula**, and the boxes follow. `x` and `y` are the position on the map in blocks: `x` to the east, `y` to the south. The [noise designer](/iris/studio/69-noise-designer) explains every box.
 
 ### Number that changes: curves
 
@@ -237,11 +237,11 @@ Click the name of a setting, or its sliders button, and the right side shows its
 
 | Name | What it does |
 |---|---|
-| The path | Where the setting is in the file, such as `/layers/0`. Entries count from 0 here |
+| The place | Where the setting is, such as **Layers 1**. **Source** shows the same place the way the file writes it, `/layers/0`, where entries count from 0 |
 | **Formats** | The forms this value can have |
 | **Default** and **Use default** | The value Iris uses on its own |
 | **Range**, **Minimum entries** | The limits |
-| **Open resource** | Opens the file the value points at |
+| **Open** and a name | Opens the entry the value points at |
 | **Edit build limits** | Changes the height of the world, its logical height and the sea level together, so that they fit. For a dimension |
 | **Extract snippet**, **Inline copy** | See [Snippets](#snippets) |
 | **Select variant** | Picks one of the shapes that a recipe makes |
@@ -279,19 +279,21 @@ A snippet is a part of a file that got its own file, so that several files can s
 
 1. Open the list `layers` and click the sliders of **Item 1**.
 2. Click **Extract snippet** on the right.
-3. Type `soil/amber-grass` into **Resource key**.
-4. Click **Create biome palette**. The entry shows the name of the snippet.
-5. In another biome, click the two arrows in a circle at a layer, choose **Snippet** and pick `snippet/biome-palette/soil/amber-grass`.
+3. Type `Amber grass` into **Name**. **Start with** says **Current settings**, which is the layer you clicked.
+4. Click **Create**. The entry shows the name of the snippet.
+5. In another biome, click the two arrows in a circle at a layer, choose **Snippet** and pick **Amber grass**.
+
+All snippets are under **Pack → Shared settings**.
 
 **Inline copy** does the opposite. It copies the content of the snippet back into this file. From then on the snippet and this file go their own ways. Use it when one biome should be different from the rest.
 
 ## Preview next to the settings
 
-The small picture on the right belongs to the file you edit and changes with it. A biome shows a piece of land, a dimension a map, a palette its blocks. The buttons above it choose what you see, such as the layers of the ground, the height, the rivers or the land in 3D. The picture is an estimate that Studio draws quickly. The [3D world](/iris/studio/51-world-3d) shows how the whole piece of land comes out.
+The small picture on the right belongs to the file you edit and changes with it. A biome shows a piece of land, a dimension a map, a palette its blocks. The buttons above it choose what you see, such as the layers of the ground, the height, the rivers or the land in 3D. Studio draws the picture quickly and leaves some things out. The [3D world](/iris/studio/51-world-3d) shows how the whole piece of land comes out.
 
 ## Design
 
-**Design** next to **Settings** is a second way to change the same file. It is made for the type: a recipe shows its parts, a noise file its layers. The names are written as words there, **Land chance** in place of `landChance`.
+**Design** next to **Settings** is a second way to change the same entry, and for most work the better one. It is made for the kind: a biome has the tabs **Geography**, **Materials** and **Water**, a recipe shows its parts, a terrain shape its layers of noise, a castle its walls and towers. The picture beside it follows every change. The names are written as words there, **Land chance** in place of `landChance`. The pages under [Pack](/iris/studio#editors-in-pack) explain each of these editors.
 
 ![The Design section of a building recipe](https://media.volmitsoftware.com/iris-assets/studio/workspace/design-form.webp)
 

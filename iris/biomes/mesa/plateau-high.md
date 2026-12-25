@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Plateau High"
 description: "Iris biome atlas entry for mesa/plateau-high in Overworld and Underworld"
 published: true
-date: 2026-10-09T16:52:52.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,23 +22,21 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`badlands` makes a level top cut by winding ravines. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `cracked-cliffs` (70..110); combined authored contribution `70..110` blocks relative to fluid height.
+Both packs use the same generator links: `badlands` (12..108); combined authored contribution `12..108` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
 ## 3D terrain
 
 Overworld and Underworld share these `terrain3D` settings. Amplitude, feature scales, and crack dimensions use blocks.
-The slope gate uses rise divided by horizontal distance. Strength reaches its configured value at the start slope plus the fade range.
+The slope gate uses rise divided by horizontal distance. Strength reaches its configured value at the full slope.
 
-| Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / fade | Density noise / Crack noise |
+| Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `mesa/plateau-high` | Mesa | 40 | 176 / 48 | 4 / 2 / 392 | 0.3 / 0.4 | `PERLIN` / `PERLIN` |
-| `mesa/plateau-dirt-high` | Mesa | 36 | 176 / 52 | 3 / 2 / 392 | 0.32 / 0.42 | `PERLIN` / `PERLIN` |
-
-Mesa density uses unwarped Perlin noise in both packs.
+| `mesa/plateau-high` | Mesa | 40 | 176 / 48 | 4 / 2 / 392 | 0.2 / 1 | `SIMPLEX` / `SIMPLEX` |
+| `mesa/plateau-dirt-high` | Mesa | 36 | 176 / 52 | 3 / 2 / 392 | 0.2 / 1 | `SIMPLEX` / `SIMPLEX` |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -65,7 +63,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 This child-only biome is selected from `mesa/plateau-high`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `3` of `4` slots (75.00%); later child hops are resolved separately.
 
-**Shared terrain:** `canyon-steep` (70..110), `smooth-dunes` (2..3), `cracked-cliffs` (2..6); combined authored contribution `74..119` blocks relative to fluid height.
+**Shared terrain:** `badlands` (12..112); combined authored contribution `12..112` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:badlands` identity; surface 5 block(s): `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:dirt`; 3-8 block(s): `minecraft:terracotta`; 2-8 block(s): `minecraft:orange_terracotta`; 1-8 block(s): `minecraft:white_terracotta`; 4-8 block(s): `minecraft:terracotta`; 3-8 block(s): `minecraft:yellow_terracotta`; 3-8 block(s): `minecraft:brown_terracotta`; 1 object placement rule(s) drawing from 3 object key(s), including `trees/acacia/vexed1`, `trees/acacia/vexed2`, `trees/acacia/vexed3`. 1 decorator rule(s) using `minecraft:tall_grass`.
 - **Underworld:** `minecraft:basalt_deltas` identity; surface 5 block(s): `minecraft:basalt`, `minecraft:blackstone`; 3-8 block(s): `minecraft:netherrack`; 2-8 block(s): `minecraft:magma_block`; 1-8 block(s): `minecraft:quartz_block`; 4-8 block(s): `minecraft:netherrack`; 3-8 block(s): `minecraft:glowstone`; 3-8 block(s): `minecraft:soul_soil`; 1 object placement rule(s) drawing from 3 object key(s), including `underworld/basalt/trees/acacia/vexed1`, `underworld/basalt/trees/acacia/vexed2`, `underworld/basalt/trees/acacia/vexed3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`.

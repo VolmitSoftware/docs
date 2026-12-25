@@ -1,8 +1,8 @@
 ---
-title: "Iris Studio: Jigsaw structures"
+title: "Iris Studio: Structures"
 description: "Build villages, dungeons and tunnels from pieces, watch them being put together and find out why a piece does not fit"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, jigsaw, structures, villages, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,12 +10,14 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 A jigsaw structure is a building that Iris puts together from pieces, such as a village, a dungeon or a mine. Every one is different, because Iris draws the pieces by chance. This page shows how to make one from a ready kit, how to watch it grow, and how to change the pieces and their connections.
 
-Two views belong together:
+Studio has two places for structures:
 
-| View | Key | What you do there |
-|---|---|---|
-| **Jigsaw replay** | `J` | Look at the whole structure, step through its construction, set its limits and place it in the world |
-| **Jigsaw connections** | `F4` | Look at one piece or one pool and change what can be attached where |
+| Place | What you do there |
+|---|---|
+| **Views → Structures**, key `J` | Look at a structure, a piece or a pool, step through the construction, and see on a map where the structure may stand |
+| **Pack → Structures**, **Castles**, **Towns**, **Dungeons** and **Building parts**, tab **Design** | Change the structure, its pools and its pieces. **Edit in Pack**, or `E`, leads there from the picture |
+
+In **Views** a click selects and nothing changes. The list on the left has the structures first, then the pieces and pools they are made of.
 
 ## The words
 
@@ -38,13 +40,14 @@ Iris takes a piece from the start pool. For each connector it draws a piece from
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/jig-create-editor.webm" aria-label="Creating a village from the Modular settlement kit and looking at it from above and in blocks" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Jigsaw replay** in the list on the left.
-2. Click **Structure templates**.
-3. Click **Modular settlement**.
-4. Type `hills/village` in **Structure key**. This is the name of the file. The part before the slash is a folder.
-5. Leave **Place on the surface** switched on. Studio then also adds the structure to your dimension.
-6. Click **Create structure**.
-7. Click **Textured model** and turn the village with the right mouse button.
+1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Structure**.
+2. Type `Village` in **Name**.
+3. Click **Start with** and choose **Modular settlement**.
+4. Click **Create**. The village opens on its tab **Design**. Nothing in the world uses it yet.
+5. Click **Textured model** and turn the village with the right mouse button.
+6. Click the tab **Placement** on the right, then **Add placement**, and choose your dimension. Now the village stands in the world.
+
+The button **Structure templates** above the picture makes another structure from a kit. Choose the kit, type a **Name** and click **Create structure**. With **Place on the surface** switched on, Studio also adds it to your dimension. For the two kits below the ground the switch is called **Place below ground**, and Studio sets their heights. Use this way for a dungeon.
 
 | **Basic dungeon** | **Branching tunnels** | **Modular settlement** |
 |---|---|---|
@@ -52,7 +55,7 @@ Iris takes a piece from the start pool. For each connector it draws a piece from
 | ![The same rooms without their roofs](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-dungeon-cut.webp) | ![The same corridors without their roofs](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-tunnels-cut.webp) | |
 | An entry hall, passages, turns and a vault | A shaft with junctions and ore at the ends | A square, lantern walks, junctions and cottages |
 
-A kit writes four kinds of files: the structure in `structures`, the pools in `jigsaw-pools`, the pieces in `jigsaw-pieces` and the blocks in `objects`. All of them are yours to change. The buildings are plain on purpose. Draw your own in the [object designer](/iris/studio/55-object-designer) or [import them](/iris/studio/54-objects).
+A kit makes the structure and its parts. **Pack → Structures** has the village, and **Pack → Building parts** has its pools (**Entrance**, **Paths**, **Caps**), its pieces (**Village square**, **Lantern walk**, **Turn**, **Junction**, **Cottage**) and their blocks. All of them are yours to change. The buildings are plain on purpose. Draw your own as a [recipe](/iris/studio/55-object-designer) or [import them](/iris/studio/54-objects).
 
 ## Watch it being built
 
@@ -61,7 +64,7 @@ A kit writes four kinds of files: the structure in `structures`, the pools in `j
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/jig-replay-editor.webm" aria-label="Going through the construction of a village piece by piece, stopping at a rejected piece and trying other seeds" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Start**. Only the first piece is there.
+1. Press `J` and click **Village** in the list. Click **Start**. Only the first piece is there.
 2. Click **Next piece** a few times. Each click adds the next piece that found its place.
 3. Click **Next rejection**. The red box is a piece that Iris tried and could not use. The reason stands below.
 4. Click **Final layout** for the finished village.
@@ -73,20 +76,20 @@ The same pieces with three seeds:
 |---|---|---|
 | ![A village with long arms to the west and south](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-base.webp) | ![A small village around the square](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-seed-1.webp) | ![A wide village with a street in the south](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-seed-2.webp) |
 
-![The Jigsaw replay view with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-replay.webp)
+![The Design tab of a structure with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-replay.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Assemble** | Builds it again. With a [connected desktop app](/iris/studio/73-desktop-app) Iris itself does it, and the line below says **Iris** in place of **Sketch** |
 | 2 | **Assembly seed** | The number for the dice. The plus adds 1 |
-| 3 | **Structure templates** | The kits |
+| 3 | **Structure templates** | The kits. Only in **Pack** |
 | 4 | **Footprint**, **Textured model** | Boxes from above, or blocks. **Cutaway** takes the upper half off, so you see the rooms |
 | 5 | The timeline | Drag it to any step. The arrows go one step back or forward |
 | 6 | **Start**, **Next piece**, **Next rejection**, **Final layout** | Jump to the steps that matter |
-| 7 | **Structure**, **Graph**, **Placement**, **Themes** | The settings |
+| 7 | **Structure**, **Graph**, **Placement**, **Themes** | The settings. **Views** has **Structure** and **Placement**, for the two pictures |
 | 8 | **Assembly limits** | How far it may grow |
 
-In **Footprint** a blue box is the current piece, green boxes were there before, and a red box did not fit. The orange dot is the connector that is being tried. Click a box to jump to the step in which it was placed. The line under the buttons names the step, and a click on it opens the piece or the pool. The arrow next to **Structure templates** (**Save structure image**) saves the picture as a PNG file.
+In **Footprint** a blue box is the current piece, green boxes were there before, and a red box did not fit. The orange dot is the connector that is being tried. Click a box to jump to the step in which it was placed. The line under the buttons names the step, and a click on it opens the piece or the pool. The small arrow at the end of the buttons (**Save structure image**) saves the plan as a PNG file. To take the blocks out of Studio, choose **Textured model** and click **Download** at the bottom right of the picture. [Download blocks](/iris/studio/47-download-blocks) explains the two kinds of files.
 
 | Step | What happens |
 |---|---|
@@ -117,7 +120,7 @@ The browser draws a sketch with its own dice. It uses your pieces, names, limits
 
 ## Set the limits
 
-These are in the **Structure** tab. The four pictures show the same seed with one number changed. The drawing always fills the frame, so a larger village has smaller squares.
+These are on the tab **Structure** in **Pack**. The four pictures show the same seed with one number changed. The drawing always fills the frame, so a larger village has smaller squares.
 
 ![The Structure tab](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-structure.webp)
 
@@ -151,13 +154,15 @@ A structure stands in the world only when a dimension, a region or a biome place
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/jig-place-editor.webm" aria-label="Opening the Placement tab and changing the spacing and the separation of a village" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the **Placement** tab. Each dot on the map is a place where a structure may start.
+1. Open the structure in **Pack** and click the tab **Placement** on its tab **Design**. Each dot on the map is a place where a structure may start.
 2. Type `16` in **Spacing in chunks** and press `Enter`. There are four times as many villages.
 3. Type `4` in **Separation** and press `Enter`.
 
 ![The Placement tab with the map of start points](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-placement.webp)
 
-The map shows the world of the **World seed** above it. The line below counts the dots: a *candidate chunk* is a place where the structure may start. Click a dot to read its chunk. Drag over a part of the map to count the dots in it. Scroll to see more or less of the world. **View in 3D** opens the [3D world](/iris/studio/51-world-3d) at the selected place. Some of these places stay empty in the finished world, because the ground, the water or the height rules out a structure there.
+The map shows the world of the **World seed** above it. **Views → Structures** has the same map under **Placement**. The line below counts the dots: a *candidate chunk* is a place where the structure may start. Click a dot to read its chunk. Drag over a part of the map to count the dots in it. Scroll to see more or less of the world. **View in 3D** opens the [3D world](/iris/studio/51-world-3d) at the selected place. Some of these places stay empty in the finished world, because the ground, the water or the height rules out a structure there.
+
+In the browser Studio works the dots out itself, so they show how many there are and how far apart they lie. In the [desktop app](/iris/studio/73-desktop-app), or in a browser linked to it, **Sample placements** asks Iris for them, and **Use sketch** goes back.
 
 Click **Add placement** to add the structure to another dimension, region or biome. In a biome it stands only where the start lies in that biome.
 
@@ -170,7 +175,7 @@ Click **Add placement** to add the structure to another dimension, region or bio
 | **Density** | The chance for each chunk | 0.02, from 0 to 1 | 0.02 is one in 50 chunks. Two can stand side by side |
 | **Ring count**, **Ring distance**, **Ring spread** | How many there are in all, how many chunks lie between two rings, how many share a ring | 128, 32, 3 | |
 | **Salt** | A number that shifts the squares | 165745296 | Give two structures with the same spacing different numbers, or they want the same places |
-| **Anchor** | Where the structure stands | `LEGACY`. The kits set it for you | `SURFACE` is on the ground. `HEIGHT_BAND` is anywhere between the two heights. `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER` and `CAVE_ANY` search for a cave. `LEGACY` follows the switch **Underground** |
+| **Anchor** | Where the structure stands | `LEGACY`. **Add placement** sets `SURFACE`, and a kit below the ground sets `HEIGHT_BAND` | `SURFACE` is on the ground. `HEIGHT_BAND` is anywhere between the two heights. `CAVE_FLOOR`, `CAVE_CEILING`, `CAVE_CENTER` and `CAVE_ANY` search for a cave. `LEGACY` follows the switch **Underground** |
 | **Min height**, **Max height** | The allowed heights | -2032 and 2032 | On the surface, a start on lower or higher ground is skipped. Use it to keep villages off mountains |
 | **Cave biomes** | Only in these cave biomes | all | Only with a cave anchor |
 | **Search attempts** | How many spots of a chunk are tried | 8, from 1 to 64 | More attempts find a cave more often |
@@ -192,21 +197,21 @@ A pool decides which pieces appear and how often.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/jig-pool-editor.webm" aria-label="Opening the pool of a village, raising the weight of the cottage and looking at the result" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. In **Jigsaw replay** open the **Graph** tab. It lists every pool and every piece the structure can reach.
-2. Click `hills/village/paths`. **Jigsaw connections** opens with the pool.
-3. Click the entry `hills/village/end`, the cottage.
+1. Open **Village** in **Pack**, click **Design** and open the tab **Graph**. It lists every pool and every piece the structure can reach.
+2. Click **Paths**. The pool opens.
+3. Click the entry **Cottage**.
 4. Type `12` in **Weight** and press `Enter`.
-5. Click **Replay hills/village** at the top. More paths end in a cottage early, so the village is smaller.
+5. Click **Replay Village** at the top. More paths end in a cottage early, so the village is smaller.
 
 ![The Graph tab with the pools and pieces of a village](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-graph.webp)
 
-The pool in **Jigsaw connections**:
+The Design tab of a pool:
 
 ![A pool with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-pool.webp)
 
 | | Name | What it does | Default and limits | What changes |
 |---|---|---|---|---|
-| 1 | **Replay …** | Opens the structure that uses this pool. **Used by** lists the pieces and structures that name it | | |
+| 1 | **Replay …** | Opens the structure this pool belongs to. **Used by** lists the pieces and structures that name it | | |
 | 2 | **Add piece** | Puts another piece into the pool | | |
 | 3 | **Empty end** | Adds an entry without a piece | | If it is drawn, the connector stays without a neighbor. Useful for a village that should fray out at its edge |
 | 4 | An entry | A click selects it. The numbers at its end are weight and chance | | **Duplicate member** copies the selected entry, **Remove member** deletes it |
@@ -219,17 +224,17 @@ The fallback of a fallback is not used. A pool cannot be its own fallback, and a
 
 ## Connect two pieces
 
-Open **Jigsaw connections** and click a piece in the list.
+Open **Pack → Building parts**, click a piece such as **Junction**, and then its tab **Design**.
 
 ![A piece with its connectors](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-piece.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Connections**, **3D piece** | The plan from above, or the blocks |
-| 2 | **Move on grid** | Click this, then a cell of the plan, to move the selected connector |
+| 1 | **Connections**, **3D piece** | The plan from above, or the blocks. **Open model** opens the object |
+| 2 | **Move on grid** | Click this, then a cell of the plan, to move the selected connector. Without it, a click on the plan selects a connector |
 | 3 | The plan | North is at the top. Lighter cells are higher. An arrow is a connector, the orange one is selected |
 | 4 | **Add connector** | Puts a connector on a side that has none |
-| 5 | The connectors | Click one to select it. The pool stands on the right |
+| 5 | The connectors | Click one to select it. Its pool stands at the end of the line |
 | 6 | **Connector**, **Matches**, **Piece**, **Rules** | The settings |
 
 <div class="studio-demo">
@@ -242,6 +247,8 @@ Open **Jigsaw connections** and click a piece in the list.
 3. Click the piece. It opens with its connector.
 4. Correct the **Name**. In the kits it is `iris:door`.
 5. Go back and look at **Matches** again.
+
+**Views → Structures** shows the matches of a piece as well, beside its plan.
 
 ![The matches of a connector, with the pool and its fallback](https://media.volmitsoftware.com/iris-assets/studio/generators/jig-matches.webp)
 
@@ -281,7 +288,7 @@ A match here means that the connectors fit. In the finished structure, a collisi
 | Name on screen | What it does | Default | What changes |
 |---|---|---|---|
 | **Display name** | A name for you | | |
-| **Fixed object** | The blocks | | **Import .iob** adds a file from your computer, **Inspect model** opens the object |
+| **Fixed object** | The blocks | | **Import object** adds a file from your computer |
 | **Rotatable** | Iris may turn the piece | on | Off only for pieces that have to face one way. They fit much less often |
 | **Collidable** | The piece keeps its space for itself | on | Off lets others overlap it. Use it for helpers without blocks |
 
@@ -316,6 +323,6 @@ A structure can also do without pieces and connectors. You name the buildings, a
 > A click on another kind replaces the settings of the current one. A click on **Site**, for example, removes the start pool from the structure. **Undo** at the top right brings it back.
 {.is-warning}
 
-The tabs **Graph** and **Themes** belong to pieces, so they are not there for these kinds. In the browser, **Jigsaw replay** shows the objects the structure names. With the [desktop app](/iris/studio/73-desktop-app) Iris plans the whole site, and you can go through the plan step by step. [Generated structures](/iris/21c-generated-structures) explains every setting with examples.
+The tabs **Graph** and **Themes** belong to pieces, so they are not there for these kinds. In the browser you see the objects the structure names. With the [desktop app](/iris/studio/73-desktop-app) Iris plans the whole site, and you can go through the plan step by step. [Towns, castles and dungeons](/iris/studio/63b-generated-structures) shows how to make one, and [Generated structures](/iris/21c-generated-structures) explains every setting with examples.
 
 To build pieces in Minecraft itself, see [Jigsaw structures](/iris/21-jigsaw-structures). [Jigsaw resources](/iris/21b-jigsaw-resources) has every field.

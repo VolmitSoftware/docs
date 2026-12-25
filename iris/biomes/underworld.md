@@ -2,7 +2,7 @@
 title: "Underworld"
 description: "Dimension-wide context for the Iris Underworld biome atlas"
 published: true
-date: 2026-12-24T16:43:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biomes, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -25,13 +25,13 @@ Underworld reuses the Overworld terrain graph at the same seed and coordinates, 
 | Dimension ores / deposits | 11 independent ore definitions and 12 deposit passes |
 | External datapacks | None |
 
-Both packs use `surfaceDetail: 0.5` on nonflat terrain generators to smooth small surface variations.
+Both packs set `surfaceDetail` to `0` on the generators of flat and gentle land, so plains and woodland floors have no bumps of one or two blocks. Mountains, cliffs and other rocky land keep the value `1`.
 
 ## 3D terrain
 
-The paired packs configure 201 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid.
+The paired packs configure 198 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid.
 
-Every reachable land root and ordinary child has an explicit setting. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
+`temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
 
 Underworld uses the same hydrology tier, pond, and lake geometry as Overworld, filled with lava, and the same wet and dry climate zones. Both dimensions use `hydrology.density: 0.5` to retain half the eligible water-feature candidates without changing their configured sizes. Shores and banks keep each biome's own layers.
 

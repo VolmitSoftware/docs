@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Sequoia Redwoods"
 description: "Iris biome atlas entry for tundra/sequia-redwoods in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,9 +22,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`steppe` makes level shelves with low, stretched hills. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (17..19); combined authored contribution `17..19` blocks relative to fluid height.
+Both packs use the same generator links: `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -35,8 +35,8 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `tundra/sequia-redwoods` | Lowland | 10 | 192 / 24 | None | 0.18 / 0.48 | `PERLIN` / None |
-| `tundra/sequia-redwoods-extended` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
+| `tundra/sequia-redwoods` | Lowland | 10 | 192 / 24 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `tundra/sequia-redwoods-extended` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -63,7 +63,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 This child-only biome is selected from `tundra/sequia-redwoods`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
 
-**Shared terrain:** `smooth-dunes` (97..132), `mountain` (8..14); combined authored contribution `105..146` blocks relative to fluid height.
+**Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
 - **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.

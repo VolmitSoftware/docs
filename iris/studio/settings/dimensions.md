@@ -2,15 +2,15 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A dimension file is the start of a world: it sets how high the world is, where the water stands, and which regions it is made of. You touch it when you change something about the whole world, such as the size of continents or the rivers.
+A dimension file is the start of a world: it sets how high the world is, where the water stands, and which regions it is made of. You touch it when you change something about the whole world, such as the size of continents or the rivers. In Studio you change it under **Pack → Dimension**, see [Geography](/iris/studio/52-geography) and [Water](/iris/studio/60-hydrology).
 
-Studio edits it in [Geography](/iris/studio/52-geography), [Palettes](/iris/studio/53-palettes) and [Hydrology](/iris/studio/60-hydrology). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Dimensions](/iris/11-dimensions).
+Studio shows it in [Materials](/iris/studio/53-palettes) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Dimensions](/iris/11-dimensions).
 
 ## Example {#example}
 
@@ -75,12 +75,12 @@ The file `dimensions/amber-hills.json`:
 | **Block drops**<br>`blockDrops`{#blockDrops} | Items that blocks drop when they are broken in this dimension. | List. Each entry: [block drops](/iris/studio/settings/loot#blockdrops) | Empty |
 | **Bedrock**<br>`bedrock`{#bedrock} | Whether there is bedrock at the bottom of the world. | `true` or `false` | `true` |
 | **Land chance**<br>`landChance`{#landChance} | How much of the world is land. 1 is all land and 0 is all sea. | Number, 0 to 1 | `0.625` |
-| **Region style**<br>`regionStyle`{#regionStyle} | The noise that decides where each region lies and what shape it has. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
-| **Continental style**<br>`continentalStyle`{#continentalStyle} | The noise that decides where land and sea lie and what shape the coasts have. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
-| **Land biome style**<br>`landBiomeStyle`{#landBiomeStyle} | The noise that picks the land biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
-| **Shore biome style**<br>`shoreBiomeStyle`{#shoreBiomeStyle} | The noise that picks the shore biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
-| **Sea biome style**<br>`seaBiomeStyle`{#seaBiomeStyle} | The noise that picks the sea biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
-| **Cave biome style**<br>`caveBiomeStyle`{#caveBiomeStyle} | The noise that picks the cave biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
+| **Region style**<br>`regionStyle`{#regionStyle} | The noise that decides where each region lies and what shape it has. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
+| **Continental style**<br>`continentalStyle`{#continentalStyle} | The noise that decides where land and sea lie and what shape the coasts have. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
+| **Land biome style**<br>`landBiomeStyle`{#landBiomeStyle} | The noise that picks the land biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
+| **Shore biome style**<br>`shoreBiomeStyle`{#shoreBiomeStyle} | The noise that picks the shore biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
+| **Sea biome style**<br>`seaBiomeStyle`{#seaBiomeStyle} | The noise that picks the sea biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
+| **Cave biome style**<br>`caveBiomeStyle`{#caveBiomeStyle} | The noise that picks the cave biome of each spot within a region. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
 | **Debug smart bore**<br>`debugSmartBore`{#debugSmartBore} | For testing: fills the space that smart bore clears with cobweb instead of air, so that you can see it. | `true` or `false` | `false` |
 | **Decorate**<br>`decorate`{#decorate} | Whether decorators place grass, flowers and other small things. | `true` or `false` | `true` |
 | **Hide ores for hidden ore**<br>`hideOresForHiddenOre`{#hideOresForHiddenOre} | When true, all ores turn into the rock around them, so that a plugin such as HiddenOre can hand them out when a player mines. | `true` or `false` | `false` |
@@ -190,7 +190,7 @@ Used by [Carving](#carving).
 | **Biome**<br>`biome`{#dimensioncarvingentry-biome} | The cave biome for these heights. | Name of a file in [`biomes`](/iris/studio/settings/biomes) | Empty |
 | **World Y range**<br>`worldYRange`{#dimensioncarvingentry-worldYRange} | The world heights of this entry. | [Range](/iris/studio/settings/values#range) | `{"min": -64, "max": 320}` |
 | **Child shrink factor**<br>`childShrinkFactor`{#dimensioncarvingentry-childShrinkFactor} | How much smaller the patches of its children are. | Number | `1.5` |
-| **Child style**<br>`childStyle`{#dimensioncarvingentry-childStyle} | The noise that decides where its children are. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
+| **Child style**<br>`childStyle`{#dimensioncarvingentry-childStyle} | The noise that decides where its children are. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
 | **Children**<br>`children`{#dimensioncarvingentry-children} | The ids of entries that grow as patches inside this one. They can name each other in a circle. | List. Each entry: a name from `carving.id` | Empty |
 | **Child recursion depth**<br>`childRecursionDepth`{#dimensioncarvingentry-childRecursionDepth} | How many steps deep children of children go. | Whole number | `3` |
 

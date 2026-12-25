@@ -2,7 +2,7 @@
 title: "Iris Studio: Regions and Biomes"
 description: "Mix ready-made regions and biomes into your world, add your own, and set the rain"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, reference, design steps, regions, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -57,7 +57,7 @@ One region is always there: **starter**. It holds the starter biome, which is th
 
 ### The ready-made regions
 
-Each picture shows 512 by 512 blocks from the sketch in the browser, with the same seed every time. The soft grass hills in some corners belong to the starter region.
+Each picture shows 512 by 512 blocks as the browser draws them, with the same seed every time. The soft grass hills in some corners belong to the starter region.
 
 | Region | | Land biomes | Sea and shore | Caves |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Each picture shows 512 by 512 blocks from the sketch in the browser, with the sa
 | **Blue ice fields** | ![Blue ice fields](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-blue-ice-fields.webp =260x) | Ice Spikes, Frozen Hills, Pale Pines, Winter Forest | Frozen Ocean, Frozen Beach | Ice Galleries |
 | **Winter pines** | ![Winter pines](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-winter-pines.webp =260x) | Frozen Pines, Frozen Pine Hills, Frozen Spruce Plains, Frosted Peaks | Frozen Ocean, Frozen Beach | Ice Galleries, Dripstone Cavern Child |
 | **Cinder highlands** | ![Cinder highlands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-cinder-highlands.webp =260x) | Tropical Volcanoes, Tropical Volcanic Plains, Tropical Beach Charred, Tropical Mountain Middle | Tropical Submerged Volcanic, Tropical Beach Charred | Sulfur Galleries, Volcanic Cavern |
-| **Coral keys** | ![Coral keys](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-coral-keys.webp =260x) | Tropical Rainforest Island, Tropical Island Beach, Tropical Plains, Temperate Island | Ocean Warm, Tropical Beach | Travertine Gardens, Moss Galleries |
+| **Coral keys** | ![Coral keys](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-coral-keys.webp =260x) | Tropical Rainforest Island, Tropical Island Beach, Tropical Plains, Rainforest Hills | Ocean Warm, Tropical Beach | Travertine Gardens, Moss Galleries |
 | **Bamboo headwaters** | ![Bamboo headwaters](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-bamboo-headwaters.webp =260x) | Tropical Rainforest, Tropical Bamboo Forest, Tropical Wilds, Rainforest Hills | Tropical Coral Ocean, Tropical Beach Bamboo | Jungle Cavern, Moss Galleries |
 | **Bloomspire groves** | ![Bloomspire groves](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-bloomspire-groves.webp =260x) | Bloomspire Orchard, Birchglass Heath, Bonsai Hollow, Candlewood Grove | Rich oceans, Temperate Beach | Amethyst Cavern, Crystalized Overgrown |
 | **Windcut spires** | ![Windcut spires](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-windcut-spires.webp =260x) | Skyreach Pines, Wilted Lollipops, Spindlewood, Baobab Grove | Ocean Deep, Temperate Beach | Flux Crystal Caverns, Magnetic Hollows |
@@ -83,7 +83,7 @@ The foundation **Underworld** has a list of its own, with four regions for a wor
 | Region | | Land biomes | Sea and shore | Caves |
 |---|---|---|---|---|
 | **Emberbark wastes** | ![Emberbark wastes](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-emberbark-wastes.webp =260x) | Emberbark Woods, Warpedcap Hyphae Grove, Hot Desert Dunes, Tropical Volcanic Plains | Hot Ocean, Hot Beach | Ember Rifts, Ember Vaults |
-| **Soul glass barrens** | ![Soul glass barrens](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-soul-glass-barrens.webp =260x) | Ice Spikes, Frozen Plains, Frozen Pines, Pale Pines | Frozen Ocean, Frozen Beach | Frost Vaults, Glacial |
+| **Soul glass barrens** | ![Soul glass barrens](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-soul-glass-barrens.webp =260x) | Ice Spikes, Frozen Plains, Frozen Pines, Pale Pines | Frozen Ocean, Frozen Beach | Frozen Falls, Rime Garden |
 | **Warped canopy** | ![Warped canopy](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-warped-canopy.webp =260x) | Mushroom Warped Forest, Candlewood Grove, Baobab Grove, Crimson Mushroom Swamp | Mushroom Lake, Mushroom Beach | Mushroom Tunnels, Ochre Hollows |
 | **Basalt rift** | ![Basalt rift](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-basalt-rift.webp =260x) | Mesa Red, Mesa Dark, Hot Mountain Plains, Tropical Beach Charred | Hot Ocean Cliffs, Hot Beach | Volcanic Cavern, Sulfur Galleries |
 
@@ -97,12 +97,12 @@ Below the list you make regions of your own and set how wet the land is.
 
 | | Name on screen | What it does | Starts with and limits | What changes in the world | Where it is stored |
 |---|---|---|---|---|---|
-| 1 | **Region identifier** | The file name of the region you want to add | Empty. 1 to 64 small letters, digits, hyphens and underscores. `starter` is taken | Nothing yet | The name of the file `regions/<name>.json` |
-| 2 | **Add region** | Adds the region. The button waits until the identifier is valid | | The map gets one more color, and the others share what is left | `regions` in the dimension |
+| 1 | **Region name** | The name of the region you want to add, for example `Pine Coast` | Empty. **Starter** and the names of your other regions are taken | Nothing yet | `name` in the region. The file gets the same name in small letters, such as `regions/pine-coast.json` |
+| 2 | **Add region** | Adds the region. The button waits until the name is new | | The map gets one more color, and the others share what is left | `regions` in the dimension |
 | 3 | **Rainfall** | How much rain the starter region and your own regions get | 1, in **Desert** 0.12, in **Tropical** 1.56. From 0 to 16 | Raise it for more streams, rivers and ponds. At 0 none of them start there | `hydrologyPolicy.rainfall` and `hydrologyPolicy.pondDensity` in `regions/<name>.json` |
-| 4 | The row **starter** | The climate of the starter region | **Default** | See [Climates](#climates) | The same two fields |
+| 4 | The row **Starter** | The climate of the starter region | **Default** | See [Climates](#climates) | The same two fields |
 | 5 | A row for each region of yours | The climate of that region | **Default** | See [Climates](#climates) | The same two fields |
-| 6 | **Remove pine-coast** | Takes the region out again. The button carries the name of your region | | Its color disappears from the map | |
+| 6 | **Remove Pine Coast** | Takes the region out again. The button carries the name of your region | | Its color disappears from the map | |
 
 A region of your own needs biomes. It begins with one biome from your custom biomes, or with the starter biome if you have none, and in the step **Biomes** you choose its land. To rename a region, remove it and add it again.
 
@@ -138,7 +138,7 @@ The upper left stays nearly empty at every value, because a dry zone lies there.
 |---|---|---|
 | 1 | A region | One block for each ready-made region. Its sea and shore biomes stand below the name |
 | 2 | The land biomes | Click one to take it out or to put it back. A check mark means that it is in |
-| 3 | **Biome identifier** | The file name for a biome of your own |
+| 3 | **Biome name** | The name for a biome of your own |
 | 4 | The starting points | What your biome starts as |
 | 5 | **Add biome** | Adds the biome |
 | 6 | **Land** | A map as if the whole world were land |
@@ -176,20 +176,20 @@ Each region keeps at least one land biome. The last one cannot be clicked. Sea a
 
 <div class="studio-demo">
 <p><strong>Add a snowy biome of your own</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard/custom-clip-editor.webm" aria-label="Typing the identifier frost, choosing Frozen, adding the biome and finding it on the Surface map" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard/custom-clip-editor.webm" aria-label="Typing the name Frost, choosing Frozen, adding the biome and finding it on the Surface map" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Type `frost` in **Biome identifier**.
+1. Type `Frost` in **Biome name**.
 2. Click **Frozen** below it. Your biome starts with the ground, the plants and the heights of that foundation, 10 to 78 blocks above the sea.
 3. Click **Add biome**. It joins the starter region.
-4. Click **Surface** above the map. The list below it names **frost** with a color of its own.
+4. Click **Surface** above the map. The list below it names **Frost** with a color of its own.
 
 | Name on screen | What it does | Starts with and limits | What changes in the world | Where it is stored |
 |---|---|---|---|---|
-| **Biome identifier** | The file name, and at first also the name of the biome | Empty. 1 to 64 small letters, digits, hyphens and underscores. `starter` is taken | Nothing yet | The name of the file `biomes/<name>.json` |
+| **Biome name** | The name of the biome | Empty. **Starter** and the names of your other biomes are taken | Nothing yet | `name` in the biome. The file gets the same name in small letters, such as `biomes/frost.json` |
 | **Blank** to **Underworld** | The foundation your biome copies: ground, layers, plants, heights and the Minecraft biome behind it | **Rolling hills** | The look of the biome. The [table of foundations](/iris/studio/30-wizard-project#the-foundations) shows them | `layers`, `generators`, `derivative` and others in that file |
 | **Add biome** | Adds the biome | | The starter region gets one more landscape | `landBiomes` in `regions/starter.json` |
-| **Remove frost** | Takes your biome out. The button carries its name | | | |
+| **Remove Frost** | Takes your biome out. The button carries its name | | | |
 
 Studio fits the heights of your biomes to the starter biome, so that they do not stand beside it like a wall:
 
@@ -208,7 +208,7 @@ With at least one biome of your own the group **Land biomes by region** appears 
 
 ## Sizes and shares
 
-These two steps decide what is in the world. In **Standard Overworld** a region is about 300 blocks wide and a land biome about 100. You change the sizes in the [workspace](/iris/studio/40-workspace), which you reach after **Create project**.
+These two steps decide what is in the world. In **Standard Overworld** a region is about 500 blocks wide and a land biome about 250. You change the sizes in the [workspace](/iris/studio/40-workspace), which you reach after **Create project**.
 
 | You want | Where | Field |
 |---|---|---|

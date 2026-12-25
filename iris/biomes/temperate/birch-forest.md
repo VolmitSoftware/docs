@@ -2,7 +2,7 @@
 title: "Biome Atlas — Birch Forest"
 description: "Iris biome atlas entry for temperate/birch-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,9 +28,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`woodland` makes broad level shelves with soft hills on top. `rare-hills` adds a few steep hills on otherwise level ground. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `highplains` (5..12), `rare-hills` (0..50); combined authored contribution `5..62` blocks relative to fluid height.
+Both packs use the same generator links: `woodland` (7..29), `rare-hills` (0..54); combined authored contribution `7..83` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -41,9 +41,9 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `temperate/birch-forest` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
-| `temperate/birch-forest-extended` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
-| `temperate/golden-poplar-grove` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
+| `temperate/birch-forest` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `temperate/birch-forest-extended` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `temperate/golden-poplar-grove` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -72,7 +72,7 @@ Children that are also direct land roots have their own atlas pages: [`temperate
 This child-only biome is selected from `temperate/birch-forest`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `4` of `12` slots (33.33%); later child hops are resolved separately.
 
-**Shared terrain:** `mountain` (5..12), `rare-hills` (43..71); combined authored contribution `48..83` blocks relative to fluid height.
+**Shared terrain:** `woodland` (7..29), `old-hills` (0..76); combined authored contribution `7..105` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
 - **Overworld:** `minecraft:birch_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 6 object placement rule(s) drawing from 27 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/birch/antioch3`, `trees/birch/antioch4`, `trees/birch/antioch5`, `trees/birch/antioch6`, `trees/birch/antioch7`, and 20 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, and 2 more.
 - **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 6 object placement rule(s) drawing from 27 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/birch/antioch3`, `underworld/wastes/trees/birch/antioch4`, `underworld/wastes/trees/birch/antioch5`, `underworld/wastes/trees/birch/antioch6`, `underworld/wastes/trees/birch/antioch7`, and 20 more. 6 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
@@ -85,7 +85,7 @@ Direct-root children continue on their own pages: [`temperate/birch-thin`](/iris
 
 Its rarity is `3`. In the immediate parent selection it receives `4` of `12` slots (33.33%). Both packs retain the same child-list order and use a shrink factor of `1.5`. These weights describe selection slots, not a guaranteed percentage of terrain area.
 
-**Shared terrain:** `highplains` (5..12), `rare-hills` (0..50), relative to fluid height. The 3D profile uses amplitude `30`, horizontal scale `280`, vertical scale `36`, and `PERLIN` density noise. Crack depth is `0`. The slope gate starts at `0.2` and fades across `0.35`. Terrain, layer thicknesses, and selection settings match between packs.
+**Shared terrain:** `woodland` (7..29), `rare-hills` (0..54), relative to fluid height. The 3D profile uses amplitude `30`, horizontal scale `280`, vertical scale `36`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
 
 **Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `temperate_golden_poplar_grove`, with temperature `0.7` and humidity `0.65`. The `minecraft:birch_forest` derivative supplies native ecology, and `minecraft:birch_forest` governs native structure biome matching.
 

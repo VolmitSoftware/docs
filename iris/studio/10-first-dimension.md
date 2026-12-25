@@ -2,7 +2,7 @@
 title: "Iris Studio: Your first dimension"
 description: "Make a Minecraft dimension from a template, look at it in 3D and save it as a pack"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, tutorial, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -34,7 +34,7 @@ A template is a finished landscape that you copy and then change. The original s
 1. Click **Rolling hills** in the list. The picture on the right is a real piece of that landscape, 512 blocks wide.
 2. Click the picture once to load the land. Then hold the right mouse button and drag to turn it. Scroll to come closer.
 3. Click **Use template**. The design steps open, with the landscape already filled in.
-4. Type `Amber Hills` in **Dimension name**. Studio writes `amber-hills` in **Identifier**. The name is for you. The identifier is what Minecraft, Iris and the file names use, so it has only small letters, digits and hyphens.
+4. Type `Amber Hills` in **Dimension name**. Studio makes the identifier `amber-hills` from it. The name is for you. The identifier is what Minecraft, Iris and the file names use, so it has only small letters, digits and hyphens.
 5. Click **Review**. The picture on the right shows another place in the same landscape. The other steps on the left change the landscape. You can open them later, and [the wizard pages](/iris/studio/30-wizard-project) explain each one.
 6. **Review** counts the files Studio is going to make. Click **Create project**.
 
@@ -46,9 +46,9 @@ The workspace opens. This is where you change and check your dimension from now 
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Views** | Different ways to look at the same dimension: maps, 3D land, blocks, caves and more. The small key on the right opens the view from the keyboard |
-| 2 | **Pack** | The files your dimension is made of. Together they are called a pack |
-| 3 | **Search everywhere** | Finds a file or a setting by its name |
+| 1 | **Views** | Pictures of your dimension: the map, the 3D land, blocks, caves and more. The small key on the right opens the view from the keyboard |
+| 2 | **Pack** | Everything your dimension is made of, sorted by kind. Here you change things. The side **Iris** next to it is for a server and for Iris itself, and you do not need it yet |
+| 3 | **Search everywhere** | Finds a biome, a tree or a setting by its name |
 | 4 | **Export dimension** | Checks the pack and saves it |
 
 The map in the middle shows your world from above. Every color in the list on the right is a biome, which is a kind of landscape such as a forest or a meadow. The number beside it says how much of the map it covers. Water lies over these colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea, purple for caves with water and pink for underground rivers.
@@ -65,7 +65,7 @@ The map in the middle shows your world from above. Every color in the list on th
 3. Scroll to come closer. Hold the left mouse button and drag to move the land.
 4. Click the arrows beside **Seed** to go to the land next door. Each piece is 512 by 512 blocks.
 
-The browser draws a quick sketch of the land, which is why the line below the picture says **Offline sketch**. It has the hills, biomes, blocks and water that your settings ask for. In the finished world they have the same size and look, and lie in other places. The [desktop app](/iris/studio/73-desktop-app) shows the finished land.
+The browser works out the ground with the same code as Iris, so hills, coasts and biomes lie where the finished world has them. Trees, caves and rivers are a sketch: they have the right kind and number, but stand in other places. The line below the picture says **Iris ground · sketched details**. The [desktop app](/iris/studio/73-desktop-app) shows the finished land.
 
 The number in **Seed** decides which version of the landscape you get. The same seed always gives the same land. Type another number and press Enter to see your dimension with other hills and coasts.
 

@@ -2,15 +2,15 @@
 title: "Settings: Caves"
 description: "A cave design: tunnels, caverns, or a cave made of noise"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A cave file describes one kind of cave. Dimensions, regions and biomes name it in their list of caves, so the same design can be used in several places.
+A cave file describes one kind of cave. Dimensions, regions and biomes name it in their list of caves, so the same design can be used in several places. In Studio you change it under **Pack → Caves**, see [Caves](/iris/studio/62-cave-explorer).
 
-Studio edits it in [Cave explorer](/iris/studio/62-cave-explorer). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Caves and carving](/iris/15-caves-carving).
+Studio shows it in [Caves](/iris/studio/62-cave-explorer) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Caves and carving](/iris/15-caves-carving).
 
 ## Example {#example}
 
@@ -182,13 +182,13 @@ Used by [Biomes: Cave profile](/iris/studio/settings/biomes#caveProfile), [Noise
 | **Vertical range**<br>`verticalRange`{#caveprofile-verticalRange} | The heights where this cave can be, counted from the bottom of the world. | [Range](/iris/studio/settings/values#range) | `{"min": 0, "max": 384}` |
 | **Vertical edge fade**<br>`verticalEdgeFade`{#caveprofile-verticalEdgeFade} | Over how many blocks the cave closes toward the ends of [`verticalRange`](#caveprofile-verticalRange), so that its floor and ceiling are not cut off flat. | Whole number, 0 to 128 | `20` |
 | **Vertical edge fade strength**<br>`verticalEdgeFadeStrength`{#caveprofile-verticalEdgeFadeStrength} | How strongly the cave closes toward the ends of [`verticalRange`](#caveprofile-verticalRange). | Number, 0 to 1 | `0.18` |
-| **Base density style**<br>`baseDensityStyle`{#caveprofile-baseDensityStyle} | The noise that makes the large open spaces. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
+| **Base density style**<br>`baseDensityStyle`{#caveprofile-baseDensityStyle} | The noise that makes the large open spaces. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
 | **Detail density style**<br>`detailDensityStyle`{#caveprofile-detailDensityStyle} | The noise that adds small shapes to them. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX"}` |
 | **Warp style**<br>`warpStyle`{#caveprofile-warpStyle} | The noise that bends the cave. | [Noise style](/iris/studio/settings/noise#generatorstyle) | The defaults of [Noise style](/iris/studio/settings/noise#generatorstyle) |
 | **Base weight**<br>`baseWeight`{#caveprofile-baseWeight} | How strongly the noise of [`baseDensityStyle`](#caveprofile-baseDensityStyle) counts. | Number, 0 or more | `1` |
 | **Detail weight**<br>`detailWeight`{#caveprofile-detailWeight} | How strongly the noise of [`detailDensityStyle`](#caveprofile-detailDensityStyle) counts. | Number, 0 or more | `0.35` |
 | **Warp strength**<br>`warpStrength`{#caveprofile-warpStrength} | How many blocks the cave is bent. | Number, 0 or more | `0` |
-| **Density threshold**<br>`densityThreshold`{#caveprofile-densityThreshold} | Up to which value the noise is cut away. A higher number opens more space. | [Range with noise](/iris/studio/settings/noise#styledrange) | [Filled in](#caveprofile-densityThreshold-default) |
+| **Density threshold**<br>`densityThreshold`{#caveprofile-densityThreshold} | Up to which value the noise is cut away. A higher number opens more space. | [Range with noise](/iris/studio/settings/noise#styledrange) | `{"min": -0.2, "max": 0.2, "style": {"style": "CELLULAR_IRIS"}}` |
 | **Threshold bias**<br>`thresholdBias`{#caveprofile-thresholdBias} | A number taken off [`densityThreshold`](#caveprofile-densityThreshold), to close the whole cave a little. | Number, 0 to 1 | `0.16` |
 | **Sample step**<br>`sampleStep`{#caveprofile-sampleStep} | How many blocks apart the cave is measured from top to bottom. | Whole number, 1 to 8 | `1` |
 | **Adaptive sampling**<br>`adaptiveSampling`{#caveprofile-adaptiveSampling} | Measures only the places close to a wall in full detail. This takes less work. | `true` or `false` | `true` |
@@ -211,16 +211,6 @@ Used by [Biomes: Cave profile](/iris/studio/settings/biomes#caveProfile), [Noise
 | **Fluid requires floor**<br>`fluidRequiresFloor`{#caveprofile-fluidRequiresFloor} | Allows fluid only over solid ground. | `true` or `false` | `true` |
 | **Allow lava**<br>`allowLava`{#caveprofile-allowLava} | Puts lava into the lowest part of the cave. | `true` or `false` | `true` |
 
-**Density threshold** starts as:{#caveprofile-densityThreshold-default}
-
-```json
-"densityThreshold": {
-  "min": -0.2,
-  "max": 0.2,
-  "style": {"style": "CELLULAR_IRIS_DOUBLE"}
-}
-```
-
 ## Layer of a noise cave {#cavefieldmodule}
 
 One more layer of noise that adds or removes space.
@@ -229,7 +219,7 @@ Used by [Noise cave: Modules](#caveprofile-modules).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Style**<br>`style`{#cavefieldmodule-style} | The noise of this layer. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS_DOUBLE"}` |
+| **Style**<br>`style`{#cavefieldmodule-style} | The noise of this layer. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "CELLULAR_IRIS"}` |
 | **Weight**<br>`weight`{#cavefieldmodule-weight} | How strongly this layer counts. | Number, 0 or more | `1` |
 | **Threshold**<br>`threshold`{#cavefieldmodule-threshold} | Moves the point at which this layer cuts rock away. | Number, -1 to 1 | `0` |
 | **Vertical range**<br>`verticalRange`{#cavefieldmodule-verticalRange} | The heights where this layer works, counted from the bottom of the world. | [Range](/iris/studio/settings/values#range) | `{"min": 0, "max": 384}` |

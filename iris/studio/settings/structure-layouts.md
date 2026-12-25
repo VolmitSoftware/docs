@@ -2,7 +2,7 @@
 title: "Settings: Generated structures"
 description: "Towns, castles, stone circles and dungeons made from rules"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -148,7 +148,7 @@ Used by [Compound: Wall](#compoundlayout-wall), [Inner wall: Wall](#compoundward
 | **Floor**<br>`floor`{#layoutwall-floor} | What its walk and the floors of its towers are made of. Unset takes the same as the wall, or spruce planks for a `PALISADE`. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Height**<br>`height`{#layoutwall-height} | How high the walk on top is above the ground, in blocks. | Whole number, 3 to 32 | `7` |
 | **Thickness**<br>`thickness`{#layoutwall-thickness} | How thick it is, in blocks. One block leaves no room for a walk. | Whole number, 1 to 9 | `3` |
-| **Battlements**<br>`battlements`{#layoutwall-battlements} | If true it has battlements. If false a plain ledge runs along the top. | `true` or `false` | `true` |
+| **Battlements**<br>`battlements`{#layoutwall-battlements} | Its battlements. | `NONE`, `SQUARE`, `POINTED` or `SPIKED`, see [what they do](#values-wallbattlements) | `SQUARE` |
 | **Overhang**<br>`overhang`{#layoutwall-overhang} | If true the battlements stand out over the wall on corbels. A `PALISADE` has none. | `true` or `false` | `true` |
 | **Stairs**<br>`stairs`{#layoutwall-stairs} | If true stairs lead up to the walk from the inside, beside every gate and along every long run. | `true` or `false` | `true` |
 | **Towers**<br>`towers`{#layoutwall-towers} | Its towers. | [Towers](#walltowers) | The defaults of [Towers](#walltowers) |
@@ -164,10 +164,10 @@ Used by [Defensive wall: Towers](#layoutwall-towers).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Shape**<br>`shape`{#walltowers-shape} | Their ground plan. | `ROUND`, `SQUARE` or `NONE`, see [what they do](#values-walltowershape) | `ROUND` |
-| **Width**<br>`width`{#walltowers-width} | How wide they are, in blocks. An even width is rounded up. | Whole number, 3 to 21 | `7` |
-| **Rise**<br>`rise`{#walltowers-rise} | How much higher than the walk their tops are, in blocks. From 4 up they have a room the walk leads through. | Whole number, 0 to 24 | `5` |
+| **Width**<br>`width`{#walltowers-width} | How wide they are, in blocks. An even width is rounded up. Every tower draws its own, those beside a gate take the most. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 21 | `7` |
+| **Rise**<br>`rise`{#walltowers-rise} | How much higher than the walk their tops are, in blocks. From 4 up they have a room the walk leads through. Every tower draws its own, those beside a gate take the most. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 24 | `5` |
 | **Spacing**<br>`spacing`{#walltowers-spacing} | About how many blocks apart they stand along a long run. | Whole number, 8 to 128 | `28` |
-| **Roof**<br>`roof`{#walltowers-roof} | Gives them pointed roofs of this. Unset leaves the tops open. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Roofs**<br>`roofs`{#walltowers-roofs} | Their roofs. Every tower draws one of those whose "when" holds, and paints it with the materials of the site's theme. Without any the tops are open. | List. Each entry: [roof](/iris/studio/settings/procedural-buildings#partroof) | Empty |
 | **Objects**<br>`objects`{#walltowers-objects} | Objects that stand in place of the generated towers. Their front faces into the site, and a recipe may read how high the walk is above their ground from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 
 ## Gates {#wallgates}
@@ -281,7 +281,7 @@ Used by [Layout: Site](#structurelayout-site).
 
 ## Dungeon {#dungeonlayout}
 
-Rooms and corridors under the ground: crypts, dungeons and mines. The theme gives their materials by role: wall, floor, ceiling, trim, pillar, steps, door, light and rubble for masonry, frame and path for tunnels. A role the theme leaves out uses the wall, or a block that suits it.
+Rooms and corridors under the ground: crypts, dungeons and mines. The theme gives their materials by role: wall, floor, ceiling, trim, pillar, steps, door, light and rubble for masonry, frame and path for tunnels, maze for the walls of a labyrinth. A role the theme leaves out uses the wall, or a block that suits it.
 
 Used by [Layout: Dungeon](#structurelayout-dungeon).
 
@@ -295,7 +295,7 @@ Used by [Layout: Dungeon](#structurelayout-dungeon).
 | **Depth**<br>`depth`{#dungeonlayout-depth} | How far under the ground at the entrance the floor of the first level is, in blocks. A placement that starts underground uses its own height instead. | [Number, range or curve](/iris/studio/settings/values#numbers), 8 to 64 | `[14, 18]` |
 | **Cover**<br>`cover`{#dungeonlayout-cover} | How much rock is left over every room and corridor, in blocks. | Whole number, 3 to 32 | `4` |
 | **Entrance**<br>`entrance`{#dungeonlayout-entrance} | The way in. | [Entrance of a dungeon](#dungeonentrance) | The defaults of [Entrance of a dungeon](#dungeonentrance) |
-| **Corridor**<br>`corridor`{#dungeonlayout-corridor} | The corridors between the rooms. | [Corridors](#dungeoncorridor) | The defaults of [Corridors](#dungeoncorridor) |
+| **Corridors**<br>`corridors`{#dungeonlayout-corridors} | The kinds of corridors between the rooms. Every corridor is one of them. Empty builds vaulted ones. | List. Each entry: [corridors](#dungeoncorridor) | Empty |
 | **Chambers**<br>`chambers`{#dungeonlayout-chambers} | Rooms built from the theme. Empty builds plain ones, unless rooms are given. | List. Each entry: [room of a dungeon](#dungeonroom) | Empty |
 | **Rooms**<br>`rooms`{#dungeonlayout-rooms} | Saved or procedural rooms used among the generated ones. Their front is where they are entered; a corridor breaks through the middle of a wall. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **End**<br>`end`{#dungeonlayout-end} | One of these is the end room. Empty builds [`endChamber`](#dungeonlayout-endChamber). | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
@@ -329,18 +329,21 @@ Used by [Dungeon: Entrance](#dungeonlayout-entrance).
 
 ## Corridors {#dungeoncorridor}
 
-The corridors between the rooms of a dungeon.
+A kind of corridor between the rooms of a dungeon.
 
-Used by [Dungeon: Corridor](#dungeonlayout-corridor).
+Used by [Dungeon: Corridors](#dungeonlayout-corridors).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Style**<br>`style`{#dungeoncorridor-style} | How they are built. | `VAULT` or `TUNNEL`, see [what they do](#values-dungeoncorridorstyle) | `VAULT` |
-| **Width**<br>`width`{#dungeoncorridor-width} | How wide they are between their walls, in blocks. | Whole number, 1 to 7 | `3` |
-| **Height**<br>`height`{#dungeoncorridor-height} | How high they are, in blocks. | Whole number, 3 to 9 | `4` |
+| **Weight**<br>`weight`{#dungeoncorridor-weight} | How often it is chosen compared to the other corridors. | Whole number, 1 to 1000 | `1` |
+| **Style**<br>`style`{#dungeoncorridor-style} | How they are built. | `VAULT`, `TUNNEL`, `BURROW`, `CANAL` or `CHASM`, see [what they do](#values-dungeoncorridorstyle) | `VAULT` |
+| **Width**<br>`width`{#dungeoncorridor-width} | How wide they are between their walls, in blocks. A `CANAL` is at least 3 wide. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 7 | `3` |
+| **Height**<br>`height`{#dungeoncorridor-height} | How high they are, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 9 | `4` |
 | **Supports**<br>`supports`{#dungeoncorridor-supports} | How many blocks apart the ribs of a `VAULT` or the timber frames of a `TUNNEL` stand. 0 builds none. | Whole number, 0 to 32 | `5` |
 | **Doors**<br>`doors`{#dungeoncorridor-doors} | How many of the openings to rooms have a door, from 0 (all are open arches) to 1 (all). | Number, 0 to 1 | `0` |
-| **Rails**<br>`rails`{#dungeoncorridor-rails} | How many of the corridors have rails laid, from 0 (none) to 1 (all). | Number, 0 to 1 | `0` |
+| **Rails**<br>`rails`{#dungeoncorridor-rails} | How many of the corridors have rails laid, from 0 (none) to 1 (all). Corridors that stray have none. | Number, 0 to 1 | `0` |
+| **Wander**<br>`wander`{#dungeoncorridor-wander} | How far they stray from the straight way, from 0 (not at all) to 1 (up to 5 blocks). A `CANAL` and a `CHASM` run straight. | Number, 0 to 1 | `0` |
+| **Fluid**<br>`fluid`{#dungeoncorridor-fluid} | The fluid in a `CANAL`, or at the bottom of a `CHASM`. Unset takes water for a `CANAL` and leaves a `CHASM` dry. | [Block](/iris/studio/80-settings#block) | As [`style`](#dungeoncorridor-style) |
 
 ## Room of a dungeon {#dungeonroom}
 
@@ -350,7 +353,7 @@ Used by [Dungeon: Chambers](#dungeonlayout-chambers), [Dungeon: End chamber](#du
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Shape**<br>`shape`{#dungeonroom-shape} | Its floor plan. | `RECTANGLE`, `ROUND`, `CROSS` or `HALL`, see [what they do](#values-dungeonroomshape) | `RECTANGLE` |
+| **Shape**<br>`shape`{#dungeonroom-shape} | Its floor plan. | One of [9 values](#values-dungeonroomshape) | `RECTANGLE` |
 | **Weight**<br>`weight`{#dungeonroom-weight} | How often it is chosen compared to the other rooms. | Whole number, 1 to 1000 | `1` |
 | **Min**<br>`min`{#dungeonroom-min} | How many the dungeon has at least, if they fit. | Whole number, 0 to 64 | `0` |
 | **Max**<br>`max`{#dungeonroom-max} | How many the dungeon has at most. 0 sets no limit. | Whole number, 0 to 64 | `0` |
@@ -358,8 +361,28 @@ Used by [Dungeon: Chambers](#dungeonlayout-chambers), [Dungeon: End chamber](#du
 | **Width**<br>`width`{#dungeonroom-width} | How wide it is between its walls, in blocks. Doors sit in the middle of a wall, so a size may come out one block larger. | [Number, range or curve](/iris/studio/settings/values#numbers), 5 to 48 | `[7, 11]` |
 | **Length**<br>`length`{#dungeonroom-length} | How long it is from the way in to the far wall, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 5 to 48 | `[7, 13]` |
 | **Height**<br>`height`{#dungeonroom-height} | How high it is from the floor to the ceiling, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 24 | `[4, 6]` |
+| **Ceiling**<br>`ceiling`{#dungeonroom-ceiling} | How its ceiling is built. Unset takes one that suits the room. A curved one is as high as the room in the middle and lower at the walls. | `FLAT`, `VAULT`, `DOME`, `BEAMS` or `ROCK`, see [what they do](#values-dungeonceiling) | Fitted |
+| **Pillars**<br>`pillars`{#dungeonroom-pillars} | How many blocks are free between two pillars, in a grid over the whole room. 0 builds no pillars. Unset gives a hall its two rows and a large room four. | Whole number, 0 to 16 | Fitted |
+| **Dais**<br>`dais`{#dungeonroom-dais} | How many steps the far end is raised by, for an altar or a throne. No corridor leads out of a raised end. Unset raises the end room by one step where it is long enough. | Whole number, 0 to 3 | Not set |
+| **Basin**<br>`basin`{#dungeonroom-basin} | Sinks the middle of the room for a pool or a pit. Unset leaves it level. A `LABYRINTH` has none. | [Basin of a dungeon](#dungeonbasin) | Not set |
+| **Gallery**<br>`gallery`{#dungeonroom-gallery} | If true a walk with a railing runs along its walls halfway up, with stairs or a ladder to it. It needs a height of 8, more where the doors are higher than 3, and leaves a raised end open. A `CAVERN` and a `LABYRINTH` have none. | `true` or `false` | `false` |
+| **Secret**<br>`secret`{#dungeonroom-secret} | The chance that it is walled up, from 0 to 1, and only a patch of rubble at the end of a corridor shows where to dig. That is never the end room or one that leads on to others, so with 1 it only stands where the dungeon branches. | Number, 0 to 1 | `0` |
 | **Rough**<br>`rough`{#dungeonroom-rough} | If true it is hewn out of the rock: its walls are uneven and bare, and timber holds the ceiling. | `true` or `false` | `false` |
 | **Furniture**<br>`furniture`{#dungeonroom-furniture} | What stands in it, the same as in the rooms of a building. | List. Each entry: [furniture](/iris/studio/settings/procedural-buildings#roomfurniture) | Empty |
+
+## Basin of a dungeon {#dungeonbasin}
+
+The sunken middle of a room of a dungeon: a pool with a fluid in it, or a pit without one.
+
+Used by [Room of a dungeon: Basin](#dungeonroom-basin).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Depth**<br>`depth`{#dungeonbasin-depth} | How deep it is, in blocks. A dry one has steps all around down to 3 blocks, and a railing and stairs or a ladder down from 4. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 16 | `3` |
+| **Edge**<br>`edge`{#dungeonbasin-edge} | How many blocks of floor stay free between it and the walls. In a `RING` it takes the place of the core instead. | Whole number, 1 to 4 | `2` |
+| **Fluid**<br>`fluid`{#dungeonbasin-fluid} | The fluid that fills it up to the floor. Unset leaves it dry. | [Block](/iris/studio/80-settings#block) | Not set |
+| **Bridge**<br>`bridge`{#dungeonbasin-bridge} | If true a bridge leads over it from every door, except over a dry one with steps all around. | `true` or `false` | `true` |
+| **Islands**<br>`islands`{#dungeonbasin-islands} | How much of it islands take that are level with the floor, from 0 (none) to 1 (about half of it). With a bridge, planks lead to them. | Number, 0 to 1 | `0` |
 
 ## Contents of a dungeon {#dungeoncontent}
 
@@ -398,6 +421,18 @@ Used by [Contents of a dungeon: Area](#dungeoncontent-area).
 | `END` | The end room. |
 | `CORRIDORS` | The corridors. |
 
+### Room of a dungeon, Ceiling {#values-dungeonceiling}
+
+Used by [Room of a dungeon: Ceiling](#dungeonroom-ceiling).
+
+| Value | What it does |
+|---|---|
+| `FLAT` | Level from wall to wall. |
+| `VAULT` | A round vault from one side to the other, along the way one walks in. At the end of an `APSE` it closes in half a dome. |
+| `DOME` | A dome over the middle of the room. |
+| `BEAMS` | Level, with timber beams across. |
+| `ROCK` | Uneven rock that hangs down in places. |
+
 ### Corridors, Style {#values-dungeoncorridorstyle}
 
 Used by [Corridors: Style](#dungeoncorridor-style).
@@ -406,6 +441,9 @@ Used by [Corridors: Style](#dungeoncorridor-style).
 |---|---|
 | `VAULT` | Paved and walled, with a vaulted ceiling and ribs. |
 | `TUNNEL` | Dug through the rock with uneven walls, held up by timber. Only where a cave opens beside it is it closed with the theme's wall. |
+| `BURROW` | Dug by an animal: round, soft and uneven, without ribs or timber, and lined with the theme's wall, floor and ceiling. |
+| `CANAL` | Vaulted, with a channel of fluid down the middle, a walk to either side and small bridges. Stairs have no channel. |
+| `CHASM` | Vaulted, but where there is room it comes out on a bridge over a deep cleft in the rock, with a ladder back up. The role rock gives the walls of the cleft, or it is bare. |
 
 ### Room of a dungeon, Shape {#values-dungeonroomshape}
 
@@ -417,6 +455,11 @@ Used by [Room of a dungeon: Shape](#dungeonroom-shape).
 | `ROUND` | A round room. |
 | `CROSS` | Two halls that cross in the middle. |
 | `HALL` | A long hall with a row of pillars down each side. |
+| `OCTAGON` | Eight sides: a room with its corners cut off. |
+| `APSE` | A hall whose far end is a half circle, with a row of pillars down each side. No corridor leads out of that end. |
+| `RING` | A round walk around a massive core. It takes at least 9 blocks each way; a smaller one is a plain round room. |
+| `CAVERN` | A grown cave: its outline, its ceiling and its ground are uneven, and the ground is level where people walk through. |
+| `LABYRINTH` | A maze that fills the room, walls up to the ceiling: one way through and many dead ends. A large one has a clearing in its middle. The role maze gives its walls. Its far end is never raised. |
 
 ### Entrance of a dungeon, Way {#values-dungeonway}
 
@@ -468,6 +511,17 @@ Used by [Site: Pattern](#sitelayout-pattern).
 | `GRID` | In rows and columns, on both sides of a path that runs from the entrance to the center object. |
 | `AXIS` | In two rows along an avenue that runs from the entrance to the center object. |
 | `SCATTER` | Loosely around the middle. |
+
+### Defensive wall, Battlements {#values-wallbattlements}
+
+Used by [Defensive wall: Battlements](#layoutwall-battlements).
+
+| Value | What it does |
+|---|---|
+| `NONE` | A plain ledge. |
+| `SQUARE` | Raised pieces with gaps in between. |
+| `POINTED` | Raised pieces that end in a point. |
+| `SPIKED` | Raised pieces with spikes of the theme's finial on them. |
 
 ### Defensive wall, Kind {#values-wallkind}
 

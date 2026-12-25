@@ -200,6 +200,10 @@
               {
                 "title": "Shortcuts",
                 "href": "/iris/studio/46-shortcuts"
+              },
+              {
+                "title": "Download blocks",
+                "href": "/iris/studio/47-download-blocks"
               }
             ]
           },
@@ -207,7 +211,7 @@
             "title": "Views",
             "links": [
               {
-                "title": "Maps",
+                "title": "Map",
                 "href": "/iris/studio/50-maps"
               },
               {
@@ -215,51 +219,56 @@
                 "href": "/iris/studio/51-world-3d"
               },
               {
+                "title": "Noise atlas",
+                "href": "/iris/studio/68-noise-atlas"
+              },
+              {
+                "title": "Load layers",
+                "href": "/iris/studio/67-load-views"
+              }
+            ]
+          },
+          {
+            "title": "Editors in Pack",
+            "links": [
+              {
                 "title": "Geography",
                 "href": "/iris/studio/52-geography"
               },
               {
-                "title": "Palettes",
+                "title": "Terrain shapes",
+                "href": "/iris/studio/58-noise"
+              },
+              {
+                "title": "Noise designer",
+                "href": "/iris/studio/69-noise-designer"
+              },
+              {
+                "title": "Materials",
                 "href": "/iris/studio/53-palettes"
+              },
+              {
+                "title": "Water",
+                "href": "/iris/studio/60-hydrology"
+              },
+              {
+                "title": "Caves",
+                "href": "/iris/studio/62-cave-explorer"
               },
               {
                 "title": "Objects",
                 "href": "/iris/studio/54-objects"
               },
               {
-                "title": "Object designer",
+                "title": "Recipe editor",
                 "href": "/iris/studio/55-object-designer"
               },
               {
-                "title": "Procedural",
+                "title": "Recipes",
                 "href": "/iris/studio/56-procedural"
               },
               {
-                "title": "Blocks and mods",
-                "href": "/iris/studio/57-blocks-mods"
-              },
-              {
-                "title": "Noise",
-                "href": "/iris/studio/58-noise"
-              },
-              {
-                "title": "Image maps",
-                "href": "/iris/studio/59-image-maps"
-              },
-              {
-                "title": "Hydrology",
-                "href": "/iris/studio/60-hydrology"
-              },
-              {
-                "title": "Entities and loot",
-                "href": "/iris/studio/61-entities-loot"
-              },
-              {
-                "title": "Cave explorer",
-                "href": "/iris/studio/62-cave-explorer"
-              },
-              {
-                "title": "Jigsaw",
+                "title": "Structures",
                 "href": "/iris/studio/63-jigsaw"
               },
               {
@@ -267,25 +276,33 @@
                 "href": "/iris/studio/63b-generated-structures"
               },
               {
-                "title": "Pack references",
-                "href": "/iris/studio/64-pack-references"
+                "title": "Creatures and loot",
+                "href": "/iris/studio/61-entities-loot"
               },
               {
-                "title": "Load views",
-                "href": "/iris/studio/67-load-views"
+                "title": "Image maps",
+                "href": "/iris/studio/59-image-maps"
+              },
+              {
+                "title": "Blocks and mods",
+                "href": "/iris/studio/57-blocks-mods"
+              },
+              {
+                "title": "Uses",
+                "href": "/iris/studio/64-pack-references"
               }
             ]
           },
           {
-            "title": "Server and desktop app",
+            "title": "Iris, server and desktop app",
             "links": [
-              {
-                "title": "Pregeneration",
-                "href": "/iris/studio/65-pregeneration"
-              },
               {
                 "title": "Iris checks",
                 "href": "/iris/studio/66-iris-checks"
+              },
+              {
+                "title": "Pregeneration",
+                "href": "/iris/studio/65-pregeneration"
               },
               {
                 "title": "Connect a server",

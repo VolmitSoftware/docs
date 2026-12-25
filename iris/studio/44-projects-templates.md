@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -34,7 +34,7 @@ On the right you can look at a ready-made world before you use it. **Iris sample
 
 ## Recent projects
 
-Click a project to go on with it. Your tabs, your view and your place on the map come back.
+Click a project to go on with it. Your tabs, your view, its layer and your place on the map come back.
 
 <div class="studio-demo">
 <p><strong>Make a copy to try things out</strong></p>
@@ -50,13 +50,13 @@ The copy starts with a history of its own.
 
 ### Rename a project
 
-The name in the list is the identifier of the dimension. To change it, open the project and rename its dimension file:
+The name in the list is the identifier of the dimension. To change it, open the project and rename its dimension:
 
-1. Press `Ctrl` + `E` (on a Mac `Command` + `E`). The dimension file opens.
+1. Press `Ctrl` + `E` (on a Mac `Command` + `E`). The settings of the dimension open.
 2. Click **Manage resource**, the three dots at the top right.
-3. Type another **New key** and click **Rename**.
+3. Type another **Name** and click **Rename**. Studio makes the identifier from it: `Red Hills` becomes `red-hills`.
 
-The name that players read is a different thing. It is the setting `name` in the same file.
+To change only the name that players read, change the setting `name` on the tab **Settings**.
 
 ### Where projects are
 
@@ -83,23 +83,23 @@ You can open any Iris pack, no matter who made it or with which program.
 
 Studio works on a copy. The folder or the ZIP on your disk does not change until you export.
 
-If the pack has more than one dimension, the one with the same name as the folder becomes the main dimension. For previews you can use another one: open its file, click **Manage resource** and then **Use for preview**.
+If the pack has more than one dimension, the one with the same name as the folder becomes the main dimension. For previews you can use another one: open **Pack → Dimension**, click it in the list, then click **Manage resource** and **Use for preview**.
 
 ## Save a template
 
-A template is something you want to use again: a tree, a biome, a cave or a whole world. It goes into **My templates** together with every file it needs.
+A template is something you want to use again: a tree, a biome, a cave or a whole world. It goes into **My templates** together with everything it needs.
 
 <div class="studio-demo">
 <p><strong>Take a biome from one project to another</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/template-editor.webm" aria-label="Saving the meadow of Amber Hills as a template and adding it to a region of Red Dunes" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the project that has the biome, here `amber-hills`, and open `biomes/temperate/meadows.json`.
+1. Open the project that has the biome, here `amber-hills`, and open **Pack → Biomes → Meadows**.
 2. Click **Manage resource**, then **Save as template**.
 3. Type `Flower meadow` into **Template name** and click **Save template**.
 4. Open the other project, here `red-dunes`.
 5. Click **Overview**, then **My templates**, then **Flower meadow**.
-6. Click **Add to region** and choose the region that gets the biome, here `regions/starter.json`. Leave **Biome role** on **Land**.
+6. Click **Add to region** and choose the region that gets the biome, here **Oasis country**. Leave **Biome role** on **Land**.
 7. Click **Add to project**. The biome comes with its trees, its flowers and everything else it needs.
 
 ![Saving a template](https://media.volmitsoftware.com/iris-assets/studio/workspace/template-save.webp)
@@ -117,7 +117,7 @@ To save the whole project, click **Export dimension** at the bottom right and th
 
 ## My templates
 
-Open it from the start page, from **Overview** or from **New resource**.
+Open it from the start page, from **Overview** or from the panel **New** under **Pack**.
 
 ![The list of templates](https://media.volmitsoftware.com/iris-assets/studio/workspace/template-list.webp)
 
@@ -135,17 +135,17 @@ Click a template to use it. A whole world opens as a project of its own. For a p
 
 | Name | What it does |
 |---|---|
-| **New resource key** | The name of the copy in this project |
+| **Name** | What the copy is called in this project |
 | **Add to region** and **Biome role** | For a biome: which region gets it, and if it grows on land, in the sea, on the shore or in caves |
-| **Place in** | For a region, a tree, a building, a cave or a spawner: the file that should use it. A type that needs no place does not ask |
-| The list of files | Everything that comes along. If a name is taken, the copy gets a number, such as `oak-2` |
+| **Place in** | For a region, a tree, a building, a cave or a spawn: who should use it. A template that needs no place does not ask |
+| The list below | Everything that comes along. If a file name is taken, the copy gets a number, such as `oak-2` |
 | **Add to project** | Copies all of it. One **Undo** takes it back |
 | **Export template ZIP** | Saves the template as a file for somebody else |
 | **Organize** | Changes the collection or removes the template |
 
-The copy is on its own. If you change or remove the template later, projects that used it do not change. **Existing files stay untouched**, so a template can never overwrite your work.
+The copy is on its own. If you change or remove the template later, projects that used it do not change. A template never overwrites anything in your project.
 
-If you leave the place empty (**Leave unassigned**), the files are added but nothing uses them. You can [point at them](/iris/studio/42-blocks-references#choose-another-file) later.
+If you leave the place empty (**Leave unassigned**), the copy is in the pack but nothing uses it. You can [choose it](/iris/studio/42-blocks-references#choose-something-else-in-the-pack) in a region or biome later.
 
 To remove a template, click **Organize**, then **Remove template** and **Confirm removal**.
 
@@ -157,7 +157,7 @@ Like projects, templates stay on this device. Use **Export template ZIP** to mov
 
 1. Click **My templates**, then **Browse Iris templates**.
 2. Choose **Overworld** or **Underworld**, then a type, for example **Regions**.
-3. Click **Cinder highlands**. The panel shows a picture and all files that come with it.
+3. Click **Cinder highlands**. The panel shows a picture and everything that comes with it.
 4. Choose your dimension under **Place in** and click **Add to project**.
 
 ![Regions of the Overworld](https://media.volmitsoftware.com/iris-assets/studio/workspace/iris-templates.webp)

@@ -2,14 +2,14 @@
 title: "Generators, Noise & Expressions"
 description: "Iris documentation: Generators, Noise & Expressions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T03:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Generators combine noise layers into a value from 0 to 1 for each terrain column. Biomes reference generators by key and map their values into height ranges. A generator also controls cliffs, cell fractures, and blending across biome borders. Noise can come from styles, expressions, or PNG image maps.
+Generators combine noise layers into one value for each terrain column, normally between 0 and 1. Biomes reference generators by key and map their values into height ranges. A generator also controls cliffs, cell fractures, and blending across biome borders. Noise can come from styles, expressions, or PNG image maps.
 
-The [Noise](/iris/studio/58-noise) view of Iris Studio draws a generator while you change it. The settings lists for [generators](/iris/studio/settings/generators) and [noise](/iris/studio/settings/noise) have every key and every style.
+Iris Studio draws a [generator](/iris/studio/58-noise) while you change it, and its [noise atlas](/iris/studio/68-noise-atlas) shows every style as a picture and as land. The settings lists for [generators](/iris/studio/settings/generators) and [noise](/iris/studio/settings/noise) have every key and every style.
 
 ## Where files live
 
@@ -38,12 +38,14 @@ The selected source and its seed control this preview. Use **3D world** to inspe
 
 Understand this mapping before changing any field. The named generator alone does not determine the final shape.
 
-### Step 1 — a generator produces 0..1 for a column
+### Step 1: a generator produces a value for a column
 
 Each `composite` entry is sampled at the column, then combined:
 
-- **Additive** (default): sum the layer outputs, divide by the sum of their `opacity` values, then multiply by the generator `opacity`.
-- **Multiplicative** (`"multiplicitive": true`): start at 1, multiply each layer output, then multiply by the generator `opacity`.
+- **Additive** (default): sum the layer outputs, then divide by the sum of their `opacity` values.
+- **Multiplicative** (`"multiplicitive": true`): start at 1 and multiply by each layer output.
+
+Iris then raises the result to the generator `exponent` and multiplies it by the generator `opacity`. With the default values the result stays between 0 and 1.
 
 An empty `composite` produces flat terrain at the bottom of the biome band.
 
@@ -54,30 +56,37 @@ Then two optional post-passes:
 
 Noise and expression fields are bound to the current world seed and generation context. Reusing a generator or expression in another world does not carry the first world's pattern into it; keep the seed, pack, and Iris build unchanged when reproducing a world.
 
-### Step 2 — generators are grouped by interpolator, and averaged within a group
+### Step 2: every generator keeps its own height range
 
-Iris collects every generator referenced by every biome the dimension can reach. It buckets them by `interpolator`: the pair of `function` and `horizontalScale`. **Two generators with the same function and the same `horizontalScale` land in the same bucket.**
+Iris collects every generator that the biomes of the dimension link. At each column it takes them one at a time:
 
-For each bucket, at each column:
+1. It reads the `min` and `max` that the biomes around the column give this generator. A biome that does not link the generator counts as `0` to `0`.
+2. The `interpolator` of the generator blends those numbers into one low and one high for the column.
+3. The noise of the generator picks a height between that low and high. When both are equal, the height is that number and Iris skips the noise.
 
-1. The interpolator samples the surrounding columns and blends their biome height bands for that bucket. That gives a smoothed low and high.
-2. When low and high differ, each generator is evaluated at the column and mapped into that range. Equal finite bounds give a constant height.
-3. The results are averaged.
+Iris then adds the heights of all generators together:
 
-Bucket results are then added together to give the column height. `fluidHeight` plus any dimension `overlayNoise` is added on top before the final clamp to the dimension's usable range.
+```text
+height = fluidHeight + overlayNoise + the sum over all generators of (low + (high - low) * noise)
+```
 
-Two practical consequences:
+The result is clamped to the usable range of the dimension.
 
-- **Generators that share an interpolator blend into one averaged shape.** If `plain` and `rare-hills` both use `BILINEAR_STARCAST_9` with `horizontalScale: 12`, they share a bucket. A biome that references only `plain` still gets the average of both shapes inside its own band. The bundled overworld deliberately spreads generators across distinct `horizontalScale` values (`12`, `15`, `23`, `26`, `52`, ...) so that most of them stay independent.
-- **Generators with distinct interpolators stack additively.** That is why a biome can use one link for rolling dunes and another for rare hills and get the sum of both bands.
+What this means for your pack:
 
-If you want a new generator to be its own independent layer, give it an interpolator nobody else uses. If you want it to blend with an existing one, match the existing one exactly.
+- **A generator changes only the biomes that link it, and the borders around them.** `temperate/plains` links only `plain` at 7 to 23, so its ground has the shape of `plain` and uses that whole range.
+- **Links to different generators in one biome add up.** `temperate/oak-forest` links `woodland` at 7 to 29 and `rare-hills` at 0 to 44, so its ground lies 7 to 73 blocks above the water line.
+- **Two neighbors that link the same generator share its hills.** The noise stays the same across the border and only the height range changes.
+- **Two neighbors that link different generators swap shapes at the border.** One range fades to 0 while the other fades in. Give both generators the same interpolator when their ranges lie far from 0. If one fades over 52 blocks and the other over 12, the ground sinks on one side of the border and swells on the other.
+- **Land ends low at the coast when the shore biome asks for a low range.** Most shores of the bundled Overworld link `plain` at -5 to 1. The hills of the biomes behind them fade to 0 there.
 
-### Step 3 — the biome maps it into blocks
+Generators with the same `function` and the same `horizontalScale` share the biome lookups around a column. That saves time and does not mix their shapes, so use few different interpolators where the look allows it.
 
-The biome link clamps the generator output to 0..1 and lerps it into `min`..`max`, in blocks relative to the dimension `fluidHeight`. Negative bands put the surface under water. See [13 - Biomes](/iris/13-biomes). A land biome whose links' `min` values add up to less than `0` keeps its own biome under that shallow water; see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line).
+### Step 3: the biome maps it into blocks
 
-Generators control shape and smoothing radius; biomes control the height range. Share one generator across many biomes, then vary `min` and `max` per biome to create continuous terrain across height bands.
+A generator value of 0 puts the ground at the `min` of the biome link, 1 puts it at `max`, and values between them land in proportion. Both numbers are blocks relative to the dimension `fluidHeight`. Nothing cuts the value off: a generator `opacity` or `cellFractureHeight` above 1 can lift the ground above `max`, and a layer with a negative `offsetY` can drop it below `min`. Negative bands put the surface under water. See [13 - Biomes](/iris/13-biomes). A land biome whose links' `min` values add up to less than `0` keeps its own biome under that shallow water; see [12 - Regions](/iris/12-regions#land-biomes-below-the-water-line).
+
+The generator decides the shape and the smoothing radius. The biome decides the height range. Share one generator across many biomes, then vary `min` and `max` per biome to create continuous terrain across height bands.
 
 ### Volumetric shaping after height generation
 
@@ -87,7 +96,9 @@ Biome `terrain3D` uses the blended generator height as its base, then evaluates 
 
 Set `surfaceDetail: 0.5` on a generator to halve its deviation from a surface interpolated between the original six-block grid heights. `1` preserves the original noise, and `0` uses the interpolated surface alone. The setting accepts finite values from `0` to `1`.
 
-The original grid heights and planar slopes remain exact. This control leaves the generator seed, feature scale, biome height range, and 3D density settings intact. Both built-in packs apply `0.5` to nonflat terrain generators.
+The grid heights and even slopes stay exact. This control leaves the generator seed, feature scale, biome height range, and 3D density settings intact.
+
+The bundled packs set `0` on the generators of flat and gentle land, such as `plain`, `woodland` and `steppe`. Their shelves then have no bumps of one or two blocks, which makes them easy to build on. Rocky generators such as `mountain`, `mesa` and `cliffs` use `1`, because `0` would round off their edges. A few wetland and island generators use `0.5`.
 
 ## Walkthrough: add a generator
 
@@ -115,12 +126,12 @@ Prerequisites: a validating pack, one biome you can `focus`, and a fixed seed.
 
 Observable result: a dead-flat surface at exactly 48 blocks above `fluidHeight`. `FLAT` returns 1.0 for every coordinate, so the link maps to `max`.
 
-4. Change only `style.style` from `FLAT` to `IRIS`. Then generate a fresh area. Keep the seeds and the band fixed so any change in relief is attributable to the style.
+4. Change only `style.style` from `FLAT` to `CLOUDS`. Then generate a fresh area. Keep the seeds and the band fixed so any change in relief is attributable to the style.
 
-Observable result: rolling terrain filling the whole 16-48 band.
+Observable result: rolling hills between 16 and 48 blocks above `fluidHeight`. Change the style to `PLATEAU` with a `zoom` of `3` and the same band turns into broad level shelves with ramps between them.
 
 5. Tune the generator `zoom` for feature size. Higher `zoom` divides the sample coordinates, so features get wider and smoother. Lower `zoom` packs more detail into the same space. Do not change the band in the same comparison.
-6. Add a second biome using the same generator with a different band. Look at the border. Only after both biomes look right on their own should you tune `interpolator.horizontalScale`.
+6. Add a second biome using the same generator with a different band. Look at the border. Only after both biomes look right on their own should you change `interpolator` to `ROUND` and raise `horizontalScale`.
 7. Add composite layers, `fracture`, expressions or image maps one at a time.
 
 ## Walkthrough: make the mountains taller
@@ -128,23 +139,24 @@ Observable result: rolling terrain filling the whole 16-48 band.
 Do not touch the generator. Raise the band on the biome:
 
 ```json
-{ "generators": [{ "generator": "mountain", "min": 8, "max": 160 }] }
+{ "generators": [{ "generator": "mountain", "min": 8, "max": 260 }] }
 ```
 
-Observable result: the same mountain shape, stretched vertically, with the valley floors at 8 and the peaks at 160.
+Observable result: the same mountain shape, stretched vertically, with the valley floors near 8 and the highest peaks near 260.
 
 To make peaks sharper rather than taller, change the shape instead. Add `"exponent": 2` to the composite layer. That pushes mid values down and leaves the highs alone. Or raise `interpolator.horizontalScale` so the height band blends over a wider radius and gives long approach slopes.
 
-To make the mountains rarer without shrinking them, split them into a second link with a low-probability shape and a wide band. `temperate/oak-forest` does this with `rare-hills` at `0..40`.
+To make the mountains rarer without shrinking them, split them into a second link with a low-probability shape and a wide band. `temperate/oak-forest` does this with `rare-hills` at `0..44`.
 
 ## Walkthrough: flatten an area
 
-Two different jobs, two different tools:
+Three different jobs, three different tools:
 
 - **Flat biome, natural borders**: set the biome `min` equal to its `max`. The band collapses to one value, so the generator shape has nowhere to go. The edges still blend into neighbors across the interpolation radius.
-- **Flat generator, reused anywhere**: build a generator whose composite is a single `FLAT` style, as `generators/flat.json` does. Any biome linking it gets a constant surface at its `max`.
+- **Flat generator, reused anywhere**: build a generator whose composite is a single `FLAT` style. Any biome linking it gets a constant surface at its `max`.
+- **Level ground with some variation**: use a style with level areas, such as `PLATEAU`, `SINKHOLES` or `RANGES`. The land stays level over most of its area and still has places to look at. See [Choosing a style](#choosing-a-style).
 
-Prefer the first when only one biome needs to be flat. Prefer the second when you are building a flat dimension.
+Prefer the first when only one biome needs to be flat. Prefer the second when you are building a flat dimension. Prefer the third for land that people build on.
 
 ## Generator file
 
@@ -152,10 +164,11 @@ Prefer the first when only one biome needs to be flat. Prefer the second when yo
 |-------|------|---------|--------------|
 | `surfaceDetail` | double | `1` | Fraction of the detail retained between original six-block grid heights. Range `0..1`. |
 | `seed` | long | `1` | Required. Mixed with the engine height seed. Changing it re-rolls the terrain of every biome using this generator. |
-| `interpolator` | interpolator object | `BILINEAR_STARCAST_6`, scale `7` | Required. Controls border smoothing and which generators blend together. See "Step 2" above. |
+| `interpolator` | interpolator object | `BILINEAR_STARCAST_6`, scale `7` | Required. How far and how smoothly the height range of this generator fades into biomes that give it another range or do not link it. See "Step 2" above. |
 | `composite` | noise-layer array | `[]` | The noise layers. Empty gives 0 everywhere. |
 | `zoom` | double >= 0.001 | `1` | Divides the sample coordinates before the layers see them. Higher values give larger, smoother features across the whole generator. |
-| `opacity` | double >= 0 | `1` | Multiplies the combined result. Below 1 compresses the generator into the bottom of the biome band. Above 1 pushes it past the top and clips. |
+| `opacity` | double >= 0 | `1` | Multiplies the combined result. Below 1 compresses the generator into the bottom of the biome band. Above 1 lets it rise past the top of the band. |
+| `exponent` | double >= 0.001 | `1` | Curves the combined result of all layers before `opacity`. Above 1 lowers the middle heights, so the land is mostly low with sharp peaks. Below 1 lifts them. |
 | `multiplicitive` | boolean | `false` | Multiplies the composite layers instead of averaging them. Useful for masking one shape with another (a ridge times a mask leaves ridges only inside the mask). Use this exact field spelling. |
 | `offsetX` / `offsetZ` | double | `0` | Shifts where this generator samples the world. Use it to break the alignment between two generators that would otherwise peak in the same places. |
 | `cliffHeightMin` | double 0..8192 | `0` | Lower bound of the per-column cliff step height. |
@@ -171,11 +184,13 @@ Prefer the first when only one biome needs to be flat. Prefer the second when yo
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
 | `function` | `InterpolationMethod` | `BILINEAR_STARCAST_6` | The kernel used to blend neighboring columns height bands. Required. |
-| `horizontalScale` | double 1..8192 | `7` | Radius, in blocks, of that blend. Small values keep detail but make biome borders abrupt. Large values give long smooth transitions and wash out small features. Required. |
+| `horizontalScale` | double 1..8192 | `7` | Width, in blocks, of that blend. Small values keep detail but make biome borders abrupt. Large values give long smooth transitions and wash out small features. Required. |
 
-Available methods: `NONE`, `BILINEAR`, `STARCAST_3/6/9/12`, `BILINEAR_STARCAST_3/6/9/12`, `HERMITE_STARCAST_3/6/9/12`, `BILINEAR_BEZIER`, `BILINEAR_PARAMETRIC_1_5/2/4`, `BICUBIC`, `HERMITE`, `CATMULL_ROM_SPLINE`, `HERMITE_TENSE`, `HERMITE_LOOSE`, and the four `HERMITE_LOOSE_HALF/FULL_POSITIVE/NEGATIVE_BIAS` variants.
+Available methods: `NONE`, `ROUND`, `BILINEAR`, `STARCAST_3/6/9/12`, `BILINEAR_STARCAST_3/6/9/12`, `HERMITE_STARCAST_3/6/9/12`, `BILINEAR_BEZIER`, `BILINEAR_PARAMETRIC_1_5/2/4`, `BICUBIC`, `HERMITE`, `CATMULL_ROM_SPLINE`, `HERMITE_TENSE`, `HERMITE_LOOSE`, and the four `HERMITE_LOOSE_HALF/FULL_POSITIVE/NEGATIVE_BIAS` variants.
 
-The bundled overworld uses `BILINEAR_STARCAST_9` almost everywhere and varies `horizontalScale` from 6 to 200. `NONE` with scale `1` gives hard borders.
+`ROUND` averages the ground within a circle around each column, with less weight toward the edge. The slopes between two biomes come out soft and look the same in every direction. The other methods work on a square grid, which shows as straight creases along x and z on long, gentle slopes. `ROUND` is as wide as `BILINEAR_STARCAST_9` at the same `horizontalScale`, so you can change the name and keep the number.
+
+The bundled packs use `ROUND` everywhere, at scale `52` for land and `24` for the sea floor. `NONE` with scale `1` gives hard borders.
 
 ### Noise layer
 
@@ -192,9 +207,9 @@ Available as the `generator` snippet.
 | `offsetX` / `offsetZ` | double | `0` | Shifts the sample position after the zoom divide, so the unit is style space rather than blocks. |
 | `offsetY` | double | `0` | Added to the output, not the coordinates. Avoid it in terrain generators. It pushes the layer outside 0..1 and skews the average. |
 | `exponent` | double | `1` | Power curve on the output, sign-preserving. Above 1 pushes mid values down (flat basins, sharp peaks). Below 1 lifts them (plateaus with narrow valleys). |
-| `octaves` | int 1..16 | `1` | Multiplies the built-in style's octave count, capped at 16. A four-octave preset with this field set to `2` uses eight octaves. The base feature scale stays fixed. Applies to algorithms that support octaves. |
+| `octaves` | int 1..16 | `1` | Multiplies the octaves of the style, up to 16. `CLOUDS` has four octaves, so `2` here gives eight. The base feature scale stays fixed. See [Octaves](#octaves). |
 | `parametric` | boolean | `false` | Symmetric S-curve remap with exponent 2. Preserves 0, 0.5, and 1; maps 0.25 to 0.1 and 0.75 to 0.9. |
-| `bezier` | boolean | `false` | Softer S-curve remap. `generators/plain.json` uses it to keep lowlands gentle. |
+| `bezier` | boolean | `false` | Softer S-curve remap. It widens the low and high ground and steepens the slope between them. `generators/woodland.json` uses it on its second layer. |
 | `sinCentered` | boolean | `false` | Maps 0 and 1 to 0 and 0.5 to 1 with a sine shape, turning a gradient into a ridge. |
 | `fracture` | noise-layer array | `[]` | Child layers whose output warps this layer input coordinates, producing the swirled, non-grid look. Children can nest. |
 
@@ -208,7 +223,9 @@ Available as the `style` snippet, and accepted anywhere Iris configures noise: g
 |-------|------|---------|--------------|
 | `style` | `NoiseStyle` | `FLAT` | The built-in algorithm. Used only when neither `expression` nor `imageMap` produced a usable source. |
 | `zoom` | double >= 0.00001 | `1` | Feature scale for the complete style, including nested distortion and cellularisation. Larger zoom enlarges the existing pattern. |
-| `exponent` | double 0.01562..64 | `1` | Power curve on the style output. Compounds any preset curve; the default preserves the preset. |
+| `octaves` | int 1..16 | `1` | Layers of detail. Every octave adds the same noise at half the size and half the strength, and costs about as much as the first. See [Octaves](#octaves). |
+| `exponent` | double 0.01562..64 | `1` | Power curve on the style output. Above 1 makes low values cover more area and leaves few high spots. Below 1 does the opposite. |
+| `seed` | long | `null` | Rolls this noise from the world seed and this number, so every style with the same `seed` shares one pattern. Child biomes, palettes and decorators read a seeded style with `zoom` as its only scale. |
 | `multiplier` | double >= 0.00001 | `1` | Only read when this style is somebody `fracture` child. It scales the coordinate displacement applied to the parent, roughly plus or minus half this value. `18` gives noticeable swirls. `55` heavily distorts. |
 | `fracture` | generator style | `null` | Warps the coordinates fed into this style. This is the main tool for making cellular and vascular styles look organic instead of geometric. |
 | `cellularFrequency` | double | `0` | Above 0, post-processes the style into cells, so continuous noise becomes flat-valued patches. |
@@ -217,46 +234,77 @@ Available as the `style` snippet, and accepted anywhere Iris configures noise: g
 | `imageMap` | image-map key | `null` | Use a typed resource under `image-maps/` as the noise source instead of `style`. |
 | `cacheSize` | int 0..8192 | `0` | Above 0, enables a saved noise cache under the pack `.cache` folder, reusable after restart with unchanged generation inputs. Useful for repeatedly sampled expressions or heavily fractured styles; leave at `0` for simple styles. |
 
-Source priority: if `expression` is set, Iris loads it and uses it. If the expression fails to load, the style falls straight back to `NoiseStyle`; `imageMap` is not tried. `imageMap` is consulted only when `expression` is unset. A missing or invalid image-map resource is a blocking pack error before world generation.
+Source priority: if `expression` is set, Iris loads it and uses it. If the expression fails to load, Iris uses the `style` value; `imageMap` is not tried. `imageMap` is consulted only when `expression` is unset. A missing or invalid image-map resource is a blocking pack error before world generation.
 
 An expression or image map remains the active source when `style` is omitted or set to `FLAT`. Styled ranges and shaped generators sample that source at the requested coordinates; equal range endpoints still produce their fixed value.
 
 ### Scale, detail, and geometry
 
-Built-in noise uses a common 64-block base scale at `zoom: 1`. This describes the underlying lattice or root shape, not an identical visual wavelength: simplex, cubic, cellular, recursive geometry, and coordinate-warped presets retain their different patterns. A style's `zoom` multiplies the complete pattern's feature size; `zoom: 2` doubles the source, its distortion, and any cellularisation together. Fracture sources retain their own relative zooms within that pattern. `STATIC` remains unscaled per-block scatter, `FLAT` remains constant, and expressions and image maps retain their own coordinate units.
+Built-in noise uses a common 64-block base scale at `zoom: 1`. This describes the grid or tile a style is built on. The shapes you see can be larger or smaller, because every style fills that grid in its own way. A style's `zoom` multiplies the complete pattern's feature size; `zoom: 2` doubles the source, its distortion, and any cellularisation together. Fracture sources retain their own relative zooms within that pattern. `STATIC` remains unscaled per-block scatter, `FLAT` remains constant, and expressions and image maps retain their own coordinate units.
 
 | Family | Base scale at zoom 1 |
 |--------|----------------------|
-| Simplex, Perlin, cubic, cellular, glob, vascular, and their fractal variants | 64-block lattice spacing |
+| Simplex, cellular, glob, vascular, and their fractal variants | 64-block lattice spacing |
 | Clover | 64 blocks per native coordinate unit |
-| Pattern styles listed below | 64 blocks per native coordinate unit: carrier wavelength for wave patterns, tile or cell spacing for local patterns |
-| `HEXAGON`, `HEX_SIMPLEX` | 64-block point-to-point hex diameter; each cell has one simplex-derived value at a fixed height |
+| Pattern styles and land styles listed below | 64 blocks per native coordinate unit: carrier wavelength for wave patterns, tile or cell spacing for local patterns |
+| `HEXAGON` | 64-block point-to-point hex diameter; each cell has one simplex-derived value at a fixed height |
 | `HEX_JAMES`, `HEX_RANDOM_SIZE` | 64-block root hex diameter, subdivided into smaller hexagons |
 | `SIERPINSKI_TRIANGLE` | 64-block equilateral root triangle, four subdivisions, 4-block smallest triangle side |
-| Interpolated styles | 32-block interpolation grid over the corresponding scaled source |
 
-More octaves add finer detail without moving the base scale or changing the base seed; a two-octave preset is identical to its one-octave counterpart with `octaves: 2`. Octave counts are bounded to `1..16`. Hexagon and Sierpinski presets apply octaves to their color field while keeping cell boundaries fixed, and the fifteen pattern styles below superimpose smaller copies of their complete geometry instead.
+### Octaves
 
-Shape notes worth knowing when picking a style: `VASCULAR` peaks at cell borders and `VASCULAR_THIN` narrows those veins, while `CELLULAR_HEIGHT` is their interior-peaking counterpart rather than a flat cell value. `HEXAGON` and `HEX_SIMPLEX` are complete regular tilings; `HEX_JAMES` and `HEX_RANDOM_SIZE` place child hexagons recursively. `STATIC` has no repeating tile at any distance from origin.
+One octave of a style has shapes of one size. Every further octave adds the same noise at half the size and half the strength, so large forms get smaller bumps, and those get smaller bumps again. The large forms stay where they are.
+
+| `octaves` | Result |
+|---:|---|
+| `1` | Clean, simple shapes. Right for most land styles, because extra octaves put bumps on their level ground. |
+| `2` to `3` | Some detail on the slopes. Enough for most hills. |
+| `4` to `6` | Rough ground with many small bumps. `CLOUDS` is `SIMPLEX` with 4 octaves, `BILLOWS` is `FRACTAL_BILLOW_SIMPLEX` with 4. |
+| `7` and more | The added bumps are one block wide or smaller at `zoom: 1`. Use them only with a large `zoom`. |
+
+Every octave costs about as much time as the first, so set only as many as you can see. `FLAT`, `STATIC`, expressions and image maps have no octaves. `HEXAGON`, `HEX_JAMES`, `HEX_RANDOM_SIZE` and `SIERPINSKI_TRIANGLE` apply octaves to the values of their tiles and keep the tile borders fixed.
+
+```json
+{ "style": "SIMPLEX", "zoom": 4, "octaves": 3 }
+```
+
+A noise layer has its own `octaves` field. The two numbers are multiplied.
 
 Noise changes affect generated terrain and placement, including derived seeds. Always compare on a fixed seed in a fresh Studio world; existing chunks keep their saved blocks.
 
-### Choosing a `NoiseStyle`
+### Choosing a style
 
-There are 186 constants. The Studio schema lists all of them. The [Noise Atlas](/iris/45-noise-atlas) shows every style in 2D and 3D. You can also [download the complete illustrated PDF](/iris-assets/noise/iris-noise-atlas.pdf). These are the ones that matter for terrain work:
+There are 67 styles. The [Noise Atlas](/iris/45-noise-atlas) describes every one with a picture, and the [noise atlas of Iris Studio](/iris/studio/68-noise-atlas) draws them live while you change zoom and octaves. Start from the land you want:
 
-| Purpose | Styles | Notes |
+| You want | Styles | How to use them |
 |---------|--------|-------|
-| General terrain | `IRIS`, `IRIS_DOUBLE`, `IRIS_THICK`, `IRIS_HALF`, `SIMPLEX`, `PERLIN`, `PERLIN_IRIS` | `IRIS*` are pre-fractured signature noises and are the default choice for land. |
-| Large dramatic forms | `FRACTAL_SMOKE`, `FRACTAL_WATER`, `FRACTAL_FBM_SIMPLEX`, `FRACTAL_BILLOW_PERLIN` | `FRACTAL_SMOKE` at a large `horizontalScale` is what the bundled `mountain` generator uses. |
-| Coordinate warping (as a `fracture` child) | `NOWHERE`, `NOWHERE_CELLULAR`, `STATIC` | `NOWHERE` with a small zoom and a large `multiplier` is the standard swirl recipe. |
-| Plateaus and cliffs | `CELLULAR`, `CELLULAR_IRIS`, `CELLULAR_HEIGHT` | `CELLULAR` gives one constant value per cell; `CELLULAR_HEIGHT` rises toward the interior. |
-| Cells and veins | `CELLULAR`, `CELLULAR_IRIS_DOUBLE`, `CELLULAR_IRIS_THICK`, `VASCULAR`, `VASCULAR_THIN`, `SIMPLEX_VASCULAR`, `CLOVER`, the `HEX*` family | Used for region and biome placement more often than for height. |
-| Scatter and flat | `STATIC` (white noise), `STATIC_BILINEAR`, `FLAT` | `STATIC` is for per-block palette scatter, never terrain relief. `FLAT` returns 1.0 at every coordinate. |
+| Plains and level ground to build on | `PLATEAU`, `FAULTS`, `SINKHOLES` | `PLATEAU` at zoom 3 gives shelves about 270 blocks wide with gentle ramps. |
+| Soft hills | `SIMPLEX`, `CLOUDS`, `MOUNDS`, `DRUMLINS`, `CUESTA` | `SIMPLEX` at zoom 2 to 4 is the simplest choice. Add 2 or 3 octaves for detail. |
+| Mountains | `ALPINE`, `RANGES`, `ERODED` | Zoom 3 to 6. `RANGES` leaves wide level valleys between its chains. |
+| Mesas, steps and cliffs | `TERRACE`, `LEDGES`, `COLUMNS`, `RAVINE` | `TERRACE` at zoom 5 makes mesas. Mix in some `SIMPLEX` at a low `opacity` so the steps do not look too even. |
+| Wetlands | `BRAIDED`, `BASIN` | Give the biome a narrow band around the water line. |
+| Single towers, pits, rings | `KARST`, `SINKHOLES`, `ATOLLS`, `CRATER` | Most of the area stays at one level, so use them as a second link in a biome. |
+| Ice and dried ground | `PLATES`, `POLYGONS`, `SASTRUGI` | `SASTRUGI` has ridges only 10 blocks apart. Keep its height low. |
+| Regions, biomes and patches of blocks | `CELLULAR`, `NOWHERE_CELLULAR`, `CELLULAR_IRIS`, `CLOVER`, `SIMPLEX` | Cell styles give every cell one value, which makes clear areas. `NOWHERE_CELLULAR` has long curved borders. |
+| Veins and nets | `VASCULAR`, `VEINS`, `MARBLE`, `FRACTAL_RM_SIMPLEX` | Good for ores, cracks and paths of another block. |
+| Bending another noise, as a `fracture` child | `SIMPLEX`, `NOWHERE`, `IRIS` | `multiplier` sets how far the shapes move. |
+| Mixing two noises | `PATCHES` | 0 or 1 almost everywhere. Multiply a layer by it to keep that layer in some areas only. |
+| Single random blocks | `STATIC` | A new value for every block. Never use it for ground height. |
+
+Two properties decide how a style behaves as ground:
+
+- **Where it spends its area.** `KARST`, `MOUNDS`, `DRUMLINS`, `RANGES`, `CUESTA`, `ATOLLS` and `VEINS` lie at `min` over most of the land and rise from there. `RAVINE`, `SINKHOLES` and `BRAIDED` lie at `max` and cut down.
+- **How large its shapes are.** Multiply the size in the [Noise Atlas](/iris/45-noise-atlas#land-styles) by `zoom`. A large height range on a small zoom gives walls. If the slopes are too steep, raise `zoom` before you lower the height.
+
+### Unknown style names
+
+Iris does not load a pack that names a noise style it does not know. The error gives the name and up to five files that use it, and the editor schemas mark the name in the file.
+
+Choose a style with the look you want from the [Noise Atlas](/iris/45-noise-atlas) and write its name instead. Then compare the land in the [noise atlas of Iris Studio](/iris/studio/68-noise-atlas) or in a studio world, because `zoom`, `octaves` and `exponent` often need other numbers for another style.
 
 ### Pattern styles
 
-These fifteen styles produce seeded values in 0..1, support 1..16 octaves, and use all three coordinates for volume sampling. Their 2D field is exactly their 3D field at Y=0. Start with one octave to keep each shape distinct. Additional octaves overlay finer patterns. `MENGER_SPONGE` intentionally uses sharp solid/void boundaries.
+These fifteen styles draw a recognizable pattern. They produce seeded values in 0..1, support 1..16 octaves, and use all three coordinates for volume sampling. Their 2D field is exactly their 3D field at Y=0. Start with one octave to keep each shape distinct. Additional octaves overlay finer patterns. `MENGER_SPONGE` intentionally uses sharp solid/void boundaries.
 
 | Style | Pattern | Three-dimensional behavior |
 |-------|---------|----------------------------|
@@ -482,67 +530,56 @@ Dimensions also use generator styles for content placement. Their behavior belon
 
 ## Overworld examples
 
-`generators/plain.json`: smooth lowlands, one warped layer softened by a bezier curve:
+`generators/plain.json`: wide level shelves with gentle ramps, and a trace of soft bumps on top. `surfaceDetail: 0` removes every bump that is smaller than a few blocks:
 
 ```json
 {
-  "surfaceDetail": 0.5,
-  "interpolator": { "function": "BILINEAR_STARCAST_9", "horizontalScale": 12 },
-  "seed": 7246661,
+  "surfaceDetail": 0,
+  "interpolator": { "function": "ROUND", "horizontalScale": 52 },
+  "seed": 9101,
+  "composite": [
+    { "style": { "style": "PLATEAU", "zoom": 3 }, "seed": 11 },
+    { "style": { "style": "SIMPLEX", "zoom": 0.9 }, "seed": 12, "opacity": 0.06 }
+  ]
+}
+```
+
+`generators/mountain.json`: ridged peaks above calm valley floors, mixed with broad soft hills. The first layer decides about two thirds of the height:
+
+```json
+{
+  "surfaceDetail": 1,
+  "interpolator": { "function": "ROUND", "horizontalScale": 52 },
+  "seed": 9115,
+  "composite": [
+    { "style": { "style": "ALPINE", "zoom": 6 }, "seed": 151, "opacity": 0.65 },
+    { "style": { "style": "SIMPLEX", "zoom": 3.5 }, "seed": 152, "opacity": 0.35, "bezier": true }
+  ]
+}
+```
+
+`generators/rare-hills.json`: few steep hills with ragged sides. The high `exponent` pushes nearly all land to the bottom of the range, so a biome can add these hills on top of its normal ground:
+
+```json
+{
+  "surfaceDetail": 0,
+  "interpolator": { "function": "ROUND", "horizontalScale": 52 },
+  "seed": 377394,
   "composite": [{
     "style": {
-      "style": "IRIS_DOUBLE",
-      "zoom": 0.87,
-      "fracture": { "style": "NOWHERE", "zoom": 0.195, "multiplier": 18 }
+      "style": "SIMPLEX_CELLS",
+      "zoom": 3.55,
+      "exponent": 5.8,
+      "fracture": { "style": "NOWHERE", "zoom": 2.25, "multiplier": 60 }
     },
-    "seed": 10056,
-    "bezier": true
+    "seed": 928331
   }]
 }
 ```
 
-`generators/mountain.json`: a single large-scale fractal with a very wide blend radius, so mountains have long approaches:
+`plain`, `woodland`, `steppe` and several other generators start from the same first layer: `PLATEAU` at zoom 3 with the same seeds. Biomes that use them share their shelves, so level ground runs on across the border while each biome adds its own second layer.
 
-```json
-{
-  "surfaceDetail": 0.5,
-  "interpolator": { "horizontalScale": 52, "function": "BILINEAR_STARCAST_9" },
-  "seed": 53551,
-  "composite": [{
-    "style": { "style": "FRACTAL_SMOKE", "zoom": 1 },
-    "seed": 3356
-  }]
-}
-```
-
-`generators/cracked-cliffs.json`: inverted glob shape quantized into terraces between 35 and 80 units, with the step height chosen per cell:
-
-```json
-{
-  "surfaceDetail": 0.5,
-  "interpolator": { "function": "BILINEAR_STARCAST_9", "horizontalScale": 12 },
-  "seed": 7246661,
-  "composite": [{
-    "style": {
-      "style": "GLOB",
-      "zoom": 0.4,
-      "exponent": 0.7,
-      "fracture": { "style": "NOWHERE", "zoom": 0.1, "multiplier": 5 }
-    },
-    "negative": true,
-    "seed": 10056
-  }],
-  "cliffHeightMax": 80,
-  "cliffHeightMin": 35,
-  "cliffHeightGenerator": {
-    "seed": 2348,
-    "style": { "style": "CELLULAR_HEIGHT" },
-    "zoom": 0.4
-  }
-}
-```
-
-The bundled overworld uses neither `expression` nor `imageMap` in any generator.
+The generators of the bundled Overworld use neither `expression` nor `imageMap`.
 
 Related:
 

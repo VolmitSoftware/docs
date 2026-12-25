@@ -2,15 +2,15 @@
 title: "Settings: Jigsaw pools"
 description: "A list of pieces to choose from while a structure is built"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, jigsaw-pools"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A pool is a list of pieces. While a structure is built, every open connector names a pool, and one piece is drawn from it.
+A pool is a list of pieces. While a structure is built, every open connector names a pool, and one piece is drawn from it. In Studio you find it under **Pack → Building parts**, see [Structures](/iris/studio/63-jigsaw).
 
-Studio edits it in [Jigsaw connections](/iris/studio/63-jigsaw). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Jigsaw resources](/iris/21b-jigsaw-resources).
+Studio shows it in [Structures](/iris/studio/63-jigsaw) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Jigsaw resources](/iris/21b-jigsaw-resources).
 
 ## Example {#example}
 

@@ -2,7 +2,7 @@
 title: "Snippets"
 description: "Reuse palettes, decorators, noise styles, and other JSON definitions across an Iris pack."
 published: true
-date: 2026-12-24T16:42:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -25,8 +25,8 @@ The goal is one decorator definition placing wildflowers in several biomes, with
 {
   "chance": 0.08,
   "style": {
-    "style": "CLOVER_HERMITE",
-    "zoom": 0.52,
+    "style": "SIMPLEX",
+    "zoom": 1.25,
     "exponent": 2.5
   },
   "slopeCondition": { "maximumSlope": 4 },

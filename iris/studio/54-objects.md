@@ -2,31 +2,35 @@
 title: "Iris Studio: Objects"
 description: "Import a tree, rock or building, look at it and decide where it stands in the world"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, objects, placement, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-An object is a saved model made of blocks: a tree, a rock, a camp, a whole house. It is one file that ends in `.iob`. Iris stamps it into the world as often as you like. The **Objects** view shows these files, takes in your own and gives them a place. Press `O` or click **Objects** to open it.
+An object is a saved model made of blocks: a tree, a rock, a camp, a whole house. It is one file that ends in `.iob`. Iris stamps it into the world as often as you like.
 
 If you want many different trees instead of copies of one, use a [recipe](/iris/studio/56-procedural). Recipes are placed the same way, so this page counts for them too.
 
-## The view
+Studio has two places for objects:
 
-![The Objects view with a stone obelisk and nine numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
+- **Views → Objects** shows every object and recipe of the pack as a picture. Press `O` to open it. **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects), and **Edit in Pack**, or `E`, opens the editor of the one you see.
+- The editor is the tab **Design** of an object in **Pack**. The pack sorts its objects by what they are: **Trees**, **Plants and rocks**, **Objects** and **Building parts**.
+
+## The editor
+
+![The Design tab of a stone obelisk with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | File list | Every `.iob` file of the pack. **Search Objects** narrows it, and the plus adds one |
+| 1 | List | The entries of this kind, by name. **New** adds one |
 | 2 | Preview | The object. Right-drag turns it, scroll zooms, left-drag moves it |
 | 3 | **X**, **Y** and **Z** sliders | Cut slices off. The one on the right takes the top away, layer by layer |
-| 4 | **Frame selection**, **Surface**, **Fit object**, **Save model image** | Bring the camera to the marked block, back to the whole object, or save a picture |
-| 5 | **Models** | Small pictures of the objects, a few at a time. The arrows turn the page |
-| 6 | **Import .iob**, **Replace object**, **Save file** | Add a file, swap the blocks of this one and keep its name, or save it to your computer |
-| 7 | **Place object** | Puts the object into a biome or region |
-| 8 | **Used by** | The files that place this object, each with the setting that names it below. Click one to open it there |
-| 9 | Block states | Every kind of block in the object and how many there are |
+| 4 | **Frame selection**, **Surface**, **Fit object**, **Download** | Bring the camera to the part you left visible, take the cuts back, show the whole object, or [save it](/iris/studio/47-download-blocks) as a picture, a schematic or an object |
+| 5 | **Import object**, **Replace object** | Add an object from a file, or swap the blocks of this one and keep its name |
+| 6 | **Place object** | Puts the object into a biome or region |
+| 7 | **Used by** | The files that place this object, each with the setting that names it. Click one to open it there |
+| 8 | Block states | Every kind of block in the object and how many there are |
 
 The line under the name gives the size from west to east, bottom to top and north to south. **Tile records** are blocks with contents, such as chests and signs.
 
@@ -37,7 +41,7 @@ The line under the name gives the size from west to east, bottom to top and nort
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-look-editor.webm" aria-label="Choosing a tree, turning it, cutting its top off with the slider and marking one kind of block" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click `trees/oak/antioch3` in the list.
+1. Open **Pack → Trees → Antioch 3** and click **Design**.
 2. Hold the right mouse button and drag to turn the tree.
 3. Drag the slider at the right edge down. The layers above it disappear, and you see the branches between the leaves. **Surface** brings them back.
 4. Click a block in the list on the right. The preview marks all places where the object uses it. **Clear highlight** ends that, and **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
@@ -48,23 +52,21 @@ You get `.iob` files from friends, from other packs, or from your own server: bu
 
 <div class="studio-demo">
 <p><strong>Add a camp from a file</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Opening the panel for an added object, typing the key camps/hunter-camp and choosing the file" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Opening the panel for an added object, typing the name Hunter camp and choosing the file" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click the plus beside **Search Objects**.
-2. Type `camps/hunter-camp` in **Resource key**. The key is the name of the object in your pack. Use small letters, digits, `_` and `-`. Each `/` makes a folder.
-3. Click **Import .iob** and choose the file. The object opens at once.
+1. Open **Pack → Objects** and click **New object**, the plus at the top of the list.
+2. Type `Hunter camp` in **Name**. Studio makes the name of the file from it: `objects/hunter-camp.iob`.
+3. Click **Import object** and choose the file. The object opens at once.
 
 The object is in the pack, and no biome uses it yet. That comes next.
 
 | You want to | Do this |
 |---|---|
-| Swap the blocks of an object that is placed already | Open it and click **Replace object**. The key stays, so all placements show the other model |
-| Send an object to somebody | **Save file** downloads the `.iob` |
+| Swap the blocks of an object that is placed already | Open its tab **Design** and click **Replace object**. The name stays, so all placements show the other model |
+| Send an object to somebody | Click **Download** below the preview and choose **Iris object** |
+| Work on it in Minecraft | Click **Download** and choose **Schematic**. [Download blocks](/iris/studio/47-download-blocks) shows how to load it with WorldEdit and how to bring it back |
 | Rename, copy or delete it | Click the three dots, **Manage resource**, above the preview |
-
-> A key must not be used twice. An object at `objects/trees/oak.iob` and a recipe with the same key get in each other's way.
-{.is-warning}
 
 ## Place an object in a biome
 
@@ -76,11 +78,13 @@ Iris builds the world in chunks, columns of 16 by 16 blocks. For every chunk it 
 </div>
 
 1. Open the object and click **Place object**.
-2. Choose `biomes/starter.json`. A [biome](/iris/studio/01-concepts#biome) puts the object into its own land. A [region](/iris/studio/01-concepts#region) puts it into all of its biomes.
+2. Choose the biome **Rolling hills**. A [biome](/iris/studio/01-concepts#biome) puts the object into its own land. A [region](/iris/studio/01-concepts#region) puts it into all of its biomes.
 3. Scroll on the picture to come closer.
 4. Type `1` in **Chance per chunk**. Every chunk gets a tree.
 5. Type `4` in **Density per chunk**. Every chunk gets up to four.
 6. Click **Add placement**. The entry is written into the biome, and its settings open. One **Undo** takes it out again.
+
+A biome shows its objects on **Design → Geography**, below **Vegetation and objects**. Click the row of one to change its chance, its distance and how it sits, with the biome in the picture beside it.
 
 ![The trial of a placement with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-trial.webp)
 
@@ -127,7 +131,7 @@ Iris builds the world in chunks, columns of 16 by 16 blocks. For every chunk it 
 
 ### Slopes
 
-An object has a flat underside and the land does not. **Placement mode** decides who gives way. These white huts are 13 blocks wide and stand on steep hills.
+An object has a flat underside and the land does not. **Placement mode** decides who gives way. These white huts with orange roofs are 13 blocks wide and stand on steep hills.
 
 | **CENTER_HEIGHT** | **MIN_HEIGHT** | **MAX_HEIGHT** |
 |---|---|---|
@@ -135,7 +139,7 @@ An object has a flat underside and the land does not. **Placement mode** decides
 
 | **STILT** | **PAINT** |
 |---|---|
-| ![Huts on legs that reach down to the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-stilt.webp) | ![Huts whose blocks follow the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-paint.webp) |
+| ![Huts whose walls reach down to the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-stilt.webp) | ![Huts whose blocks follow the slope](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-mode-paint.webp) |
 
 | Mode | What happens | Good for |
 |---|---|---|
@@ -177,7 +181,7 @@ Set **Lowest headroom** a little above the height of the object, or it is cut of
 
 ## Every setting of a placement
 
-After **Add placement** you stand in the settings of the entry. You come back at any time: open the biome in **Pack**, then **objects**, then the entry.
+After **Add placement** you stand in the settings of the entry. You come back at any time: open the biome in **Pack**, click the tab **Settings**, then `objects`, then the entry.
 
 ![The settings of a placement with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-settings.webp)
 
@@ -282,7 +286,7 @@ The tables below name all of them. The trial and the 3D views of the browser sho
 | **markers** | Puts invisible [markers](/iris/23c-markers) on some of its blocks, which bring mobs or villagers |
 | **trees** | Lets the object grow from a sapling that a player plants |
 
-[Entities and loot](/iris/studio/61-entities-loot) shows how to make a loot table. [Object placement](/iris/20-object-placement) has examples in full for each of these settings.
+[Creatures and loot](/iris/studio/61-entities-loot) shows how to make a loot table. [Object placement](/iris/20-object-placement) has examples in full for each of these settings.
 
 ## Put an object at one fixed spot
 
@@ -293,10 +297,10 @@ A spawn house or a monument needs one exact position. That is a setting of the d
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-fixed-editor.webm" aria-label="Adding staticObjects to the dimension, choosing an oak and typing its x, y and z position" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack** and click your dimension, such as `dimensions/amber-hills.json`.
+1. Open **Pack → Dimension** and click the tab **Settings**.
 2. Type `staticObjects` in **Find a setting** and click **Add**.
 3. Click **Add item** at the top. Scroll down to **Item 1**.
-4. Click the name beside **object** and choose yours, for example `trees/oak/antioch3`.
+4. Click the name beside **object** and choose yours, for example **Antioch 3**.
 5. Click **position**. Click **Add** beside **x** and type `120`. Do the same with `96` for **y** and `-40` for **z**. These are the coordinates you see in the game when you press `F3`. The spot is the middle of the object.
 
 | Setting | What it does | Default |
@@ -317,7 +321,7 @@ A fixed object stands there whatever the land is like. Iris does not look for th
 
 ## Remove an object
 
-- **From a biome:** open the biome, then **objects**, and click the cross in the line of the entry. The object itself stays in the pack.
+- **From a biome:** open **Design → Geography** of the biome and click **Remove** in the row of the object. The object itself stays in the pack.
 - **From the pack:** open the object, click **Manage resource** (the three dots) and then **Delete**. Look at **Used by** first, and remove the placements there. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
 
 Changes to a placement show in land that Iris has not made yet. Places where players have been keep what they have, see [Changes on a server](/iris/studio/71-server-changes).
@@ -334,4 +338,4 @@ Iris tries places in the biome that holds the placement, and leaves out every pl
 | **surfaceSupportBuffer** | The ground below must be solid. Caves close to the surface rule many places out |
 | **headroom** | A cave must be at least this high |
 
-To see it, look at a place where the biome is. The map [Biomes](/iris/studio/50-maps) shows them.
+To see it, look at a place where the biome is. The layer **Biomes** of the [map](/iris/studio/50-maps) shows them.

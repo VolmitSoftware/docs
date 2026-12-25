@@ -2,7 +2,7 @@
 title: "Biome Atlas — Stiltroot Shallows"
 description: "Iris biome atlas entry for estranged/stiltroot-shallows in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -30,9 +30,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`marsh` makes level ground with shallow channels that split and join again. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `plain` (2..5); combined authored contribution `2..5` blocks relative to fluid height.
+Both packs use the same generator links: `marsh` (2..7); combined authored contribution `2..7` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 

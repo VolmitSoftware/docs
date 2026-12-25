@@ -2,15 +2,15 @@
 title: "Settings: Procedural objects"
 description: "A recipe that grows trees, rocks and ruins in many versions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A recipe describes how to build an object from parts: a trunk, branches and leaves, or walls and a roof. Iris makes several versions of it, so that no two trees in a forest have to look alike.
+A recipe describes how to build an object from parts: a trunk, branches and leaves, or walls and a roof. Iris makes several versions of it, so that no two trees in a forest have to look alike. In Studio you find [recipes](/iris/studio/56-procedural) under **Pack → Recipes**, and trees under **Pack → Trees**.
 
-Studio edits it in [Procedural](/iris/studio/56-procedural), [Compare objects](/iris/studio/55-object-designer) and [Object designer](/iris/studio/55-object-designer). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Procedural objects](/iris/17-procedural-objects).
+Studio shows it in [Objects](/iris/studio/54-objects) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Procedural objects](/iris/17-procedural-objects).
 
 ## Example {#example}
 

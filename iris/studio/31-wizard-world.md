@@ -2,7 +2,7 @@
 title: "Iris Studio: World settings"
 description: "Floor, ceiling, sea level and environment of a dimension, and which of them you cannot change later"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, reference, design steps, height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -119,7 +119,7 @@ A server writes some settings into the world when it creates it. If the pack say
 
 | Fixed when the world is created | Free at any time |
 |---|---|
-| **Identifier**, **Floor**, **Ceiling**, the environment | **Sea level** and everything in the other steps |
+| The identifier, **Floor**, **Ceiling**, the environment | **Sea level** and everything in the other steps |
 
 The free settings change only land that nobody has visited yet. Land that exists keeps its shape, so a different sea level leaves a step in the water at the border. Choose the sea level early too.
 

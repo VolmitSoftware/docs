@@ -2,7 +2,7 @@
 title: "Course 11: Play and Improve"
 description: "Take the finished pack to a Minecraft server, walk around in your dimension and keep improving it"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, course, server, paper, singleplayer"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,7 +14,7 @@ In this last lesson you put Pine Coast on a Minecraft server on your own compute
 
 You need Minecraft Java Edition. If you have never set up a server, plan an hour for part 1, since Java, Paper and Iris are three separate downloads.
 
-![Finished land: a village at the shore, with pines and the lookout on the hill above it](https://media.volmitsoftware.com/iris-assets/studio/course2/play-coast.webp)
+![Finished land: a headland with pines and a beach around it, and the lookout between the trees](https://media.volmitsoftware.com/iris-assets/studio/course2/play-coast.webp)
 
 ## The words you need
 
@@ -49,7 +49,7 @@ java -Xmx4G -jar server.jar nogui
 `-Xmx4G` lets the server use up to 4 GB of memory.
 
 5. The first start stops by itself and leaves a file named `eula.txt`. Read the agreement it links to. If you accept it, change `eula=false` to `eula=true` and save the file.
-6. Get the Iris plugin from [its page on Spigot](https://www.spigotmc.org/resources/iris-dimension-engine.84586/), where you can buy it. Its name looks like `Iris v4.4.0 [CraftBukkit] 26.1.2-26.4.1.jar`. Put the file into the folder `plugins` beside `server.jar`. Make this folder if it is not there yet.
+6. Get the Iris plugin from [its page on Spigot](https://www.spigotmc.org/resources/iris-dimension-engine.84586/), where you can buy it. Its name looks like `Iris v5.0.0 [CraftBukkit] 26.1.2-26.4.1.jar`. Put the file into the folder `plugins` beside `server.jar`. Make this folder if it is not there yet.
 7. Start the server again with the same command. Iris downloads what it needs and makes its folders. Wait for this line:
 
 ```none
@@ -72,7 +72,7 @@ Keep the server stopped for this part. Iris looks for new packs when the server 
 pine-server/
   server.jar
   plugins/
-    Iris v4.4.0 [CraftBukkit] 26.1.2-26.4.1.jar
+    Iris v5.0.0 [CraftBukkit] 26.1.2-26.4.1.jar
     Iris/
       packs/
         pine-coast/
@@ -164,7 +164,7 @@ The console ends with a line such as `Pregen finished: generated=4,225 total=4,2
 
 ### Look around
 
-The browser drew a sketch from your rules. Iris builds the real land from the same rules: the same biomes, sizes, heights and plants, and about as much water. Only the places are different, so do not look for a bay at the coordinates you remember from the browser. Everybody who uses your pack with the seed `1337` gets the land you see now.
+This is the land you know from the map in the browser. With the same seed the regions, biomes, coasts and hills lie at the same coordinates. The rivers, the lakes, the caves and every single tree are new to you: the browser only sketched them, and Iris chose their places when it built the world. Everybody who uses your pack with the seed `1337` gets the land you see now.
 
 A fresh server starts you in survival mode, where you walk. To fly, type `/gamemode creative` and press the space bar twice. `/gamemode spectator` also takes you through walls and into the caves, and `/gamemode survival` brings you back.
 
@@ -176,16 +176,16 @@ This is the land of `1337` from above, 1,024 by 1,024 blocks, with north at the 
 
 | | Place | X Y Z |
 |---|---|---|
-| 1 | The fixed lookout, with the chest you filled on its top floor | `200 97 332` |
-| 2 | A village at the shore, which Minecraft adds by itself | `285 69 352` |
-| 3 | The stone circle | `451 71 186` |
-| 4 | The meadow with its patches of flowers and your sheep | `560 73 130` |
-| 5 | A lake in the pine forest | `150 72 200` |
-| 6 | The largest lake of this piece | `481 76 -225` |
-| 7 | A scattered lookout in the highlands | `858 161 102` |
-| 8 | Another one, high above the valley | `1007 181 -155` |
+| 1 | The fixed lookout, with the chest you filled on its top floor | `568 108 288` |
+| 2 | The stone circle | `424 67 415` |
+| 3 | A meadow at the sea, with patches of flowers and your sheep | `592 70 -46` |
+| 4 | The largest lake of this piece, in the pine forest | `94 76 88` |
+| 5 | A lake in the hills, with a river that runs down to the sea | `969 80 116` |
+| 6 | A scattered lookout in the highlands | `938 200 391` |
+| 7 | The mouth of a cave, high in a mountainside | `858 133 72` |
+| 8 | A room of the dungeon, 30 blocks under the meadow | `380 37 276` |
 
-Type `/tp` and the three numbers to go there at once, for example `/tp 200 97 332`. That `97` is the top floor of the lookout. The `91` you typed in Studio is the middle of the tower. Dive into the sea south of the village to see your kelp. The foxes of your spawner come after sunset, and `/time set night` brings the night.
+Type `/tp` and the three numbers to go there at once, for example `/tp 568 108 288`. That `108` is the top floor of the lookout. The `102` you typed in Studio is the middle of the tower. Dive into the sea north of this lookout to see your kelp. The foxes of your spawner come after sunset, and `/time set night` brings the night.
 
 ### Play alone, without a server
 
@@ -194,7 +194,7 @@ Iris also comes as a mod. A mod changes the game itself and needs a loader, whic
 Your game folder is `%appdata%\.minecraft` on Windows and `~/Library/Application Support/minecraft` on a Mac.
 
 1. Run the [Fabric installer](https://fabricmc.net/use/installer/) and choose Minecraft 26.4.1. The Minecraft launcher then offers one more version with `fabric` in its name.
-2. Download the Iris mod from the [Iris releases](https://github.com/VolmitSoftware/Iris/releases). Its name contains the loader and the game version, for example `Iris v4.4.0 [Fabric] 26.4.1+0.20.1.jar`. Put it into the folder `mods` in your game folder. Make this folder if it is not there.
+2. Download the Iris mod from the [Iris releases](https://github.com/VolmitSoftware/Iris/releases). Its name contains the loader and the game version, for example `Iris v5.0.0 [Fabric] 26.4.1+0.20.1.jar`. Put it into the folder `mods` in your game folder. Make this folder if it is not there.
 3. Start the Fabric version once and close the game again.
 4. Move the extracted folder `pine-coast` into `config/irisworldgen/packs` in your game folder. Start the game.
 5. Choose **Singleplayer**, **Create New World** and open the tab **World**. Click **World Type** until it shows the name of your pack with `IRIS:` in front. Type the seed and create the world.
@@ -260,4 +260,4 @@ Studio can send your changes straight to the server, without a ZIP. [Connect to 
 
 ## Next
 
-You have built a whole dimension: land, biomes, water, caves, plants, buildings, animals and loot. The [reference](/iris/studio/40-workspace) explains every tool in detail. Good places to go on are [the hydrology designer](/iris/studio/60-hydrology) for rivers and [the object designer](/iris/studio/55-object-designer) for your own buildings.
+You have built a whole dimension: land, biomes, water, caves, plants, buildings, animals and loot. The [reference](/iris/studio/40-workspace) explains every tool in detail. Good places to go on are [Water](/iris/studio/60-hydrology) for rivers and [the recipe editor](/iris/studio/55-object-designer) for your own buildings.

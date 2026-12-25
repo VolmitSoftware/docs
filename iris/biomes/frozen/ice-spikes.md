@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ice Spikes"
 description: "Iris biome atlas entry for frozen/ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -36,9 +36,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`ice-field` makes tilted plates with ridges along their seams. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `mountain` (15..43), `highplains` (40..50); combined authored contribution `55..93` blocks relative to fluid height.
+Both packs use the same generator links: `ice-field` (24..100); combined authored contribution `24..100` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -49,7 +49,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `frozen/ice-spikes` | Glacial | 48 | 264 / 36 | 12 / 2.25 / 416 | 0.18 / 0.5 | `SIMPLEX` / `SIMPLEX` |
+| `frozen/ice-spikes` | Glacial | 28 | 112 / 48 | 2 / 2.25 / 416 | 1 / 1.6 | `SIMPLEX` / `SIMPLEX` |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.

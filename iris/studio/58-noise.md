@@ -1,16 +1,16 @@
 ---
-title: "Iris Studio: Noise"
-description: "Shape hills, ridges, cliffs and plains with the Noise view: styles, layers, every setting, formulas and terrain bands"
+title: "Iris Studio: Terrain shapes"
+description: "Shape hills, ridges, cliffs and plains with the noise editor: styles, layers, every setting and terrain bands"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, noise, generator, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The **Noise** view is where you draw the shape of the ground. You use it to make a [generator](/iris/studio/01-concepts#generator), which is a recipe for hills, and to see what every number in that recipe does before you look at the finished land.
+A terrain shape is a recipe for the form of the ground. The noise editor is where you write it, and where you see what every number does before you look at the finished land. The Iris pages and the files of a pack call a terrain shape a [generator](/iris/studio/01-concepts#generator).
 
-Open it with **Noise** in the list on the left, or press `N`.
+Open **Pack → Terrain shapes**, click one and then the tab **Design**. If you know a shape by its look and not by its name, find it in the [Noise atlas](/iris/studio/68-noise-atlas) (`N`) and click **Edit in Pack**.
 
 ## What noise is
 
@@ -27,15 +27,15 @@ Now lift the light dots and leave the dark ones down. The gray picture turns int
 Three things decide what your land looks like:
 
 1. **The pattern**: round hills, veins, cells, waves. This is the *style*.
-2. **The recipe**: how large the pattern is, how sharp, and what it is mixed with. This is the *generator*.
+2. **The recipe**: how large the pattern is, how sharp, and what it is mixed with. This is the *terrain shape*.
 3. **The height**: how many blocks lie between black and white. You set this for each biome, in its [terrain band](#put-it-into-the-world).
 
 <div class="studio-demo">
 <p><strong>From gray dots to hills</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-look-editor.webm" aria-label="Opening the Noise view, reading a light and a dark value and turning the picture into a relief" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-look-editor.webm" aria-label="Opening a terrain shape, reading a light and a dark value and turning the picture into a relief" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Noise** in the list on the left.
+1. Open **Pack → Terrain shapes** and click one. Click **Design**.
 2. Click **Grayscale**. You see the plain numbers: black is 0, white is 1.
 3. Click a light place in the picture. The line below the picture shows its position and its value.
 4. Click a dark place. The value is smaller.
@@ -45,23 +45,23 @@ Three things decide what your land looks like:
 
 ## The screen
 
-![The Noise view with eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/noise.webp)
+![The noise editor with eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/noise.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Every generator and expression of your pack. Click one to open it |
+| 1 | The list | Every terrain shape of your pack. Click one to open it |
 | 2 | **Terrain**, **Signed**, **Grayscale** | The colors of the picture. They change only what you see, never the world |
 | 3 | **2D**, **3D** | A flat picture from above, or a relief you can turn |
 | 4 | **Fit range**, **Measure area**, **Reset view** | Tools for looking. See [Read the picture](#read-the-picture) |
-| 5 | **Create heightmap**, **Save noise image**, **Pop out Preview** | Keep the picture as a file or open it in its own window |
+| 5 | **Create heightmap**, **Save noise image** | Keep the picture as a file. **Pop out Preview** in the header opens it in its own window |
 | 6 | The picture | The noise around the middle of the world |
 | 7 | The values | How often each value appears, the smallest, the largest and the mean value |
 | 8 | **Use in biome** | Turns this noise into land. See [Put it into the world](#put-it-into-the-world) |
 | 9 | **Layer**, **Output**, **View** | The settings: one layer, the mix of all layers, and the camera |
 | 10 | **Add layer** | Adds another pattern to the mix |
-| 11 | The tree | The layers of this generator. Click one to edit it |
+| 11 | The tree | The layers of this terrain shape. Click one to edit it |
 
-A pack without a generator shows an empty view with buttons to make the first file.
+To make a new one, click **New** in the list and type a name. A [style from the Noise atlas](/iris/studio/68-noise-atlas#use-what-you-found) or a [noise design](/iris/studio/69-noise-designer) can become a terrain shape too.
 
 ## Read the picture
 
@@ -77,14 +77,13 @@ A pack without a generator shows an empty view with buttons to make the first fi
 | **Save noise image** | Downloads the picture |
 | **Pop out Preview** | Opens the picture in its own window |
 
-Below the picture stands a small chart. Each bar counts how often a value appears: bars on the left are low land, bars on the right are high land. Next to it you read the range, the **Mean**, and two warnings when they apply. *Clipped* counts values below 0 or above 1. The world cuts these off, which leaves flat floors and flat tops. *Invalid* counts places where a formula has no answer, such as a division by zero.
+Below the picture stands a small chart. Each bar counts how often a value appears: bars on the left are low land, bars on the right are high land. Next to it you read the range, the **Mean**, and two warnings when they apply. *Clipped* counts values below 0 or above 1. The picture has no color for them. In the world they lie outside the [terrain band](#put-it-into-the-world): the ground gets lower than its minimum or higher than its maximum. *Invalid* counts places where a formula has no answer, such as a division by zero.
 
 ![Measuring a part of the picture](https://media.volmitsoftware.com/iris-assets/studio/generators/noise-measure.webp)
 
-The label **Sketch** means that the browser drew the picture. With a [connected desktop app](/iris/studio/73-desktop-app) the button **Sample with Iris** asks Iris for the exact values.
+The word **Iris** beside the numbers means that the picture shows the exact values. Studio uses the same noise code as Iris, in the browser too. While it still says **Refining…**, a coarse picture stands in. With **Solo** on, the word is **Layer**.
 
-> Styles with a strict figure, such as lines, cells, waves or repeating shapes, show their own mirror image some distance from the middle of the sketch. Iris draws them without a mirror.
-{.is-info}
+Two things have no picture in the browser: a noise design that asks for something from the running world, such as the height of the land, and a layer that reads an [image map](/iris/studio/59-image-maps). With a [connected desktop app](/iris/studio/73-desktop-app) the button **Sample with Iris** asks Iris for it.
 
 ### The View tab
 
@@ -101,7 +100,7 @@ You can also scroll to zoom and pan with the arrow keys or with the left mouse b
 
 ## Choose a style
 
-The style is the pattern a layer starts with. There are 186 of them, and most belong to one of a few families.
+The style is the pattern a layer starts with. There are 67 of them in seven families: **Utility**, **Smooth**, **Ridged**, **Cells**, **Hexagons**, **Patterns** and **Land shapes**.
 
 <div class="studio-demo">
 <p><strong>Change the pattern of a layer</strong></p>
@@ -114,42 +113,53 @@ The style is the pattern a layer starts with. There are 186 of them, and most be
 4. Type `2` in **Style zoom** and press `Enter`. The veins are twice as far apart.
 5. Click **Undo** at the top right to go back.
 
-### Rolling land
+The [Noise atlas](/iris/studio/68-noise-atlas) shows all styles beside each other and lets you try them. The list on the Iris side, with a hint for each style, is in [Noise Atlas](/iris/45-noise-atlas).
 
-Start here for hills, plains and mountains. These styles have soft slopes and no visible grid.
+### Smooth land
 
-| `IRIS` | `IRIS_THICK` | `SIMPLEX` | `PERLIN` |
+Start here for simple hills. These styles have soft slopes, no visible grid and no level ground.
+
+| `SIMPLEX` | `CLOUDS` | `IRIS` | `NOWHERE` |
 |---|---|---|---|
-| ![Wispy, swirled noise](https://media.volmitsoftware.com/iris-assets/studio/generators/style-iris.webp) | ![Swirled noise with broad strokes](https://media.volmitsoftware.com/iris-assets/studio/generators/style-iris-thick.webp) | ![Even, round light and dark spots](https://media.volmitsoftware.com/iris-assets/studio/generators/style-simplex.webp) | ![Soft, wide spots](https://media.volmitsoftware.com/iris-assets/studio/generators/style-perlin.webp) |
-| Swirled, never repeats itself visibly. The usual choice for land | Broader strokes, calmer slopes | Even round hills. Easy to understand, good for learning | Wide, very soft forms |
+| ![Even, round light and dark spots](https://media.volmitsoftware.com/iris-assets/studio/generators/style-simplex.webp) | ![Soft light and dark areas with finer and finer detail](https://media.volmitsoftware.com/iris-assets/studio/generators/style-clouds.webp) | ![Wispy, swirled noise](https://media.volmitsoftware.com/iris-assets/studio/generators/style-iris.webp) | ![Flowing bands that swirl around each other](https://media.volmitsoftware.com/iris-assets/studio/generators/style-nowhere.webp) |
+| Even, round hills. Easy to understand, good for learning | The same hills with smaller hills on them. A good choice for natural ground | Pulled into wisps and folds. The style that Iris uses when you choose none | Broad flowing folds. Also good for [bending another style](#bend-a-pattern) |
 
-| `CUBIC` | `NOWHERE` | `GLOB` | `FLAT` |
+### Land shapes
+
+Each of these 22 styles draws one landform. Most of them keep a large part of the land level, so players can build there. With a **Style zoom** from 2 to 5 they have the size of real land.
+
+| `PLATEAU` | `MOUNDS` | `RANGES` | `ALPINE` |
 |---|---|---|---|
-| ![Very soft, wide gradients](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cubic.webp) | ![Flowing bands that swirl around each other](https://media.volmitsoftware.com/iris-assets/studio/generators/style-nowhere.webp) | ![Dark bowls with bright rims](https://media.volmitsoftware.com/iris-assets/studio/generators/style-glob.webp) | ![A plain white picture](https://media.volmitsoftware.com/iris-assets/studio/generators/style-flat.webp) |
-| Extremely gentle land | Flowing folds. Also the best style for [bending another one](#bend-a-pattern) | Round basins with high rims | Always 1. For land that is completely level |
+| ![Broad flat areas in six grays with soft edges](https://media.volmitsoftware.com/iris-assets/studio/generators/style-plateau.webp) | ![Soft bright domes on dark ground](https://media.volmitsoftware.com/iris-assets/studio/generators/style-mounds.webp) | ![Long bright chains with dark areas between them](https://media.volmitsoftware.com/iris-assets/studio/generators/style-ranges.webp) | ![Rough bright ridges above dark, calm areas](https://media.volmitsoftware.com/iris-assets/studio/generators/style-alpine.webp) |
+| Broad level shelves at six heights, joined by gentle ramps. For plains and quiet land | Soft, rounded domes with level gaps between them | Long mountain chains with passes, and level valleys between them | Rough peaks above calm, nearly flat valley floors |
 
-### Rough and dramatic land
-
-A fractal style repeats its own pattern in smaller and smaller sizes, as real mountains do.
-
-| `FRACTAL_FBM_SIMPLEX` | `FRACTAL_BILLOW_SIMPLEX` | `FRACTAL_RM_SIMPLEX` | `FRACTAL_SMOKE` | `FRACTAL_WATER` |
-|---|---|---|---|---|
-| ![Cloudy noise](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-fbm-simplex.webp) | ![Light pillows with dark creases between them](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-billow-simplex.webp) | ![Bright crests over dark basins](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-rm-simplex.webp) | ![Dense curling smoke](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-smoke.webp) | ![Dense flowing streaks](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-water.webp) |
-| Hills with smaller hills on them | Rounded domes with narrow creases, like dunes or old rock | Sharp crests, like a mountain range | Very detailed curls. Use a large **Horizontal scale** with it | Very detailed streaks |
-
-Names that begin with `BIOCTAVE`, `TRIOCTAVE`, `QUADOCTAVE` and so on are the same patterns with more [octaves](#layer-settings) built in.
-
-### Cells, veins and plateaus
-
-| `CELLULAR` | `CELLULAR_IRIS` | `CELLULAR_HEIGHT` | `VASCULAR` | `VASCULAR_THIN` |
-|---|---|---|---|---|
-| ![Flat patches in different grays](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular.webp) | ![Flat patches with uneven edges](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular-iris.webp) | ![Bright middles and dark edges](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular-height.webp) | ![Dark cells with wide bright veins](https://media.volmitsoftware.com/iris-assets/studio/generators/style-vascular.webp) | ![Dark cells with narrow bright veins](https://media.volmitsoftware.com/iris-assets/studio/generators/style-vascular-thin.webp) |
-| Flat patches with straight edges: plateaus of different heights | The same patches with natural, uneven edges | High in the middle, low at the edge: many separate mountains | Low in the middle, high at the edge: basins behind ridges | The same with narrow ridges |
-
-| `HEXAGON` | `HEX_JAMES` | `CLOVER` | `SIERPINSKI_TRIANGLE` |
+| `TERRACE` | `KARST` | `RAVINE` | `ERODED` |
 |---|---|---|---|
-| ![Even hexagons](https://media.volmitsoftware.com/iris-assets/studio/generators/style-hexagon.webp) | ![Large and small hexagons](https://media.volmitsoftware.com/iris-assets/studio/generators/style-hex-james.webp) | ![Soft patches that overlap](https://media.volmitsoftware.com/iris-assets/studio/generators/style-clover.webp) | ![A lace pattern of triangles](https://media.volmitsoftware.com/iris-assets/studio/generators/style-sierpinski-triangle.webp) |
-| Even hexagons | Hexagons in mixed sizes | Soft, overlapping patches | A strict pattern of triangles |
+| ![Flat steps with ragged outlines](https://media.volmitsoftware.com/iris-assets/studio/generators/style-terrace.webp) | ![Groups of small bright towers on dark ground](https://media.volmitsoftware.com/iris-assets/studio/generators/style-karst.webp) | ![A light plain cut by dark, branching channels](https://media.volmitsoftware.com/iris-assets/studio/generators/style-ravine.webp) | ![Ridges cut by many fine gullies](https://media.volmitsoftware.com/iris-assets/studio/generators/style-eroded.webp) |
+| Mesas: level steps with steep edges | Groups of steep towers with open ground between them | A level top cut by winding channels | Slopes cut by gullies that run downhill. No level ground |
+
+The others are `LEDGES`, `FAULTS`, `COLUMNS`, `BASIN`, `SINKHOLES`, `BRAIDED`, `POLYGONS`, `DRUMLINS`, `CUESTA`, `PLATES`, `ATOLLS`, `SASTRUGI`, `PATCHES` and `VEINS`. [Land styles](/iris/45-noise-atlas#land-styles) lists how large their shapes are and which zoom suits them.
+
+Look at the picture before you set the height. In `KARST`, `MOUNDS` and `RANGES` most of the picture is dark, so most of the land lies at the minimum height and the shapes stand on it. In `RAVINE` most of it is light: the land lies at the maximum height and the shapes are cut into it.
+
+### Billows, ridges and flowing lines
+
+| `FRACTAL_BILLOW_SIMPLEX` | `FRACTAL_RM_SIMPLEX` | `FRACTAL_SMOKE` | `FRACTAL_WATER` |
+|---|---|---|---|
+| ![Light pillows with dark creases between them](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-billow-simplex.webp) | ![Bright crests over dark basins](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-rm-simplex.webp) | ![Dense curling smoke](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-smoke.webp) | ![Dense flowing streaks](https://media.volmitsoftware.com/iris-assets/studio/generators/style-fractal-water.webp) |
+| Rounded domes with narrow creases, like old rock | Narrow connected ridges around rounded hollows | Very detailed curls. Use a large **Horizontal scale** with it | Very detailed streaks |
+
+### Cells, veins and tiles
+
+| `CELLULAR` | `CELLULAR_IRIS` | `CELLULAR_HEIGHT` | `VASCULAR` |
+|---|---|---|---|
+| ![Flat patches in different grays](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular.webp) | ![Flat patches with uneven edges](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular-iris.webp) | ![Bright middles and dark edges](https://media.volmitsoftware.com/iris-assets/studio/generators/style-cellular-height.webp) | ![Dark cells with bright veins](https://media.volmitsoftware.com/iris-assets/studio/generators/style-vascular.webp) |
+| Flat patches with straight edges: plateaus of different heights | The same patches with natural, uneven edges | High in the middle, low at the edge: many separate mountains | Low in the middle, high at the edge: basins behind ridges |
+
+| `HEXAGON` | `HEX_JAMES` | `CLOVER` | `GLOB` |
+|---|---|---|---|
+| ![Even hexagons](https://media.volmitsoftware.com/iris-assets/studio/generators/style-hexagon.webp) | ![Large and small hexagons](https://media.volmitsoftware.com/iris-assets/studio/generators/style-hex-james.webp) | ![Soft patches that melt into each other](https://media.volmitsoftware.com/iris-assets/studio/generators/style-clover.webp) | ![Dark bowls with bright rims](https://media.volmitsoftware.com/iris-assets/studio/generators/style-glob.webp) |
+| Even hexagons | Hexagons filled with smaller hexagons | Soft, overlapping patches | Round pits with walls between them |
 
 ### Figures
 
@@ -160,22 +170,21 @@ These make land that looks designed, for example an alien planet or a desert.
 | ![Crescents that all face the same way](https://media.volmitsoftware.com/iris-assets/studio/generators/style-dune.webp) | ![Rings of different sizes](https://media.volmitsoftware.com/iris-assets/studio/generators/style-crater.webp) | ![Many small spirals](https://media.volmitsoftware.com/iris-assets/studio/generators/style-vortex.webp) | ![Folded parallel bands](https://media.volmitsoftware.com/iris-assets/studio/generators/style-strata.webp) |
 | Crescent dunes with a gentle and a steep side | Bowls with raised rims | Spirals | Folded bands |
 
-| `GYROID` | `TRUCHET` | `MARBLE` | `SCALES` |
+| `GYROID` | `TRUCHET` | `SCALES` | `SIERPINSKI_TRIANGLE` |
 |---|---|---|---|
-| ![Thin loops and curved lines](https://media.volmitsoftware.com/iris-assets/studio/generators/style-gyroid.webp) | ![Thin circles and arcs](https://media.volmitsoftware.com/iris-assets/studio/generators/style-truchet.webp) | ![Smooth areas with thin dark lines](https://media.volmitsoftware.com/iris-assets/studio/generators/style-marble.webp) | ![Rows of overlapping scales](https://media.volmitsoftware.com/iris-assets/studio/generators/style-scales.webp) |
-| A maze of rounded walls | Loops and arcs of equal width | Smooth stone with fine dark cracks | Overlapping scales |
+| ![Thin loops and curved lines](https://media.volmitsoftware.com/iris-assets/studio/generators/style-gyroid.webp) | ![Thin circles and arcs](https://media.volmitsoftware.com/iris-assets/studio/generators/style-truchet.webp) | ![Rows of overlapping scales](https://media.volmitsoftware.com/iris-assets/studio/generators/style-scales.webp) | ![A lace pattern of triangles](https://media.volmitsoftware.com/iris-assets/studio/generators/style-sierpinski-triangle.webp) |
+| A maze of rounded walls | Loops and arcs of equal width | Overlapping scales | A strict pattern of triangles |
 
-### Scatter
+### One value, or a new one for every block
 
-![A picture of random dots](https://media.volmitsoftware.com/iris-assets/studio/generators/style-static.webp)
-
-`STATIC` gives every block its own random number. It is meant for mixing blocks in a [palette](/iris/studio/53-palettes). As land it would be a field of needles.
-
-The [Noise Atlas](/iris/45-noise-atlas) shows all 186 styles large, flat and in 3D.
+| `FLAT` | `STATIC` |
+|---|---|
+| ![A plain white picture](https://media.volmitsoftware.com/iris-assets/studio/generators/style-flat.webp) | ![A picture of random dots](https://media.volmitsoftware.com/iris-assets/studio/generators/style-static.webp) |
+| Always 1. For land that is completely level | Gives every block its own random number. It is meant for mixing blocks in a [palette](/iris/studio/53-palettes). As land it would be a field of needles |
 
 ## Start from a mix
 
-Under **Replace layers** stand five finished recipes. Each one replaces all layers of the open generator. Click one, look, and change it from there. **Undo** brings your own layers back.
+Under **Replace layers** stand five finished recipes. Each one replaces all layers of the open terrain shape. Click one, look, and change it from there. **Undo** brings your own layers back.
 
 <div class="studio-demo">
 <p><strong>Try the five templates</strong></p>
@@ -184,19 +193,19 @@ Under **Replace layers** stand five finished recipes. Each one replaces all laye
 
 | **Continents** | **Ridges** | **Valleys** | **Dunes** | **Eroded cliffs** |
 |---|---|---|---|---|
-| ![Very wide soft shapes](https://media.volmitsoftware.com/iris-assets/studio/generators/template-continents.webp) | ![Bright patches with dark basins](https://media.volmitsoftware.com/iris-assets/studio/generators/template-ridges.webp) | ![Dark ground with lighter rises](https://media.volmitsoftware.com/iris-assets/studio/generators/template-valleys.webp) | ![Many small bright waves](https://media.volmitsoftware.com/iris-assets/studio/generators/template-dunes.webp) | ![Bright middles with dark gaps](https://media.volmitsoftware.com/iris-assets/studio/generators/template-cliffs.webp) |
+| ![Very wide soft shapes](https://media.volmitsoftware.com/iris-assets/studio/generators/template-continents.webp) | ![Broad bright crests between dark basins](https://media.volmitsoftware.com/iris-assets/studio/generators/template-ridges.webp) | ![Dark ground with lighter rises](https://media.volmitsoftware.com/iris-assets/studio/generators/template-valleys.webp) | ![Many small bright waves](https://media.volmitsoftware.com/iris-assets/studio/generators/template-dunes.webp) | ![Bright middles with dark gaps](https://media.volmitsoftware.com/iris-assets/studio/generators/template-cliffs.webp) |
 | Two layers: very wide forms and a little roughness | One layer folded into crests | Low ground with rounded rises | Small, close waves | Raised middles that fall off at their edges, with a little roughness |
 
 ## Mix several layers
 
-A generator can hold as many layers as you like. A common recipe has one large layer for the hills and one small, faint layer for the bumps on them.
+A terrain shape can hold as many layers as you like. A common recipe has one large layer for the hills and one small, faint layer for the bumps on them.
 
 <div class="studio-demo">
 <p><strong>Put small bumps on wide hills</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-layers-editor.webm" aria-label="Adding a second layer, making it small and faint, and looking at the result in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Add layer**. Type `perlin` and click **PERLIN**. The new layer is selected.
+1. Click **Add layer**. Type `clouds` and click **CLOUDS**. The new layer is selected.
 2. Type `0.4` in **Style zoom** and press `Enter`. The bumps become small. Both layers count the same, so the wide hills disappear among them.
 3. Type `0.2` in **Opacity** of the layer and press `Enter`. The hills are back, with a rough surface.
 4. Click **Solo** to see the selected layer alone. Click it again to see the mix.
@@ -247,19 +256,19 @@ How large the pattern is. Start with 1. The smallest value is 0.00001.
 
 | 0.5 | 1 | 3 |
 |---|---|---|
-| ![Many small spots](https://media.volmitsoftware.com/iris-assets/studio/generators/value-small.webp) | ![Medium spots](https://media.volmitsoftware.com/iris-assets/studio/generators/value-base.webp) | ![One large bright area](https://media.volmitsoftware.com/iris-assets/studio/generators/value-zoom.webp) |
+| ![Many small spots](https://media.volmitsoftware.com/iris-assets/studio/generators/value-small.webp) | ![Medium spots](https://media.volmitsoftware.com/iris-assets/studio/generators/value-base.webp) | ![Wide soft areas](https://media.volmitsoftware.com/iris-assets/studio/generators/value-zoom.webp) |
 
 At 1, most styles repeat their basic shape about every 64 blocks. At 3 the same shape is about 192 blocks wide. The height stays the same, so a small zoom makes steep land and a large zoom makes gentle land:
 
 | Style zoom 0.7 | Style zoom 2 | Style zoom 5 |
 |---|---|---|
-| ![Land full of small steep bumps](https://media.volmitsoftware.com/iris-assets/studio/generators/land-small.webp) | ![Hills with lakes between them](https://media.volmitsoftware.com/iris-assets/studio/generators/land-hills.webp) | ![One large mountain and a few lakes](https://media.volmitsoftware.com/iris-assets/studio/generators/land-big.webp) |
+| ![Land full of small steep bumps](https://media.volmitsoftware.com/iris-assets/studio/generators/land-small.webp) | ![Hills with lakes between them](https://media.volmitsoftware.com/iris-assets/studio/generators/land-hills.webp) | ![Two wide hills and a few lakes](https://media.volmitsoftware.com/iris-assets/studio/generators/land-big.webp) |
 
-`STATIC`, expressions and image maps have their own measure and do not use the 64 blocks.
+`STATIC`, noise designs and image maps have their own measure and do not use the 64 blocks. The sizes of the [land shapes](#land-shapes) are on the [Iris page](/iris/45-noise-atlas#land-styles).
 
 ### Exponent
 
-Bends the values. Start with 1. Values stay between 0 and 1: black stays black and white stays white, only the grays move.
+Bends the values. Start with 1. Values between 0 and 1 stay between 0 and 1: black stays black and white stays white, only the grays move.
 
 | 0.35 | 1 | 3 |
 |---|---|---|
@@ -303,7 +312,17 @@ Four switches that change the curve from low to high. A switch shows **True** wh
 |---|---|
 | ![Large smooth spots](https://media.volmitsoftware.com/iris-assets/studio/generators/value-octave.webp) | ![The same large shapes with fine detail](https://media.volmitsoftware.com/iris-assets/studio/generators/value-octaves.webp) |
 
-Paints smaller copies of the pattern on top of the large one. Start with 1, up to 16. More octaves make the ground rougher, and they also pull the values toward the middle, so peaks become lower. Each octave is another picture that Iris has to calculate.
+Paints smaller copies of the pattern on top of the large one. Each copy has half the size and half the strength of the one before. Start with 1, up to 16. More octaves make the ground rougher, and they also pull the values toward the middle, so peaks become lower.
+
+| Octaves | Use it for |
+|---|---|
+| 1 | Clean, simple forms. Right for most [land shapes](#land-shapes), because more octaves put bumps on their level ground |
+| 2 to 3 | Some detail on the slopes. Enough for most hills |
+| 4 to 6 | Rough ground with many small bumps |
+
+There are two of these settings. **Style octaves** belongs to the style, **Octaves** to the layer. Iris multiplies them, so 2 and 3 make 6. Set one of them and leave the other at 1. `CLOUDS` already has 4 of its own. The highest total is 16.
+
+Each octave is another picture that Iris has to calculate, so take only as many as you can see. `FLAT`, `STATIC`, noise designs and image maps have no octaves.
 
 ### Offset
 
@@ -313,7 +332,7 @@ Paints smaller copies of the pattern on top of the large one. Start with 1, up t
 
 **Offset X** and **Offset Z** move the pattern. Use them when a mountain stands in the wrong place. The number counts after the **Zoom** of the layer, so with **Zoom** 2 an offset of 40 moves the pattern by 80 blocks. The offsets in the **Output** tab have [another effect](#output-settings).
 
-**Offset Y** adds a number to the value instead. At 0.2 everything is a fifth of the band higher, and what goes above 1 is cut off flat. For height it is better to change the [terrain band](#put-it-into-the-world).
+**Offset Y** adds a number to the value instead. At 0.2 everything is a fifth of the band higher, and the peaks rise above its maximum. For height it is better to change the [terrain band](#put-it-into-the-world).
 
 ### Cells from any pattern
 
@@ -360,8 +379,8 @@ Veins, cells and hexagons have straight edges. A *warp* pushes every dot a littl
 | **Enabled** | Switches the layer on and off | on | Off keeps the settings and adds nothing to the mix. With **Average** the empty layer still counts in the division, so the land gets lower. Set **Opacity** to 0 to leave a layer out completely |
 | **Zoom** | The size of the layer, together with its fractures | 1, at least 0.0001 | Works like **Style zoom**. Both are multiplied |
 | **Opacity** | How strong the layer is in the mix | 1, from 0 to 1 | See [Mix several layers](#mix-several-layers). A single averaged layer with **Exponent** 1 looks the same at every opacity, because the average divides by it again |
-| **Expression** | Takes the values from a [formula](#write-a-formula) instead of a style | none | The style is ignored |
-| **Image map** | Takes the values from [a picture of yours](/iris/studio/59-image-maps) | none | The style is ignored |
+| **Noise design** | Takes the values from a [noise design](/iris/studio/69-noise-designer) instead of a style | none | The style is ignored. **Edit noise design** opens it |
+| **Image map** | Takes the values from [a picture of yours](/iris/studio/59-image-maps) | none | The style is ignored. **Edit image map** opens it |
 
 Iris applies the settings of a layer in a fixed order: the style first, then **Opacity**, **Negative**, **Exponent**, **Offset Y**, **Parametric**, **Bezier** and **Sin centered**.
 
@@ -376,9 +395,9 @@ The **Output** tab works on the finished mix.
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
 | **Combine** | **Average** or **Multiply** | **Average** | See [Average or multiply](#average-or-multiply) |
-| **Seed** | The seed of the whole generator | 1 | Another number rearranges all layers at once |
+| **Seed** | The seed of the whole terrain shape | 1 | Another number rearranges all layers at once |
 | **Zoom** | The size of the whole mix | 1, at least 0.001 | 2 makes everything twice as wide, with the same height |
-| **Opacity** | The strength of the whole mix | 1, at least 0 | 0.5 cuts every height in half. Above 1 the tops are cut off flat |
+| **Opacity** | The strength of the whole mix | 1, at least 0 | 0.5 cuts every height in half. Above 1 the peaks rise above the maximum of the terrain band |
 | **Exponent** | Bends the finished values | 1, at least 0.001 | Above 1 more low ground, below 1 more high ground |
 | **Surface detail** | How much of the finest detail stays | 1, from 0 to 1 | 0 draws straight slopes between points six blocks apart, which removes single-block steps. Large forms stay |
 | **Offset X**, **Offset Z** | Moves the whole mix and counts into its seed | 0 | You get another arrangement of the same kind of hills. To move a pattern, use the [offsets of its layer](#offset) |
@@ -389,7 +408,7 @@ The **Output** tab works on the finished mix.
 
 | **Surface detail** 1 | **Surface detail** 0 |
 |---|---|
-| ![Grainy noise](https://media.volmitsoftware.com/iris-assets/studio/generators/mix-detail.webp) | ![The same noise with softened grain](https://media.volmitsoftware.com/iris-assets/studio/generators/mix-smooth.webp) |
+| ![Grainy noise](https://media.volmitsoftware.com/iris-assets/studio/generators/mix-detail.webp) | ![The same noise with larger, softer grain](https://media.volmitsoftware.com/iris-assets/studio/generators/mix-smooth.webp) |
 
 ### Soft borders between biomes
 
@@ -397,13 +416,10 @@ Where a mountain biome meets a plain, the ground has to get from one height to t
 
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
-| **Interpolation** | The method of blending | `BILINEAR_STARCAST_6` | A higher number at the end looks in more directions and gives rounder transitions, and it needs more time. `NONE` gives a hard step at the border |
+| **Interpolation** | The method of blending | `BILINEAR_STARCAST_6` | `ROUND` gives soft slopes that look the same in every direction. For the names with a number at the end, a higher number looks in more directions and gives rounder transitions. `NONE` gives a hard step at the border |
 | **Horizontal scale** | How far Iris looks, in blocks | 7, from 1 to 8192 | Small values make steep borders. 50 lets a mountain rise slowly from the plain. Large values also flatten small biomes |
 
-These two settings have a second effect. Iris puts all generators with the same method *and* the same scale into one group and averages them. Generators in different groups are added on top of each other. So if a biome uses two generators and you want both at full height, give them different scales, for example 12 and 26. [The Iris page about generators](/iris/14-generators-noise#step-2-generators-are-grouped-by-interpolator-and-averaged-within-a-group) explains this with an example.
-
-> The browser sketch blends biomes in one fixed way. Use the [desktop app](/iris/studio/73-desktop-app) to see your interpolation settings on the land.
-{.is-info}
+Every terrain shape keeps its own form and height range. If a biome uses two of them, Iris adds them on top of each other, whatever settings they have here. Where two neighboring biomes use different terrain shapes, one fades out while the other fades in. Give both the same method and scale if you see a dip or a swell along such a border. [The Iris page about generators](/iris/14-generators-noise#step-2-every-generator-keeps-its-own-height-range) explains this with an example.
 
 ### Cliffs
 
@@ -445,25 +461,22 @@ These settings lay a net of cells over the land and lower the inside of each cel
 |---|---|
 | ![Hills with lakes](https://media.volmitsoftware.com/iris-assets/studio/generators/land-hills.webp) | ![Hills with steep basins filled with water](https://media.volmitsoftware.com/iris-assets/studio/generators/land-cracks.webp) |
 
-> The 3D world in the browser rounds off cliffs and cell edges. The relief in the **Noise** view shows them sharp, and so does the [desktop app](/iris/studio/73-desktop-app).
-{.is-info}
-
 ## Put it into the world
 
-A generator is only a recipe. It becomes land when a [biome](/iris/studio/01-concepts#biome) uses it. The biome says how many blocks lie between black and white, and this range is called a *terrain band*.
+A terrain shape is only a recipe. It becomes land when a [biome](/iris/studio/01-concepts#biome) uses it. The biome says how many blocks lie between black and white, and this range is called a *terrain band*.
 
 <div class="studio-demo">
 <p><strong>Give a biome its hills</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-terrain-editor.webm" aria-label="Linking a generator to a biome with a terrain band from minus 6 to 70 and looking at the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-terrain-editor.webm" aria-label="Linking a terrain shape to a biome with a terrain band from minus 6 to 70 and looking at the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open your generator in the **Noise** view and click **Use in biome**.
+1. Open your terrain shape on the tab **Design** and click **Use in biome**.
 2. Choose the biome.
 3. Type `-6` in **Minimum offset**. This is the lowest ground.
 4. Type `70` in **Maximum offset**. This is the highest ground.
 5. Read the line below. It follows while you type and tells you the finished heights, here `Y 57 to 133 at sea level 63`.
 6. Click **Add terrain band**.
-7. Open **3D world** to see the land.
+7. Open **Views → 3D world** to see the land.
 
 | Name on screen | What it does | Start with and limits | What changes |
 |---|---|---|---|
@@ -475,13 +488,13 @@ A generator is only a recipe. It becomes land when a [biome](/iris/studio/01-con
 | ![Almost flat land](https://media.volmitsoftware.com/iris-assets/studio/generators/land-low.webp) | ![Hills](https://media.volmitsoftware.com/iris-assets/studio/generators/land-mid.webp) | ![High steep mountains](https://media.volmitsoftware.com/iris-assets/studio/generators/land-high.webp) | ![Islands in a sea](https://media.volmitsoftware.com/iris-assets/studio/generators/land-sea.webp) |
 | Plains | Hills | Mountains | Islands and bays |
 
-If the biome already uses the generator, the button is called **Update terrain band**. **Open biome** takes you to the biome file, where you find the same band under its generators.
+If the biome already uses the terrain shape, the button is called **Update terrain band**. **Open biome** takes you to the biome. On its tab **Design → Geography** you find the same band under [Terrain offsets](/iris/studio/52-geography#a-biome).
 
 In Minecraft, land that is already made keeps its blocks. Look at a part of the world where nobody has been, or make a fresh world.
 
-**Used by** under the picture shows up to twelve places that use this generator: the file, and below it the setting, such as `generators › #1 › generator`. Click a line to open the file with this setting marked. A generator can serve many biomes, and each biome has its own band. Changing the generator changes all of them.
+**Used by** under the picture shows up to twelve places that use this terrain shape, each with the setting that does it. Click a line to go to that setting. A terrain shape can serve many biomes, and each biome has its own band. Changing the terrain shape changes all of them.
 
-A biome can use more than one generator. Their heights add up when the generators are in different [groups](#soft-borders-between-biomes). Two bands of 4 to 40 then reach up to 80.
+A biome can use more than one terrain shape. Their heights add up: two bands of 4 to 40 make land from 8 to 80.
 
 ### What else uses noise
 
@@ -490,46 +503,15 @@ Styles do more than make hills. The same list opens wherever Iris has to decide 
 | Where | What the noise decides |
 |---|---|
 | [Dimension](/iris/14-generators-noise#dimension-level-noise) | Where land and sea are, where regions and biomes lie and how their borders swirl |
-| [Palettes](/iris/studio/53-palettes) | Which block of a palette lies where |
+| [Materials](/iris/studio/53-palettes) | Which block of a palette lies where |
 | [Biome layers](/iris/13-biomes) | How thick a layer of dirt or sand is |
 | [Volumetric terrain](/iris/47-volumetric-terrain) | Overhangs and holes in the ground |
 | [Caves](/iris/studio/62-cave-explorer) | Where the rock is hollow |
 
-In 3D, noise is a cloud of numbers instead of a flat picture: every block has a value, also below the ground. Palettes and caves use it that way. The **3D** button in this view shows a flat picture as a relief, which is the way hills use it.
+In 3D, noise is a cloud of numbers instead of a flat picture: every block has a value, also below the ground. Palettes and caves use it that way. The **3D** button in the noise editor shows a flat picture as a relief, which is the way hills use it.
 
 ## Write a formula
 
-An *expression* is a formula that takes the place of a style. Use one when you need an exact form, such as one round island, rings or steps.
+When no style and no mix of layers gives the form you want, build your own pattern. A *noise design* takes the place of a style in a layer. You put it together from patterns and operations, or write it as a formula, for example for one round island in the middle of the world. The [noise designer](/iris/studio/69-noise-designer) has its own page.
 
-<div class="studio-demo">
-<p><strong>Make an island with a formula</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-expression-editor.webm" aria-label="Creating an expression, choosing the Island template, adding a radius and using the expression in a generator" autoplay muted loop playsinline controls preload="metadata"></video>
-</div>
-
-1. Click **New expression**. Type `island` in **Resource key** and click **Create expression**.
-2. Click **Island** under **Formula templates**. The middle of the world is high and the edge is low.
-3. Click **Add variables**. Type `radius` in **Variable name** and click **Add constant**.
-4. Type `240` in the field of the constant and press `Enter`.
-5. Type this in **Formula** and press `Enter`:
-
-```none
-max(0, 1 - sqrt(x*x + y*y) / radius)
-```
-
-6. Open your generator again, click **Expression** in the **Layer** tab and choose `island`. With a **Style zoom** of 1 the island keeps its size.
-
-![An expression with its formula, its variable and its picture](https://media.volmitsoftware.com/iris-assets/studio/generators/expression.webp)
-
-`x` is the position to the east and `y` is the position to the south. In 3D, `y` is the height and `z` is the position to the south. The formula should give a number from 0 to 1. What lies outside is cut off in a terrain band.
-
-| Name on screen | What it does |
-|---|---|
-| **Rings** | Circles around the middle of the world |
-| **Ripples** | Waves in two directions |
-| **Ridges** | Long crests |
-| **Terraces** | Flat steps |
-| **Island** | High in the middle, low at the edge |
-| **Add variables** | Adds a number with a name, so you can change it without reading the formula. It can also be a noise style |
-| **Add functions** | Adds a noise style or another formula that you call with a position |
-
-If the formula has a mistake, a message takes the place of the picture. The words `x`, `y`, `z`, `pi`, `euler` are taken and cannot be names of variables. [Expressions on the Iris page](/iris/14-generators-noise#expressions) lists all operators and functions.
+To use a finished one, click **Noise design** under the style button in the **Layer** tab and choose it.

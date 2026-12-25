@@ -2,7 +2,7 @@
 title: "Settings: Noise and blending"
 description: "Noise styles, ranges with noise, and how heights are blended"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, noise"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -29,6 +29,7 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Dimensions](/iris/stu
 | **Multiplier**<br>`multiplier`{#generatorstyle-multiplier} | How many blocks this noise pushes the noise that it bends. It only counts inside fracture. | Number, 0.00001 or more | `1` |
 | **Fracture**<br>`fracture`{#generatorstyle-fracture} | Another noise that bends this one, for swirls and rough edges. | [Noise style](#generatorstyle) | Not set |
 | **Exponent**<br>`exponent`{#generatorstyle-exponent} | Bends the values. Above 1 low values get lower and the high ones stand out, below 1 the other way around. | Number, 0.01562 to 64 | `1` |
+| **Octaves**<br>`octaves`{#generatorstyle-octaves} | Layers of detail. Every octave adds the same noise at half the size and half the strength, and costs about as much as the first. Multiplies the octaves a style already has, up to 16. `FLAT`, `STATIC`, expressions and image maps have no octaves. | Whole number, 1 to 16 | `1` |
 | **Cache size**<br>`cacheSize`{#generatorstyle-cacheSize} | Keeps values of the noise in memory when it is above 0. | Whole number, 0 to 8192 | `0` |
 | **Seed**<br>`seed`{#generatorstyle-seed} | A number of your own for this noise. Styles with the same seed have the same shapes in the same places. In child biomes, palettes and decorators only zoom sets the size of a style with a seed. | Whole number | Not set |
 
@@ -40,7 +41,7 @@ Used by [Generators: Interpolator](/iris/studio/settings/generators#interpolator
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Function**<br>`function`{#interpolator-function} | The way in which the heights are blended. | One of [27 values](#values-interpolationmethod) | **Required.** Starts as `BILINEAR_STARCAST_6` |
+| **Function**<br>`function`{#interpolator-function} | How the height range of the generator is blended between biomes. A biome that does not use the generator counts as a range of 0 to 0. | One of [28 values](#values-interpolationmethod) | **Required.** Starts as `BILINEAR_STARCAST_6` |
 | **Horizontal scale**<br>`horizontalScale`{#interpolator-horizontalScale} | How many blocks around each spot are blended. A small number keeps more detail, a large one is smoother. | Number, 1 to 8192 | **Required.** Starts as `7` |
 
 ## Noise between two heights {#shapedgeneratorstyle}
@@ -75,81 +76,107 @@ Used by [Noise style: Style](#generatorstyle-style), [Noise styles to swap: Find
 
 The [Noise Atlas](/iris/45-noise-atlas) has a picture of each style, and so does the list in Studio.
 
-| Style | What it looks like | Variants |
-|---|---|---|
-| `STATIC` | Every block gets its own value, like the snow on an old television. Good for scattering blocks, not for ground. | `STATIC_BILINEAR`, `STATIC_BICUBIC`, `STATIC_HERMITE` |
-| `IRIS` | Soft, wispy bends made from simplex noise. A good start for most ground. |  |
-| `CLOVER` | Rounded patches that touch each other. | `CLOVER_STARCAST_3`, `CLOVER_STARCAST_6`, `CLOVER_STARCAST_9`, `CLOVER_STARCAST_12`, `CLOVER_BILINEAR_STARCAST_3`, `CLOVER_BILINEAR_STARCAST_6`, `CLOVER_BILINEAR_STARCAST_9`, `CLOVER_BILINEAR_STARCAST_12`, `CLOVER_HERMITE_STARCAST_3`, `CLOVER_HERMITE_STARCAST_6`, `CLOVER_HERMITE_STARCAST_9`, `CLOVER_HERMITE_STARCAST_12`, `CLOVER_BILINEAR`, `CLOVER_BICUBIC`, `CLOVER_HERMITE`, `NOWHERE_CLOVER` |
-| `VASCULAR` | Veins: the value rises toward the borders between cells. | `NOWHERE_VASCULAR`, `VASCULAR_IRIS`, `VASCULAR_IRIS_DOUBLE`, `VASCULAR_IRIS_THICK`, `VASCULAR_IRIS_HALF` |
-| `FLAT` | The same value everywhere, 1. |  |
-| `CELLULAR` | Cells with hard borders. Each cell has one value. | `CELLULAR_STARCAST_3`, `CELLULAR_STARCAST_6`, `CELLULAR_STARCAST_9`, `CELLULAR_STARCAST_12`, `CELLULAR_BILINEAR_STARCAST_3`, `CELLULAR_BILINEAR_STARCAST_6`, `CELLULAR_BILINEAR_STARCAST_9`, `CELLULAR_BILINEAR_STARCAST_12`, `CELLULAR_HERMITE_STARCAST_3`, `CELLULAR_HERMITE_STARCAST_6`, `CELLULAR_HERMITE_STARCAST_9`, `CELLULAR_HERMITE_STARCAST_12`, `CELLULAR_BILINEAR`, `CELLULAR_BICUBIC`, `CELLULAR_HERMITE`, `NOWHERE_CELLULAR`, `CELLULAR_IRIS`, `CELLULAR_IRIS_THICK`, `CELLULAR_IRIS_DOUBLE`, `CELLULAR_IRIS_HALF` |
-| `HEXAGON` | Regular hexagons, each with one value. | `NOWHERE_HEXAGON`, `HEXAGON_IRIS`, `HEXAGON_IRIS_DOUBLE`, `HEXAGON_IRIS_THICK`, `HEXAGON_IRIS_HALF` |
-| `HEX_JAMES` | Hexagons that are filled with smaller hexagons. | `NOWHERE_HEX_JAMES`, `HEX_JAMES_IRIS`, `HEX_JAMES_IRIS_DOUBLE`, `HEX_JAMES_IRIS_THICK`, `HEX_JAMES_IRIS_HALF` |
-| `HEX_SIMPLEX` | Regular hexagons, much like `HEXAGON` but with other values. | `NOWHERE_HEX_SIMPLEX`, `HEX_SIMPLEX_IRIS`, `HEX_SIMPLEX_IRIS_DOUBLE`, `HEX_SIMPLEX_IRIS_THICK`, `HEX_SIMPLEX_IRIS_HALF` |
-| `HEX_RANDOM_SIZE` | Hexagons of different sizes. | `NOWHERE_HEX_RANDOM_SIZE`, `HEX_RANDOM_SIZE_IRIS`, `HEX_RANDOM_SIZE_IRIS_DOUBLE`, `HEX_RANDOM_SIZE_IRIS_THICK`, `HEX_RANDOM_SIZE_IRIS_HALF` |
-| `SIERPINSKI_TRIANGLE` | Triangles made of smaller triangles. | `NOWHERE_SIERPINSKI_TRIANGLE` |
-| `NOWHERE` | Broad, flowing waves made from Perlin noise. |  |
-| `SIMPLEX` | Smooth round hills and dips. The simplest noise for ground. | `NOWHERE_SIMPLEX`, `BIOCTAVE_SIMPLEX`, `TRIOCTAVE_SIMPLEX`, `QUADOCTAVE_SIMPLEX`, `QUINTOCTAVE_SIMPLEX`, `SEXOCTAVE_SIMPLEX`, `SEPTOCTAVE_SIMPLEX`, `OCTOCTAVE_SIMPLEX`, `NONOCTAVE_SIMPLEX`, `VIGOCTAVE_SIMPLEX` |
-| `GLOB` | Veins like those of `VASCULAR`, around rounder cells. | `NOWHERE_GLOB`, `GLOB_IRIS`, `GLOB_IRIS_HALF`, `GLOB_IRIS_DOUBLE`, `GLOB_IRIS_THICK` |
-| `CUBIC` | Very large, soft shapes. | `NOWHERE_CUBIC`, `CUBIC_IRIS`, `CUBIC_IRIS_HALF`, `CUBIC_IRIS_DOUBLE`, `CUBIC_IRIS_THICK` |
-| `NOWHERE_SUPERFRACTAL` | Narrow ridges in long, winding curves. |  |
-| `NOWHERE_FRACTAL` | Round hills between narrow, winding valleys. |  |
-| `IRIS_DOUBLE` | `IRIS` bent a second time, for more swirls. |  |
-| `IRIS_THICK` | `IRIS` with wider and calmer bends. |  |
-| `IRIS_HALF` | `IRIS` with bends about half as far. |  |
-| `FRACTAL_SMOKE` | Detailed shapes like smoke. |  |
-| `VASCULAR_THIN` | `VASCULAR` with thinner veins. |  |
-| `SIMPLEX_CELLS` | Simplex noise that is broken along the borders of cells. |  |
-| `SIMPLEX_VASCULAR` | Simplex noise with ripples along veins. |  |
-| `FRACTAL_WATER` | Detailed shapes like flowing water. |  |
-| `PERLIN` | Smooth hills and dips, larger than those of `SIMPLEX` at the same zoom. | `PERLIN_IRIS`, `PERLIN_IRIS_HALF`, `PERLIN_IRIS_DOUBLE`, `PERLIN_IRIS_THICK` |
-| `FRACTAL_BILLOW_PERLIN` | Large round hills with narrow valleys between them. | `BIOCTAVE_FRACTAL_BILLOW_PERLIN` |
-| `FRACTAL_BILLOW_SIMPLEX` | Round hills with narrow valleys between them. | `BIOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `TRIOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `QUADOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `QUINTOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `SEXOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `SEPTOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `OCTOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `NONOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `VIGOCTAVE_FRACTAL_BILLOW_SIMPLEX` |
-| `FRACTAL_FBM_SIMPLEX` | The same as `SIMPLEX` with one layer. Its variants with more layers have smaller hills on the large ones. | `BIOCTAVE_FRACTAL_FBM_SIMPLEX`, `TRIOCTAVE_FRACTAL_FBM_SIMPLEX`, `QUADOCTAVE_FRACTAL_FBM_SIMPLEX`, `QUINTOCTAVE_FRACTAL_FBM_SIMPLEX`, `SEXOCTAVE_FRACTAL_FBM_SIMPLEX`, `SEPTOCTAVE_FRACTAL_FBM_SIMPLEX`, `OCTOCTAVE_FRACTAL_FBM_SIMPLEX`, `NONOCTAVE_FRACTAL_FBM_SIMPLEX`, `VIGOCTAVE_FRACTAL_FBM_SIMPLEX` |
-| `FRACTAL_BILLOW_IRIS` | `FRACTAL_BILLOW_SIMPLEX`, bent like `IRIS`. |  |
-| `FRACTAL_FBM_IRIS` | `FRACTAL_FBM_SIMPLEX`, bent like `IRIS`. |  |
-| `FRACTAL_BILLOW_IRIS_HALF` | `FRACTAL_BILLOW_SIMPLEX`, bent like `IRIS_HALF`. |  |
-| `FRACTAL_FBM_IRIS_HALF` | `FRACTAL_FBM_SIMPLEX`, bent like `IRIS_HALF`. |  |
-| `FRACTAL_BILLOW_IRIS_THICK` | `FRACTAL_BILLOW_SIMPLEX`, bent like `IRIS_THICK`. |  |
-| `FRACTAL_FBM_IRIS_THICK` | `FRACTAL_FBM_SIMPLEX`, bent like `IRIS_THICK`. |  |
-| `FRACTAL_HEXAGON` | Regular hexagons whose values lie closer together. |  |
-| `FRACTAL_HEX_JAMES` | `HEX_JAMES` with values that lie closer together. |  |
-| `FRACTAL_HEX_SIMPLEX` | `HEX_SIMPLEX` with values that lie closer together. |  |
-| `FRACTAL_HEX_RANDOM_SIZE` | Hexagons of different sizes, most of them small. |  |
-| `FRACTAL_SIERPINSKI_TRIANGLE` | `SIERPINSKI_TRIANGLE` with finer differences between its values. |  |
-| `FRACTAL_RM_SIMPLEX` | Narrow ridges with round dips between them. | `BIOCTAVE_FRACTAL_RM_SIMPLEX`, `TRIOCTAVE_FRACTAL_RM_SIMPLEX`, `QUADOCTAVE_FRACTAL_RM_SIMPLEX`, `QUINTOCTAVE_FRACTAL_RM_SIMPLEX`, `SEXOCTAVE_FRACTAL_RM_SIMPLEX`, `SEPTOCTAVE_FRACTAL_RM_SIMPLEX`, `OCTOCTAVE_FRACTAL_RM_SIMPLEX`, `NONOCTAVE_FRACTAL_RM_SIMPLEX`, `VIGOCTAVE_FRACTAL_RM_SIMPLEX` |
-| `FRACTAL_CUBIC` | Very large round hills with narrow valleys between them. | `FRACTAL_CUBIC_IRIS`, `FRACTAL_CUBIC_IRIS_THICK`, `FRACTAL_CUBIC_IRIS_HALF`, `FRACTAL_CUBIC_IRIS_DOUBLE`, `BIOCTAVE_FRACTAL_CUBIC`, `TRIOCTAVE_FRACTAL_CUBIC`, `QUADOCTAVE_FRACTAL_CUBIC` |
-| `CELLULAR_HEIGHT` | Cells whose value rises toward their middle. | `CELLULAR_HEIGHT_IRIS`, `CELLULAR_HEIGHT_IRIS_DOUBLE`, `CELLULAR_HEIGHT_IRIS_THICK`, `CELLULAR_HEIGHT_IRIS_HALF` |
-| `GYROID` | Rounded mazes. In caves they become tunnels that all connect. |  |
-| `QUASICRYSTAL` | Stars and rosettes that never repeat. |  |
-| `TRUCHET` | Ribbons of quarter circles that form loops. |  |
-| `CRATER` | Scattered bowls with a raised rim. |  |
-| `VORTEX` | Spiral arms like those of a whirlpool. |  |
-| `DUNE` | Crescent dunes with one steep and one gentle side. |  |
-| `STRATA` | Folded bands like layers of rock. |  |
-| `WOOD` | Growth rings and knots. |  |
-| `GABOR` | Ripples that run in different directions. |  |
-| `MARBLE` | Thin veins between broad, smooth areas. |  |
-| `SCALES` | Overlapping scales like those of a fish. |  |
-| `CHLADNI` | Figures like those of sand on a vibrating plate. |  |
-| `KALEIDOSCOPE` | Mirrored wedges like the view through a kaleidoscope. |  |
-| `MENGER_SPONGE` | Square holes in many sizes, like a sponge. |  |
-| `CIRCUIT` | Straight tracks and rings like those of a circuit board. |  |
+#### Utility
 
-The start and the end of a name say how a variant differs:
-
-| Part of the name | What it does |
+| Value | What it does |
 |---|---|
-| `NOWHERE_…` | Bends the shapes far, with broad, flowing waves. |
-| `BIOCTAVE_…` | Two layers of the noise, each finer than the one before. More layers mean more detail: `TRIOCTAVE` has 3, `QUADOCTAVE` 4, `QUINTOCTAVE` 5, `SEXOCTAVE` 6, `SEPTOCTAVE` 7, `OCTOCTAVE` 8, `NONOCTAVE` 9 and `VIGOCTAVE` 10. |
-| `…_IRIS` | Bends the shapes with the wisps of `IRIS`, so that borders look natural. |
-| `…_IRIS_HALF` | Bends them about half as far. |
-| `…_IRIS_THICK` | Bends them in wider and calmer curves. |
-| `…_IRIS_DOUBLE` | Bends them twice, for the most swirls. |
-| `…_BILINEAR` | Smooths the shapes in straight steps, see [blending](#values-interpolationmethod). |
-| `…_BICUBIC` | Smooths the shapes along a curve. |
-| `…_HERMITE` | Smooths the shapes along a curve, faster than `BICUBIC`. |
-| `…_STARCAST_3` | Smooths the shapes in 3 directions. With 6, 9 or 12 at the end there are more directions. |
+| `FLAT` | Always 1. |
+| `STATIC` | A new random value for every block, like TV static. For scattering blocks, not for terrain. |
+
+#### Smooth
+
+| Value | What it does |
+|---|---|
+| `SIMPLEX` | Smooth, round hills and hollows of one size. The cheapest smooth noise. |
+| `CLOUDS` | Soft shapes with finer and finer detail on top: `SIMPLEX` with 4 octaves. |
+| `CLOVER` | Flat patches of random height that melt into each other. |
+| `IRIS` | `SIMPLEX` pulled into wisps and folds. The signature noise of Iris. |
+| `NOWHERE` | Broad flowing folds, calmer and wider than `IRIS`. |
+| `FRACTAL_WATER` | Long flowing lines, like ripples on water. |
+| `FRACTAL_SMOKE` | Dense curls and swirls, like smoke. Rough as terrain. |
+| `SIMPLEX_VASCULAR` | Bundles of curved streaks that turn around cell borders. |
+| `SIMPLEX_CELLS` | `SIMPLEX` broken along cell borders, like shifted glass. |
+
+#### Ridged
+
+| Value | What it does |
+|---|---|
+| `FRACTAL_BILLOW_SIMPLEX` | Rounded pillows with narrow creases between them. |
+| `BILLOWS` | Puffed bumps with sharp creases and fine detail: `FRACTAL_BILLOW_SIMPLEX` with 4 octaves. |
+| `FRACTAL_BILLOW_IRIS` | `FRACTAL_BILLOW_SIMPLEX` with creases bent like `IRIS`. |
+| `FRACTAL_RM_SIMPLEX` | Narrow connected ridges around rounded hollows. |
+| `NOWHERE_SUPERFRACTAL` | Ridge lines drawn out into long flowing curves. |
+
+#### Cells
+
+| Value | What it does |
+|---|---|
+| `CELLULAR` | Straight-edged cells, each with its own level height. |
+| `CELLULAR_IRIS` | Level cells with ragged, wavy borders. |
+| `NOWHERE_CELLULAR` | Level cells melted into long curved patches, like camouflage. |
+| `CELLULAR_HEIGHT` | A peak in the middle of every cell that falls to 0 at its border. |
+| `CELLULAR_HEIGHT_IRIS` | Cell peaks with folded, wavy slopes. |
+| `VASCULAR` | A net of ridges along the cell borders, with a hollow in every cell. |
+| `VASCULAR_IRIS` | The border net of `VASCULAR` with folded, wavy lines. |
+| `NOWHERE_VASCULAR` | The border net of `VASCULAR` drawn out into long flowing curves. |
+| `SHARDS` | Large overlapping blocks like tinted glass, with straight edges in every direction. |
+| `GLOB` | Round pits that press against each other, with walls between them. |
+
+#### Hexagons
+
+| Value | What it does |
+|---|---|
+| `HEXAGON` | Regular hexagons, each with one level height. Neighbors are close in height. |
+| `HEX_RANDOM_SIZE` | Large whole hexagons next to hexagons divided into many small ones. |
+| `HEX_JAMES` | Hexagons filled with smaller hexagons, over and over, on a soft height field. |
+
+#### Patterns
+
+| Value | What it does |
+|---|---|
+| `SIERPINSKI_TRIANGLE` | Triangles made of smaller triangles, in rows. |
+| `GYROID` | Warped gyroid sheets form rounded mazes in 2D and interconnected labyrinths in 3D. |
+| `QUASICRYSTAL` | Fivefold wave interference forms non-repeating stars, rosettes, and crystalline contours. |
+| `TRUCHET` | Connected quarter-circle ribbons form tiled loops that twist continuously through height. |
+| `CRATER` | Scattered bowls with raised rims form crater fields in 2D and hollow shells in 3D. |
+| `VORTEX` | Seeded spiral arms form swirling eddies in 2D and winding funnels in 3D. |
+| `DUNE` | Seeded crescent dunes with asymmetric slopes and smooth height-dependent drift. |
+| `STRATA` | Folded sedimentary bands with varying thickness through the volume. |
+| `WOOD` | Distorted growth rings and knot-like forms with variation through height. |
+| `GABOR` | Seeded oriented wave packets form a sparse directional ripple texture. |
+| `MARBLE` | Turbulent stone veins separate broad smooth regions. |
+| `SCALES` | Overlapping scalloped scales form a seeded tiled surface. |
+| `CHLADNI` | Standing-wave nodes form plate-like figures that change through height. |
+| `KALEIDOSCOPE` | Mirrored wedge motifs repeat at a local scale with seeded variation. |
+| `MENGER_SPONGE` | Recursive cubic voids form a three-dimensional sponge with square-hole slices. |
+| `CIRCUIT` | Orthogonal tracks and ring pads form connected circuits that shift through height. |
+
+#### Land shapes
+
+| Value | What it does |
+|---|---|
+| `PLATEAU` | Broad level shelves at six heights, joined by gentle ramps. About 60% of the area is truly level. |
+| `TERRACE` | Mesa steps: level treads with steep risers and ragged outlines. |
+| `LEDGES` | Stacked slabs with cut-out edges: level tops and sudden drops. Overhanging shelves in 3D. |
+| `FAULTS` | Level blocks shifted up and down along long straight breaks. |
+| `COLUMNS` | Six-sided basalt columns whose flat tops climb in steps along a slow slope. |
+| `BASIN` | Wide bowls with level floors at different heights and broad soft rims. |
+| `SINKHOLES` | Level ground broken by round pits with steep walls. The opposite of `KARST`. |
+| `RAVINE` | A level top cut by winding channels that branch into shallower side channels. |
+| `BRAIDED` | A level plain with shallow channels that split and join again around islands. |
+| `POLYGONS` | Level cells walled in by low rims, like dried mud or salt pans. |
+| `KARST` | Groups of steep towers and cones with open level ground between them. |
+| `MOUNDS` | Soft, rounded domes of mixed size with level gaps. |
+| `DRUMLINS` | Low stretched hills lined up like a school of fish, with level ground between them. |
+| `CUESTA` | One-sided hills that all face the same way: a long gentle back slope and a steep front. |
+| `PLATES` | Broken plates tilted against each other, with pressure ridges along the seams. |
+| `RANGES` | Long connected mountain chains with passes, and level ground between them. |
+| `ALPINE` | Rough, ridged peaks above calm, nearly flat valley floors. |
+| `ERODED` | Ridges and slopes cut by gullies that run downhill. |
+| `ATOLLS` | Broken ring islands around calm shallow lagoons. |
+| `SASTRUGI` | Fine wind-cut ridges that all run the same way. |
+| `PATCHES` | A soft mask, 0 or 1 almost everywhere. Use it to mix two other noises. |
+| `VEINS` | Winding threads that thicken, thin out and end. Round tubes in 3D. |
 
 ### Blending, Function {#values-interpolationmethod}
 
@@ -175,6 +202,7 @@ Used by [Blending: Function](#interpolator-function).
 | `BILINEAR_PARAMETRIC_2` | Like `BILINEAR`, but slopes start and end gently, with a curve of strength 2. |
 | `BILINEAR_PARAMETRIC_4` | Like `BILINEAR`, but slopes start and end gently, with a curve of strength 4. |
 | `BILINEAR_PARAMETRIC_1_5` | Like `BILINEAR`, but slopes start and end gently, with a curve of strength 1.5. |
+| `ROUND` | Averages everything within a circle, with less weight toward the edge. The slopes are soft and look the same in every direction. As wide as `BILINEAR_STARCAST_9` at the same scale. |
 | `BICUBIC` | Blends 16 points around each spot. It is smooth, but the ground can go a little too high or too low next to a large step. |
 | `HERMITE` | Smooth like `BICUBIC`, but faster. |
 | `CATMULL_ROM_SPLINE` | Like `BICUBIC` without tension, so that slopes are looser. |

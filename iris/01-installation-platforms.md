@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T03:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -44,7 +44,7 @@ After registering the source workspace in Multiplexor, use `projects build iris 
 
 ## Plugin install (Paper / Purpur / Leaf / Canvas / Folia / Spigot / CraftBukkit)
 
-On CraftBukkit, check the Minecraft version printed by `version` in the server console. Iris 4.3.9 requires an exact match with one of the four plugin versions listed above. Use the 26.4.1 build for Minecraft 26.4.1.
+On CraftBukkit, check the Minecraft version printed by `version` in the server console. Iris requires an exact match with one of the four plugin versions listed above. Use the 26.4.1 build for Minecraft 26.4.1.
 
 Install the selected CraftBukkit distribution jar as the only Iris plugin jar. Each build automatically selects the smaller ordinary or XZ package, with the native adapters included in either format. With XZ, startup verifies and extracts the bundled runtime into `plugins/Iris/cache/runtime/`, which must be writable. Later starts reuse the verified cache. Other required libraries and packs can still need network access.
 

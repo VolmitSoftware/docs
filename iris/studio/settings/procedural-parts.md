@@ -2,7 +2,7 @@
 title: "Settings: Parts of a recipe"
 description: "Stems, branches, blobs, materials and the other parts of a recipe"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-parts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -42,7 +42,9 @@ Used by [Procedural objects: Parts](/iris/studio/settings/procedural#parts), [Br
 | **Steps**<br>`steps`{#proceduralpart-steps} | Steps up from here, straight or winding. | [Steps](/iris/studio/settings/procedural-buildings#partsteps) | Not set |
 | **Building**<br>`building`{#proceduralpart-building} | A whole building. | [Building](/iris/studio/settings/procedural-buildings#partbuilding) | Not set |
 | **Blocks**<br>`blocks`{#proceduralpart-blocks} | Single blocks around this spot, such as a bench, a lamp or a market stall. Its front is to the south. | List. Each entry: [block of a piece of furniture](/iris/studio/settings/procedural-buildings#furnitureblock) | Empty |
-| **Turn**<br>`turn`{#proceduralpart-turn} | Degrees a box, wall, roof, steps, building or set of blocks is turned clockwise, seen from above. What grows from it is not turned. | Whole number: `0`, `90`, `180` or `270` | `0` |
+| **Drawing**<br>`drawing`{#proceduralpart-drawing} | Blocks drawn layer by layer, for a house or a piece no other shape gives. Its front is to the south. | [Drawing](/iris/studio/settings/procedural-buildings#partdrawing) | Not set |
+| **Turn**<br>`turn`{#proceduralpart-turn} | Degrees a box, wall, roof, steps, building, set of blocks or drawing is turned clockwise, seen from above. What grows from it is not turned. | Whole number: `0`, `90`, `180` or `270` | `0` |
+| **Mirror**<br>`mirror`{#proceduralpart-mirror} | If true a box, wall, roof, steps, building, set of blocks or drawing is drawn the other way round, left for right, before it is turned. What grows from it is not. | `true` or `false` | `false` |
 | **Choose**<br>`choose`{#proceduralpart-choose} | Alternatives, one of which grows here instead of this part's own shape. | List. Each entry: [alternative](#proceduralchoice) | Empty |
 | **Chance**<br>`chance`{#proceduralpart-chance} | The chance this part grows at all, with everything on it. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `1` |
 | **When**<br>`when`{#proceduralpart-when} | What has to hold for this part to grow. | [Condition](#proceduralcondition) | Not set |
@@ -315,7 +317,7 @@ Used by [Procedural objects: Decorations](/iris/studio/settings/procedural#decor
 
 A block with something in it: a chest with loot, a spawner, a sign, or a block mobs spawn on.
 
-Used by [Block of a piece of furniture: Fixture](/iris/studio/settings/procedural-buildings#furnitureblock-fixture).
+Used by [Symbol of a drawing: Fixture](/iris/studio/settings/procedural-buildings#drawingsymbol-fixture), [Block of a piece of furniture: Fixture](/iris/studio/settings/procedural-buildings#furnitureblock-fixture).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|

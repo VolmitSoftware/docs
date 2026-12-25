@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-24T20:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -17,7 +17,7 @@ Two kinds of recipe have pages of their own:
 - [17c - Procedural Buildings](/iris/17c-procedural-buildings) for houses, towers, rooms and furniture.
 {.links-list}
 
-The [Procedural](/iris/studio/56-procedural) view and the [Object designer](/iris/studio/55-object-designer) of Iris Studio build recipes with a live preview. [Generated structures](/iris/studio/63b-generated-structures) in its guide goes from one house to a whole village. The settings list for [recipes](/iris/studio/settings/procedural) has every key with its default and its limits.
+Iris Studio has [templates for recipes](/iris/studio/56-procedural) and a [recipe editor](/iris/studio/55-object-designer) with a live preview. [Generated structures](/iris/studio/63b-generated-structures) in its guide goes from one house to a whole village. The settings list for [recipes](/iris/studio/settings/procedural) has every key with its default and its limits.
 
 ## Make your first recipe
 

@@ -1,25 +1,135 @@
 ---
 title: "Noise Atlas"
-description: "Visual catalog of every Iris noise style, with 2D, 3D, zoom, and octave comparisons"
+description: "Every Iris noise style with a description, a picture, its size and what it is good for"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-25T03:00:00.000Z
 tags: "iris, noise, generators"
 editor: markdown
 dateCreated: 2026-09-05T22:50:17.493Z
 ---
-This atlas shows all 186 built-in noise styles sampled directly from Iris. Each diagram uses the same seed and coordinate window. The fifteen pattern styles also have comparisons for height, octave detail, and zoom.
+This atlas shows all 67 built-in noise styles sampled directly from Iris. Each diagram uses the same seed and coordinate window. The first part describes the styles and what they are good for. The second part has the pictures.
 
-[Download the complete noise atlas (PDF)](/iris-assets/noise/iris-noise-atlas.pdf). The PDF contains all 186 styles in 2D and 3D, plus fifteen pattern comparisons. Style names are searchable.
+[Download the complete noise atlas (PDF)](/iris-assets/noise/iris-noise-atlas.pdf). The PDF contains every style in 2D and 3D, plus fifteen pattern comparisons. Style names are searchable.
 
-For configuration fields and complete generator examples, see [Generators, Noise & Expressions](/iris/14-generators-noise).
+To see the styles live with your own zoom, octaves and seed, open the [noise atlas of Iris Studio](/iris/studio/68-noise-atlas). For configuration fields and complete generator examples, see [Generators, Noise & Expressions](/iris/14-generators-noise).
+
+## Choose a style
+
+Decide first what the noise is for:
+
+- **Ground height.** Take a [land style](#land-styles) when you want a certain landform, and `SIMPLEX` or `CLOUDS` for plain hills. The styles in the other tables have no level ground or have edges as steep as a wall.
+- **Which region, biome or block goes where.** Take a style from [Cells and nets](#cells-and-nets) for areas with borders, `SIMPLEX` for soft patches and `STATIC` for single blocks.
+- **Bending another noise.** Take `SIMPLEX` or `NOWHERE` as the `fracture`.
+
+Then set three numbers:
+
+- `zoom` sets the size. The sizes in the tables are blocks at `zoom: 1`, so a shelf of 90 blocks becomes 270 blocks wide at `zoom: 3`. Large zooms make calm land, small zooms make busy land.
+- `octaves` sets the detail. Every octave adds the same noise at half the size and half the strength. Start with 1. Go to 2 or 3 when large slopes look too smooth.
+- `exponent` sets how much of the area is high. Above 1 most of the land is low and few peaks remain. Below 1 most of it is high.
+
+## Soft and flowing
+
+These have no level ground. Use them for hills, for bending another noise, and for patches with soft edges.
+
+| Style | Look | Good for |
+|---|---|---|
+| `SIMPLEX` | Smooth, round hills and hollows of one size | Hills, patches, bending another noise. The cheapest smooth noise |
+| `CLOUDS` | `SIMPLEX` with 4 octaves: soft shapes with finer and finer detail on top | Natural hills, large cloud-like patches |
+| `IRIS` | `SIMPLEX` pulled into wisps and folds. The signature noise of Iris | Patches with ragged edges |
+| `NOWHERE` | Broad flowing folds, calmer and wider than `IRIS` | Swirls, bending another noise |
+| `CLOVER` | Flat patches of random height that melt into each other | Biome patches, soft steps |
+| `FRACTAL_WATER` | Long flowing lines, like ripples on water | Stripes in a palette |
+| `FRACTAL_SMOKE` | Dense curls and swirls, like smoke | Palettes. As ground it is rough everywhere |
+| `SIMPLEX_VASCULAR` | Bundles of curved streaks that turn around cell borders | Streaks, warped objects |
+| `SIMPLEX_CELLS` | `SIMPLEX` broken along cell borders, like shifted glass | Hills with ragged sides |
+
+## Billows and ridges
+
+| Style | Look | Good for |
+|---|---|---|
+| `FRACTAL_BILLOW_SIMPLEX` | Rounded pillows with narrow creases between them | Rounded or spiky hills |
+| `BILLOWS` | `FRACTAL_BILLOW_SIMPLEX` with 4 octaves: puffed bumps with sharp creases | Rough rock |
+| `FRACTAL_BILLOW_IRIS` | `FRACTAL_BILLOW_SIMPLEX` with creases bent like `IRIS` | Twisted cracks |
+| `FRACTAL_RM_SIMPLEX` | Narrow connected ridges around rounded hollows | Ridges, webs of another block |
+| `NOWHERE_SUPERFRACTAL` | Ridge lines drawn out into long flowing curves | Long curved lines |
+
+## Cells and nets
+
+Cell styles divide the plane into areas. Use them to choose regions and biomes and to place areas of one block.
+
+| Style | Look | Good for |
+|---|---|---|
+| `CELLULAR` | Straight-edged cells, each with its own level height | Regions and biomes with clear borders |
+| `CELLULAR_IRIS` | Level cells with ragged, wavy borders | Regions and biomes with natural borders |
+| `NOWHERE_CELLULAR` | Level cells melted into long curved patches, like camouflage | Land, sea and biome maps |
+| `CELLULAR_HEIGHT` | A peak in the middle of every cell that falls to 0 at its border | Cones, bumps |
+| `CELLULAR_HEIGHT_IRIS` | Cell peaks with folded, wavy slopes | Ragged cones |
+| `VASCULAR` | A net of ridges along the cell borders, with a hollow in every cell | Cracks, paths, cave walls |
+| `VASCULAR_IRIS` | The net of `VASCULAR` with folded, wavy lines | Natural cracks |
+| `NOWHERE_VASCULAR` | The net of `VASCULAR` drawn out into long flowing curves | Long winding lines |
+| `SHARDS` | Large overlapping blocks like tinted glass, with straight edges in every direction | Crystal and rubble patterns |
+| `GLOB` | Round pits that press against each other, with walls between them | Pits, bubbles |
+
+## Tiles
+
+| Style | Look | Good for |
+|---|---|---|
+| `HEXAGON` | Regular hexagons, each with one level height. Neighbors are close in height | Tiled ground, floors |
+| `HEX_RANDOM_SIZE` | Large whole hexagons next to hexagons divided into many small ones | Mixed tiles |
+| `HEX_JAMES` | Hexagons filled with smaller hexagons, over and over, on a soft height field | Fine tile patterns |
+| `SIERPINSKI_TRIANGLE` | Triangles made of smaller triangles, in rows | Ornaments |
+
+## Constant and random
+
+| Style | Look | Good for |
+|---|---|---|
+| `FLAT` | Always 1 | Level ground at the `max` of a height range, and switching a style off |
+| `STATIC` | A new random value for every block, like TV static | Mixing blocks of a palette. Never for ground |
+
+## Land styles
+
+Each of these styles draws one landform. Most of them keep a large part of the area level, so you can build there.
+
+"Where the land lies" tells how a height range is used. At `min`, rises means that most of the land lies at the bottom of the range and the shapes stand on it. At `max`, cuts down means that most of the land lies at the top and the shapes are cut into it.
+
+| Style | Look | Size in blocks at zoom 1 | Zoom for ground | Where the land lies |
+|---|---|---|---|---|
+| `PLATEAU` | Broad level shelves at six heights, joined by gentle ramps | shelf 90, ramp 10 to 40 | 2 to 4 | All six heights cover about the same area |
+| `TERRACE` | Mesa steps: level treads with steep risers and ragged outlines | tread 8 to 25 | 3 to 5 | Spread over all steps |
+| `LEDGES` | Stacked slabs with cut-out edges: level tops and sudden drops. Overhanging shelves in 3D | slab 40 | 2 to 4 | Mostly high |
+| `FAULTS` | Level blocks shifted up and down along long straight breaks | block 100 to 200 | 1 to 3 | Middle heights |
+| `COLUMNS` | Six-sided basalt columns whose flat tops climb in steps along a slow slope | column 8 | 1 to 3 | Spread over all steps |
+| `BASIN` | Wide bowls with level floors at different heights and broad soft rims | bowl 90 | 2 to 4 | Mostly low to middle |
+| `SINKHOLES` | Level ground broken by round pits with steep walls. The opposite of `KARST` | pit 10 to 45 | 1 to 2 | At `max`, cuts down |
+| `RAVINE` | A level top cut by winding channels that branch into shallower side channels | channels 90 apart, 10 to 20 wide | 1.5 to 3 | At `max`, cuts down |
+| `BRAIDED` | A level plain with shallow channels that split and join again around islands | channel 10, island 30 to 60 | 1.5 to 3 | At `max`, cuts down |
+| `POLYGONS` | Level cells walled in by low rims, like dried mud or salt pans | cell 40 | 2 to 4 | Cells low, rims at `max` |
+| `KARST` | Groups of steep towers and cones with open level ground between them | tower 20 to 40 | 1 to 2 | At `min`, rises |
+| `MOUNDS` | Soft, rounded domes of mixed size with level gaps | dome 12 to 70 | 1 to 2.5 | At `min`, rises |
+| `DRUMLINS` | Low stretched hills lined up like a school of fish, with level ground between them | hill 25 by 60 | 1.5 to 3 | At `min`, rises |
+| `CUESTA` | One-sided hills that all face the same way: a long gentle back slope and a steep front | ridges 70 apart | 2 to 4 | Mostly low |
+| `PLATES` | Broken plates tilted against each other, with pressure ridges along the seams | plate 75 | 1 to 3 | Middle heights |
+| `RANGES` | Long connected mountain chains with passes, and level ground between them | valley 60 to 100 | 3 to 6 | At `min`, rises |
+| `ALPINE` | Rough, ridged peaks above calm, nearly flat valley floors | ridges 100 apart | 3 to 6 | Mostly low to middle |
+| `ERODED` | Ridges and slopes cut by gullies that run downhill | ridges 120 apart, gully 20 | 3 to 5 | Middle heights, no level ground |
+| `ATOLLS` | Broken ring islands around calm shallow lagoons | ring 40 to 60 | 1.5 to 3 | At `min`, rises |
+| `SASTRUGI` | Fine wind-cut ridges that all run the same way | ridges 10 apart | 1, with a low height | Middle heights, no level ground |
+| `PATCHES` | A soft mask, 0 or 1 almost everywhere | patch 80 | 2 to 5 | Half at `min`, half at `max` |
+| `VEINS` | Winding threads that thicken, thin out and end. Round tubes in 3D | thread 5 wide, 40 long | 1 to 2 | At `min`, rises |
+
+In caves and in `terrain3D`, `SINKHOLES` makes bubbles, `VEINS` makes tubes and `LEDGES` makes shelves. `COLUMNS`, `CUESTA`, `BRAIDED`, `RANGES`, `FAULTS`, `SASTRUGI`, `DRUMLINS`, `BASIN`, `POLYGONS` and `ATOLLS` show their pattern on a slant there.
+
+## Pattern styles
+
+`GYROID`, `QUASICRYSTAL`, `TRUCHET`, `CRATER`, `VORTEX`, `DUNE`, `STRATA`, `WOOD`, `GABOR`, `MARBLE`, `SCALES`, `CHLADNI`, `KALEIDOSCOPE`, `MENGER_SPONGE` and `CIRCUIT` draw a recognizable pattern. They work best for palettes, floors, cave walls and unusual worlds. [Pattern comparisons](#pattern-comparisons) shows each of them.
 
 ## Read the diagrams
 
 - Black means 0, white means 1, and gray means an intermediate value. Each panel uses this same range without contrast stretching.
-- Every panel covers 384 by 384 blocks in the X/Z plane. Atlas panels use `zoom: 1` and each style's preset octave count.
+- Every panel covers 384 by 384 blocks in the X/Z plane. Atlas panels use `zoom: 1` and `octaves: 1`.
 - The 3D panels use Y=37.25. These are horizontal slices through the field, not terrain screenshots or perspective views.
 - The style seed is `1337`, passed directly to the style sampler. A world seed also passes through generation seed derivation and layer salts.
-- Samples start at X=-191.875 and Z=-191.625, with 1.5 blocks between pixels. Fine scatter and interpolation can look different at other resolutions.
+- Samples start at X=-191.875 and Z=-191.625, with 1.5 blocks between pixels. Fine scatter can look different at other resolutions.
 - The diagrams show noise values before biome height bands, generator compositing, or block placement.
 
 The common 64-block base scale describes the underlying lattice, carrier, or root shape. Patterns retain different visual wavelengths. `STATIC` remains unscaled scatter, and `FLAT` remains constant.
@@ -150,133 +260,52 @@ Orthogonal tracks connect through tile ports and ring pads. The circuit field sh
 
 ## All styles
 
-The panels follow the Studio style-list order. Each section shows 2D samples and links to the corresponding 3D sheet. The names below each sheet also support text search.
+The panels follow the order of the style list in Iris. Each section shows 2D samples and links to the corresponding 3D sheet. The names below each sheet also support text search.
 
 ### Sheet 01
 
-![2D noise samples, sheet 1: STATIC through CLOVER_BILINEAR_STARCAST_6](/iris-assets/noise/atlas-2d-01.png)
+![2D noise samples, sheet 1: FLAT through FRACTAL_BILLOW_SIMPLEX](/iris-assets/noise/atlas-2d-01.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-01.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-01.png)
 
-Styles: `STATIC`, `STATIC_BILINEAR`, `STATIC_BICUBIC`, `STATIC_HERMITE`, `IRIS`, `CLOVER`, `CLOVER_STARCAST_3`, `CLOVER_STARCAST_6`, `CLOVER_STARCAST_9`, `CLOVER_STARCAST_12`, `CLOVER_BILINEAR_STARCAST_3`, `CLOVER_BILINEAR_STARCAST_6`.
+Styles: `FLAT`, `STATIC`, `SIMPLEX`, `CLOUDS`, `CLOVER`, `IRIS`, `NOWHERE`, `FRACTAL_WATER`, `FRACTAL_SMOKE`, `SIMPLEX_VASCULAR`, `SIMPLEX_CELLS`, `FRACTAL_BILLOW_SIMPLEX`.
 
 ### Sheet 02
 
-![2D noise samples, sheet 2: CLOVER_BILINEAR_STARCAST_9 through CELLULAR](/iris-assets/noise/atlas-2d-02.png)
+![2D noise samples, sheet 2: BILLOWS through NOWHERE_VASCULAR](/iris-assets/noise/atlas-2d-02.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-02.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-02.png)
 
-Styles: `CLOVER_BILINEAR_STARCAST_9`, `CLOVER_BILINEAR_STARCAST_12`, `CLOVER_HERMITE_STARCAST_3`, `CLOVER_HERMITE_STARCAST_6`, `CLOVER_HERMITE_STARCAST_9`, `CLOVER_HERMITE_STARCAST_12`, `CLOVER_BILINEAR`, `CLOVER_BICUBIC`, `CLOVER_HERMITE`, `VASCULAR`, `FLAT`, `CELLULAR`.
+Styles: `BILLOWS`, `FRACTAL_BILLOW_IRIS`, `FRACTAL_RM_SIMPLEX`, `NOWHERE_SUPERFRACTAL`, `CELLULAR`, `CELLULAR_IRIS`, `NOWHERE_CELLULAR`, `CELLULAR_HEIGHT`, `CELLULAR_HEIGHT_IRIS`, `VASCULAR`, `VASCULAR_IRIS`, `NOWHERE_VASCULAR`.
 
 ### Sheet 03
 
-![2D noise samples, sheet 3: CELLULAR_STARCAST_3 through CELLULAR_HERMITE_STARCAST_12](/iris-assets/noise/atlas-2d-03.png)
+![2D noise samples, sheet 3: SHARDS through DUNE](/iris-assets/noise/atlas-2d-03.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-03.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-03.png)
 
-Styles: `CELLULAR_STARCAST_3`, `CELLULAR_STARCAST_6`, `CELLULAR_STARCAST_9`, `CELLULAR_STARCAST_12`, `CELLULAR_BILINEAR_STARCAST_3`, `CELLULAR_BILINEAR_STARCAST_6`, `CELLULAR_BILINEAR_STARCAST_9`, `CELLULAR_BILINEAR_STARCAST_12`, `CELLULAR_HERMITE_STARCAST_3`, `CELLULAR_HERMITE_STARCAST_6`, `CELLULAR_HERMITE_STARCAST_9`, `CELLULAR_HERMITE_STARCAST_12`.
+Styles: `SHARDS`, `GLOB`, `HEXAGON`, `HEX_RANDOM_SIZE`, `HEX_JAMES`, `SIERPINSKI_TRIANGLE`, `GYROID`, `QUASICRYSTAL`, `TRUCHET`, `CRATER`, `VORTEX`, `DUNE`.
 
 ### Sheet 04
 
-![2D noise samples, sheet 4: CELLULAR_BILINEAR through NOWHERE_HEXAGON](/iris-assets/noise/atlas-2d-04.png)
+![2D noise samples, sheet 4: STRATA through LEDGES](/iris-assets/noise/atlas-2d-04.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-04.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-04.png)
 
-Styles: `CELLULAR_BILINEAR`, `CELLULAR_BICUBIC`, `CELLULAR_HERMITE`, `HEXAGON`, `HEX_JAMES`, `HEX_SIMPLEX`, `HEX_RANDOM_SIZE`, `SIERPINSKI_TRIANGLE`, `NOWHERE`, `NOWHERE_CELLULAR`, `NOWHERE_CLOVER`, `NOWHERE_HEXAGON`.
+Styles: `STRATA`, `WOOD`, `GABOR`, `MARBLE`, `SCALES`, `CHLADNI`, `KALEIDOSCOPE`, `MENGER_SPONGE`, `CIRCUIT`, `PLATEAU`, `TERRACE`, `LEDGES`.
 
 ### Sheet 05
 
-![2D noise samples, sheet 5: NOWHERE_HEX_JAMES through IRIS_THICK](/iris-assets/noise/atlas-2d-05.png)
+![2D noise samples, sheet 5: FAULTS through PLATES](/iris-assets/noise/atlas-2d-05.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-05.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-05.png)
 
-Styles: `NOWHERE_HEX_JAMES`, `NOWHERE_HEX_SIMPLEX`, `NOWHERE_HEX_RANDOM_SIZE`, `NOWHERE_SIERPINSKI_TRIANGLE`, `NOWHERE_SIMPLEX`, `NOWHERE_GLOB`, `NOWHERE_VASCULAR`, `NOWHERE_CUBIC`, `NOWHERE_SUPERFRACTAL`, `NOWHERE_FRACTAL`, `IRIS_DOUBLE`, `IRIS_THICK`.
+Styles: `FAULTS`, `COLUMNS`, `BASIN`, `SINKHOLES`, `RAVINE`, `BRAIDED`, `POLYGONS`, `KARST`, `MOUNDS`, `DRUMLINS`, `CUESTA`, `PLATES`.
 
 ### Sheet 06
 
-![2D noise samples, sheet 6: IRIS_HALF through PERLIN_IRIS_THICK](/iris-assets/noise/atlas-2d-06.png)
+![2D noise samples, sheet 6: RANGES through VEINS](/iris-assets/noise/atlas-2d-06.png)
 
 [Open 2D at full size](/iris-assets/noise/atlas-2d-06.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-06.png)
 
-Styles: `IRIS_HALF`, `SIMPLEX`, `FRACTAL_SMOKE`, `VASCULAR_THIN`, `SIMPLEX_CELLS`, `SIMPLEX_VASCULAR`, `FRACTAL_WATER`, `PERLIN`, `PERLIN_IRIS`, `PERLIN_IRIS_HALF`, `PERLIN_IRIS_DOUBLE`, `PERLIN_IRIS_THICK`.
-
-### Sheet 07
-
-![2D noise samples, sheet 7: FRACTAL_BILLOW_PERLIN through FRACTAL_HEX_JAMES](/iris-assets/noise/atlas-2d-07.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-07.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-07.png)
-
-Styles: `FRACTAL_BILLOW_PERLIN`, `BIOCTAVE_FRACTAL_BILLOW_PERLIN`, `FRACTAL_BILLOW_SIMPLEX`, `FRACTAL_FBM_SIMPLEX`, `FRACTAL_BILLOW_IRIS`, `FRACTAL_FBM_IRIS`, `FRACTAL_BILLOW_IRIS_HALF`, `FRACTAL_FBM_IRIS_HALF`, `FRACTAL_BILLOW_IRIS_THICK`, `FRACTAL_FBM_IRIS_THICK`, `FRACTAL_HEXAGON`, `FRACTAL_HEX_JAMES`.
-
-### Sheet 08
-
-![2D noise samples, sheet 8: FRACTAL_HEX_SIMPLEX through QUADOCTAVE_FRACTAL_BILLOW_SIMPLEX](/iris-assets/noise/atlas-2d-08.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-08.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-08.png)
-
-Styles: `FRACTAL_HEX_SIMPLEX`, `FRACTAL_HEX_RANDOM_SIZE`, `FRACTAL_SIERPINSKI_TRIANGLE`, `FRACTAL_RM_SIMPLEX`, `BIOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `BIOCTAVE_FRACTAL_FBM_SIMPLEX`, `BIOCTAVE_FRACTAL_RM_SIMPLEX`, `TRIOCTAVE_FRACTAL_RM_SIMPLEX`, `TRIOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `TRIOCTAVE_FRACTAL_FBM_SIMPLEX`, `QUADOCTAVE_FRACTAL_RM_SIMPLEX`, `QUADOCTAVE_FRACTAL_BILLOW_SIMPLEX`.
-
-### Sheet 09
-
-![2D noise samples, sheet 9: QUADOCTAVE_FRACTAL_FBM_SIMPLEX through OCTOCTAVE_FRACTAL_BILLOW_SIMPLEX](/iris-assets/noise/atlas-2d-09.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-09.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-09.png)
-
-Styles: `QUADOCTAVE_FRACTAL_FBM_SIMPLEX`, `QUINTOCTAVE_FRACTAL_RM_SIMPLEX`, `QUINTOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `QUINTOCTAVE_FRACTAL_FBM_SIMPLEX`, `SEXOCTAVE_FRACTAL_RM_SIMPLEX`, `SEXOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `SEXOCTAVE_FRACTAL_FBM_SIMPLEX`, `SEPTOCTAVE_FRACTAL_RM_SIMPLEX`, `SEPTOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `SEPTOCTAVE_FRACTAL_FBM_SIMPLEX`, `OCTOCTAVE_FRACTAL_RM_SIMPLEX`, `OCTOCTAVE_FRACTAL_BILLOW_SIMPLEX`.
-
-### Sheet 10
-
-![2D noise samples, sheet 10: OCTOCTAVE_FRACTAL_FBM_SIMPLEX through SEXOCTAVE_SIMPLEX](/iris-assets/noise/atlas-2d-10.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-10.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-10.png)
-
-Styles: `OCTOCTAVE_FRACTAL_FBM_SIMPLEX`, `NONOCTAVE_FRACTAL_RM_SIMPLEX`, `NONOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `NONOCTAVE_FRACTAL_FBM_SIMPLEX`, `VIGOCTAVE_FRACTAL_RM_SIMPLEX`, `VIGOCTAVE_FRACTAL_BILLOW_SIMPLEX`, `VIGOCTAVE_FRACTAL_FBM_SIMPLEX`, `BIOCTAVE_SIMPLEX`, `TRIOCTAVE_SIMPLEX`, `QUADOCTAVE_SIMPLEX`, `QUINTOCTAVE_SIMPLEX`, `SEXOCTAVE_SIMPLEX`.
-
-### Sheet 11
-
-![2D noise samples, sheet 11: SEPTOCTAVE_SIMPLEX through FRACTAL_CUBIC_IRIS](/iris-assets/noise/atlas-2d-11.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-11.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-11.png)
-
-Styles: `SEPTOCTAVE_SIMPLEX`, `OCTOCTAVE_SIMPLEX`, `NONOCTAVE_SIMPLEX`, `VIGOCTAVE_SIMPLEX`, `GLOB`, `GLOB_IRIS`, `GLOB_IRIS_HALF`, `GLOB_IRIS_DOUBLE`, `GLOB_IRIS_THICK`, `CUBIC`, `FRACTAL_CUBIC`, `FRACTAL_CUBIC_IRIS`.
-
-### Sheet 12
-
-![2D noise samples, sheet 12: FRACTAL_CUBIC_IRIS_THICK through HEXAGON_IRIS_DOUBLE](/iris-assets/noise/atlas-2d-12.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-12.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-12.png)
-
-Styles: `FRACTAL_CUBIC_IRIS_THICK`, `FRACTAL_CUBIC_IRIS_HALF`, `FRACTAL_CUBIC_IRIS_DOUBLE`, `BIOCTAVE_FRACTAL_CUBIC`, `TRIOCTAVE_FRACTAL_CUBIC`, `QUADOCTAVE_FRACTAL_CUBIC`, `CUBIC_IRIS`, `CUBIC_IRIS_HALF`, `CUBIC_IRIS_DOUBLE`, `CUBIC_IRIS_THICK`, `HEXAGON_IRIS`, `HEXAGON_IRIS_DOUBLE`.
-
-### Sheet 13
-
-![2D noise samples, sheet 13: HEXAGON_IRIS_THICK through HEX_RANDOM_SIZE_IRIS_DOUBLE](/iris-assets/noise/atlas-2d-13.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-13.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-13.png)
-
-Styles: `HEXAGON_IRIS_THICK`, `HEXAGON_IRIS_HALF`, `HEX_JAMES_IRIS`, `HEX_JAMES_IRIS_DOUBLE`, `HEX_JAMES_IRIS_THICK`, `HEX_JAMES_IRIS_HALF`, `HEX_SIMPLEX_IRIS`, `HEX_SIMPLEX_IRIS_DOUBLE`, `HEX_SIMPLEX_IRIS_THICK`, `HEX_SIMPLEX_IRIS_HALF`, `HEX_RANDOM_SIZE_IRIS`, `HEX_RANDOM_SIZE_IRIS_DOUBLE`.
-
-### Sheet 14
-
-![2D noise samples, sheet 14: HEX_RANDOM_SIZE_IRIS_THICK through VASCULAR_IRIS](/iris-assets/noise/atlas-2d-14.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-14.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-14.png)
-
-Styles: `HEX_RANDOM_SIZE_IRIS_THICK`, `HEX_RANDOM_SIZE_IRIS_HALF`, `CELLULAR_IRIS`, `CELLULAR_IRIS_THICK`, `CELLULAR_IRIS_DOUBLE`, `CELLULAR_IRIS_HALF`, `CELLULAR_HEIGHT`, `CELLULAR_HEIGHT_IRIS`, `CELLULAR_HEIGHT_IRIS_DOUBLE`, `CELLULAR_HEIGHT_IRIS_THICK`, `CELLULAR_HEIGHT_IRIS_HALF`, `VASCULAR_IRIS`.
-
-### Sheet 15
-
-![2D noise samples, sheet 15: VASCULAR_IRIS_DOUBLE through GABOR](/iris-assets/noise/atlas-2d-15.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-15.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-15.png)
-
-Styles: `VASCULAR_IRIS_DOUBLE`, `VASCULAR_IRIS_THICK`, `VASCULAR_IRIS_HALF`, `GYROID`, `QUASICRYSTAL`, `TRUCHET`, `CRATER`, `VORTEX`, `DUNE`, `STRATA`, `WOOD`, `GABOR`.
-
-### Sheet 16
-
-![2D noise samples, sheet 16: MARBLE through CIRCUIT](/iris-assets/noise/atlas-2d-16.png)
-
-[Open 2D at full size](/iris-assets/noise/atlas-2d-16.png) · [Open the matching 3D slice](/iris-assets/noise/atlas-3d-16.png)
-
-Styles: `MARBLE`, `SCALES`, `CHLADNI`, `KALEIDOSCOPE`, `MENGER_SPONGE`, `CIRCUIT`.
-
+Styles: `RANGES`, `ALPINE`, `ERODED`, `ATOLLS`, `SASTRUGI`, `PATCHES`, `VEINS`.

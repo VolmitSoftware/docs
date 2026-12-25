@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Valley"
 description: "Iris biome atlas entry for mesa/valleys in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -24,22 +24,20 @@ The `hot` region intentionally lists `mesa/valleys` twice. Those two direct occu
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`plain` makes broad level shelves joined by gentle ramps. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `smooth-dunes` (5..15); combined authored contribution `5..15` blocks relative to fluid height.
+Both packs use the same generator links: `plain` (8..24); combined authored contribution `8..24` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
 ## 3D terrain
 
 Overworld and Underworld share these `terrain3D` settings. Amplitude, feature scales, and crack dimensions use blocks.
-The slope gate uses rise divided by horizontal distance. Strength reaches its configured value at the start slope plus the fade range.
+The slope gate uses rise divided by horizontal distance. Strength reaches its configured value at the full slope.
 
-| Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / fade | Density noise / Crack noise |
+| Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `mesa/valleys` | Sandstone | 20 | 160 / 40 | 2 / 2 / 416 | 0.34 / 0.4 | `PERLIN` / `PERLIN` |
-
-Mesa density uses unwarped Perlin noise in both packs.
+| `mesa/valleys` | Sandstone | 20 | 160 / 40 | 2 / 2 / 416 | 1 / 1.6 | `SIMPLEX` / `SIMPLEX` |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.

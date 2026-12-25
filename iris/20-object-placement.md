@@ -2,14 +2,14 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A biome or region `objects[]` entry distributes objects over terrain. If publishing an object into a chunk fails, earlier completed placements in that chunk remain intact. A dimension `staticObjects[]` entry places one saved object at an exact world position with fixed rotation, scale, and block edits. Building the objects themselves is [19 - Objects](/iris/19-objects). Multi-piece assemblies are [21 - Jigsaw Structures](/iris/21-jigsaw-structures).
 
-The [Objects](/iris/studio/54-objects) view of Iris Studio edits placements next to a picture of the result. The settings list for [object placement](/iris/studio/settings/object-placement) has every key with its default and its limits.
+The [object editor](/iris/studio/54-objects) of Iris Studio edits placements next to a picture of the result. The settings list for [object placement](/iris/studio/settings/object-placement) has every key with its default and its limits.
 
 ## Static objects at fixed coordinates
 
@@ -141,7 +141,7 @@ Surface entries without `chanceStyle` or positive `separation` add uniform `+/- 
 
 ```json
 {
-  "densityStyle": { "min": 1, "max": 4, "style": { "style": "IRIS_THICK", "zoom": 8 } }
+  "densityStyle": { "min": 1, "max": 4, "style": { "style": "SIMPLEX", "zoom": 8 } }
 }
 ```
 
@@ -157,7 +157,7 @@ To group a surface object into patches, add `chanceStyle` to its biome or region
     {
       "place": ["trees/oak"],
       "chance": 0.8,
-      "chanceStyle": { "style": "IRIS_THICK", "zoom": 8 },
+      "chanceStyle": { "style": "SIMPLEX", "zoom": 8 },
       "separation": 40
     }
   ]
@@ -450,7 +450,7 @@ A `chance: 1` rule whose `find` matches a block that does not exist on this Mine
 `warp` displaces each block X and Z through a noise field, so a rigid object ripples like a flag. The displacement range is `+/- multiplier / 2` and is truncated to whole blocks. The default `multiplier: 1` gives at most a one-block jitter. Raise `multiplier` for a warp you can actually see.
 
 ```json
-{ "warp": { "style": "IRIS_DOUBLE", "zoom": 0.4, "multiplier": 6 } }
+{ "warp": { "style": "SIMPLEX", "zoom": 0.4, "multiplier": 6 } }
 ```
 
 ## 7. Loot, markers, and saplings

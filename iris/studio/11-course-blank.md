@@ -2,7 +2,7 @@
 title: "Course 1: A Blank Project"
 description: "Start the Pine Coast course: name a dimension, choose its height and look at the four files it begins with"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, course, beginner, project"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -55,22 +55,23 @@ You have a project with a name of its own. The land is a flat plain of grass, be
 </div>
 
 1. Click **Create dimension** on the start page. The design steps open. **Cancel** on the left throws the whole design away.
-2. Type `Pine Coast` in **Dimension name**. Studio writes `pine-coast` in **Identifier**.
+2. Type `Pine Coast` in **Dimension name**. Studio makes the identifier `pine-coast` from it.
 3. Type `Pine forest on a cold coast` in **Description**. Put your name in **Author** if you like.
 4. Click **Foundation** on the left and then **Blank**. The preview shows flat grass without hills or trees.
 5. Click **World settings** and look at the numbers. Leave them as they are.
 6. Click **Review**. It counts five files: the four of the next part, and a `README.txt` with your description. Click **Create project**.
 
-![The Project step with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/project.webp)
+![The Project step with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/project.webp)
 
 | | Name | What it does | Starts with | Good to know |
 |---|---|---|---|---|
 | 1 | **Dimension name** | The name for people | Empty | At least two characters. You can change it at any time |
-| 2 | **Identifier** | The name for files, commands and servers | Made from the name | Small letters, digits, hyphens and underscores. A server remembers a world together with this name, so do not change it once you play |
-| 3 | **Author** | Who made the pack | Empty | Goes into the file `README.txt` for people who open your pack. Iris does not read it |
-| 4 | **Description** | What the pack is | Empty | Goes into `README.txt` too |
+| 2 | **Author** | Who made the pack | Empty | Goes into the file `README.txt` for people who open your pack. Iris does not read it |
+| 3 | **Description** | What the pack is | Empty | Goes into `README.txt` too |
 
-To change the identifier later, open **Geography** and click `dimensions/pine-coast`. Click **Manage resource**, the three dots above the picture, type a **New key** and click **Rename**.
+The identifier is the name for files, commands and servers. It has only small letters, digits, hyphens and underscores. A server remembers a world together with its identifier, so do not change it once you play.
+
+To change both names before that, open **Pack** and click **Dimension**. Click **Manage resource**, the three dots at the top right, type another **Name** and click **Rename**. The identifier follows the name.
 
 ### Why Blank
 
@@ -90,7 +91,7 @@ A foundation is the landscape a project starts with. The other foundations bring
 
 Pine Coast keeps all three numbers. Its highest peak will reach about Y 200, far below the ceiling, and its caves fit between the floor and the sea.
 
-> Decide the height before you create a world on a server. The files can change later, but a world that exists keeps the height it was made with, and you would have to create it again. In the workspace you find the numbers under **Geography**, in the file `dimensions/pine-coast`, as **Build limits**.
+> Decide the height before you create a world on a server. The files can change later, but a world that exists keeps the height it was made with, and you would have to create it again. In the workspace you find the numbers under **Pack → Dimension**, on the tab **Design**, as **Build limits**.
 {.is-warning}
 
 ## The four files
@@ -99,29 +100,31 @@ Your whole dimension is four small files. In this clip you see each of them.
 
 <div class="studio-demo">
 <p><strong>What a blank project is made of</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/files-editor.webm" aria-label="Opening the Pack tab and clicking the dimension, the region, the biome and the generator" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/files-editor.webm" aria-label="Opening Pack and clicking the dimension, the region, the biome and the terrain shape" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack** at the top left. The list shows the folders of your pack. A click on a folder opens and closes it.
-2. Click `pine-coast.json` in **dimensions**. It holds what is true everywhere, and it names the regions.
-3. Open **regions** and click `starter.json`. It names the biomes that may grow there.
-4. Open **biomes** and click `starter.json`. It says what the ground is made of and how high it is. **1 entry** is a closed list. Click `generators` and then **Item 1** to see the two heights, `96` and `96`.
-5. Open **generators** and click `flat.json`. It is the shape of the ground.
+1. Click **Pack** at the top left. The list shows the kinds of things a pack can have, and how many of each yours has.
+2. Click **Dimension**. It holds what is true everywhere, and it names the regions.
+3. Click **Regions** and then **Starter**. It names the biomes that may grow there. The arrow **Back to Pack** at the top returns to the kinds.
+4. Click **Biomes** and then **Starter Plains**. It says what the ground is made of and how high it is. **1 entry** is a closed list. Click `generators` and then **Item 1** to see the two heights, `96` and `96`.
+5. Click **Terrain shapes** and then **Flat**. It is the shape of the ground.
 
-![The Pack tab with four numbered files](https://media.volmitsoftware.com/iris-assets/studio/course/files.webp)
+![The Pack side with four numbered kinds](https://media.volmitsoftware.com/iris-assets/studio/course/files.webp)
 
-| | File | What it is | What it says |
+| | In Pack | File in the ZIP | What it says |
 |---|---|---|---|
-| 1 | `dimensions/pine-coast.json` | The dimension | "My only region is `starter`" |
-| 2 | `regions/starter.json` | A region: a large area with a list of biomes | "Land, sea and shore are all the biome `starter`" |
-| 3 | `biomes/starter.json` | A biome: one kind of landscape | "One layer of grass, 96 blocks above the sea" |
-| 4 | `generators/flat.json` | A generator: the pattern of high and low ground | "The same height everywhere" |
+| 1 | **Dimension** | `dimensions/pine-coast.json` | "My only region is `starter`" |
+| 2 | **Regions → Starter**, a large area with a list of biomes | `regions/starter.json` | "Land, sea and shore are all the biome `starter`" |
+| 3 | **Biomes → Starter Plains**, one kind of landscape | `biomes/starter.json` | "One layer of grass, 96 blocks above the sea" |
+| 4 | **Terrain shapes → Flat**, the pattern of high and low ground, also called a generator | `generators/flat.json` | "The same height everywhere" |
 
-You only look at the files here. If you change something by accident, press `Ctrl` + `Z` (`Command` + `Z` on a Mac) or click **Undo** at the top right.
+The words in the third column are the file names, which Iris calls keys. Studio shows you the names and takes care of the keys.
 
-The files form a chain. The dimension names the region, the region names the biome, and the biome names the generator. A file that no other file names is never used. Remember this chain: when something does not show up in your world, the reason is nearly always a missing link in it.
+You only look around here. If you change something by accident, press `Ctrl` + `Z` (`Command` + `Z` on a Mac) or click **Undo** at the top right.
 
-You will hardly ever edit these files as text. The **Views** tab has a picture and controls for everything in this course.
+The files form a chain. The dimension names the region, the region names the biome, and the biome names the terrain shape. A file that no other file names is never used. The tab **Uses** of every entry shows its part of the chain. Remember this chain: when something does not show up in your world, the reason is nearly always a missing link in it.
+
+You will hardly ever edit these files as text. The tab **Design** has a picture and controls for everything in this course, and **Views** shows you the result.
 
 ## Stop and come back
 
@@ -138,10 +141,10 @@ Projects live in this browser on this computer. Save a ZIP at the end of every l
 
 ## Check your work
 
-- **Pack** shows four folders with one file in each: `biomes`, `dimensions`, `generators` and `regions`.
+- **Pack** shows **Dimension**, **Regions**, **Biomes** and **Terrain shapes** with one entry in each list. **Water** is there too. It stays empty until [lesson 5](/iris/studio/15-course-water).
 - **3D world** in **Views** shows a flat green square.
 - There is no warning sign at the top right, beside the magnifying glass. When Studio finds a mistake in your files, a triangle or an octagon appears there. It is called **Project issues**, and a click on it lists what is wrong and where.
-- Click **Overview**, the four rectangles beside the clock at the top. Under **Project health** it says **Local reference checks passed.** Click **Design observations (1)** below it. A window says that `biomes/starter.json` has no vegetation. That is right: nothing grows here until [lesson 7](/iris/studio/17-course-plants).
+- Click **Overview**, the four rectangles beside the clock at the top. Under **Project health** it says **Local reference checks passed.** Click **Design observations (1)** below it. A window says that **Starter Plains** has no vegetation. That is right: nothing grows here until [lesson 7](/iris/studio/17-course-plants).
 
 ## Next
 

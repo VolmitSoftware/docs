@@ -2,7 +2,7 @@
 title: "Course 4: Materials"
 description: "Cover Pine Coast with forest floor, sand and bare cliffs, and put rock and ores below"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, course, palettes, layers, ores"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 The shape of Pine Coast is done, and the ground still needs its blocks. In this lesson you give the forest a dark floor and the beach its sand, let bare stone show on the cliffs, and fill the rock below with ores.
 
-![Finished land: a gray mountain above a forest floor with dark patches, a lake and a sandy bay](https://media.volmitsoftware.com/iris-assets/studio/course/materials-done.webp)
+![Finished land: gray mountains above a forest floor with dark patches, and a sandy bay](https://media.volmitsoftware.com/iris-assets/studio/course/materials-done.webp)
 
 This is the finished land, as Iris builds it. **3D world** in the browser shows the same blocks on its own hills. Only the ores are missing there. You see them in the [desktop app](/iris/studio/73-desktop-app) and in the game. Pictures of the finished land say so in this lesson.
 
@@ -26,14 +26,14 @@ This is the finished land, as Iris builds it. **3D world** in the browser shows 
 
 <div class="studio-demo">
 <p><strong>Three layers for the pine forest</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/floor-editor.webm" aria-label="Opening the pine forest in Palettes, taking the Forest floor template and giving podzol the weight 5" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/floor-editor.webm" aria-label="Opening the materials of the pine forest, taking the Forest floor template and giving podzol the weight 5" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Palettes** in **Views**, or press `P`. Click `pine-forest` in the list. The picture is a piece of ground, cut open. It is a thin plate, because the only layer is one block of grass.
+1. Open **Pack → Biomes → Pine Forest** and click **Design**, then the tab **Materials** below it. The picture is a piece of ground, cut open. It is a thin plate, because the only layer is one block of grass.
 2. Click **Material templates**, then **Replace with Forest floor**. The ground gets three layers. They read from the top: grass stands above dirt, and dirt above stone.
 3. **Layer 1** is open on the right. Type `5` in **Weight** under `podzol` and press Enter.
 
-![The Palettes view with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/palettes.webp)
+![The Materials editor with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/palettes.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -50,7 +50,7 @@ This is the finished land, as Iris builds it. **3D world** in the browser shows 
 | 2 | 2 to 4 | 8 dirt, 2 rooted dirt | Soil. Without it players hit stone with the second block, and trees look planted into rock |
 | 3 | 2 to 3 | 5 stone, 1 andesite | The first rock |
 
-Now make the meadow lighter. Click `meadow` in the list and remove `coarse_dirt` and `podzol` from **Layer 1** with the X at the end of their lines. Only grass is left on top. The soil below stays.
+Now make the meadow lighter. Click **Meadow** in the list on the left, open **Design → Materials** and remove `coarse_dirt` and `podzol` from **Layer 1** with the X at the end of their lines. Only grass is left on top. The soil below stays.
 
 ### Patches
 
@@ -61,10 +61,10 @@ Podzol and grass are mixed evenly, like salt and pepper. In a real forest the da
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/patches-editor.webm" aria-label="Setting the layer zoom to 0.5 and the layer noise to SIMPLEX" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click `pine-forest`. The rows below the picture are the layers. Click row 1, and **Layer 1** opens on the right.
+1. Go back to the materials of **Pine Forest**. The rows below the picture are the layers. Click row 1, and **Layer 1** opens on the right.
 2. Type `0.5` in **Layer zoom** and press Enter.
-3. Click **Layer noise**. Studio opens this setting in the **Pack** tab. There are two lines named `style`. Click **STATIC** in the lower one, which has a small arrow at its end. Type `SIMPLEX` and click it.
-4. Click **Views** and **Palettes** to go back. The picture shows the patches, and so does **3D world**.
+3. Click **Layer noise**. Studio opens this setting on the tab **Settings**. There are two lines named `style`. Click **STATIC** in the lower one, which has a small arrow at its end. Type `SIMPLEX` and click it.
+4. Click **Design** to go back. The picture shows the patches, and so does **3D world**.
 
 | Finished land with `STATIC` | `SIMPLEX`, **Layer zoom** `5` | `SIMPLEX`, **Layer zoom** `0.5` |
 |---|---|---|
@@ -82,10 +82,10 @@ Podzol and grass are mixed evenly, like salt and pepper. In a real forest the da
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/sand-editor.webm" aria-label="Replacing the layers of the beach with the Sandstone template and changing suspicious sand to gravel" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click `beach`, then **Material templates**, then **Replace with Sandstone**.
+1. Open the materials of **Beach**, then **Material templates**, then **Replace with Sandstone**.
 2. The second block is `suspicious_sand`, which players brush to find treasure. Click its picture, the small cube before the name. The window **Blocks** opens. Type `gravel` in **Find a block**, click **gravel** and then **Use block**. The pencil in the same line is for other settings of the block.
 3. Type `3` in **Weight** under `gravel`.
-4. Click `sea`, then **Material templates**, then **Replace with Reef bed**. The sea floor gets sand, gravel and clay.
+4. Open the materials of **Sea**, then **Material templates**, then **Replace with Reef bed**. The sea floor gets sand, gravel and clay.
 
 Look at the layers of the beach: two to three blocks of sand, and sandstone below. The sandstone has a job. Sand falls when there is nothing below it, and a cave under the beach would swallow it.
 
@@ -98,11 +98,11 @@ Grass does not hold on a cliff. For the highlands you set a limit: where the gro
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/slopes-editor.webm" aria-label="Opening the layer settings of the highlands and adding a slope condition with a maximum slope of 3" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click `highlands` in **Palettes**. In **Layer 1**, click the picture of the second block and change it to `stone`. Change the third to `gravel`. Set the three weights to `4`, `3` and `1`.
+1. Open the materials of **Highlands**. In **Layer 1**, click the picture of the second block and change it to `stone`. Change the third to `gravel`. Set the three weights to `4`, `3` and `1`.
 2. Give this layer patches too: **Layer zoom** `0.5` and **Layer noise** `SIMPLEX`.
-3. Click row 1 below the picture and then **Layer settings** at the top right. The layer opens in the **Pack** tab.
+3. Click row 1 below the picture and then **Layer settings** at the top right. The layer opens on the tab **Settings**.
 4. Type `slopeCondition` in **Find a setting** and click the line. Type `maximumSlope` in **Find a setting** and click that line too. Type `3` in its field and press Enter.
-5. Go back to **Palettes** and do steps 3 and 4 again for row 2, the soil.
+5. Click **Design** and do steps 3 and 4 again for row 2, the soil.
 6. Leave row 3 as it is. It is stone, and it covers the ground where the other two are missing. The cliffs are gray in **3D world** too.
 
 | Name | What it does | Starts with | Another value |
@@ -119,7 +119,7 @@ Grass does not hold on a cliff. For the highlands you set a limit: where the gro
 
 ## The rock below
 
-Under the last layer of every biome lies the **base rock** of the dimension. It goes down to the bottom of the world, and you see it on cliffs, in caves and whenever you dig. Click `pine-coast` in the list of **Palettes** to see its two tabs:
+Under the last layer of every biome lies the **base rock** of the dimension. It goes down to the bottom of the world, and you see it on cliffs, in caves and whenever you dig. Open **Pack → Dimension** with **Design → Materials** to see its two tabs:
 
 | Tab | What it is | Pine Coast |
 |---|---|---|
@@ -141,8 +141,8 @@ Iris puts ores into the ground only when you ask for them, so you decide where e
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/ores-editor.webm" aria-label="Adding a deposit to the dimension, setting its heights and sizes and choosing coal ore" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Geography** and click `dimensions/pine-coast`. Click **Settings**, the sheet with a gear above the map.
-2. Type `deposits` in **Find a setting** and click the line. The list gets a first entry, **Item 1**. Click it.
+1. Open **Pack → Dimension** and click the tab **Settings**.
+2. Type `deposits` in **Find a setting** and click the line `deposits`. The list gets a first entry, **Item 1**. Click it.
 3. Scroll down and fill in the values for coal from the table below.
 4. Click `palette` and then its **Item 1**. Scroll down to the line `block` and click **air** in it. Type `coal_ore` in **Find a block**, click **coal ore** and then **Use block**. Do not skip this: a deposit that keeps `air` cuts holes into the rock.
 5. Click **Root** above the list. It closes everything you opened. Click `deposits` again.
@@ -165,13 +165,13 @@ Iris puts ores into the ground only when you ask for them, so you decide where e
 
 Why these numbers: coal is common and lies high, so players find it in the first hill. Diamonds are rare and deep, so there is a reason to go into the caves. A higher `maxPerChunk` puts more pockets into every chunk. A higher `maxSize` makes each pocket worth more. Ten small pockets are found by many players, and one large pocket makes one player rich.
 
-![Finished land cut open: coal at the top, iron on both sides, andesite in the middle and diamonds at the bottom](https://media.volmitsoftware.com/iris-assets/studio/course/ores.webp)
+![Finished land cut open: coal at the top, a little iron, andesite further down and diamonds at the bottom](https://media.volmitsoftware.com/iris-assets/studio/course/ores.webp)
 
-This piece of rock is about 48 blocks wide and lies around Y -10. The black dots are coal, the orange ones iron, the light blue ones diamonds, and the light patch is andesite.
+This piece of rock is about 50 blocks wide and lies around Y -10. The black dots are coal, the orange ones iron, the light blue ones diamonds, and the light patches are andesite.
 
 ## Check your work
 
-- **Palettes** shows two rows for `sea` and three for each of the other four biomes.
+- **Materials** in **Views** shows two rows for **Sea** and three for each of the other four biomes.
 - **3D world** shows gray cliffs in the highlands. Click the arrows beside **Seed** until you come to a bay: its beach has sand and gravel.
 - In the settings of the dimension, the line `deposits` says **4 entries**. Open each **Item** and its `palette`: the blocks are coal ore, iron ore, diamond ore and andesite, and none is `air`.
 - There is no **Project issues** sign at the top right.

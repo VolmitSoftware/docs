@@ -2,15 +2,15 @@
 title: "Settings: Regions"
 description: "A part of the world with its own set of biomes"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A region is a large part of the world with its own list of biomes, such as a stretch of hills or a coast. You touch it when a biome should appear, become rarer, or move to another part of the world.
+A region is a large part of the world with its own list of biomes, such as a stretch of hills or a coast. You touch it when a biome should appear, become rarer, or move to another part of the world. In Studio you change it under **Pack → Regions**, see [Geography](/iris/studio/52-geography).
 
-Studio edits it in [Geography](/iris/studio/52-geography) and [Hydrology](/iris/studio/60-hydrology). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Regions](/iris/12-regions).
+Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Regions](/iris/12-regions).
 
 ## Example {#example}
 

@@ -2,7 +2,7 @@
 title: "Mesa Biomes"
 description: "Navigation for the built-in mesa biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biomes, overworld, underworld, mesa"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,4 +28,4 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 The paired packs explicitly configure 12 terrain identities in this family: 11 mesa, 1 sandstone. Each entry lists the numeric `terrain3D` settings for its root and children.
 
-Both packs use `PERLIN` for mesa density and crack noise. Land height generators, shaping amplitudes, scales, and layer definitions retain their values. Locked material bands resolve only the requested cyclic positions, and layers outside their slope range skip thickness sampling.
+Both packs use `SIMPLEX` at zoom `1.67` for mesa density and crack noise.

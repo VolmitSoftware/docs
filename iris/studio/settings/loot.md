@@ -2,15 +2,15 @@
 title: "Settings: Loot"
 description: "What chests and mobs hold"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A loot table lists items with how rare they are and how many of them there can be. Biomes, objects and mobs name the tables that they use.
+A loot table lists items with how rare they are and how many of them there can be. Biomes, objects and mobs name the tables that they use. In Studio you change it under **Pack → Loot**, see [Creatures and loot](/iris/studio/61-entities-loot).
 
-Studio edits it in [Entities and loot](/iris/studio/61-entities-loot). Every setting is also in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Loot](/iris/23-loot).
+Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Loot](/iris/23-loot).
 
 ## Example {#example}
 

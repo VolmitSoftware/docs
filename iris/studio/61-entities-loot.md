@@ -1,42 +1,42 @@
 ---
-title: "Iris Studio: Entities and loot"
+title: "Iris Studio: Creatures and loot"
 description: "Add creatures to your dimension, decide when and where they appear, and choose what they drop and what chests hold"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, entities, spawners, loot, markers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The **Entities and loot** view holds everything that lives in your dimension and everything a player can find there. You use it to make a night guard for one forest, to give him a sword, and to decide what lies in the chest behind him.
+The group **Life** in **Pack** holds everything that lives in your dimension and everything a player can find there. You use it to make a night guard for one forest, to give him a sword, and to decide what lies in the chest behind him.
 
-Open the view with **Entities and loot** in the list on the left, or press `E`.
+It has four lists: **Creatures**, **Spawns**, **Loot** and **Markers**. Each one appears as soon as it has an entry. The tab **Design** of an entry is its editor.
 
-## Four files that work together
+## Four things that work together
 
-| File | The question it answers | Example |
+| Thing | The question it answers | Example |
 |---|---|---|
-| [Entity](/iris/studio/01-concepts#entity) | *Who is it?* One creature with its gear, name and behavior | A skeleton called Hill Guard with an iron helmet |
-| [Spawner](/iris/studio/01-concepts#spawner) | *When and how many?* The hours, the light, the size of a group | One or two guards between 20:00 and 5:00 |
+| [Creature](/iris/studio/01-concepts#entity) | *Who is it?* One creature with its gear, name and behavior | A skeleton called Hill Guard with an iron helmet |
+| [Spawn group](/iris/studio/01-concepts#spawner) | *When and how many?* The hours, the light, the size of a group | One or two guards between 20:00 and 5:00 |
 | [Loot table](/iris/studio/01-concepts#loot-table) | *What is in it?* A list of items with chances | Bones often, iron sometimes |
 | [Marker](/iris/studio/01-concepts#marker) | *On which block exactly?* A spot inside an object such as a ruin | On the chiseled stone in the middle of a shrine |
 
-A spawner works only when something carries it. That is the *dimension* (everywhere), a *region*, a *biome*, or a marker.
+A spawn group works only when something carries it. The files of Iris call it a *spawner* and a creature an *entity*, and so do some names on this page. What carries it is the *dimension* (everywhere), a *region*, a *biome*, or a marker.
 
 Iris adds its creatures to the ones Minecraft makes by itself. A biome keeps the normal animals and monsters of the Minecraft biome it is based on.
 
 ## Make a group of creatures
 
-**Create spawn group** writes all the files in one step.
+**Create spawn group** makes all of them in one step.
 
 <div class="studio-demo">
 <p><strong>A night guard for one forest</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-group-editor.webm" aria-label="Creating a spawn group from the Night patrol preset with a name, a biome and its own drops" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Create spawn group**.
+1. Click **Pack** and then **New**, the plus beside the search. Click **Spawn group** and then **Spawn templates**. On the tab **Design** of any creature, spawn group, loot table or marker, **Create spawn group** opens the same panel.
 2. Click **Night patrol**. The fields below fill in.
-3. Type `hills/guard` in **Spawn key**. This is the file name. The part before the slash is a folder.
+3. Type `Hill guard` in **Name**.
 4. Type `Hill Guard` in **Name tag**.
 5. Click **Spawn in** and choose the biome.
 6. Switch on **Replace vanilla drops** if the creature should drop something else than usual.
@@ -51,7 +51,7 @@ The spawner opens, already connected to the entity, the loot table and the biome
 | **Night patrol** | Up to 2 skeletons from 20 to 5 | |
 | **Cave spiders** | Up to 3 cave spiders underground, at any hour | |
 | **School of fish** | Up to 5 cod in water, at any hour | |
-| **Spawn key** | The name of the files | Lowercase letters, digits, hyphens and underscores, with `/` for folders |
+| **Name** | The name of everything the panel makes | |
 | **Name tag** | The name over the head | Leave it empty for an ordinary animal |
 | **Creature** | The kind of creature | |
 | **Position** | On land, in caves, in water or at the beach | See [Where they appear](#where-they-appear) |
@@ -61,7 +61,7 @@ The spawner opens, already connected to the entity, the loot table and the biome
 | **Use object marker** | Ties the group to a block in an object | Replaces **Spawn in**. You [mark the block](#put-a-creature-on-a-certain-block) afterwards |
 | **Replace vanilla drops** | Makes a loot table with one item | The **Drop item** appears below |
 
-The colored strip shows the active hours, and the line under it counts the files Studio is going to make.
+The colored strip shows the active hours, and the line under it counts the new entries.
 
 ## Decide when they appear
 
@@ -70,7 +70,7 @@ The colored strip shows the active hours, and the line under it counts the files
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-spawner-editor.webm" aria-label="Setting the hours, the light limit, the chunk limit and the group size of a spawner and adding a second creature" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click the spawner in the list on the left.
+1. Open **Pack → Spawns**, choose the group and click **Design**.
 2. Click **Night**. The strip shows 18 to 6.
 3. Type `7` in **Light max** and press `Enter`. The guards stay away from torches.
 4. Type `3` in **Chunk limit** and press `Enter`.
@@ -81,7 +81,7 @@ The colored strip shows the active hours, and the line under it counts the files
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | All spawners, entities, loot tables and markers of the pack |
+| 1 | The list | All spawn groups of the pack |
 | 2 | **Create spawn group** | Makes a complete group |
 | 3 | The hours | Colored hours are active |
 | 4 | **Ongoing spawns** | Creatures that keep coming. The plus adds one |
@@ -130,7 +130,7 @@ A spawner on a region or a biome skips the last column, because you already chos
 
 ### Connect a spawner
 
-The end of the page shows **Used by** and **Uses**: what carries this spawner, and which creatures it brings. Click a line to go there. If nothing carries it, Studio says **This file has no link from a dimension.** Click **Assign spawner** and choose a dimension, a region or a biome.
+The end of the page shows **Used by** and **Uses**: what carries this spawner, and which creatures it brings. Click a line to go there. If nothing carries it, Studio says **Not used**. Click **Assign spawner** and choose a dimension, a region or a biome.
 
 ## Dress and name a creature
 
@@ -139,7 +139,7 @@ The end of the page shows **Used by** and **Uses**: what carries this spawner, a
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-entity-editor.webm" aria-label="Giving an entity an iron sword with a chance of one in three and making it glow" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click the entity in the list.
+1. Open **Pack → Creatures**, choose the creature and click **Design**.
 2. Click **Main hand**, type `iron_sword` and click the item.
 3. Type `3` in **1 in** and press `Enter`. One of three guards carries the sword.
 4. Switch on **Glowing**. Players see the outline of the guard through walls.
@@ -180,7 +180,7 @@ A switch shows **True** when it is on and **False** when it is off.
 
 ### Riders, effects and commands
 
-An entity has more settings than this page shows. Open the entity file from the [pack list](/iris/studio/40-workspace) to see all of them as [a list](/iris/studio/41-edit-settings).
+A creature has more settings than this page shows. The tab **Settings** has all of them as [a list](/iris/studio/41-edit-settings).
 
 | Name in the list | What it does | Default |
 |---|---|---|
@@ -206,7 +206,7 @@ A loot table is a list of items and the rules for drawing from it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-loot-editor.webm" aria-label="Adding an emerald with a chance of one in eight and changing the number of picks and attempts" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click the loot table in the list.
+1. Open **Pack → Loot**, choose the table and click **Design**.
 2. Click **Add item**, type `emerald` and click it.
 3. Type `8` in **1 in** next to the emerald and press `Enter`.
 4. Type `3` in **Maximum picks** and `16` in **Attempts**, and press `Enter` after each.
@@ -221,7 +221,7 @@ So a table full of rare items often gives less than the minimum. Raise **Attempt
 
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
-| **Name** | A name for you | | Not the name other files use. That is the file name |
+| **Name** | A name for you | | It changes nothing in the game |
 | **Table rarity** | Multiplies the rarity of every item | 1, at least 1 | 3 makes everything in the table three times as rare |
 | **Minimum picks** | The fewest items Iris aims for | 1, from 0 to 64 | 0 allows an empty chest |
 | **Maximum picks** | The most items | 5, from 1 to 64 | The most one table can add to a chest |

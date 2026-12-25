@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-25T03:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -127,7 +127,7 @@ Close Studio before replacing its authoring pack.
 
 Run one command at a time and wait for completion — the download slot never queues a second request. Iris requires a complete ZIP archive, validates the new pack before replacement, and prints the retained backup path; a failed publication restores the previous directory. Replacement uses the complete downloaded pack, so **local edits survive only in the backup.**
 
-After the download completes, validate with `/iris pack validate pack=<key>` on Bukkit or `/iris pack validate <key>` on modded. Existing production worlds keep their current pack until you stage a world update and restart as described below.
+After the download completes, validate with `/iris pack validate pack=<key>` on Bukkit or `/iris pack validate <key>` on modded. Existing production worlds keep their current pack until you stage a world update and restart as described below. Read [Existing worlds](#existing-worlds) before you do that.
 
 ### Startup update notices
 
@@ -312,6 +312,12 @@ Iris validates and stages the selected pack, and the running world keeps its cur
 Updates must preserve the world seed, physical heights, environment, dimension type, and coordinate scale. Generation mode, fluid baseline, terrain content, and upper-terrain settings can change within that layout. New custom registry definitions can require a server restart.
 
 Selecting an older pack affects future terrain. **It does not undo saved blocks or recreate existing entities.** Keep the complete `iris/generation` directory. Existing chunks use their historical biome definitions for inspection, ambient spawns and effects. To rebuild a selected area with the active pack, see [Regenerate nearby chunks](/iris/10-studio-vscode-schemas#regenerate-nearby-chunks). This replaces builds and removes non-player entities in the affected chunks.
+
+### Existing worlds
+
+A production world has its own copy of the pack, separate from the packs folder. Iris checks this copy whenever the world loads. If the copy names an [unknown noise style](/iris/14-generators-noise#unknown-style-names) or has another blocking error, the world does not load and the console lists the files.
+
+After an update, existing chunks keep their blocks and new chunks follow the updated pack, which can have other heights and other biome borders at the same place. Iris bends the ground together across the transition band, but a plain can still end at a mountain, and a biome can stop at the edge. Start a new world if the land must match everywhere.
 
 Ordinary Bukkit Studio applies compatible authoring edits while the world is open, without a production update command. See [10 - Studio & VSCode Schemas](/iris/10-studio-vscode-schemas).
 

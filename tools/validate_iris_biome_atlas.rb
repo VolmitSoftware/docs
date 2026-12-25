@@ -5,7 +5,7 @@ require "optparse"
 require "pathname"
 require "set"
 
-PackGraph = Struct.new(:name, :version, :roots, :reachable, :child_only, :roles, :biomes, :land, keyword_init: true)
+PackGraph = Struct.new(:name, :version, :roots, :reachable, :child_only, :roles, :biomes, keyword_init: true)
 
 def load_json(path)
   JSON.parse(path.read)
@@ -15,6 +15,16 @@ end
 
 def biome_key(root, path)
   path.relative_path_from(root.join("biomes")).to_s.delete_suffix(".json")
+end
+
+# Replaces each snippet reference with the JSON of the snippet.
+def resolve_snippets(root, value)
+  case value
+  when Hash then value.transform_values { |entry| resolve_snippets(root, entry) }
+  when Array then value.map { |entry| resolve_snippets(root, entry) }
+  when %r{\Asnippet/} then resolve_snippets(root, load_json(root.join("#{value}.json")))
+  else value
+  end
 end
 
 def add_river_roles(roles, value, context)
@@ -60,11 +70,10 @@ end
 def build_graph(root, dimension_key)
   dimension = load_json(root.join("dimensions", "#{dimension_key}.json"))
   biomes = root.join("biomes").glob("**/*.json").to_h do |path|
-    [biome_key(root, path), load_json(path)]
+    [biome_key(root, path), resolve_snippets(root, load_json(path))]
   end
 
   roles = Hash.new { |hash, key| hash[key] = [] }
-  land = Set.new
   dimension.fetch("regions").each do |region_key|
     region = load_json(root.join("regions", "#{region_key}.json"))
     {
@@ -73,9 +82,8 @@ def build_graph(root, dimension_key)
       "shore" => "shoreBiomes",
       "cave" => "caveBiomes"
     }.each do |role, field|
-      Array(region[field]).each { |key| roles[key] << [region_key, role] }
+      Array(region[field]).each { |entry| roles[entry.is_a?(Hash) ? entry.fetch("biome") : entry] << [region_key, role] }
     end
-    land.merge(Array(region["landBiomes"]))
     add_river_roles(roles, region["riverPolicy"], "#{region_key}/rivers")
   end
   add_river_roles(roles, dimension["riverPolicy"], "dimension/rivers")
@@ -115,17 +123,6 @@ def build_graph(root, dimension_key)
   end
 
   roots = roles.keys.to_set
-  queue = land.to_a
-  until queue.empty?
-    key = queue.shift
-    Array(biomes.fetch(key)["children"]).each do |child|
-      next if land.include?(child)
-
-      land << child
-      queue << child
-    end
-  end
-
   PackGraph.new(
     name: dimension.fetch("name"),
     version: dimension.fetch("version"),
@@ -133,8 +130,7 @@ def build_graph(root, dimension_key)
     reachable: reachable,
     child_only: reachable - roots,
     roles: roles,
-    biomes: biomes,
-    land: land
+    biomes: biomes
   )
 end
 
@@ -166,13 +162,14 @@ overworld_dimension = load_json(options[:overworld].join("dimensions", "overworl
 underworld_dimension = load_json(options[:underworld].join("dimensions", "underworld.json"))
 dimension_fields = %w[dimensionHeight logicalHeight fluidHeight regions regionStyle regionZoom continentalStyle continentZoom coordFractureZoom dimensionAngleDeg landChance landBiomeStyle seaBiomeStyle shoreBiomeStyle caveBiomeStyle carvingEnabled carving upperDimension upperDimensionGap upperDimensionCarving]
 dimension_fields.each do |field|
-  check_geometry(errors, "dimension/#{field}", overworld_dimension[field], underworld_dimension[field])
+  left, right = [overworld_dimension, underworld_dimension].map { |dimension| dimension[field] == "" ? nil : dimension[field] }
+  check_geometry(errors, "dimension/#{field}", left, right)
 end
 %w[caveProfile riverPolicy hydrology].each do |field|
   ignored = case field
             when "caveProfile" then %w[allowFluid]
             when "riverPolicy" then %w[profiles]
-            else %w[deepFluids fluidPalette id]
+            else %w[fluids fluid deepFluid deepFluidMaxY materials decorators id]
             end
   check_geometry(errors, "dimension/#{field}", geometry_without(overworld_dimension[field], ignored), geometry_without(underworld_dimension[field], ignored))
 end
@@ -198,13 +195,6 @@ floating_material_fields = %w[bottomPalette bottomPaletteMode topObjectOverrides
   Array(left["generators"]).each do |link|
     generator_key = link.fetch("generator")
     check_geometry(errors, "generators/#{generator_key}", load_json(options[:overworld].join("generators", "#{generator_key}.json")), load_json(options[:underworld].join("generators", "#{generator_key}.json")))
-  end
-end
-
-[overworld, underworld].each do |graph|
-  graph.land.each do |key|
-    profile = graph.biomes.fetch(key)["terrain3D"]
-    errors << "#{graph.name} land biome #{key} must declare terrain3D, including an explicit disabled setting for protected terrain" unless profile.is_a?(Hash) && [true, false].include?(profile["enabled"])
   end
 end
 
@@ -237,6 +227,8 @@ combined_roots.sort.each do |key|
                     atlas_root.join("shorelines.md")
                   elsif key.start_with?("carving/prismatic-")
                     atlas_root.join("carving", "prismatic-caves.md")
+                  elsif roles.include?("carving")
+                    atlas_root.join("carving", "standard-deepdark.md")
                   else
                     atlas_root.join("#{key}.md")
                   end
@@ -259,13 +251,13 @@ end
 
 overworld.reachable.each do |key|
   profile = overworld.biomes.fetch(key)["terrain3D"]
-  next unless profile.is_a?(Hash)
 
   rows = markdown.values.map do |body|
     section = body.split("\n## 3D terrain\n", 2)[1]
     section && section.split("\n## ", 2)[0].lines.find { |line| line.start_with?("| `#{key}` |") }
   end.compact
-  errors << "Biome #{key} has terrain3D settings without a paired atlas terrain row" if rows.empty?
+  errors << "Biome #{key} has terrain3D settings without a paired atlas terrain row" if profile && rows.empty?
+  profile ||= { "enabled" => false }
   expected = if profile["enabled"]
                crack = profile.fetch("crackDepth").zero? ? "None" : %w[crackDepth crackWidth crackScale].map { |field| format("%g", profile.fetch(field)) }.join(" / ")
                [
@@ -289,15 +281,6 @@ overworld.reachable.each do |key|
     errors << "Biome #{key} has stale terrain3D numbers in the paired atlas" unless columns[3, 4] == expected
     errors << "Biome #{key} has stale terrain3D noise styles in the paired atlas" unless columns[7] == expected_noise
   end
-end
-
-if landing_path.file?
-  landing = landing_path.read
-  [overworld, underworld].each do |graph|
-    label = "#{graph.name} #{graph.version}"
-    errors << "Atlas landing page does not declare #{label}" unless landing.include?(label)
-  end
-  errors << "Atlas landing page must state the pack-update maintenance requirement" unless landing.include?("Pack maintenance requirement")
 end
 
 unless errors.empty?

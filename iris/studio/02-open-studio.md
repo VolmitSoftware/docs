@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -90,14 +90,14 @@ The app does not update itself. Download the newer version from the [releases pa
 
 The start page shows your version at the bottom left. Use the Iris version with the same number on your server.
 
-![Iris Studio 4.4.0 / Minecraft 26.4.1](https://media.volmitsoftware.com/iris-assets/studio/learn/version.webp)
+![Iris Studio 5.0.0 / Minecraft 26.4.1](https://media.volmitsoftware.com/iris-assets/studio/learn/version.webp)
 
 ## Browser or app
 
 | | Browser | App |
 |---|---|---|
 | Every design step, view and setting | Yes | Yes |
-| Maps and 3D land | A quick sketch, close to the result | The finished land, made by Iris |
+| Map and 3D land | The land where Iris puts it, with sketched rivers, trees and caves | The finished land, made by Iris |
 | Templates, history, undo | Yes | Yes |
 | Save and open ZIP files | Yes | Yes |
 | Save the pack as a folder | No | **Export pack folder** |

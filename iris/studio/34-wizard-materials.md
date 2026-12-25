@@ -2,7 +2,7 @@
 title: "Iris Studio: Materials"
 description: "Choose the ground, the rock and the ores of your world, and find your way in the block picker"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, reference, design steps, blocks, ores"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -88,7 +88,7 @@ A layer with two numbers changes its depth from place to place, in the world and
 
 ### Depth, more layers and cliffs
 
-This step has no fields for the depth of a layer, for mixes of several blocks or for steep slopes. You set all of that in [Palettes](/iris/studio/53-palettes) after **Create project**, and [3D world](/iris/studio/51-world-3d) shows what each one does. A *palette* is a list of blocks that Iris mixes. The layers for the ocean floor and the shore are in [Water](/iris/studio/35-wizard-water), and the Iris guide explains [layers](/iris/13-biomes#layers-block-palettes) in full.
+This step has no fields for the depth of a layer, for mixes of several blocks or for steep slopes. You set all of that in [Materials](/iris/studio/53-palettes) after **Create project**, and [3D world](/iris/studio/51-world-3d) shows what each one does. A *palette* is a list of blocks that Iris mixes. The layers for the ocean floor and the shore are in [Water](/iris/studio/35-wizard-water), and the Iris guide explains [layers](/iris/13-biomes#layers-block-palettes) in full.
 
 ## Base rock
 

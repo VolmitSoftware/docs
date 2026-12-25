@@ -2,36 +2,36 @@
 title: "Iris Studio: Trees, rocks and buildings from recipes"
 description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A recipe tells Iris how to build an object: which parts it has, how large they may get and which blocks they use. From one recipe Iris makes several variants, so a single file gives you a forest of different trees. The **Procedural** view is where you write recipes and watch them grow.
+A recipe tells Iris how to build an object: which parts it has, how large they may get and which blocks they use. From one recipe Iris makes several variants, so a single file gives you a forest of different trees. You write recipes in **Pack**, on the tab **Design**, and watch them grow beside the settings.
 
-You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels of the tool are explained on [Object designer](/iris/studio/55-object-designer). This page is about what you can grow with it.
+You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels are explained on [Recipe editor](/iris/studio/55-object-designer). This page is about what you can grow with it.
 
 ## Grow your first tree
 
 <div class="studio-demo">
 <p><strong>A tree from a template</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-template-editor.webm" aria-label="Branching oak is chosen from the templates, gets a key, a longer trunk and other leaves" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-template-editor.webm" aria-label="Branching oak is chosen from the templates, gets a name, a longer trunk and other leaves" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Procedural** in the list on the left, or press `T`. Click any recipe in the list, so the tool opens.
-2. Click **New template** above the preview and choose **Branching oak**.
-3. Type `trees/blossom-oak` under **Resource key**. The part before the slash becomes a folder.
-4. Click **Create procedural object**. The preview shows variant 0, and the row of small pictures below it shows the others.
+1. Open **Pack → Trees** and click **New tree**, the plus at the top of the list.
+2. Type `Blossom oak` in **Name**.
+3. Leave **Start with** on **Branching oak**. A click on it lists the other [templates](#the-templates).
+4. Click **Create**. The recipe opens on its tab **Design**. The preview shows variant 0, and the row of small pictures below it shows the others.
 5. Click a small picture to look at that variant.
-6. Click **1 Stem · wood** in the hierarchy on the right. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
+6. Click **1 Stem · wood** in the **Hierarchy**, left of the preview. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
 7. Open the **Materials** tab, click the block of **crown**, search for `cherry_leaves` and click **Use block**.
 
 The tree is part of your project from step 4 on, but it doesn't stand anywhere yet. [Put it in a biome](#put-it-in-a-biome) does that.
 
 ## The templates
 
-**New template** opens a list with 13 recipes. Each makes six variants.
+A new recipe can start from one of these. The list is in **Start with** when you make a recipe, and behind **New template** above the preview of an open one. Each makes six variants.
 
 | | | |
 |---|---|---|
@@ -41,7 +41,7 @@ The tree is part of your project from step 4 on, but it doesn't stand anywhere y
 | ![Stalactite](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stalactite.webp) **Stalactite** | ![Stone arch](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stone-arch.webp) **Stone arch** | ![Basalt spires](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-basalt-spires.webp) **Basalt spires** |
 | ![Giant mushroom](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-mushroom.webp) **Giant mushroom** | | |
 
-There is no template for a house. The Overworld and Rolling hills templates of a project bring finished ones with them: search the list of the **Procedural** view for `buildings`. Open one, and use **Manage resource** above the preview to make a copy you can change.
+Six more make buildings: **Cottage**, **Crooked house**, **Mushroom house**, **Pagoda**, **Stone tower** and **Ruined house**. [Generated structures](/iris/studio/63b-generated-structures) shows how to work with them. The Overworld and Rolling hills templates of a project bring many finished houses, too: look in **Pack → Building parts**. Open one, and use **Manage resource** to make a copy you can change.
 
 ## Seeds and variants
 
@@ -92,10 +92,10 @@ Below the buttons are the settings of the whole recipe.
 </div>
 
 1. Open the **Placement** tab and click **Place object**. All variants will be used. **Place #0** places only the variant you are looking at.
-2. Choose a biome, for example `biomes/starter.json`.
+2. Choose a biome, for example **Rolling hills**.
 3. Type `1` under **Chance per chunk** and `2` under **Density per chunk**. That gives two trees in every chunk, a square of 16 by 16 blocks.
 4. Look at the result on the piece of land, then click **Add placement**.
-5. Open **3D world**. Type `1` in **X** and `-1` in **Z** beside **MCA region**, a place where the biome `starter` has most of the land.
+5. Open **Views → 3D world**. This biome has most of the first piece of land. Scroll to come closer.
 
 Everything about the placement, from chance to steep ground and water, is on [Objects](/iris/studio/54-objects#place-an-object-in-a-biome). The **Placement** tab also lists where the recipe is used, and how many blocks of each kind the variant has. Click a block to highlight it in the preview.
 
@@ -122,6 +122,7 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | [**Steps**](#steps) | Stairs, straight or winding | The way up to anything |
 | [**Building**](#building) | A whole house or tower | Villages |
 | [**Blocks**](#blocks) | Single blocks where you want them | Signposts, benches, lamps |
+| [**Drawing**](/iris/studio/63b-generated-structures#draw-a-building-block-by-block) | Layers that you draw from above | Statues, a keep that bends to one side |
 | [**Alternatives**](#alternatives) | One of several parts, drawn for each variant | Objects that differ in more than size |
 | **Group** | Nothing of its own. It holds other parts | Moving several parts together |
 | **Snippet** | A part that is saved as a file of its own | One part shared by many recipes, see [Snippets](/iris/24-pack-mods-snippets) |
@@ -166,7 +167,7 @@ Five trunks with a crown that has a **Chance** of 0.5.
 
 ### Numbers
 
-Behind almost every number is a pencil. It opens the other ways to write it: a range that is drawn again for every copy, a curve, or a param that several numbers share. How the panel works is on [Object designer](/iris/studio/55-object-designer#numbers-ranges-and-curves).
+Behind almost every number is a pencil. It opens the other ways to write it: a range that is drawn again for every copy, a curve, or a param that several numbers share. How the panel works is on [Recipe editor](/iris/studio/55-object-designer#numbers-ranges-and-curves).
 
 Angles are in degrees. For directions, 0 is south, 90 east, 180 north and 270 west. For **Pitch**, 90 is straight up, 0 level and -90 straight down. The front of an object looks south, and the placement turns the whole object.
 
@@ -483,7 +484,7 @@ A straight wall that runs from side to side.
 | **Length** | Blocks from end to end | 9, up to 64 | |
 | **Height** | Blocks from bottom to top, without battlements | 4, up to 64 | |
 | **Thickness** | Blocks from front to back | 1 | 3 or more leaves a walk behind battlements |
-| **Openings** | Gates and windows | none | Each has **Count** (1), **Width** (1), **Height** (2), **Sill** (1 block of wall below it, 0 for a doorway), **Arched** and **Filled** with the role `window` |
+| **Openings** | Gates and windows | none | Each has **Count** (1), **Width** (1), **Height** (2), **Sill** (1 block of wall below it, 0 for a doorway), **Shape** (`SQUARE`, `ARCHED`, `POINTED` or `ROUND`) and **Filled** with the role `window` |
 | **Battlements** | Puts battlements on top | off | |
 | **Coping** | Covers the top with a ledge of the role `trim` | off | |
 | **Pillars** | Blocks from one pillar in front of the wall to the next | none | |
@@ -557,7 +558,7 @@ Single blocks around the spot, for things no shape makes. You see each entry fro
 | **Turn** | Degrees it is turned clockwise | 0 |
 | **Upper** | Puts a slab, stair or trapdoor in the upper half | off |
 
-![A lamp post, a bench and three barrels](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-blocks.webp)
+![A lamp post, a bench, and two barrels with a flower pot](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-blocks.webp)
 
 What a fixture can hold is listed under [Loot, spawners, signs and markers](/iris/17-procedural-objects#loot-spawners-signs-and-markers).
 
@@ -608,7 +609,7 @@ A whole house or tower with walls, floors, stairs, rooms, windows, doors, a roof
 
 | **Taper** 0, 0.5, 1 | **Crown** 0, 1 |
 |---|---|
-| ![Three towers that get narrower toward the top](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-building-taper.webp) | ![A round tower, and one with a wider top floor](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-building-crown.webp) |
+| ![A house with straight walls, and two that get narrower toward the top](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-building-taper.webp) | ![A round tower, and one with a wider top floor](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-building-crown.webp) |
 
 | **Turret** 0, 1 | **Bay** 2, 3, 5 |
 |---|---|
@@ -620,7 +621,7 @@ A whole house or tower with walls, floors, stairs, rooms, windows, doors, a roof
 
 Windows, doors, rooms and furniture have settings of their own. [Procedural buildings](/iris/17c-procedural-buildings) lists them, with a cottage to copy.
 
-> The sketch in the browser shows size, walls, windows and roof of a building. It draws stairs, slabs, fences and doors as whole blocks, and leaves out rooms, furniture, stairs, porches, balconies, dormers and other parts that stick out. In the desktop app, or with a [paired one](/iris/studio/73-desktop-app), **Generate variants** builds the real model with Iris.
+> The sketch in the browser shows a building from the outside. It leaves out rooms and furniture. In the desktop app, or in a [browser linked to it](/iris/studio/73-desktop-app#share-the-preview-with-the-browser), **Generate variants** builds the whole house with Iris.
 {.is-info}
 
 ## Alternatives
@@ -649,7 +650,7 @@ The pencil beside a role renames it everywhere in the recipe. The three dots sho
 
 ### Mix blocks with a palette
 
-A palette here works as in [Palettes](/iris/studio/53-palettes): each block has a weight, a noise style lays the pattern, and the zoom sets its size.
+A palette here works as in [Materials](/iris/studio/53-palettes): each block has a weight, a noise style lays the pattern, and the zoom sets its size.
 
 The style `STATIC` scatters the blocks, and others such as `SIMPLEX` make soft areas. For **Bands**, use a wide style such as `SIMPLEX`, so each layer is one block.
 

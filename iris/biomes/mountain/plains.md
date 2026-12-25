@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Plains"
 description: "Iris biome atlas entry for mountain/plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-24T23:45:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -26,9 +26,9 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 ## Shared terrain
 
-The terrain generators use `surfaceDetail: 0.5` to smooth small surface variations. See [Generators and noise](/iris/14-generators-noise).
+`upland` makes broad level shelves with small bumps. See [Generators and noise](/iris/14-generators-noise).
 
-Both packs use the same generator links: `mountain` (45..53); combined authored contribution `45..53` blocks relative to fluid height.
+Both packs use the same generator links: `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
 Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
@@ -39,9 +39,9 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 
 | Biome | Treatment | Amplitude | Horizontal / vertical scale | Crack depth / width / scale | Slope start / full | Density noise / Crack noise |
 |---|---|---:|---|---|---|---|
-| `mountain/plains` | Hills | 22 | 256 / 30 | None | 0.18 / 0.5 | `PERLIN` / None |
-| `mountain/mplain-extended` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
-| `mountain/plain-extended` | Forest | 30 | 280 / 36 | None | 0.2 / 0.55 | `PERLIN` / None |
+| `mountain/plains` | Hills | 22 | 256 / 30 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `mountain/mplain-extended` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
+| `mountain/plain-extended` | Forest | 30 | 280 / 36 | None | 1 / 1.6 | `SIMPLEX` / None |
 
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
@@ -68,7 +68,7 @@ Underworld keeps the terrain links but uses its Nether derivative, materials, ob
 This child-only biome is selected from `mountain/plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
 
-**Shared terrain:** `smooth-dunes` (50..70), `mountain` (1..5); combined authored contribution `51..75` blocks relative to fluid height.
+**Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/oak/truegeneric1`, `trees/oak/truegeneric3`, `trees/oak/truegeneric4`, `trees/oak/truegeneric5`. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 6 more.
 - **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:blackstone`; 1 block(s): `minecraft:blackstone`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/basalt/trees/oak/truegeneric1`, `underworld/basalt/trees/oak/truegeneric3`, `underworld/basalt/trees/oak/truegeneric4`, `underworld/basalt/trees/oak/truegeneric5`. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
@@ -78,7 +78,7 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 This child-only biome is selected from `mountain/plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
 
-**Shared terrain:** `smooth-dunes` (50..70), `mountain` (1..5); combined authored contribution `51..75` blocks relative to fluid height.
+**Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 3 object placement rule(s) drawing from 23 object key(s), including `trees/oak/truegeneric1`, `trees/oak/truegeneric3`, `trees/oak/truegeneric4`, `trees/oak/truegeneric5`, `trees/oak/lponderosa1`, `trees/oak/lponderosa2`, `trees/oak/lponderosa3`, and 16 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 8 more.
 - **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:blackstone`; 1 block(s): `minecraft:blackstone`; 3 object placement rule(s) drawing from 23 object key(s), including `underworld/basalt/trees/oak/truegeneric1`, `underworld/basalt/trees/oak/truegeneric3`, `underworld/basalt/trees/oak/truegeneric4`, `underworld/basalt/trees/oak/truegeneric5`, `underworld/basalt/trees/oak/lponderosa1`, `underworld/basalt/trees/oak/lponderosa2`, `underworld/basalt/trees/oak/lponderosa3`, and 16 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:air`.
