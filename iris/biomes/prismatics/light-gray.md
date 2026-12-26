@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B3B8BB` | `#CBCED0` | `#8B9498` | `#3C4043` | `#A6B0AF` | `#929E9E` |
-| Underworld | `#141111` | `#687075` | `#B04418` | `#5C2118` | `#5B504B` | `#6E655F` |
+| Overworld | `#B3B8BB` | `#CBCED0` | `#8B9498` | `#3C4043` | `#A6B0AF` | `#D2DCDC` |
+| Underworld | `#141111` | `#687075` | `#B04418` | `#5C2118` | `#A6B0AF` | `#D2DCDC` |
 
 ## Procedural objects
 
@@ -70,7 +70,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Trees | `procedural/trees/prismatics/balanced-stones`, `procedural/trees/prismatics/pebble-stack` |
+| Trees | `procedural/trees/prismatics/stacked-pale-oak`, `procedural/trees/prismatics/young-stacked-pale-oak` |
 | Rocks | `procedural/rocks/prismatic/light-gray-rubble` |
 | Remains | `procedural/remains/dry-ribs` |
 

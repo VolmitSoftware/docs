@@ -130,7 +130,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 | `mesa/shore/beach` | Overworld | `#D7B6A4` | `#F0D1B7` | `#A77F68` | `#573F31` | `#BAA75F` | `#A99049` |
 | `mushroom/shore/beach` | Overworld | `#C1BFE7` | `#DCD4F1` | `#A8ADDD` | `#595C7D` | `#B1AAD8` | `#C7B7E8` |
 | `ocean/shore/beach` | Overworld | `#96C0E5` | `#C4DCE9` | `#539DBA` | `#205568` | `#9DBB67` | `#81A753` |
-| `prismatics/shore` | Overworld | `#B0D0DF` | `#D2E7F3` | `#86C3D1` | `#37585F` | `#8DC7C6` | `#75B4B9` |
+| `prismatics/shore` | Overworld | `#B0D0DF` | `#D2E7F3` | `#86C3D1` | `#37585F` | `#8DC7C6` | `#A5E2E4` |
 | `savanna/shore/beach` | Overworld | `#97C5DE` | `#E6DEC4` | `#61B9B7` | `#29605F` | `#C8BD6B` | `#B2A350` |
 | `swamp/shore/beach` | Overworld | `#8FAFAD` | `#A8C2B1` | `#6C6F4D` | `#35371F` | `#88874C` | `#757944` |
 | `temperate/shore/beach` | Overworld | `#98C4E4` | `#C8E1EA` | `#5FACBD` | `#25555F` | `#ACBA6E` | `#94A860` |
@@ -148,7 +148,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 | `mesa/shore/beach` | Underworld | `#161212` | `#745B54` | `#BA4C0F` | `#4F1A12` | `#605450` | `#605753` |
 | `mushroom/shore/beach` | Underworld | `#191415` | `#60607F` | `#A74A26` | `#531F15` | `#5F514E` | `#645A57` |
 | `ocean/shore/beach` | Underworld | `#191515` | `#45657A` | `#C7552C` | `#521F13` | `#584C47` | `#706762` |
-| `prismatics/shore` | Underworld | `#161312` | `#47636A` | `#C25B2C` | `#4A1E17` | `#5E524F` | `#5E5451` |
+| `prismatics/shore` | Underworld | `#161312` | `#47636A` | `#C25B2C` | `#4A1E17` | `#8DC7C6` | `#A5E2E4` |
 | `savanna/shore/beach` | Underworld | `#181313` | `#42696E` | `#C34613` | `#4C1712` | `#554947` | `#605754` |
 | `swamp/shore/beach` | Underworld | `#181514` | `#5C5B4E` | `#A6511D` | `#5D2514` | `#5C504C` | `#6C635E` |
 | `temperate/shore/beach` | Underworld | `#191515` | `#436877` | `#B75926` | `#58210F` | `#615351` | `#615A56` |
@@ -188,7 +188,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `ocean/shore/beach` | Undergrowth | `procedural/undergrowth/shore/driftwood` |
 |  | Rocks | `procedural/rocks/coast/beach-stones`, `procedural/rocks/coast/sea-stack` |
 |  | Remains | `procedural/remains/whale-bones`, `procedural/remains/washed-up-cargo` |
-| `prismatics/shore` | Trees | `procedural/trees/prismatics/pebble-stack`, `procedural/trees/prismatics/balanced-stones` |
+| `prismatics/shore` | Trees | `procedural/trees/prismatics/young-stacked-pale-oak`, `procedural/trees/prismatics/stacked-pale-oak` |
 |  | Rocks | `procedural/rocks/prismatic/`: `black-rubble`, `blue-rubble`, `brown-rubble`, `cyan-rubble`, `gray-rubble`, `green-rubble`, `light-blue-rubble`, `light-gray-rubble`, `lime-rubble`, `magenta-rubble`, `orange-rubble`, `pink-rubble`, `purple-rubble`, `red-rubble`, `white-rubble`, `yellow-rubble` |
 |  | Crystals | `procedural/crystals/prismatic/`: `black-shards`, `blue-shards`, `brown-shards`, `cyan-shards`, `gray-shards`, `green-shards`, `light-blue-shards`, `light-gray-shards`, `lime-shards`, `magenta-shards`, `orange-shards`, `pink-shards`, `purple-shards`, `red-shards`, `white-shards`, `yellow-shards` |
 | `savanna/shore/beach` | Undergrowth | `procedural/undergrowth/shore/driftwood` |

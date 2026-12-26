@@ -361,7 +361,7 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 | `prismatics/gray` | `trees/prismatics/smoke-plume`, `trees/prismatics/smoke-wisp` |
 | `prismatics/green` | `trees/prismatics/fiddlehead`, `trees/prismatics/fiddlehead-sprout` |
 | `prismatics/light-blue` | `trees/prismatics/ice-fountain`, `trees/prismatics/ice-spurt` |
-| `prismatics/light-gray`, `prismatics/shore` | `trees/prismatics/balanced-stones`, `trees/prismatics/pebble-stack` |
+| `prismatics/light-gray`, `prismatics/shore` | `trees/prismatics/stacked-pale-oak`, `trees/prismatics/young-stacked-pale-oak` |
 | `prismatics/lime` | `trees/prismatics/bubble-tree`, `trees/prismatics/bubble-sprout` |
 | `prismatics/magenta` | `trees/prismatics/quill-plume`, `trees/prismatics/quill-shoot` |
 | `prismatics/orange` | `trees/prismatics/flame-tulip`, `trees/prismatics/tulip-bud` |
@@ -440,7 +440,7 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 | `terralost/alpine-highlands` | `trees/terralost/upturned-fir`, `trees/terralost/young-upturned-fir`, `trees/terralost/silver-snag` |
 | `terralost/amethyst-canyon` | `trees/terralost/geode-clasper`, `trees/terralost/violet-tree-fern`, `trees/terralost/amethyst-strangler` |
 | `terralost/amethyst-rainforest` | `trees/terralost/amethyst-strangler`, `trees/terralost/tiered-kapok`, `trees/terralost/violet-tree-fern` |
-| `terralost/ancient-sands` | `trees/terralost/welwitschia`, `trees/terralost/petrified-tree` |
+| `terralost/ancient-sands` | `trees/terralost/welwitschia`, `trees/terralost/weathered-logs` |
 
 ### Tropical
 

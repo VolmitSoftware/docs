@@ -70,7 +70,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Trees | `procedural/trees/terralost/welwitschia`, `procedural/trees/terralost/petrified-tree` |
+| Trees | `procedural/trees/terralost/welwitschia`, `procedural/trees/terralost/weathered-logs` |
 | Rocks | `procedural/rocks/red-desert/window-arch`; `procedural/rocks/desert/hoodoos` |
 | Ground | `procedural/ground/desert-pavement` |
 | Remains | `procedural/remains/overgrown-bones`, `procedural/remains/red-sphinx` |

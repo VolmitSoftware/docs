@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#E1D5A4` | `#F3EECC` | `#D7BC5C` | `#62541E` | `#D9C968` | `#D2B650` |
-| Underworld | `#161313` | `#746534` | `#AB5320` | `#511812` | `#564B47` | `#726964` |
+| Overworld | `#E1D5A4` | `#F3EECC` | `#D7BC5C` | `#62541E` | `#D9C968` | `#FFE24A` |
+| Underworld | `#161313` | `#746534` | `#AB5320` | `#511812` | `#D9C968` | `#FFE24A` |
 
 ## Procedural objects
 
