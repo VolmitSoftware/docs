@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Lime"
 description: "Iris biome atlas entry for prismatics/lime in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:lime_concrete_powder`; 4-8 block(s): `minecraft:lime_concrete`. Wall palette: `minecraft:lime_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_lime`.
+- **Surface:** 2-4 blocks: `minecraft:lime_concrete_powder`; 1 block: `minecraft:lime_stained_glass`; 2-4 blocks: `minecraft:moss_block`, `minecraft:lime_wool`; 1-2 blocks: `minecraft:lime_glazed_terracotta`; 1-3 blocks: `minecraft:lime_wool`; 1-2 blocks: `minecraft:lime_stained_glass`. Wall palette: `minecraft:moss_block`, `minecraft:lime_wool`, `minecraft:lime_stained_glass`.
+- **Ground cover:** `minecraft:moss_carpet`, `minecraft:lime_carpet`, `minecraft:lime_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_lime_f357be88`.
-- **Surface:** 2-3 block(s): `minecraft:warped_nylium`; 4-8 block(s): `minecraft:warped_nylium`. Wall palette: `minecraft:warped_nylium`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:warped_nylium`; 1 block: `minecraft:lime_stained_glass`; 2-4 blocks: `minecraft:lime_terracotta`, `minecraft:warped_nylium`; 1-2 blocks: `minecraft:lime_glazed_terracotta`; 1-3 blocks: `minecraft:lime_terracotta`; 1-2 blocks: `minecraft:lime_stained_glass`. Wall palette: `minecraft:lime_terracotta`, `minecraft:warped_nylium`, `minecraft:lime_stained_glass`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:twisting_vines_plant`, `minecraft:lime_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#C2D7A5` | `#DBEECC` | `#95BA5B` | `#40531F` | `#A5CE6F` | `#86BA58` |
+| Underworld | `#151111` | `#56683B` | `#A8411D` | `#5E1C13` | `#605250` | `#5C5552` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/bubble-tree`, `procedural/trees/prismatics/bubble-sprout` |
+| Rocks | `procedural/rocks/prismatic/lime-rubble` |
+| Crystals | `procedural/crystals/prismatic/lime-shards` |
 
 ## Children
 

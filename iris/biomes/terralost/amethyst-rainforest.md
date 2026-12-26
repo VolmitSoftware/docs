@@ -2,14 +2,12 @@
 title: "Biome Atlas — Amethyst Rainforest"
 description: "Iris biome atlas entry for terralost/amethyst-rainforest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `terralost/amethyst-rainforest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
-
-The large-tree placement uses `FAST_STILT` in both packs, with no random vertical translation. Underworld keeps its soul-material objects and block replacements.
 
 ## Selection and weighting
 
@@ -44,18 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `terralost_amethyst_rainforest1`, `terralost_amethyst_rainforest2`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:stone`, `minecraft:coarse_dirt`, `minecraft:diorite`; 2-4 block(s): `minecraft:dirt`; 1 block(s): `minecraft:stone`. Wall palette: none.
-- **Content:** 4 object placement rule(s) drawing from 39 object key(s), including `trees/mixed/amylarge1`, `trees/mixed/amylarge2`, `trees/mixed/amylarge3`, `trees/mixed/amylarge4`, `trees/mixed/amylarge5`, `trees/mixed/amylarge7`, `trees/mixed/amylarge8`, and 32 more. 2 decorator rule(s) using `minecraft:allium`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`.
+- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `terralost_amethyst_rainforest_lilac`, `terralost_amethyst_rainforest_violet`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:stone`, `minecraft:coarse_dirt`, `minecraft:diorite`; 2-4 blocks: `minecraft:dirt`; 1 block: `minecraft:stone`. Wall palette: none.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:lilac`, `minecraft:allium`, `minecraft:pink_petals`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`, `minecraft:small_amethyst_bud`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_terralost_amethyst_rainforest_56058a4a`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:quartz_block`; 2-4 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:basalt`. Wall palette: none.
-- **Content:** 4 object placement rule(s) drawing from 39 object key(s), including `underworld/soul/trees/mixed/amylarge1`, `underworld/soul/trees/mixed/amylarge2`, `underworld/soul/trees/mixed/amylarge3`, `underworld/soul/trees/mixed/amylarge4`, `underworld/soul/trees/mixed/amylarge5`, `underworld/soul/trees/mixed/amylarge7`, `underworld/soul/trees/mixed/amylarge8`, and 32 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
+- **Surface:** 1 block: `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:quartz_block`; 2-4 blocks: `minecraft:soul_soil`; 1 block: `minecraft:basalt`. Wall palette: none.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:soul_fire`, `minecraft:wither_rose`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `terralost_amethyst_rainforest_lilac` | `#C7C0F2` | `#E0D7F5` | `#8EA2DE` | `#475378` | `#6DA666` | `#A485DA` |
+| Overworld, `terralost_amethyst_rainforest_violet` | `#C2BDF2` | `#DCD4F4` | `#8D9EDD` | `#465078` | `#7FAA6B` | `#896ACE` |
+| Underworld | `#111B1F` | `#305162` | `#547B80` | `#263C43` | `#59696D` | `#778B90` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/terralost/amethyst-strangler`, `procedural/trees/terralost/tiered-kapok`, `procedural/trees/terralost/violet-tree-fern` |
+| Rocks | `procedural/rocks/jungle/root-gripped-boulder` |
+| Ground | `procedural/ground/moss-bed` |
+| Crystals | `procedural/crystals/geodes/geode`, `procedural/crystals/geodes/amethyst-seam` |
 
 ## Children
 

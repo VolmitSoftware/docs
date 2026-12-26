@@ -2,7 +2,7 @@
 title: "Crystalized Overgrown — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/crystalized-overgrown"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/crystalized-overgrown` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
 
 ## Named caves
 
@@ -32,16 +30,6 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 On Bukkit, use `/iris goto cave shapes/crystal/hanging-gardens` to visit this shape. Add `teleport=false` to print coordinates.
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/crystalized-overgrown-child` uses `procedural/crystals/carving/small-canopy-crystals`, `procedural/formations/carving/root-overhang`.
-
-
-- **Both packs** · `carving/crystalized-overgrown` uses `procedural/crystals/carving/canopy-crystals`, `procedural/formations/carving/root-overhang`.
-
-
 ## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
@@ -60,15 +48,39 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:moss_block`, `minecraft:azalea_leaves`. Decorator blocks: `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`, `minecraft:azalea_leaves`, `minecraft:cave_vines_plant`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 4 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:moss_block`, `minecraft:azalea_leaves`. Decorator blocks: `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`, `minecraft:azalea_leaves`, `minecraft:cave_vines_plant`. Registered biome: `overworld:carving_crystalized_overgrown`.
 
 The root and child also carry patchy ceiling leaf curtains, bounded berry-vine strands, hanging amethyst rosettes and small moss root overhangs. Curtains scale to 15–35% of the local opening with a ten-block cap; vines scale to 10–30% with a twelve-block cap. Ceiling rosettes are 7 to 10 blocks high in the root and 5 to 8 in the child, with chunk chance `0.16` and two attempts. Root overhangs use chance `0.07` and hang 7 to 10 blocks. The Overworld ceiling treatment remains one block thick.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:warped_wart_block`, `minecraft:weeping_vines_plant`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 4 more. Custom registered biome id: `underworld_carving_crystalized_overgrown_faafdba5`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:warped_wart_block`, `minecraft:weeping_vines_plant`. Registered biome: `underworld:underworld_carving_crystalized_overgrown_faafdba5`.
 
 Matching canopy rosettes use crying obsidian and Nether wart blocks. Warped-wart overhangs with shroomlights replace moss roots, and Nether canopy and vine materials retain the same scale limits.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/crystalized-overgrown` | Overworld | `#9783A5` | `#645274` | `#867DB6` | `#312A4D` | `#689A72` | `#528865` |
+| `carving/crystalized-overgrown-child` | Overworld | `#947C9C` | `#614C6C` | `#8272AA` | `#2F2446` | `#5F9472` | `#498365` |
+| `carving/crystalized-overgrown` | Underworld | `#10171A` | `#284C5B` | `#60959F` | `#274349` | `#67797C` | `#6D7F82` |
+| `carving/crystalized-overgrown-child` | Underworld | `#12191D` | `#284A5B` | `#609A9E` | `#283D43` | `#5A6C70` | `#7E9598` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/crystalized-overgrown` | Undergrowth | `procedural/undergrowth/cave/moss-pillows` |
+|  | Formations | `procedural/formations/carving/root-overhang` |
+|  | Crystals | `procedural/crystals/carving/canopy-crystals`; `procedural/crystals/geodes/amethyst-shards`, `procedural/crystals/geodes/geode` |
+| `carving/crystalized-overgrown-child` | Undergrowth | `procedural/undergrowth/cave/moss-pillows` |
+|  | Formations | `procedural/formations/carving/root-overhang` |
+|  | Crystals | `procedural/crystals/carving/small-canopy-crystals`; `procedural/crystals/geodes/amethyst-shards`, `procedural/crystals/geodes/geode` |
 
 ## Child and floating variants
 
@@ -76,7 +88,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/crystalized-overgrown-child` | Child-only | Crystalized Overgrown Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:moss_block`, `minecraft:azalea_leaves` | Underworld Crystalized Overgrown Child; `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` |
+| `carving/crystalized-overgrown-child` | Child-only | Crystalized Overgrown Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst` | Underworld Crystalized Overgrown Child; `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` |
 
 ## Inspect it in game
 

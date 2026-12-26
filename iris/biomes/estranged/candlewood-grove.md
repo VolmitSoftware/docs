@@ -2,20 +2,14 @@
 title: "Biome Atlas — Candlewood Grove"
 description: "Iris biome atlas entry for estranged/candlewood-grove in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/candlewood-grove` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/candlewood-grove` uses `procedural/trees/estranged/candlewood`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -52,18 +46,37 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `estranged_candlewood`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:cornflower`.
+- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `estranged_candlewood_grove`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:candle`, `minecraft:white_candle`, `minecraft:orange_candle`, `minecraft:wildflowers`, `minecraft:cornflower`, `minecraft:dandelion`, `minecraft:leaf_litter`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_candlewood_grove_27bd2635`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:candle`, `minecraft:red_candle`, `minecraft:orange_candle`, `minecraft:crimson_roots`, `minecraft:warped_fungus`, `minecraft:warped_roots`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B0B8E2` | `#DFD3B9` | `#5A8FA4` | `#214654` | `#8FB359` | `#8CC063` |
+| Underworld | `#092224` | `#210D25` | `#239D8B` | `#0A5253` | `#2E988D` | `#2B847D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/candlewood` |
+| Undergrowth | `procedural/undergrowth/temperate/bee-tree`, `procedural/undergrowth/temperate/mossy-log`, `procedural/undergrowth/temperate/bramble-thicket` |
+| Rocks | `procedural/rocks/woodland/outcrop` |
 
 ## Children
 

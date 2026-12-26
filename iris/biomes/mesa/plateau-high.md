@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Plateau High"
 description: "Iris biome atlas entry for mesa/plateau-high in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:badlands`; native-structure derivative `minecraft:badlands`; underground scatter `minecraft:badlands`, `minecraft:eroded_badlands`.
-- **Surface:** 5 block(s): `minecraft:red_terracotta`, `minecraft:terracotta`; 3-8 block(s): `minecraft:terracotta`; 2-8 block(s): `minecraft:orange_terracotta`; 1-8 block(s): `minecraft:white_terracotta`; 4-8 block(s): `minecraft:terracotta`; 3-8 block(s): `minecraft:yellow_terracotta`; 3-8 block(s): `minecraft:brown_terracotta`. Wall palette: none.
-- **Content:** 1 decorator rule(s) using `minecraft:tall_grass`.
+- **Minecraft identity:** derivative `minecraft:badlands`; native-structure derivative `minecraft:badlands`; custom identities `mesa_plateau_high`; underground scatter `minecraft:badlands`, `minecraft:eroded_badlands`.
+- **Surface:** 5 blocks: `minecraft:red_terracotta`, `minecraft:terracotta`; 3-8 blocks: `minecraft:terracotta`; 2-8 blocks: `minecraft:orange_terracotta`; 1-8 blocks: `minecraft:white_terracotta`; 4-8 blocks: `minecraft:terracotta`; 3-8 blocks: `minecraft:yellow_terracotta`; 3-8 blocks: `minecraft:brown_terracotta`. Wall palette: none.
+- **Ground cover:** `minecraft:short_dry_grass`, `minecraft:dead_bush`, `minecraft:stone_button`, `minecraft:pointed_dripstone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mesa_plateau_high_112cc4be`.
-- **Surface:** 5 block(s): `minecraft:nether_bricks`, `minecraft:netherrack`; 3-8 block(s): `minecraft:netherrack`; 2-8 block(s): `minecraft:magma_block`; 1-8 block(s): `minecraft:quartz_block`; 4-8 block(s): `minecraft:netherrack`; 3-8 block(s): `minecraft:glowstone`; 3-8 block(s): `minecraft:soul_soil`. Wall palette: none.
-- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`.
+- **Surface:** 5 blocks: `minecraft:nether_bricks`, `minecraft:netherrack`; 3-8 blocks: `minecraft:netherrack`; 2-8 blocks: `minecraft:magma_block`; 1-8 blocks: `minecraft:quartz_block`; 4-8 blocks: `minecraft:netherrack`; 3-8 blocks: `minecraft:glowstone`; 3-8 blocks: `minecraft:soul_soil`. Wall palette: none.
+- **Ground cover:** `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:basalt`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mesa/plateau-high` | Overworld | `#D4B1AC` | `#EFC7B8` | `#986F64` | `#4F362F` | `#B99964` | `#A9814D` |
+| `mesa/plateau-dirt-high` | Overworld | `#D1B8A9` | `#EAD3BC` | `#927763` | `#4B3B2E` | `#B8A461` | `#A68C4B` |
+| `mesa/plateau-high` | Underworld | `#171313` | `#735959` | `#AE4C15` | `#571D14` | `#524742` | `#655B58` |
+| `mesa/plateau-dirt-high` | Underworld | `#1A1515` | `#6F5D58` | `#CF4D13` | `#5D2C1C` | `#554A47` | `#675E5A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mesa/plateau-high` | Rocks | `procedural/rocks/mesa/window-arch`, `procedural/rocks/mesa/hoodoos` |
+|  | Remains | `procedural/remains/horned-skull` |
+| `mesa/plateau-dirt-high` | Trees | `procedural/trees/mesa/boojum-tree` |
+|  | Undergrowth | `procedural/undergrowth/hot/agave`, `procedural/undergrowth/hot/tumbleweed` |
+|  | Rocks | `procedural/rocks/mesa/balanced-rock` |
 
 ## Children
 
@@ -65,8 +88,8 @@ In that immediate child choice it contributes `3` of `4` slots (75.00%); later c
 
 **Shared terrain:** `badlands` (12..112); combined authored contribution `12..112` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:badlands` identity; surface 5 block(s): `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:dirt`; 3-8 block(s): `minecraft:terracotta`; 2-8 block(s): `minecraft:orange_terracotta`; 1-8 block(s): `minecraft:white_terracotta`; 4-8 block(s): `minecraft:terracotta`; 3-8 block(s): `minecraft:yellow_terracotta`; 3-8 block(s): `minecraft:brown_terracotta`; 1 object placement rule(s) drawing from 3 object key(s), including `trees/acacia/vexed1`, `trees/acacia/vexed2`, `trees/acacia/vexed3`. 1 decorator rule(s) using `minecraft:tall_grass`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 5 block(s): `minecraft:basalt`, `minecraft:blackstone`; 3-8 block(s): `minecraft:netherrack`; 2-8 block(s): `minecraft:magma_block`; 1-8 block(s): `minecraft:quartz_block`; 4-8 block(s): `minecraft:netherrack`; 3-8 block(s): `minecraft:glowstone`; 3-8 block(s): `minecraft:soul_soil`; 1 object placement rule(s) drawing from 3 object key(s), including `underworld/basalt/trees/acacia/vexed1`, `underworld/basalt/trees/acacia/vexed2`, `underworld/basalt/trees/acacia/vexed3`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`.
+- **Overworld:** `minecraft:badlands` identity; surface 5 blocks: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:dirt`; 3-8 blocks: `minecraft:terracotta`; 2-8 blocks: `minecraft:orange_terracotta`; 1-8 blocks: `minecraft:white_terracotta`; 4-8 blocks: `minecraft:terracotta`; 3-8 blocks: `minecraft:yellow_terracotta`; 3-8 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:wildflowers`, `minecraft:dead_bush`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 5 blocks: `minecraft:basalt`, `minecraft:blackstone`; 3-8 blocks: `minecraft:netherrack`; 2-8 blocks: `minecraft:magma_block`; 1-8 blocks: `minecraft:quartz_block`; 4-8 blocks: `minecraft:netherrack`; 3-8 blocks: `minecraft:glowstone`; 3-8 blocks: `minecraft:soul_soil`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:basalt`, `minecraft:fire`.
 
 ## Floating variants
 

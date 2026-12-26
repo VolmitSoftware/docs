@@ -2,19 +2,13 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/sculk-cathedral` is selected through dimension `subterrainFeatures` in both built-in packs. A tall, irregular dark chamber opens around uneven stone banks. Creeping sculk, small amethyst clusters, pale mushrooms and hanging roots decorate its exposed surfaces.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/sculk-cathedral` uses `procedural/formations/carving/sculk-fragments`, `procedural/fungi/carving/pale-fungi`, `procedural/crystals/carving/amethyst-clumps`, `procedural/crystals/carving/hanging-amethyst`.
 
 ## Selection and shape
 
@@ -80,3 +74,22 @@ On Bukkit-family servers:
 ```
 
 Generate fresh chunks to see the configured room. See [Authored Subterrain Features](/iris/15b-subterrain-features) for room settings and [Procedural Objects](/iris/17-procedural-objects) for formation settings.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#10171A` | `#102A31` | `#247F88` | `#0C293C` | `#447D78` | `#43867E` |
+| Underworld | `#10171A` | `#102A31` | `#247F88` | `#0C293C` | `#447D78` | `#43867E` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Fungi | `procedural/fungi/carving/pale-fungi` |
+| Formations | `procedural/formations/carving/sculk-fragments` |
+| Crystals | `procedural/crystals/carving/amethyst-clumps`, `procedural/crystals/carving/hanging-amethyst` |

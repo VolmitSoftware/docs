@@ -2,7 +2,7 @@
 title: "Mushroom Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for mushroom/sea/ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -27,11 +27,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:clay`, `minecraft:stone`, `minecraft:cobblestone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, and 6 more. Decorator blocks: `minecraft:seagrass`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Object set: `trees/mushroom/lumo1`, `trees/mushroom/lumo2`, `trees/mushroom/lumo3`, `trees/mushroom/lumo4`, `trees/mushroom/lumo5`, `trees/mushroom/lumo6`, `trees/mushroom/lumo7`, `trees/mushroom/lumo8`, and 2 more.
+Derivative `minecraft:ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:clay`, `minecraft:stone`, `minecraft:cobblestone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, and 3 more. Decorator blocks: `minecraft:seagrass`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Registered biome: `overworld:mushroom_sea_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:polished_blackstone_brick_slab`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/trees/mushroom/lumo1`, `underworld/basalt/trees/mushroom/lumo2`, `underworld/basalt/trees/mushroom/lumo3`, `underworld/basalt/trees/mushroom/lumo4`, `underworld/basalt/trees/mushroom/lumo5`, `underworld/basalt/trees/mushroom/lumo6`, `underworld/basalt/trees/mushroom/lumo7`, `underworld/basalt/trees/mushroom/lumo8`, and 2 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_mushroom_sea_ocean_28dae2d5`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_mushroom_sea_ocean_28dae2d5`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B2B3DD` | `#CEC7E7` | `#7170AB` | `#3A3961` | `#AB9CC8` | `#BDA6D4` |
+| Underworld | `#181313` | `#5E5B7F` | `#BC4823` | `#542315` | `#524743` | `#756A67` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/mushroom/sea-bell` |
+| Rocks | `procedural/rocks/seabed/seabed-stones`; `procedural/rocks/coast/sea-stack` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

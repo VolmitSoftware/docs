@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Forest"
 description: "Iris biome atlas entry for tundra/forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,17 +46,44 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tundra_forest`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 5 object placement rule(s) drawing from 38 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `trees/spruce/levergreen1`, `trees/spruce/levergreen2`, `trees/spruce/levergreen3`, and 31 more. 5 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:bush`, `minecraft:air`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:moss_carpet`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:sweet_berry_bush`, `minecraft:large_fern`, `minecraft:brown_mushroom`, `minecraft:leaf_litter`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_forest_bd598b3e`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:basalt`, `minecraft:soul_sand`; 3-5 block(s) at slope >= 5.3: `minecraft:soul_soil`, `minecraft:soul_sand`; 1 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 5 object placement rule(s) drawing from 38 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/levergreen2`, `underworld/soul/trees/spruce/levergreen3`, and 31 more. 6 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:air`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:basalt`, `minecraft:soul_sand`; 3-5 blocks at slope >= 5.3: `minecraft:soul_soil`, `minecraft:soul_sand`; 1 block: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:warped_fungus`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tundra/forest` | Overworld | `#85AECA` | `#AEC7D4` | `#4C7E85` | `#1A3D42` | `#639C6F` | `#45805B` |
+| `tundra/forest-extended-cliffs` | Overworld | `#89B1C8` | `#B1CBD4` | `#568486` | `#204042` | `#779E74` | `#57845F` |
+| `tundra/forest` | Underworld | `#10171B` | `#1D4948` | `#64959B` | `#233B42` | `#718289` | `#7E9396` |
+| `tundra/forest-extended-cliffs` | Underworld | `#11181D` | `#1E4A47` | `#639395` | `#213A3C` | `#5C6B6F` | `#728588` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tundra/forest` | Trees | `procedural/trees/tundra/black-spruce`, `procedural/trees/tundra/leaning-black-spruce`, `procedural/trees/tundra/black-spruce-clump` |
+|  | Undergrowth | `procedural/undergrowth/tundra/spruce-thicket` |
+|  | Rocks | `procedural/rocks/taiga/outcrop` |
+|  | Ground | `procedural/ground/scree` |
+|  | Remains | `procedural/remains/supply-cache` |
+| `tundra/forest-extended-cliffs` | Trees | `procedural/trees/tundra/`: `black-spruce`, `leaning-black-spruce`, `black-spruce-clump`, `pistolbutt-spruce` |
+|  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump` |
+|  | Rocks | `procedural/rocks/highland/slate-fins`, `procedural/rocks/highland/crag` |
+|  | Ground | `procedural/ground/scree` |
 
 ## Children
 
@@ -67,8 +94,8 @@ In that immediate child choice it contributes `1` of `4` slots (25.00%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:windswept_hills` identity; surface 3-5 block(s) at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.2: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 54 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, and 47 more. 5 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:poppy`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:bush`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 3-5 block(s) at slope >= 6.9: `minecraft:basalt`, `minecraft:soul_sand`; 3-5 block(s) at slope >= 5.2: `minecraft:soul_soil`, `minecraft:soul_sand`; 1 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 7 object placement rule(s) drawing from 54 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, and 47 more. 6 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:air`.
+- **Overworld:** `minecraft:windswept_hills` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.2: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:fern`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:bush`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:basalt`, `minecraft:soul_sand`; 3-5 blocks at slope >= 5.2: `minecraft:soul_soil`, `minecraft:soul_sand`; 1 block: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:polished_blackstone_button`, `minecraft:soul_fire`.
 
 ## Floating variants
 

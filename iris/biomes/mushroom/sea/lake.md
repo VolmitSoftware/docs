@@ -2,7 +2,7 @@
 title: "Mushroom Lake — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for mushroom/sea/lake"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -27,11 +27,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:mushroom_fields`; vanilla derivative `minecraft:mushroom_fields`. Primary sea palette: `minecraft:mycelium`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`, `minecraft:air`, `minecraft:cobblestone_slab`. Decorator blocks: `minecraft:stone_button`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`. Object set: `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, `trees/mushroom/mushclut8`, and 7 more.
+Derivative `minecraft:mushroom_fields`; vanilla derivative `minecraft:mushroom_fields`. Primary sea palette: `minecraft:mycelium`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`. Decorator blocks: `minecraft:stone_button`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:seagrass`, `minecraft:sea_pickle`, `minecraft:lily_pad`. Registered biome: `overworld:mushroom_sea_lake`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:gravel`, `minecraft:blackstone`, `minecraft:air`, `minecraft:blackstone_slab`. Decorator blocks: `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:air`. Object set: `underworld/basalt/trees/mushroom/mushclut1`, `underworld/basalt/trees/mushroom/mushclut2`, `underworld/basalt/trees/mushroom/mushclut3`, `underworld/basalt/trees/mushroom/mushclut4`, `underworld/basalt/trees/mushroom/mushclut5`, `underworld/basalt/trees/mushroom/mushclut6`, `underworld/basalt/trees/mushroom/mushclut7`, `underworld/basalt/trees/mushroom/mushclut8`, and 7 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_mushroom_sea_lake_afc4d022`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:gravel`, `minecraft:blackstone`. Decorator blocks: `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:brown_mushroom`, `minecraft:dead_brain_coral`, `minecraft:dead_horn_coral`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_mushroom_sea_lake_afc4d022`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#C0B2DF` | `#DAC7E7` | `#977FB9` | `#524168` | `#B398C5` | `#C9A5D3` |
+| Underworld | `#161212` | `#68587C` | `#CD692E` | `#59261C` | `#605550` | `#6A625D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/mushroom/sea-bell` |
+| Rocks | `procedural/rocks/seabed/seabed-stones` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Rainforest Hills"
 description: "Iris biome atlas entry for tropical/rainforest-hills in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stripped_jungle_wood`, `minecraft:jungle_leaves`.
-- **Content:** 6 object placement rule(s) drawing from 37 object key(s), including `clutter/bincluster1`, `trees/jungle/cocogeneric2`, `trees/jungle/cocogeneric3`, `trees/jungle/cocogeneric4`, `trees/jungle/cocogeneric5`, `trees/jungle/spire1`, `trees/jungle/spire2`, and 30 more. 5 decorator rule(s) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:jungle_leaves`, `minecraft:fern`, `minecraft:jungle_sapling`, `minecraft:dead_bush`.
+- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `tropical_rainforest_hills`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stripped_jungle_wood`, `minecraft:jungle_leaves`.
+- **Ground cover:** `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:jungle_sapling`, `minecraft:blue_orchid`, `minecraft:leaf_litter`, `minecraft:jungle_wood`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:crimson_forest`; native-structure derivative `minecraft:crimson_forest`; custom identities `underworld_tropical_rainforest_hills_d8d03778`.
-- **Surface:** 1 block(s): `minecraft:crimson_nylium`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:stripped_crimson_hyphae`, `minecraft:nether_wart_block`.
-- **Content:** 6 object placement rule(s) drawing from 37 object key(s), including `underworld/crimson/clutter/bincluster1`, `underworld/crimson/trees/jungle/cocogeneric2`, `underworld/crimson/trees/jungle/cocogeneric3`, `underworld/crimson/trees/jungle/cocogeneric4`, `underworld/crimson/trees/jungle/cocogeneric5`, `underworld/crimson/trees/jungle/spire1`, `underworld/crimson/trees/jungle/spire2`, and 30 more. 6 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:stripped_crimson_hyphae`, `minecraft:nether_wart_block`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:crimson_hyphae`.
 - **Entity spawners:** `nether/surface/crimson-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#82C2DC` | `#B8DBD8` | `#4BA493` | `#2F685D` | `#63A32E` | `#438825` |
+| Underworld | `#330205` | `#391108` | `#C0442F` | `#651812` | `#982C3B` | `#912334` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/tropical/cecropia`, `procedural/trees/tropical/walking-palm` |
+| Undergrowth | `procedural/undergrowth/tropical/taro`, `procedural/undergrowth/tropical/melon-patch` |
+| Rocks | `procedural/rocks/jungle/split-boulder`, `procedural/rocks/jungle/jungle-stones`, `procedural/rocks/jungle/karst-tower` |
+| Remains | `procedural/remains/jungle-cache` |
 
 ## Children
 

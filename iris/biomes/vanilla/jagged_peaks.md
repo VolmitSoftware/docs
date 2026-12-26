@@ -2,7 +2,7 @@
 title: "Biome Atlas — Jagged Peaks"
 description: "Iris biome atlas entry for vanilla/jagged_peaks in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,34 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:jagged_peaks`; native-structure derivative `minecraft:jagged_peaks`; custom identities `jagged_peaks`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:blue_ice`, `minecraft:packed_ice`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Minecraft identity:** derivative `minecraft:jagged_peaks`; native-structure derivative `minecraft:jagged_peaks`; custom identities `vanilla_jagged_peaks`.
+- **Surface:** 1-3 blocks at slope <= 2.4: `minecraft:snow_block`; 2-4 blocks: `minecraft:stone`, `minecraft:packed_ice`, `minecraft:andesite`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_vanilla_jagged_peaks_f101a2c2`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 1-3 blocks at slope <= 2.4: `minecraft:basalt`, `minecraft:smooth_basalt`; 2-4 blocks: `minecraft:basalt`, `minecraft:smooth_basalt`, `minecraft:gravel`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:smooth_basalt`, `minecraft:blackstone`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A7B9EC` | `#C7D9F0` | `#628DBB` | `#1E3B5A` | `#80B497` | `#60A17B` |
+| Underworld | `#2D0A0A` | `#3A151B` | `#D15018` | `#70270F` | `#844420` | `#843D27` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/frost/outcrop`; `procedural/rocks/highland/needles` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Ice Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ice: seven child caves with frozen lakes, crevasses, icefalls and a buried hall"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -79,18 +79,6 @@ A child inherits the [cave pool](/iris/36b-river-policy#cavepools) and [crevasse
 
 Overworld pools hold water and Underworld pools hold lava. The root tries a crevasse in 16% of chunks and `carving/ice/crevasse-field` tries one in every chunk. Most tries find no room for a full crack.
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/ice` uses `procedural/crystals/carving/shattered-ice`, `procedural/formations/carving/icicles`.
-- **Both packs** · `carving/ice/frozen-lake` uses `procedural/crystals/carving/hanging-ice-splinters`, `procedural/formations/carving/ice-fragments`.
-- **Both packs** · `carving/ice/crevasse-field` uses `procedural/formations/carving/ice-fragments`, `procedural/crystals/carving/hanging-ice-splinters`.
-- **Both packs** · `carving/ice/ice-forest` uses `procedural/crystals/carving/shattered-ice`, `procedural/formations/carving/icicles`.
-- **Both packs** · `carving/ice/frozen-falls` uses `procedural/formations/ice/hanging-icefall`, `procedural/formations/ice/rising-icefall`.
-- **Both packs** · `carving/ice/needle-thicket` uses `procedural/crystals/carving/shattered-ice`, `procedural/crystals/carving/hanging-ice-splinters`.
-- **Both packs** · `carving/ice/rime-garden` uses `procedural/fungi/carving/rime-caps`, `procedural/formations/carving/ice-fragments`.
-
 ## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
@@ -114,7 +102,7 @@ The children use `noise/ice/shallow`, which has the same density settings from Y
 
 ## Overworld treatment
 
-Derivative `minecraft:ice_caves`; vanilla derivative `minecraft:ice_caves`. Primary cave palette: `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:calcite`, `minecraft:blue_ice`. Decorator blocks: `minecraft:snow`, `minecraft:icicle`, `minecraft:ice_crystal`. Registered biome id: `overworld:ice_galleries`.
+Derivative `minecraft:ice_caves`; vanilla derivative `minecraft:ice_caves`. Primary cave palette: `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:calcite`, `minecraft:blue_ice`. Decorator blocks: `minecraft:snow`, `minecraft:icicle`, `minecraft:ice_crystal`. Registered biome: `overworld:ice_galleries`.
 
 Icicles, ice crystals, brittle ice, ice bricks and snow bricks are Minecraft 26.4 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table removes icicles and ice crystals and uses ice, packed ice, snow and quartz for the others.
 
@@ -122,11 +110,54 @@ Ten ore passes for coal, iron, copper, gold, redstone, lapis and diamond are lim
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:diorite_wall`, `minecraft:soul_fire`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome id: `underworld:underworld_ice_galleries`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:diorite_wall`, `minecraft:soul_fire`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_ice_galleries`.
 
 ## Ecology
 
 Overworld inherits the native `minecraft:ice_caves` spawn table and Underworld inherits `minecraft:soul_sand_valley`. In Underworld, `carving/ice/buried-hall` also uses the `carving/buried-hall` spawner for skeletons and endermen. It caps each chunk at three entities and allows one attempt per chunk every 40 seconds at light levels `0..7`. Minecraft controls population limits, light, placement and spawning conditions.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/ice` | Overworld | `#8FB6D8` | `#8FB6D8` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/frozen-lake` | Overworld | `#9CC4E6` | `#9CC4E6` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/crevasse-field` | Overworld | `#B8D3EA` | `#B8D3EA` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/ice-forest` | Overworld | `#A9D2E0` | `#A9D2E0` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/frozen-falls` | Overworld | `#7FB3E6` | `#7FB3E6` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/needle-thicket` | Overworld | `#7D9FE0` | `#7D9FE0` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/rime-garden` | Overworld | `#DBE9F2` | `#DBE9F2` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice/buried-hall` | Overworld | `#7A94BD` | `#7A94BD` | `#3D79C9` | `#0A2447` | Minecraft | Minecraft |
+| `carving/ice` | Underworld | `#203138` | `#2F4A52` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/frozen-lake` | Underworld | `#22343B` | `#324E56` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/crevasse-field` | Underworld | `#26363B` | `#395257` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/ice-forest` | Underworld | `#24353A` | `#355154` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/frozen-falls` | Underworld | `#1E313B` | `#2B4A56` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/needle-thicket` | Underworld | `#1D2E3A` | `#2A4454` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/rime-garden` | Underworld | `#2C393D` | `#425759` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+| `carving/ice/buried-hall` | Underworld | `#1D2C34` | `#2A424B` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+
+Where the table says Minecraft, the color of the derivative stays.
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/ice`, `carving/ice/ice-forest` | Formations | `procedural/formations/carving/icicles` |
+|  | Crystals | `procedural/crystals/carving/shattered-ice` |
+| `carving/ice/frozen-lake`, `carving/ice/crevasse-field` | Formations | `procedural/formations/carving/ice-fragments` |
+|  | Crystals | `procedural/crystals/carving/hanging-ice-splinters` |
+| `carving/ice/frozen-falls` | Formations | `procedural/formations/ice/hanging-icefall`, `procedural/formations/ice/rising-icefall` |
+| `carving/ice/needle-thicket` | Crystals | `procedural/crystals/carving/shattered-ice`, `procedural/crystals/carving/hanging-ice-splinters` |
+| `carving/ice/rime-garden` | Fungi | `procedural/fungi/carving/rime-caps` |
+|  | Rocks | `procedural/rocks/cavern/ice-rubble` |
+|  | Formations | `procedural/formations/carving/ice-fragments` |
+
+`carving/ice/buried-hall` places none of its own.
 
 ## Child and floating variants
 
@@ -135,11 +166,11 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/ice/frozen-lake` | Child-only | Frozen Lake; `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:sea_lantern`, `minecraft:snow_block` | Underworld Frozen Lake; `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:glowstone`, `minecraft:soul_sand` |
-| `carving/ice/crevasse-field` | Child-only | Crevasse Field; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:calcite` | Underworld Crevasse Field; `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
-| `carving/ice/ice-forest` | Child-only | Ice Forest; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:calcite` | Underworld Ice Forest; `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
+| `carving/ice/crevasse-field` | Child-only | Crevasse Field; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:blue_ice` | Underworld Crevasse Field; `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
+| `carving/ice/ice-forest` | Child-only | Ice Forest; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:calcite` | Underworld Ice Forest; `minecraft:soul_sand`, `minecraft:soul_soil` |
 | `carving/ice/frozen-falls` | Child-only | Frozen Falls; `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:snow_block` | Underworld Frozen Falls; `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:soul_sand` |
-| `carving/ice/needle-thicket` | Child-only | Needle Thicket; `minecraft:blue_ice`, `minecraft:packed_ice`, `minecraft:calcite` | Underworld Needle Thicket; `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:bone_block`, `minecraft:quartz_block`, `minecraft:smooth_quartz` |
-| `carving/ice/rime-garden` | Child-only | Rime Garden; `minecraft:snow_block`, `minecraft:powder_snow`, `minecraft:calcite`, `minecraft:packed_ice`, `minecraft:blue_ice` | Underworld Rime Garden; `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:quartz_block`, `minecraft:bone_block`, `minecraft:smooth_quartz` |
+| `carving/ice/needle-thicket` | Child-only | Needle Thicket; `minecraft:blue_ice`, `minecraft:packed_ice`, `minecraft:calcite` | Underworld Needle Thicket; `minecraft:soul_soil`, `minecraft:soul_sand` |
+| `carving/ice/rime-garden` | Child-only | Rime Garden; `minecraft:snow_block`, `minecraft:powder_snow`, `minecraft:calcite` | Underworld Rime Garden; `minecraft:soul_sand`, `minecraft:soul_soil` |
 | `carving/ice/buried-hall` | Child-only | Buried Hall; `minecraft:packed_ice_bricks`, `minecraft:snow_bricks`, `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:calcite` | Underworld Buried Hall; `minecraft:quartz_bricks`, `minecraft:smooth_quartz`, `minecraft:soul_sand`, `minecraft:soul_soil` |
 
 `carving/ice/rime-garden`, `carving/ice/needle-thicket` and `carving/ice/ice-forest` also carve the floating islands of [Magnetics Frozen](/iris/biomes/magnetics/frozen).

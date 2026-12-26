@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Bonsai Forest"
 description: "Iris biome atlas entry for tundra/bonsai-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,17 +45,48 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:flower_forest`; custom identities `tundra_bonsai_forest`.
-- **Surface:** 1 block(s): `minecraft:podzol`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
-- **Content:** 8 object placement rule(s) drawing from 47 object key(s), including `clutter/camp1`, `trees/bonsai/med-1`, `trees/bonsai/med-2`, `trees/bonsai/med-3`, `trees/bonsai/med-4`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, and 40 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:fern`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`, and 2 more.
+- **Surface:** 1 block: `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
+- **Ground cover:** `minecraft:moss_carpet`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:pink_petals`, `minecraft:fern`, `minecraft:stone_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_bonsai_forest_8901a8a5`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:soul_soil`.
-- **Content:** 8 object placement rule(s) drawing from 47 object key(s), including `underworld/soul/clutter/camp1`, `underworld/soul/trees/bonsai/med-1`, `underworld/soul/trees/bonsai/med-2`, `underworld/soul/trees/bonsai/med-3`, `underworld/soul/trees/bonsai/med-4`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, and 40 more. 9 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:soul_soil`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:polished_blackstone_button`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tundra/bonsai-forest` | Overworld | `#D7B4B2` | `#EFD4CB` | `#588B8A` | `#204443` | `#C48647` | `#6E8B4C` |
+| `tundra/bonsai-extended` | Overworld | `#D2B3A8` | `#EAD2C3` | `#63908C` | `#284744` | `#C19151` | `#7D8F50` |
+| `tundra/redwood-extended-cliffs` | Overworld | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#A19353` | `#73864C` |
+| `tundra/bonsai-forest` | Underworld | `#10161B` | `#29534D` | `#639F9F` | `#23383F` | `#6A7D7F` | `#748D8F` |
+| `tundra/bonsai-extended` | Underworld | `#0F161A` | `#2A5249` | `#619394` | `#223B3F` | `#66787B` | `#7C9096` |
+| `tundra/redwood-extended-cliffs` | Underworld | `#141D20` | `#234E4A` | `#649099` | `#243A41` | `#6F8288` | `#6F8789` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tundra/bonsai-forest` | Trees | `procedural/trees/tundra/cloud-pine`, `procedural/trees/tundra/cascade-pine`, `procedural/trees/tundra/rock-pine` |
+|  | Rocks | `procedural/rocks/highland/slate-shelves`; `procedural/rocks/taiga/river-stones` |
+|  | Ground | `procedural/ground/moss-bed` |
+|  | Remains | `procedural/remains/woodland-lean-to` |
+| `tundra/bonsai-extended` | Trees | `procedural/trees/tundra/cloud-pine`, `procedural/trees/tundra/cascade-pine`, `procedural/trees/tundra/rock-pine` |
+|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern` |
+|  | Rocks | `procedural/rocks/highland/slate-fins`; `procedural/rocks/taiga/boulder-nest` |
+|  | Ground | `procedural/ground/moss-bed` |
+| `tundra/redwood-extended-cliffs` | Trees | `procedural/trees/tundra/coast-redwood`, `procedural/trees/tundra/young-redwood`, `procedural/trees/tundra/redwood-ring` |
+|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Rocks | `procedural/rocks/taiga/split-boulder` |
 
 ## Children
 
@@ -68,8 +99,8 @@ In that immediate child choice it contributes `3` of `10` slots (30.00%); later 
 
 **Shared terrain:** `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:podzol`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 8 object placement rule(s) drawing from 47 object key(s), including `clutter/camp1`, `trees/bonsai/med-1`, `trees/bonsai/med-2`, `trees/bonsai/med-3`, `trees/bonsai/med-4`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, and 40 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:fern`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`, and 2 more.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 8 object placement rule(s) drawing from 47 object key(s), including `underworld/soul/clutter/camp1`, `underworld/soul/trees/bonsai/med-1`, `underworld/soul/trees/bonsai/med-2`, `underworld/soul/trees/bonsai/med-3`, `underworld/soul/trees/bonsai/med-4`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, and 40 more. 9 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:moss_carpet`, `minecraft:azalea`, `minecraft:stone_button`, `minecraft:short_dry_grass`, `minecraft:bush`, `minecraft:pink_petals`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:warped_fungus`, `minecraft:warped_roots`, `minecraft:soul_fire`.
 
 Direct-root children continue on their own pages: [`tundra/sequia-redwoods`](/iris/biomes/tundra/sequia-redwoods).
 
@@ -80,8 +111,8 @@ In that immediate child choice it contributes `1` of `7` slots (14.29%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 10 object placement rule(s) drawing from 59 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 52 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, and 3 more.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`; 10 object placement rule(s) drawing from 59 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 52 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:leaf_litter`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ## Floating variants
 

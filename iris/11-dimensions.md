@@ -668,7 +668,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `fluidHeight` | `50` | Sea level at world Y 50, well below the vanilla 63. Biome generator values are measured from here |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | Twelve climate regions |
+| `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics`, `fallen-lands` | Thirteen climate regions |
 | `mode` | `{ "type": "OVERWORLD" }` | Runs every generation feature |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |

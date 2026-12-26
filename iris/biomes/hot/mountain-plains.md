@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Mountain Plains"
 description: "Iris biome atlas entry for hot/mountain-plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 4-6 block(s): `minecraft:red_sand`; 2-23 block(s): `minecraft:red_sandstone`. Wall palette: `minecraft:gray_terracotta`.
-- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:cactus`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `hot_mountain_plains`.
+- **Surface:** 4-6 blocks: `minecraft:red_sand`; 2-23 blocks: `minecraft:red_sandstone`. Wall palette: `minecraft:gray_terracotta`.
+- **Ground cover:** `minecraft:cactus`, `minecraft:short_dry_grass`, `minecraft:dead_bush`, `minecraft:stone_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_hot_mountain_plains_ea0bf679`.
-- **Surface:** 4-6 block(s): `minecraft:blackstone`; 2-23 block(s): `minecraft:smooth_basalt`. Wall palette: `minecraft:polished_blackstone`.
-- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:basalt`, `minecraft:air`.
+- **Surface:** 4-6 blocks: `minecraft:blackstone`; 2-23 blocks: `minecraft:smooth_basalt`. Wall palette: `minecraft:polished_blackstone`.
+- **Ground cover:** `minecraft:basalt`, `minecraft:fire`, `minecraft:polished_blackstone_button`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#9DBCD1` | `#E6C7AD` | `#4E9395` | `#204B4C` | `#B8A868` | `#999152` |
+| Underworld | `#181414` | `#45666C` | `#AF3D19` | `#511D19` | `#564A47` | `#5F5855` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Undergrowth | `procedural/undergrowth/hot/cactus-garden`, `procedural/undergrowth/hot/tumbleweed` |
+| Rocks | `procedural/rocks/red-desert/yardang` |
 
 ## Children
 

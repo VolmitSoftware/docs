@@ -2,7 +2,7 @@
 title: "Biome Atlas — Croak"
 description: "Iris biome atlas entry for temperate/croak in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2-3 block(s): `minecraft:dirt`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 24 object key(s), including `trees/oak/croak1`, `trees/oak/croak2`, `trees/oak/croak3`, `trees/oak/croak4`, `trees/oak/croak5`, `trees/oak/croak6`, `trees/oak/croak7`, and 17 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:bamboo`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:red_tulip`, `minecraft:dandelion`, `minecraft:oxeye_daisy`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `temperate_croak`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2-3 blocks: `minecraft:dirt`. Wall palette: none.
+- **Ground cover:** `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:oxeye_daisy`, `minecraft:poppy`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_croak_db29333b`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 2-3 block(s): `minecraft:netherrack`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 24 object key(s), including `underworld/wastes/trees/oak/croak1`, `underworld/wastes/trees/oak/croak2`, `underworld/wastes/trees/oak/croak3`, `underworld/wastes/trees/oak/croak4`, `underworld/wastes/trees/oak/croak5`, `underworld/wastes/trees/oak/croak6`, `underworld/wastes/trees/oak/croak7`, and 17 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`; 2-3 blocks: `minecraft:netherrack`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8FB7D4` | `#BDD4DC` | `#4D848D` | `#1E4045` | `#A7B363` | `#859948` |
+| Underworld | `#2E080A` | `#341206` | `#C35912` | `#5F1E05` | `#783D1D` | `#905131` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/sheaf-oak`, `procedural/trees/temperate/split-sheaf-oak` |
+| Undergrowth | `procedural/undergrowth/temperate/cloud-azalea` |
+| Rocks | `procedural/rocks/woodland/bare-rock`; `procedural/rocks/meadow/outcrop` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Swamp Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/swamp"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-Both packs use `density: 2` for the tree placement in the root and child, with `scale.size: 0.75`. Underworld uses its corresponding Nether object assets.
+Sunless oaks grow on the dry ground among fungus stumps, moss pillows and mossy rubble. The recipes ask for enough headroom, so the oaks keep to the higher parts of the cave.
 
 ## Stillwater Shelf
 
@@ -56,11 +56,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:dark_oak_wood`, `minecraft:spruce_wood`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. Object set: `clutter/jungleclutt11`, `clutter/jungleclutt12`, `clutter/jungleclutt13`, `clutter/jungleclutt5`, `trees/darkoak/medgeneric5`, `trees/darkoak/medgeneric6`, `trees/darkoak/medgeneric7`, `trees/darkoak/medgeneric8`, and 11 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:dark_oak_wood`, `minecraft:spruce_wood`. Decorator blocks: `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. Registered biome: `overworld:carving_swamp`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:soul_fire`, `minecraft:warped_fungus`. Object set: `underworld/soul/clutter/jungleclutt11`, `underworld/soul/clutter/jungleclutt12`, `underworld/soul/clutter/jungleclutt13`, `underworld/soul/clutter/jungleclutt5`, `underworld/soul/trees/darkoak/medgeneric5`, `underworld/soul/trees/darkoak/medgeneric6`, `underworld/soul/trees/darkoak/medgeneric7`, `underworld/soul/trees/darkoak/medgeneric8`, and 11 more. Custom registered biome id: `underworld_carving_swamp_6594342d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:soul_fire`, `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_swamp_6594342d`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/swamp` | Overworld | `#697665` | `#3C4635` | `#525231` | `#1B1B06` | `#647340` | `#516636` |
+| `carving/swamp-child` | Overworld | `#627161` | `#344132` | `#474B2B` | `#151703` | `#5B6E3F` | `#486135` |
+| `carving/swamp` | Underworld | `#121A20` | `#244B3F` | `#57858F` | `#284447` | `#6C8085` | `#64797A` |
+| `carving/swamp-child` | Underworld | `#121A1E` | `#224A3F` | `#5C9093` | `#264144` | `#687E81` | `#697A7D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/swamp`, `carving/swamp-child` | Undergrowth | `procedural/undergrowth/cave/sunless-oak`, `procedural/undergrowth/cave/fungus-stump`, `procedural/undergrowth/cave/moss-pillows` |
+|  | Rocks | `procedural/rocks/cavern/moss-rubble`, `procedural/rocks/cavern/moss-slab` |
 
 ## Child and floating variants
 
@@ -68,8 +88,8 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:tuff`, and 1 more | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, and 2 more |
-| `carving/swamp-child` | Child-only | Swamp Cavern Child; `minecraft:grass_block`, `minecraft:podzol`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:moss_block`, and 2 more | Underworld Swamp Cavern Child; `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae` |
+| `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt` | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil` |
+| `carving/swamp-child` | Child-only | Swamp Cavern Child; `minecraft:grass_block`, `minecraft:podzol` | Underworld Swamp Cavern Child; `minecraft:soul_soil` |
 
 ## Inspect it in game
 

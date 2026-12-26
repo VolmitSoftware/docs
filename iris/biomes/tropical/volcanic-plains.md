@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Volcanic Plains"
 description: "Iris biome atlas entry for tropical/volcanic-plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -50,17 +50,39 @@ Submerged beds use the dimension's hydrology palette: gravel, sand, clay, and co
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:the_void`; native-structure derivative `minecraft:the_void`; custom identities `tropical_volcanic_plains`.
-- **Surface:** 1-5 block(s): `minecraft:magma_block`, `minecraft:basalt`, `minecraft:tuff`; 2 block(s): `minecraft:basalt`; 3-10 block(s): `minecraft:blackstone`. Wall palette: none.
-- **Content:** 1 object placement rule(s) drawing from 1 object key(s), including `clutter/lava-basin-1`.
+- **Surface:** 1-5 blocks: `minecraft:magma_block`, `minecraft:basalt`, `minecraft:tuff`; 2 blocks: `minecraft:basalt`; 3-10 blocks: `minecraft:blackstone`. Wall palette: none.
+- **Ground cover:** `minecraft:basalt`, `minecraft:sulfur_spike`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_tropical_volcanic_plains_e2a8de66`.
-- **Surface:** 1-5 block(s): `minecraft:magma_block`, `minecraft:basalt`, `minecraft:blackstone`; 2 block(s): `minecraft:basalt`; 3-10 block(s): `minecraft:blackstone`. Wall palette: none.
-- **Content:** 1 object placement rule(s) drawing from 1 object key(s), including `underworld/basalt/clutter/lava-basin-1`. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 1-5 blocks: `minecraft:magma_block`, `minecraft:basalt`, `minecraft:blackstone`; 2 blocks: `minecraft:basalt`; 3-10 blocks: `minecraft:blackstone`. Wall palette: none.
+- **Ground cover:** `minecraft:basalt`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tropical/volcanic-plains` | Overworld | `#B38B7A` | `#CEA07B` | `#607E5D` | `#3C4E39` | `#A5A351` | `#939948` |
+| `tropical/volcanoes` | Overworld | `#9E756B` | `#C18567` | `#6B573F` | `#423526` | `#A1934F` | `#908945` |
+| `tropical/volcanic-plains` | Underworld | `#161312` | `#4B594C` | `#AF4A1F` | `#532014` | `#534643` | `#69625D` |
+| `tropical/volcanoes` | Underworld | `#191514` | `#594B43` | `#BA5B1C` | `#511D0F` | `#574B48` | `#625A55` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tropical/volcanic-plains` | Rocks | `procedural/rocks/volcanic/`: `basalt-columns`, `spatter-cone`, `lava-pool`, `vent-chimneys` |
+|  | Ground | `procedural/ground/lava-crust` |
+| `tropical/volcanoes` | Rocks | `procedural/rocks/volcanic/lava-spine`, `procedural/rocks/volcanic/cinder-boulders`, `procedural/rocks/volcanic/lava-pool`; `procedural/rocks/sulfur/vent-chimneys` |
+|  | Ground | `procedural/ground/ash-bed` |
 
 ## Children
 
@@ -73,8 +95,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Hydrology:** the same policy as its parent, so its streams, rivers, ponds and lakes are lava in both packs and in every climate zone. See [Lava hydrology](#lava-hydrology).
 
-- **Overworld:** `minecraft:the_void` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:basalt`; 3-10 block(s): `minecraft:blackstone`; 1-2 block(s): `minecraft:tuff`; No biome-local object, decorator, procedural, deposit, or effect rules.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:basalt`; 3-10 block(s): `minecraft:blackstone`; 1-2 block(s): `minecraft:blackstone`; 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Overworld:** `minecraft:the_void` identity; surface 1 block: `minecraft:basalt`; 2 blocks: `minecraft:basalt`; 3-10 blocks: `minecraft:blackstone`; 1-2 blocks: `minecraft:tuff`; ground cover `minecraft:basalt`, `minecraft:sulfur_spike`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block: `minecraft:basalt`; 2 blocks: `minecraft:basalt`; 3-10 blocks: `minecraft:blackstone`; 1-2 blocks: `minecraft:blackstone`; ground cover `minecraft:basalt`, `minecraft:fire`.
 
 ## Floating variants
 

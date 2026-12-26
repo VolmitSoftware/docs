@@ -2,20 +2,14 @@
 title: "Biome Atlas — Snarlwood Thicket"
 description: "Iris biome atlas entry for estranged/snarlwood-thicket in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/snarlwood-thicket` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/snarlwood-thicket` uses `procedural/trees/estranged/snarlwood`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -52,18 +46,37 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:dark_forest`; custom identities `estranged_snarlwood`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:cobblestone`.
-- **Content:** 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:fern`, `minecraft:short_grass`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`.
+- **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:dark_forest`; custom identities `estranged_snarlwood_thicket`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:cobblestone`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:bush`, `minecraft:large_fern`, `minecraft:dead_bush`, `minecraft:red_shrub`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:cobweb`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_snarlwood_thicket_ac2e8269`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:twisting_vines_plant`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:cobweb`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8C90AB` | `#AEA7B9` | `#405165` | `#192532` | `#50663A` | `#435B2E` |
+| Underworld | `#0A2326` | `#19051B` | `#33ABAB` | `#0B5152` | `#329B96` | `#228A7F` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/snarlwood` |
+| Undergrowth | `procedural/undergrowth/temperate/bramble-thicket` |
+| Rocks | `procedural/rocks/taiga/split-boulder`, `procedural/rocks/taiga/erratic` |
 
 ## Children
 

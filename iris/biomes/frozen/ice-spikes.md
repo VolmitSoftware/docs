@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ice Spikes"
 description: "Iris biome atlas entry for frozen/ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,17 +11,11 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
 
-This biome uses the denser frozen pool. Crooked spires are 14 to 24 blocks tall with `chance: 0.3` and `density: 1`. Drift boulders are 3 to 5 blocks tall with `chance: 0.4` and `density: 2`. Every formation and crystal entry has a chance below one.
+This biome places the large forms of the frozen recipes: tall crooked spires, wide shard fans, arches, overhangs and spirals. They stand closer together here than in the other frozen biomes, with snow drifts between them.
 
 ## Underground chambers
 
 Both packs list `shapes/frozen/blue-ice` here. The [named cave](/iris/15-caves-carving) opens twisting passages and chambers with broken pillars between world Y −64 and 40. Use `/iris goto biome ice-spikes` for the surface or `/iris goto cave blue-ice` for the underground design. The carved space uses [Ice](/iris/biomes/carving/ice) while the surface keeps Ice Spikes.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/ice-spikes` uses `procedural/formations/ice/large-iceberg`, `procedural/formations/ice/large-ice-fissure`, `procedural/formations/ice/large-ice-spiral`, `procedural/formations/ice/large-ice-overhang`, `procedural/formations/ice/large-ice-arch`, `procedural/formations/ice/large-crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/large-ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -56,18 +50,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:snowy_plains`; native-structure derivative `minecraft:snowy_plains`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:snow_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 block(s) at slope 0-3: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
-- **Content:** The frozen procedural snippet contains eight formation entries and two crystal entries.
+- **Minecraft identity:** derivative `minecraft:snowy_plains`; native-structure derivative `minecraft:snowy_plains`; custom identities `frozen_ice_spikes`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:snow_block`; 3 blocks at slope <= 3: `minecraft:dirt`; 3 blocks at slope <= 3: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
+- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_ice_spikes_bb184866`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:soul_soil`; 3 block(s) at slope 0-3: `minecraft:soul_soil`; 3 block(s) at slope 0-3: `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:soul_sand`.
-- **Content:** The paired soul-material snippet contains eight formation entries and two crystal entries. One shared decorator snippet supplies surface details.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:soul_soil`; 3 blocks at slope <= 3: `minecraft:soul_soil`; 3 blocks at slope <= 3: `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:soul_sand`.
+- **Ground cover:** `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A0D0E4` | `#D0EAF2` | `#60B5CF` | `#255E6F` | `#CAE3ED` | `#94C4CE` |
+| Underworld | `#111A1D` | `#265252` | `#547881` | `#20383C` | `#6B7F81` | `#6A7D82` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/frost/pressure-ridge` |
+| Formations | `procedural/formations/ice/`: `large-iceberg`, `large-ice-fissure`, `large-ice-spiral`, `large-ice-overhang`, `large-ice-arch`, `large-crooked-ice-spire`, `snow-drift`, `large-ice-shard-fan` |
+| Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
 
 ## Children
 

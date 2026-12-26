@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Forest"
 description: "Iris biome atlas entry for swamp/swamp-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,8 @@ The percentage is this biome's weighted share after Iris selects its region and 
 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
-| Overworld | `swamp` (Swamp) | 1 | 2 | 0.5 | 5.84% |
-| Underworld | `swamp` (Swamp) | 1 | 2 | 0.5 | 5.84% |
+| Overworld | `swamp` (Swamp) | 1 | 2 | 0.5 | 6.61% |
+| Underworld | `swamp` (Swamp) | 1 | 2 | 0.5 | 6.61% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -46,22 +46,43 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `k530forestswamp`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:brown_concrete_powder`, `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`. Wall palette: none.
-- **Content:** 3 object placement rule(s) drawing from 19 object key(s), including `trees/mixed/dotree1`, `trees/mixed/dotree2`, `trees/mixed/dotree3`, `trees/mixed/dotree4`, `trees/mixed/dotree5`, `trees/mixed/dotree6`, `trees/mixed/dotree7`, and 12 more. 6 decorator rule(s) using `minecraft:dark_oak_leaves`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:large_fern`.
-
-- **Tree materials:** The shared `trees/mixed/dotree1` through `trees/mixed/dotree10` objects use connected oak, spruce, and dark oak fences.
+- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `swamp_swamp_forest`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:brown_concrete_powder`, `minecraft:dirt`, `minecraft:coarse_dirt`; 3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`. Wall palette: none.
+- **Ground cover:** `minecraft:dark_oak_leaves`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:moss_carpet`, `minecraft:blue_orchid`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:dark_oak_wood`, `minecraft:firefly_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_swamp_forest_d10481fa`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`, `minecraft:nether_quartz_ore`. Wall palette: none.
-- **Content:** 3 object placement rule(s) drawing from 19 object key(s), including `underworld/warped/trees/mixed/dotree1`, `underworld/warped/trees/mixed/dotree2`, `underworld/warped/trees/mixed/dotree3`, `underworld/warped/trees/mixed/dotree4`, `underworld/warped/trees/mixed/dotree5`, `underworld/warped/trees/mixed/dotree6`, `underworld/warped/trees/mixed/dotree7`, and 12 more. 7 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_wart_block`, `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:netherrack`; 3 blocks: `minecraft:netherrack`; 3 blocks: `minecraft:netherrack`, `minecraft:nether_quartz_ore`. Wall palette: none.
+- **Ground cover:** `minecraft:warped_wart_block`, `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:warped_hyphae`, `minecraft:shroomlight`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
-- **Tree materials:** The paired Nether `dotree1` through `dotree10` objects use `minecraft:warped_fence` at the same fence positions, with matching connections.
-
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `swamp/swamp-forest` | Overworld | `#739184` | `#5B7856` | `#515632` | `#262A0F` | `#55643C` | `#485D38` |
+| `swamp/swamp-puddle` | Overworld | `#77978C` | `#5F7E60` | `#55603D` | `#282F15` | `#5E6D3F` | `#4F623B` |
+| `swamp/swamp-forest` | Underworld | `#081E1F` | `#150821` | `#2AAE9B` | `#0E5253` | `#2E8988` | `#258881` |
+| `swamp/swamp-puddle` | Underworld | `#0B2026` | `#180821` | `#379C8E` | `#105A56` | `#268480` | `#257468` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `swamp/swamp-forest` | Trees | `procedural/trees/swamp/bearded-cypress`, `procedural/trees/swamp/water-tupelo` |
+|  | Undergrowth | `procedural/undergrowth/swamp/cypress-knees`, `procedural/undergrowth/swamp/rotten-stump` |
+|  | Rocks | `procedural/rocks/swamp/bog-stones` |
+| `swamp/swamp-puddle` | Trees | `procedural/trees/swamp/puddle-willow`, `procedural/trees/swamp/young-puddle-willow` |
+|  | Undergrowth | `procedural/undergrowth/swamp/reed-bed` |
+|  | Rocks | `procedural/rocks/swamp/bog-stones` |
+|  | Remains | `procedural/remains/mossy-ribs` |
 
 ## Children
 
@@ -72,8 +93,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `underwater` (-7..-6); combined authored contribution `-7..-6` blocks relative to fluid height. `underwater` makes soft hills and hollows on the bottom.
 
-- **Overworld:** `minecraft:swamp` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:brown_concrete_powder`, `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`; 1 object placement rule(s) drawing from 12 object key(s), including `trees/willow/t1`, `trees/willow/t2`, `trees/willow/t3`, `trees/willow/t4`, `trees/willow/t5`, `trees/willow/t6`, `trees/willow/t7`, and 5 more. 4 decorator rule(s) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:large_fern`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`; 3 block(s): `minecraft:netherrack`, `minecraft:nether_quartz_ore`; 1 object placement rule(s) drawing from 12 object key(s), including `underworld/warped/trees/willow/t1`, `underworld/warped/trees/willow/t2`, `underworld/warped/trees/willow/t3`, `underworld/warped/trees/willow/t4`, `underworld/warped/trees/willow/t5`, `underworld/warped/trees/willow/t6`, `underworld/warped/trees/willow/t7`, and 5 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`.
+- **Overworld:** `minecraft:swamp` identity; surface 1 block: `minecraft:grass_block`, `minecraft:brown_concrete_powder`, `minecraft:dirt`, `minecraft:coarse_dirt`; 3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`; ground cover `minecraft:short_grass`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:large_fern`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:netherrack`; 3 blocks: `minecraft:netherrack`; 3 blocks: `minecraft:netherrack`, `minecraft:nether_quartz_ore`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`.
 
 ## Floating variants
 

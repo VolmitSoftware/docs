@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Pines"
 description: "Iris biome atlas entry for frozen/pines in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,12 +10,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/pines` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/pines` uses `procedural/formations/ice/iceberg`, `procedural/formations/ice/ice-fissure`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/ice-arch`, `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -50,18 +44,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
-- **Surface:** 0-1 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:dirt`; 2-4 block(s): `minecraft:packed_ice`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_pines_deep`, `frozen_pines_middle`, `frozen_pines_pale`.
+- **Surface:** 0-1 blocks: `minecraft:snow_block`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:dirt`; 2-4 blocks: `minecraft:packed_ice`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:white_tulip`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_pines_11ba5ddb`.
-- **Surface:** 0-1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Surface:** 0-1 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`; 6-18 blocks: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:bone_block`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `frozen_pines_deep` | `#A2C2E0` | `#CCDDEC` | `#5489B2` | `#224560` | `#C5D7E8` | `#31597A` |
+| Overworld, `frozen_pines_middle` | `#A6C5E1` | `#CFE1EE` | `#568DB4` | `#234760` | `#C8DAEA` | `#6488A5` |
+| Overworld, `frozen_pines_pale` | `#ABC8E2` | `#D3E4F0` | `#5990B4` | `#254961` | `#CBDEEC` | `#95B2C8` |
+| Underworld | `#121A20` | `#224554` | `#608C96` | `#263D40` | `#728589` | `#647679` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/frozen/bell-fir` |
+| Undergrowth | `procedural/undergrowth/frozen/rime-brush` |
+| Rocks | `procedural/rocks/frost/outcrop` |
+| Formations | `procedural/formations/ice/`: `iceberg`, `ice-fissure`, `ice-spiral`, `ice-overhang`, `ice-arch`, `crooked-ice-spire`, `snow-drift`, `ice-shard-fan` |
+| Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
 
 ## Children
 

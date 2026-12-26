@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Vander"
 description: "Iris biome atlas entry for frozen/vander in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,12 +10,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/vander` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/vander` uses `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/ice-shard-fan`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/snow-drift`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -51,17 +45,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:frozen_peaks`; custom identities `frozen_vander`; underground scatter `minecraft:snowy_taiga`, `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`, `minecraft:ice_spikes`.
-- **Surface:** 1-3 block(s): `minecraft:snow_block`; 2-4 block(s): `minecraft:ice`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 3 object placement rule(s) drawing from 29 object key(s), including `trees/mushroom/ice1`, `trees/mushroom/ice2`, `trees/mushroom/ice3`, `trees/mushroom/ice4`, `trees/mushroom/ice5`, `trees/mushroom/ice6`, `trees/mushroom/ice7`, and 22 more. 1 decorator rule(s) using `minecraft:snow`, `minecraft:air`.
+- **Surface:** 1-3 blocks: `minecraft:snow_block`; 2-4 blocks: `minecraft:ice`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:ice_crystal`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_vander_65e30be1`.
-- **Surface:** 1-3 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 3 object placement rule(s) drawing from 29 object key(s), including `underworld/soul/trees/mushroom/ice1`, `underworld/soul/trees/mushroom/ice2`, `underworld/soul/trees/mushroom/ice3`, `underworld/soul/trees/mushroom/ice4`, `underworld/soul/trees/mushroom/ice5`, `underworld/soul/trees/mushroom/ice6`, `underworld/soul/trees/mushroom/ice7`, and 22 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Surface:** 1-3 blocks: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:bone_block`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A7D3E0` | `#D6EDF2` | `#6DB4C4` | `#2E5E68` | `#CCE7EC` | `#A9D4D8` |
+| Underworld | `#10171A` | `#285452` | `#669799` | `#243F44` | `#637778` | `#7D9198` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/frozen/ice-parasol`, `procedural/trees/frozen/glazed-willow` |
+| Rocks | `procedural/rocks/frost/pressure-ridge` |
+| Formations | `procedural/formations/ice/`: `crooked-ice-spire`, `ice-shard-fan`, `ice-spiral`, `ice-overhang`, `snow-drift` |
+| Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
+| Saved models, Overworld | `trees/mushroom/`: `froshroom1` to `froshroom9` |
+| Saved models, Underworld | `underworld/soul/trees/mushroom/`: `froshroom1` to `froshroom9` |
 
 ## Children
 

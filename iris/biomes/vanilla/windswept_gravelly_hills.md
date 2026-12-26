@@ -2,7 +2,7 @@
 title: "Biome Atlas — Windswept Gravelly Hills"
 description: "Iris biome atlas entry for vanilla/windswept_gravelly_hills in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_gravelly_hills`; native-structure derivative `minecraft:windswept_gravelly_hills`; custom identities `windswept_gravelly_hills`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`; 2-3 block(s): `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 4 more.
+- **Minecraft identity:** derivative `minecraft:windswept_gravelly_hills`; native-structure derivative `minecraft:windswept_gravelly_hills`; custom identities `vanilla_windswept_gravelly_hills`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:stone`, `minecraft:gravel`, `minecraft:grass_block`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`; 2-3 blocks: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:fern`, `minecraft:stone_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_vanilla_windswept_gravelly_hills_544268e5`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:basalt`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`; 2-3 block(s): `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`; 2-3 blocks: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#9BB5E2` | `#BFD4E7` | `#5476A6` | `#1A304F` | `#8AB689` | `#6DA36B` |
+| Underworld | `#171313` | `#505E7E` | `#B23E1B` | `#511511` | `#645752` | `#746964` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/vanilla/creeping-spruce` |
+| Rocks | `procedural/rocks/highland/slate-fins`, `procedural/rocks/highland/crag` |
+| Ground | `procedural/ground/scree`, `procedural/ground/gravel-bar` |
+| Remains | `procedural/remains/cairn` |
 
 ## Children
 

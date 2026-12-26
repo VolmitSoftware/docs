@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Desert Dunes Red"
 description: "Iris biome atlas entry for hot/desert-dunes-red in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,18 +45,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 3-10 block(s) at slope 4.5-20: `minecraft:orange_terracotta`; 5 block(s): `minecraft:red_sand`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `clutter/rdesertpost1`, `clutter/rdesertpost2`, `clutter/rdesertpost3`, `clutter/rsphinx1`, `clutter/rbrksphinx1`. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `hot_desert_dunes_red`.
+- **Surface:** 3-10 blocks at slope >= 4.5: `minecraft:orange_terracotta`; 5 blocks: `minecraft:red_sand`. Wall palette: none.
+- **Ground cover:** `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:short_dry_grass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_hot_desert_dunes_red_87daec3a`.
-- **Surface:** 3-10 block(s) at slope 4.5-20: `minecraft:magma_block`; 5 block(s): `minecraft:netherrack`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `underworld/wastes/clutter/rdesertpost1`, `underworld/wastes/clutter/rdesertpost2`, `underworld/wastes/clutter/rdesertpost3`, `underworld/wastes/clutter/rsphinx1`, `underworld/wastes/clutter/rbrksphinx1`. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:crimson_fungus`.
+- **Surface:** 3-10 blocks at slope >= 4.5: `minecraft:magma_block`; 5 blocks: `minecraft:netherrack`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_stem`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `hot/desert-dunes-red` | Overworld | `#9FC1CD` | `#EFC8B0` | `#599D98` | `#27514E` | `#B9A365` | `#9E904C` |
+| `hot/mountain-cliffs` | Overworld | `#9CB8D3` | `#DCCBB1` | `#5A97A1` | `#284E54` | `#ADA76F` | `#8E9156` |
+| `hot/desert-dunes-red` | Underworld | `#300907` | `#331204` | `#ED4807` | `#641400` | `#714025` | `#80492B` |
+| `hot/mountain-cliffs` | Underworld | `#161212` | `#47646F` | `#CD5E1C` | `#4C2016` | `#5D504C` | `#665C58` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `hot/desert-dunes-red` | Undergrowth | `procedural/undergrowth/hot/tumbleweed` |
+|  | Rocks | `procedural/rocks/red-desert/mushroom-rock`, `procedural/rocks/red-desert/window-arch` |
+|  | Remains | `procedural/remains/horned-skull`, `procedural/remains/red-sphinx` |
+| `hot/mountain-cliffs` | Rocks | `procedural/rocks/red-desert/hoodoos`, `procedural/rocks/red-desert/yardang` |
+|  | Remains | `procedural/remains/overgrown-bones` |
 
 ## Children
 
@@ -67,8 +90,8 @@ In that immediate child choice it contributes `1` of `4` slots (25.00%); later c
 
 **Shared terrain:** `cliffs` (16..150); combined authored contribution `16..150` blocks relative to fluid height. `cliffs` makes wide level steps with steep edges.
 
-- **Overworld:** `minecraft:desert` identity; surface 1 block(s) at slope 0-3: `minecraft:red_sand`; 2-4 block(s) at slope >= 3.95: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; No biome-local object, decorator, procedural, deposit, or effect rules.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-3: `minecraft:blackstone`; 2-4 block(s) at slope >= 3.95: `minecraft:soul_soil`, `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`; 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Overworld:** `minecraft:desert` identity; surface 1 block at slope <= 3: `minecraft:red_sand`; 2-4 blocks at slope >= 3.95: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:dead_bush`, `minecraft:stone_button`, `minecraft:tall_dry_grass`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block at slope <= 3: `minecraft:blackstone`; 2-4 blocks at slope >= 3.95: `minecraft:soul_soil`, `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`; ground cover `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:basalt`.
 
 ## Floating variants
 

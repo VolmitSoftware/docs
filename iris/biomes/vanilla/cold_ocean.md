@@ -2,7 +2,7 @@
 title: "Cold Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for vanilla/cold_ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
-| Underworld | `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Overworld | `tundra` (1/3 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Underworld | `tundra` (1/3 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -27,11 +27,29 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:cold_ocean`; vanilla derivative `minecraft:cold_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:red_sand`, `minecraft:smooth_red_sandstone`, and 3 more. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:kelp_plant`, `minecraft:fire_coral`, `minecraft:dead_fire_coral`, `minecraft:fire_coral_fan`, `minecraft:sea_pickle`. Custom registered biome id: `cold_ocean`.
+Derivative `minecraft:cold_ocean`; vanilla derivative `minecraft:cold_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:red_sand`, `minecraft:smooth_red_sandstone`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:seagrass`. Registered biome: `overworld:vanilla_cold_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_vanilla_cold_ocean_20115872`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_vanilla_cold_ocean_20115872`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#90B3E7` | `#B7D2E8` | `#395CA9` | `#0C2255` | `#8AB689` | `#6DA36B` |
+| Underworld | `#191615` | `#525C7D` | `#C95415` | `#4D1B11` | `#514844` | `#665E59` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/seabed/seabed-stones`; `procedural/rocks/coast/sea-stack` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-longship`, `procedural/shipwrecks/sunken-whaler`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

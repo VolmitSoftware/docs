@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Plains"
 description: "Iris biome atlas entry for mountain/plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,11 +16,11 @@ The percentage is this biome's weighted share after Iris selects its region and 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
 | Overworld | `forests` (Forests) | 1 | 1 | 1 | 11.46% |
-| Overworld | `temperate` (Temperate) | 1 | 1 | 1 | 6.15% |
 | Overworld | `tundra` (Tundra) | 1 | 1 | 1 | 6.12% |
+| Overworld | `temperate` (Temperate) | 1 | 1 | 1 | 6.15% |
 | Underworld | `forests` (Forests) | 1 | 1 | 1 | 11.46% |
-| Underworld | `temperate` (Temperate) | 1 | 1 | 1 | 6.15% |
 | Underworld | `tundra` (Tundra) | 1 | 1 | 1 | 6.12% |
+| Underworld | `temperate` (Temperate) | 1 | 1 | 1 | 6.15% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -48,18 +48,47 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:grass_block`; 2-4 block(s) at slope >= 4: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 block(s) at slope >= 4: `minecraft:stone`, `minecraft:cobblestone`; 1 block(s) at slope 0-4: `minecraft:grass_block`; 3 block(s) at slope 0-3: `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** 4 object placement rule(s) drawing from 9 object key(s), including `trees/sproak/sp1`, `trees/sproak/sp2`, `trees/sproak/sp3`, `trees/sproak/sp4`, `trees/sproak/sp5`, `trees/sproak/sp6`, `clutter/sbush1`, and 2 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 7 more.
+- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `mountain_plains`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:grass_block`; 2-4 blocks at slope >= 4: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 blocks at slope >= 4: `minecraft:stone`, `minecraft:cobblestone`; 1 block at slope <= 4: `minecraft:grass_block`; 3 blocks at slope <= 3: `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:wildflowers`, `minecraft:poppy`, `minecraft:cornflower`, `minecraft:tall_grass`, `minecraft:wheat`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_plains_fdad7c68`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:basalt`; 2-4 block(s) at slope >= 4: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 block(s) at slope >= 4: `minecraft:blackstone`; 1 block(s) at slope 0-4: `minecraft:basalt`; 3 block(s) at slope 0-3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
-- **Content:** 4 object placement rule(s) drawing from 9 object key(s), including `underworld/basalt/trees/sproak/sp1`, `underworld/basalt/trees/sproak/sp2`, `underworld/basalt/trees/sproak/sp3`, `underworld/basalt/trees/sproak/sp4`, `underworld/basalt/trees/sproak/sp5`, `underworld/basalt/trees/sproak/sp6`, `underworld/basalt/clutter/sbush1`, and 2 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:basalt`; 2-4 blocks at slope >= 4: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 blocks at slope >= 4: `minecraft:blackstone`; 1 block at slope <= 4: `minecraft:basalt`; 3 blocks at slope <= 3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mountain/plains` | Overworld | `#90B5DC` | `#BBD1E3` | `#5390A4` | `#1F4653` | `#8DAE6A` | `#6C9856` |
+| `mountain/plain-extended` | Overworld | `#94B9D8` | `#BFD5E2` | `#5A909C` | `#24464E` | `#9CA96B` | `#7B8F55` |
+| `mountain/mplain-extended` | Overworld | `#93BED9` | `#C1D9E4` | `#4E8B96` | `#1C444A` | `#A7AA62` | `#839248` |
+| `mountain/plains` | Underworld | `#181414` | `#456273` | `#CD4814` | `#4D2010` | `#5D504D` | `#6B625E` |
+| `mountain/plain-extended` | Underworld | `#161213` | `#49636F` | `#B64724` | `#4B1710` | `#554B46` | `#5F5753` |
+| `mountain/mplain-extended` | Underworld | `#181414` | `#486570` | `#C35413` | `#4F2211` | `#635853` | `#6E6562` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mountain/plains` | Trees | `procedural/trees/mountain/pollard-ash`, `procedural/trees/mountain/cut-pollard-ash` |
+|  | Undergrowth | `procedural/undergrowth/mountain/gorse`, `procedural/undergrowth/mountain/heath-cushions` |
+|  | Rocks | `procedural/rocks/highland/balanced-rock`; `procedural/rocks/megalith/stone-circle` |
+| `mountain/plain-extended` | Trees | `procedural/trees/mountain/bristlecone-pine` |
+|  | Undergrowth | `procedural/undergrowth/mountain/heath-cushions` |
+|  | Rocks | `procedural/rocks/woodland/fieldstones`; `procedural/rocks/highland/tor`; `procedural/rocks/megalith/menhir` |
+| `mountain/mplain-extended` | Trees | `procedural/trees/mountain/ponderosa-pine`, `procedural/trees/mountain/young-ponderosa-pine` |
+|  | Undergrowth | `procedural/undergrowth/mountain/gorse` |
+|  | Rocks | `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/dolmen` |
 
 ## Children
 
@@ -70,8 +99,8 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 **Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/oak/truegeneric1`, `trees/oak/truegeneric3`, `trees/oak/truegeneric4`, `trees/oak/truegeneric5`. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 6 more.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:blackstone`; 1 block(s): `minecraft:blackstone`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/basalt/trees/oak/truegeneric1`, `underworld/basalt/trees/oak/truegeneric3`, `underworld/basalt/trees/oak/truegeneric4`, `underworld/basalt/trees/oak/truegeneric5`. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:short_dry_grass`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:azure_bluet`, `minecraft:white_tulip`, `minecraft:dead_bush`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block: `minecraft:basalt`; 2 blocks: `minecraft:blackstone`; 1 block: `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:polished_blackstone_button`, `minecraft:bone_block`, `minecraft:fire`.
 
 ### Mountain Plains Hills (`mountain/mplain-extended`)
 
@@ -80,8 +109,8 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 **Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 3 object placement rule(s) drawing from 23 object key(s), including `trees/oak/truegeneric1`, `trees/oak/truegeneric3`, `trees/oak/truegeneric4`, `trees/oak/truegeneric5`, `trees/oak/lponderosa1`, `trees/oak/lponderosa2`, `trees/oak/lponderosa3`, and 16 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 8 more.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:basalt`; 2 block(s): `minecraft:blackstone`; 1 block(s): `minecraft:blackstone`; 3 object placement rule(s) drawing from 23 object key(s), including `underworld/basalt/trees/oak/truegeneric1`, `underworld/basalt/trees/oak/truegeneric3`, `underworld/basalt/trees/oak/truegeneric4`, `underworld/basalt/trees/oak/truegeneric5`, `underworld/basalt/trees/oak/lponderosa1`, `underworld/basalt/trees/oak/lponderosa2`, `underworld/basalt/trees/oak/lponderosa3`, and 16 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:air`.
+- **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:orange_tulip`, `minecraft:red_tulip`, `minecraft:spruce_button`, `minecraft:bush`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block: `minecraft:basalt`; 2 blocks: `minecraft:blackstone`; 1 block: `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 
 ## Floating variants
 

@@ -2,7 +2,7 @@
 title: "Overworld"
 description: "Dimension-wide context for the Iris Overworld biome atlas"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -18,7 +18,7 @@ Overworld is the normal-environment half of the paired biome atlas. It supplies 
 | Fluid level | Y `50` |
 | Lighting | Normal; `fullbright` is false |
 | Upper dimension / roof | None |
-| Regions | Frozen, Hot, Terralost, Mushroom, Forests, Tundra, Magnetics, Temperate, Estranged, Tropical, Swamp, Prismatics |
+| Regions | Frozen, Hot, Terralost, Mushroom, Forests, Tundra, The Magnetics, Temperate, Estranged, Tropical, Swamp, Prismatics, The Fallen Lands |
 | Dimension carving | `carving/standard-deepdark` from Y `-250..-175` |
 | Dimension ores / deposits | 11 ore definitions and 33 deposit passes |
 | Dimension structures | One Ancient City placement with source replacement |
@@ -33,13 +33,13 @@ Both packs set `surfaceDetail` to `0` on the generators of flat and gentle land,
 
 ## 3D terrain
 
-The paired packs configure 198 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid. Both dimensions use `hydrology.density: 0.5` to retain half the eligible water-feature candidates without changing their configured sizes.
+The paired packs configure 200 active biome profiles and 23 explicit protected identities. Mountain and cliff profiles add shelves, undercuts, and fissures. Wetlands, water basins, and loose dunes keep their height-based terrain. Rivers, ponds and lakes come from hydrology, with the same settings in both packs and each dimension's own fluid. Both dimensions use `hydrology.density: 0.5` to retain half the eligible water-feature candidates without changing their configured sizes.
 
-`temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
+`fallen/drowned-hands`, `fallen/finger-forest`, `fallen/grasping-mire`, `fallen/rib-hollow`, `fallen/sweeping-arms`, `temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. [Terrain shaping](/iris/biomes/terrain-shaping) lists the profile families and protected identities. The per-biome tables give exact amplitudes, feature scales, crack dimensions, and slope gates.
 
 ## How selection works
 
-The dimension first chooses one of twelve regions. Each region supplies independent land, sea, shore, and cave pools. The chosen role selects a root biome by its effective rarity, then the biome may resolve through children or contribute a floating biome above the column.
+The dimension first chooses one of thirteen regions. Each region supplies independent land, sea, shore, and cave pools. The chosen role selects a root biome by its effective rarity, then the biome may resolve through children or contribute a floating biome above the column.
 
 The global Deep Dark band is different from an ordinary regional cave. Between Y `-250` and `-175`, the dimension carving entry selects `carving/standard-deepdark`, whose family reaches City Basin and Dark Depths variants independently of the surface region.
 
@@ -62,11 +62,17 @@ Edit `materials.bed.palette` for block weights and `materials.bed.style` or `mat
 
 ## Regional ecology
 
-Ordinary wildlife and hostile mobs follow the native spawn tables of the selected biome's `vanillaDerivative`, or `derivative` when unset. Minecraft controls population limits, light, placement, and spawning conditions. Native structures supply their configured inhabitants. Each biome retains its authored plants, objects, and decoration.
+Ordinary wildlife and hostile mobs follow the native spawn tables of the selected biome's `vanillaDerivative`, or `derivative` when unset. Minecraft controls population limits, light, placement, and spawning conditions. Native structures supply their configured inhabitants. Biomes with `customDerivitives[].spawns` add those mobs to the native table. The page of a biome lists them under **Added spawns**. [The Fallen Lands](/iris/biomes/fallen#ecology) use this most: every land biome there adds its own monsters.
+
+## Trees, rocks and colors
+
+Biomes place trees, rocks, undergrowth, crystals and remains from [recipes](/iris/17-procedural-objects) under `procedural/`. Underworld uses the same recipe keys in Nether blocks, apart from the shipwrecks on its shores. A few birch, pale oak, poplar and mushroom biomes add saved models from `objects/`. The page of a biome lists both under **Procedural objects**, and [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) has the trees of all biomes in one place.
+
+Each biome also sets its own sky, fog, water, water fog, grass and foliage colors in `customDerivitives`. The table **Colors** on its page has the values of both packs. The Deep Dark keeps the Minecraft colors in Overworld.
 
 ## Relationship to Underworld
 
-Overworld is the geometry authority. Shape changes to its dimension transforms, region and biome selection, terrain generators, cave profiles, children, or floating islands are mirrored into Underworld so equal seeds remain coordinate-compatible. Procedural geometry, placement chances, seeds, support settings, and paired object placement controls also follow Overworld. Materials, derivatives, ambience, ecology, object assets, ores, deposits, and structures keep their dimension-specific treatment.
+Overworld is the geometry authority. Shape changes to its dimension transforms, region and biome selection, terrain generators, cave profiles, children, or floating islands are mirrored into Underworld so equal seeds remain coordinate-compatible. The shapes, placement chances, seeds and support settings of recipes also follow Overworld. Materials, derivatives, colors, ambience, ecology, ores, deposits, and structures keep their dimension-specific treatment.
 
 Overworld and Underworld share lowercase active terrain keys, including `mountain/cute_cliffs` and `mountain/cute_cliffs+`. Their terrain selector lists match, including Estranged shores and wetland rarity weights.
 

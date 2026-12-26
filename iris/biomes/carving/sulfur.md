@@ -2,7 +2,7 @@
 title: "Sulfur Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sulfur: five child caves with spring terraces, chimneys, spikes and cinnabar veins"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -71,25 +71,15 @@ A child inherits the [cave pool](/iris/36b-river-policy#cavepools) values it doe
 | `sulfur/chimney-field` | 3 | 10–90 | 4 |
 | `sulfur/cinnabar-veins` | 1 | 16–160 | 4 |
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/sulfur` uses `procedural/formations/carving/sulfur-drips`, `procedural/formations/carving/short-sulfur-spires`.
-- **Both packs** · `carving/sulfur/bubbling-flats` uses `procedural/formations/carving/short-sulfur-spires`.
-- **Both packs** · `carving/sulfur/chimney-field` uses `procedural/formations/carving/banded-sulfur-spires`.
-- **Both packs** · `carving/sulfur/spike-thicket` uses `procedural/formations/carving/banded-sulfur-spires`, `procedural/formations/carving/sulfur-drips`.
-- **Both packs** · `carving/sulfur/cinnabar-veins` uses `procedural/formations/carving/sulfur-drips`.
-
 ## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/sulfur` | 500 | 2750 |
 | `hot` | `carving/sulfur` | 500 | 2750 |
 | `temperate` | `carving/sulfur` | 500 | 2750 |
+| `estranged` | `carving/sulfur` | 500 | 2750 |
 | `tropical` | `carving/sulfur` | 450 | 2750 |
 
 The root selects its children with `snippet/style/cave-rooms`.
@@ -106,7 +96,7 @@ The children use `noise/sulfur/shallow`, which has the same density settings fro
 
 ## Overworld treatment
 
-Derivative `minecraft:sulfur_caves`; vanilla derivative `minecraft:sulfur_caves`. Primary cave palette: `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:tuff`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:sulfur_spike`, `minecraft:glow_lichen`, `minecraft:ochre_froglight`. Registered biome id: `overworld:sulfur_galleries`.
+Derivative `minecraft:sulfur_caves`; vanilla derivative `minecraft:sulfur_caves`. Primary cave palette: `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:tuff`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:sulfur_spike`, `minecraft:glow_lichen`, `minecraft:ochre_froglight`. Registered biome: `overworld:sulfur_galleries`.
 
 Sulfur spikes need sulfur or cinnabar under or above them. The table lists chance and height in blocks.
 
@@ -123,7 +113,7 @@ Sulfur, cinnabar, potent sulfur and sulfur spikes are Minecraft 26.2 blocks. On 
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:gilded_blackstone`. Decorator blocks: `minecraft:blackstone_wall`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome id: `underworld:underworld_sulfur_galleries`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:gilded_blackstone`. Decorator blocks: `minecraft:blackstone_wall`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_sulfur_galleries`.
 
 Blackstone walls replace the sulfur spikes and keep their chances and heights.
 
@@ -131,17 +121,52 @@ Blackstone walls replace the sulfur spikes and keep their chances and heights.
 
 Overworld inherits the native `minecraft:sulfur_caves` spawn table, including sulfur cubes and cave spiders. Feeding, block absorption, shearing, buckets, splitting and physics are the native Minecraft behaviors. Underworld inherits `minecraft:basalt_deltas`, including magma cubes. Minecraft controls population limits, light, placement and spawning conditions.
 
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/sulfur` | Overworld | `#A8A35A` | `#A8A35A` | `#C9C23A` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur/spring-terraces` | Overworld | `#CFCA86` | `#CFCA86` | `#3FC7B8` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur/bubbling-flats` | Overworld | `#B9B45C` | `#B9B45C` | `#B7D13C` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur/chimney-field` | Overworld | `#8F8A4A` | `#8F8A4A` | `#C9C23A` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur/spike-thicket` | Overworld | `#D2C64A` | `#D2C64A` | `#C9C23A` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur/cinnabar-veins` | Overworld | `#8A4A3C` | `#8A4A3C` | `#A84A30` | `#6B6418` | Minecraft | Minecraft |
+| `carving/sulfur` | Underworld | `#2C281D` | `#423A24` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+| `carving/sulfur/spring-terraces` | Underworld | `#312E23` | `#4B442F` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+| `carving/sulfur/bubbling-flats` | Underworld | `#2E2A1D` | `#463E25` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+| `carving/sulfur/chimney-field` | Underworld | `#27241A` | `#3B3420` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+| `carving/sulfur/spike-thicket` | Underworld | `#322D1A` | `#4C4320` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+| `carving/sulfur/cinnabar-veins` | Underworld | `#271A19` | `#3A231D` | `#BF622B` | `#582513` | `#6F6257` | `#6F6257` |
+
+Where the table says Minecraft, the color of the derivative stays.
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/sulfur` | Formations | `procedural/formations/carving/sulfur-drips`, `procedural/formations/carving/short-sulfur-spires` |
+| `carving/sulfur/bubbling-flats` | Formations | `procedural/formations/carving/short-sulfur-spires` |
+| `carving/sulfur/chimney-field` | Formations | `procedural/formations/carving/banded-sulfur-spires` |
+| `carving/sulfur/spike-thicket` | Formations | `procedural/formations/carving/banded-sulfur-spires`, `procedural/formations/carving/sulfur-drips` |
+| `carving/sulfur/cinnabar-veins` | Formations | `procedural/formations/carving/sulfur-drips` |
+
+`carving/sulfur/spring-terraces` places none of its own.
+
 ## Child and floating variants
 
 These variants are reached through the root; they are not additional regional slots.
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/sulfur/spring-terraces` | Child-only | Spring Terraces; `minecraft:sulfur`, `minecraft:polished_sulfur`, `minecraft:cinnabar` | Underworld Spring Terraces; `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+| `carving/sulfur/spring-terraces` | Child-only | Spring Terraces; `minecraft:sulfur`, `minecraft:polished_sulfur` | Underworld Spring Terraces; `minecraft:blackstone`, `minecraft:polished_blackstone` |
 | `carving/sulfur/bubbling-flats` | Child-only | Bubbling Flats; `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:cinnabar`, `minecraft:tuff` | Underworld Bubbling Flats; `minecraft:blackstone`, `minecraft:gilded_blackstone`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
-| `carving/sulfur/chimney-field` | Child-only | Chimney Field; `minecraft:smooth_basalt`, `minecraft:tuff`, `minecraft:sulfur`, `minecraft:blackstone`, `minecraft:cinnabar` | Underworld Chimney Field; `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:gilded_blackstone` |
-| `carving/sulfur/spike-thicket` | Child-only | Spike Thicket; `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:ochre_froglight` | Underworld Spike Thicket; `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:shroomlight`, `minecraft:gilded_blackstone`, `minecraft:basalt` |
-| `carving/sulfur/cinnabar-veins` | Child-only | Cinnabar Veins; `minecraft:cinnabar`, `minecraft:smooth_basalt`, `minecraft:sulfur`, `minecraft:shroomlight` | Underworld Cinnabar Veins; `minecraft:netherrack`, `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:shroomlight`, `minecraft:gilded_blackstone` |
+| `carving/sulfur/chimney-field` | Child-only | Chimney Field; `minecraft:smooth_basalt`, `minecraft:tuff`, `minecraft:sulfur` | Underworld Chimney Field; `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone` |
+| `carving/sulfur/spike-thicket` | Child-only | Spike Thicket; `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:ochre_froglight` | Underworld Spike Thicket; `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:shroomlight` |
+| `carving/sulfur/cinnabar-veins` | Child-only | Cinnabar Veins; `minecraft:cinnabar`, `minecraft:smooth_basalt`, `minecraft:sulfur`, `minecraft:shroomlight` | Underworld Cinnabar Veins; `minecraft:netherrack`, `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:shroomlight` |
 
 ## Inspect it in game
 

@@ -2,7 +2,7 @@
 title: "M cave — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mountain-caves"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -50,11 +50,30 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 7 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`. Registered biome: `overworld:carving_mountain_caves`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:blackstone`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 7 more. Custom registered biome id: `underworld_carving_mountain_caves_72175720`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:blackstone`. Registered biome: `underworld:underworld_carving_mountain_caves_72175720`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/mountain-caves` | Overworld | `#778592` | `#465560` | `#56849A` | `#12313E` | `#779460` | `#5A7D4E` |
+| `carving/mountain-caves-child` | Overworld | `#737F8C` | `#424F5B` | `#517A93` | `#0F2B3A` | `#6D8E60` | `#50774E` |
+| `carving/mountain-caves` | Underworld | `#121A1E` | `#234C56` | `#5D828B` | `#2D454B` | `#5F6D72` | `#6E8083` |
+| `carving/mountain-caves-child` | Underworld | `#11181C` | `#234A56` | `#689CA2` | `#284143` | `#617579` | `#71878A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/mountain-caves`, `carving/mountain-caves-child` | Rocks | `procedural/rocks/cavern/stone-rubble`, `procedural/rocks/cavern/stone-spikes`, `procedural/rocks/cavern/stone-slab` |
 
 ## Child and floating variants
 
@@ -62,7 +81,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/mountain-caves-child` | Child-only | M cave Child; `minecraft:stone`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:cobblestone` | Underworld M cave Child; `minecraft:basalt`, `minecraft:blackstone` |
+| `carving/mountain-caves-child` | Child-only | M cave Child; `minecraft:stone`, `minecraft:andesite`, `minecraft:tuff` | Underworld M cave Child; `minecraft:basalt` |
 
 ## Inspect it in game
 

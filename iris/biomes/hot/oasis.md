@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Oasis"
 description: "Iris biome atlas entry for hot/oasis in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 5 block(s): `minecraft:grass_block`, `minecraft:moss_block`. Wall palette: none.
-- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:cactus`, `minecraft:dead_bush`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `hot_oasis`.
+- **Surface:** 5 blocks: `minecraft:grass_block`, `minecraft:moss_block`. Wall palette: none.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:bush`, `minecraft:azalea`, `minecraft:blue_orchid`, `minecraft:pink_tulip`, `minecraft:azure_bluet`, `minecraft:flowering_azalea`, `minecraft:sugar_cane`, `minecraft:lily_pad`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_hot_oasis_4941ce39`.
-- **Surface:** 5 block(s): `minecraft:netherrack`, `minecraft:nether_wart_block`. Wall palette: none.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:crimson_fungus`.
+- **Surface:** 5 blocks: `minecraft:netherrack`, `minecraft:nether_wart_block`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_stem`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:nether_wart_block`, `minecraft:shroomlight`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#90C7DD` | `#D7DAC0` | `#4EC3BD` | `#1A6662` | `#8DB456` | `#679E44` |
+| Underworld | `#2F0C0B` | `#38141A` | `#D56A14` | `#601D0C` | `#6D3322` | `#9B4833` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/hot/date-palm` |
+| Undergrowth | `procedural/undergrowth/hot/agave` |
+| Rocks | `procedural/rocks/desert/desert-stones` |
+| Remains | `procedural/remains/desert-cache` |
 
 ## Children
 

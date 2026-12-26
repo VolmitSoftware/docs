@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Black"
 description: "Iris biome atlas entry for prismatics/black in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:black_concrete_powder`; 4-8 block(s): `minecraft:black_concrete`. Wall palette: `minecraft:black_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_black`.
+- **Surface:** 2-4 blocks: `minecraft:black_concrete_powder`; 1 block: `minecraft:black_stained_glass`; 2-4 blocks: `minecraft:blackstone`, `minecraft:black_wool`; 1-2 blocks: `minecraft:black_glazed_terracotta`; 1-3 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 1-2 blocks: `minecraft:black_stained_glass`. Wall palette: `minecraft:blackstone`, `minecraft:black_wool`, `minecraft:obsidian`, `minecraft:black_stained_glass`.
+- **Ground cover:** `minecraft:sculk_vein`, `minecraft:cobweb`, `minecraft:black_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_black_a66fa9fb`.
-- **Surface:** 2-3 block(s): `minecraft:blackstone`; 4-8 block(s): `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:blackstone`; 1 block: `minecraft:black_stained_glass`; 2-4 blocks: `minecraft:blackstone`, `minecraft:polished_blackstone`; 1-2 blocks: `minecraft:black_glazed_terracotta`; 1-3 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 1-2 blocks: `minecraft:black_stained_glass`. Wall palette: `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:obsidian`, `minecraft:black_stained_glass`.
+- **Ground cover:** `minecraft:sculk_vein`, `minecraft:cobweb`, `minecraft:black_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#47474F` | `#5A5A60` | `#2A2A33` | `#0D0D12` | `#414248` | `#34353B` |
+| Underworld | `#191515` | `#1A1A20` | `#B24114` | `#5D281D` | `#574A47` | `#655D59` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/bramble-arch`, `procedural/trees/prismatics/bramble-shoot` |
+| Rocks | `procedural/rocks/prismatic/black-spikes` |
+| Crystals | `procedural/crystals/prismatic/black-shards` |
+| Remains | `procedural/remains/rising-spine` |
 
 ## Children
 

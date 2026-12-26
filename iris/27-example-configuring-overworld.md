@@ -136,7 +136,7 @@ From `dimensions/overworld.json`:
 | `environment` | `NORMAL` | Contract field |
 | `landChance` | `0.69` | Land-heavy world |
 | `regionZoom` | `16.15` | Continent-sized climate regions |
-| `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics` | The twelve climate regions your biome must be attached to one of |
+| `regions` | `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics`, `fallen-lands` | The thirteen climate regions your biome must be attached to one of |
 | `loot` | mode `FALLBACK`, tables `["global-clutter"]` | Fallback only. Objects that declare their own loot keep it |
 | `preventLeafDecay` | `true` | Custom trees keep their canopies |
 | `useMantle` / `carvingEnabled` / `decorate` | `true` | All content passes on |
@@ -163,15 +163,15 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `hydrologyPolicy`: rainfall `1.44`
 - `loot`: mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food`
 - Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15) and its own named noise profile and tunnel design in `caves`
-- `structures`: 10 placements that scatter camps, towns, castles, crypts, dungeons and ruins
+- `structures`: 19 placements that scatter camps, towns, castles, crypts, dungeons and ruins
 
 `biomes/temperate/plains.json` is a representative biome:
 
 - `derivative` and `vanillaDerivative` are both `minecraft:plains`
 - `generators` is `[{ "generator": "plain", "min": 7, "max": 23 }]`: 7 to 23 blocks above sea level
 - `layers` is one block of grass over two blocks of dirt, then mixed bands of coarse dirt and stone. The dimension rock palette fills below
-- `objects` lists `snippet/object-placer/...` files that place `clutter/...` and `trees/oak/...` keys, clutter at a chance of 1 percent or less
-- `decorators` mix grass with shared snippets. `snippet/decorator/flowers/meadow-mix-c0-004` varies its flowers with a `SIMPLEX` style at 3 octaves and a `STATIC` fracture
+- `proceduralObjects.recipes` places [recipes](/iris/17-procedural-objects) such as `procedural/trees/temperate/field-oak` and `procedural/rocks/meadow/boulder-nest`, and rarely a tent camp or a broken cart
+- `decorators` scatter grass and meadow flowers and add the shared snippets `snippet/decorator/plants/leaf-litter-veins-c0-25` and `snippet/decorator/shrubs/bush`. The flowers use a `SIMPLEX` style and a `CELLULAR` variance, so they grow in patches of one kind
 
 `generators/plain.json` is the height source both that biome and your meadow use: a `PLATEAU` layer at zoom 3 with a trace of `SIMPLEX` on top, behind a `ROUND` interpolator at horizontal scale 52.
 

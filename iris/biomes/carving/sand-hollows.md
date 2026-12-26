@@ -2,7 +2,7 @@
 title: "Sunken Oasis Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sand-hollows"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -58,11 +58,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:dead_bush`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:tall_grass`.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:dead_bush`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:tall_grass`. Registered biome: `overworld:carving_sand_hollows`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_stem`, `minecraft:soul_fire`. Custom registered biome id: `underworld_carving_sand_hollows_08e8740e`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_stem`, `minecraft:soul_fire`. Registered biome: `underworld:underworld_carving_sand_hollows_08e8740e`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/sand-hollows` | Overworld | `#A9A286` | `#786E53` | `#61B2AC` | `#084542` | `#A2AC5C` | `#819746` |
+| `carving/sand-hollows-child` | Overworld | `#A19C80` | `#70694D` | `#56A8A8` | `#033F40` | `#96A85D` | `#759248` |
+| `carving/sand-hollows` | Underworld | `#10181D` | `#27524E` | `#507883` | `#233B3E` | `#6F8587` | `#798D91` |
+| `carving/sand-hollows-child` | Underworld | `#11191F` | `#255050` | `#527F85` | `#284044` | `#596B6D` | `#67787A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/sand-hollows`, `carving/sand-hollows-child` | Undergrowth | `procedural/undergrowth/cave/oasis-palm` |
+|  | Rocks | `procedural/rocks/cavern/sandstone-rubble` |
 
 ## Child and floating variants
 
@@ -70,7 +90,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/sand-hollows-child` | Child-only | Sunken Oasis Hollows Child; `minecraft:moss_block`, `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, and 5 more | Underworld Sunken Oasis Hollows Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
+| `carving/sand-hollows-child` | Child-only | Sunken Oasis Hollows Child; `minecraft:moss_block`, `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:red_sandstone` | Underworld Sunken Oasis Hollows Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
 
 ## Inspect it in game
 

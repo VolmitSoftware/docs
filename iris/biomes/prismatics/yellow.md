@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Yellow"
 description: "Iris biome atlas entry for prismatics/yellow in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:yellow_concrete_powder`; 4-8 block(s): `minecraft:yellow_concrete`. Wall palette: `minecraft:yellow_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_yellow`.
+- **Surface:** 2-4 blocks: `minecraft:yellow_concrete_powder`; 1 block: `minecraft:yellow_stained_glass`; 2-4 blocks: `minecraft:sulfur`, `minecraft:honeycomb_block`; 1-2 blocks: `minecraft:yellow_glazed_terracotta`; 1-3 blocks: `minecraft:sulfur`; 1-2 blocks: `minecraft:yellow_stained_glass`. Wall palette: `minecraft:sulfur`, `minecraft:honeycomb_block`, `minecraft:yellow_stained_glass`.
+- **Ground cover:** `minecraft:sulfur_spike`, `minecraft:yellow_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_yellow_d4efe528`.
-- **Surface:** 2-3 block(s): `minecraft:glowstone`; 4-8 block(s): `minecraft:glowstone`. Wall palette: `minecraft:glowstone`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:glowstone`; 1 block: `minecraft:yellow_stained_glass`; 2-4 blocks: `minecraft:sulfur`, `minecraft:yellow_terracotta`; 1-2 blocks: `minecraft:yellow_glazed_terracotta`; 1-3 blocks: `minecraft:honeycomb_block`; 1-2 blocks: `minecraft:yellow_stained_glass`. Wall palette: `minecraft:sulfur`, `minecraft:yellow_terracotta`, `minecraft:honeycomb_block`, `minecraft:yellow_stained_glass`.
+- **Ground cover:** `minecraft:sulfur_spike`, `minecraft:yellow_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#E1D5A4` | `#F3EECC` | `#D7BC5C` | `#62541E` | `#D9C968` | `#D2B650` |
+| Underworld | `#161313` | `#746534` | `#AB5320` | `#511812` | `#564B47` | `#726964` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/sun-disc`, `procedural/trees/prismatics/sun-disc-seedling` |
+| Rocks | `procedural/rocks/prismatic/yellow-rubble` |
+| Crystals | `procedural/crystals/prismatic/yellow-prisms` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Rough Plains"
 description: "Iris biome atlas entry for temperate/roughplains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** One grass block where slope is at most 4, then two dirt blocks, 1–3 dirt/coarse-dirt blocks, and 6–18 dirt/stone blocks. The lower layers have no slope gate, so steep columns retain soil when grass is rejected. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
-- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `trees/oak/antioch1`, `trees/oak/antioch2`, `trees/oak/antioch4`, `trees/oak/antioch5`, `trees/oak/antioch6`, `trees/oak/antioch7`, `trees/oak/antioch8`, and 25 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 7 more. Seven above-terrain ore deposit rules mineralize buried and cave-air-facing floating bodies at their authored frequency, while exterior terrain candidates may replace only exact `minecraft:stone` unless this biome's override is configured.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `temperate_roughplains`.
+- **Surface:** 1 block at slope <= 4: `minecraft:coarse_dirt`, `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:fern`, `minecraft:bush`, `minecraft:allium`, `minecraft:azure_bluet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_roughplains_f02a733d`.
-- **Surface:** One netherrack block where slope is at most 4, then netherrack layers of 2, 1–3, and 6–18 blocks. These lower layers share Overworld thickness and noise settings without a slope gate. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 2 object placement rule(s) drawing from 32 object key(s), including `underworld/wastes/trees/oak/antioch1`, `underworld/wastes/trees/oak/antioch2`, `underworld/wastes/trees/oak/antioch4`, `underworld/wastes/trees/oak/antioch5`, `underworld/wastes/trees/oak/antioch6`, `underworld/wastes/trees/oak/antioch7`, `underworld/wastes/trees/oak/antioch8`, and 25 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:crimson_stem`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 4: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#92B2CF` | `#BCD0D9` | `#558292` | `#233E48` | `#9AA664` | `#7D8F50` |
+| Underworld | `#2A0605` | `#321006` | `#EB4607` | `#752212` | `#733A23` | `#8E482D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/roughplains` | Trees | `procedural/trees/temperate/wind-shorn-hawthorn` |
+|  | Undergrowth | `procedural/undergrowth/mountain/gorse` |
+|  | Rocks | `procedural/rocks/highland/bare-rock`, `procedural/rocks/highland/tor` |
+|  | Remains | `procedural/remains/cairn` |
 
 ## Children
 

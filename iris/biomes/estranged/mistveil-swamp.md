@@ -2,20 +2,14 @@
 title: "Biome Atlas — Mistveil Swamp"
 description: "Iris biome atlas entry for estranged/mistveil-swamp in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/mistveil-swamp` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/mistveil-swamp` uses `procedural/trees/estranged/mistveil-spire`, `procedural/trees/estranged/young-mistveil`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -54,18 +48,38 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `estranged_mistveil`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:mud`; 2-3 block(s): `minecraft:dirt`, `minecraft:mud`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`.
-- **Content:** 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:fern`, `minecraft:short_grass`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `estranged_mistveil_swamp`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:mud`; 2-3 blocks: `minecraft:dirt`, `minecraft:mud`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:blue_orchid`, `minecraft:firefly_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:lily_pad`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_mistveil_swamp_eb0851e8`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:brown_mushroom`, `minecraft:warped_fungus`, `minecraft:twisting_vines_plant`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8DA8A6` | `#A3B6AE` | `#456658` | `#1A3027` | `#506A3C` | `#3D5C35` |
+| Underworld | `#081D22` | `#0F0A25` | `#29999A` | `#0C4F4A` | `#339287` | `#348F80` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/mistveil-spire`, `procedural/trees/estranged/young-mistveil` |
+| Undergrowth | `procedural/undergrowth/swamp/bog-log` |
+| Rocks | `procedural/rocks/swamp/sunken-boulder` |
+| Ground | `procedural/ground/moss-bed` |
 
 ## Children
 

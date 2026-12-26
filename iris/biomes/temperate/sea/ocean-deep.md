@@ -2,7 +2,7 @@
 title: "Temperate Ocean Deep — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for temperate/sea/ocean-deep"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
-| Underworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Overworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Underworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -29,11 +29,29 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Temperate ecology](/iris/biomes/temperate#ecology).
 
-Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Object set: `clutter/substat1`, `clutter/substat2`, `clutter/substat3`, `clutter/substat4`, `clutter/substat5`.
+Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:seagrass`, `minecraft:sea_pickle`. Registered biome: `overworld:temperate_sea_ocean_deep`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_deep_23cd1ad6`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_temperate_sea_ocean_deep_23cd1ad6`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#89B2DC` | `#B6D1DE` | `#275985` | `#062747` | `#86AC66` | `#6C9856` |
+| Underworld | `#151111` | `#495E7B` | `#AD4B27` | `#581D17` | `#5F514D` | `#5E5552` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/seabed/seabed-stones`, `procedural/rocks/seabed/black-smoker`; `procedural/rocks/megalith/sunken-circle` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

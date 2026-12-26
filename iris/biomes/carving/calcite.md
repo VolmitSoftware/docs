@@ -2,7 +2,7 @@
 title: "Calcite Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/calcite"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/calcite` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
 
 ## Named caves
 
@@ -52,11 +50,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`. Decorator blocks: `minecraft:calcite`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 4 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`. Decorator blocks: `minecraft:calcite`. Registered biome: `overworld:carving_calcite`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:quartz_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 4 more. Custom registered biome id: `underworld_carving_calcite_aee5eee4`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:quartz_block`. Decorator blocks: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_calcite_aee5eee4`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/calcite` | Overworld | `#9BA7AA` | `#677477` | `#87B0B5` | `#294446` | `#8EA789` | `#779277` |
+| `carving/calcite-child` | Overworld | `#95A1A5` | `#626E72` | `#7EA7AE` | `#243E43` | `#86A186` | `#6F8C74` |
+| `carving/calcite` | Underworld | `#11191E` | `#265253` | `#639EA0` | `#273F47` | `#697D80` | `#788D94` |
+| `carving/calcite-child` | Underworld | `#141B20` | `#265153` | `#5F929A` | `#273F47` | `#5C6C71` | `#7D9397` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/calcite`, `carving/calcite-child` | Rocks | `procedural/rocks/cavern/chalk-rubble`, `procedural/rocks/cavern/chalk-slab`, `procedural/rocks/cavern/chalk-spikes` |
+|  | Crystals | `procedural/crystals/geodes/amethyst-shards` |
 
 ## Child and floating variants
 
@@ -64,7 +82,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/calcite-child` | Child-only | Calcite Cavern Child; `minecraft:calcite`, `minecraft:diorite`, `minecraft:stone`, `minecraft:tuff`, `minecraft:deepslate` | Underworld Calcite Cavern Child; `minecraft:basalt`, `minecraft:quartz_block` |
+| `carving/calcite-child` | Child-only | Calcite Cavern Child; `minecraft:calcite`, `minecraft:diorite`, `minecraft:stone` | Underworld Calcite Cavern Child; `minecraft:basalt`, `minecraft:quartz_block` |
 
 ## Inspect it in game
 

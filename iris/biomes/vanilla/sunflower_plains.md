@@ -42,18 +42,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:sunflower_plains`; native-structure derivative `minecraft:sunflower_plains`; custom identities `sunflower_plains`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
-- **Content:** 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:sunflower`, `minecraft:short_grass`, `minecraft:air`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, and 7 more.
+- **Minecraft identity:** derivative `minecraft:sunflower_plains`; native-structure derivative `minecraft:sunflower_plains`; custom identities `vanilla_sunflower_plains`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
+- **Ground cover:** `minecraft:sunflower`, `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 4 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_vanilla_sunflower_plains_f6e27994`.
-- **Surface:** 3-4 block(s) at slope <= 4: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 3-4 blocks at slope <= 4: `minecraft:crimson_nylium`, `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#90C0EF` | `#BDDDF0` | `#549ECB` | `#0C4462` | `#91BD59` | `#77AB2F` |
+| Underworld | `#2E0B0A` | `#3D1A10` | `#C1390A` | `#751000` | `#71371A` | `#80462B` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Undergrowth | `procedural/undergrowth/savanna/hay-stooks`; `procedural/undergrowth/temperate/hedgerow` |
+| Rocks | `procedural/rocks/woodland/fieldstones` |
 
 ## Children
 

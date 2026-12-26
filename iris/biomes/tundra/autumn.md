@@ -2,18 +2,12 @@
 title: "Biome Atlas — Tundra Autumn"
 description: "Iris biome atlas entry for tundra/autumn in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/autumn` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `tundra/amber-poplar-forest` uses `procedural/trees/tundra/young-amber-poplar`, `procedural/trees/tundra/amber-poplar`, `procedural/trees/tundra/leaning-amber-poplar`, `procedural/trees/tundra/forked-amber-poplar`.
 
 ## Selection and weighting
 
@@ -54,17 +48,57 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `tundra_autumn_red`, `tundra_autumn_orange`, `tundra_autumn_yellow`.
-- **Surface:** 1 block(s): `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
-- **Content:** 10 object placement rule(s) drawing from 53 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 46 more. 11 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:red_shrub`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, and 4 more. Red shrubs use placement chance `0.035` on grass blocks, coarse dirt, and podzol.
+- **Surface:** 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
+- **Ground cover:** `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:brown_mushroom`, `minecraft:orange_tulip`, `minecraft:sweet_berry_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_autumn_58e71fce`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
-- **Content:** 10 object placement rule(s) drawing from 53 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 46 more. 12 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_roots`, `minecraft:soul_fire`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tundra/autumn` | Overworld, `tundra_autumn_red` | `#A1B6D1` | `#E2CBCA` | `#598190` | `#233F48` | `#B36B47` | `#AE3F2C` |
+| `tundra/autumn` | Overworld, `tundra_autumn_orange` | `#9EBCD2` | `#E5D0C2` | `#5A8590` | `#234148` | `#BC8B46` | `#D37121` |
+| `tundra/autumn` | Overworld, `tundra_autumn_yellow` | `#9DC1D2` | `#E3D6BF` | `#5C8991` | `#244348` | `#C08757` | `#DAB33A` |
+| `tundra/redwood-extended-cliffs` | Overworld | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#A19353` | `#73864C` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_red` | `#ABB8D2` | `#E4CFCC` | `#638695` | `#29414B` | `#B3764E` | `#B24F35` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_orange` | `#A7BDD4` | `#E6D4C5` | `#658A96` | `#2A434B` | `#BB9454` | `#D17F31` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_yellow` | `#A6C3D4` | `#E3DAC3` | `#678E97` | `#2B454B` | `#BF9161` | `#D4B953` |
+| `tundra/amber-poplar-forest` | Overworld | `#83ADF0` | `#BCC9C4` | `#668B94` | `#294650` | `#A18F43` | `#D17C29` |
+| `tundra/autumn` | Underworld | `#141D20` | `#244E56` | `#5E8890` | `#263A41` | `#5C6D72` | `#65767A` |
+| `tundra/redwood-extended-cliffs` | Underworld | `#141D20` | `#234E4A` | `#649099` | `#243A41` | `#6F8288` | `#6F8789` |
+| `tundra/autumn-extended` | Underworld | `#121B1F` | `#274E5A` | `#629399` | `#253C45` | `#617378` | `#64767C` |
+| `tundra/amber-poplar-forest` | Underworld | `#141D20` | `#1F4B4C` | `#5E8890` | `#263A41` | `#5C6D72` | `#65767A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tundra/autumn` | Trees | `procedural/trees/tundra/`: `golden-larch`, `young-larch`, `rowan`, `broken-larch` |
+|  | Undergrowth | `procedural/undergrowth/tundra/burning-bush`, `procedural/undergrowth/tundra/autumn-bramble`, `procedural/undergrowth/tundra/jagged-stump`; `procedural/undergrowth/temperate/pumpkin-patch` |
+|  | Rocks | `procedural/rocks/taiga/erratic`, `procedural/rocks/taiga/river-stones` |
+| `tundra/redwood-extended-cliffs` | Trees | `procedural/trees/tundra/coast-redwood`, `procedural/trees/tundra/young-redwood`, `procedural/trees/tundra/redwood-ring` |
+|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Rocks | `procedural/rocks/taiga/split-boulder` |
+| `tundra/autumn-extended` | Trees | `procedural/trees/tundra/`: `golden-larch`, `young-larch`, `rowan`, `broken-larch` |
+|  | Undergrowth | `procedural/undergrowth/tundra/burning-bush`, `procedural/undergrowth/tundra/windthrown-spruce`, `procedural/undergrowth/tundra/root-arches` |
+|  | Rocks | `procedural/rocks/taiga/outcrop`, `procedural/rocks/taiga/boulder-nest` |
+| `tundra/amber-poplar-forest` | Trees | `procedural/trees/tundra/`: `young-amber-poplar`, `amber-poplar`, `leaning-amber-poplar`, `forked-amber-poplar` |
+|  | Rocks | `procedural/rocks/taiga/river-stones`, `procedural/rocks/taiga/boulder-nest` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Saved models, Overworld | `trees/poplar/`: `young-orange`, `mature-orange`, `leaning-orange`, `forked-orange`, `broken-orange`, `young-yellow`, `mature-yellow`, `leaning-yellow`, `forked-yellow`, `broken-yellow`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
+|  | Saved models, Underworld | `underworld/soul/trees/poplar/`: `young-orange`, `mature-orange`, `leaning-orange`, `forked-orange`, `broken-orange`, `young-yellow`, `mature-yellow`, `leaning-yellow`, `forked-yellow`, `broken-yellow`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
 
 ## Children
 
@@ -75,8 +109,8 @@ In that immediate child choice it contributes `1` of `8` slots (12.50%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 10 object placement rule(s) drawing from 59 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 52 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, and 3 more.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`; 10 object placement rule(s) drawing from 59 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 52 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:leaf_litter`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ### Tundra Autumn (`tundra/autumn-extended`)
 
@@ -85,35 +119,20 @@ In that immediate child choice it contributes `3` of `8` slots (37.50%); later c
 
 **Shared terrain:** `upland` (29..57); combined authored contribution `29..57` blocks relative to fluid height. `upland` makes broad level shelves with small bumps.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`; 10 object placement rule(s) drawing from 53 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 46 more. 11 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:red_shrub`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`, and 4 more. Red shrubs use placement chance `0.035` on grass blocks, coarse dirt, and podzol.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`; 10 object placement rule(s) drawing from 53 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 46 more. 12 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_roots`, `minecraft:soul_fire`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:large_fern`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 
 ### Amber Poplar Forest
 
-`tundra/amber-poplar-forest` is a complete child biome in Overworld and Underworld. Its Underworld display name is **Sable Hyphae Forest**. The `tundra/autumn` region memberships make it naturally reachable.
+`tundra/amber-poplar-forest` is a child biome of `tundra/autumn`; no region lists it. Its Underworld name is **Sable Hyphae Forest**. Its rarity is `3`.
+In that immediate child choice it contributes `1` of `8` slots (12.50%); later child hops are resolved separately.
 
-Its rarity is `3`. In the immediate parent selection it receives `1` of `8` slots (12.50%). Both packs retain the same child-list order and use a shrink factor of `2.4`. These weights describe selection slots, not a guaranteed percentage of terrain area.
+**Shared terrain:** `woodland` (19..41), `old-hills` (0..80); combined authored contribution `19..121` blocks relative to fluid height.
 
-**Shared terrain:** `woodland` (19..41), `old-hills` (0..80), relative to fluid height. The 3D profile uses amplitude `30`, horizontal scale `280`, vertical scale `36`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:white_tulip`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:warped_nylium`; 2-4 blocks: `minecraft:soul_soil`, `minecraft:netherrack`; 6-18 blocks: `minecraft:basalt`, `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 
-**Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:white_tulip`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `tundra_amber_poplar_forest`, with temperature `0.6` and humidity `0.55`. The `minecraft:taiga` derivative supplies native ecology, and `minecraft:dark_forest` governs native structure biome matching.
-
-**Underworld:** surface materials are `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:warped_nylium`. Ground cover includes `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`. Its custom identity is `underworld_tundra_amber_poplar_forest`, with `minecraft:soul_sand_valley` as both derivatives. It has temperature `2`, humidity `0`, no precipitation, and `minecraft:white_ash` particles. Spawners are `nether/surface/soul-sand-valley`, `nether/cave`.
-
-Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions in Underworld.
-
-| Placement group | Chance | Density |
-|-----------------|-------:|--------:|
-| Authored living trees | 0.95 | 3 |
-| Fallen trunks | 0.11 | 1 |
-| Stumps | 0.07 | 1 |
-| Rock clutter | 0.1 | 1 |
-| Procedural young | 0.15 | 1 |
-| Procedural mature | 0.4 | 1 |
-| Procedural leaning | 0.18 | 1 |
-| Procedural forked | 0.12 | 1 |
-
-Living-tree settings total `3.7` nominal attempts per chunk before biome coverage, terrain support, and placement rejection. Both packs use the same settings. Roots, support checks, and quarter-turn rotations apply to tree placement. Stilt settings exclude wart canopies and accents.
+Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four recipes add young, mature, leaning and forked poplars between them.
 
 ```none
 /iris find biome tundra/amber-poplar-forest

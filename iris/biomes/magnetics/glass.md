@@ -2,19 +2,12 @@
 title: "Biome Atlas — Magnetics Glass"
 description: "Iris biome atlas entry for magnetics/glass in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `magnetics/glass` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `magnetics/glass-shard` uses `procedural/formations/glass/large-glass-needle`, `procedural/formations/glass/large-leaning-glass-lance`, `procedural/formations/glass/large-glass-shard-fan`.
-- **Both packs** · `magnetics/glass` uses `procedural/formations/glass/glass-needle`, `procedural/formations/glass/leaning-glass-lance`, `procedural/formations/glass/glass-shard-fan`.
 
 ## Selection and weighting
 
@@ -52,18 +45,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:meadow`; native-structure derivative `minecraft:meadow`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:calcite`, `minecraft:smooth_quartz`; 1-3 block(s): `minecraft:quartz_block`, `minecraft:smooth_quartz`, `minecraft:calcite`; 3-6 block(s): `minecraft:calcite`, `minecraft:andesite`, `minecraft:stone`; 6-16 block(s): `minecraft:stone`, `minecraft:andesite`, `minecraft:calcite`, `minecraft:deepslate`. Wall palette: `minecraft:calcite`, `minecraft:smooth_quartz`, `minecraft:quartz_block`, `minecraft:andesite`.
-- **Content:** 2 object placement rule(s) drawing from 10 object key(s), including `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/stoneboulder1`, `clutter/stoneboulder2`, and 3 more. 1 decorator rule(s) using `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`.
+- **Minecraft identity:** derivative `minecraft:meadow`; native-structure derivative `minecraft:meadow`; custom identities `magnetics_glass`.
+- **Surface:** 1 block: `minecraft:calcite`, `minecraft:smooth_quartz`; 1-3 blocks: `minecraft:quartz_block`, `minecraft:smooth_quartz`, `minecraft:calcite`; 3-6 blocks: `minecraft:calcite`, `minecraft:andesite`, `minecraft:stone`; 6-16 blocks: `minecraft:stone`, `minecraft:andesite`, `minecraft:calcite`, `minecraft:deepslate`. Wall palette: `minecraft:calcite`, `minecraft:smooth_quartz`, `minecraft:quartz_block`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_glass_670bb5e0`.
-- **Surface:** 1 block(s): `minecraft:blackstone`, `minecraft:smooth_quartz`; 1-3 block(s): `minecraft:quartz_block`, `minecraft:smooth_quartz`, `minecraft:blackstone`; 3-6 block(s): `minecraft:blackstone`, `minecraft:basalt`; 6-16 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:smooth_quartz`, `minecraft:quartz_block`, `minecraft:basalt`.
-- **Content:** 2 object placement rule(s) drawing from 10 object key(s), including `underworld/basalt/clutter/amethyst-cluster1`, `underworld/basalt/clutter/amethyst-cluster2`, `underworld/basalt/clutter/amethyst-cluster3`, `underworld/basalt/clutter/amethyst-cluster4`, `underworld/basalt/clutter/amethyst-cluster5`, `underworld/basalt/clutter/stoneboulder1`, `underworld/basalt/clutter/stoneboulder2`, and 3 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crying_obsidian`.
+- **Surface:** 1 block: `minecraft:blackstone`, `minecraft:smooth_quartz`; 1-3 blocks: `minecraft:quartz_block`, `minecraft:smooth_quartz`, `minecraft:blackstone`; 3-6 blocks: `minecraft:blackstone`, `minecraft:basalt`; 6-16 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:smooth_quartz`, `minecraft:quartz_block`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crying_obsidian`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `magnetics/glass` | Overworld | `#A6CEE1` | `#CDE7EC` | `#7DC4D5` | `#31636E` | `#99C9C5` | `#82B6B6` |
+| `magnetics/glass-shard` | Overworld | `#95C4E7` | `#BCDDF2` | `#64B3D9` | `#205972` | `#8FC1CB` | `#79AEBD` |
+| `magnetics/glass` | Underworld | `#191415` | `#486A79` | `#CC562B` | `#4C1E12` | `#5F524E` | `#736865` |
+| `magnetics/glass-shard` | Underworld | `#161313` | `#47657C` | `#A84C0C` | `#4D190E` | `#5F524E` | `#645C58` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `magnetics/glass` | Formations | `procedural/formations/glass/glass-needle`, `procedural/formations/glass/leaning-glass-lance`, `procedural/formations/glass/glass-shard-fan` |
+|  | Crystals | `procedural/crystals/geodes/geode`, `procedural/crystals/geodes/rose-quartz-seam`, `procedural/crystals/geodes/amethyst-shards` |
+| `magnetics/glass-shard` | Formations | `procedural/formations/glass/large-glass-needle`, `procedural/formations/glass/large-leaning-glass-lance`, `procedural/formations/glass/large-glass-shard-fan` |
+|  | Crystals | `procedural/crystals/surface/amethyst-cluster`; `procedural/crystals/geodes/amethyst-shards`, `procedural/crystals/geodes/great-geode` |
+| `magnetics/glass` islands | Crystals | `procedural/crystals/surface/amethyst-cluster`; `procedural/crystals/geodes/amethyst-shards` |
 
 ## Children
 
@@ -74,7 +90,7 @@ No ordinary child biomes are declared.
 - **Overworld: `magnetics/glass-shard`:** rarity `1`, altitude `125..175` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/amethyst-child`; decorators inherit and objects do not inherit.
 - **Underworld: `magnetics/glass-shard`:** rarity `1`, altitude `125..175` blocks above the surface, top mode `NOISE`, maximum thickness `76`, carving biome `carving/amethyst-child`; decorators inherit and objects do not inherit.
 
-Overworld places all five amethyst clutter objects on glass-shard islands at native block size (`objectShrinkFactor: 1.0`). Each bud and cluster retains its adjacent amethyst support block.
+Amethyst clusters and shards grow on top of the glass-shard islands at their full size (`objectShrinkFactor: 1.0`) in both packs.
 
 ### Magnetics Glass Shard (`magnetics/glass-shard`)
 
@@ -82,8 +98,8 @@ This biome is reached as a floating-island target, not from a region list. Its r
 
 **Shared terrain:** `plain` (0..8); combined authored contribution `0..8` blocks relative to fluid height. `plain` makes broad level shelves joined by gentle ramps.
 
-- **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:light_blue_stained_glass`; 1-3 block(s): `minecraft:glass`, `minecraft:light_blue_stained_glass`; 3-5 block(s): `minecraft:tinted_glass`, `minecraft:glass`; 5-12 block(s): `minecraft:glass`, `minecraft:light_blue_stained_glass`, `minecraft:tinted_glass`; 1 object placement rule(s) drawing from 5 object key(s), including `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`. 1 decorator rule(s) using `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s): `minecraft:glowstone`; 1-3 block(s): `minecraft:crying_obsidian`, `minecraft:glowstone`; 3-5 block(s): `minecraft:crying_obsidian`; 5-12 block(s): `minecraft:crying_obsidian`, `minecraft:glowstone`; 1 object placement rule(s) drawing from 5 object key(s), including `underworld/basalt/clutter/amethyst-cluster1`, `underworld/basalt/clutter/amethyst-cluster2`, `underworld/basalt/clutter/amethyst-cluster3`, `underworld/basalt/clutter/amethyst-cluster4`, `underworld/basalt/clutter/amethyst-cluster5`. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crying_obsidian`.
+- **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:light_blue_stained_glass`; 1-3 blocks: `minecraft:glass`, `minecraft:light_blue_stained_glass`; 3-5 blocks: `minecraft:tinted_glass`, `minecraft:glass`; 5-12 blocks: `minecraft:glass`, `minecraft:light_blue_stained_glass`, `minecraft:tinted_glass`; ground cover `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block: `minecraft:glowstone`; 1-3 blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`; 3-5 blocks: `minecraft:crying_obsidian`; 5-12 blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`; ground cover `minecraft:crying_obsidian`.
 
 ## Inspect in game
 

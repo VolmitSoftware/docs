@@ -64,7 +64,6 @@ Any object switches the whole list to weights. Use integers from 1 to 1,000. Pla
 
 For lists containing only keys, each candidate gets `(highestRarityInTheGroup + 1) - rarity` slots.
 
-
 | Parent rarity | Child rarity | Parent slots | Child slots | Result |
 |---|---|---|---|---|
 | 1 | 1 | 1 | 1 | Half and half |
@@ -512,7 +511,7 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
 }
 ```
 
-A shallow band 7 to 23 blocks above the water. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `objects` and `terrain3D`.
+A shallow band 7 to 23 blocks above the water. Four layers ending in a thick speckled dirt/stone blend so the transition to bedrock rock is not a hard line. The third is a [snippet](/iris/24-pack-mods-snippets): 1 to 3 blocks of dirt and coarse dirt. A stone/andesite `wall` so cliff faces do not show dirt. The real file also carries `decorators`, `proceduralObjects`, `customDerivitives` and `terrain3D`.
 
 ### Parent with a child and a custom biome: `biomes/temperate/oak-forest.json`
 
@@ -522,9 +521,13 @@ A shallow band 7 to 23 blocks above the water. Four layers ending in a thick spe
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [{
-    "id": "oak_forest",
-    "grassColor": "#77A620",
-    "foliageColor": "#64B233"
+    "id": "temperate_oak_forest",
+    "skyColor": "#8CB6DB",
+    "fogColor": "#BAD4DF",
+    "waterColor": "#498AA1",
+    "waterFogColor": "#1A4351",
+    "grassColor": "#85A64B",
+    "foliageColor": "#6A963B"
   }],
   "children": ["temperate/oak-forest-extended"],
   "generators": [

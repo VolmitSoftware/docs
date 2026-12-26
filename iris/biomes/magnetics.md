@@ -2,7 +2,7 @@
 title: "Magnetics Biomes"
 description: "Navigation for the built-in magnetics biomes across Overworld and Underworld"
 published: true
-date: 2026-09-08T07:09:46.981Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, magnetics"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -17,12 +17,12 @@ This family has **1 child-only reachable variant**. Those variants are documente
 
 | Page | Load key | Role | Region membership |
 |---|---|---|---|
-| [Dunes](/iris/biomes/magnetics/dunes) | `magnetics/dunes` | Land | Magnetics |
-| [Frozen](/iris/biomes/magnetics/frozen) | `magnetics/frozen` | Land | Magnetics |
-| [Glass](/iris/biomes/magnetics/glass) | `magnetics/glass` | Land | Magnetics |
-| [Mycelium](/iris/biomes/magnetics/mycelium) | `magnetics/mycelium` | Land | Magnetics |
-| [Noise](/iris/biomes/magnetics/noise) | `magnetics/noise` | Land | Magnetics |
-| [Plains](/iris/biomes/magnetics/plains) | `magnetics/plains` | Land | Magnetics |
+| [Dunes](/iris/biomes/magnetics/dunes) | `magnetics/dunes` | Land | The Magnetics |
+| [Frozen](/iris/biomes/magnetics/frozen) | `magnetics/frozen` | Land | The Magnetics |
+| [Glass](/iris/biomes/magnetics/glass) | `magnetics/glass` | Land | The Magnetics |
+| [Mycelium](/iris/biomes/magnetics/mycelium) | `magnetics/mycelium` | Land | The Magnetics |
+| [Noise](/iris/biomes/magnetics/noise) | `magnetics/noise` | Land | The Magnetics |
+| [Plains](/iris/biomes/magnetics/plains) | `magnetics/plains` | Land | The Magnetics |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 

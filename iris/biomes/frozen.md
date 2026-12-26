@@ -2,7 +2,7 @@
 title: "Frozen Biomes"
 description: "Navigation for the built-in frozen biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, frozen"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,12 +12,6 @@ Snow, ice, spruce, frozen mountain, cold-water, and frozen-shore biomes selected
 This family has **7 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld replaces ice with soul soil and bone, or blackstone and crying obsidian.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/shore/beach` uses `procedural/formations/ice/iceberg`, `procedural/formations/ice/ice-fissure`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/ice-arch`, `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Direct roots
 

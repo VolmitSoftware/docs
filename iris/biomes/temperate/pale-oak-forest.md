@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Oak Forest"
 description: "Iris biome atlas entry for temperate/pale-oak-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:pale_garden`; custom identities `temperate_pale_oak_forest`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:pale_moss_block`, `minecraft:coarse_dirt`; 2-3 block(s): `minecraft:dirt`, `minecraft:rooted_dirt`; 2-5 block(s): `minecraft:stone`, `minecraft:calcite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:calcite`.
-- **Content:** 1 object placement rule(s) drawing from 9 object key(s), including `vanilla/trees/pale_oak`, `vanilla/trees/pale_oak_2`, `vanilla/trees/pale_oak_3`, `vanilla/trees/pale_oak_bonemeal`, `vanilla/trees/pale_oak_bonemeal_2`, `vanilla/trees/pale_oak_bonemeal_3`, `vanilla/trees/pale_oak_creaking`, and 2 more. 2 decorator rule(s) using `minecraft:pale_moss_carpet`, `minecraft:short_grass`, `minecraft:air`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:pale_moss_block`, `minecraft:coarse_dirt`; 2-3 blocks: `minecraft:dirt`, `minecraft:rooted_dirt`; 2-5 blocks: `minecraft:stone`, `minecraft:calcite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:calcite`.
+- **Ground cover:** `minecraft:pale_moss_carpet`, `minecraft:short_grass`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`.
 - **Creaking encounters:** Heart-bearing pale oak trees spawn a linked Creaking at night when a player is nearby and monster spawning is enabled. Each `vanilla/trees/pale_oak_creaking` variant contains a natural heart between aligned pale oak logs. Destroying the heart removes its Creaking.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_pale_oak_forest_b7eb343c`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:nether_wart_block`; 2-3 block(s): `minecraft:netherrack`; 2-5 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 9 object key(s), including `underworld/wastes/vanilla/trees/pale_oak`, `underworld/wastes/vanilla/trees/pale_oak_2`, `underworld/wastes/vanilla/trees/pale_oak_3`, `underworld/wastes/vanilla/trees/pale_oak_bonemeal`, `underworld/wastes/vanilla/trees/pale_oak_bonemeal_2`, `underworld/wastes/vanilla/trees/pale_oak_bonemeal_3`, `underworld/wastes/vanilla/trees/pale_oak_creaking`, and 2 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:fire`, `minecraft:air`, `minecraft:nether_sprouts`.
+- **Surface:** 1 block: `minecraft:netherrack`, `minecraft:nether_wart_block`; 2-3 blocks: `minecraft:netherrack`; 2-5 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:fire`, `minecraft:nether_sprouts`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B4BCBE` | `#A6AAA7` | `#75868F` | `#364046` | `#7E867A` | `#A8AAA5` |
+| Underworld | `#290A0B` | `#391416` | `#C15612` | `#761705` | `#78331F` | `#834F33` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/pale/outcrop` |
+| Ground | `procedural/ground/pale-moss-bed` |
+| Remains | `procedural/remains/pallid-grave`, `procedural/remains/pallid-gibbet` |
+| Saved models, Overworld | `vanilla/trees/`: `pale_oak` to `pale_oak_3`, `pale_oak_bonemeal` to `pale_oak_bonemeal_3`, `pale_oak_creaking` to `pale_oak_creaking_3` |
+| Saved models, Underworld | `underworld/wastes/vanilla/trees/`: `pale_oak` to `pale_oak_3`, `pale_oak_bonemeal` to `pale_oak_bonemeal_3`, `pale_oak_creaking` to `pale_oak_creaking_3` |
 
 ## Children
 

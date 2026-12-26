@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Forest"
 description: "Iris biome atlas entry for frozen/fields/mountain-spruce-winter-extended in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,54 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:snowy_plains`; native-structure derivative `minecraft:snowy_plains`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 block(s) at slope 0-3: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** 5 object placement rule(s) drawing from 39 object key(s), including `clutter/camp1`, `clutter/camp2`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/sbush1`, `clutter/sbush2`, and 32 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:snow`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, and 2 more.
+- **Minecraft identity:** derivative `minecraft:snowy_plains`; native-structure derivative `minecraft:snowy_plains`; custom identities `frozen_fields_mountain_spruce_winter_extended_deep`, `frozen_fields_mountain_spruce_winter_extended_middle`, `frozen_fields_mountain_spruce_winter_extended_pale`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 blocks at slope <= 3: `minecraft:dirt`; 3 blocks at slope <= 3: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
+- **Ground cover:** `minecraft:snow`, `minecraft:dead_bush`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_fields_mountain_spruce_winter_extended_ceca48a5`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
-- **Content:** 5 object placement rule(s) drawing from 39 object key(s), including `underworld/basalt/clutter/camp1`, `underworld/basalt/clutter/camp2`, `underworld/basalt/clutter/camp3`, `underworld/basalt/clutter/camp4`, `underworld/basalt/clutter/camp5`, `underworld/basalt/clutter/sbush1`, `underworld/basalt/clutter/sbush2`, and 32 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
+- **Ground cover:** `minecraft:bone_block`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `frozen/fields/mountain-spruce-winter-extended` | Overworld, `frozen_fields_mountain_spruce_winter_extended_deep` | `#ABC1E1` | `#D0DDED` | `#598EB2` | `#26495F` | `#CEE2EB` | `#2E5677` |
+| `frozen/fields/mountain-spruce-winter-extended` | Overworld, `frozen_fields_mountain_spruce_winter_extended_middle` | `#AEC4E2` | `#D3E0EF` | `#5C92B3` | `#274B60` | `#D1E5ED` | `#6488A4` |
+| `frozen/fields/mountain-spruce-winter-extended` | Overworld, `frozen_fields_mountain_spruce_winter_extended_pale` | `#B1C8E4` | `#D6E4F1` | `#6095B4` | `#294C60` | `#D5E9EF` | `#94B3C8` |
+| `frozen/fields/mountain-spruce-frosty` | Overworld, `frozen_fields_mountain_spruce_frosty_deep` | `#A0C3DB` | `#CBDEE9` | `#4E90AD` | `#1D495C` | `#BEDADE` | `#205670` |
+| `frozen/fields/mountain-spruce-frosty` | Overworld, `frozen_fields_mountain_spruce_frosty_middle` | `#A4C6DC` | `#CFE1EB` | `#5293AE` | `#1F4B5D` | `#C2DEE0` | `#59879D` |
+| `frozen/fields/mountain-spruce-frosty` | Overworld, `frozen_fields_mountain_spruce_frosty_pale` | `#A8CADD` | `#D3E5ED` | `#5696AF` | `#224D5D` | `#C6E1E2` | `#8BB2C2` |
+| `frozen/fields/mountain-spruce-frosty-extended` | Overworld, `frozen_fields_mountain_spruce_frosty_extended_deep` | `#A9C7DF` | `#D1E1ED` | `#5395AD` | `#214C5C` | `#C6E1E3` | `#275C72` |
+| `frozen/fields/mountain-spruce-frosty-extended` | Overworld, `frozen_fields_mountain_spruce_frosty_extended_middle` | `#ACCAE1` | `#D4E5EF` | `#5798AE` | `#234E5C` | `#CAE4E5` | `#608EA0` |
+| `frozen/fields/mountain-spruce-frosty-extended` | Overworld, `frozen_fields_mountain_spruce_frosty_extended_pale` | `#B1CDE2` | `#D8E8F1` | `#5C9BAF` | `#26505D` | `#CEE7E7` | `#92B8C6` |
+| `frozen/fields/mountain-spruce-winter-extended` | Underworld | `#161212` | `#4C657F` | `#C4542D` | `#54261B` | `#5A4D48` | `#625855` |
+| `frozen/fields/mountain-spruce-frosty` | Underworld | `#151211` | `#47667C` | `#B55516` | `#4C1E16` | `#655752` | `#746C67` |
+| `frozen/fields/mountain-spruce-frosty-extended` | Underworld | `#151111` | `#48687B` | `#BD5924` | `#4C2516` | `#625651` | `#726763` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `frozen/fields/mountain-spruce-winter-extended` | Trees | `procedural/trees/frozen/snow-ghost`, `procedural/trees/frozen/bowing-snow-ghost`, `procedural/trees/frozen/small-snow-ghost` |
+|  | Rocks | `procedural/rocks/frost/erratic`, `procedural/rocks/frost/outcrop`; `procedural/rocks/megalith/stone-man` |
+| `frozen/fields/mountain-spruce-frosty` | Trees | `procedural/trees/frozen/rime-spruce`, `procedural/trees/frozen/rime-shrub` |
+|  | Undergrowth | `procedural/undergrowth/frozen/creeping-pine` |
+|  | Rocks | `procedural/rocks/frost/outcrop` |
+|  | Remains | `procedural/remains/snowbound-camp` |
+| `frozen/fields/mountain-spruce-frosty-extended` | Trees | `procedural/trees/frozen/rime-spruce`, `procedural/trees/frozen/rime-shrub` |
+|  | Undergrowth | `procedural/undergrowth/frozen/creeping-pine` |
+|  | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/boulder-nest` |
+|  | Remains | `procedural/remains/snowed-cairn` |
 
 ## Children
 
@@ -66,8 +102,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `steppe` (27..49); combined authored contribution `27..49` blocks relative to fluid height. `steppe` makes level shelves with low, stretched hills.
 
-- **Overworld:** `minecraft:snowy_plains` identity; surface 1 block(s) at slope 0-3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 block(s) at slope 0-3: `minecraft:dirt`, `minecraft:stone`; 5 object placement rule(s) drawing from 39 object key(s), including `clutter/camp1`, `clutter/camp2`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/sbush1`, `clutter/sbush2`, and 32 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:snow`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, and 2 more.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 5 object placement rule(s) drawing from 39 object key(s), including `underworld/basalt/clutter/camp1`, `underworld/basalt/clutter/camp2`, `underworld/basalt/clutter/camp3`, `underworld/basalt/clutter/camp4`, `underworld/basalt/clutter/camp5`, `underworld/basalt/clutter/sbush1`, `underworld/basalt/clutter/sbush2`, and 32 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:snowy_plains` identity; surface 1 block at slope <= 3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 blocks at slope <= 3: `minecraft:dirt`; 3 blocks at slope <= 3: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:snow`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:sweet_berry_bush`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block at slope <= 3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:bone_block`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 
 ### Mountain Forest (`frozen/fields/mountain-spruce-frosty-extended`)
 
@@ -76,8 +112,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `upland` (32..60); combined authored contribution `32..60` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:snowy_plains` identity; surface 1 block(s) at slope 0-3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 block(s) at slope 0-3: `minecraft:dirt`, `minecraft:stone`; 5 object placement rule(s) drawing from 39 object key(s), including `clutter/camp1`, `clutter/camp2`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/sbush1`, `clutter/sbush2`, and 32 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:snow`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, and 2 more.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 5 object placement rule(s) drawing from 39 object key(s), including `underworld/basalt/clutter/camp1`, `underworld/basalt/clutter/camp2`, `underworld/basalt/clutter/camp3`, `underworld/basalt/clutter/camp4`, `underworld/basalt/clutter/camp5`, `underworld/basalt/clutter/sbush1`, `underworld/basalt/clutter/sbush2`, and 32 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:snowy_plains` identity; surface 1 block at slope <= 3.3: `minecraft:grass_block`, `minecraft:snow_block`; 3 blocks at slope <= 3: `minecraft:dirt`; 3 blocks at slope <= 3: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:bush`, `minecraft:stone_button`, `minecraft:cornflower`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block at slope <= 3.3: `minecraft:basalt`, `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`; 3 blocks at slope <= 3: `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:bone_block`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 
 ## Floating variants
 

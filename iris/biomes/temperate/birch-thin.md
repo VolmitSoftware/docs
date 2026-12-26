@@ -2,7 +2,7 @@
 title: "Biome Atlas — Birch Thin Forest"
 description: "Iris biome atlas entry for temperate/birch-thin in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 5 object placement rule(s) drawing from 23 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/birch/antioch3`, `trees/birch/antioch4`, `trees/birch/antioch5`, `trees/birch/antioch6`, `trees/birch/antioch7`, and 16 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:tall_grass`.
+- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; custom identities `temperate_birch_thin`.
+- **Surface:** 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:wildflowers`, `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:fern`, `minecraft:brown_mushroom`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_birch_thin_ccdb300e`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 5 object placement rule(s) drawing from 23 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/birch/antioch3`, `underworld/wastes/trees/birch/antioch4`, `underworld/wastes/trees/birch/antioch5`, `underworld/wastes/trees/birch/antioch6`, `underworld/wastes/trees/birch/antioch7`, and 16 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`.
+- **Surface:** 1 block: `minecraft:netherrack`, `minecraft:warped_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#99C5DA` | `#CBE1E5` | `#659FAF` | `#2A4E58` | `#B7BE72` | `#ABAD60` |
+| Underworld | `#280A0B` | `#3A180A` | `#E35A25` | `#741B0D` | `#712E1E` | `#824A2B` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/whip-birch`, `procedural/trees/temperate/bent-whip-birch` |
+| Rocks | `procedural/rocks/woodland/bare-rock`, `procedural/rocks/woodland/fieldstones` |
+| Ground | `procedural/ground/gravel-patch` |
+| Remains | `procedural/remains/broken-cart` |
 
 ## Children
 

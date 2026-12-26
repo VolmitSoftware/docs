@@ -148,7 +148,7 @@ These three sources can spawn mobs together. Configuring one does not disable th
 | `customDerivitives.spawns` | Empty | **Merged** with vanilla when both lists are nonempty. An empty custom list leaves vanilla in charge |
 | `entitySpawners` | Empty unless listed | Additional pack spawns; requires `world.ambientEntitySpawningSystem` (default true) |
 
-The bundled Overworld pack uses native biome tables for ordinary wildlife and hostile mobs. Its native structures supply their configured inhabitants. Custom colors, fog, terrain, and decoration retain their own biome settings.
+The bundled Overworld pack uses native biome tables for ordinary wildlife and hostile mobs. Some biomes add `spawns` to them, among them all land of [The Fallen Lands](/iris/biomes/fallen#ecology). Its native structures supply their configured inhabitants. Custom colors, fog, terrain, and decoration retain their own biome settings.
 
 There is no `importedStructures.disabled` equivalent for mobs.
 

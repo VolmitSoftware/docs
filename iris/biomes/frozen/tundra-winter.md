@@ -2,7 +2,7 @@
 title: "Biome Atlas — Winter Forest"
 description: "Iris biome atlas entry for frozen/tundra-winter in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,12 +10,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/tundra-winter` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/tundra-winter` uses `procedural/formations/ice/iceberg`, `procedural/formations/ice/ice-fissure`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/ice-arch`, `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/snow-drift`, `procedural/formations/ice/ice-shard-fan`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
 
 ## Selection and weighting
 
@@ -50,18 +44,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `winter_mountain_forest1`, `winter_mountain_forest2`, `winter_mountain_forest3`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:snow_block`, `minecraft:powder_snow`; 2 block(s): `minecraft:dirt`; 1 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
-- **Content:** 10 object placement rule(s) drawing from 53 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 46 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:snow`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, and 2 more.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `frozen_tundra_winter_deep`, `frozen_tundra_winter_middle`, `frozen_tundra_winter_pale`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:snow_block`, `minecraft:powder_snow`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
+- **Ground cover:** `minecraft:snow`, `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:ice_crystal`, `minecraft:sweet_berry_bush`, `minecraft:white_tulip`, `minecraft:lily_of_the_valley`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_tundra_winter_68b7ffc4`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
-- **Content:** 10 object placement rule(s) drawing from 53 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 46 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `frozen_tundra_winter_deep` | `#A9C6D7` | `#D1E1E9` | `#558BA6` | `#234758` | `#B5D4DD` | `#486E88` |
+| Overworld, `frozen_tundra_winter_middle` | `#ACC9D9` | `#D5E4EB` | `#588FA7` | `#254958` | `#B9D7DF` | `#7598AD` |
+| Overworld, `frozen_tundra_winter_pale` | `#B0CDDA` | `#D8E8ED` | `#5C92A7` | `#274B58` | `#BDDAE1` | `#A4C3D3` |
+| Underworld | `#131A1E` | `#1F4A4F` | `#548486` | `#2B434B` | `#6E7E84` | `#6B7C80` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/frozen/hoarfrost-oak`, `procedural/trees/frozen/hoarfrost-birch` |
+| Undergrowth | `procedural/undergrowth/frozen/rime-brush`; `procedural/undergrowth/tundra/windthrown-spruce` |
+| Rocks | `procedural/rocks/taiga/river-stones`; `procedural/rocks/frost/erratic` |
+| Formations | `procedural/formations/ice/`: `iceberg`, `ice-fissure`, `ice-spiral`, `ice-overhang`, `ice-arch`, `crooked-ice-spire`, `snow-drift`, `ice-shard-fan` |
+| Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
 
 ## Children
 

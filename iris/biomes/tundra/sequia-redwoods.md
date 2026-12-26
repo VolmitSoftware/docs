@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Sequoia Redwoods"
 description: "Iris biome atlas entry for tundra/sequia-redwoods in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,46 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_sequoia_redwoods`.
-- **Surface:** 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
-- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_sequia_redwoods`.
+- **Surface:** 1 block: `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
+- **Ground cover:** `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:wildflowers`, `minecraft:short_dry_grass`, `minecraft:spruce_button`, `minecraft:red_tulip`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_sequia_redwoods_f7d32b0b`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:soul_soil`.
-- **Content:** 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:soul_soil`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:polished_blackstone_button`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tundra/sequia-redwoods` | Overworld | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#999F53` | `#778941` |
+| `tundra/sequia-redwoods-extended` | Overworld | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#A8A159` | `#868C45` |
+| `tundra/sequia-redwoods` | Underworld | `#11191D` | `#2C5449` | `#639497` | `#293F45` | `#5C6D73` | `#6B7F84` |
+| `tundra/sequia-redwoods-extended` | Underworld | `#0F161A` | `#2C5145` | `#64909C` | `#233A3E` | `#71868A` | `#71858A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tundra/sequia-redwoods` | Trees | `procedural/trees/tundra/giant-sequoia`, `procedural/trees/tundra/young-sequoia`, `procedural/trees/tundra/broken-sequoia` |
+|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/hollow-redwood` |
+|  | Rocks | `procedural/rocks/taiga/erratic` |
+|  | Ground | `procedural/ground/gravel-patch` |
+|  | Remains | `procedural/remains/supply-cache` |
+| `tundra/sequia-redwoods-extended` | Trees | `procedural/trees/tundra/giant-sequoia`, `procedural/trees/tundra/young-sequoia`, `procedural/trees/tundra/broken-sequoia` |
+|  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump`, `procedural/undergrowth/tundra/windthrown-spruce` |
+|  | Rocks | `procedural/rocks/taiga/split-boulder` |
+|  | Ground | `procedural/ground/gravel-patch` |
+|  | Remains | `procedural/remains/woodland-lean-to` |
 
 ## Children
 
@@ -65,8 +93,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block(s): `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 45 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `clutter/camp1`, `clutter/bincluster1`, `trees/spruce/sup-pine-1`, and 38 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:orange_tulip`, `minecraft:dead_bush`, `minecraft:poppy`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 7 object placement rule(s) drawing from 45 object key(s), including `underworld/soul/clutter/gravelsplotch1`, `underworld/soul/clutter/gravelsplotch2`, `underworld/soul/clutter/gravelsplotch3`, `underworld/soul/clutter/gravelsplotch4`, `underworld/soul/clutter/camp1`, `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/spruce/sup-pine-1`, and 38 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:short_dry_grass`, `minecraft:dead_bush`, `minecraft:spruce_button`, `minecraft:fern`, `minecraft:orange_tulip`, `minecraft:poppy`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:polished_blackstone_button`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ## Floating variants
 

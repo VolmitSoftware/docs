@@ -2,21 +2,14 @@
 title: "Biome Atlas — Emberbark Woods"
 description: "Iris biome atlas entry for estranged/emberbark-woods in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/emberbark-woods` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/emberbark-poplar-grove` uses `procedural/trees/estranged/young-emberbark-poplar`, `procedural/trees/estranged/emberbark-poplar`, `procedural/trees/estranged/leaning-emberbark-poplar`, `procedural/trees/estranged/forked-emberbark-poplar`.
-- **Both packs** · `estranged/emberbark-woods` uses `procedural/trees/estranged/emberbark`, `procedural/trees/estranged/tall-emberbark`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -50,51 +43,61 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
 
-The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain, or three on the poplars.
+The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `estranged_emberbark`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:mossy_cobblestone`.
-- **Content:** 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:red_mushroom`.
+- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `estranged_emberbark_woods`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:mossy_cobblestone`.
+- **Ground cover:** `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:red_shrub`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:dead_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_emberbark_woods_0131e3ea`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
-- **Content:** 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:red_mushroom`, `minecraft:resin_clump`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `estranged/emberbark-woods` | Overworld | `#CFABA1` | `#E8C6AE` | `#507E80` | `#1D3D3E` | `#A88B3A` | `#C57B2C` |
+| `estranged/emberbark-poplar-grove` | Overworld | `#83ADF0` | `#BCC9C4` | `#668B94` | `#294650` | `#A18A3B` | `#C75F26` |
+| `estranged/emberbark-woods` | Underworld | `#071C20` | `#230819` | `#2B8D7C` | `#094C50` | `#35A19A` | `#2F8D7E` |
+| `estranged/emberbark-poplar-grove` | Underworld | `#071C20` | `#160B26` | `#2B8D7C` | `#094C50` | `#35A19A` | `#2F8D7E` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `estranged/emberbark-woods` | Trees | `procedural/trees/estranged/emberbark`, `procedural/trees/estranged/tall-emberbark` |
+|  | Undergrowth | `procedural/undergrowth/tundra/autumn-bramble` |
+|  | Rocks | `procedural/rocks/taiga/boulder-nest` |
+|  | Ground | `procedural/ground/forest-floor` |
+| `estranged/emberbark-poplar-grove` | Trees | `procedural/trees/estranged/`: `flame-poplar`, `young-flame-poplar`, `charred-poplar`, `fallen-flame-poplar`, `flame-poplar-stump` |
+|  | Undergrowth | `procedural/undergrowth/tundra/burning-bush` |
+|  | Rocks | `procedural/rocks/taiga/river-stones` |
 
 ## Children
 
 ### Emberbark Poplar Grove
 
-`estranged/emberbark-poplar-grove` is a complete child biome in Overworld and Underworld. Its Underworld display name is **Warpedcap Hyphae Grove**. The `estranged/emberbark-woods` region memberships make it naturally reachable.
+`estranged/emberbark-poplar-grove` is a child biome of `estranged/emberbark-woods`; no region lists it. Its Underworld name is **Warpedcap Hyphae Grove**. Its rarity is `3`.
+In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
 
-Its rarity is `3`. In the immediate parent selection it receives `1` of `2` slots (50.00%). Both packs retain the same child-list order and use a shrink factor of `2`. These weights describe selection slots, not a guaranteed percentage of terrain area.
+**Shared terrain:** `woodland` (9..31), `old-hills` (0..60); combined authored contribution `9..91` blocks relative to fluid height.
 
-**Shared terrain:** `woodland` (9..31), `old-hills` (0..60), relative to fluid height. The 3D profile uses amplitude `18`, horizontal scale `160`, vertical scale `40`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
+- **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:torchflower`, `minecraft:orange_tulip`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:blackstone`; ground cover `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 
-**Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:allium`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `estranged_emberbark_poplar_grove`, with temperature `0.8` and humidity `0.7`. The `minecraft:forest` derivative supplies native ecology, and `minecraft:forest` governs native structure biome matching.
-
-**Underworld:** surface materials are `minecraft:warped_nylium`, `minecraft:netherrack`. Ground cover includes `minecraft:warped_roots`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`. Its custom identity is `underworld_estranged_emberbark_poplar_grove`, with `minecraft:warped_forest` as both derivatives. It has temperature `2`, humidity `0`, no precipitation, and `minecraft:warped_spore` particles. Spawners are `nether/surface/warped-forest`, `nether/cave`.
-
-Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions in Underworld.
-
-| Placement group | Chance | Density |
-|-----------------|-------:|--------:|
-| Authored living trees | 0.95 | 3 |
-| Fallen trunks | 0.08 | 1 |
-| Stumps | 0.07 | 1 |
-| Rock clutter | 0.09 | 1 |
-| Procedural young | 0.18 | 1 |
-| Procedural mature | 0.42 | 1 |
-| Procedural leaning | 0.22 | 1 |
-| Procedural forked | 0.18 | 1 |
-
-Living-tree settings total `3.85` nominal attempts per chunk before biome coverage, terrain support, and placement rejection. Both packs use the same settings. Roots, support checks, and quarter-turn rotations apply to tree placement. Stilt settings exclude wart canopies and accents.
+Flame poplars stand close together here in young and full-grown forms. Charred trees, fallen trunks and stumps stand among them, with burning bushes and river stones between. The grove uses recipes only and places no saved trees.
 
 ```none
 /iris find biome estranged/emberbark-poplar-grove

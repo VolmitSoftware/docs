@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Violet Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest-violet in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,22 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tunmagvioletforest`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block(s): `minecraft:grass_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `clutter/gravelsplotch1`, `clutter/gravelsplotch2`, `clutter/gravelsplotch3`, `clutter/gravelsplotch4`, `trees/mixed/dotree1`, `trees/mixed/dotree2`, `trees/mixed/dotree3`, and 14 more. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:lilac`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:bush`, `minecraft:air`.
-
-- **Tree materials:** The shared `trees/mixed/dotree1` through `trees/mixed/dotree10` objects use connected oak, spruce, and dark oak fences.
+- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `temperate_reaching_forest_violet`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:allium`, `minecraft:lilac`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:firefly_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_reaching_forest_violet_4e8f0da2`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`; 3-5 block(s) at slope >= 5.3: `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 3 object placement rule(s) drawing from 21 object key(s), including `underworld/wastes/clutter/gravelsplotch1`, `underworld/wastes/clutter/gravelsplotch2`, `underworld/wastes/clutter/gravelsplotch3`, `underworld/wastes/clutter/gravelsplotch4`, `underworld/wastes/trees/mixed/dotree1`, `underworld/wastes/trees/mixed/dotree2`, `underworld/wastes/trees/mixed/dotree3`, and 14 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:glowstone`, `minecraft:air`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:netherrack`, `minecraft:gravel`; 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:twisting_vines`, `minecraft:glowstone`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
-- **Tree materials:** The paired Nether `dotree1` through `dotree10` objects use `minecraft:crimson_fence` and `minecraft:warped_fence` at matching positions. Their connections match Overworld.
-
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B98DD3` | `#CDA8D9` | `#795BB0` | `#3A285A` | `#B889CD` | `#8A4FB4` |
+| Underworld | `#2D090A` | `#2F0F02` | `#D64007` | `#621B07` | `#7A361F` | `#7E432C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/chandelier-tree` |
+| Rocks | `procedural/rocks/woodland/outcrop`, `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/cairn` |
+| Ground | `procedural/ground/gravel-bar` |
 
 ## Children
 

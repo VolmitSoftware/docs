@@ -2,7 +2,7 @@
 title: "Biome Atlas — Windswept Savanna"
 description: "Iris biome atlas entry for vanilla/windswept_savanna in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_savanna`; native-structure derivative `minecraft:windswept_savanna`; custom identities `windswept_savanna`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 1 object placement rule(s) drawing from 7 object key(s), including `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, `trees/acacia/denmyre7`. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:cactus`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:windswept_savanna`; native-structure derivative `minecraft:windswept_savanna`; custom identities `vanilla_windswept_savanna`.
+- **Surface:** 1 block: `minecraft:stone`, `minecraft:coarse_dirt`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:dead_bush`, `minecraft:stone_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_vanilla_windswept_savanna_d7a5c2fe`.
-- **Surface:** 1 block(s): `minecraft:basalt`; 1 block(s): `minecraft:blackstone`; 1-3 block(s): `minecraft:blackstone`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 7 object key(s), including `underworld/basalt/trees/acacia/denmyre1`, `underworld/basalt/trees/acacia/denmyre2`, `underworld/basalt/trees/acacia/denmyre3`, `underworld/basalt/trees/acacia/denmyre4`, `underworld/basalt/trees/acacia/denmyre5`, `underworld/basalt/trees/acacia/denmyre6`, `underworld/basalt/trees/acacia/denmyre7`. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:basalt`, `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:blackstone`, `minecraft:crimson_nylium`, `minecraft:basalt`; 1 block: `minecraft:blackstone`; 1-3 blocks: `minecraft:blackstone`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:polished_blackstone_button`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#92BEDD` | `#E2D7BC` | `#358395` | `#023842` | `#BFB755` | `#AEA42A` |
+| Underworld | `#171313` | `#416575` | `#D05815` | `#51170E` | `#5C514D` | `#625856` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/vanilla/windswept-acacia` |
+| Undergrowth | `procedural/undergrowth/hot/agave` |
+| Rocks | `procedural/rocks/savanna/balanced-rock`, `procedural/rocks/savanna/termite-mound` |
 
 ## Children
 

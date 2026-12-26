@@ -2,7 +2,7 @@
 title: "Biome Atlas — Calm Plains"
 description: "Iris biome atlas entry for temperate/calmplains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** One grass block where slope is at most 4, then two dirt blocks, 1–3 dirt/coarse-dirt blocks, and 6–18 dirt/stone blocks. The lower layers have no slope gate, so steep columns retain soil when grass is rejected. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
-- **Content:** 1 object placement rule(s) drawing from 12 object key(s), including `trees/mixed/pollup1`, `trees/mixed/pollup2`, `trees/mixed/pollup4`, `trees/mixed/pollup5`, `trees/mixed/pollup6`, `trees/mixed/pollup7`, `trees/mixed/pollup8`, and 5 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 8 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `temperate_calmplains`.
+- **Surface:** 1 block at slope <= 4: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
+- **Ground cover:** `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, and 5 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_calmplains_58839d0c`.
-- **Surface:** One netherrack block where slope is at most 4, then netherrack layers of 2, 1–3, and 6–18 blocks. These lower layers share Overworld thickness and noise settings without a slope gate. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 1 object placement rule(s) drawing from 12 object key(s), including `underworld/wastes/trees/mixed/pollup1`, `underworld/wastes/trees/mixed/pollup2`, `underworld/wastes/trees/mixed/pollup4`, `underworld/wastes/trees/mixed/pollup5`, `underworld/wastes/trees/mixed/pollup6`, `underworld/wastes/trees/mixed/pollup7`, `underworld/wastes/trees/mixed/pollup8`, and 5 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:crimson_stem`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 4: `minecraft:crimson_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:crimson_stem`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#94BDDE` | `#C2DBE4` | `#5996AB` | `#244956` | `#A1B969` | `#83A651` |
+| Underworld | `#280A09` | `#37140C` | `#EC712C` | `#611703` | `#713C1B` | `#8B3927` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/meadow/boulder-nest`; `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/dolmen` |
+| Saved models, Overworld | `trees/mixed/`: `pollup1` to `pollup13` |
+| Saved models, Underworld | `underworld/wastes/trees/mixed/`: `pollup1` to `pollup13` |
 
 ## Children
 

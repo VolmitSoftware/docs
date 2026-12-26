@@ -43,18 +43,42 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`.
+- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `mountain_cliffs`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:grass_block`; 1-2 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:stone_button`, `minecraft:sweet_berry_bush`, `minecraft:allium`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_cliffs_cf669059`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:basalt`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 1 block at slope <= 2.6: `minecraft:basalt`; 1-2 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mountain/cliffs` | Overworld | `#91A7D8` | `#B5C6DD` | `#719FA4` | `#314E51` | `#789A76` | `#5A8361` |
+| `mountain/cliffs-extended` | Overworld | `#A0A8D4` | `#BEC7DD` | `#7EA7AD` | `#395256` | `#999C75` | `#7B865D` |
+| `mountain/cliffs` | Underworld | `#151211` | `#495E67` | `#B33D1E` | `#5C1D18` | `#514643` | `#746965` |
+| `mountain/cliffs-extended` | Underworld | `#171314` | `#4C5F68` | `#AF4C0D` | `#4A1914` | `#574C48` | `#635956` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mountain/cliffs` | Undergrowth | `procedural/undergrowth/mountain/heath-cushions`, `procedural/undergrowth/mountain/creeping-pine` |
+|  | Rocks | `procedural/rocks/highland/slate-shelves`, `procedural/rocks/highland/needles` |
+|  | Ground | `procedural/ground/scree` |
+| `mountain/cliffs-extended` | Undergrowth | `procedural/undergrowth/mountain/gorse` |
+|  | Rocks | `procedural/rocks/highland/slate-fins`, `procedural/rocks/highland/crag` |
+|  | Ground | `procedural/ground/scree` |
 
 ## Children
 
@@ -65,8 +89,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `cliffs` (20..240); combined authored contribution `20..240` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-2.6: `minecraft:basalt`; 1-2 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`; 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block at slope <= 2.6: `minecraft:grass_block`; 1-2 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_dry_grass`, `minecraft:short_grass`, `minecraft:bush`, `minecraft:stone_button`, `minecraft:dead_bush`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block at slope <= 2.6: `minecraft:basalt`; 1-2 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 
 ## Floating variants
 

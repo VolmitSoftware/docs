@@ -2,7 +2,7 @@
 title: "Ocean Deep — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/deep"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `forests` (1/3 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
-| Underworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `forests` (1/3 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Overworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `forests` (1/3 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`); `terralost` (1/1 slots; region rarity 5, weight `1/5`) | `1` | `1/1` |
+| Underworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `forests` (1/3 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`); `terralost` (1/1 slots; region rarity 5, weight `1/5`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -27,11 +27,29 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`. Decorator blocks: `minecraft:kelp_plant`, `minecraft:seagrass`, `minecraft:tall_seagrass`.
+Derivative `minecraft:deep_ocean`; vanilla derivative `minecraft:deep_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`. Decorator blocks: `minecraft:kelp_plant`, `minecraft:seagrass`, `minecraft:tall_seagrass`. Registered biome: `overworld:ocean_deep`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_ocean_deep_a70934a1`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:lava`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_ocean_deep_a70934a1`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8AB2DC` | `#B6CFDE` | `#2B5A8E` | `#0C2648` | `#87AC69` | `#6A9456` |
+| Underworld | `#191515` | `#4C5D7C` | `#BE4A22` | `#4F1B14` | `#594E4B` | `#5D5550` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/seabed/seabed-stones`; `procedural/rocks/megalith/sunken-circle` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

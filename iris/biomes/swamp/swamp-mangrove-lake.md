@@ -2,7 +2,7 @@
 title: "Swamp Mangrove Forest — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/swamp-mangrove-lake"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -29,11 +29,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Swamp ecology](/iris/biomes/swamp#ecology).
 
-Derivative `minecraft:swamp`; vanilla derivative `minecraft:swamp`. Primary sea palette: `minecraft:mud`, `minecraft:coarse_dirt`, `minecraft:dirt`, `minecraft:stone`. Object set: `trees/mangrove/mangrove1`, `trees/mangrove/mangrove2`, `trees/mangrove/mangrove3`, `trees/mangrove/mangrove4`, `trees/mangrove/mangrove5`, `trees/mangrove/mangrove6`, `trees/mangrove/mangrove7`, `trees/mangrove/mangrove8`, and 12 more. Custom registered biome id: `k530mangroveswamp`.
+Derivative `minecraft:swamp`; vanilla derivative `minecraft:swamp`. Primary sea palette: `minecraft:mud`, `minecraft:coarse_dirt`, `minecraft:dirt`, `minecraft:stone`. Decorator blocks: `minecraft:seagrass`, `minecraft:tall_seagrass`, `minecraft:lily_pad`. Registered biome: `overworld:swamp_swamp_mangrove_lake`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:nether_quartz_ore`. Object set: `underworld/basalt/trees/mangrove/mangrove1`, `underworld/basalt/trees/mangrove/mangrove2`, `underworld/basalt/trees/mangrove/mangrove3`, `underworld/basalt/trees/mangrove/mangrove4`, `underworld/basalt/trees/mangrove/mangrove5`, `underworld/basalt/trees/mangrove/mangrove6`, `underworld/basalt/trees/mangrove/mangrove7`, `underworld/basalt/trees/mangrove/mangrove8`, and 12 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_swamp_swamp_mangrove_lake_acea1ee2`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:nether_quartz_ore`. Decorator blocks: `minecraft:magma_block`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_swamp_swamp_mangrove_lake_acea1ee2`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#7B9E97` | `#65876C` | `#49664F` | `#1E3322` | `#566B42` | `#5C6A34` |
+| Underworld | `#151111` | `#4B5951` | `#C64E2E` | `#522619` | `#544944` | `#6F6561` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/swamp/striding-mangrove`, `procedural/trees/swamp/cage-mangrove` |
+| Undergrowth | `procedural/undergrowth/swamp/mangrove-stilts`, `procedural/undergrowth/swamp/giant-lilies` |
+| Ground | `procedural/ground/cracked-mud` |
 
 ## Child and floating variants
 

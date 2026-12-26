@@ -117,7 +117,7 @@ Biome decorator lists take snippet strings as array elements, mixed freely with 
 }
 ```
 
-`biomes/temperate/plains.json` in the built-in Overworld uses the same pattern, mixing inline grass decorators with the shared `flowers/meadow-mix-c0-004`, `plants/leaf-litter` and `shrubs/bush` snippets.
+`biomes/temperate/plains.json` in the built-in Overworld uses the same pattern, mixing inline grass and flower decorators with the shared `plants/leaf-litter-veins-c0-25` and `shrubs/bush` snippets.
 
 A snippet file can also hold a list. Referenced from inside a list, it stands for all of its entries. Two structures can share one list of houses this way:
 

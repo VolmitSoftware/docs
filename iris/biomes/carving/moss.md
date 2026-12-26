@@ -2,13 +2,13 @@
 title: "Moss Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/moss: five child caves with dripleaf pools, hanging gardens and mushroom grottos"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-24T16:25:00.000Z
 ---
 
-`carving/moss` is a direct cave root in the Overworld and Underworld packs. Six regions select it. Narrow galleries connect large halls, and five child biomes divide the halls into rooms with their own floor, pillars and plants.
+`carving/moss` is a direct cave root in the Overworld and Underworld packs. Seven regions select it. Narrow galleries connect large halls, and five child biomes divide the halls into rooms with their own floor, pillars and plants.
 
 Overworld builds the family from moss, rooted dirt and stone. Underworld keeps the same cave shapes and grows them from warped nylium, warped wart blocks and warped hyphae over blackstone and basalt.
 
@@ -69,29 +69,19 @@ A child inherits the [cave pool](/iris/36b-river-policy#cavepools) values it doe
 | `moss/dripleaf-pools` | 8 | 18–700 | 2 |
 | `moss/lantern-grotto` | 2.5 | 12–140 | 3 |
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/moss` uses `procedural/fungi/carving/moss-fungi`, `procedural/formations/carving/mossy-rubble`.
-- **Both packs** · `carving/moss/dripleaf-pools` uses `procedural/crystals/carving/calcite-growth`.
-- **Both packs** · `carving/moss/pillar-forest` uses `procedural/fungi/carving/moss-fungi`, `procedural/formations/carving/mossy-rubble`.
-- **Both packs** · `carving/moss/hanging-garden` uses `procedural/formations/carving/mossy-rubble`, `procedural/fungi/carving/moss-fungi`.
-- **Both packs** · `carving/moss/lantern-grotto` uses `procedural/fungi/carving/moss-fungi`, `procedural/fungi/carving/red-fungi`, `procedural/formations/carving/mossy-rubble`.
-- **Both packs** · `carving/moss/fallen-colossus` uses `procedural/formations/carving/mossy-rubble`.
-
 ## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/moss` | 500 | 2750 |
-| `forests` | `carving/moss` | 550 | 1000 |
 | `mushroom` | `carving/moss` | 200 | 1300 |
-| `swamp` | `carving/moss` | 550 | 1400 |
+| `forests` | `carving/moss` | 550 | 1000 |
 | `temperate` | `carving/moss` | 500 | 2750 |
+| `estranged` | `carving/moss` | 500 | 2750 |
 | `tropical` | `carving/moss` | 700 | 2750 |
+| `swamp` | `carving/moss` | 550 | 1400 |
+| `fallen-lands` | `carving/moss` | 200 | 1350 |
 
 The root selects its children with `snippet/style/cave-rooms`. It is also a child of [Jungle](/iris/biomes/carving/jungle) and [Swamp](/iris/biomes/carving/swamp).
 
@@ -107,15 +97,50 @@ The children use `noise/moss/shallow`, which has the same density settings from 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:tuff`, `minecraft:andesite`. Decorator blocks: `minecraft:moss_carpet`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:large_fern`, `minecraft:glow_lichen`, `minecraft:hanging_roots`, `minecraft:cave_vines_plant`, `minecraft:spore_blossom`, `minecraft:vine`. Registered biome id: `overworld:moss_galleries`.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:tuff`, `minecraft:andesite`. Decorator blocks: `minecraft:moss_carpet`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:large_fern`, `minecraft:glow_lichen`, `minecraft:hanging_roots`, `minecraft:cave_vines_plant`, and 2 more. Registered biome: `overworld:moss_galleries`.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines`, `minecraft:glow_lichen`, `minecraft:weeping_vines`, `minecraft:weeping_vines_plant`, `minecraft:shroomlight`. Registered biome id: `underworld:underworld_moss_galleries`.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines`, `minecraft:glow_lichen`, `minecraft:weeping_vines`, `minecraft:weeping_vines_plant`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_moss_galleries`.
 
 ## Ecology
 
 Overworld inherits the native `minecraft:lush_caves` spawn table. Underworld inherits `minecraft:warped_forest`, and `carving/moss/hanging-garden` inherits `minecraft:crimson_forest`. In Underworld, `carving/moss/lantern-grotto` also uses the `carving/lantern-grotto` spawner for striders and endermen. It caps each chunk at four entities and allows one attempt per chunk every 45 seconds at light levels `0..15`. Minecraft controls population limits, light, placement and spawning conditions.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/moss`, `carving/moss/pillar-forest` | Overworld | `#5F7D4A` | `#5F7D4A` | `#3C9C7A` | `#0D3B34` | `#5FAE3A` | `#4C9A35` |
+| `carving/moss/hanging-garden` | Overworld | `#7A9A4E` | `#7A9A4E` | `#3C9C7A` | `#0D3B34` | `#5FAE3A` | `#4C9A35` |
+| `carving/moss/lantern-grotto` | Overworld | `#8F7A3A` | `#8F7A3A` | `#3C9C7A` | `#0D3B34` | `#5FAE3A` | `#4C9A35` |
+| `carving/moss/fallen-colossus` | Overworld | `#6D7F5A` | `#6D7F5A` | `#3C9C7A` | `#0D3B34` | `#5FAE3A` | `#4C9A35` |
+| `carving/moss/dripleaf-pools` | Overworld | `#4F8A78` | `#4F8A78` | `#3C9C7A` | `#0D3B34` | `#5FAE3A` | `#4C9A35` |
+| `carving/moss`, `carving/moss/pillar-forest` | Underworld | `#17211D` | `#202F24` | `#B0602C` | `#4A2016` | `#308C8B` | `#2C857B` |
+| `carving/moss/hanging-garden` | Underworld | `#242017` | `#362D1A` | `#B0602C` | `#4A2016` | `#308C8B` | `#2C857B` |
+| `carving/moss/lantern-grotto` | Underworld | `#1E201A` | `#2C2E20` | `#B0602C` | `#4A2016` | `#308C8B` | `#2C857B` |
+| `carving/moss/fallen-colossus` | Underworld | `#19211F` | `#232F28` | `#B0602C` | `#4A2016` | `#308C8B` | `#2C857B` |
+| `carving/moss/dripleaf-pools` | Underworld | `#152323` | `#1C322F` | `#B0602C` | `#4A2016` | `#308C8B` | `#2C857B` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/moss`, `carving/moss/hanging-garden` | Fungi | `procedural/fungi/carving/moss-fungi` |
+|  | Formations | `procedural/formations/carving/mossy-rubble` |
+| `carving/moss/pillar-forest` | Undergrowth | `procedural/undergrowth/cave/cavern-taro`, `procedural/undergrowth/cave/moss-pillows` |
+|  | Fungi | `procedural/fungi/carving/moss-fungi` |
+|  | Rocks | `procedural/rocks/cavern/moss-rubble` |
+|  | Formations | `procedural/formations/carving/mossy-rubble` |
+| `carving/moss/lantern-grotto` | Fungi | `procedural/fungi/carving/moss-fungi`, `procedural/fungi/carving/red-fungi` |
+|  | Formations | `procedural/formations/carving/mossy-rubble` |
+| `carving/moss/fallen-colossus` | Rocks | `procedural/rocks/cavern/moss-rubble`, `procedural/rocks/cavern/moss-slab` |
+|  | Formations | `procedural/formations/carving/mossy-rubble` |
+| `carving/moss/dripleaf-pools` | Crystals | `procedural/crystals/carving/calcite-growth` |
 
 ## Child and floating variants
 
@@ -123,11 +148,11 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/moss/pillar-forest` | Child-only | Pillar Forest; `minecraft:moss_block`, `minecraft:podzol`, `minecraft:rooted_dirt`, `minecraft:tuff`, `minecraft:mossy_cobblestone`, and 2 more | Underworld Pillar Forest; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:basalt`, and 2 more |
-| `carving/moss/hanging-garden` | Child-only | Hanging Garden; `minecraft:moss_block`, `minecraft:grass_block`, `minecraft:rooted_dirt`, `minecraft:packed_mud`, `minecraft:mossy_cobblestone` | Underworld Hanging Garden; `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:nether_wart_block`, `minecraft:crimson_hyphae`, `minecraft:blackstone` |
-| `carving/moss/lantern-grotto` | Child-only | Lantern Grotto; `minecraft:moss_block`, `minecraft:mud`, `minecraft:rooted_dirt`, `minecraft:packed_mud`, `minecraft:mossy_cobblestone` | Underworld Lantern Grotto; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone` |
-| `carving/moss/fallen-colossus` | Child-only | Fallen Colossus; `minecraft:moss_block`, `minecraft:mossy_cobblestone`, `minecraft:podzol`, `minecraft:stone`, `minecraft:andesite` | Underworld Fallen Colossus; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:blackstone`, `minecraft:smooth_basalt`, and 1 more |
-| `carving/moss/dripleaf-pools` | Child-only | Dripleaf Pools; `minecraft:moss_block`, `minecraft:mud`, `minecraft:clay`, `minecraft:rooted_dirt`, `minecraft:calcite`, and 1 more | Underworld Dripleaf Pools; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, and 1 more |
+| `carving/moss/pillar-forest` | Child-only | Pillar Forest; `minecraft:moss_block`, `minecraft:podzol`, `minecraft:rooted_dirt` | Underworld Pillar Forest; `minecraft:warped_nylium`, `minecraft:soul_soil` |
+| `carving/moss/hanging-garden` | Child-only | Hanging Garden; `minecraft:moss_block`, `minecraft:grass_block` | Underworld Hanging Garden; `minecraft:crimson_nylium`, `minecraft:netherrack` |
+| `carving/moss/lantern-grotto` | Child-only | Lantern Grotto; `minecraft:moss_block`, `minecraft:mud` | Underworld Lantern Grotto; `minecraft:warped_nylium`, `minecraft:soul_soil` |
+| `carving/moss/fallen-colossus` | Child-only | Fallen Colossus; `minecraft:moss_block`, `minecraft:mossy_cobblestone`, `minecraft:podzol` | Underworld Fallen Colossus; `minecraft:warped_nylium`, `minecraft:soul_soil` |
+| `carving/moss/dripleaf-pools` | Child-only | Dripleaf Pools; `minecraft:moss_block`, `minecraft:mud`, `minecraft:clay`, `minecraft:rooted_dirt` | Underworld Dripleaf Pools; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
 
 `carving/moss/hanging-garden` also carves floating islands in [Magnetics Plains](/iris/biomes/magnetics/plains).
 

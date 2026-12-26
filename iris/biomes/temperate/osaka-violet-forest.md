@@ -2,7 +2,7 @@
 title: "Biome Atlas — Osaka Violet Forest"
 description: "Iris biome atlas entry for temperate/osaka-violet-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,40 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:forest`; custom identities `sakura_pink`, `sakura_child_forest`; underground scatter `minecraft:forest`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 6 object placement rule(s) drawing from 43 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 36 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:allium`, `minecraft:cobblestone_slab`, `minecraft:leaf_litter`, `minecraft:bush`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:forest`; custom identities `temperate_osaka_violet_forest_lilac`, `temperate_osaka_violet_forest_wisteria`; underground scatter `minecraft:forest`.
+- **Surface:** 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:allium`, `minecraft:lilac`, `minecraft:short_grass`, `minecraft:pink_petals`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_osaka_violet_forest_ac174e2d`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 6 object placement rule(s) drawing from 43 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 36 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `temperate_osaka_violet_forest_lilac` | `#C6B9E3` | `#E4D4EC` | `#8E8BC1` | `#444263` | `#8CBA7F` | `#C395DF` |
+| Overworld, `temperate_osaka_violet_forest_wisteria` | `#BAAFE0` | `#DDCDE9` | `#7A79B4` | `#39385C` | `#75AB77` | `#A875CF` |
+| Underworld | `#2E0706` | `#3C171B` | `#BF420D` | `#731200` | `#794328` | `#855036` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/wisteria-tree`, `procedural/trees/temperate/leaning-wisteria-tree` |
+| Fungi | `procedural/fungi/surface/fairy-ring` |
+| Rocks | `procedural/rocks/woodland/boulder-nest` |
+| Ground | `procedural/ground/moss-bed` |
+| Remains | `procedural/remains/blossom-rest` |
 
 ## Children
 

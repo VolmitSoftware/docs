@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mushroom Forest"
 description: "Iris biome atlas entry for mushroom/forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,20 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-Overworld mobs follow this biome's native derivative spawn table. See [Mushroom ecology](/iris/biomes/mushroom#ecology).
-
 - **Minecraft identity:** derivative `minecraft:mushroom_fields`; native-structure derivative `minecraft:mushroom_fields`; custom identities `mushroom_forest`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:gravel`, `minecraft:red_mushroom_block`; 3-5 block(s) at slope >= 4.6: `minecraft:gravel`, `minecraft:brown_mushroom_block`; 1 block(s): `minecraft:mycelium`, `minecraft:gravel`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 7 object placement rule(s) drawing from 37 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 30 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:gravel`, `minecraft:red_mushroom_block`; 3-5 blocks at slope >= 4.6: `minecraft:gravel`, `minecraft:brown_mushroom_block`; 1 block: `minecraft:mycelium`, `minecraft:gravel`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:stone_button`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:moss_carpet`.
+Overworld mobs follow this biome's native derivative spawn table. See [Mushroom ecology](/iris/biomes/mushroom#ecology).
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_mushroom_forest_52b242fe`.
-- **Surface:** 3-5 block(s) at slope >= 6.9: `minecraft:gravel`, `minecraft:warped_wart_block`; 3-5 block(s) at slope >= 4.6: `minecraft:gravel`, `minecraft:warped_wart_block`; 1 block(s): `minecraft:warped_nylium`, `minecraft:gravel`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 7 object placement rule(s) drawing from 37 object key(s), including `underworld/warped/trees/mushroom/mushclut1`, `underworld/warped/trees/mushroom/mushclut2`, `underworld/warped/trees/mushroom/mushclut3`, `underworld/warped/trees/mushroom/mushclut4`, `underworld/warped/trees/mushroom/mushclut5`, `underworld/warped/trees/mushroom/mushclut6`, `underworld/warped/trees/mushroom/mushclut7`, and 30 more. 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:warped_fungus`, `minecraft:air`.
+- **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:gravel`, `minecraft:warped_wart_block`; 3-5 blocks at slope >= 4.6: `minecraft:gravel`, `minecraft:warped_wart_block`; 1 block: `minecraft:warped_nylium`, `minecraft:gravel`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:warped_fungus`, `minecraft:red_mushroom`, `minecraft:warped_roots`, `minecraft:nether_sprouts`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#BEA9D9` | `#D7BFE0` | `#9B8AC3` | `#54486E` | `#B290BD` | `#CCA0CD` |
+| Underworld | `#071A1F` | `#22091D` | `#37AA99` | `#0B4D4D` | `#2F9D8F` | `#277F77` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/mushroom/fly-agaric`, `procedural/trees/mushroom/king-bolete`, `procedural/trees/mushroom/fallen-agaric` |
+| Undergrowth | `procedural/undergrowth/swamp/bog-log` |
+| Fungi | `procedural/fungi/surface/fairy-ring` |
+| Rocks | `procedural/rocks/mushroom/mushroom-rock` |
 
 ## Children
 

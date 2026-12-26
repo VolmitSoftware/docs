@@ -2,7 +2,7 @@
 title: "Ember Rifts — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ember-rifts"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -48,11 +48,30 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:deepslate`, `minecraft:basalt`. Decorator blocks: `minecraft:glow_lichen`, `minecraft:fire`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 7 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:deepslate`, `minecraft:basalt`. Decorator blocks: `minecraft:glow_lichen`, `minecraft:fire`. Registered biome: `overworld:carving_ember_rifts`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`. Decorator blocks: `minecraft:glowstone`, `minecraft:fire`. Object set: `underworld/soul/clutter/lava-cup-1`, `underworld/soul/clutter/lava-cup-2`, `underworld/soul/clutter/magmaspire1`, `underworld/soul/clutter/magmaspire2`, `underworld/soul/clutter/magmaspire3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 7 more. Custom registered biome id: `underworld_carving_ember_rifts_7883a594`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`. Decorator blocks: `minecraft:glowstone`, `minecraft:fire`. Registered biome: `underworld:underworld_carving_ember_rifts_7883a594`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/ember-rifts` | Overworld | `#7A524D` | `#492423` | `#684239` | `#28110C` | `#7F643D` | `#6F512E` |
+| `carving/ember-rifts-child` | Overworld | `#744D45` | `#441F1B` | `#5E3B2E` | `#220D06` | `#765F38` | `#674D28` |
+| `carving/ember-rifts` | Underworld | `#121B1E` | `#234454` | `#679399` | `#28444C` | `#6D8184` | `#6D8486` |
+| `carving/ember-rifts-child` | Underworld | `#0F181B` | `#23473A` | `#557C84` | `#24393E` | `#6D8188` | `#6F8284` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/ember-rifts`, `carving/ember-rifts-child` | Rocks | `procedural/rocks/cavern/`: `magma-spine`, `ember-rubble`, `ember-spikes`, `lava-cup` |
 
 ## Child and floating variants
 
@@ -60,7 +79,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/ember-rifts-child` | Child-only | Ember Rifts Child; `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:netherrack`, `minecraft:deepslate`, `minecraft:basalt`, and 1 more | Underworld Ember Rifts Child; `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:netherrack`, `minecraft:basalt`, `minecraft:smooth_basalt` |
+| `carving/ember-rifts-child` | Child-only | Ember Rifts Child; `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:netherrack` | Underworld Ember Rifts Child; `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:netherrack` |
 
 ## Inspect it in game
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Roofed Forest"
 description: "Iris biome atlas entry for swamp/roofed-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,8 @@ The percentage is this biome's weighted share after Iris selects its region and 
 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
-| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
-| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
+| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
+| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -45,18 +45,48 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:dark_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `trees/oak/mroofed1`, `trees/oak/mroofed2`, `trees/oak/mroofed3`, `trees/oak/mroofed4`, `trees/oak/mroofed5`, `trees/oak/mroofed6`, `trees/oak/mroofed7`, and 46 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:dark_oak_button`, `minecraft:short_grass`.
+- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:dark_forest`; custom identities `swamp_roofed_forest`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:moss_carpet`, `minecraft:dark_oak_button`.
+- **Added spawns:** `minecraft:frog`, `minecraft:bogged`, on top of the spawn table of the derivative.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_roofed_forest_23165d44`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `underworld/warped/trees/oak/mroofed1`, `underworld/warped/trees/oak/mroofed2`, `underworld/warped/trees/oak/mroofed3`, `underworld/warped/trees/oak/mroofed4`, `underworld/warped/trees/oak/mroofed5`, `underworld/warped/trees/oak/mroofed6`, `underworld/warped/trees/oak/mroofed7`, and 46 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_button`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_nylium`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:warped_button`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `swamp/roofed-forest` | Overworld | `#86A6A3` | `#9FB8A7` | `#545C3C` | `#282D16` | `#6C7C45` | `#556C35` |
+| `swamp/roofed-forest-extended` | Overworld | `#8CAAA9` | `#A3BCAD` | `#5B6040` | `#2C2F18` | `#76814C` | `#5F713B` |
+| `swamp/roofed-forest` | Underworld | `#071F20` | `#200C23` | `#238B86` | `#0B564F` | `#248E7E` | `#207D7D` |
+| `swamp/roofed-forest-extended` | Underworld | `#051A1F` | `#230D24` | `#339C8F` | `#065D5D` | `#1E8182` | `#1D7871` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `swamp/roofed-forest` | Trees | `procedural/trees/swamp/thatch-oak`, `procedural/trees/swamp/young-thatch-oak`, `procedural/trees/swamp/penny-bun` |
+|  | Undergrowth | `procedural/undergrowth/swamp/rotten-stump`, `procedural/undergrowth/swamp/bog-log` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
+|  | Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
+| `swamp/roofed-forest-extended` | Trees | `procedural/trees/swamp/thatch-oak`, `procedural/trees/swamp/young-thatch-oak`, `procedural/trees/swamp/penny-bun` |
+|  | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/swamp/root-gripped-boulder` |
+|  | Ground | `procedural/ground/moss-bed` |
+|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 
@@ -69,8 +99,8 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 **Shared terrain:** `moor` (9..54); combined authored contribution `9..54` blocks relative to fluid height. `moor` makes wide soft domes on level shelves.
 
-- **Overworld:** `minecraft:swamp` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 8 object placement rule(s) drawing from 53 object key(s), including `trees/oak/mroofed1`, `trees/oak/mroofed2`, `trees/oak/mroofed3`, `trees/oak/mroofed4`, `trees/oak/mroofed5`, `trees/oak/mroofed6`, `trees/oak/mroofed7`, and 46 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:dark_oak_button`, `minecraft:short_grass`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 8 object placement rule(s) drawing from 53 object key(s), including `underworld/warped/trees/oak/mroofed1`, `underworld/warped/trees/oak/mroofed2`, `underworld/warped/trees/oak/mroofed3`, `underworld/warped/trees/oak/mroofed4`, `underworld/warped/trees/oak/mroofed5`, `underworld/warped/trees/oak/mroofed6`, `underworld/warped/trees/oak/mroofed7`, and 46 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_button`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:swamp` identity; surface 1 block: `minecraft:grass_block`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:lily_of_the_valley`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:dark_oak_button`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:twisting_vines`.
 
 Direct-root children continue on their own pages: [`swamp/sea/lake`](/iris/biomes/swamp/sea/lake).
 

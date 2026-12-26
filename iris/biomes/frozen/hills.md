@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Hills"
 description: "Iris biome atlas entry for frozen/hills in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,17 +44,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_hills`.
-- **Surface:** 0-2 block(s) at slope <= 3.5: `minecraft:snow_block`; 1 block(s) at slope <= 3.5: `minecraft:grass_block`; 7-18 block(s) at slope <= 3.5: `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 2 object placement rule(s) drawing from 27 object key(s), including `trees/spruce/lfrostgeneric1`, `trees/spruce/lfrostgeneric2`, `trees/spruce/lfrostgeneric3`, `trees/spruce/lfrostgeneric4`, `trees/spruce/lfrostgeneric5`, `trees/spruce/lfrostgeneric6`, `trees/spruce/lfrostgeneric7`, and 20 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
+- **Surface:** 0-2 blocks at slope <= 3.5: `minecraft:snow_block`; 1 block at slope <= 3.5: `minecraft:grass_block`; 7-18 blocks at slope <= 3.5: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:dead_bush`, `minecraft:sweet_berry_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_hills_6d48a2f1`.
-- **Surface:** 0-2 block(s) at slope <= 3.5: `minecraft:soul_soil`; 1 block(s) at slope <= 3.5: `minecraft:soul_soil`; 7-18 block(s) at slope <= 3.5: `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 2 object placement rule(s) drawing from 27 object key(s), including `underworld/soul/trees/spruce/lfrostgeneric1`, `underworld/soul/trees/spruce/lfrostgeneric2`, `underworld/soul/trees/spruce/lfrostgeneric3`, `underworld/soul/trees/spruce/lfrostgeneric4`, `underworld/soul/trees/spruce/lfrostgeneric5`, `underworld/soul/trees/spruce/lfrostgeneric6`, `underworld/soul/trees/spruce/lfrostgeneric7`, and 20 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Surface:** 0-2 blocks at slope <= 3.5: `minecraft:soul_soil`; 1 block at slope <= 3.5: `minecraft:soul_soil`; 7-18 blocks at slope <= 3.5: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `frozen/hills` | Overworld | `#AAC4E1` | `#D1E0EE` | `#5A8EBD` | `#264866` | `#C9D9EF` | `#ACC4D9` |
+| `frozen/hills-extended` | Overworld | `#B2C8E5` | `#D7E4F1` | `#5D94BD` | `#274C66` | `#CFE0F4` | `#B2CBDE` |
+| `frozen/hills` | Underworld | `#10171A` | `#254657` | `#517781` | `#2C4549` | `#617376` | `#75898D` |
+| `frozen/hills-extended` | Underworld | `#10181B` | `#2A4E5D` | `#5B8893` | `#2C484B` | `#6D7F84` | `#6C8384` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `frozen/hills` | Trees | `procedural/trees/frozen/bowed-birch` |
+|  | Undergrowth | `procedural/undergrowth/frozen/rime-brush` |
+|  | Rocks | `procedural/rocks/frost/erratic`; `procedural/rocks/megalith/stone-man` |
+| `frozen/hills-extended` | Trees | `procedural/trees/frozen/bowed-birch` |
+|  | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/outcrop` |
+|  | Ground | `procedural/ground/scree` |
 
 ## Children
 
@@ -67,8 +91,8 @@ In that immediate child choice it contributes `4` of `9` slots (44.44%); later c
 
 **Shared terrain:** `steppe` (24..46), `old-hills` (0..104); combined authored contribution `24..150` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s) at slope <= 3.5: `minecraft:snow_block`; 1 block(s) at slope <= 3.5: `minecraft:grass_block`; 7-18 block(s) at slope <= 3.5: `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 2 object placement rule(s) drawing from 16 object key(s), including `trees/spruce/pine1`, `trees/spruce/pine2`, `trees/spruce/pine3`, `trees/spruce/pine4`, `trees/spruce/pine5`, `trees/spruce/pine6`, `trees/spruce/pine7`, and 9 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s) at slope <= 3.5: `minecraft:soul_soil`; 1 block(s) at slope <= 3.5: `minecraft:soul_soil`; 7-18 block(s) at slope <= 3.5: `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 2 object placement rule(s) drawing from 16 object key(s), including `underworld/soul/trees/spruce/pine1`, `underworld/soul/trees/spruce/pine2`, `underworld/soul/trees/spruce/pine3`, `underworld/soul/trees/spruce/pine4`, `underworld/soul/trees/spruce/pine5`, `underworld/soul/trees/spruce/pine6`, `underworld/soul/trees/spruce/pine7`, and 9 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 blocks at slope <= 3.5: `minecraft:snow_block`; 1 block at slope <= 3.5: `minecraft:grass_block`; 7-18 blocks at slope <= 3.5: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:ice_crystal`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 blocks at slope <= 3.5: `minecraft:soul_soil`; 1 block at slope <= 3.5: `minecraft:soul_soil`; 7-18 blocks at slope <= 3.5: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:warped_roots`, `minecraft:bone_block`, `minecraft:soul_fire`.
 
 ## Floating variants
 

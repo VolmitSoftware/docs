@@ -2,7 +2,7 @@
 title: "Swamp Ocean tree — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/sea/ocean-tree"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -29,11 +29,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Swamp ecology](/iris/biomes/swamp#ecology).
 
-Derivative `minecraft:swamp`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:dirt`, `minecraft:gravel`, `minecraft:clay`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, and 1 more. Decorator blocks: `minecraft:lily_pad`, `minecraft:seagrass`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Object set: `trees/jungle/lgeneric1`, `trees/jungle/lgeneric2`, `trees/jungle/lgeneric3`, `trees/jungle/lgeneric4`, `trees/jungle/lgeneric5`, `trees/jungle/lgeneric7`, `trees/jungle/lgeneric8`, `trees/jungle/lgeneric9`.
+Derivative `minecraft:swamp`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:dirt`, `minecraft:gravel`, `minecraft:clay`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`. Decorator blocks: `minecraft:seagrass`, `minecraft:lily_pad`, `minecraft:tall_seagrass`, `minecraft:sea_pickle`. Registered biome: `overworld:swamp_sea_ocean_tree`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/trees/jungle/lgeneric1`, `underworld/basalt/trees/jungle/lgeneric2`, `underworld/basalt/trees/jungle/lgeneric3`, `underworld/basalt/trees/jungle/lgeneric4`, `underworld/basalt/trees/jungle/lgeneric5`, `underworld/basalt/trees/jungle/lgeneric7`, `underworld/basalt/trees/jungle/lgeneric8`, `underworld/basalt/trees/jungle/lgeneric9`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_swamp_sea_ocean_tree_cc803c93`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:glowstone`, `minecraft:magma_block`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_swamp_sea_ocean_tree_cc803c93`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8DACA8` | `#A7BEAC` | `#48634A` | `#1E3120` | `#768451` | `#637746` |
+| Underworld | `#151212` | `#515D54` | `#CB6223` | `#59271C` | `#534745` | `#625956` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/swamp/water-tupelo` |
+| Undergrowth | `procedural/undergrowth/swamp/giant-lilies` |
+| Rocks | `procedural/rocks/seabed/seabed-stones` |
 
 ## Child and floating variants
 

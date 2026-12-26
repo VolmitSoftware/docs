@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ancient Sands"
 description: "Iris biome atlas entry for terralost/ancient-sands in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `terralost_ancientsands`.
-- **Surface:** 3-10 block(s): `minecraft:orange_terracotta`, `minecraft:red_sand`, `minecraft:sandstone`, `minecraft:sand`; 5 block(s): `minecraft:red_sand`; 3-10 block(s) at slope 4.5-20: `minecraft:sandstone`; 5 block(s): `minecraft:sand`. Wall palette: none.
-- **Content:** 1 object placement rule(s) drawing from 2 object key(s), including `clutter/rsphinx1`, `clutter/rbrksphinx1`. 3 decorator rule(s) using `minecraft:cactus`, `minecraft:dead_bush`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `terralost_ancient_sands`.
+- **Surface:** 3-10 blocks: `minecraft:orange_terracotta`, `minecraft:red_sand`, `minecraft:sandstone`, `minecraft:sand`; 5 blocks: `minecraft:red_sand`; 3-10 blocks at slope >= 4.5: `minecraft:sandstone`; 5 blocks: `minecraft:sand`. Wall palette: none.
+- **Ground cover:** `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_terralost_ancient_sands_e96a9b24`.
-- **Surface:** 3-10 block(s): `minecraft:magma_block`, `minecraft:soul_sand`, `minecraft:smooth_basalt`; 5 block(s): `minecraft:soul_sand`; 3-10 block(s) at slope 4.5-20: `minecraft:smooth_basalt`; 5 block(s): `minecraft:soul_sand`. Wall palette: none.
-- **Content:** 1 object placement rule(s) drawing from 2 object key(s), including `underworld/soul/clutter/rsphinx1`, `underworld/soul/clutter/rbrksphinx1`. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_stem`, `minecraft:nether_sprouts`.
+- **Surface:** 3-10 blocks: `minecraft:magma_block`, `minecraft:soul_sand`, `minecraft:smooth_basalt`; 5 blocks: `minecraft:soul_sand`; 3-10 blocks at slope >= 4.5: `minecraft:smooth_basalt`; 5 blocks: `minecraft:soul_sand`. Wall palette: none.
+- **Ground cover:** `minecraft:warped_stem`, `minecraft:wither_rose`, `minecraft:nether_wart`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#BBA38F` | `#D8B5A8` | `#66B7BF` | `#2B5F64` | `#B4A46A` | `#988D52` |
+| Underworld | `#111A1D` | `#23473A` | `#66969F` | `#274048` | `#616F75` | `#718389` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/terralost/welwitschia`, `procedural/trees/terralost/petrified-tree` |
+| Rocks | `procedural/rocks/red-desert/window-arch`; `procedural/rocks/desert/hoodoos` |
+| Ground | `procedural/ground/desert-pavement` |
+| Remains | `procedural/remains/overgrown-bones`, `procedural/remains/red-sphinx` |
 
 ## Children
 

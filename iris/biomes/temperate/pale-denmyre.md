@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Denmyre"
 description: "Iris biome atlas entry for temperate/pale-denmyre in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,19 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:pale_garden`; custom identities `pale_denmyre`.
-- **Surface:** 1 block(s): `minecraft:pale_moss_block`, `minecraft:mud`, `minecraft:rooted_dirt`; 2-4 block(s): `minecraft:dirt`, `minecraft:mud`, `minecraft:calcite`; 6-18 block(s): `minecraft:stone`, `minecraft:tuff`, `minecraft:calcite`. Wall palette: `minecraft:stone`, `minecraft:calcite`, `minecraft:tuff`.
-- **Content:** 2 object placement rule(s) drawing from 22 object key(s), including `trees/darkoak/denmyre1`, `trees/darkoak/denmyre2`, `trees/darkoak/denmyre3`, `trees/darkoak/denmyre4`, `trees/darkoak/denmyre5`, `trees/darkoak/denmyre6`, `trees/darkoak/denmyre7`, and 15 more. 3 decorator rule(s) using `minecraft:pale_moss_carpet`, `minecraft:air`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:pale_garden`; custom identities `temperate_pale_denmyre`.
+- **Surface:** 1 block: `minecraft:pale_moss_block`, `minecraft:mud`, `minecraft:rooted_dirt`; 2-4 blocks: `minecraft:dirt`, `minecraft:mud`, `minecraft:calcite`; 6-18 blocks: `minecraft:stone`, `minecraft:tuff`, `minecraft:calcite`. Wall palette: `minecraft:stone`, `minecraft:calcite`, `minecraft:tuff`.
+- **Ground cover:** `minecraft:pale_moss_carpet`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
 - **Creaking encounters:** Heart-bearing pale oak trees spawn a linked Creaking at night when a player is nearby and monster spawning is enabled. Each `vanilla/trees/pale_oak_creaking` variant contains a natural heart between aligned pale oak logs. Destroying the heart removes its Creaking.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_temperate_pale_denmyre_33ec4b0d`.
-- **Surface:** 1 block(s): `minecraft:warped_wart_block`, `minecraft:netherrack`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`.
-- **Content:** 2 object placement rule(s) drawing from 22 object key(s), including `underworld/warped/trees/darkoak/denmyre1`, `underworld/warped/trees/darkoak/denmyre2`, `underworld/warped/trees/darkoak/denmyre3`, `underworld/warped/trees/darkoak/denmyre4`, `underworld/warped/trees/darkoak/denmyre5`, `underworld/warped/trees/darkoak/denmyre6`, `underworld/warped/trees/darkoak/denmyre7`, and 15 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:air`, `minecraft:warped_roots`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:netherrack`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:brown_mushroom`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#777B78` | `#656A67` | `#4D5E63` | `#212B2E` | `#6F746E` | `#9A9D96` |
+| Underworld | `#072526` | `#18061D` | `#2B8D7E` | `#0B5C5A` | `#258D84` | `#29887C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/hollow-pale-oak`, `procedural/trees/temperate/pale-stump-tower` |
+| Rocks | `procedural/rocks/pale/split-boulder`, `procedural/rocks/pale/boulder-nest` |
+| Ground | `procedural/ground/pale-moss-bed` |
+| Remains | `procedural/remains/pallid-grave` |
 
 ## Children
 

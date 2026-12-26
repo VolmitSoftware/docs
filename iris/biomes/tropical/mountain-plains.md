@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Mountain Plains"
 description: "Iris biome atlas entry for tropical/mountain-plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,17 +43,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `tropical_mountain_plains`.
-- **Surface:** 1 block(s) at slope 0-4.5: `minecraft:grass_block`; 2 block(s) at slope 0-4.5: `minecraft:dirt`. Wall palette: none.
-- **Content:** 3 object placement rule(s) drawing from 18 object key(s), including `clutter/sbush1`, `clutter/sbush2`, `clutter/sbush3`, `trees/jungle/lgeneric1`, `trees/jungle/lgeneric2`, `trees/jungle/lgeneric3`, `trees/jungle/lgeneric4`, and 11 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, and 5 more.
+- **Surface:** 1 block at slope <= 4.5: `minecraft:grass_block`; 2 blocks at slope <= 4.5: `minecraft:dirt`. Wall palette: none.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:pink_petals`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_tropical_mountain_plains_54f0e163`.
-- **Surface:** 1 block(s) at slope 0-4.5: `minecraft:basalt`; 2 block(s) at slope 0-4.5: `minecraft:blackstone`. Wall palette: none.
-- **Content:** 3 object placement rule(s) drawing from 18 object key(s), including `underworld/basalt/clutter/sbush1`, `underworld/basalt/clutter/sbush2`, `underworld/basalt/clutter/sbush3`, `underworld/basalt/trees/jungle/lgeneric1`, `underworld/basalt/trees/jungle/lgeneric2`, `underworld/basalt/trees/jungle/lgeneric3`, `underworld/basalt/trees/jungle/lgeneric4`, and 11 more. 5 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 4.5: `minecraft:basalt`; 2 blocks at slope <= 4.5: `minecraft:blackstone`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_wart_block`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A3C0E8` | `#DED6ED` | `#5CADB7` | `#3A6E74` | `#7AAE41` | `#4F9433` |
+| Underworld | `#151212` | `#426873` | `#B14A1D` | `#4C1E15` | `#514643` | `#615A56` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/tropical/floss-silk-tree` |
+| Undergrowth | `procedural/undergrowth/tropical/taro`, `procedural/undergrowth/tropical/melon-patch` |
+| Rocks | `procedural/rocks/jungle/split-boulder`, `procedural/rocks/jungle/jungle-stones` |
 
 ## Children
 

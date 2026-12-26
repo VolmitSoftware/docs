@@ -2,7 +2,7 @@
 title: "Global Deep-Dark Band"
 description: "Paired atlas entry for the dimension-level standard-deepdark carving biome"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -63,11 +63,36 @@ The last matching dimension root selects the carving band. Its `children` refer 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:sculk`, `minecraft:deepslate`. Decorator blocks: `minecraft:sculk_sensor`, `minecraft:sculk_catalyst`, `minecraft:sculk_shrieker`. Object set: `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt7`, `clutter/rock1`, and 9 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:sculk`, `minecraft:deepslate`. Decorator blocks: `minecraft:sculk_sensor`, `minecraft:sculk_catalyst`, `minecraft:sculk_shrieker`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:crying_obsidian`. Object set: `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt7`, `underworld/soul/clutter/rock1`, and 9 more. Custom registered biome id: `underworld_carving_standard_deepdark_20f9224a`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:crying_obsidian`. Registered biome: `underworld:underworld_carving_standard_deepdark_20f9224a`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/standard-deepdark` | Underworld | `#11191F` | `#1B4745` | `#638D95` | `#263F47` | `#65787E` | `#7E9197` |
+| `carving/city-basin` | Underworld | `#0F171A` | `#1B4745` | `#618994` | `#20393C` | `#728588` | `#697A7E` |
+| `carving/city-basin-child` | Underworld | `#121A20` | `#1B4745` | `#5E959D` | `#294648` | `#5C6B6F` | `#708789` |
+| `carving/dark-depths` | Underworld | `#111A20` | `#1B4745` | `#6696A1` | `#28484C` | `#6C8386` | `#76888E` |
+| `carving/dark-depths-child` | Underworld | `#111A1E` | `#1B4745` | `#5D8F9B` | `#2B4349` | `#6A7F84` | `#76888C` |
+| `carving/standard-deepdark-child` | Underworld | `#11181C` | `#1B4745` | `#567E83` | `#283E46` | `#6C7E81` | `#66777C` |
+
+In Overworld, `carving/standard-deepdark`, `carving/city-basin`, `carving/city-basin-child`, `carving/dark-depths`, `carving/dark-depths-child`, `carving/standard-deepdark-child` keep the colors of `minecraft:deep_dark`.
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/standard-deepdark`, `carving/standard-deepdark-child` | Rocks | `procedural/rocks/cavern/deepslate-rubble`, `procedural/rocks/cavern/deepslate-slab`, `procedural/rocks/cavern/deepslate-spikes` |
+| `carving/city-basin`, `carving/city-basin-child` | Rocks | `procedural/rocks/cavern/deepslate-rubble`, `procedural/rocks/cavern/deepslate-slab` |
+| `carving/dark-depths`, `carving/dark-depths-child` | Rocks | `procedural/rocks/cavern/deepslate-spikes`, `procedural/rocks/cavern/deepslate-rubble` |
 
 ## Child and floating variants
 
@@ -76,9 +101,9 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/city-basin` | Child-only | Ancient City Basin; `minecraft:sculk`, `minecraft:deepslate` | Underworld Ancient City Basin; `minecraft:warped_wart_block`, `minecraft:basalt` |
-| `carving/city-basin-child` | Child-only descendant of `carving/city-basin` | Ancient City Basin Child; weighted `minecraft:sculk` and `minecraft:deepslate` | Underworld Ancient City Basin Child; weighted `minecraft:warped_wart_block` and `minecraft:basalt` |
-| `carving/dark-depths` | Child-only | Deepdark Eroded Faults; `minecraft:obsidian`, `minecraft:deepslate`, `minecraft:black_concrete` | Underworld Deepdark Eroded Faults; `minecraft:obsidian`, `minecraft:basalt`, `minecraft:blackstone` |
-| `carving/dark-depths-child` | Child-only descendant of `carving/dark-depths` | Deepdark Eroded Faults Child; weighted `minecraft:obsidian` and `minecraft:blackstone` | Underworld Deepdark Eroded Faults Child; the same weighted `minecraft:obsidian` and `minecraft:blackstone` treatment |
+| `carving/city-basin-child` | Child-only descendant of `carving/city-basin` | Ancient City Basin Child; `minecraft:sculk`, `minecraft:deepslate` | Underworld Ancient City Basin Child; `minecraft:warped_wart_block`, `minecraft:basalt` |
+| `carving/dark-depths` | Child-only | Deepdark Eroded Faults; `minecraft:obsidian` | Underworld Deepdark Eroded Faults; `minecraft:obsidian` |
+| `carving/dark-depths-child` | Child-only descendant of `carving/dark-depths` | Deepdark Eroded Faults Child; `minecraft:obsidian`, `minecraft:blackstone` | Underworld Deepdark Eroded Faults Child; `minecraft:obsidian`, `minecraft:blackstone` |
 | `carving/standard-deepdark-child` | Child-only | Deepdark City Expanse Child; `minecraft:sculk`, `minecraft:deepslate` | Underworld Deepdark City Expanse Child; `minecraft:warped_wart_block`, `minecraft:basalt` |
 
 ## Inspect it in game

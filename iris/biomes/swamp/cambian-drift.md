@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Cambian Drift"
 description: "Iris biome atlas entry for swamp/cambian-drift in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,8 @@ The percentage is this biome's weighted share after Iris selects its region and 
 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
-| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
-| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
+| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
+| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -46,17 +46,43 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:dark_forest`; custom identities `swamp_cambian_drift`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:brown_mushroom`, `minecraft:fern`, `minecraft:red_mushroom`, `minecraft:moss_carpet`, `minecraft:firefly_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_cambian_drift_2b80960d`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:shroomlight`, `minecraft:twisting_vines`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `swamp/cambian-drift` | Overworld | `#889786` | `#A6A690` | `#684D27` | `#362305` | `#6A6A2F` | `#425821` |
+| `swamp/cambian-drift-extended` | Overworld | `#8C9C8D` | `#A8AB95` | `#6D502F` | `#39250B` | `#726E37` | `#4C5D27` |
+| `swamp/cambian-drift` | Underworld | `#041D20` | `#120B26` | `#36A999` | `#095051` | `#2C9E8B` | `#308584` |
+| `swamp/cambian-drift-extended` | Underworld | `#092323` | `#150B26` | `#30A796` | `#065850` | `#1E8579` | `#2C8079` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `swamp/cambian-drift` | Trees | `procedural/trees/swamp/drift-mast`, `procedural/trees/swamp/snapped-drift-mast`, `procedural/trees/swamp/plated-fungus` |
+|  | Undergrowth | `procedural/undergrowth/swamp/bog-log`, `procedural/undergrowth/swamp/thorn-tangle` |
+|  | Rocks | `procedural/rocks/swamp/root-gripped-boulder` |
+|  | Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
+| `swamp/cambian-drift-extended` | Trees | `procedural/trees/swamp/drift-mast`, `procedural/trees/swamp/snapped-drift-mast`, `procedural/trees/swamp/plated-fungus` |
+|  | Undergrowth | `procedural/undergrowth/swamp/rotten-stump`, `procedural/undergrowth/swamp/bog-log` |
+|  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
+|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 
@@ -67,8 +93,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `woodland` (8..28), `drumlins` (0..70); combined authored contribution `8..98` blocks relative to fluid height. `woodland` makes broad level shelves with soft hills on top.
 
-- **Overworld:** `minecraft:dark_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 40 object key(s), including `trees/darkoak/talldrift1`, `trees/darkoak/talldrift2`, `trees/darkoak/talldrift3`, `trees/darkoak/talldrift4`, `trees/darkoak/talldrift5`, `trees/darkoak/talldrift6`, `trees/darkoak/talldrift7`, and 33 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:crimson_fungus`, `minecraft:short_grass`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 7 object placement rule(s) drawing from 40 object key(s), including `underworld/warped/trees/darkoak/talldrift1`, `underworld/warped/trees/darkoak/talldrift2`, `underworld/warped/trees/darkoak/talldrift3`, `underworld/warped/trees/darkoak/talldrift4`, `underworld/warped/trees/darkoak/talldrift5`, `underworld/warped/trees/darkoak/talldrift6`, `underworld/warped/trees/darkoak/talldrift7`, and 33 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:dark_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:coarse_dirt`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:leaf_litter`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:dead_bush`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:twisting_vines`.
 
 ## Floating variants
 

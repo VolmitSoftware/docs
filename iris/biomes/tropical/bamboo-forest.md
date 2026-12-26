@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Bamboo Forest"
 description: "Iris biome atlas entry for tropical/bamboo-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,17 +43,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:bamboo_jungle`; custom identities `tropical_bamboo_forest`; underground scatter `minecraft:bamboo_jungle`; sky scatter `minecraft:bamboo_jungle`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 29 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, `clutter/boulder8`, and 22 more. 2 decorator rule(s) using `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:bamboo`.
+- **Surface:** 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:bamboo`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:leaf_litter`, `minecraft:bamboo_sapling`, `minecraft:fern`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:crimson_forest`; native-structure derivative `minecraft:crimson_forest`; custom identities `underworld_tropical_bamboo_forest_30a304a6`.
-- **Surface:** 1 block(s): `minecraft:crimson_nylium`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 29 object key(s), including `underworld/crimson/clutter/boulder1`, `underworld/crimson/clutter/boulder2`, `underworld/crimson/clutter/boulder4`, `underworld/crimson/clutter/boulder5`, `underworld/crimson/clutter/boulder6`, `underworld/crimson/clutter/boulder7`, `underworld/crimson/clutter/boulder8`, and 22 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:crimson_stem`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_stem`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`.
 - **Entity spawners:** `nether/surface/crimson-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#86C3CE` | `#BEDAD1` | `#54A38F` | `#34675A` | `#488B25` | `#40963E` |
+| Underworld | `#330306` | `#380F0C` | `#CC4E34` | `#79131E` | `#AD2831` | `#881B2A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/tropical/giant-bamboo`, `procedural/trees/tropical/arching-bamboo` |
+| Undergrowth | `procedural/undergrowth/tropical/taro`, `procedural/undergrowth/tropical/melon-patch` |
+| Rocks | `procedural/rocks/jungle/jungle-stones`, `procedural/rocks/jungle/split-boulder`, `procedural/rocks/jungle/karst-tower` |
 
 ## Children
 

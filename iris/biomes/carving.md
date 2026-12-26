@@ -2,7 +2,7 @@
 title: "Carving Biomes"
 description: "Navigation for the built-in carving biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T16:34:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, carving"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -19,7 +19,7 @@ On Minecraft 26.4, compare the brittle ice and hanging icicles of the [Frozen Fa
 
 ## Choose a cave design
 
-Each family lists its [named cave files](/iris/15-caves-carving). In both packs the dimension adds `shapes/passages/crossings`. Estranged, Forests, Temperate and Tundra also add `shapes/passages/foothills`. The Deep Dark band selects from six layouts under `shapes/deep/`. Its ceiling varies around Y −175 and mixes with neighboring cave biomes. Visit `carving/ice` for flared pillars and `carving/moss` for cave vegetation.
+Each family lists its [named cave files](/iris/15-caves-carving). In both packs the dimension adds `shapes/passages/crossings`. Estranged, Forests, Temperate, Tundra and The Fallen Lands also add `shapes/passages/foothills`. The Deep Dark band selects from six layouts under `shapes/deep/`. Its ceiling varies around Y −175 and mixes with neighboring cave biomes. Visit `carving/ice` for flared pillars and `carving/moss` for cave vegetation.
 
 `carving/spider-infestation` and `carving/spider-infestation-child` each have a matching `noise/biomes/carving/` profile. The Rocky Cavebiome can select Spider Infestation and its Egg Sacs child in both packs.
 
@@ -37,15 +37,15 @@ Each family lists its [named cave files](/iris/15-caves-carving). In both packs 
 | [Drip Lite](/iris/biomes/carving/drip-lite) | `carving/drip-lite` | Cave | Mushroom, Swamp |
 | [Ember Rifts](/iris/biomes/carving/ember-rifts) | `carving/ember-rifts` | Cave | Hot |
 | [Ember Vaults](/iris/biomes/carving/ember-vaults) | `carving/ember-vaults` | Subterrain | Dimension feature |
-| [Flux Crystal Caverns](/iris/biomes/carving/flux-crystal-caverns) | `carving/flux-crystal-caverns` | Cave | Magnetics |
+| [Flux Crystal Caverns](/iris/biomes/carving/flux-crystal-caverns) | `carving/flux-crystal-caverns` | Cave | The Magnetics |
 | [Ice Galleries](/iris/biomes/carving/ice) | `carving/ice` | Cave | Frozen, Tundra |
 | [Jungle](/iris/biomes/carving/jungle) | `carving/jungle` | Cave | Tropical |
 | [Ochre Hollows](/iris/biomes/carving/lava-lamp) | `carving/lava-lamp` | Subterrain | Hot; dimension feature |
-| [Magnetic Hollows](/iris/biomes/carving/magnetic-hollows) | `carving/magnetic-hollows` | Cave | Magnetics |
-| [Moss Galleries](/iris/biomes/carving/moss) | `carving/moss` | Cave | Estranged, Forests, Mushroom, Swamp, Temperate, Tropical |
+| [Magnetic Hollows](/iris/biomes/carving/magnetic-hollows) | `carving/magnetic-hollows` | Cave | The Magnetics |
+| [Moss Galleries](/iris/biomes/carving/moss) | `carving/moss` | Cave | Estranged, Forests, Mushroom, Swamp, Temperate, The Fallen Lands, Tropical |
 | [Mountain Caves](/iris/biomes/carving/mountain-caves) | `carving/mountain-caves` | Cave | Forests |
 | [Mushroom](/iris/biomes/carving/mushroom) | `carving/mushroom` | Cave | Mushroom |
-| [Polarity Grotto](/iris/biomes/carving/polarity-grotto) | `carving/polarity-grotto` | Cave | Magnetics |
+| [Polarity Grotto](/iris/biomes/carving/polarity-grotto) | `carving/polarity-grotto` | Cave | The Magnetics |
 | [Prismatic caves](/iris/biomes/carving/prismatic-caves) | `carving/prismatic-black` | Cave | Prismatics |
 | [Prismatic caves](/iris/biomes/carving/prismatic-caves) | `carving/prismatic-blue` | Cave | Prismatics |
 | [Prismatic caves](/iris/biomes/carving/prismatic-caves) | `carving/prismatic-brown` | Cave | Prismatics |
@@ -63,7 +63,7 @@ Each family lists its [named cave files](/iris/15-caves-carving). In both packs 
 | [Prismatic caves](/iris/biomes/carving/prismatic-caves) | `carving/prismatic-white` | Cave | Prismatics |
 | [Prismatic caves](/iris/biomes/carving/prismatic-caves) | `carving/prismatic-yellow` | Cave | Prismatics |
 | [Red Sandstone](/iris/biomes/carving/red-sandstone) | `carving/red-sandstone` | Cave | Hot |
-| [Rocky Cavebiome](/iris/biomes/carving/rocky-cavebiome) | `carving/rocky-cavebiome` | Cave | Estranged, Forests, Frozen, Mushroom, Temperate, Tundra |
+| [Rocky Cavebiome](/iris/biomes/carving/rocky-cavebiome) | `carving/rocky-cavebiome` | Cave | Estranged, Forests, Frozen, Mushroom, Temperate, The Fallen Lands, Tundra |
 | [Sand Hollows](/iris/biomes/carving/sand-hollows) | `carving/sand-hollows` | Cave | Tropical |
 | [Sandstone](/iris/biomes/carving/sandstone) | `carving/sandstone` | Cave | Hot |
 | [Sculk Cathedral](/iris/biomes/carving/sculk-cathedral) | `carving/sculk-cathedral` | Subterrain | Dimension feature |

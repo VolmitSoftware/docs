@@ -2,7 +2,7 @@
 title: "Dripstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,10 +44,10 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/drip` | 450 | 2750 |
-| `swamp` | `carving/drip` | 250 | 1400 |
 | `temperate` | `carving/drip` | 450 | 2750 |
+| `estranged` | `carving/drip` | 450 | 2750 |
 | `tropical` | `carving/drip` | 400 | 2750 |
+| `swamp` | `carving/drip` | 250 | 1400 |
 
 ## Terrain and generator
 
@@ -61,11 +61,30 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 Pointed dripstone stacks stop at four blocks in the parent and seven in the thicket.
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 8 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Registered biome: `overworld:carving_drip`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:magma_block`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 8 more. Custom registered biome id: `underworld_carving_drip_2597caf8`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:magma_block`. Decorator blocks: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_drip_2597caf8`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/drip` | Overworld | `#8B7567` | `#5B4539` | `#7E6750` | `#302214` | `#8C8956` | `#727645` |
+| `carving/drip-child` | Overworld | `#847060` | `#554032` | `#736046` | `#2A1E0E` | `#828454` | `#697143` |
+| `carving/drip` | Underworld | `#0F151A` | `#274C3F` | `#6C96A1` | `#294448` | `#5B6A6D` | `#7F9597` |
+| `carving/drip-child` | Underworld | `#131A1F` | `#254B3F` | `#5D838E` | `#264148` | `#6E8689` | `#687B7D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/drip`, `carving/drip-child` | Rocks | `procedural/rocks/cavern/dripstone-spikes`, `procedural/rocks/cavern/dripstone-rubble` |
 
 ## Child and floating variants
 

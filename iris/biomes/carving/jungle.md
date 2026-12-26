@@ -2,7 +2,7 @@
 title: "Jungle Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/jungle"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-In both packs the tree placement rolls once per chunk with chance `0.75` in the main cavern and `0.85` in the child. A successful roll allows three attempts. Four sizes between `0.31` and `0.46` of the original tree fit openings of different heights. Underworld uses Nether trees.
+Cavern figs and taro with broad leaves fill the main cavern and its child, with moss pillows and mossy rubble between them. The recipes ask for enough headroom, so low passages stay open.
 
 Use `/iris goto cave root-arches` to visit the [gallery](/iris/15b-subterrain-features) at world Y `-66..2`. Its `ARCHES` layout holds a two-block-deep channel of water in Overworld and lava in Underworld. The dry bank follows bends and changes in channel width. Side passages use `carving/jungle-child`.
 
@@ -54,11 +54,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:jungle_wood`, `minecraft:stripped_jungle_wood`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:big_dripleaf`, `minecraft:cave_vines`, `minecraft:jungle_sapling`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:azalea`, `minecraft:flowering_azalea`, and 3 more. Object set: `clutter/jungleclutt11`, `clutter/jungleclutt12`, `clutter/jungleclutt13`, `clutter/jungleclutt4`, `trees/jungle/mgeneric1`, `trees/jungle/mgeneric2`, `trees/jungle/mgeneric3`, `trees/jungle/mgeneric4`, and 14 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:jungle_wood`, `minecraft:stripped_jungle_wood`. Decorator blocks: `minecraft:big_dripleaf`, `minecraft:cave_vines`, `minecraft:jungle_sapling`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:twisting_vines`, `minecraft:jungle_wood`, and 1 more. Registered biome: `overworld:carving_jungle`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`, `minecraft:stripped_warped_hyphae`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:weeping_vines_plant`, `minecraft:warped_fungus`, `minecraft:soul_fire`, `minecraft:twisting_vines`, `minecraft:warped_hyphae`, `minecraft:shroomlight`. Object set: `underworld/soul/clutter/jungleclutt11`, `underworld/soul/clutter/jungleclutt12`, `underworld/soul/clutter/jungleclutt13`, `underworld/soul/clutter/jungleclutt4`, `underworld/soul/trees/jungle/mgeneric1`, `underworld/soul/trees/jungle/mgeneric2`, `underworld/soul/trees/jungle/mgeneric3`, `underworld/soul/trees/jungle/mgeneric4`, and 14 more. Custom registered biome id: `underworld_carving_jungle_4c175ea7`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`, `minecraft:stripped_warped_hyphae`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:weeping_vines_plant`, `minecraft:warped_fungus`, `minecraft:soul_fire`, `minecraft:twisting_vines`, `minecraft:warped_hyphae`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_carving_jungle_4c175ea7`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/jungle` | Overworld | `#6A907F` | `#3A5E4C` | `#449080` | `#02362E` | `#589545` | `#3C7D3A` |
+| `carving/jungle-child` | Overworld | `#628A7C` | `#31594A` | `#36877D` | `#00312C` | `#49904A` | `#2D783D` |
+| `carving/jungle` | Underworld | `#10171C` | `#264F46` | `#518386` | `#2C494C` | `#647478` | `#789092` |
+| `carving/jungle-child` | Underworld | `#131C20` | `#234D47` | `#56828D` | `#21363D` | `#64757C` | `#6B7D80` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/jungle`, `carving/jungle-child` | Undergrowth | `procedural/undergrowth/cave/cavern-fig`, `procedural/undergrowth/cave/cavern-taro`, `procedural/undergrowth/cave/moss-pillows` |
+|  | Rocks | `procedural/rocks/cavern/moss-rubble` |
 
 ## Child and floating variants
 
@@ -66,9 +86,9 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:tuff`, and 1 more | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, and 2 more |
-| `carving/sand-hollows` | Also a direct root; [open its page](/iris/biomes/carving/sand-hollows) | Sunken Oasis Hollows; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, and 4 more | Underworld Sunken Oasis Hollows; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
-| `carving/jungle-child` | Child-only | Jungle Cavern Child; `minecraft:grass_block`, `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:jungle_wood`, and 1 more | Underworld Jungle Cavern Child; `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:stripped_warped_hyphae` |
+| `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt` | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil` |
+| `carving/sand-hollows` | Also a direct root; [open its page](/iris/biomes/carving/sand-hollows) | Sunken Oasis Hollows; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta` | Underworld Sunken Oasis Hollows; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+| `carving/jungle-child` | Child-only | Jungle Cavern Child; `minecraft:grass_block`, `minecraft:moss_block` | Underworld Jungle Cavern Child; `minecraft:soul_soil`, `minecraft:warped_wart_block` |
 
 ## Inspect it in game
 

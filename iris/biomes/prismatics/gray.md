@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Gray"
 description: "Iris biome atlas entry for prismatics/gray in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:gray_concrete_powder`; 4-8 block(s): `minecraft:gray_concrete`. Wall palette: `minecraft:gray_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_gray`.
+- **Surface:** 2-4 blocks: `minecraft:gray_concrete_powder`; 1 block: `minecraft:gray_stained_glass`; 2-4 blocks: `minecraft:tuff`, `minecraft:deepslate`; 1-2 blocks: `minecraft:gray_glazed_terracotta`; 1-3 blocks: `minecraft:smooth_basalt`; 1-2 blocks: `minecraft:gray_stained_glass`. Wall palette: `minecraft:tuff`, `minecraft:deepslate`, `minecraft:smooth_basalt`, `minecraft:gray_stained_glass`.
+- **Ground cover:** `minecraft:dead_tube_coral`, `minecraft:dead_fire_coral`, `minecraft:pointed_dripstone`, `minecraft:gray_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_gray_36d2539c`.
-- **Surface:** 2-3 block(s): `minecraft:polished_blackstone`; 4-8 block(s): `minecraft:polished_blackstone`. Wall palette: `minecraft:polished_blackstone`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:polished_blackstone`; 1 block: `minecraft:gray_stained_glass`; 2-4 blocks: `minecraft:smooth_basalt`, `minecraft:basalt`; 1-2 blocks: `minecraft:gray_glazed_terracotta`; 1-3 blocks: `minecraft:deepslate`; 1-2 blocks: `minecraft:gray_stained_glass`. Wall palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:deepslate`, `minecraft:gray_stained_glass`.
+- **Ground cover:** `minecraft:dead_tube_coral`, `minecraft:dead_fire_coral`, `minecraft:polished_blackstone_button`, `minecraft:gray_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#878D91` | `#9DA2A5` | `#545C62` | `#212628` | `#778383` | `#647272` |
+| Underworld | `#161212` | `#474E53` | `#C8642F` | `#591D10` | `#544945` | `#5F5753` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/smoke-plume`, `procedural/trees/prismatics/smoke-wisp` |
+| Rocks | `procedural/rocks/prismatic/gray-rubble`, `procedural/rocks/prismatic/gray-spikes` |
+| Remains | `procedural/remains/scattered-bones` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Rainforest Wicked"
 description: "Iris biome atlas entry for tropical/rainforest-wicked in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,17 +45,50 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:sparse_jungle`; custom identities `tropical_rainforest_wicked`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stripped_jungle_wood`, `minecraft:jungle_leaves`.
-- **Content:** 7 object placement rule(s) drawing from 35 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/jungle/cocogeneric2`, `trees/jungle/cocogeneric3`, `trees/jungle/cocogeneric4`, `trees/jungle/cocogeneric5`, `trees/jungle/lgeneric6`, and 28 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:jungle_leaves`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:jungle_wood`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stripped_jungle_wood`, `minecraft:jungle_leaves`.
+- **Ground cover:** `minecraft:fern`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:sweet_berry_bush`, `minecraft:dead_bush`, `minecraft:dark_oak_wood`, `minecraft:jungle_wood`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:moss_carpet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:crimson_forest`; native-structure derivative `minecraft:crimson_forest`; custom identities `underworld_tropical_rainforest_wicked_5c2e5dfb`.
-- **Surface:** 1 block(s): `minecraft:crimson_nylium`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:stripped_crimson_hyphae`, `minecraft:nether_wart_block`.
-- **Content:** 7 object placement rule(s) drawing from 35 object key(s), including `underworld/crimson/clutter/bincluster1`, `underworld/crimson/clutter/camp1`, `underworld/crimson/trees/jungle/cocogeneric2`, `underworld/crimson/trees/jungle/cocogeneric3`, `underworld/crimson/trees/jungle/cocogeneric4`, `underworld/crimson/trees/jungle/cocogeneric5`, `underworld/crimson/trees/jungle/lgeneric6`, and 28 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:crimson_hyphae`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:stripped_crimson_hyphae`, `minecraft:nether_wart_block`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:nether_wart_block`, `minecraft:crimson_hyphae`, `minecraft:stripped_crimson_hyphae`.
 - **Entity spawners:** `nether/surface/crimson-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tropical/rainforest-wicked` | Overworld | `#78AFBC` | `#ACC6C0` | `#36816E` | `#215044` | `#377E2B` | `#446E13` |
+| `tropical/jungle-denmyre` | Overworld | `#7AB3B9` | `#B1C9BF` | `#3F8771` | `#275446` | `#369744` | `#1E7D3B` |
+| `tropical/rainforest-wicked-child` | Overworld | `#75A9AF` | `#A8BFB6` | `#387761` | `#214A3B` | `#267933` | `#32671B` |
+| `tropical/rainforest-wicked` | Underworld | `#32090D` | `#31080D` | `#CB4020` | `#7D1E26` | `#9F2831` | `#80192C` |
+| `tropical/jungle-denmyre` | Underworld | `#320E0A` | `#320910` | `#E34C35` | `#7A131F` | `#B42C3C` | `#962942` |
+| `tropical/rainforest-wicked-child` | Underworld | `#2E080B` | `#2F070F` | `#C54932` | `#741913` | `#942329` | `#932430` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tropical/rainforest-wicked` | Trees | `procedural/trees/tropical/corkscrew-tree`, `procedural/trees/tropical/corkscrew-snag` |
+|  | Undergrowth | `procedural/undergrowth/tropical/liana-loops` |
+|  | Rocks | `procedural/rocks/jungle/root-gripped-boulder` |
+|  | Ground | `procedural/ground/moss-bed` |
+|  | Remains | `procedural/remains/mossy-ribs`, `procedural/remains/jungle-cache`, `procedural/remains/jungle-lean-to` |
+| `tropical/jungle-denmyre` | Trees | `procedural/trees/tropical/rain-tree`, `procedural/trees/tropical/young-rain-tree` |
+|  | Undergrowth | `procedural/undergrowth/tropical/taro`, `procedural/undergrowth/tropical/liana-loops` |
+|  | Rocks | `procedural/rocks/jungle/root-gripped-boulder` |
+|  | Ground | `procedural/ground/moss-bed` |
+| `tropical/rainforest-wicked-child` | Trees | `procedural/trees/tropical/looping-tree`, `procedural/trees/tropical/corkscrew-snag` |
+|  | Undergrowth | `procedural/undergrowth/tropical/liana-loops`, `procedural/undergrowth/tropical/taro` |
+|  | Rocks | `procedural/rocks/jungle/split-boulder` |
+|  | Remains | `procedural/remains/mossy-saurian-skull`, `procedural/remains/jungle-cache` |
 
 ## Children
 
@@ -68,8 +101,8 @@ In that immediate child choice it contributes `1` of `4` slots (25.00%); later c
 
 **Shared terrain:** `jungle` (17..34); combined authored contribution `17..34` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:jungle` identity; surface 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 2 object placement rule(s) drawing from 17 object key(s), including `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, `trees/acacia/denmyre7`, and 10 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:tall_grass`.
-- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block(s): `minecraft:crimson_nylium`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 2 object placement rule(s) drawing from 17 object key(s), including `underworld/crimson/trees/acacia/denmyre1`, `underworld/crimson/trees/acacia/denmyre2`, `underworld/crimson/trees/acacia/denmyre3`, `underworld/crimson/trees/acacia/denmyre4`, `underworld/crimson/trees/acacia/denmyre5`, `underworld/crimson/trees/acacia/denmyre6`, `underworld/crimson/trees/acacia/denmyre7`, and 10 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:air`.
+- **Overworld:** `minecraft:jungle` identity; surface 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:pink_petals`, `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:tall_grass`, `minecraft:big_dripleaf`.
+- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block: `minecraft:crimson_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`.
 
 ### Tropical Rainforest Wicked Child (`tropical/rainforest-wicked-child`)
 
@@ -78,8 +111,8 @@ In that immediate child choice it contributes `1` of `4` slots (25.00%); later c
 
 **Shared terrain:** `ridges` (21..220); combined authored contribution `21..220` blocks relative to fluid height. `ridges` makes ridges whose slopes are cut by gullies.
 
-- **Overworld:** `minecraft:jungle` identity; surface 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 7 object placement rule(s) drawing from 35 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/jungle/cocogeneric2`, `trees/jungle/cocogeneric3`, `trees/jungle/cocogeneric4`, `trees/jungle/cocogeneric5`, `trees/jungle/lgeneric6`, and 28 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:jungle_leaves`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:jungle_wood`.
-- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block(s): `minecraft:crimson_nylium`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 7 object placement rule(s) drawing from 35 object key(s), including `underworld/crimson/clutter/bincluster1`, `underworld/crimson/clutter/camp1`, `underworld/crimson/trees/jungle/cocogeneric2`, `underworld/crimson/trees/jungle/cocogeneric3`, `underworld/crimson/trees/jungle/cocogeneric4`, `underworld/crimson/trees/jungle/cocogeneric5`, `underworld/crimson/trees/jungle/lgeneric6`, and 28 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:crimson_hyphae`, `minecraft:air`.
+- **Overworld:** `minecraft:jungle` identity; surface 1 block: `minecraft:grass_block`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:tall_grass`, `minecraft:fern`, `minecraft:moss_carpet`, `minecraft:moss_block`, `minecraft:azalea`, `minecraft:big_dripleaf`, `minecraft:firefly_bush`, `minecraft:jungle_wood`, `minecraft:dark_oak_button`.
+- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block: `minecraft:crimson_nylium`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:shroomlight`, `minecraft:crimson_hyphae`, `minecraft:crimson_button`.
 
 ## Floating variants
 

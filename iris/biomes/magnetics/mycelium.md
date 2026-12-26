@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Mycelium"
 description: "Iris biome atlas entry for magnetics/mycelium in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:mushroom_fields`; native-structure derivative `minecraft:mushroom_fields`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:mycelium`, `minecraft:podzol`; 1-3 block(s): `minecraft:rooted_dirt`, `minecraft:dirt`, `minecraft:muddy_mangrove_roots`; 3-6 block(s): `minecraft:mud`, `minecraft:packed_mud`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:tuff`, `minecraft:deepslate`, `minecraft:cobbled_deepslate`, `minecraft:stone`. Wall palette: `minecraft:tuff`, `minecraft:cobbled_deepslate`, `minecraft:deepslate`, `minecraft:mud`.
-- **Content:** 2 object placement rule(s) drawing from 17 object key(s), including `trees/mushroom/browngeneric1`, `trees/mushroom/browngeneric2`, `trees/mushroom/redgeneric3`, `trees/mushroom/redgeneric4`, `trees/mushroom/redgeneric5`, `trees/mushroom/redgeneric6`, `trees/mushroom/redgeneric7`, and 10 more. 2 decorator rule(s) using `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:mycelium`.
+- **Minecraft identity:** derivative `minecraft:mushroom_fields`; native-structure derivative `minecraft:mushroom_fields`; custom identities `magnetics_mycelium`.
+- **Surface:** 1 block: `minecraft:mycelium`, `minecraft:podzol`; 1-3 blocks: `minecraft:rooted_dirt`, `minecraft:dirt`, `minecraft:muddy_mangrove_roots`; 3-6 blocks: `minecraft:mud`, `minecraft:packed_mud`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:tuff`, `minecraft:deepslate`, `minecraft:cobbled_deepslate`, `minecraft:stone`. Wall palette: `minecraft:tuff`, `minecraft:cobbled_deepslate`, `minecraft:deepslate`, `minecraft:mud`.
+- **Ground cover:** `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:moss_carpet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_mycelium_84a68fb4`.
-- **Surface:** 1 block(s): `minecraft:basalt`; 1-3 block(s): `minecraft:blackstone`; 3-6 block(s): `minecraft:blackstone`; 6-18 block(s): `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
-- **Content:** 2 object placement rule(s) drawing from 17 object key(s), including `underworld/basalt/trees/mushroom/browngeneric1`, `underworld/basalt/trees/mushroom/browngeneric2`, `underworld/basalt/trees/mushroom/redgeneric3`, `underworld/basalt/trees/mushroom/redgeneric4`, `underworld/basalt/trees/mushroom/redgeneric5`, `underworld/basalt/trees/mushroom/redgeneric6`, `underworld/basalt/trees/mushroom/redgeneric7`, and 10 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:basalt`.
+- **Surface:** 1 block: `minecraft:basalt`; 1-3 blocks: `minecraft:blackstone`; 3-6 blocks: `minecraft:blackstone`; 6-18 blocks: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
+- **Ground cover:** `minecraft:crimson_fungus`, `minecraft:red_mushroom`, `minecraft:resin_clump`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B199CA` | `#CFB3D1` | `#7E65A9` | `#3D2C59` | `#A280B0` | `#9A6EA0` |
+| Underworld | `#1A1515` | `#5F5275` | `#C65B15` | `#4B2214` | `#645652` | `#756965` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `magnetics/mycelium` | Trees | `procedural/trees/magnetics/facing-caps` |
+|  | Rocks | `procedural/rocks/mushroom/mushroom-rock`; `procedural/rocks/magnetic/ferro-bloom` |
+| `magnetics/mycelium` islands | Trees | `procedural/trees/magnetics/facing-caps`; `procedural/trees/mushroom/king-bolete`, `procedural/trees/mushroom/bonnet-tuft` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Combo Forest"
 description: "Iris biome atlas entry for temperate/combo-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,18 +46,53 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 8 object placement rule(s) drawing from 66 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 59 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:red_mushroom`, `minecraft:poppy`, `minecraft:cobblestone_slab`.
+- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `temperate_combo_forest`.
+- **Surface:** 1 block: `minecraft:podzol`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:rose_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_combo_forest_859c40da`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 8 object placement rule(s) drawing from 66 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 59 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:blackstone_slab`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`, `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/combo-forest` | Overworld | `#8BBBDC` | `#BDD8E1` | `#4E8DA6` | `#1D4453` | `#87B15E` | `#819F47` |
+| `temperate/oak-denmyre` | Overworld | `#84B0BB` | `#B6CBCA` | `#4A7C78` | `#1C3C39` | `#719A52` | `#578643` |
+| `temperate/combo-forest-extended` | Overworld | `#95BEE1` | `#C3DBE5` | `#5392A6` | `#204753` | `#94B564` | `#8EA34E` |
+| `temperate/combo-forest` | Underworld | `#2E0709` | `#35110F` | `#EB4E08` | `#6D0C00` | `#753729` | `#894534` |
+| `temperate/oak-denmyre` | Underworld | `#2B0905` | `#300D0D` | `#E8520D` | `#70170D` | `#70371A` | `#804634` |
+| `temperate/combo-forest-extended` | Underworld | `#310D09` | `#39150F` | `#C9481C` | `#621C09` | `#733724` | `#954F34` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/combo-forest` | Trees | `procedural/trees/temperate/entwined-oak-and-birch`, `procedural/trees/temperate/grey-beech`, `procedural/trees/temperate/young-beech` |
+|  | Undergrowth | `procedural/undergrowth/temperate/windthrown-oak`, `procedural/undergrowth/temperate/mossy-log` |
+|  | Rocks | `procedural/rocks/woodland/boulder-nest` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Remains | `procedural/remains/woodland-lean-to` |
+| `temperate/oak-denmyre` | Trees | `procedural/trees/temperate/kneeling-oak` |
+|  | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
+|  | Rocks | `procedural/rocks/jungle/root-gripped-boulder`; `procedural/rocks/woodland/split-boulder` |
+|  | Remains | `procedural/remains/woodland-lean-to` |
+| `temperate/combo-forest-extended` | Trees | `procedural/trees/temperate/entwined-oak-and-birch`, `procedural/trees/temperate/grey-beech`, `procedural/trees/temperate/young-beech` |
+|  | Undergrowth | `procedural/undergrowth/temperate/windthrown-oak` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/woodland/outcrop` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 
@@ -68,8 +103,8 @@ In that immediate child choice it contributes `1` of `7` slots (14.29%); later c
 
 **Shared terrain:** `woodland` (7..24); combined authored contribution `7..24` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:forest` identity; surface 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 4 object placement rule(s) drawing from 20 object key(s), including `clutter/camp1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, and 13 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:allium`, `minecraft:poppy`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:red_mushroom`, `minecraft:cobblestone_slab`.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 4 object placement rule(s) drawing from 20 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/acacia/denmyre1`, `underworld/wastes/trees/acacia/denmyre2`, `underworld/wastes/trees/acacia/denmyre3`, `underworld/wastes/trees/acacia/denmyre4`, `underworld/wastes/trees/acacia/denmyre5`, `underworld/wastes/trees/acacia/denmyre6`, and 13 more. 11 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:blackstone_slab`.
+- **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:moss_block`, `minecraft:grass_block`, `minecraft:podzol`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:lily_of_the_valley`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:soul_soil`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:fire`.
 
 ### Combo Forest (`temperate/combo-forest-extended`)
 
@@ -78,8 +113,8 @@ In that immediate child choice it contributes `3` of `7` slots (42.86%); later c
 
 **Shared terrain:** `woodland` (7..29), `drumlins` (0..60); combined authored contribution `7..89` blocks relative to fluid height. `drumlins` makes low, stretched hills that all point the same way.
 
-- **Overworld:** `minecraft:forest` identity; surface 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 8 object placement rule(s) drawing from 66 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 59 more. 10 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:red_mushroom`, `minecraft:poppy`, `minecraft:cobblestone_slab`.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 8 object placement rule(s) drawing from 66 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 59 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:blackstone_slab`.
+- **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:podzol`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:rose_bush`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`, `minecraft:fire`.
 
 ## Floating variants
 

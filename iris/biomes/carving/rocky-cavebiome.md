@@ -2,7 +2,7 @@
 title: "Rocky Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/rocky-cavebiome"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,12 +46,13 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
-| `estranged` | `carving/rocky-cavebiome` | 900 | 2750 |
-| `forests` | `carving/rocky-cavebiome` | 250 | 1000 |
 | `frozen` | `carving/rocky-cavebiome` | 300 | 1550 |
 | `mushroom` | `carving/rocky-cavebiome` | 150 | 1300 |
-| `temperate` | `carving/rocky-cavebiome` | 900 | 2750 |
+| `forests` | `carving/rocky-cavebiome` | 250 | 1000 |
 | `tundra` | `carving/rocky-cavebiome` | 300 | 1900 |
+| `temperate` | `carving/rocky-cavebiome` | 900 | 2750 |
+| `estranged` | `carving/rocky-cavebiome` | 900 | 2750 |
+| `fallen-lands` | `carving/rocky-cavebiome` | 250 | 1350 |
 
 The `drowned-galleries` dimension feature also selects this biome at world Y `-120..-28`. Placement uses spacing `1152` and probability `0.18`. The room has radius `34`, height `30`, `shapeWarp` of `0.98` and a formation fraction of `0.08`. Continuous pillars are spaced about 21 blocks apart. The four-block pool has water and stone banks in Overworld, lava and basalt in Underworld.
 
@@ -65,11 +66,37 @@ The `drowned-galleries` dimension feature also selects this biome at world Y `-1
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:deepslate`, `minecraft:tuff`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 4 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:deepslate`, `minecraft:tuff`. Registered biome: `overworld:carving_rocky_cavebiome`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:blackstone`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 4 more. Custom registered biome id: `underworld_carving_rocky_cavebiome_f42beb45`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:blackstone`. Registered biome: `underworld:underworld_carving_rocky_cavebiome_f42beb45`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/rocky-cavebiome` | Overworld | `#708089` | `#3F5058` | `#477A8A` | `#092C36` | `#7B935A` | `#5E7C47` |
+| `carving/deep` | Overworld | `#626E77` | `#333F47` | `#3E6073` | `#0B212D` | `#71895D` | `#55734B` |
+| `carving/rocky-cavebiome-child` | Overworld | `#6B7A84` | `#3B4A53` | `#417083` | `#062733` | `#718E59` | `#547747` |
+| `carving/spider-infestation` | Overworld | `#727268` | `#444339` | `#555E4D` | `#1B2015` | `#7B7D5F` | `#636A4C` |
+| `carving/rocky-cavebiome` | Underworld | `#131A1F` | `#214B53` | `#537E85` | `#243A40` | `#5B6C6F` | `#748B8D` |
+| `carving/deep` | Underworld | `#131B20` | `#204853` | `#537D80` | `#284448` | `#6B8184` | `#687B7D` |
+| `carving/rocky-cavebiome-child` | Underworld | `#11191B` | `#214A53` | `#5E9192` | `#23373C` | `#617476` | `#677B7F` |
+| `carving/spider-infestation` | Underworld | `#171D21` | `#20282B` | `#AB592E` | `#583027` | `#6A8183` | `#66767A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/rocky-cavebiome`, `carving/rocky-cavebiome-child` | Rocks | `procedural/rocks/cavern/stone-rubble`, `procedural/rocks/cavern/stone-slab`, `procedural/rocks/cavern/stone-spikes` |
+| `carving/deep` | Rocks | `procedural/rocks/cavern/stone-rubble`, `procedural/rocks/cavern/stone-spikes` |
+| `carving/spider-infestation` | Rocks | `procedural/rocks/cavern/chalk-rubble`, `procedural/rocks/cavern/chalk-spikes` |
+|  | Remains | `procedural/remains/scattered-bones` |
 
 ## Child and floating variants
 
@@ -79,9 +106,9 @@ These variants are reached through the root; they are not additional regional sl
 |-----|--------------|---------------------|----------------------|
 | `carving/deep` | Child-only; [open its page](/iris/biomes/carving/deep) | Deepened cave; `minecraft:stone`, `minecraft:andesite` | Underworld Deepened cave; `minecraft:basalt` |
 | `carving/drip-lite` | Also a direct root; [open its page](/iris/biomes/carving/drip-lite) | Dripstone Cavern Child; `minecraft:dripstone_block` | Underworld Dripstone Cavern Child; `minecraft:basalt` |
-| `carving/chalk-gardens` | Also a direct root; [open its page](/iris/biomes/carving/chalk-gardens) | Chalk Gardens; `minecraft:calcite`, `minecraft:clay`, `minecraft:diorite`, `minecraft:deepslate` | Underworld Chalk Gardens; `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:quartz_block` |
-| `carving/rocky-cavebiome-child` | Child-only | Rocky Hollows Child; `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:mossy_cobblestone`, `minecraft:deepslate`, and 1 more | Underworld Rocky Hollows Child; `minecraft:basalt`, `minecraft:blackstone` |
-| `carving/spider-infestation` | Child-only | Spider Infestation; `minecraft:calcite`, `minecraft:bone_block`, `minecraft:stone`, `minecraft:tuff` | Underworld Spider Infestation; `minecraft:diorite`, `minecraft:bone_block`, `minecraft:basalt`, `minecraft:blackstone` |
+| `carving/chalk-gardens` | Also a direct root; [open its page](/iris/biomes/carving/chalk-gardens) | Chalk Gardens; `minecraft:calcite`, `minecraft:clay` | Underworld Chalk Gardens; `minecraft:basalt`, `minecraft:soul_soil` |
+| `carving/rocky-cavebiome-child` | Child-only | Rocky Hollows Child; `minecraft:andesite`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:mossy_cobblestone` | Underworld Rocky Hollows Child; `minecraft:basalt`, `minecraft:blackstone` |
+| `carving/spider-infestation` | Child-only | Spider Infestation; `minecraft:calcite`, `minecraft:bone_block` | Underworld Spider Infestation; `minecraft:diorite`, `minecraft:bone_block` |
 
 `carving/spider-infestation` branches from the rocky root into a maze of tuff and calcite in Overworld and of basalt and diorite in Underworld. Its child `carving/spider-infestation-child` opens into pockets.
 

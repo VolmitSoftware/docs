@@ -2,7 +2,7 @@
 title: "Ember Vaults - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ember-vaults"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -25,12 +25,6 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
 | `shapes/volcanic/magma-tubes` | 6–8 × 6 | 40 × 18 | Variable, spacing 17–27 |
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/ember-vaults` uses `procedural/formations/carving/cinder-scree`, `procedural/formations/carving/cinder-fragments`, `procedural/fungi/carving/cinder-fungi`, `procedural/fungi/carving/shelf-fungi`.
 
 ## Selection and shape
 
@@ -96,3 +90,23 @@ On Bukkit-family servers:
 ```
 
 Generate fresh chunks to see the configured room. See [Authored Subterrain Features](/iris/15b-subterrain-features) for room settings and [Procedural Objects](/iris/17-procedural-objects) for formation settings.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#482729` | `#352026` | `#652A22` | `#301818` | Minecraft | Minecraft |
+| Underworld | `#482729` | `#352026` | `#652A22` | `#301818` | Minecraft | Minecraft |
+
+Where the table says Minecraft, the color of the derivative stays.
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Fungi | `procedural/fungi/carving/cinder-fungi`, `procedural/fungi/carving/shelf-fungi` |
+| Formations | `procedural/formations/carving/cinder-scree`, `procedural/formations/carving/cinder-fragments` |

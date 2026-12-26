@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Dunes"
 description: "Iris biome atlas entry for magnetics/dunes in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,40 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:sandstone`, `minecraft:smooth_sandstone`; 1-4 block(s): `minecraft:sandstone`, `minecraft:cut_sandstone`; 4-8 block(s): `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`; 8-18 block(s): `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:stone`, `minecraft:terracotta`. Wall palette: `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:cut_sandstone`, `minecraft:chiseled_sandstone`.
-- **Content:** 4 object placement rule(s) drawing from 25 object key(s), including `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, and 18 more. 1 decorator rule(s) using `minecraft:dead_bush`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `magnetics_dunes`.
+- **Surface:** 1 block: `minecraft:sandstone`, `minecraft:smooth_sandstone`; 1-4 blocks: `minecraft:sandstone`, `minecraft:cut_sandstone`; 4-8 blocks: `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`; 8-18 blocks: `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:stone`, `minecraft:terracotta`. Wall palette: `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:cut_sandstone`, `minecraft:chiseled_sandstone`.
+- **Ground cover:** `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:pointed_dripstone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_dunes_a5367b36`.
-- **Surface:** 1 block(s): `minecraft:smooth_basalt`; 1-4 block(s): `minecraft:smooth_basalt`; 4-8 block(s): `minecraft:smooth_basalt`, `minecraft:netherrack`; 8-18 block(s): `minecraft:smooth_basalt`, `minecraft:blackstone`, `minecraft:netherrack`. Wall palette: `minecraft:smooth_basalt`.
-- **Content:** 4 object placement rule(s) drawing from 25 object key(s), including `underworld/basalt/clutter/desertpost1`, `underworld/basalt/clutter/desertpost2`, `underworld/basalt/clutter/desertpost3`, `underworld/basalt/clutter/boulder1`, `underworld/basalt/clutter/boulder2`, `underworld/basalt/clutter/boulder3`, `underworld/basalt/clutter/boulder4`, and 18 more. 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`.
+- **Surface:** 1 block: `minecraft:smooth_basalt`; 1-4 blocks: `minecraft:smooth_basalt`; 4-8 blocks: `minecraft:smooth_basalt`, `minecraft:netherrack`; 8-18 blocks: `minecraft:smooth_basalt`, `minecraft:blackstone`, `minecraft:netherrack`. Wall palette: `minecraft:smooth_basalt`.
+- **Ground cover:** `minecraft:crimson_fungus`, `minecraft:dead_fire_coral`, `minecraft:dead_bubble_coral`, `minecraft:pointed_dripstone`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B8AED1` | `#E6C1B5` | `#6486B0` | `#29405C` | `#AD9E68` | `#938B50` |
+| Underworld | `#171313` | `#4F5F7C` | `#BD4A25` | `#4D2516` | `#564C47` | `#615A56` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `magnetics/dunes` | Trees | `procedural/trees/magnetics/filings-burst` |
+|  | Undergrowth | `procedural/undergrowth/magnetics/dead-filing-bush` |
+|  | Rocks | `procedural/rocks/desert/mushroom-rock`; `procedural/rocks/magnetic/ferro-bloom` |
+|  | Remains | `procedural/remains/dry-ribs`, `procedural/remains/titan-skull` |
+| `magnetics/dunes` islands | Undergrowth | `procedural/undergrowth/magnetics/dead-filing-bush` |
+|  | Rocks | `procedural/rocks/desert/desert-stones`; `procedural/rocks/magnetic/ferro-bloom` |
 
 ## Children
 

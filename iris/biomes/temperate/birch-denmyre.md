@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Birch Denmyre"
 description: "Iris biome atlas entry for temperate/birch-denmyre in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:birch_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, and 12 more. 6 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:wildflowers`, `minecraft:bush`, and 1 more.
+- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:birch_forest`; custom identities `temperate_birch_denmyre`.
+- **Surface:** 1 block: `minecraft:moss_block`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:lily_of_the_valley`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:moss_carpet`.
+- **Added spawns:** `minecraft:wolf`, on top of the spawn table of the derivative.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_birch_denmyre_1b268652`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 19 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/acacia/denmyre1`, `underworld/wastes/trees/acacia/denmyre2`, `underworld/wastes/trees/acacia/denmyre3`, `underworld/wastes/trees/acacia/denmyre4`, `underworld/wastes/trees/acacia/denmyre5`, and 12 more. 7 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:twisting_vines`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8CB6C5` | `#BCD1D2` | `#528585` | `#214040` | `#7CAB69` | `#719656` |
+| Underworld | `#2A0908` | `#320E12` | `#DE4B0A` | `#65160A` | `#793623` | `#864727` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/bowed-birch`, `procedural/trees/temperate/twin-bowed-birch` |
+| Undergrowth | `procedural/undergrowth/temperate/birch-stool`, `procedural/undergrowth/temperate/mossy-log` |
+| Rocks | `procedural/rocks/woodland/river-stones`, `procedural/rocks/woodland/split-boulder` |
+| Remains | `procedural/remains/woodland-lean-to` |
 
 ## Children
 

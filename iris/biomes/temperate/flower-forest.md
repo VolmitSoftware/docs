@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Flower Forest"
 description: "Iris biome atlas entry for temperate/flower-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,45 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:flower_forest`; custom identities `flower_forest`; underground scatter `minecraft:flower_forest`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 13 object placement rule(s) drawing from 82 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 75 more. 11 decorator rule(s) (6 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 12 more.
+- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:flower_forest`; custom identities `temperate_flower_forest`; underground scatter `minecraft:flower_forest`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:gravel`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:dandelion`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, `minecraft:cornflower`, and 8 more.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_flower_forest_c5e36db2`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 13 object placement rule(s) drawing from 82 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 75 more. 12 decorator rule(s) (7 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:warped_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/flower-forest` | Overworld | `#A3C0E8` | `#DBDCF2` | `#5499BA` | `#204B5E` | `#71AF49` | `#83B34A` |
+| `temperate/flower-forest-extended` | Overworld | `#ADC4EB` | `#E1DFF4` | `#599EBA` | `#234E5E` | `#82B34E` | `#92B750` |
+| `temperate/flower-forest` | Underworld | `#31090B` | `#3C1618` | `#ED7312` | `#68270C` | `#893E20` | `#8D5133` |
+| `temperate/flower-forest-extended` | Underworld | `#2E0C0D` | `#3D1815` | `#D95A10` | `#6C220A` | `#78381F` | `#964F36` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/flower-forest` | Trees | `procedural/trees/temperate/flowering-dogwood`, `procedural/trees/temperate/honey-linden` |
+|  | Undergrowth | `procedural/undergrowth/temperate/bee-tree` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/meadow/boulder-nest`; `procedural/rocks/woodland/river-stones` |
+|  | Remains | `procedural/remains/tent-camp` |
+| `temperate/flower-forest-extended` | Trees | `procedural/trees/temperate/flowering-dogwood`, `procedural/trees/temperate/honey-linden` |
+|  | Undergrowth | `procedural/undergrowth/temperate/bee-tree` |
+|  | Rocks | `procedural/rocks/meadow/outcrop`, `procedural/rocks/meadow/crag`; `procedural/rocks/megalith/stone-circle` |
+|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 
@@ -65,8 +92,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `woodland` (7..29), `old-hills` (0..64); combined authored contribution `7..93` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
-- **Overworld:** `minecraft:flower_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 13 object placement rule(s) drawing from 82 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 75 more. 10 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 11 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 13 object placement rule(s) drawing from 82 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 75 more. 11 decorator rule(s) (6 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Overworld:** `minecraft:flower_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:gravel`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:dandelion`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 10 more.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:warped_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`.
 
 ## Floating variants
 

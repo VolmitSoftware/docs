@@ -2,7 +2,7 @@
 title: "Mesa Biomes"
 description: "Navigation for the built-in mesa biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, mesa"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -20,7 +20,7 @@ This family has **7 child-only reachable variants**. Those variants are document
 | [Plateau](/iris/biomes/mesa/plateau) | `mesa/plateau` | Land | Hot |
 | [Plateau High](/iris/biomes/mesa/plateau-high) | `mesa/plateau-high` | Land | Hot |
 | [Shorelines](/iris/biomes/shorelines) | `mesa/shore/beach` | Shore | Hot |
-| [Valleys](/iris/biomes/mesa/valleys) | `mesa/valleys` | Land | Hot (×2) |
+| [Valleys](/iris/biomes/mesa/valleys) | `mesa/valleys` | Land | Hot |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 

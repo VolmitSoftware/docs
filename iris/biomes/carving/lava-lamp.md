@@ -2,7 +2,7 @@
 title: "Ochre Hollows - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/lava-lamp"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -25,12 +25,6 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
 | `shapes/volcanic/magma-tubes` | 6–8 × 6 | 40 × 18 | Variable, spacing 17–27 |
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/lava-lamp` uses `procedural/formations/carving/ochre-rubble`, `procedural/formations/carving/ochre-drips`, `procedural/fungi/carving/ochre-fungi`, `procedural/crystals/carving/ochre-flowers`.
 
 ## Selection and shape
 
@@ -99,3 +93,24 @@ On Bukkit-family servers:
 ```
 
 Generate fresh chunks to see the configured room. See [Authored Subterrain Features](/iris/15b-subterrain-features) for room settings and [Procedural Objects](/iris/17-procedural-objects) for formation settings.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#694428` | `#795C36` | `#8A4824` | `#462618` | Minecraft | Minecraft |
+| Underworld | `#694428` | `#4A3021` | `#8A4824` | `#462618` | Minecraft | Minecraft |
+
+Where the table says Minecraft, the color of the derivative stays.
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Fungi | `procedural/fungi/carving/ochre-fungi` |
+| Formations | `procedural/formations/carving/ochre-rubble`, `procedural/formations/carving/ochre-drips` |
+| Crystals | `procedural/crystals/carving/ochre-flowers` |

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Amethyst Rainforest"
 description: "Iris biome atlas entry for terralost/amethyst-canyon in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `terralost_amethyst_rainforest1`, `terralost_amethyst_rainforest2`.
-- **Surface:** 1-3 block(s): `minecraft:calcite`, `minecraft:smooth_basalt`; 2-5 block(s): `minecraft:tuff`. Wall palette: none.
-- **Content:** 4 object placement rule(s) drawing from 40 object key(s), including `trees/mixed/amylarge1`, `trees/mixed/amylarge2`, `trees/mixed/amylarge3`, `trees/mixed/amylarge4`, `trees/mixed/amylarge5`, `trees/mixed/amylarge6`, `trees/mixed/amylarge7`, and 33 more. 2 decorator rule(s) using `minecraft:allium`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`.
+- **Minecraft identity:** derivative `minecraft:jungle`; native-structure derivative `minecraft:jungle`; custom identities `terralost_amethyst_canyon_lilac`, `terralost_amethyst_canyon_violet`.
+- **Surface:** 1-3 blocks: `minecraft:calcite`, `minecraft:smooth_basalt`; 2-5 blocks: `minecraft:tuff`. Wall palette: none.
+- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:pointed_dripstone`, `minecraft:purple_candle`, `minecraft:moss_carpet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_terralost_amethyst_canyon_e70dc85c`.
-- **Surface:** 1-3 block(s): `minecraft:blackstone`, `minecraft:smooth_basalt`; 2-5 block(s): `minecraft:blackstone`. Wall palette: none.
-- **Content:** 4 object placement rule(s) drawing from 40 object key(s), including `underworld/basalt/trees/mixed/amylarge1`, `underworld/basalt/trees/mixed/amylarge2`, `underworld/basalt/trees/mixed/amylarge3`, `underworld/basalt/trees/mixed/amylarge4`, `underworld/basalt/trees/mixed/amylarge5`, `underworld/basalt/trees/mixed/amylarge6`, `underworld/basalt/trees/mixed/amylarge7`, and 33 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:fire`.
+- **Surface:** 1-3 blocks: `minecraft:blackstone`, `minecraft:smooth_basalt`; 2-5 blocks: `minecraft:blackstone`. Wall palette: none.
+- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:pointed_dripstone`, `minecraft:purple_candle`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `terralost_amethyst_canyon_lilac` | `#C7B7EB` | `#DDCFEE` | `#9299D6` | `#494D73` | `#649C6A` | `#B08BD7` |
+| Overworld, `terralost_amethyst_canyon_violet` | `#C3B3EC` | `#DACBED` | `#9194D5` | `#494B73` | `#73A06C` | `#9570CC` |
+| Underworld | `#1A1515` | `#5E5E82` | `#D1521E` | `#5E271C` | `#554A46` | `#6F6762` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/terralost/geode-clasper`, `procedural/trees/terralost/violet-tree-fern`, `procedural/trees/terralost/amethyst-strangler` |
+| Crystals | `procedural/crystals/geodes/amethyst-seam`, `procedural/crystals/geodes/geode`, `procedural/crystals/geodes/amethyst-shards`; `procedural/crystals/surface/amethyst-cluster` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Mountain Middle"
 description: "Iris biome atlas entry for hot/mountain-middle in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 0-3: `minecraft:red_sand`; 2-4 block(s) at slope >= 3.95: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:gray_terracotta`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `hot_mountain_middle`.
+- **Surface:** 1 block at slope <= 3: `minecraft:red_sand`; 2-4 blocks at slope >= 3.95: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:gray_terracotta`.
+- **Ground cover:** `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:polished_blackstone_button`, `minecraft:pointed_dripstone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_hot_mountain_middle_46768763`.
-- **Surface:** 1 block(s) at slope 0-3: `minecraft:blackstone`; 2-4 block(s) at slope >= 3.95: `minecraft:soul_soil`, `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:polished_blackstone`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 1 block at slope <= 3: `minecraft:blackstone`; 2-4 blocks at slope >= 3.95: `minecraft:soul_soil`, `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:polished_blackstone`.
+- **Ground cover:** `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:basalt`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#96B5CF` | `#DAC3A8` | `#4D8C92` | `#20474B` | `#AFA267` | `#8E8D52` |
+| Underworld | `#151111` | `#45636C` | `#B64011` | `#512116` | `#574B48` | `#6E6360` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Undergrowth | `procedural/undergrowth/hot/agave` |
+| Rocks | `procedural/rocks/red-desert/mushroom-rock`; `procedural/rocks/mesa/mesa-fin` |
 
 ## Children
 

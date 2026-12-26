@@ -42,18 +42,35 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:windswept_hills`; no custom or scatter identities.
-- **Surface:** 2 block(s) at slope 0-3.6: `minecraft:grass_block`; 2 block(s) at slope 3.6-13.6: `minecraft:calcite`. Wall palette: `minecraft:stone`.
-- **Content:** 2 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`.
+- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:windswept_hills`; custom identities `mountain_calcite_base`.
+- **Surface:** 2 blocks at slope <= 3.6: `minecraft:grass_block`; 2 blocks at slope >= 3.6: `minecraft:calcite`. Wall palette: `minecraft:stone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:stone_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_calcite_base_2bae18be`.
-- **Surface:** 2 block(s) at slope 0-3.6: `minecraft:basalt`; 2 block(s) at slope 3.6-13.6: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2 blocks at slope <= 3.6: `minecraft:basalt`; 2 blocks at slope >= 3.6: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:bone_block`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#AAC4DD` | `#D1E1EB` | `#93BDC1` | `#445E61` | `#9EAF83` | `#7C9666` |
+| Underworld | `#161313` | `#53666E` | `#CE5723` | `#581810` | `#5D524E` | `#726965` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/chalk/`: `limestone-pavement`, `needles`, `outcrop`, `boulder-nest` |
 
 ## Children
 

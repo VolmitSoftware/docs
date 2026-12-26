@@ -2,7 +2,7 @@
 title: "Mushroom Tunnels — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mushroom"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/mushroom` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Both packs use `density: 2` for the small-mushroom and mushroom-clutter placements in the root and child. Underworld uses its corresponding Nether fungi assets.
 
 ## Under the Gills
 
@@ -56,11 +54,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:stone`, `minecraft:red_mushroom_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:red_mushroom_block`, `minecraft:stone`. Decorator blocks: `minecraft:shroomlight`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`. Registered biome: `overworld:carving_mushroom`.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:netherrack`, `minecraft:warped_wart_block`. Decorator blocks: `minecraft:shroomlight`, `minecraft:warped_fungus`. Custom registered biome id: `underworld_carving_mushroom_b5c083e3`.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:warped_wart_block`, `minecraft:netherrack`. Decorator blocks: `minecraft:shroomlight`, `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_mushroom_b5c083e3`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/mushroom` | Overworld | `#877999` | `#554968` | `#8477A8` | `#302846` | `#A489B4` | `#B291BA` |
+| `carving/mushroom-child` | Overworld | `#847291` | `#524361` | `#7F6D9D` | `#2E223F` | `#A182AA` | `#AE8AB0` |
+| `carving/mushroom` | Underworld | `#0A1E24` | `#191531` | `#24A399` | `#0C5E58` | `#2A8C8C` | `#2B8A7F` |
+| `carving/mushroom-child` | Underworld | `#061E20` | `#1E0412` | `#2D8D87` | `#065452` | `#349283` | `#1D7A67` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/mushroom`, `carving/mushroom-child` | Undergrowth | `procedural/undergrowth/cave/fungus-stump` |
+|  | Fungi | `procedural/fungi/surface/red-cap-mushroom`, `procedural/fungi/surface/brown-table-mushroom`, `procedural/fungi/surface/spindle-toadstool` |
 
 ## Child and floating variants
 
@@ -68,7 +86,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/mushroom-child` | Child-only | Mushroom Tunnels Child; `minecraft:mycelium`, `minecraft:stone`, `minecraft:andesite`, `minecraft:red_mushroom_block` | Underworld Mushroom Tunnels Child; `minecraft:warped_nylium`, `minecraft:netherrack`, `minecraft:basalt`, `minecraft:warped_wart_block` |
+| `carving/mushroom-child` | Child-only | Mushroom Tunnels Child; `minecraft:mycelium` | Underworld Mushroom Tunnels Child; `minecraft:warped_nylium` |
 
 ## Inspect it in game
 

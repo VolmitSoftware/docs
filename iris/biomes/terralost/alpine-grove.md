@@ -2,7 +2,7 @@
 title: "Biome Atlas — Alpine Grove"
 description: "Iris biome atlas entry for terralost/alpine-grove in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `terralost_alpine_grove1`, `terralost_alpine_grove2`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
-- **Surface:** 3-5 block(s): `minecraft:powder_snow`, `minecraft:snow_block`; 1-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:packed_ice`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 23 object key(s), including `trees/mixed/pollup1`, `trees/mixed/pollup2`, `trees/mixed/pollup3`, `trees/mixed/pollup4`, `trees/mixed/pollup5`, `trees/mixed/pollup6`, `trees/mixed/pollup7`, and 16 more.
+- **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `terralost_alpine_grove_1`, `terralost_alpine_grove_2`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
+- **Surface:** 3-5 blocks: `minecraft:powder_snow`, `minecraft:snow_block`; 1-2 blocks: `minecraft:snow_block`; 1 block: `minecraft:packed_ice`. Wall palette: none.
+- **Ground cover:** `minecraft:snow`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_terralost_alpine_grove_81a1a327`.
-- **Surface:** 3-5 block(s): `minecraft:soul_soil`; 1-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 23 object key(s), including `underworld/soul/trees/mixed/pollup1`, `underworld/soul/trees/mixed/pollup2`, `underworld/soul/trees/mixed/pollup3`, `underworld/soul/trees/mixed/pollup4`, `underworld/soul/trees/mixed/pollup5`, `underworld/soul/trees/mixed/pollup6`, `underworld/soul/trees/mixed/pollup7`, and 16 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 3-5 blocks: `minecraft:soul_soil`; 1-2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`. Wall palette: none.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:soul_fire`, `minecraft:dead_horn_coral`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `terralost_alpine_grove_1` | `#ADBCCE` | `#D7D8E1` | `#6B93BB` | `#324B64` | `#A5C7BA` | `#6A997D` |
+| Overworld, `terralost_alpine_grove_2` | `#B0C0CF` | `#D6DBE4` | `#6C97BC` | `#324D64` | `#B6D1CB` | `#E6ECEF` |
+| Underworld | `#10171A` | `#254F56` | `#5A878C` | `#233E43` | `#5E7072` | `#66777C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/terralost/ice-bound-fir`, `procedural/trees/terralost/buried-fir`, `procedural/trees/terralost/bowed-fir` |
+| Undergrowth | `procedural/undergrowth/frozen/rime-brush`, `procedural/undergrowth/frozen/creeping-pine` |
+| Rocks | `procedural/rocks/frost/erratic`, `procedural/rocks/frost/pressure-ridge` |
 
 ## Children
 

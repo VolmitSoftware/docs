@@ -2,7 +2,7 @@
 title: "Volcanic Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/volcanic"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -50,11 +50,30 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `clutter/lava-cup-1`, `clutter/lava-cup-2`, `clutter/magmaspire1`, `clutter/magmaspire2`, `clutter/magmaspire3`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 7 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Registered biome: `overworld:carving_volcanic`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Object set: `underworld/basalt/clutter/lava-cup-1`, `underworld/basalt/clutter/lava-cup-2`, `underworld/basalt/clutter/magmaspire1`, `underworld/basalt/clutter/magmaspire2`, `underworld/basalt/clutter/magmaspire3`, `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, and 7 more. Custom registered biome id: `underworld_carving_volcanic_fae0340e`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:magma_block`. Registered biome: `underworld:underworld_carving_volcanic_fae0340e`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/volcanic` | Overworld | `#805C52` | `#502D27` | `#6D4D3E` | `#2A160D` | `#836F44` | `#745C34` |
+| `carving/volcanic-child` | Overworld | `#79574A` | `#4A291F` | `#634533` | `#241207` | `#7A6A40` | `#6B582F` |
+| `carving/volcanic` | Underworld | `#171313` | `#55403D` | `#B15021` | `#581F10` | `#564A46` | `#746A67` |
+| `carving/volcanic-child` | Underworld | `#171313` | `#523E3A` | `#BF521C` | `#5B241A` | `#59504B` | `#655D58` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/volcanic`, `carving/volcanic-child` | Rocks | `procedural/rocks/cavern/`: `ember-spikes`, `ember-rubble`, `ember-slab`, `lava-cup` |
 
 ## Child and floating variants
 

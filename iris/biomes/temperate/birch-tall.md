@@ -2,7 +2,7 @@
 title: "Biome Atlas — Birch Tall Forest"
 description: "Iris biome atlas entry for temperate/birch-tall in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 6 object placement rule(s) drawing from 36 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/birch/largeponderosa1`, `trees/birch/largeponderosa2`, `trees/birch/largeponderosa3`, `trees/birch/largeponderosa4`, `trees/birch/largeponderosa5`, and 29 more. 6 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:birch_leaves`, and 3 more.
+- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; custom identities `temperate_birch_tall`.
+- **Surface:** 1 block: `minecraft:podzol`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:cornflower`, `minecraft:allium`, `minecraft:leaf_litter`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_birch_tall_45178947`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 6 object placement rule(s) drawing from 36 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/birch/largeponderosa1`, `underworld/wastes/trees/birch/largeponderosa2`, `underworld/wastes/trees/birch/largeponderosa3`, `underworld/wastes/trees/birch/largeponderosa4`, `underworld/wastes/trees/birch/largeponderosa5`, and 29 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:warped_wart_block`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8DBFDA` | `#C1DBE1` | `#5698A6` | `#214A53` | `#8CB36C` | `#80A257` |
+| Underworld | `#2F0B0E` | `#371211` | `#D46918` | `#67220D` | `#824523` | `#7C3B26` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/clump-birch`, `procedural/trees/temperate/young-clump-birch`, `procedural/trees/temperate/fallen-clump-birch` |
+| Undergrowth | `procedural/undergrowth/temperate/birch-stool` |
+| Rocks | `procedural/rocks/woodland/split-boulder`, `procedural/rocks/woodland/fieldstones` |
+| Remains | `procedural/remains/tent-camp` |
 
 ## Children
 

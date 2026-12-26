@@ -2,7 +2,7 @@
 title: "Biome Atlas — Savanna Forest"
 description: "Iris biome atlas entry for savanna/forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,17 +43,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:savanna`; native-structure derivative `minecraft:savanna`; custom identities `savanna_forest`; underground scatter `minecraft:savanna`, `minecraft:desert`; sky scatter `minecraft:desert`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:brown_concrete_powder`; 2-4 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 5 object placement rule(s) drawing from 15 object key(s), including `clutter/bincluster1`, `clutter/hay1`, `clutter/hay3`, `clutter/hay2`, `trees/oak/dadwood1`, `trees/oak/dadwood2`, `trees/oak/dadwood3`, and 8 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:air`, `minecraft:pumpkin`, `minecraft:carved_pumpkin`.
+- **Surface:** 1 block: `minecraft:mud`, `minecraft:grass_block`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:wildflowers`, `minecraft:bush`, `minecraft:firefly_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_savanna_forest_0e6dfdc3`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:soul_soil`; 2-4 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 5 object placement rule(s) drawing from 15 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/hay1`, `underworld/wastes/clutter/hay3`, `underworld/wastes/clutter/hay2`, `underworld/wastes/trees/oak/dadwood1`, `underworld/wastes/trees/oak/dadwood2`, `underworld/wastes/trees/oak/dadwood3`, and 8 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`, `minecraft:magma_block`.
+- **Surface:** 1 block: `minecraft:soul_soil`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8DBDCD` | `#D5D7B9` | `#4F8471` | `#224337` | `#C0C65C` | `#ABA63E` |
+| Underworld | `#290D09` | `#320E15` | `#E44913` | `#611C0F` | `#743E26` | `#9B5240` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/savanna/fever-tree`, `procedural/trees/savanna/fever-tree-snag` |
+| Undergrowth | `procedural/undergrowth/savanna/thorn-parasol`, `procedural/undergrowth/savanna/hay-stooks` |
+| Rocks | `procedural/rocks/savanna/termite-mound` |
+| Remains | `procedural/remains/desert-cache` |
 
 ## Children
 

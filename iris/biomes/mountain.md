@@ -2,7 +2,7 @@
 title: "Mountain Biomes"
 description: "Navigation for the built-in mountain biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T16:43:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, mountain"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,9 +15,9 @@ This family has **5 child-only reachable variants**. Those variants are document
 
 | Page | Load key | Role | Region membership |
 |---|---|---|---|
-| [Cute Cliffs](/iris/biomes/mountain/cute_cliffs) | `mountain/cute_cliffs` | Land | Temperate |
 | [Calcite Base](/iris/biomes/mountain/calcite-base) | `mountain/calcite-base` | Land | Tundra |
 | [Cliffs](/iris/biomes/mountain/cliffs) | `mountain/cliffs` | Land | Tundra |
+| [Cute Cliffs](/iris/biomes/mountain/cute_cliffs) | `mountain/cute_cliffs` | Land | Temperate |
 | [Forest](/iris/biomes/mountain/forest) | `mountain/forest` | Land | Tundra |
 | [Forest Extended](/iris/biomes/mountain/forest-extended) | `mountain/forest-extended` | Land | Tundra |
 | [Hills](/iris/biomes/mountain/hills) | `mountain/hills` | Land | Tundra |

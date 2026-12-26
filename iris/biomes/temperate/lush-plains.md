@@ -2,7 +2,7 @@
 title: "Biome Atlas — Lush Plains"
 description: "Iris biome atlas entry for temperate/lush-plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -48,20 +48,56 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:flower_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 53 object key(s), including `clutter/camp1`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/camp2`, `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, and 46 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:allium`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 11 more.
-
-Wildflower placement chance is `0.01` (1%) in the Overworld root and yellow child. Both use `snippet/decorator/flowers/wildflowers-lush-plains`.
+- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:flower_forest`; custom identities `temperate_lush_plains`.
+- **Surface:** 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:azure_bluet`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:cornflower`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:tall_grass`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_lush_plains_9430edfe`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 53 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/camp3`, `underworld/wastes/clutter/camp4`, `underworld/wastes/clutter/camp5`, `underworld/wastes/clutter/camp2`, `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, and 46 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:nether_wart_block`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/lush-plains` | Overworld | `#8BBEE7` | `#BEDCE8` | `#4498B3` | `#144B5B` | `#81B84D` | `#62A33E` |
+| `temperate/lush-plains-yellow` | Overworld | `#95C2DC` | `#C6DEE4` | `#4F9CAD` | `#1C4C57` | `#A7B957` | `#B1AD3F` |
+| `temperate/lush-plains-red` | Overworld | `#A6BCDF` | `#CBDCE8` | `#5A8DAA` | `#254456` | `#91AA55` | `#818F40` |
+| `temperate/overflowed` | Overworld | `#89B2C2` | `#B9CED0` | `#4E7F78` | `#1F3D39` | `#89A763` | `#78914B` |
+| `temperate/lush-plains` | Underworld | `#310706` | `#381312` | `#E85C0E` | `#6E1906` | `#824B29` | `#89462A` |
+| `temperate/lush-plains-yellow` | Underworld | `#290B08` | `#3A170D` | `#C96822` | `#68190C` | `#854B2D` | `#8A442A` |
+| `temperate/lush-plains-red` | Underworld | `#2C0509` | `#39160E` | `#D16215` | `#66180F` | `#753B20` | `#995034` |
+| `temperate/overflowed` | Underworld | `#280B09` | `#310D0A` | `#D85624` | `#6D210C` | `#884828` | `#914B2E` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/lush-plains` | Trees | `procedural/trees/temperate/horse-chestnut` |
+|  | Undergrowth | `procedural/undergrowth/tropical/melon-patch` |
+|  | Rocks | `procedural/rocks/meadow/boulder-nest` |
+|  | Remains | `procedural/remains/toppled-statue`, `procedural/remains/tent-camp` |
+| `temperate/lush-plains-yellow` | Trees | `procedural/trees/temperate/golden-chain-tree` |
+|  | Undergrowth | `procedural/undergrowth/savanna/hay-stooks` |
+|  | Rocks | `procedural/rocks/meadow/outcrop`; `procedural/rocks/megalith/stone-circle` |
+|  | Remains | `procedural/remains/broken-cart` |
+| `temperate/lush-plains-red` | Trees | `procedural/trees/temperate/flame-tree` |
+|  | Undergrowth | `procedural/undergrowth/temperate/pumpkin-patch` |
+|  | Rocks | `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/menhir` |
+|  | Remains | `procedural/remains/tent-camp` |
+| `temperate/overflowed` | Trees | `procedural/trees/temperate/pollard-willow` |
+|  | Undergrowth | `procedural/undergrowth/swamp/reed-bed`, `procedural/undergrowth/swamp/sallow` |
+|  | Rocks | `procedural/rocks/swamp/bog-stones` |
+|  | Remains | `procedural/remains/broken-cart` |
 
 ## Children
 
@@ -72,8 +108,8 @@ In that immediate child choice it contributes `1` of `6` slots (16.67%); later c
 
 **Shared terrain:** `plain` (7..23); combined authored contribution `7..23` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:flower_forest` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:dirt`, `minecraft:stone`; 4 object placement rule(s) drawing from 53 object key(s), including `clutter/camp1`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/camp2`, `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, and 46 more. 7 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:sunflower`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:oak_leaves`, `minecraft:wildflowers`, `minecraft:bush`, `minecraft:air`, `minecraft:golden_dandelion`.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`; 4 object placement rule(s) drawing from 53 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/camp3`, `underworld/wastes/clutter/camp4`, `underworld/wastes/clutter/camp5`, `underworld/wastes/clutter/camp2`, `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, and 46 more. 8 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:air`.
+- **Overworld:** `minecraft:flower_forest` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:dandelion`, `minecraft:wildflowers`, `minecraft:sunflower`, `minecraft:short_grass`, `minecraft:tall_dry_grass`, `minecraft:golden_dandelion`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 
 ### Lush Plains Red (`temperate/lush-plains-red`)
 
@@ -82,8 +118,8 @@ In that immediate child choice it contributes `1` of `6` slots (16.67%); later c
 
 **Shared terrain:** `plain` (7..23); combined authored contribution `7..23` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:flower_forest` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:dirt`, `minecraft:stone`; 4 object placement rule(s) drawing from 53 object key(s), including `clutter/camp1`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/camp2`, `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, and 46 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:rose_bush`, `minecraft:poppy`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:oak_leaves`.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`; 4 object placement rule(s) drawing from 53 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/camp3`, `underworld/wastes/clutter/camp4`, `underworld/wastes/clutter/camp5`, `underworld/wastes/clutter/camp2`, `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, and 46 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:nether_wart_block`.
+- **Overworld:** `minecraft:flower_forest` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:poppy`, `minecraft:red_tulip`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:red_shrub`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:nether_wart_block`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 
 ### Overflowed (`temperate/overflowed`)
 
@@ -92,8 +128,8 @@ In that immediate child choice it contributes `2` of `6` slots (33.33%); later c
 
 **Shared terrain:** `marsh` (-5..2); combined authored contribution `-5..2` blocks relative to fluid height. `marsh` makes level ground with shallow channels that split and join again.
 
-- **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:dirt`, `minecraft:stone`; 7 object placement rule(s) drawing from 47 object key(s), including `clutter/camp1`, `clutter/camp3`, `clutter/camp4`, `clutter/camp5`, `clutter/camp2`, `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, and 40 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 6 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`; 7 object placement rule(s) drawing from 47 object key(s), including `underworld/wastes/clutter/camp1`, `underworld/wastes/clutter/camp3`, `underworld/wastes/clutter/camp4`, `underworld/wastes/clutter/camp5`, `underworld/wastes/clutter/camp2`, `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, and 40 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:mud`, `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:blue_orchid`, `minecraft:firefly_bush`, `minecraft:sugar_cane`, `minecraft:lily_pad`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:soul_soil`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`; ground cover `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:soul_fire`, `minecraft:fire`.
 
 ## Floating variants
 

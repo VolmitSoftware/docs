@@ -2,7 +2,7 @@
 title: "Temperate Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for temperate/sea/ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,20 +10,14 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 `temperate/sea/ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `temperate/sea/ocean` uses `procedural/coral/branch-coral`, `procedural/coral/brain-coral`.
-
 ## Selection role and weight
 
 Biome and region `rarity` values contribute relative weight as `1 / rarity`; slot fractions below show this key's entries in each region role list, not a whole-world probability.
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
-| Underworld | `estranged` (1/8 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/8 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Overworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Underworld | `estranged` (1/6 slots; region rarity 1, weight `1/1`); `magnetics` (1/4 slots; region rarity 15, weight `1/15`); `temperate` (1/6 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -35,13 +29,32 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Temperate ecology](/iris/biomes/temperate#ecology).
 
-Both packs procedurally construct the `branch-coral` and `brain-coral` forms. Overworld builds them from coral blocks with sea-pickle tips; Underworld preserves the geometry with magma blocks and glowstone tips.
+Recipes build the `branch-coral` and `brain-coral` forms in both packs. Overworld uses coral blocks with living coral on them. Underworld keeps the shapes in magma and blackstone with shroomlights.
 
-Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Object set: `clutter/substat1`, `clutter/substat2`, `clutter/substat3`, `clutter/substat4`, `clutter/substat5`, `clutter/obelisk1`, `clutter/obelisk2`, `clutter/obelisk3`, and 4 more.
+Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:tall_seagrass`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Registered biome: `overworld:temperate_sea_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/substat1`, `underworld/basalt/clutter/substat2`, `underworld/basalt/clutter/substat3`, `underworld/basalt/clutter/substat4`, `underworld/basalt/clutter/substat5`, `underworld/basalt/clutter/obelisk1`, `underworld/basalt/clutter/obelisk2`, `underworld/basalt/clutter/obelisk3`, and 4 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_temperate_sea_ocean_ffe70e4c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_temperate_sea_ocean_ffe70e4c`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#92BDE2` | `#C1DBE6` | `#3B82AF` | `#113E5A` | `#8EB267` | `#76A15A` |
+| Underworld | `#151111` | `#49627D` | `#C75C17` | `#581914` | `#514844` | `#635B56` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/seabed/seabed-stones`; `procedural/rocks/coast/sea-stack` |
+| Reef | `procedural/coral/branch-coral`, `procedural/coral/brain-coral`; `procedural/reef/coral-ridge` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

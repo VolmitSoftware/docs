@@ -2,7 +2,7 @@
 title: "Biome Atlas — Old Growth Pine Taiga"
 description: "Iris biome atlas entry for vanilla/old_growth_pine_taiga in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:old_growth_pine_taiga`; native-structure derivative `minecraft:old_growth_pine_taiga`; custom identities `old_growth_pine_taiga`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 block(s) at slope >= 3.95: `minecraft:stone`, `minecraft:cobblestone`; 1 block(s) at slope 0-4: `minecraft:grass_block`; 3 block(s) at slope 0-3: `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
-- **Content:** 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 4 more.
+- **Minecraft identity:** derivative `minecraft:old_growth_pine_taiga`; native-structure derivative `minecraft:old_growth_pine_taiga`; custom identities `vanilla_old_growth_pine_taiga`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:coarse_dirt`, `minecraft:podzol`, `minecraft:grass_block`, `minecraft:moss_block`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 blocks at slope >= 3.95: `minecraft:stone`, `minecraft:cobblestone`; 1 block at slope <= 4: `minecraft:grass_block`; 3 blocks at slope <= 3: `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:cyan_terracotta`.
+- **Ground cover:** `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:dead_bush`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_vanilla_old_growth_pine_taiga_8fd8bce2`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:netherrack`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 block(s) at slope >= 3.95: `minecraft:netherrack`, `minecraft:blackstone`; 1 block(s) at slope 0-4: `minecraft:netherrack`; 3 block(s) at slope 0-3: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:soul_soil`, `minecraft:warped_nylium`, `minecraft:netherrack`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 blocks at slope >= 3.95: `minecraft:netherrack`, `minecraft:blackstone`; 1 block at slope <= 4: `minecraft:netherrack`; 3 blocks at slope <= 3: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:gravel`, `minecraft:warped_nylium`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#8AB2DC` | `#B4CFE0` | `#287082` | `#022E38` | `#86B783` | `#68A464` |
+| Underworld | `#2E0F0C` | `#300C0E` | `#C34F03` | `#6C2011` | `#7A3E2A` | `#834425` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/vanilla/old-growth-pine`, `procedural/trees/vanilla/old-growth-spruce`, `procedural/trees/vanilla/old-pine-snag` |
+| Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/windthrown-spruce` |
+| Rocks | `procedural/rocks/taiga/erratic`, `procedural/rocks/taiga/boulder-nest` |
+| Ground | `procedural/ground/forest-floor` |
 
 ## Children
 

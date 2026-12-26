@@ -2,7 +2,7 @@
 title: "Deepened cave — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/deep"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,11 +44,30 @@ No surface generator band is declared; this biome supplies biome treatment to an
 
 ## Overworld treatment
 
-Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:stone`, `minecraft:andesite`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 4 more.
+Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Primary cave palette: `minecraft:stone`, `minecraft:andesite`. Registered biome: `overworld:carving_deep`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 4 more. Custom registered biome id: `underworld_carving_deep_7a89cdd0`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_deep_7a89cdd0`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/deep` | Overworld | `#626E77` | `#333F47` | `#3E6073` | `#0B212D` | `#71895D` | `#55734B` |
+| `carving/deep-child` | Overworld | `#5D6771` | `#2F3942` | `#39566C` | `#081B28` | `#67845C` | `#4C6D4A` |
+| `carving/deep` | Underworld | `#131B20` | `#204853` | `#537D80` | `#284448` | `#6B8184` | `#687B7D` |
+| `carving/deep-child` | Underworld | `#12191E` | `#1F4652` | `#538687` | `#273F47` | `#607375` | `#708286` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/deep`, `carving/deep-child` | Rocks | `procedural/rocks/cavern/stone-rubble`, `procedural/rocks/cavern/stone-spikes` |
 
 ## Child and floating variants
 

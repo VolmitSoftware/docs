@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Valley"
 description: "Iris biome atlas entry for mesa/valleys in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:savanna`; native-structure derivative `minecraft:badlands`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 2-10: `minecraft:terracotta`; 1 block(s) at slope 0-2: `minecraft:red_sand`, `minecraft:orange_terracotta`, `minecraft:grass_block`; 1 block(s): `minecraft:light_gray_terracotta`; 1 block(s): `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block(s): `minecraft:terracotta`; 2 block(s): `minecraft:orange_terracotta`; 1 block(s): `minecraft:terracotta`; 1 block(s): `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block(s): `minecraft:light_gray_terracotta`; 1 block(s): `minecraft:terracotta`. Wall palette: none.
-- **Content:** 6 object placement rule(s) drawing from 33 object key(s), including `trees/acacia/vexed1`, `trees/acacia/vexed2`, `trees/acacia/vexed3`, `clutter/camp1`, `clutter/bincluster1`, `trees/acacia/savannad1`, `trees/acacia/savannad2`, and 26 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:savanna`; native-structure derivative `minecraft:badlands`; custom identities `mesa_valleys`.
+- **Surface:** 1 block at slope >= 2: `minecraft:terracotta`; 1 block at slope <= 2: `minecraft:red_sand`, `minecraft:orange_terracotta`, `minecraft:grass_block`; 1 block: `minecraft:light_gray_terracotta`; 1 block: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block: `minecraft:terracotta`; 2 blocks: `minecraft:orange_terracotta`; 1 block: `minecraft:terracotta`; 1 block: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block: `minecraft:light_gray_terracotta`; 1 block: `minecraft:terracotta`. Wall palette: none.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:orange_tulip`, `minecraft:poppy`, `minecraft:wildflowers`, `minecraft:tall_dry_grass`, `minecraft:dead_bush`, `minecraft:cactus`.
+- **Added spawns:** `minecraft:horse`, `minecraft:donkey`, `minecraft:zombie_horse`, on top of the spawn table of the derivative.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mesa_valleys_4ba9014b`.
-- **Surface:** 1 block(s) at slope 2-10: `minecraft:netherrack`; 1 block(s) at slope 0-2: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`; 1 block(s): `minecraft:quartz_bricks`; 1 block(s): `minecraft:netherrack`, `minecraft:quartz_bricks`; 1 block(s): `minecraft:netherrack`; 2 block(s): `minecraft:magma_block`; 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`, `minecraft:quartz_bricks`; 1 block(s): `minecraft:quartz_bricks`; 1 block(s): `minecraft:netherrack`. Wall palette: none.
-- **Content:** 6 object placement rule(s) drawing from 33 object key(s), including `underworld/basalt/trees/acacia/vexed1`, `underworld/basalt/trees/acacia/vexed2`, `underworld/basalt/trees/acacia/vexed3`, `underworld/basalt/clutter/camp1`, `underworld/basalt/clutter/bincluster1`, `underworld/basalt/trees/acacia/savannad1`, `underworld/basalt/trees/acacia/savannad2`, and 26 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block at slope >= 2: `minecraft:netherrack`; 1 block at slope <= 2: `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:basalt`; 1 block: `minecraft:quartz_bricks`; 1 block: `minecraft:netherrack`, `minecraft:quartz_bricks`; 1 block: `minecraft:netherrack`; 2 blocks: `minecraft:magma_block`; 1 block: `minecraft:netherrack`; 1 block: `minecraft:netherrack`, `minecraft:quartz_bricks`; 1 block: `minecraft:quartz_bricks`; 1 block: `minecraft:netherrack`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:basalt`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#D0B9A3` | `#E7D5B7` | `#8A7353` | `#473925` | `#B4AA5D` | `#A39245` |
+| Underworld | `#171313` | `#6E5E52` | `#B0521D` | `#522016` | `#554C47` | `#756C68` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/mesa/joshua-tree`, `procedural/trees/mesa/young-joshua-tree` |
+| Undergrowth | `procedural/undergrowth/hot/cactus-garden` |
+| Rocks | `procedural/rocks/mesa/hoodoos`, `procedural/rocks/mesa/balanced-rock` |
+| Remains | `procedural/remains/desert-cache`, `procedural/remains/prospector-camp` |
 
 ## Children
 

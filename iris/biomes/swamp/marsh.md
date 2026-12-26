@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Marsh"
 description: "Iris biome atlas entry for swamp/marsh in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,8 @@ The percentage is this biome's weighted share after Iris selects its region and 
 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
-| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
-| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 11.67% |
+| Overworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
+| Underworld | `swamp` (Swamp) | 1 | 1 | 1 | 13.22% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -46,18 +46,44 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `swamp_marsh_rotten`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 2 object placement rule(s) drawing from 11 object key(s), including `trees/jungle/lgeneric1`, `trees/jungle/lgeneric2`, `trees/jungle/lgeneric3`, `trees/jungle/lgeneric4`, `trees/jungle/lgeneric5`, `trees/jungle/lgeneric7`, `trees/jungle/lgeneric8`, and 4 more. 3 decorator rule(s) using `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`.
+- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:swamp`; custom identities `swamp_marsh`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:large_fern`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:firefly_bush`, `minecraft:sugar_cane`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_marsh_e05fcd66`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 2 object placement rule(s) drawing from 11 object key(s), including `underworld/warped/trees/jungle/lgeneric1`, `underworld/warped/trees/jungle/lgeneric2`, `underworld/warped/trees/jungle/lgeneric3`, `underworld/warped/trees/jungle/lgeneric4`, `underworld/warped/trees/jungle/lgeneric5`, `underworld/warped/trees/jungle/lgeneric7`, `underworld/warped/trees/jungle/lgeneric8`, and 4 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:nether_sprouts`.
+- **Surface:** 1 block: `minecraft:warped_nylium`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:shroomlight`, `minecraft:twisting_vines`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `swamp/marsh` | Overworld | `#92B2B3` | `#A9C6B8` | `#6D6037` | `#372E0F` | `#787C3E` | `#656F33` |
+| `swamp/marsh-rotten` | Overworld | `#90A497` | `#ADB59F` | `#67512B` | `#352607` | `#756D33` | `#62612B` |
+| `swamp/marsh` | Underworld | `#0A2424` | `#270F25` | `#31A49A` | `#0C545A` | `#238F91` | `#227768` |
+| `swamp/marsh-rotten` | Underworld | `#082122` | `#190D28` | `#319287` | `#055A52` | `#2D9C90` | `#258E84` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `swamp/marsh` | Trees | `procedural/trees/swamp/osier-pollard` |
+|  | Undergrowth | `procedural/undergrowth/swamp/reed-bed`, `procedural/undergrowth/swamp/sallow` |
+|  | Rocks | `procedural/rocks/swamp/bog-stones` |
+| `swamp/marsh-rotten` | Trees | `procedural/trees/swamp/rotten-osier` |
+|  | Undergrowth | `procedural/undergrowth/swamp/sallow`, `procedural/undergrowth/swamp/rotten-stump` |
+|  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
+|  | Ground | `procedural/ground/cracked-mud` |
+|  | Remains | `procedural/remains/mossy-ribs`, `procedural/remains/mossy-saurian-skull` |
 
 ## Children
 
@@ -68,8 +94,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `marsh` (-1..9); combined authored contribution `-1..9` blocks relative to fluid height. `marsh` makes level ground with shallow channels that split and join again.
 
-- **Overworld:** `minecraft:swamp` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:mud`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 3 object placement rule(s) drawing from 19 object key(s), including `trees/oak/dead1`, `trees/oak/dead2`, `trees/oak/dead3`, `trees/oak/dead4`, `trees/oak/dead5`, `trees/oak/dead6`, `clutter/shrub1`, and 12 more. 3 decorator rule(s) using `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:dead_bush`, `minecraft:fern`.
-- **Underworld:** `minecraft:warped_forest` identity; surface 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 3 object placement rule(s) drawing from 19 object key(s), including `underworld/warped/trees/oak/dead1`, `underworld/warped/trees/oak/dead2`, `underworld/warped/trees/oak/dead3`, `underworld/warped/trees/oak/dead4`, `underworld/warped/trees/oak/dead5`, `underworld/warped/trees/oak/dead6`, `underworld/warped/clutter/shrub1`, and 12 more. 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:nether_sprouts`.
+- **Overworld:** `minecraft:swamp` identity; surface 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:mud`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:dead_bush`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:leaf_litter`, `minecraft:muddy_mangrove_roots`, `minecraft:dark_oak_button`.
+- **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:warped_wart_block`, `minecraft:warped_button`.
 
 ## Floating variants
 

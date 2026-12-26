@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain"
 description: "Iris biome atlas entry for frozen/mountains/mountian-alpha in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,35 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 3-4 block(s) at slope <= 4: `minecraft:snow_block`, `minecraft:powder_snow`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:icicle`.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `frozen_mountains_mountian_alpha`.
+- **Surface:** 3-4 blocks at slope <= 4: `minecraft:snow_block`, `minecraft:powder_snow`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`.
+- **Ground cover:** `minecraft:snow`, `minecraft:ice_crystal`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_mountains_mountian_alpha_944cd67c`.
-- **Surface:** 3-4 block(s) at slope <= 4: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`.
-- **Content:** 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:air`, `minecraft:bone_block`.
+- **Surface:** 3-4 blocks at slope <= 4: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`.
+- **Ground cover:** `minecraft:bone_block`, `minecraft:polished_blackstone_button`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A4C1E0` | `#CCDDEC` | `#6CA4BE` | `#305565` | `#CDDDEA` | `#AAC1D2` |
+| Underworld | `#161313` | `#4B6579` | `#B2491B` | `#571810` | `#5A504B` | `#665C58` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/pressure-ridge` |
 
 ## Children
 

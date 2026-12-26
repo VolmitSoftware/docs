@@ -2,7 +2,7 @@
 title: "Iris Studio: Regions and Biomes"
 description: "Mix ready-made regions and biomes into your world, add your own, and set the rain"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T23:30:00.000Z
 tags: "iris, iris-studio, reference, design steps, regions, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -64,7 +64,7 @@ Each picture shows 512 by 512 blocks as the browser draws them, with the same se
 | **Golden orchards** | ![Golden orchards](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-golden-orchards.webp =260x) | Golden Poplar Grove, Meadows, Temperate Flower Forest, Cherry Forest | Ocean Deep, Temperate Oak Beach | Chalk Gardens, Travertine Gardens |
 | **Redwood foothills** | ![Redwood foothills](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-redwood-foothills.webp =260x) | Tundra Redwood Forest, Amber Poplar Forest, Tundra Autumn, Tundra Taiga | Tundra Lake, Tundra Stone Beach | Moss Galleries, Dripstone Cavern |
 | **Alpine divide** | ![Alpine divide](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-alpine-divide.webp =260x) | Alpine Grove, Alpine Highlands, Mountain, Calcite Peaks | Dark depths, Tundra Beach | M cave, Calcite Cavern |
-| **Willow floodplain** | ![Willow floodplain](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-willow-floodplain.webp =260x) | Swamp Marsh, Swamp Haunted Hands Forest, Swamp Mangrove Forest, Stiltroot Shallows | Swampy Marsh, Swamp Beach | Swamp Cavern, Moss Galleries |
+| **Willow floodplain** | ![Willow floodplain](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-willow-floodplain.webp =260x) | Swamp Marsh, Swamp Willow Forest, Swamp Mangrove Forest, Stiltroot Shallows | Swampy Marsh, Swamp Beach | Swamp Cavern, Moss Galleries |
 | **Oasis country** | ![Oasis country](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-oasis-country.webp =260x) | Hot Desert Dunes, Hot Desert Dunes Red, Hot Oasis, Mesa Valley | Hot Ocean, Hot Beach | Sandstone Oasis Caverns, Sunken Oasis Hollows |
 | **Painted mesas** | ![Painted mesas](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-painted-mesas.webp =260x) | Mesa Red, Mesa Plateau, Mesa Valley, Mesa Yellow | Hot Ocean Cliffs, Hot Beach Grass | Red Sandstone Cavern, Sandstone Cavern |
 | **Blue ice fields** | ![Blue ice fields](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-blue-ice-fields.webp =260x) | Ice Spikes, Frozen Hills, Pale Pines, Winter Forest | Frozen Ocean, Frozen Beach | Ice Galleries |
@@ -77,6 +77,7 @@ Each picture shows 512 by 512 blocks as the browser draws them, with the same se
 | **Magnetic badlands** | ![Magnetic badlands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-magnetic-badlands.webp =260x) | Magnetics Glass, Magnetics Dunes, Magnetics Plains, Magnetics Mycelium | Ocean Deep, Ocean Beach | Polarity Grotto, Magnetic Hollows |
 | **Giant mushroom beds** | ![Giant mushroom beds](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-giant-mushroom-beds.webp =260x) | Mushroom Forest, Crimson Mushroom Swamp, Mushroom Warped Forest, Mushroom Plains | Mushroom Lake, Mushroom Beach | Mushroom Tunnels, Moss Galleries |
 | **Amethyst terraces** | ![Amethyst terraces](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-amethyst-terraces.webp =260x) | Amethyst Rainforest, Amethyst Canyon, Weeping Mire, Mistveil Swamp | Ocean Deep, Tundra Beach | Amethyst Cavern, Travertine Gardens |
+| **The Fallen Lands** | ![The Fallen Lands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-the-fallen-lands.webp =260x) | Fields of Sweeping Arms, Finger Forest, Terraces of Pouring Hands, Valley of Skulls | Sea of Sunken Hands, Fingertip Beach | Ossuary, Reaching Dark |
 
 The foundation **Underworld** has a list of its own, with four regions for a world with lava and a roof:
 

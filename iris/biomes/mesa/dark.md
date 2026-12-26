@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Dark"
 description: "Iris biome atlas entry for mesa/dark in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -48,18 +48,49 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_savanna`; native-structure derivative `minecraft:eroded_badlands`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 2-3 block(s): `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:black_terracotta`; 2-3 block(s): `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:brown_terracotta`. Wall palette: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`, `minecraft:black_terracotta`.
-- **Content:** 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:windswept_savanna`; native-structure derivative `minecraft:eroded_badlands`; custom identities `mesa_dark`.
+- **Surface:** 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:black_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`. Wall palette: `minecraft:brown_terracotta`, `minecraft:gray_terracotta`, `minecraft:black_terracotta`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:dead_bush`, `minecraft:basalt`.
+- **Added spawns:** `minecraft:horse`, `minecraft:donkey`, `minecraft:zombie_horse`, on top of the spawn table of the derivative.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mesa_dark_fb4fe10e`.
-- **Surface:** 2-3 block(s): `minecraft:netherrack`; 2-3 block(s): `minecraft:soul_soil`; 2-3 block(s): `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:blackstone`; 2-3 block(s): `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:soul_soil`. Wall palette: `minecraft:soul_soil`, `minecraft:polished_blackstone`, `minecraft:blackstone`.
-- **Content:** 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 2-3 blocks: `minecraft:netherrack`; 2-3 blocks: `minecraft:soul_soil`; 2-3 blocks: `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:blackstone`; 2-3 blocks: `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:soul_soil`. Wall palette: `minecraft:soul_soil`, `minecraft:polished_blackstone`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:fire`, `minecraft:basalt`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mesa/dark` | Overworld | `#B69592` | `#CFA79B` | `#6F4F49` | `#382421` | `#987B4F` | `#85653D` |
+| `mesa/cliffs` | Overworld | `#C9A8A2` | `#E4BEAD` | `#8C685C` | `#48322B` | `#AE905F` | `#9C7947` |
+| `mesa/red` | Overworld | `#D9AEAE` | `#F3C4BC` | `#A56763` | `#56312F` | `#B79562` | `#A87D4B` |
+| `mesa/green` | Overworld | `#BCC1A4` | `#D0D9B8` | `#6E825C` | `#35422B` | `#9EA962` | `#81924E` |
+| `mesa/blue` | Overworld | `#ACAED1` | `#CEC1DC` | `#5D719B` | `#2C3851` | `#8BA17A` | `#6D8A68` |
+| `mesa/dark` | Underworld | `#161312` | `#675153` | `#BE3811` | `#522218` | `#655953` | `#605855` |
+| `mesa/cliffs` | Underworld | `#1A1515` | `#6F5756` | `#B44224` | `#561F11` | `#5A4E4B` | `#6F6661` |
+| `mesa/red` | Underworld | `#181414` | `#7B5558` | `#C55A23` | `#5D2819` | `#625651` | `#69605B` |
+| `mesa/green` | Underworld | `#191515` | `#5C6555` | `#B5531E` | `#4C1D15` | `#5D514D` | `#726A65` |
+| `mesa/blue` | Underworld | `#181414` | `#545C7A` | `#A6451A` | `#5D1E15` | `#554C48` | `#746A67` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mesa/dark` | Rocks | `procedural/rocks/mesa/dark-hoodoos`, `procedural/rocks/mesa/dark-balanced-rock` |
+|  | Remains | `procedural/remains/horned-skull` |
+| `mesa/cliffs` | Rocks | `procedural/rocks/mesa/dark-fin`, `procedural/rocks/mesa/dark-balanced-rock` |
+| `mesa/red` | Rocks | `procedural/rocks/mesa/red-fin`, `procedural/rocks/mesa/red-hoodoos`, `procedural/rocks/mesa/red-balanced-rock` |
+| `mesa/green` | Rocks | `procedural/rocks/mesa/green-balanced-rock`, `procedural/rocks/mesa/green-hoodoos`, `procedural/rocks/mesa/green-fin` |
+| `mesa/blue` | Rocks | `procedural/rocks/mesa/blue-hoodoos`, `procedural/rocks/mesa/blue-fin`, `procedural/rocks/mesa/blue-balanced-rock` |
 
 ## Children
 
@@ -70,8 +101,8 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 **Shared terrain:** `ledges` (16..150); combined authored contribution `16..150` blocks relative to fluid height. `ledges` makes stacked level slabs with sudden drops.
 
-- **Overworld:** `minecraft:windswept_savanna` identity; surface 4-2 block(s): `minecraft:terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 2-3 block(s): `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:black_terracotta`; 2-3 block(s): `minecraft:gray_terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 4-2 block(s): `minecraft:netherrack`; 2-3 block(s): `minecraft:soul_soil`; 2-3 block(s): `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:blackstone`; 2-3 block(s): `minecraft:polished_blackstone`; 2-3 block(s): `minecraft:soul_soil`; 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:windswept_savanna` identity; surface 4-2 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:black_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:stone_button`, `minecraft:pointed_dripstone`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 4-2 blocks: `minecraft:netherrack`; 2-3 blocks: `minecraft:soul_soil`; 2-3 blocks: `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:blackstone`; 2-3 blocks: `minecraft:polished_blackstone`; 2-3 blocks: `minecraft:soul_soil`; ground cover `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:basalt`.
 
 ### Mesa Red (`mesa/red`)
 
@@ -80,8 +111,8 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 block(s): `minecraft:pink_terracotta`; 2-3 block(s): `minecraft:red_terracotta`; 2-3 block(s): `minecraft:terracotta`; 2-3 block(s): `minecraft:light_gray_terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 block(s): `minecraft:crimson_nylium`; 2-3 block(s): `minecraft:nether_bricks`; 2-3 block(s): `minecraft:netherrack`; 2-3 block(s): `minecraft:quartz_bricks`; 2-3 block(s): `minecraft:soul_soil`; 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 blocks: `minecraft:pink_terracotta`; 2-3 blocks: `minecraft:red_terracotta`; 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:light_gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:stone_button`, `minecraft:resin_clump`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 blocks: `minecraft:crimson_nylium`; 2-3 blocks: `minecraft:nether_bricks`; 2-3 blocks: `minecraft:netherrack`; 2-3 blocks: `minecraft:quartz_bricks`; 2-3 blocks: `minecraft:soul_soil`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:polished_blackstone_button`, `minecraft:nether_wart_block`.
 
 ### Mesa Green (`mesa/green`)
 
@@ -90,8 +121,8 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 block(s): `minecraft:lime_terracotta`; 2-3 block(s): `minecraft:green_terracotta`; 2-3 block(s): `minecraft:terracotta`; 2-3 block(s): `minecraft:brown_terracotta`; 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 block(s): `minecraft:warped_nylium`; 2-3 block(s): `minecraft:warped_nylium`; 2-3 block(s): `minecraft:netherrack`; 2-3 block(s): `minecraft:soul_soil`; 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 blocks: `minecraft:lime_terracotta`; 2-3 blocks: `minecraft:green_terracotta`; 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:cactus`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 blocks: `minecraft:warped_nylium`; 2-3 blocks: `minecraft:warped_nylium`; 2-3 blocks: `minecraft:netherrack`; 2-3 blocks: `minecraft:soul_soil`; ground cover `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:warped_stem`, `minecraft:polished_blackstone_button`.
 
 ### Mesa Blue (`mesa/blue`)
 
@@ -100,8 +131,8 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 block(s): `minecraft:cyan_terracotta`; 2-3 block(s): `minecraft:blue_terracotta`; 2-3 block(s): `minecraft:light_blue_terracotta`; 2-3 block(s): `minecraft:magenta_terracotta`; 3 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:stone_button`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 block(s): `minecraft:warped_nylium`; 2-3 block(s): `minecraft:warped_wart_block`; 2-3 block(s): `minecraft:warped_wart_block`; 2-3 block(s): `minecraft:nether_wart_block`; 4 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 blocks: `minecraft:cyan_terracotta`; 2-3 blocks: `minecraft:blue_terracotta`; 2-3 blocks: `minecraft:light_blue_terracotta`; 2-3 blocks: `minecraft:magenta_terracotta`; ground cover `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 2-3 blocks: `minecraft:warped_nylium`; 2-3 blocks: `minecraft:warped_wart_block`; 2-3 blocks: `minecraft:warped_wart_block`; 2-3 blocks: `minecraft:nether_wart_block`; ground cover `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:twisting_vines`, `minecraft:polished_blackstone_button`.
 
 ## Floating variants
 

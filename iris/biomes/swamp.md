@@ -2,7 +2,7 @@
 title: "Swamp Biomes"
 description: "Navigation for the built-in swamp biomes across Overworld and Underworld"
 published: true
-date: 2026-10-12T01:13:58.426Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, swamp"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -21,7 +21,6 @@ Overworld swamp wildlife and hostile mobs follow each biome's configured Minecra
 |---|---|---|---|
 | [Cambian Drift](/iris/biomes/swamp/cambian-drift) | `swamp/cambian-drift` | Land | Swamp |
 | [Creaks](/iris/biomes/swamp/creaks) | `swamp/creaks` | Land | Swamp |
-| [Handy Willow Forest](/iris/biomes/swamp/handy-willow-forest) | `swamp/handy-willow-forest` | Land | Swamp |
 | [Marsh](/iris/biomes/swamp/marsh) | `swamp/marsh` | Land | Swamp |
 | [Roofed Forest](/iris/biomes/swamp/roofed-forest) | `swamp/roofed-forest` | Land | Swamp |
 | [Roofed Wayward](/iris/biomes/swamp/roofed-wayward) | `swamp/roofed-wayward` | Land | Swamp |
@@ -37,4 +36,4 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## 3D terrain coverage
 
-The paired packs explicitly configure 16 terrain identities in this family: 3 forest, 2 hills, 1 lowland, 10 protected. Each entry lists the numeric `terrain3D` settings for its root and children.
+The paired packs explicitly configure 15 terrain identities in this family: 3 forest, 1 hills, 1 lowland, 10 protected. Each entry lists the numeric `terrain3D` settings for its root and children.

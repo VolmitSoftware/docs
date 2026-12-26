@@ -2,18 +2,12 @@
 title: "Biome Atlas — Birch Forest"
 description: "Iris biome atlas entry for temperate/birch-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/birch-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `temperate/golden-poplar-grove` uses `procedural/trees/temperate/young-golden-poplar`, `procedural/trees/temperate/golden-poplar`, `procedural/trees/temperate/leaning-golden-poplar`, `procedural/trees/temperate/forked-golden-poplar`.
 
 ## Selection and weighting
 
@@ -50,18 +44,57 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/birch/antioch3`, `trees/birch/antioch4`, `trees/birch/antioch5`, `trees/birch/antioch6`, `trees/birch/antioch7`, and 20 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, and 2 more.
+- **Minecraft identity:** derivative `minecraft:birch_forest`; native-structure derivative `minecraft:birch_forest`; custom identities `temperate_birch_forest`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:gravel`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_birch_forest_020baae5`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/birch/antioch3`, `underworld/wastes/trees/birch/antioch4`, `underworld/wastes/trees/birch/antioch5`, `underworld/wastes/trees/birch/antioch6`, `underworld/wastes/trees/birch/antioch7`, and 20 more. 6 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/birch-forest` | Overworld | `#95C1E1` | `#C5DEE7` | `#5C99AD` | `#254B57` | `#99B769` | `#92AA59` |
+| `temperate/birch-forest-extended` | Overworld | `#9FC4E5` | `#CBE1EB` | `#629EAD` | `#294E57` | `#A6BC6F` | `#9DAE60` |
+| `temperate/golden-poplar-grove` | Overworld | `#83ADF0` | `#BCC9C4` | `#668B94` | `#294650` | `#91AD52` | `#D0B440` |
+| `temperate/birch-forest` | Underworld | `#2D0A09` | `#3A1610` | `#CA6121` | `#651A0D` | `#864323` | `#814929` |
+| `temperate/birch-forest-extended` | Underworld | `#270B08` | `#3C180F` | `#E3550D` | `#651F0F` | `#6E3C1D` | `#834030` |
+| `temperate/golden-poplar-grove` | Underworld | `#2D0A09` | `#310F08` | `#CA6121` | `#651A0D` | `#864323` | `#814929` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/birch-forest` | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/woodland/boulder-nest`, `procedural/rocks/woodland/fieldstones` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Remains | `procedural/remains/broken-cart` |
+|  | Saved models, Overworld | `trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
+|  | Saved models, Underworld | `underworld/wastes/trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
+| `temperate/birch-forest-extended` | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
+|  | Fungi | `procedural/fungi/surface/fairy-ring` |
+|  | Rocks | `procedural/rocks/woodland/outcrop` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Remains | `procedural/remains/tent-camp` |
+|  | Saved models, Overworld | `trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
+|  | Saved models, Underworld | `underworld/wastes/trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
+| `temperate/golden-poplar-grove` | Trees | `procedural/trees/temperate/`: `young-golden-poplar`, `golden-poplar`, `leaning-golden-poplar`, `forked-golden-poplar` |
+|  | Rocks | `procedural/rocks/woodland/fieldstones`, `procedural/rocks/woodland/boulder-nest` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Saved models, Overworld | `trees/poplar/`: `young-yellow`, `mature-yellow`, `leaning-yellow`, `forked-yellow`, `broken-yellow`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
+|  | Saved models, Underworld | `underworld/wastes/trees/poplar/`: `young-yellow`, `mature-yellow`, `leaning-yellow`, `forked-yellow`, `broken-yellow`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
 
 ## Children
 
@@ -74,37 +107,22 @@ In that immediate child choice it contributes `4` of `12` slots (33.33%); later 
 
 **Shared terrain:** `woodland` (7..29), `old-hills` (0..76); combined authored contribution `7..105` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
-- **Overworld:** `minecraft:birch_forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 6 object placement rule(s) drawing from 27 object key(s), including `clutter/bincluster1`, `clutter/camp1`, `trees/birch/antioch3`, `trees/birch/antioch4`, `trees/birch/antioch5`, `trees/birch/antioch6`, `trees/birch/antioch7`, and 20 more. 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, and 2 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 6 object placement rule(s) drawing from 27 object key(s), including `underworld/wastes/clutter/bincluster1`, `underworld/wastes/clutter/camp1`, `underworld/wastes/trees/birch/antioch3`, `underworld/wastes/trees/birch/antioch4`, `underworld/wastes/trees/birch/antioch5`, `underworld/wastes/trees/birch/antioch6`, `underworld/wastes/trees/birch/antioch7`, and 20 more. 6 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:birch_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:gravel`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, and 1 more.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 
 Direct-root children continue on their own pages: [`temperate/birch-thin`](/iris/biomes/temperate/birch-thin).
 
 ### Golden Poplar Grove
 
-`temperate/golden-poplar-grove` is a complete child biome in Overworld and Underworld. Its Underworld display name is **Crimson Spire Grove**. The `temperate/birch-forest` region memberships make it naturally reachable.
+`temperate/golden-poplar-grove` is a child biome of `temperate/birch-forest`; no region lists it. Its Underworld name is **Crimson Spire Grove**. Its rarity is `3`.
+In that immediate child choice it contributes `4` of `12` slots (33.33%); later child hops are resolved separately.
 
-Its rarity is `3`. In the immediate parent selection it receives `4` of `12` slots (33.33%). Both packs retain the same child-list order and use a shrink factor of `1.5`. These weights describe selection slots, not a guaranteed percentage of terrain area.
+**Shared terrain:** `woodland` (7..29), `rare-hills` (0..54); combined authored contribution `7..83` blocks relative to fluid height.
 
-**Shared terrain:** `woodland` (7..29), `rare-hills` (0..54), relative to fluid height. The 3D profile uses amplitude `30`, horizontal scale `280`, vertical scale `36`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
+- **Overworld:** `minecraft:birch_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`.
 
-**Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `temperate_golden_poplar_grove`, with temperature `0.7` and humidity `0.65`. The `minecraft:birch_forest` derivative supplies native ecology, and `minecraft:birch_forest` governs native structure biome matching.
-
-**Underworld:** surface materials are `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`. Ground cover includes `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`. Its custom identity is `underworld_temperate_golden_poplar_grove`, with `minecraft:nether_wastes` as both derivatives. It has temperature `2`, humidity `0`, no precipitation, and `minecraft:ash` particles. Spawners are `nether/surface/nether-wastes`, `nether/cave`.
-
-Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions on the Underworld's saved models, and its procedural trees glow at the top.
-
-| Placement group | Chance | Density |
-|-----------------|-------:|--------:|
-| Authored living trees | 0.8 | 2 |
-| Fallen trunks | 0.08 | 1 |
-| Stumps | 0.07 | 1 |
-| Rock clutter | 0.07 | 1 |
-| Procedural young | 0.15 | 1 |
-| Procedural mature | 0.28 | 1 |
-| Procedural leaning | 0.12 | 1 |
-| Procedural forked | 0.1 | 1 |
-
-Living-tree settings total `2.25` nominal attempts per chunk before biome coverage, terrain support, and placement rejection. Both packs use the same settings. Roots, support checks, and quarter-turn rotations apply to tree placement. Stilt settings exclude wart canopies and accents.
+Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four recipes add young, mature, leaning and forked poplars between them.
 
 ```none
 /iris find biome temperate/golden-poplar-grove

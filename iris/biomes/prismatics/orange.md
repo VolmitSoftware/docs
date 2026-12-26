@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Orange"
 description: "Iris biome atlas entry for prismatics/orange in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:orange_concrete_powder`; 4-8 block(s): `minecraft:orange_concrete`. Wall palette: `minecraft:orange_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_orange`.
+- **Surface:** 2-4 blocks: `minecraft:orange_concrete_powder`; 1 block: `minecraft:orange_stained_glass`; 2-4 blocks: `minecraft:red_sandstone`, `minecraft:orange_terracotta`; 1-2 blocks: `minecraft:resin_block`; 1-3 blocks: `minecraft:orange_terracotta`; 1-2 blocks: `minecraft:orange_stained_glass`. Wall palette: `minecraft:red_sandstone`, `minecraft:orange_terracotta`, `minecraft:orange_stained_glass`.
+- **Ground cover:** `minecraft:resin_clump`, `minecraft:orange_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_orange_f0a01dd0`.
-- **Surface:** 2-3 block(s): `minecraft:magma_block`; 4-8 block(s): `minecraft:magma_block`. Wall palette: `minecraft:magma_block`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:magma_block`, `minecraft:netherrack`; 1 block: `minecraft:orange_stained_glass`; 2-4 blocks: `minecraft:orange_terracotta`, `minecraft:red_sandstone`; 1-2 blocks: `minecraft:resin_block`; 1-3 blocks: `minecraft:orange_terracotta`; 1-2 blocks: `minecraft:orange_stained_glass`. Wall palette: `minecraft:orange_terracotta`, `minecraft:red_sandstone`, `minecraft:orange_stained_glass`.
+- **Ground cover:** `minecraft:resin_clump`, `minecraft:fire`, `minecraft:orange_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#E4BB9A` | `#F2D7BE` | `#D4864E` | `#623819` | `#DD9B59` | `#D28344` |
+| Underworld | `#161212` | `#784829` | `#D23A11` | `#4C1C15` | `#615651` | `#716763` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/flame-tulip`, `procedural/trees/prismatics/tulip-bud` |
+| Rocks | `procedural/rocks/prismatic/orange-rubble` |
+| Crystals | `procedural/crystals/prismatic/orange-shards` |
 
 ## Children
 

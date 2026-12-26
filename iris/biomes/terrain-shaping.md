@@ -2,15 +2,15 @@
 title: "Biome Terrain Shaping"
 description: "Shared 3D terrain profiles and protected terrain in the built-in Iris packs"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, terrain, overworld, underworld"
 editor: markdown
 dateCreated: 2026-09-08T07:14:15.291Z
 ---
-Overworld and Underworld configure `terrain3D` for 221 terrain identities. There are 198 active profiles and 23 protected identities.
+Overworld and Underworld configure `terrain3D` for 223 terrain identities. There are 200 active profiles and 23 protected identities.
 These settings cover region-selected land biomes, their ordinary children, and the floating-only Glass Shard child. Each paired atlas entry gives its dimensions and exact density and crack noise styles.
 
-`temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. Their height generators alone shape the ground.
+`fallen/drowned-hands`, `fallen/finger-forest`, `fallen/grasping-mire`, `fallen/rib-hollow`, `fallen/sweeping-arms`, `temperate/lush-plains`, `temperate/lush-plains-yellow` and `temperate/stranged-plains` have no `terrain3D` settings. Their height generators alone shape the ground.
 
 ## Ground height
 
@@ -32,10 +32,11 @@ Horizontal scale controls feature width. Vertical scale controls how quickly den
 | Profile | Biomes | Default density noise | Intended terrain |
 |---|---:|---|---|
 | Cliff | 15 | `SIMPLEX` | Pronounced overhangs and narrow cracks through steep cliffs. |
+| Fallen | 3 | `SIMPLEX` | Undercut valley sides, terrace edges and cliffs of The Fallen Lands, with shallow cracks. |
 | Forest | 30 | `SIMPLEX` | Broad undercuts beneath elevated forests and their taller children, without a separate crack field. |
 | Fungal | 6 | `NOWHERE` | Rounded shelves beneath fungal forests and their raised variants, without separate cracks. |
 | Glacial | 8 | `SIMPLEX` | Ice and rock shelves with crevasses in cold peaks. |
-| Hills | 45 | `SIMPLEX` | Broad rock shelves on wooded hills, without separate cracks. |
+| Hills | 44 | `SIMPLEX` | Broad rock shelves on wooded hills, without separate cracks. |
 | Lowland | 38 | `SIMPLEX` | Small recesses on dry slopes, without separate cracks. Broad plains retain low relief. |
 | Magnetic | 6 | `HEXAGON` | Ground-level recesses below the independent floating-island system, without separate cracks. |
 | Mesa | 12 | `SIMPLEX` | Undercut plateau rims and fractures through layered badlands. |
@@ -48,12 +49,12 @@ Horizontal scale controls feature width. Vertical scale controls how quickly den
 Some profiles use `NOWHERE` density noise where the table names `SIMPLEX`: the Hills and Forest profiles in Tropical and Swamp biomes, the Cliff and Mountain profiles in Hot, Savanna, and Tropical biomes, and `vanilla/wooded_badlands`.
 `mesa/valleys` uses `SIMPLEX` instead of the `NOWHERE` of the other Sandstone profiles. Magnetic Noise uses `SIMPLEX`, and Magnetic Mycelium uses `NOWHERE`. The paired biome tables list each override.
 
-`SIMPLEX` supplies 145 density profiles, `NOWHERE` 31, and `HEXAGON` 22.
+`SIMPLEX` supplies 148 density profiles, `NOWHERE` 30, and `HEXAGON` 22.
 Density amplitudes range from 10 blocks for Lowland profiles to 48 blocks for Cliff profiles.
 Horizontal density scales range from 112 to 280 blocks, and vertical scales range from 24 to 56 blocks. Long scales make broad shelves and recesses, and the amplitude decides how far they stick out.
 
-The separate crack field is active in 71 profiles, all with `SIMPLEX` noise. The Lowland, Hills, Forest, Fungal, and Magnetic profiles disable it, and so do `frozen/hills-extended` and `tropical/mountain-plains`.
-Active crack depths range from 2 to 6 blocks, with horizontal scales from 336 to 416 blocks and half-widths from 2 to 2.25 blocks.
+The separate crack field is active in 74 profiles, all with `SIMPLEX` noise. The Lowland, Hills, Forest, Fungal, and Magnetic profiles disable it, and so do `frozen/hills-extended` and `tropical/mountain-plains`.
+Active crack depths range from 2 to 6 blocks, with horizontal scales from 336 to 416 blocks and half-widths from 2 to 2.5 blocks.
 
 Every active profile starts its elevation fade above fluid level plus 8 blocks. Full elevation strength starts 24 blocks above that threshold.
 The slope gate further reduces deformation on gentle terrain. The atlas tables give both the starting slope and the slope for full strength.

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Oak Highlands"
 description: "Iris biome atlas entry for mountain/pale-oak-highlands in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,19 +42,41 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:pale_garden`; custom identities `pale_oak_highlands`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:pale_moss_block`, `minecraft:grass_block`; 2-4 block(s) at slope >= 3.4: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`; 3-5 block(s) at slope 0-3.3: `minecraft:dirt`, `minecraft:rooted_dirt`. Wall palette: `minecraft:calcite`, `minecraft:stone`, `minecraft:tuff`, `minecraft:diorite`.
-- **Content:** 2 object placement rule(s) drawing from 15 object key(s), including `trees/spruce/vgeneric1`, `trees/spruce/vgeneric2`, `trees/spruce/vgeneric3`, `trees/spruce/vgeneric4`, `trees/spruce/vgeneric5`, `trees/spruce/vgeneric6`, `trees/spruce/vgeneric7`, and 8 more. 2 decorator rule(s) using `minecraft:pale_moss_carpet`, `minecraft:air`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`.
+- **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:pale_garden`; custom identities `mountain_pale_oak_highlands`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:pale_moss_block`, `minecraft:grass_block`; 2-4 blocks at slope >= 3.4: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`; 3-5 blocks at slope <= 3.3: `minecraft:dirt`, `minecraft:rooted_dirt`. Wall palette: `minecraft:calcite`, `minecraft:stone`, `minecraft:tuff`, `minecraft:diorite`.
+- **Ground cover:** `minecraft:pale_moss_carpet`, `minecraft:short_grass`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:dead_bush`.
 - **Creaking encounters:** Heart-bearing pale oak trees spawn a linked Creaking at night when a player is nearby and monster spawning is enabled. Each `vanilla/trees/pale_oak_creaking` variant contains a natural heart between aligned pale oak logs. Destroying the heart removes its Creaking.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_pale_oak_highlands_887ab35a`.
-- **Surface:** 1 block(s) at slope 0-3.3: `minecraft:nether_wart_block`, `minecraft:basalt`; 2-4 block(s) at slope >= 3.4: `minecraft:blackstone`, `minecraft:quartz_block`; 3-5 block(s) at slope 0-3.3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:quartz_block`.
-- **Content:** 2 object placement rule(s) drawing from 15 object key(s), including `underworld/basalt/trees/spruce/vgeneric1`, `underworld/basalt/trees/spruce/vgeneric2`, `underworld/basalt/trees/spruce/vgeneric3`, `underworld/basalt/trees/spruce/vgeneric4`, `underworld/basalt/trees/spruce/vgeneric5`, `underworld/basalt/trees/spruce/vgeneric6`, `underworld/basalt/trees/spruce/vgeneric7`, and 8 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:fire`, `minecraft:air`, `minecraft:nether_sprouts`.
+- **Surface:** 1 block at slope <= 3.3: `minecraft:nether_wart_block`, `minecraft:basalt`; 2-4 blocks at slope >= 3.4: `minecraft:blackstone`, `minecraft:quartz_block`; 3-5 blocks at slope <= 3.3: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`, `minecraft:quartz_block`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:bone_block`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B7C3C9` | `#C5CCCA` | `#829A9E` | `#3C4B4E` | `#919A8E` | `#B1B5AF` |
+| Underworld | `#191515` | `#5A646C` | `#CB4F1E` | `#58281B` | `#655953` | `#5D5452` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/mountain/antler-oak`, `procedural/trees/mountain/combed-pale-oak` |
+| Rocks | `procedural/rocks/pale/split-boulder`, `procedural/rocks/pale/outcrop` |
+| Ground | `procedural/ground/pale-moss-bed` |
+| Remains | `procedural/remains/pallid-grave` |
+| Saved models, Overworld | `vanilla/trees/`: `pale_oak_creaking` to `pale_oak_creaking_3` |
+| Saved models, Underworld | `underworld/wastes/vanilla/trees/`: `pale_oak_creaking` to `pale_oak_creaking_3` |
 
 ## Children
 

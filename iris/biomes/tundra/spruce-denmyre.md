@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Spruce Denmyre"
 description: "Iris biome atlas entry for tundra/spruce-denmyre in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,17 +43,37 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:stony_peaks`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_spruce_denmyre`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `clutter/bincluster1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, and 17 more. 7 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:stone_button`, `minecraft:tall_grass`, `minecraft:bush`, and 1 more.
+- **Surface:** 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:moss_carpet`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:large_fern`, `minecraft:blue_orchid`, `minecraft:brown_mushroom`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_spruce_denmyre_ab3d20d1`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 1-3 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 24 object key(s), including `underworld/soul/clutter/bincluster1`, `underworld/soul/trees/acacia/denmyre1`, `underworld/soul/trees/acacia/denmyre2`, `underworld/soul/trees/acacia/denmyre3`, `underworld/soul/trees/acacia/denmyre4`, `underworld/soul/trees/acacia/denmyre5`, `underworld/soul/trees/acacia/denmyre6`, and 17 more. 8 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:polished_blackstone_button`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`; 1-3 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:crimson_roots`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#83A8B6` | `#ABC1C5` | `#466C63` | `#1A332E` | `#74915A` | `#537749` |
+| Underworld | `#10181C` | `#23483B` | `#578388` | `#2B4247` | `#5C7073` | `#64777A` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/tundra/den-spruce`, `procedural/trees/tundra/bog-spruce` |
+| Undergrowth | `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/root-arches` |
+| Rocks | `procedural/rocks/taiga/river-stones` |
+| Remains | `procedural/remains/supply-cache` |
 
 ## Children
 

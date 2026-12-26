@@ -2,7 +2,7 @@
 title: "Tundra Lake — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for tundra/sea/lake"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
-| Underworld | `tundra` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Overworld | `tundra` (1/3 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Underworld | `tundra` (1/3 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -27,11 +27,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:stony_peaks`; vanilla derivative `minecraft:windswept_hills`. Primary sea palette: `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`. Decorator blocks: `minecraft:white_tulip`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:lily_of_the_valley`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:stone_button`, and 1 more. Object set: `clutter/bincluster1`, `trees/acacia/denmyre1`, `trees/acacia/denmyre2`, `trees/acacia/denmyre3`, `trees/acacia/denmyre4`, `trees/acacia/denmyre5`, `trees/acacia/denmyre6`, `trees/acacia/denmyre7`, and 10 more. Custom registered biome id: `tundra_lake`.
+Derivative `minecraft:stony_peaks`; vanilla derivative `minecraft:windswept_hills`. Primary sea palette: `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite`. Decorator blocks: `minecraft:seagrass`, `minecraft:tall_seagrass`, `minecraft:kelp_plant`. Registered biome: `overworld:tundra_sea_lake`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:blackstone`. Decorator blocks: `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:air`. Object set: `underworld/basalt/clutter/bincluster1`, `underworld/basalt/trees/acacia/denmyre1`, `underworld/basalt/trees/acacia/denmyre2`, `underworld/basalt/trees/acacia/denmyre3`, `underworld/basalt/trees/acacia/denmyre4`, `underworld/basalt/trees/acacia/denmyre5`, `underworld/basalt/trees/acacia/denmyre6`, `underworld/basalt/trees/acacia/denmyre7`, and 10 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_tundra_sea_lake_70d52fcc`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:blackstone`. Decorator blocks: `minecraft:magma_block`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_tundra_sea_lake_70d52fcc`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#91B2CF` | `#B7CDDA` | `#49798C` | `#183A47` | `#9E9450` | `#7A803E` |
+| Underworld | `#161312` | `#496070` | `#AB5419` | `#5A1C10` | `#5E534F` | `#615956` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/tundra/drowned-spruce` |
+| Rocks | `procedural/rocks/seabed/seabed-stones` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-longship`, `procedural/shipwrecks/sunken-whaler`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

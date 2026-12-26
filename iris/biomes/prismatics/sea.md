@@ -2,7 +2,7 @@
 title: "Prismatics Sea — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for prismatics/sea"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -27,11 +27,31 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, `minecraft:lime_concrete_powder`, `minecraft:pink_concrete_powder`, `minecraft:gray_concrete_powder`, and 24 more.
+Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, `minecraft:lime_concrete_powder`, `minecraft:pink_concrete_powder`, `minecraft:gray_concrete_powder`, and 39 more. Decorator blocks: `minecraft:seagrass`, `minecraft:sea_pickle`, `minecraft:tube_coral`, `minecraft:tube_coral_fan`, `minecraft:brain_coral`, `minecraft:brain_coral_fan`, `minecraft:bubble_coral`, `minecraft:bubble_coral_fan`, `minecraft:fire_coral`, `minecraft:fire_coral_fan`, and 2 more. Registered biome: `overworld:prismatics_sea`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, `minecraft:warped_nylium`, `minecraft:crimson_nylium`, `minecraft:polished_blackstone`, and 5 more. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_prismatics_sea_6de0ab56`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, `minecraft:warped_nylium`, `minecraft:crimson_nylium`, `minecraft:polished_blackstone`, and 31 more. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_prismatics_sea_6de0ab56`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#9AC8E1` | `#C0DEF2` | `#53B4C9` | `#1A515C` | `#7DC2C6` | `#62ACB6` |
+| Underworld | `#151112` | `#335662` | `#C14E10` | `#561B16` | `#5D544F` | `#726763` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/sea-tentacles`, `procedural/trees/prismatics/curled-tentacle` |
+| Rocks | `procedural/rocks/prismatic/`: `black-rubble`, `blue-rubble`, `brown-rubble`, `cyan-rubble`, `gray-rubble`, `green-rubble`, `light-blue-rubble`, `light-gray-rubble`, `lime-rubble`, `magenta-rubble`, `orange-rubble`, `pink-rubble`, `purple-rubble`, `red-rubble`, `white-rubble`, `yellow-rubble` |
+| Crystals | `procedural/crystals/prismatic/`: `black-shards`, `blue-shards`, `brown-shards`, `cyan-shards`, `gray-shards`, `green-shards`, `light-blue-shards`, `light-gray-shards`, `lime-shards`, `magenta-shards`, `orange-shards`, `pink-shards`, `purple-shards`, `red-shards`, `white-shards`, `yellow-shards` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-cog`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-whaler`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

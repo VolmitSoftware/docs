@@ -2,20 +2,14 @@
 title: "Biome Atlas — Pallid Necropolis"
 description: "Iris biome atlas entry for estranged/pallid-necropolis in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/pallid-necropolis` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/pallid-necropolis` uses `procedural/trees/estranged/pallid-willow`, `procedural/trees/estranged/pallid-spindle`, `procedural/ruins/pallid-marker`, `procedural/formations/surface/ossuary-spire`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -53,17 +47,39 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:dark_forest`; native-structure derivative `minecraft:pale_garden`; custom identities `estranged_pallid_necropolis`.
-- **Surface:** 1 block(s): `minecraft:pale_moss_block`, `minecraft:calcite`, `minecraft:diorite`, `minecraft:bone_block`; 2-5 block(s): `minecraft:calcite`, `minecraft:diorite`, `minecraft:rooted_dirt`; 8-20 block(s): `minecraft:tuff`, `minecraft:calcite`, `minecraft:stone`. Wall palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`, `minecraft:bone_block`.
-- **Content:** 2 object placement rule(s) drawing from 2 object key(s), including `clutter/grave1`, `clutter/genericgrave1`. 2 decorator rule(s) using `minecraft:pale_moss_carpet`, `minecraft:air`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`.
+- **Surface:** 1 block: `minecraft:pale_moss_block`, `minecraft:calcite`, `minecraft:diorite`, `minecraft:bone_block`; 2-5 blocks: `minecraft:calcite`, `minecraft:diorite`, `minecraft:rooted_dirt`; 8-20 blocks: `minecraft:tuff`, `minecraft:calcite`, `minecraft:stone`. Wall palette: `minecraft:calcite`, `minecraft:diorite`, `minecraft:tuff`, `minecraft:bone_block`.
+- **Ground cover:** `minecraft:pale_moss_carpet`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_pallid_necropolis_8bcbe4bc`.
-- **Surface:** 1 block(s): `minecraft:warped_wart_block`, `minecraft:netherrack`, `minecraft:quartz_block`, `minecraft:bone_block`; 2-5 block(s): `minecraft:netherrack`, `minecraft:quartz_block`; 8-20 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:quartz_block`, `minecraft:bone_block`.
-- **Content:** 2 object placement rule(s) drawing from 2 object key(s), including `underworld/warped/clutter/grave1`, `underworld/warped/clutter/genericgrave1`. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:air`, `minecraft:warped_roots`.
+- **Surface:** 1 block: `minecraft:warped_wart_block`, `minecraft:netherrack`, `minecraft:quartz_block`, `minecraft:bone_block`; 2-5 blocks: `minecraft:netherrack`, `minecraft:quartz_block`; 8-20 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:quartz_block`, `minecraft:bone_block`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A8A8A3` | `#858984` | `#7E8B89` | `#596360` | `#8F938C` | `#C6C7C0` |
+| Underworld | `#091F25` | `#180B25` | `#379C9C` | `#115757` | `#248177` | `#297B70` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/pallid-willow`, `procedural/trees/estranged/pallid-spindle` |
+| Rocks | `procedural/rocks/pale/outcrop` |
+| Formations | `procedural/formations/surface/ossuary-spire` |
+| Ground | `procedural/ground/pale-moss-bed` |
+| Remains | `procedural/remains/pallid-grave`, `procedural/remains/pallid-gibbet` |
+| Ruins | `procedural/ruins/pallid-marker` |
 
 ## Children
 

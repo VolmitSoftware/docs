@@ -2,7 +2,7 @@
 title: "Biome Atlas — Sakura Forest"
 description: "Iris biome atlas entry for temperate/sakura-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:forest`; custom identities `sakura_forest_pink1`, `sakura_forest_pink2`, `sakura_forest_pink3`, `sakura_forest_pink4`, and 1 more; underground scatter `minecraft:birch_forest`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 5 object placement rule(s) drawing from 37 object key(s), including `trees/oak/hoakgeneric3`, `trees/oak/hoakgeneric4`, `trees/oak/hoakgeneric5`, `trees/oak/hoakgeneric6`, `trees/oak/hoakgeneric7`, `trees/oak/hoakgeneric8`, `trees/oak/hoakgeneric9`, and 30 more. 10 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:allium`, `minecraft:cobblestone_slab`, `minecraft:bush`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:flower_forest`; native-structure derivative `minecraft:forest`; custom identities `temperate_sakura_forest_light`, `temperate_sakura_forest_deep`; underground scatter `minecraft:birch_forest`.
+- **Surface:** 1 block: `minecraft:moss_block`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:pink_petals`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:stone_button`, `minecraft:moss_carpet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_sakura_forest_e92fbeca`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 5 object placement rule(s) drawing from 37 object key(s), including `underworld/wastes/trees/oak/hoakgeneric3`, `underworld/wastes/trees/oak/hoakgeneric4`, `underworld/wastes/trees/oak/hoakgeneric5`, `underworld/wastes/trees/oak/hoakgeneric6`, `underworld/wastes/trees/oak/hoakgeneric7`, `underworld/wastes/trees/oak/hoakgeneric8`, `underworld/wastes/trees/oak/hoakgeneric9`, and 30 more. 11 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:nether_wart_block`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:blackstone_slab`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:nether_wart_block`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:warped_fungus`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `temperate_sakura_forest_light` | `#DAC2D7` | `#F0DFE8` | `#BFA7CA` | `#7A5D80` | `#9DBE7D` | `#E4B0C3` |
+| Overworld, `temperate_sakura_forest_deep` | `#D1B7D4` | `#ECD7E5` | `#AD92BE` | `#694A76` | `#87B375` | `#CD8AA7` |
+| Underworld | `#300F0C` | `#3D1915` | `#EC5D19` | `#751200` | `#7A3725` | `#8D4B28` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/temperate/weeping-cherry`, `procedural/trees/temperate/young-weeping-cherry` |
+| Undergrowth | `procedural/undergrowth/temperate/cloud-azalea` |
+| Rocks | `procedural/rocks/woodland/split-boulder` |
+| Remains | `procedural/remains/blossom-rest` |
 
 ## Children
 

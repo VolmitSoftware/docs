@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Noise"
 description: "Iris biome atlas entry for magnetics/noise in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,40 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 1 block(s): `minecraft:andesite`, `minecraft:coarse_dirt`, `minecraft:granite`, `minecraft:diorite`; 1-3 block(s): `minecraft:coarse_dirt`, `minecraft:andesite`, `minecraft:dirt`; 3-7 block(s): `minecraft:granite`, `minecraft:diorite`, `minecraft:andesite`; 7-18 block(s): `minecraft:granite`, `minecraft:diorite`, `minecraft:stone`, `minecraft:deepslate`, `minecraft:andesite`. Wall palette: `minecraft:granite`, `minecraft:diorite`, `minecraft:andesite`, `minecraft:stone`.
-- **Content:** 4 object placement rule(s) drawing from 34 object key(s), including `trees/oak/antioch1`, `trees/oak/antioch2`, `trees/oak/antioch4`, `trees/oak/antioch5`, `trees/oak/antioch6`, `trees/oak/antioch7`, `trees/oak/antioch8`, and 27 more. 2 decorator rule(s) using `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:poppy`.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `magnetics_noise`.
+- **Surface:** 1 block: `minecraft:andesite`, `minecraft:coarse_dirt`, `minecraft:granite`, `minecraft:diorite`; 1-3 blocks: `minecraft:coarse_dirt`, `minecraft:andesite`, `minecraft:dirt`; 3-7 blocks: `minecraft:granite`, `minecraft:diorite`, `minecraft:andesite`; 7-18 blocks: `minecraft:granite`, `minecraft:diorite`, `minecraft:stone`, `minecraft:deepslate`, `minecraft:andesite`. Wall palette: `minecraft:granite`, `minecraft:diorite`, `minecraft:andesite`, `minecraft:stone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:short_dry_grass`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_noise_5791b146`.
-- **Surface:** 1 block(s): `minecraft:basalt`, `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:quartz_block`; 1-3 block(s): `minecraft:blackstone`, `minecraft:basalt`; 3-7 block(s): `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:basalt`; 7-18 block(s): `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:basalt`, `minecraft:blackstone`.
-- **Content:** 4 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/trees/oak/antioch1`, `underworld/basalt/trees/oak/antioch2`, `underworld/basalt/trees/oak/antioch4`, `underworld/basalt/trees/oak/antioch5`, `underworld/basalt/trees/oak/antioch6`, `underworld/basalt/trees/oak/antioch7`, `underworld/basalt/trees/oak/antioch8`, and 27 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`.
+- **Surface:** 1 block: `minecraft:basalt`, `minecraft:blackstone`, `minecraft:magma_block`, `minecraft:quartz_block`; 1-3 blocks: `minecraft:blackstone`, `minecraft:basalt`; 3-7 blocks: `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:basalt`; 7-18 blocks: `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:magma_block`, `minecraft:quartz_block`, `minecraft:basalt`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:fire`, `minecraft:crimson_fungus`, `minecraft:brown_mushroom`, `minecraft:dead_fire_coral`, `minecraft:dead_tube_coral`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A1A1C0` | `#C1B9CF` | `#6A769B` | `#303750` | `#7B9C7C` | `#638B71` |
+| Underworld | `#171313` | `#545772` | `#BE581D` | `#551E12` | `#544A46` | `#6F6761` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `magnetics/noise` | Trees | `procedural/trees/magnetics/shifted-oak` |
+|  | Undergrowth | `procedural/undergrowth/magnetics/filing-bush` |
+|  | Rocks | `procedural/rocks/magnetic/split-boulder`, `procedural/rocks/magnetic/tor`, `procedural/rocks/magnetic/ferro-bloom` |
+| `magnetics/noise` islands | Trees | `procedural/trees/magnetics/shifted-oak` |
+|  | Undergrowth | `procedural/undergrowth/magnetics/filing-bush` |
+|  | Rocks | `procedural/rocks/magnetic/split-boulder` |
 
 ## Children
 

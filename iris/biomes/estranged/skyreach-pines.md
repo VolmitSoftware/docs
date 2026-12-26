@@ -2,20 +2,14 @@
 title: "Biome Atlas — Skyreach Pines"
 description: "Iris biome atlas entry for estranged/skyreach-pines in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/skyreach-pines` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/skyreach-pines` uses `procedural/trees/estranged/skyreach-pine`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -52,18 +46,37 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:grove`; native-structure derivative `minecraft:grove`; custom identities `estranged_skyreach`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:podzol`, `minecraft:stone`; 2 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:fern`, `minecraft:short_grass`, `minecraft:large_fern`.
+- **Minecraft identity:** derivative `minecraft:grove`; native-structure derivative `minecraft:grove`; custom identities `estranged_skyreach_pines`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:podzol`, `minecraft:stone`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:cobblestone`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:large_fern`, `minecraft:sweet_berry_bush`, `minecraft:lily_of_the_valley`, `minecraft:brown_mushroom`, `minecraft:moss_carpet`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_skyreach_pines_264336e5`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2 blocks: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:twisting_vines_plant`, `minecraft:warped_fungus`, `minecraft:crimson_roots`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#94ABD8` | `#C2C0E0` | `#54809C` | `#1F3E50` | `#5C8C5A` | `#39613F` |
+| Underworld | `#071C21` | `#190922` | `#22A19A` | `#034C4D` | `#238B88` | `#238680` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/skyreach-pine` |
+| Undergrowth | `procedural/undergrowth/mountain/creeping-pine` |
+| Rocks | `procedural/rocks/highland/slate-fins`, `procedural/rocks/highland/needles` |
 
 ## Children
 

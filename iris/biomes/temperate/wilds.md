@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Wilds"
 description: "Iris biome atlas entry for temperate/wilds in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,46 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `wilds`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 object placement rule(s) drawing from 18 object key(s), including `clutter/oakshrub1`, `clutter/oakshrub2`, `clutter/oakshrub3`, `clutter/obelisk1`, `clutter/obelisk2`, `clutter/obelisk3`, `clutter/obelisk4`, and 11 more. 8 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:rose_bush`, `minecraft:potatoes`, and 4 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `temperate_wilds`.
+- **Surface:** 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:carrots`, `minecraft:potatoes`, `minecraft:beetroots`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:rose_bush`, `minecraft:oxeye_daisy`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_wilds_130639fb`.
-- **Surface:** 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 4 object placement rule(s) drawing from 18 object key(s), including `underworld/wastes/clutter/oakshrub1`, `underworld/wastes/clutter/oakshrub2`, `underworld/wastes/clutter/oakshrub3`, `underworld/wastes/clutter/obelisk1`, `underworld/wastes/clutter/obelisk2`, `underworld/wastes/clutter/obelisk3`, `underworld/wastes/clutter/obelisk4`, and 11 more. 9 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:nether_wart`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/wilds` | Overworld | `#80B3CC` | `#B4CFD3` | `#276B79` | `#06323B` | `#479849` | `#34773F` |
+| `temperate/highlands` | Overworld | `#91B5DD` | `#BCD4E1` | `#508CA7` | `#1E4454` | `#86B06C` | `#659957` |
+| `temperate/wilds-extended` | Overworld | `#8AB6D1` | `#BAD2D8` | `#2F6F79` | `#0C353B` | `#5A9C4B` | `#447B42` |
+| `temperate/wilds` | Underworld | `#2E0608` | `#310D13` | `#CE4006` | `#722003` | `#6E4228` | `#7D4C2F` |
+| `temperate/highlands` | Underworld | `#2C0C0A` | `#341011` | `#DE591F` | `#671A11` | `#7C3929` | `#894B35` |
+| `temperate/wilds-extended` | Underworld | `#2C0B0D` | `#330F14` | `#E35824` | `#761B07` | `#8A4424` | `#9A4D37` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/wilds` | Undergrowth | `procedural/undergrowth/temperate/bramble-thicket`, `procedural/undergrowth/temperate/hedgerow` |
+|  | Rocks | `procedural/rocks/meadow/outcrop` |
+|  | Remains | `procedural/remains/broken-cart` |
+| `temperate/highlands` | Undergrowth | `procedural/undergrowth/temperate/coppice-stool`, `procedural/undergrowth/temperate/bramble-thicket`, `procedural/undergrowth/temperate/windthrown-oak` |
+|  | Rocks | `procedural/rocks/highland/tor`; `procedural/rocks/woodland/outcrop` |
+| `temperate/wilds-extended` | Undergrowth | `procedural/undergrowth/mountain/gorse` |
+|  | Rocks | `procedural/rocks/highland/balanced-rock`; `procedural/rocks/meadow/crag` |
+|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 
@@ -66,8 +94,8 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 **Shared terrain:** `upland` (16..40); combined authored contribution `16..40` blocks relative to fluid height. `upland` makes broad level shelves with small bumps.
 
-- **Overworld:** `minecraft:forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:podzol`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 10 object key(s), including `clutter/oakclutt1`, `clutter/oakclutt2`, `clutter/oakclutt3`, `clutter/oakclutt4`, `clutter/oakclutt5`, `clutter/birchclutt1`, `clutter/birchclutt2`, and 3 more. 5 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:wither_rose`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:sunflower`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:rose_bush`, `minecraft:large_fern`, `minecraft:tall_grass`, and 4 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 1 object placement rule(s) drawing from 10 object key(s), including `underworld/wastes/clutter/oakclutt1`, `underworld/wastes/clutter/oakclutt2`, `underworld/wastes/clutter/oakclutt3`, `underworld/wastes/clutter/oakclutt4`, `underworld/wastes/clutter/oakclutt5`, `underworld/wastes/clutter/birchclutt1`, `underworld/wastes/clutter/birchclutt2`, and 3 more. 6 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_sprouts`.
+- **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:podzol`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:fern`, `minecraft:tall_grass`, `minecraft:large_fern`, `minecraft:allium`, `minecraft:bush`, `minecraft:leaf_litter`, `minecraft:brown_mushroom`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
 
 ### Temperate Wilds (`temperate/wilds-extended`)
 
@@ -76,8 +104,8 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 **Shared terrain:** `upland` (20..46); combined authored contribution `20..46` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:plains` identity; surface 1 block(s): `minecraft:grass_block`; 1 block(s): `minecraft:dirt`; 1-3 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 4 object placement rule(s) drawing from 18 object key(s), including `clutter/oakshrub1`, `clutter/oakshrub2`, `clutter/oakshrub3`, `clutter/obelisk1`, `clutter/obelisk2`, `clutter/obelisk3`, `clutter/obelisk4`, and 11 more. 8 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:lily_of_the_valley`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:rose_bush`, `minecraft:potatoes`, and 4 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`; 1 block(s): `minecraft:netherrack`; 1-3 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 4 object placement rule(s) drawing from 18 object key(s), including `underworld/wastes/clutter/oakshrub1`, `underworld/wastes/clutter/oakshrub2`, `underworld/wastes/clutter/oakshrub3`, `underworld/wastes/clutter/obelisk1`, `underworld/wastes/clutter/obelisk2`, `underworld/wastes/clutter/obelisk3`, `underworld/wastes/clutter/obelisk4`, and 11 more. 9 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:carrots`, `minecraft:potatoes`, `minecraft:beetroots`, `minecraft:dandelion`, `minecraft:poppy`, `minecraft:rose_bush`, `minecraft:oxeye_daisy`, and 1 more.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 1-3 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:nether_wart`, `minecraft:fire`.
 
 ## Floating variants
 

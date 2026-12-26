@@ -2,18 +2,12 @@
 title: "Biome Atlas — Tundra Taiga"
 description: "Iris biome atlas entry for tundra/taiga in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/taiga` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `tundra/russet-poplar-woods` uses `procedural/trees/tundra/young-russet-poplar`, `procedural/trees/tundra/russet-poplar`, `procedural/trees/tundra/leaning-russet-poplar`, `procedural/trees/tundra/forked-russet-poplar`.
 
 ## Selection and weighting
 
@@ -50,46 +44,59 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:taiga`; custom identities `tundra_taiga`.
-- **Surface:** 1 block(s): `minecraft:grass_block`; 2-4 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 6 object placement rule(s) drawing from 35 object key(s), including `clutter/grave1`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, and 28 more. 7 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:white_tulip`, `minecraft:blue_orchid`, `minecraft:short_grass`, `minecraft:poppy`, `minecraft:sweet_berry_bush`, `minecraft:wither_rose`, `minecraft:oxeye_daisy`, `minecraft:pink_tulip`, `minecraft:large_fern`, `minecraft:tall_grass`, and 1 more.
+- **Surface:** 1 block: `minecraft:grass_block`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:azure_bluet`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:sweet_berry_bush`, `minecraft:red_shrub`, `minecraft:blue_orchid`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_tundra_taiga_f3883e8a`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`; 2-4 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 6 object placement rule(s) drawing from 35 object key(s), including `underworld/soul/clutter/grave1`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, and 28 more. 8 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:crimson_roots`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:soul_soil`; 2-4 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `tundra/taiga` | Overworld | `#90B2D2` | `#B6CDDC` | `#548291` | `#1F3F49` | `#88A05D` | `#64864E` |
+| `tundra/russet-poplar-woods` | Overworld | `#83ADF0` | `#BCC9C4` | `#668B94` | `#294650` | `#7F984B` | `#AA472D` |
+| `tundra/taiga` | Underworld | `#111A1F` | `#224C53` | `#5E9090` | `#28414A` | `#5E6F72` | `#758C8F` |
+| `tundra/russet-poplar-woods` | Underworld | `#111A1F` | `#1F4B4E` | `#5E9090` | `#28414A` | `#5E6F72` | `#758C8F` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `tundra/taiga` | Trees | `procedural/trees/tundra/skirted-fir`, `procedural/trees/tundra/weeping-birch`, `procedural/trees/tundra/taiga-snag` |
+|  | Undergrowth | `procedural/undergrowth/tundra/windthrown-spruce` |
+|  | Rocks | `procedural/rocks/taiga/erratic`, `procedural/rocks/taiga/boulder-nest` |
+|  | Remains | `procedural/remains/old-grave` |
+| `tundra/russet-poplar-woods` | Trees | `procedural/trees/tundra/`: `young-russet-poplar`, `russet-poplar`, `leaning-russet-poplar`, `forked-russet-poplar` |
+|  | Undergrowth | `procedural/undergrowth/tundra/autumn-bramble` |
+|  | Rocks | `procedural/rocks/taiga/outcrop` |
+|  | Ground | `procedural/ground/forest-floor` |
+|  | Saved models, Overworld | `trees/poplar/`: `young-red`, `mature-red`, `leaning-red`, `forked-red`, `broken-red`, `young-orange`, `mature-orange`, `leaning-orange`, `forked-orange`, `broken-orange`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
+|  | Saved models, Underworld | `underworld/soul/trees/poplar/`: `young-red`, `mature-red`, `leaning-red`, `forked-red`, `broken-red`, `young-orange`, `mature-orange`, `leaning-orange`, `forked-orange`, `broken-orange`, `fallen-1`, `fallen-2`, `stump-1`, `stump-2` |
 
 ## Children
 
 ### Russet Poplar Woods
 
-`tundra/russet-poplar-woods` is a complete child biome in Overworld and Underworld. Its Underworld display name is **Sallow Hyphae Woods**. The `tundra/taiga` region memberships make it naturally reachable.
+`tundra/russet-poplar-woods` is a child biome of `tundra/taiga`; no region lists it. Its Underworld name is **Sallow Hyphae Woods**. Its rarity is `3`.
+In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
 
-Its rarity is `3`. In the immediate parent selection it receives `1` of `4` slots (25.00%). Both packs retain the same child-list order and use a shrink factor of `2.4`. These weights describe selection slots, not a guaranteed percentage of terrain area.
+**Shared terrain:** `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
-**Shared terrain:** `steppe` (20..42), relative to fluid height. The 3D profile uses amplitude `22`, horizontal scale `256`, vertical scale `30`, and `SIMPLEX` density noise. Crack depth is `0`. The slope gate starts at `1` and fades across `0.6`. Terrain, layer thicknesses, and selection settings match between packs.
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:cornflower`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:warped_nylium`; 2-4 blocks: `minecraft:soul_soil`, `minecraft:netherrack`; 6-18 blocks: `minecraft:basalt`, `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 
-**Overworld:** surface materials are `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`. Ground cover includes `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:cornflower`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`. The custom identity is `tundra_russet_poplar_woods`, with temperature `0.45` and humidity `0.65`. The `minecraft:old_growth_spruce_taiga` derivative supplies native ecology, and `minecraft:taiga` governs native structure biome matching.
-
-**Underworld:** surface materials are `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:warped_nylium`. Ground cover includes `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`. Its custom identity is `underworld_tundra_russet_poplar_woods`, with `minecraft:soul_sand_valley` as both derivatives. It has temperature `2`, humidity `0`, no precipitation, and `minecraft:white_ash` particles. Spawners are `nether/surface/soul-sand-valley`, `nether/cave`.
-
-Both files contain their object placements, procedural trees, and decorators directly. Authored living trees mix young, mature, leaning, forked, and broken forms. Four procedural definitions provide young, mature, leaning, and forked forms, each with 16 seeded variants. Shelf mushrooms decorate Overworld trunks. Shroomlights occupy corresponding positions in Underworld.
-
-| Placement group | Chance | Density |
-|-----------------|-------:|--------:|
-| Authored living trees | 0.9 | 2 |
-| Fallen trunks | 0.11 | 1 |
-| Stumps | 0.07 | 1 |
-| Rock clutter | 0.14 | 1 |
-| Procedural young | 0.12 | 1 |
-| Procedural mature | 0.3 | 1 |
-| Procedural leaning | 0.15 | 1 |
-| Procedural forked | 0.08 | 1 |
-
-Living-tree settings total `2.45` nominal attempts per chunk before biome coverage, terrain support, and placement rejection. Both packs use the same settings. Roots, support checks, and quarter-turn rotations apply to tree placement. Stilt settings exclude wart canopies and accents.
+Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four recipes add young, mature, leaning and forked poplars between them.
 
 ```none
 /iris find biome tundra/russet-poplar-woods

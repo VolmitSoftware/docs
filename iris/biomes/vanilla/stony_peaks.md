@@ -2,7 +2,7 @@
 title: "Biome Atlas — Stony Peaks"
 description: "Iris biome atlas entry for vanilla/stony_peaks in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,34 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:stony_peaks`; native-structure derivative `minecraft:stony_peaks`; custom identities `stony_peaks`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:blue_ice`, `minecraft:packed_ice`.
-- **Content:** No biome-local object, decorator, procedural, deposit, or effect rules.
+- **Minecraft identity:** derivative `minecraft:stony_peaks`; native-structure derivative `minecraft:stony_peaks`; custom identities `vanilla_stony_peaks`.
+- **Surface:** 1-2 blocks at slope <= 2.2: `minecraft:stone`, `minecraft:gravel`, `minecraft:andesite`, `minecraft:calcite`; 2-4 blocks: `minecraft:stone`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:calcite`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:andesite`, `minecraft:stone`, `minecraft:cobblestone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_vanilla_stony_peaks_fcd80798`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`.
-- **Content:** 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 1-2 blocks at slope <= 2.2: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:netherrack`, `minecraft:basalt`; 2-4 blocks: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:tuff`, `minecraft:basalt`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:basalt`, `minecraft:netherrack`, `minecraft:blackstone`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#98B9D1` | `#C1D5DD` | `#518295` | `#153744` | `#9EAB7E` | `#859764` |
+| Underworld | `#290A08` | `#321103` | `#D86817` | `#671708` | `#84422F` | `#7B492C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/highland/slate-fins`; `procedural/rocks/chalk/outcrop` |
+| Ground | `procedural/ground/scree` |
 
 ## Children
 

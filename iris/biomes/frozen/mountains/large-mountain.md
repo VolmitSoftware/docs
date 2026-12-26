@@ -2,7 +2,7 @@
 title: "Biome Atlas — Large Mountain"
 description: "Iris biome atlas entry for frozen/mountains/large-mountain in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,42 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_hills`.
-- **Surface:** 0-2 block(s) at slope <= 3.5: `minecraft:snow_block`; 1 block(s) at slope <= 3.5: `minecraft:grass_block`; 7-18 block(s) at slope <= 3.5: `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 2 object placement rule(s) drawing from 16 object key(s), including `trees/spruce/pine1`, `trees/spruce/pine2`, `trees/spruce/pine3`, `trees/spruce/pine4`, `trees/spruce/pine5`, `trees/spruce/pine6`, `trees/spruce/pine7`, and 9 more. 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`, `minecraft:icicle`.
+- **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_mountains_large_mountain`.
+- **Surface:** 0-2 blocks at slope <= 3.5: `minecraft:snow_block`; 1 block at slope <= 3.5: `minecraft:grass_block`; 7-18 blocks at slope <= 3.5: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:stone_button`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_mountains_large_mountain_a4760c1e`.
-- **Surface:** 0-2 block(s) at slope <= 3.5: `minecraft:blackstone`; 1 block(s) at slope <= 3.5: `minecraft:basalt`; 7-18 block(s) at slope <= 3.5: `minecraft:blackstone`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
-- **Content:** 2 object placement rule(s) drawing from 16 object key(s), including `underworld/basalt/trees/spruce/pine1`, `underworld/basalt/trees/spruce/pine2`, `underworld/basalt/trees/spruce/pine3`, `underworld/basalt/trees/spruce/pine4`, `underworld/basalt/trees/spruce/pine5`, `underworld/basalt/trees/spruce/pine6`, `underworld/basalt/trees/spruce/pine7`, and 9 more. 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:air`, `minecraft:bone_block`.
+- **Surface:** 0-2 blocks at slope <= 3.5: `minecraft:blackstone`; 1 block at slope <= 3.5: `minecraft:basalt`; 7-18 blocks at slope <= 3.5: `minecraft:blackstone`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:bone_block`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `frozen/mountains/large-mountain` | Overworld | `#A2BDE1` | `#C9D9EB` | `#6A98BD` | `#304D65` | `#C1D3E8` | `#9AB5CD` |
+| `frozen/mountains/large-mountain-top` | Overworld | `#B3C5E5` | `#D7E2F2` | `#78A5C3` | `#385568` | `#D1DFF2` | `#B1C7DE` |
+| `frozen/mountains/large-mountain` | Underworld | `#161212` | `#4D627D` | `#B1390E` | `#56211A` | `#655953` | `#625855` |
+| `frozen/mountains/large-mountain-top` | Underworld | `#171414` | `#51667C` | `#B74C29` | `#5D221A` | `#5C4E4B` | `#756B65` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `frozen/mountains/large-mountain` | Trees | `procedural/trees/frozen/flag-spruce`, `procedural/trees/frozen/krummholz` |
+|  | Rocks | `procedural/rocks/frost/erratic`; `procedural/rocks/megalith/stone-man` |
+|  | Ground | `procedural/ground/scree` |
+| `frozen/mountains/large-mountain-top` | Trees | `procedural/trees/frozen/flag-spruce`, `procedural/trees/frozen/krummholz` |
+|  | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/outcrop` |
+|  | Remains | `procedural/remains/snowed-cairn` |
 
 ## Children
 
@@ -65,8 +89,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `alpine` (26..320); combined authored contribution `26..320` blocks relative to fluid height. `alpine` makes rough, ridged peaks above nearly flat valley floors.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s) at slope <= 3.5: `minecraft:snow_block`; 1 block(s) at slope <= 3.5: `minecraft:grass_block`; 7-18 block(s) at slope <= 3.5: `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 2 object placement rule(s) drawing from 16 object key(s), including `trees/spruce/pine1`, `trees/spruce/pine2`, `trees/spruce/pine3`, `trees/spruce/pine4`, `trees/spruce/pine5`, `trees/spruce/pine6`, `trees/spruce/pine7`, and 9 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 0-2 block(s) at slope <= 3.5: `minecraft:blackstone`; 1 block(s) at slope <= 3.5: `minecraft:basalt`; 7-18 block(s) at slope <= 3.5: `minecraft:blackstone`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`; 2 object placement rule(s) drawing from 16 object key(s), including `underworld/basalt/trees/spruce/pine1`, `underworld/basalt/trees/spruce/pine2`, `underworld/basalt/trees/spruce/pine3`, `underworld/basalt/trees/spruce/pine4`, `underworld/basalt/trees/spruce/pine5`, `underworld/basalt/trees/spruce/pine6`, `underworld/basalt/trees/spruce/pine7`, and 9 more. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 blocks at slope <= 3.5: `minecraft:snow_block`; 1 block at slope <= 3.5: `minecraft:grass_block`; 7-18 blocks at slope <= 3.5: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:stone_button`, `minecraft:ice_crystal`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 0-2 blocks at slope <= 3.5: `minecraft:blackstone`; 1 block at slope <= 3.5: `minecraft:basalt`; 7-18 blocks at slope <= 3.5: `minecraft:blackstone`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`; ground cover `minecraft:polished_blackstone_button`, `minecraft:bone_block`, `minecraft:fire`.
 
 ## Floating variants
 

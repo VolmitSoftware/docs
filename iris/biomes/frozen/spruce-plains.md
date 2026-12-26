@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Spruce Plains"
 description: "Iris biome atlas entry for frozen/spruce-plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,17 +45,47 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:snowy_taiga`; native-structure derivative `minecraft:snowy_taiga`; custom identities `frozen_spruce_plains`.
-- **Surface:** 0-1 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 4-7 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) using `minecraft:snow`, `minecraft:air`.
+- **Surface:** 0-1 blocks: `minecraft:snow_block`; 1 block: `minecraft:grass_block`; 4-7 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:short_grass`, `minecraft:bush`, `minecraft:spruce_button`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_frozen_spruce_plains_b590ed84`.
-- **Surface:** 0-1 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 4-7 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`. Wall palette: `minecraft:basalt`.
-- **Content:** 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Surface:** 0-1 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`; 4-7 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`. Wall palette: `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:polished_blackstone_button`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `frozen/spruce-plains` | Overworld | `#B1C6E1` | `#D6E3F0` | `#6590BB` | `#2D4965` | `#CDD8EC` | `#93AECA` |
+| `frozen/spruce-hills` | Overworld | `#ADC3E2` | `#D3E0EF` | `#6089B8` | `#2A4563` | `#C7D1E9` | `#88A1C1` |
+| `frozen/spruce-hills-extended` | Overworld | `#B6C6E5` | `#D8E3F2` | `#628FB9` | `#2B4964` | `#CCD8EE` | `#8DA8C5` |
+| `frozen/spruce-plains` | Underworld | `#10181C` | `#2D475C` | `#6795A0` | `#20393F` | `#5E6F70` | `#768E91` |
+| `frozen/spruce-hills` | Underworld | `#10171B` | `#2E465C` | `#5E9598` | `#213B3F` | `#6F8388` | `#748C8E` |
+| `frozen/spruce-hills-extended` | Underworld | `#131C1E` | `#2D4C5F` | `#618992` | `#263D40` | `#5B6D70` | `#6D8687` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `frozen/spruce-plains` | Trees | `procedural/trees/frozen/harp-spruce`, `procedural/trees/frozen/candelabra-spruce` |
+|  | Rocks | `procedural/rocks/frost/erratic` |
+|  | Ground | `procedural/ground/stone-rings` |
+|  | Remains | `procedural/remains/snowed-cairn` |
+| `frozen/spruce-hills` | Trees | `procedural/trees/frozen/tent-spruce`, `procedural/trees/frozen/young-tent-spruce` |
+|  | Undergrowth | `procedural/undergrowth/frozen/creeping-pine` |
+|  | Rocks | `procedural/rocks/frost/boulder-nest` |
+| `frozen/spruce-hills-extended` | Trees | `procedural/trees/frozen/tent-spruce`, `procedural/trees/frozen/young-tent-spruce` |
+|  | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/outcrop` |
+|  | Ground | `procedural/ground/scree` |
 
 ## Children
 
@@ -66,8 +96,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `steppe` (24..46), `rare-hills` (0..30); combined authored contribution `24..76` blocks relative to fluid height. `rare-hills` makes a few steep hills on otherwise level ground.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 blocks: `minecraft:snow_block`; 1 block: `minecraft:grass_block`; 6-28 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:large_fern`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`; 6-28 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:bone_block`.
 
 ### Frozen Spruce Hills (`frozen/spruce-hills-extended`)
 
@@ -76,8 +106,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `mountain` (22..160); combined authored contribution `22..160` blocks relative to fluid height. `mountain` makes rough, ridged peaks on top of wide hills.
 
-- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 block(s): `minecraft:snow_block`; 1 block(s): `minecraft:grass_block`; 6-28 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 1 object placement rule(s) drawing from 4 object key(s), including `trees/spruce/levergreen1`, `trees/spruce/mevergreen1`, `trees/spruce/mevergreen2`, `trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:snow`, `minecraft:air`.
-- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:soul_soil`; 6-28 block(s): `minecraft:soul_soil`; 6-18 block(s): `minecraft:basalt`; 1 object placement rule(s) drawing from 4 object key(s), including `underworld/soul/trees/spruce/levergreen1`, `underworld/soul/trees/spruce/mevergreen1`, `underworld/soul/trees/spruce/mevergreen2`, `underworld/soul/trees/spruce/mevergreen3`. 1 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:air`.
+- **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 blocks: `minecraft:snow_block`; 1 block: `minecraft:grass_block`; 6-28 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:fern`, `minecraft:sweet_berry_bush`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:soul_sand_valley` identity; surface 0-2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`; 6-28 blocks: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:polished_blackstone_button`, `minecraft:soul_fire`.
 
 ## Floating variants
 

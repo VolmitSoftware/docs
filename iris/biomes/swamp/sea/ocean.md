@@ -2,7 +2,7 @@
 title: "Swamp Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/sea/ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -29,11 +29,29 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Swamp ecology](/iris/biomes/swamp#ecology).
 
-Derivative `minecraft:swamp`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:dirt`, `minecraft:gravel`, `minecraft:clay`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:sandstone_slab`, `minecraft:smooth_sandstone_slab`, and 1 more. Decorator blocks: `minecraft:lily_pad`, `minecraft:seagrass`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Object set: `clutter/lilly`.
+Derivative `minecraft:swamp`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:dirt`, `minecraft:gravel`, `minecraft:clay`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`. Decorator blocks: `minecraft:lily_pad`, `minecraft:seagrass`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Registered biome: `overworld:swamp_sea_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_swamp_sea_ocean_e2b4540c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:lava`, `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_swamp_sea_ocean_e2b4540c`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#89A9A7` | `#A2BCAB` | `#3B5A4B` | `#162D22` | `#6C804E` | `#597244` |
+| Underworld | `#161212` | `#4E5C59` | `#AF3313` | `#4B1F10` | `#5F534E` | `#6B635E` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Undergrowth | `procedural/undergrowth/swamp/giant-lilies` |
+| Rocks | `procedural/rocks/seabed/seabed-stones` |
 
 ## Child and floating variants
 

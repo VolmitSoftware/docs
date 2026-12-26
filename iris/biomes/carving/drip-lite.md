@@ -2,7 +2,7 @@
 title: "Dripstone Cavern Child — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip-lite"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -49,11 +49,30 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Object set: `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/rock1`, `clutter/rock2`, and 4 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:dripstone_block`. Decorator blocks: `minecraft:pointed_dripstone`. Registered biome: `overworld:carving_drip_lite`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Decorator blocks: `minecraft:basalt`. Object set: `underworld/soul/clutter/stoneclutt4`, `underworld/soul/clutter/stoneclutt5`, `underworld/soul/clutter/stoneclutt6`, `underworld/soul/clutter/stoneclutt1`, `underworld/soul/clutter/stoneclutt2`, `underworld/soul/clutter/stoneclutt3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 4 more. Custom registered biome id: `underworld_carving_drip_lite_28b4a46a`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`. Decorator blocks: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_drip_lite_28b4a46a`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/drip-lite` | Overworld | `#8E7D6E` | `#5D4C3F` | `#557D7B` | `#142E2D` | `#8F905D` | `#757D4C` |
+| `carving/drip-lite-child` | Overworld | `#867768` | `#574738` | `#4C7475` | `#0E292A` | `#858B5B` | `#6B784A` |
+| `carving/drip-lite` | Underworld | `#111B20` | `#224D4B` | `#588B93` | `#273F47` | `#6B7E82` | `#7B9294` |
+| `carving/drip-lite-child` | Underworld | `#12181C` | `#1F4B4C` | `#547E85` | `#253C42` | `#617478` | `#798F91` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/drip-lite`, `carving/drip-lite-child` | Rocks | `procedural/rocks/cavern/dripstone-rubble`, `procedural/rocks/cavern/dripstone-slab`, `procedural/rocks/cavern/dripstone-spikes` |
 
 ## Child and floating variants
 

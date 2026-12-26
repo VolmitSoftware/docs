@@ -2,7 +2,7 @@
 title: "Prismatic Caves"
 description: "Paired atlas entry for the 16 direct prismatic cave roots"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The Prismatic region selects 16 color-specific cave roots, each with its own weight, in both Overworld and Underworld. Each color has its own tunnel and chamber layout. Each child also has a separate design, giving the region 32 layouts.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
 
 The `shapes/prismatic/cobalt-trenches` shape has 34 × 23 block chambers. Its columns are roughly 17–25 blocks apart and 5–8 blocks thick at the waist. Changes with height let the pillars lean or split.
 
@@ -119,13 +117,6 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 
 On Bukkit, use `/iris goto cave shapes/prismatic/broken-spires` to visit this shape. Add `teleport=false` to print coordinates.
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/prismatic-light-blue-child` uses `procedural/formations/ice/cave-iceberg`, `procedural/formations/ice/cave-ice-fissure`, `procedural/formations/ice/cave-ice-spiral`, `procedural/formations/ice/cave-ice-overhang`, `procedural/formations/ice/cave-ice-arch`, `procedural/formations/ice/ice-needle`, `procedural/formations/ice/cave-ice-shard-fan`, `procedural/formations/ice/hanging-ice-needle`.
-- **Both packs** · `carving/prismatic-light-blue` uses `procedural/formations/ice/cave-iceberg`, `procedural/formations/ice/cave-ice-fissure`, `procedural/formations/ice/cave-ice-spiral`, `procedural/formations/ice/cave-ice-overhang`, `procedural/formations/ice/cave-ice-arch`, `procedural/formations/ice/ice-needle`, `procedural/formations/ice/cave-ice-shard-fan`, `procedural/formations/ice/hanging-ice-needle`.
-
 ## Selection role and weight
 
 Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
@@ -161,30 +152,142 @@ No member declares a surface generator band. The selected root paints the cave v
 
 | Direct key | Overworld primary palette | Underworld primary palette | Child-only key |
 |------------|---------------------------|----------------------------|----------------|
-| `carving/prismatic-black` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:black_concrete_powder`, `minecraft:basalt`, `minecraft:black_concrete`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:basalt`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `carving/prismatic-black-child` |
-| `carving/prismatic-blue` | `minecraft:blue_terracotta`, `minecraft:blue_concrete_powder`, `minecraft:blue_glazed_terracotta`, `minecraft:packed_ice`, `minecraft:blue_concrete`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:crying_obsidian`, `minecraft:soul_soil` | `carving/prismatic-blue-child` |
-| `carving/prismatic-brown` | `minecraft:packed_mud`, `minecraft:mud_bricks`, `minecraft:rooted_dirt`, `minecraft:brown_concrete_powder`, `minecraft:clay`, `minecraft:brown_concrete` | `minecraft:soul_soil`, `minecraft:nether_bricks` | `carving/prismatic-brown-child` |
-| `carving/prismatic-cyan` | `minecraft:prismarine`, `minecraft:dark_prismarine`, `minecraft:cyan_concrete_powder`, `minecraft:prismarine_bricks`, `minecraft:cyan_concrete`, `minecraft:cyan_terracotta` | `minecraft:quartz_bricks`, `minecraft:warped_nylium` | `carving/prismatic-cyan-child` |
-| `carving/prismatic-gray` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:gray_concrete_powder`, `minecraft:tuff`, `minecraft:gray_concrete`, `minecraft:smooth_basalt` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:polished_blackstone`, `minecraft:smooth_basalt` | `carving/prismatic-gray-child` |
-| `carving/prismatic-green` | `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:green_concrete_powder`, `minecraft:rooted_dirt`, `minecraft:green_concrete` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-green-child` |
-| `carving/prismatic-light-blue` | `minecraft:light_blue_concrete_powder`, `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:light_blue_concrete`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:soul_soil` | `carving/prismatic-light-blue-child` |
-| `carving/prismatic-light-gray` | `minecraft:calcite`, `minecraft:light_gray_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:bone_block`, `minecraft:light_gray_concrete` | `minecraft:basalt`, `minecraft:quartz_bricks`, `minecraft:smooth_basalt`, `minecraft:bone_block` | `carving/prismatic-light-gray-child` |
-| `carving/prismatic-lime` | `minecraft:moss_block`, `minecraft:lime_concrete_powder`, `minecraft:lime_terracotta`, `minecraft:rooted_dirt`, `minecraft:lime_concrete` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-lime-child` |
-| `carving/prismatic-magenta` | `minecraft:magenta_terracotta`, `minecraft:purpur_pillar`, `minecraft:magenta_concrete_powder`, `minecraft:magenta_concrete`, `minecraft:purpur_block`, `minecraft:crying_obsidian` | `minecraft:nether_wart_block`, `minecraft:polished_basalt`, `minecraft:crying_obsidian` | `carving/prismatic-magenta-child` |
-| `carving/prismatic-orange` | `minecraft:orange_terracotta`, `minecraft:orange_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:red_sandstone`, `minecraft:orange_concrete`, `minecraft:smooth_red_sandstone`, `minecraft:terracotta` | `minecraft:magma_block`, `minecraft:blackstone` | `carving/prismatic-orange-child` |
-| `carving/prismatic-pink` | `minecraft:pink_terracotta`, `minecraft:white_terracotta`, `minecraft:pink_concrete_powder`, `minecraft:pink_concrete` | `minecraft:crimson_nylium` | `carving/prismatic-pink-child` |
-| `carving/prismatic-purple` | `minecraft:purple_terracotta`, `minecraft:magenta_terracotta`, `minecraft:purple_concrete_powder`, `minecraft:obsidian`, `minecraft:purple_concrete`, `minecraft:crying_obsidian` | `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:obsidian` | `carving/prismatic-purple-child` |
-| `carving/prismatic-red` | `minecraft:red_terracotta`, `minecraft:red_concrete_powder`, `minecraft:magma_block`, `minecraft:red_concrete`, `minecraft:netherrack`, `minecraft:nether_bricks` | `minecraft:nether_bricks`, `minecraft:magma_block`, `minecraft:netherrack` | `carving/prismatic-red-child` |
-| `carving/prismatic-white` | `minecraft:calcite`, `minecraft:white_concrete_powder`, `minecraft:diorite`, `minecraft:snow_block`, `minecraft:white_concrete`, `minecraft:smooth_sandstone` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:soul_soil`, `minecraft:smooth_basalt` | `carving/prismatic-white-child` |
-| `carving/prismatic-yellow` | `minecraft:yellow_terracotta`, `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:yellow_concrete_powder`, `minecraft:yellow_concrete` | `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` | `carving/prismatic-yellow-child` |
+| `carving/prismatic-black` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:black_concrete_powder`, `minecraft:basalt`, `minecraft:black_wool`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:basalt`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `carving/prismatic-black-child` |
+| `carving/prismatic-blue` | `minecraft:blue_terracotta`, `minecraft:blue_concrete_powder`, `minecraft:blue_glazed_terracotta`, `minecraft:packed_ice`, `minecraft:blue_wool`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:crying_obsidian`, `minecraft:soul_soil` | `carving/prismatic-blue-child` |
+| `carving/prismatic-brown` | `minecraft:packed_mud`, `minecraft:mud_bricks`, `minecraft:rooted_dirt`, `minecraft:brown_concrete_powder`, `minecraft:clay`, `minecraft:brown_wool` | `minecraft:soul_soil`, `minecraft:nether_bricks` | `carving/prismatic-brown-child` |
+| `carving/prismatic-cyan` | `minecraft:prismarine`, `minecraft:dark_prismarine`, `minecraft:cyan_concrete_powder`, `minecraft:prismarine_bricks`, `minecraft:cyan_wool`, `minecraft:cyan_terracotta` | `minecraft:quartz_bricks`, `minecraft:warped_nylium` | `carving/prismatic-cyan-child` |
+| `carving/prismatic-gray` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:gray_concrete_powder`, `minecraft:tuff`, `minecraft:gray_wool`, `minecraft:smooth_basalt` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:polished_blackstone`, `minecraft:smooth_basalt` | `carving/prismatic-gray-child` |
+| `carving/prismatic-green` | `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:green_concrete_powder`, `minecraft:rooted_dirt`, `minecraft:green_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-green-child` |
+| `carving/prismatic-light-blue` | `minecraft:light_blue_concrete_powder`, `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:light_blue_wool`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:soul_soil` | `carving/prismatic-light-blue-child` |
+| `carving/prismatic-light-gray` | `minecraft:calcite`, `minecraft:light_gray_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:bone_block`, `minecraft:light_gray_wool` | `minecraft:basalt`, `minecraft:quartz_bricks`, `minecraft:smooth_basalt`, `minecraft:bone_block` | `carving/prismatic-light-gray-child` |
+| `carving/prismatic-lime` | `minecraft:moss_block`, `minecraft:lime_concrete_powder`, `minecraft:lime_terracotta`, `minecraft:rooted_dirt`, `minecraft:lime_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-lime-child` |
+| `carving/prismatic-magenta` | `minecraft:magenta_terracotta`, `minecraft:purpur_pillar`, `minecraft:magenta_concrete_powder`, `minecraft:magenta_wool`, `minecraft:purpur_block`, `minecraft:crying_obsidian` | `minecraft:nether_wart_block`, `minecraft:polished_basalt`, `minecraft:crying_obsidian` | `carving/prismatic-magenta-child` |
+| `carving/prismatic-orange` | `minecraft:orange_terracotta`, `minecraft:orange_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:red_sandstone`, `minecraft:orange_wool`, `minecraft:smooth_red_sandstone`, `minecraft:terracotta` | `minecraft:magma_block`, `minecraft:blackstone` | `carving/prismatic-orange-child` |
+| `carving/prismatic-pink` | `minecraft:pink_terracotta`, `minecraft:white_terracotta`, `minecraft:pink_concrete_powder`, `minecraft:pink_wool` | `minecraft:crimson_nylium` | `carving/prismatic-pink-child` |
+| `carving/prismatic-purple` | `minecraft:purple_terracotta`, `minecraft:magenta_terracotta`, `minecraft:purple_concrete_powder`, `minecraft:obsidian`, `minecraft:purple_wool`, `minecraft:crying_obsidian` | `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:obsidian` | `carving/prismatic-purple-child` |
+| `carving/prismatic-red` | `minecraft:red_terracotta`, `minecraft:red_concrete_powder`, `minecraft:magma_block`, `minecraft:red_wool`, `minecraft:nether_bricks`, `minecraft:netherrack` | `minecraft:nether_bricks`, `minecraft:magma_block`, `minecraft:netherrack` | `carving/prismatic-red-child` |
+| `carving/prismatic-white` | `minecraft:calcite`, `minecraft:white_concrete_powder`, `minecraft:diorite`, `minecraft:snow_block`, `minecraft:white_wool`, `minecraft:smooth_sandstone` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:soul_soil`, `minecraft:smooth_basalt` | `carving/prismatic-white-child` |
+| `carving/prismatic-yellow` | `minecraft:yellow_terracotta`, `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:yellow_concrete_powder`, `minecraft:yellow_wool` | `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` | `carving/prismatic-yellow-child` |
 
-The light-blue root also uses `snippet/procedural-objects/ice/ice-cave-formations` in both packs.
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/prismatic-black` | Overworld | `#47474F` | `#23232B` | `#2D2D36` | `#0C0C11` | `#46474D` | `#3A3A41` |
+| `carving/prismatic-black-child` | Overworld | `#424149` | `#1F1E25` | `#26252E` | `#08080C` | `#424247` | `#35343B` |
+| `carving/prismatic-blue` | Overworld | `#5E76AD` | `#374D84` | `#3B58A6` | `#0F1E48` | `#5582BE` | `#446AB1` |
+| `carving/prismatic-blue-child` | Overworld | `#5F6EA6` | `#39457D` | `#3D4D9C` | `#111742` | `#577AB7` | `#4862A8` |
+| `carving/prismatic-brown` | Overworld | `#8F7460` | `#674C38` | `#7A533A` | `#301C0E` | `#9D7852` | `#8C613E` |
+| `carving/prismatic-brown-child` | Overworld | `#886F59` | `#5F4831` | `#704C2F` | `#2A1808` | `#94744D` | `#835D37` |
+| `carving/prismatic-cyan` | Overworld | `#609F9F` | `#317576` | `#259596` | `#023A3B` | `#53B1A7` | `#2F9B98` |
+| `carving/prismatic-cyan-child` | Overworld | `#5A989D` | `#2A6F74` | `#148B92` | `#033438` | `#4EAAA5` | `#2B9496` |
+| `carving/prismatic-gray` | Overworld | `#6A7073` | `#43494C` | `#51595F` | `#1B2023` | `#717D7D` | `#5F6C6C` |
+| `carving/prismatic-gray-child` | Overworld | `#656A6E` | `#3E4347` | `#495157` | `#171B1E` | `#6C7778` | `#596667` |
+| `carving/prismatic-green` | Overworld | `#6D8967` | `#45613F` | `#467A48` | `#132F15` | `#629257` | `#457E46` |
+| `carving/prismatic-green-child` | Overworld | `#638465` | `#3B5C3D` | `#357246` | `#072B13` | `#578C58` | `#397947` |
+| `carving/prismatic-light-blue` | Overworld | `#6DA8BF` | `#3F7E95` | `#53AED1` | `#114658` | `#71BFCF` | `#56ACC4` |
+| `carving/prismatic-light-blue-child` | Overworld | `#6AA1BC` | `#3D7692` | `#50A3CB` | `#0F4055` | `#6FB7CB` | `#56A4C0` |
+| `carving/prismatic-light-gray` | Overworld | `#94999C` | `#6B6F72` | `#858E92` | `#323739` | `#9DA7A6` | `#899595` |
+| `carving/prismatic-light-gray-child` | Overworld | `#8F9396` | `#656A6D` | `#7D8589` | `#2D3234` | `#97A1A1` | `#838F8F` |
+| `carving/prismatic-lime` | Overworld | `#99AD7A` | `#6F834F` | `#8FB355` | `#354813` | `#9CC466` | `#7DB04E` |
+| `carving/prismatic-lime-child` | Overworld | `#8DA978` | `#637E4D` | `#7BAC54` | `#2A4414` | `#8EBF69` | `#6EAB54` |
+| `carving/prismatic-magenta` | Overworld | `#AD78A5` | `#824E7B` | `#AC5AA2` | `#481C43` | `#C67AB4` | `#B261A9` |
+| `carving/prismatic-magenta-child` | Overworld | `#AA7199` | `#7F4770` | `#A75091` | `#441639` | `#C274A7` | `#AE5B9C` |
+| `carving/prismatic-orange` | Overworld | `#BA8E6D` | `#8F6442` | `#CA7D44` | `#562D0C` | `#D3914F` | `#C8793A` |
+| `carving/prismatic-orange-child` | Overworld | `#B18965` | `#87603A` | `#BD7633` | `#4E2901` | `#C88E48` | `#BD7731` |
+| `carving/prismatic-pink` | Overworld | `#C993A5` | `#9E687B` | `#DB8DA7` | `#5D3442` | `#E99FB0` | `#D7859F` |
+| `carving/prismatic-pink-child` | Overworld | `#C48C9A` | `#996270` | `#D38497` | `#582E39` | `#E29AA4` | `#D18093` |
+| `carving/prismatic-purple` | Overworld | `#8A6FA8` | `#62467F` | `#774EA7` | `#2E1747` | `#9C75BF` | `#835BB1` |
+| `carving/prismatic-purple-child` | Overworld | `#88689F` | `#603F76` | `#754398` | `#2C113F` | `#9A6EB3` | `#8254A4` |
+| `carving/prismatic-red` | Overworld | `#AB6D6B` | `#814442` | `#AA4844` | `#481312` | `#B96558` | `#AD4B47` |
+| `carving/prismatic-red-child` | Overworld | `#A56860` | `#7A3F38` | `#A04132` | `#420E08` | `#B0614E` | `#A5483B` |
+| `carving/prismatic-white` | Overworld | `#B8BFC3` | `#8C9497` | `#BACFD5` | `#495457` | `#C6D4D5` | `#B0C2C4` |
+| `carving/prismatic-white-child` | Overworld | `#B2B8BD` | `#868D92` | `#B1C5CD` | `#444E52` | `#C0CDCF` | `#AABBBE` |
+| `carving/prismatic-yellow` | Overworld | `#B8AB78` | `#8E804C` | `#D1B655` | `#564810` | `#D0BF5E` | `#C8AC45` |
+| `carving/prismatic-yellow-child` | Overworld | `#AEA673` | `#847C47` | `#C0AF4D` | `#4D440A` | `#C2BC5E` | `#BBA945` |
+| `carving/prismatic-black` | Underworld | `#10161A` | `#111117` | `#5A9196` | `#27464B` | `#6E8588` | `#7D9298` |
+| `carving/prismatic-black-child` | Underworld | `#131B20` | `#0D0C12` | `#507983` | `#264147` | `#728588` | `#778D90` |
+| `carving/prismatic-blue` | Underworld | `#131B20` | `#1A2950` | `#538089` | `#28444B` | `#5D6E73` | `#71868B` |
+| `carving/prismatic-blue-child` | Underworld | `#10171C` | `#1A224B` | `#629596` | `#28424B` | `#6B8082` | `#7C9295` |
+| `carving/prismatic-brown` | Underworld | `#10191C` | `#3D2919` | `#67959F` | `#294346` | `#617176` | `#748B8E` |
+| `carving/prismatic-brown-child` | Underworld | `#121B1F` | `#372413` | `#699B9E` | `#22383C` | `#6D8084` | `#6E8385` |
+| `carving/prismatic-cyan` | Underworld | `#10171B` | `#104040` | `#567E80` | `#273C41` | `#5B696D` | `#798D94` |
+| `carving/prismatic-cyan-child` | Underworld | `#11191C` | `#083A3E` | `#578182` | `#294347` | `#5B6B70` | `#6E8487` |
+| `carving/prismatic-gray` | Underworld | `#131B20` | `#30363B` | `#508486` | `#253B3D` | `#667C7E` | `#76888E` |
+| `carving/prismatic-gray-child` | Underworld | `#0F161A` | `#2B3136` | `#57878C` | `#21383C` | `#6B7B80` | `#6D8187` |
+| `carving/prismatic-green` | Underworld | `#141B1F` | `#1F3720` | `#4D7A81` | `#273D43` | `#5C6E72` | `#708386` |
+| `carving/prismatic-green-child` | Underworld | `#10151A` | `#17321E` | `#598389` | `#213A3F` | `#5D7073` | `#708086` |
+| `carving/prismatic-light-blue` | Underworld | `#121C20` | `#1B4557` | `#577A83` | `#263F48` | `#5D6B6F` | `#6A7B7E` |
+| `carving/prismatic-light-blue-child` | Underworld | `#0F171B` | `#193F53` | `#5E888D` | `#274249` | `#6B7A80` | `#74878B` |
+| `carving/prismatic-light-gray` | Underworld | `#10161A` | `#4A5156` | `#537982` | `#21393E` | `#728389` | `#657A7C` |
+| `carving/prismatic-light-gray-child` | Underworld | `#11191E` | `#454B50` | `#6995A0` | `#21363D` | `#6E8387` | `#73848A` |
+| `carving/prismatic-lime` | Underworld | `#10181C` | `#3D4B26` | `#65969F` | `#20363D` | `#5A6A6E` | `#7B9496` |
+| `carving/prismatic-lime-child` | Underworld | `#10181C` | `#344624` | `#608D99` | `#2C4349` | `#728789` | `#7C9597` |
+| `carving/prismatic-magenta` | Underworld | `#10171A` | `#4A2145` | `#568187` | `#243E40` | `#6B7F82` | `#67787D` |
+| `carving/prismatic-magenta-child` | Underworld | `#131A1E` | `#461B3C` | `#55868A` | `#244042` | `#5A696F` | `#6F8588` |
+| `carving/prismatic-orange` | Underworld | `#10181D` | `#5A3117` | `#669598` | `#25383D` | `#6E8386` | `#71838A` |
+| `carving/prismatic-orange-child` | Underworld | `#10181C` | `#522E0D` | `#608E96` | `#283F46` | `#6F8489` | `#6F8788` |
+| `carving/prismatic-pink` | Underworld | `#111A20` | `#613645` | `#5F9093` | `#2A3F47` | `#5E7072` | `#798F96` |
+| `carving/prismatic-pink-child` | Underworld | `#141B20` | `#5C303C` | `#56848B` | `#2B4249` | `#6B7D83` | `#6F8288` |
+| `carving/prismatic-purple` | Underworld | `#111B1F` | `#36234C` | `#609094` | `#264047` | `#65797D` | `#697A7E` |
+| `carving/prismatic-purple-child` | Underworld | `#10171B` | `#341D44` | `#5F8890` | `#253C43` | `#5F7076` | `#667679` |
+| `carving/prismatic-red` | Underworld | `#0F161A` | `#4A191A` | `#59858F` | `#29444A` | `#67787D` | `#6C8082` |
+| `carving/prismatic-red-child` | Underworld | `#10171B` | `#441410` | `#507D81` | `#243A40` | `#6B7C83` | `#768B8E` |
+| `carving/prismatic-white` | Underworld | `#11191C` | `#626A6F` | `#5D8C8E` | `#254247` | `#5A6B6F` | `#667A7D` |
+| `carving/prismatic-white-child` | Underworld | `#0F171B` | `#5D6469` | `#6B9EA1` | `#23393C` | `#6F8086` | `#7D9096` |
+| `carving/prismatic-yellow` | Underworld | `#111A1E` | `#564921` | `#639195` | `#284448` | `#5F7275` | `#7E9296` |
+| `carving/prismatic-yellow-child` | Underworld | `#141B20` | `#4E451C` | `#648F9B` | `#223B42` | `#5A696E` | `#7C9597` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/prismatic-black`, `carving/prismatic-black-child` | Rocks | `procedural/rocks/prismatic/black-spikes`, `procedural/rocks/prismatic/black-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/black-shards`, `procedural/crystals/prismatic/black-prisms` |
+|  | Remains | `procedural/remains/charred-spine` |
+| `carving/prismatic-blue`, `carving/prismatic-blue-child` | Rocks | `procedural/rocks/prismatic/blue-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/blue-prisms`, `procedural/crystals/prismatic/blue-shards` |
+| `carving/prismatic-brown`, `carving/prismatic-brown-child` | Undergrowth | `procedural/undergrowth/cave/fungus-stump` |
+|  | Rocks | `procedural/rocks/prismatic/brown-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/brown-shards`, `procedural/crystals/prismatic/brown-prisms` |
+| `carving/prismatic-cyan`, `carving/prismatic-cyan-child` | Crystals | `procedural/crystals/prismatic/cyan-shards`, `procedural/crystals/prismatic/cyan-prisms` |
+| `carving/prismatic-gray`, `carving/prismatic-gray-child` | Rocks | `procedural/rocks/prismatic/gray-spikes`, `procedural/rocks/prismatic/gray-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/gray-prisms` |
+| `carving/prismatic-green`, `carving/prismatic-green-child` | Undergrowth | `procedural/undergrowth/cave/green-fiddleheads`, `procedural/undergrowth/cave/moss-pillows` |
+|  | Rocks | `procedural/rocks/prismatic/green-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/green-shards`, `procedural/crystals/prismatic/green-prisms` |
+| `carving/prismatic-light-blue`, `carving/prismatic-light-blue-child` | Rocks | `procedural/rocks/prismatic/light-blue-rubble` |
+|  | Formations | `procedural/formations/ice/`: `cave-iceberg`, `cave-ice-fissure`, `cave-ice-spiral`, `cave-ice-overhang`, `cave-ice-arch`, `ice-needle`, `cave-ice-shard-fan`, `hanging-ice-needle` |
+|  | Crystals | `procedural/crystals/prismatic/light-blue-shards` |
+| `carving/prismatic-light-gray`, `carving/prismatic-light-gray-child` | Rocks | `procedural/rocks/prismatic/light-gray-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/light-gray-shards`, `procedural/crystals/prismatic/light-gray-prisms` |
+| `carving/prismatic-lime`, `carving/prismatic-lime-child` | Undergrowth | `procedural/undergrowth/cave/lime-fiddleheads` |
+|  | Rocks | `procedural/rocks/prismatic/lime-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/lime-shards`, `procedural/crystals/prismatic/lime-prisms` |
+| `carving/prismatic-magenta`, `carving/prismatic-magenta-child` | Rocks | `procedural/rocks/prismatic/magenta-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/magenta-shards`, `procedural/crystals/prismatic/magenta-prisms` |
+| `carving/prismatic-orange`, `carving/prismatic-orange-child` | Rocks | `procedural/rocks/prismatic/orange-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/orange-prisms`, `procedural/crystals/prismatic/orange-shards` |
+| `carving/prismatic-pink`, `carving/prismatic-pink-child` | Undergrowth | `procedural/undergrowth/cave/pink-fiddleheads` |
+|  | Rocks | `procedural/rocks/prismatic/pink-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/pink-shards` |
+| `carving/prismatic-purple`, `carving/prismatic-purple-child` | Crystals | `procedural/crystals/prismatic/purple-shards`, `procedural/crystals/prismatic/purple-prisms`; `procedural/crystals/geodes/geode` |
+| `carving/prismatic-red`, `carving/prismatic-red-child` | Rocks | `procedural/rocks/prismatic/red-spikes`, `procedural/rocks/prismatic/red-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/red-shards`, `procedural/crystals/prismatic/red-prisms` |
+| `carving/prismatic-white`, `carving/prismatic-white-child` | Rocks | `procedural/rocks/prismatic/white-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/white-prisms`, `procedural/crystals/prismatic/white-shards` |
+| `carving/prismatic-yellow`, `carving/prismatic-yellow-child` | Rocks | `procedural/rocks/prismatic/yellow-rubble` |
+|  | Crystals | `procedural/crystals/prismatic/yellow-prisms`, `procedural/crystals/prismatic/yellow-shards` |
 
 ## Paired treatment
 
-The green caves use moss and terracotta with scattered slime on the floor at a chance of `0.006`. Blue uses glazed terracotta and pink uses white terracotta as a lighter accent in Overworld.
+In Overworld the green caves mix moss and green terracotta, with scattered slime blocks on the floor. Blue adds glazed terracotta, and pink uses white terracotta as a lighter accent.
 
-Overworld members use ordinary stone/deepslate cave foundations and their named color through concrete, concrete powder, terracotta, glass or related accents. Underworld members retain the corresponding color identity while replacing the foundation and decorations with Nether-native blackstone, basalt, magma, glowstone, quartz and pack-specific Underworld objects. Each Underworld root also declares Nether cave spawners and a custom registered Nether biome treatment.
+Overworld builds the floor, walls and ceiling of each cave from blocks in its own color, such as concrete powder, terracotta and wool. Underworld uses Nether blocks close to that color: warped wart blocks for green and light blue, nether wart blocks for magenta, nether bricks for red. Each Underworld root also declares Nether cave spawners.
 
 Each root owns one matching `-child` key. Those 16 child-only patches inherit the family identity and are selected only through their corresponding parent; none occupies another region slot.
 

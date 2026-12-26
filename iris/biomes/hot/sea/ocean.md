@@ -2,7 +2,7 @@
 title: "Hot Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for hot/sea/ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` | `1/1` |
-| Underworld | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` | `1/1` |
+| Overworld | `hot` (1/2 slots; region rarity 3, weight `1/3`) | `1` | `1/1` |
+| Underworld | `hot` (1/2 slots; region rarity 3, weight `1/3`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -27,11 +27,34 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:red_sand`, `minecraft:smooth_red_sandstone`, and 3 more. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:kelp_plant`, `minecraft:fire_coral`, `minecraft:dead_fire_coral`, `minecraft:fire_coral_fan`, `minecraft:sea_pickle`. Object set: `clutter/bomb1`.
+Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:smooth_sandstone`, `minecraft:red_sand`, `minecraft:smooth_red_sandstone`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:kelp_plant`, `minecraft:fire_coral`, `minecraft:dead_fire_coral`, `minecraft:fire_coral_fan`, `minecraft:sea_pickle`. Registered biome: `overworld:hot_sea_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`, `minecraft:blackstone_slab`, `minecraft:air`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`, `minecraft:air`. Object set: `underworld/basalt/clutter/bomb1`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_hot_sea_ocean_37d323ad`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:lava`, `minecraft:glowstone`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_hot_sea_ocean_37d323ad`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `hot/sea/ocean` | Overworld | `#90C7DD` | `#E1DBC5` | `#45B3BF` | `#155D64` | `#ACB165` | `#909E54` |
+| `hot/sea/ocean-cliffs` | Overworld | `#8FC3DD` | `#E1D6C2` | `#2799AC` | `#004E5A` | `#ABAD60` | `#8F9A4F` |
+| `hot/sea/ocean` | Underworld | `#191515` | `#426873` | `#D05629` | `#4E1D14` | `#665854` | `#746864` |
+| `hot/sea/ocean-cliffs` | Underworld | `#171313` | `#426775` | `#B44313` | `#5E291B` | `#564C48` | `#726863` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `hot/sea/ocean` | Rocks | `procedural/rocks/seabed/seabed-stones` |
+|  | Reef | `procedural/reef/coral-head`, `procedural/reef/table-coral` |
+|  | Wrecks and sunken ruins | `procedural/shipwrecks/sunken-junk`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/warm-town`, `procedural/sunken-ruins/warm-hamlet` |
+| `hot/sea/ocean-cliffs` | Rocks | `procedural/rocks/seabed/black-smoker`, `procedural/rocks/seabed/seabed-stones` |
+|  | Reef | `procedural/reef/tube-sponge` |
 
 ## Child and floating variants
 
@@ -39,7 +62,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `hot/sea/ocean-cliffs` | Child-only | Hot Ocean Cliffs; `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`, and 3 more | Underworld Hot Ocean Cliffs; `minecraft:blackstone`, `minecraft:gravel`, `minecraft:smooth_basalt` |
+| `hot/sea/ocean-cliffs` | Child-only | Hot Ocean Cliffs; `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt` | Underworld Hot Ocean Cliffs; `minecraft:blackstone`, `minecraft:gravel` |
 
 ## Inspect it in game
 

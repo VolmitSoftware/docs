@@ -2,7 +2,7 @@
 title: "Biome Atlas — Magnetics Plains"
 description: "Iris biome atlas entry for magnetics/plains in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,39 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope <= 4: `minecraft:grass_block`, `minecraft:moss_block`; 1-3 block(s): `minecraft:dirt`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`; 3-6 block(s): `minecraft:mossy_cobblestone`, `minecraft:cobblestone`, `minecraft:stone`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`, `minecraft:deepslate`, `minecraft:cobblestone`. Wall palette: `minecraft:mossy_cobblestone`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:moss_block`.
-- **Content:** 1 object placement rule(s) drawing from 12 object key(s), including `trees/oak/antioch1`, `trees/oak/antioch2`, `trees/oak/antioch4`, `trees/oak/antioch5`, `trees/oak/antioch6`, `trees/oak/antioch7`, `trees/oak/antioch8`, and 5 more. 2 decorator rule(s) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `magnetics_plains`.
+- **Surface:** 1 block at slope <= 4: `minecraft:grass_block`, `minecraft:moss_block`; 1-3 blocks: `minecraft:dirt`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`; 3-6 blocks: `minecraft:mossy_cobblestone`, `minecraft:cobblestone`, `minecraft:stone`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`, `minecraft:deepslate`, `minecraft:cobblestone`. Wall palette: `minecraft:mossy_cobblestone`, `minecraft:cobblestone`, `minecraft:stone`, `minecraft:moss_block`.
+- **Ground cover:** `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:pointed_dripstone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_magnetics_plains_af987ab6`.
-- **Surface:** 1 block(s) at slope <= 4: `minecraft:basalt`, `minecraft:nether_wart_block`; 1-3 block(s): `minecraft:blackstone`; 3-6 block(s): `minecraft:blackstone`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:nether_wart_block`.
-- **Content:** 1 object placement rule(s) drawing from 12 object key(s), including `underworld/basalt/trees/oak/antioch1`, `underworld/basalt/trees/oak/antioch2`, `underworld/basalt/trees/oak/antioch4`, `underworld/basalt/trees/oak/antioch5`, `underworld/basalt/trees/oak/antioch6`, `underworld/basalt/trees/oak/antioch7`, `underworld/basalt/trees/oak/antioch8`, and 5 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
+- **Surface:** 1 block at slope <= 4: `minecraft:basalt`, `minecraft:nether_wart_block`; 1-3 blocks: `minecraft:blackstone`; 3-6 blocks: `minecraft:blackstone`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:nether_wart_block`.
+- **Ground cover:** `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:red_mushroom`, `minecraft:fire`, `minecraft:pointed_dripstone`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#9FA7D7` | `#C5BFE2` | `#6985C0` | `#2D3F66` | `#6AB08B` | `#4D9E83` |
+| Underworld | `#161313` | `#505A7B` | `#BF5128` | `#4C1D13` | `#594C49` | `#635A57` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `magnetics/plains` | Trees | `procedural/trees/magnetics/arc-oak`, `procedural/trees/magnetics/parted-oak` |
+|  | Undergrowth | `procedural/undergrowth/magnetics/filing-bush` |
+|  | Rocks | `procedural/rocks/woodland/fieldstones`; `procedural/rocks/magnetic/ferro-bloom` |
+| `magnetics/plains` islands | Trees | `procedural/trees/mushroom/`: `fly-agaric`, `bonnet-tuft`, `puffball`, `sea-bell`; `procedural/trees/magnetics/parted-oak` |
+|  | Undergrowth | `procedural/undergrowth/magnetics/filing-bush` |
 
 ## Children
 

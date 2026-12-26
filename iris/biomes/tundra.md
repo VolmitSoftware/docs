@@ -2,7 +2,7 @@
 title: "Tundra Biomes"
 description: "Navigation for the built-in tundra biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, tundra"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,7 +22,7 @@ This family has **10 child-only reachable variants**. Those variants are documen
 | [Forest](/iris/biomes/tundra/forest) | `tundra/forest` | Land | Forests, Tundra |
 | [Frosted Peaks](/iris/biomes/tundra/frosted-peaks) | `tundra/frosted-peaks` | Land | Tundra |
 | [Magic Forest](/iris/biomes/tundra/magic-forest) | `tundra/magic-forest` | Land | Tundra |
-| [Mountains](/iris/biomes/tundra/mountains) | `tundra/mountains` | Land | Tundra (×2) |
+| [Mountains](/iris/biomes/tundra/mountains) | `tundra/mountains` | Land | Tundra |
 | [Mountains Extended Cliffs](/iris/biomes/tundra/mountains-extended-cliffs) | `tundra/mountains-extended-cliffs` | Land | Tundra |
 | [Redwood Forest](/iris/biomes/tundra/redwood-forest) | `tundra/redwood-forest` | Land | Forests, Tundra |
 | [Sea / Lake](/iris/biomes/tundra/sea/lake) | `tundra/sea/lake` | Sea | Tundra |

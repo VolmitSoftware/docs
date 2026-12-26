@@ -2,7 +2,7 @@
 title: "Tropical Submerged Volcanic — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for tropical/submerged-volcanic"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,8 +16,8 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `tropical` (1/7 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
-| Underworld | `tropical` (1/7 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Overworld | `tropical` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
+| Underworld | `tropical` (1/5 slots; region rarity 2, weight `1/2`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -29,11 +29,29 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Tropical ecology](/iris/biomes/tropical#ecology).
 
-Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:basalt`, `minecraft:magma_block`, `minecraft:tuff`, `minecraft:stone`, `minecraft:andesite`, `minecraft:blackstone_slab`, `minecraft:air`.
+Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:basalt`, `minecraft:magma_block`, `minecraft:tuff`, `minecraft:stone`, `minecraft:andesite`. Decorator blocks: `minecraft:basalt`, `minecraft:magma_block`, `minecraft:dead_fire_coral_fan`, `minecraft:seagrass`. Registered biome: `overworld:tropical_submerged_volcanic`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:magma_block`, `minecraft:blackstone`, `minecraft:blackstone_slab`, `minecraft:air`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_tropical_submerged_volcanic_7c74bd5e`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:basalt`, `minecraft:magma_block`, `minecraft:blackstone`. Decorator blocks: `minecraft:basalt`, `minecraft:magma_block`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_tropical_submerged_volcanic_7c74bd5e`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#BCA193` | `#D4B8A1` | `#407373` | `#274748` | `#8D9157` | `#737E46` |
+| Underworld | `#181414` | `#475F65` | `#B25318` | `#5A1C12` | `#574C49` | `#6F6360` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/seabed/black-smoker`; `procedural/rocks/volcanic/basalt-columns` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-junk`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/warm-hamlet` |
 
 ## Child and floating variants
 

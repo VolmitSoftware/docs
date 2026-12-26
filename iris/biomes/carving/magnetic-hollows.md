@@ -2,7 +2,7 @@
 title: "Magnetic Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/magnetic-hollows"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -54,11 +54,29 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:calcite`, `minecraft:amethyst_block`, `minecraft:stone`, `minecraft:deepslate`. Decorator blocks: `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`, `minecraft:amethyst_cluster`. Object set: `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/rock1`, `clutter/rock2`, and 10 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:calcite`, `minecraft:amethyst_block`, `minecraft:deepslate`, `minecraft:stone`. Decorator blocks: `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`, `minecraft:amethyst_cluster`. Registered biome: `overworld:carving_magnetic_hollows`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:netherrack`, `minecraft:soul_soil`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/basalt/clutter/rock1`, `underworld/basalt/clutter/rock2`, `underworld/basalt/clutter/rock3`, `underworld/basalt/clutter/boulder1`, `underworld/basalt/clutter/boulder2`, `underworld/basalt/clutter/boulder3`, `underworld/basalt/clutter/boulder4`, and 8 more.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:netherrack`, `minecraft:soul_soil`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Registered biome: `underworld:underworld_carving_magnetic_hollows`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#717595` | `#404564` | `#59699D` | `#1A2343` | `#699176` | `#507D67` |
+| Underworld | `#16151C` | `#413851` | `#A54A28` | `#421201` | `#5D4E4E` | `#695958` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/magnetic/ferro-bloom`; `procedural/rocks/cavern/stone-rubble` |
+| Crystals | `procedural/crystals/geodes/great-geode` |
 
 ## Child and floating variants
 

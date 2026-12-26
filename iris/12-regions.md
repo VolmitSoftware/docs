@@ -271,11 +271,11 @@ Path in the bundled pack: `packs/overworld/regions/temperate.json`.
 | `shoreHeightMin` / `Max` / `Zoom` | `1` / `5.2` / `1.14` | Noticeably wide beaches with rapidly varying width. |
 | `loot` | mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food` | |
 | `caves` | `noise/shared/shallow/sealed-tunnels`, `shapes/passages/foothills` | One noise profile and one tunnel design. |
-| `structures` | 10 placements, from `generated-sites` to `generated-ruins` | The camps, towns, castles, crypts and dungeons of [46 - Built-In Pack Structures](/iris/46-overworld-structures). |
+| `structures` | 19 placements, from `generated-sites` to `generated-buried-streets` | The camps, towns, castles, crypts and dungeons of [46 - Built-In Pack Structures](/iris/46-overworld-structures). |
 
 The file sets no `objects`, `entitySpawners`, `effects`, `ores` or `deposits`. Those live on the biomes and the dimension.
 
-Region keys listed by the bundled overworld dimension: `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics`.
+Region keys listed by the bundled overworld dimension: `frozen`, `hot`, `terralost`, `mushroom`, `forests`, `tundra`, `magnetics`, `temperate`, `estranged`, `tropical`, `swamp`, `prismatics`, `fallen-lands`.
 
 ## Placement rules
 

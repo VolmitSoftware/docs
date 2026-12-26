@@ -2,7 +2,7 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-12-24T16:25:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -33,12 +33,6 @@ Tunnel width and height, chamber size and height, and approximate pillar spacing
 | Shape | Tunnel | Chamber | Pillars |
 |---|---|---|---|
 | `shapes/stone/terraced-gardens` | 6–8 × 4 | 54 × 17 | Continuous, thickness 6, spacing 22 |
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `carving/travertine-gardens` uses `procedural/formations/carving/travertine-banks`, `procedural/formations/carving/travertine-pendants`, `procedural/fungi/carving/bank-fungi`, `procedural/fungi/carving/small-bank-fungi`, `procedural/crystals/carving/calcite-blossoms`.
 
 ## Selection and shape
 
@@ -106,3 +100,22 @@ On Bukkit-family servers:
 ```
 
 Generate fresh chunks to see the configured room. See [Authored Subterrain Features](/iris/15b-subterrain-features) for room settings and [Procedural Objects](/iris/17-procedural-objects) for formation settings.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#A0B8B3` | `#A7B69A` | `#4AA6A4` | `#284D45` | `#6D9445` | `#80A152` |
+| Underworld | `#111820` | `#255B58` | `#AB592E` | `#583027` | `#6D9445` | `#80A152` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Fungi | `procedural/fungi/carving/bank-fungi`, `procedural/fungi/carving/small-bank-fungi` |
+| Formations | `procedural/formations/carving/travertine-banks`, `procedural/formations/carving/travertine-pendants` |
+| Crystals | `procedural/crystals/carving/calcite-blossoms` |

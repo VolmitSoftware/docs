@@ -2,7 +2,7 @@
 title: "Biome Atlas — Alpine Highlands"
 description: "Iris biome atlas entry for terralost/alpine-highlands in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,38 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:taiga`; custom identities `terralost_alpine_highlands1`, `terralost_alpine_highlands2`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:stone`, `minecraft:coarse_dirt`, `minecraft:diorite`; 2-4 block(s): `minecraft:dirt`; 1 block(s): `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
-- **Content:** 5 object placement rule(s) drawing from 38 object key(s), including `clutter/boulder1`, `clutter/boulder2`, `clutter/boulder3`, `clutter/boulder4`, `clutter/boulder5`, `clutter/boulder6`, `clutter/boulder7`, and 31 more. 2 decorator rule(s) using `minecraft:cornflower`, `minecraft:tall_grass`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:taiga`; custom identities `terralost_alpine_highlands_1`, `terralost_alpine_highlands_2`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:stone`, `minecraft:coarse_dirt`, `minecraft:diorite`; 2-4 blocks: `minecraft:dirt`; 1 block: `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:large_fern`, `minecraft:tall_grass`, `minecraft:bush`, `minecraft:cornflower`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:sweet_berry_bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:soul_sand_valley`; native-structure derivative `minecraft:soul_sand_valley`; custom identities `underworld_terralost_alpine_highlands_485bb1e4`.
-- **Surface:** 1 block(s): `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:quartz_block`; 2-4 block(s): `minecraft:soul_soil`; 1 block(s): `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
-- **Content:** 5 object placement rule(s) drawing from 38 object key(s), including `underworld/soul/clutter/boulder1`, `underworld/soul/clutter/boulder2`, `underworld/soul/clutter/boulder3`, `underworld/soul/clutter/boulder4`, `underworld/soul/clutter/boulder5`, `underworld/soul/clutter/boulder6`, `underworld/soul/clutter/boulder7`, and 31 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:soul_fire`, `minecraft:nether_sprouts`.
+- **Surface:** 1 block: `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:quartz_block`; 2-4 blocks: `minecraft:soul_soil`; 1 block: `minecraft:basalt`. Wall palette: `minecraft:quartz_block`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:soul_fire`, `minecraft:wither_rose`.
 - **Entity spawners:** `nether/surface/soul-sand-valley`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `terralost_alpine_highlands_1` | `#9ABAE4` | `#C0D8EE` | `#5C9CB4` | `#27505F` | `#87B250` | `#6A994A` |
+| Overworld, `terralost_alpine_highlands_2` | `#91B8E3` | `#B9D5EA` | `#5298AA` | `#214E59` | `#6EAF5B` | `#539556` |
+| Underworld | `#0F171A` | `#204C49` | `#598185` | `#293E45` | `#5C7072` | `#657679` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/terralost/upturned-fir`, `procedural/trees/terralost/young-upturned-fir`, `procedural/trees/terralost/silver-snag` |
+| Undergrowth | `procedural/undergrowth/mountain/heath-cushions`, `procedural/undergrowth/mountain/gorse`; `procedural/undergrowth/tundra/jagged-stump`; `procedural/undergrowth/temperate/pumpkin-patch` |
+| Rocks | `procedural/rocks/highland/tor` |
 
 ## Children
 

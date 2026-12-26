@@ -2,7 +2,7 @@
 title: "Polarity Grotto — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/polarity-grotto"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -48,11 +48,29 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:mossy_cobblestone`, `minecraft:stone`. Object set: `clutter/shrub1`, `clutter/shrub2`, `clutter/shrub3`, `clutter/oakshrub1`, `clutter/oakshrub2`, `clutter/oakshrub3`, `clutter/rock1`, `clutter/rock2`, and 4 more.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:moss_block`, `minecraft:rooted_dirt`, `minecraft:andesite`, `minecraft:tuff`, `minecraft:mossy_cobblestone`, `minecraft:stone`. Registered biome: `overworld:carving_polarity_grotto`.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:blackstone`. Object set: `underworld/warped/clutter/shrub1`, `underworld/warped/clutter/shrub2`, `underworld/warped/clutter/shrub3`, `underworld/warped/clutter/shrub4`, `underworld/warped/clutter/shrub5`, `underworld/warped/clutter/shrub6`, `underworld/warped/clutter/rock1`, `underworld/warped/clutter/rock2`, and 3 more.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:basalt`, `minecraft:blackstone`. Registered biome: `underworld:underworld_carving_polarity_grotto`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#578082` | `#255050` | `#337D8A` | `#022D34` | `#63946C` | `#497F5D` |
+| Underworld | `#031A1C` | `#02353A` | `#307672` | `#022B29` | `#467D76` | `#50867C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Undergrowth | `procedural/undergrowth/cave/green-fiddleheads`, `procedural/undergrowth/cave/moss-pillows` |
+| Rocks | `procedural/rocks/magnetic/ferro-bloom` |
 
 ## Child and floating variants
 

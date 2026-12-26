@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Purple"
 description: "Iris biome atlas entry for prismatics/purple in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; no custom or scatter identities.
-- **Surface:** 2-3 block(s): `minecraft:purple_concrete_powder`; 4-8 block(s): `minecraft:purple_concrete`. Wall palette: `minecraft:purple_concrete`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `clutter/concretelith1`, `clutter/concretelith2`, `clutter/concretelith3`, `clutter/concretelith4`, `clutter/concretelith5`, `clutter/concretelith6`, `clutter/concretelith7`, and 27 more.
+- **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_purple`.
+- **Surface:** 2-4 blocks: `minecraft:purple_concrete_powder`; 1 block: `minecraft:purple_stained_glass`; 2-4 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_glazed_terracotta`; 1-3 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_stained_glass`. Wall palette: `minecraft:amethyst_block`, `minecraft:purple_stained_glass`.
+- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:purple_candle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_purple_8469ffce`.
-- **Surface:** 2-3 block(s): `minecraft:crying_obsidian`; 4-8 block(s): `minecraft:crying_obsidian`. Wall palette: `minecraft:crying_obsidian`.
-- **Content:** 5 object placement rule(s) drawing from 34 object key(s), including `underworld/basalt/clutter/concretelith1`, `underworld/basalt/clutter/concretelith2`, `underworld/basalt/clutter/concretelith3`, `underworld/basalt/clutter/concretelith4`, `underworld/basalt/clutter/concretelith5`, `underworld/basalt/clutter/concretelith6`, `underworld/basalt/clutter/concretelith7`, and 27 more. 1 decorator rule(s) (1 shared snippet reference(s)).
+- **Surface:** 2-4 blocks: `minecraft:crying_obsidian`; 1 block: `minecraft:purple_stained_glass`; 2-4 blocks: `minecraft:amethyst_block`, `minecraft:crying_obsidian`; 1-2 blocks: `minecraft:purple_glazed_terracotta`; 1-3 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_stained_glass`. Wall palette: `minecraft:amethyst_block`, `minecraft:crying_obsidian`, `minecraft:purple_stained_glass`.
+- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:purple_candle`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#B99CDB` | `#D0B7E3` | `#7D54AD` | `#362050` | `#A67EC8` | `#8C63BB` |
+| Underworld | `#171313` | `#4C3667` | `#AB2F0C` | `#552110` | `#635651` | `#6A605D` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/prismatics/geode-tree`, `procedural/trees/prismatics/geode-sapling` |
+| Crystals | `procedural/crystals/prismatic/purple-shards`, `procedural/crystals/prismatic/purple-prisms` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain"
 description: "Iris biome atlas entry for mountain/mountain in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,18 +45,43 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:windswept_hills`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-3 block(s): `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 5 more.
+- **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:windswept_hills`; custom identities `mountain_mountain`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:grass_block`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-3 blocks: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:blue_orchid`, `minecraft:cornflower`, `minecraft:leaf_litter`, `minecraft:bush`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_mountain_mountain_ae24f48c`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:basalt`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-3 block(s): `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`; 6-18 block(s): `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:basalt`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-3 blocks: `minecraft:blackstone`, `minecraft:basalt`, `minecraft:gravel`; 6-18 blocks: `minecraft:blackstone`, `minecraft:basalt`. Wall palette: `minecraft:blackstone`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:polished_blackstone_button`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mountain/mountain` | Overworld | `#8AADDD` | `#B4CAE1` | `#6A9BA7` | `#2D4C53` | `#7EA170` | `#5D8758` |
+| `mountain/mountain-extended` | Overworld | `#95AFDB` | `#BBCCE1` | `#77A4AD` | `#355156` | `#8CA172` | `#6B8759` |
+| `mountain/mountain` | Underworld | `#1A1515` | `#495F6C` | `#B74120` | `#4E1B12` | `#59504B` | `#766B66` |
+| `mountain/mountain-extended` | Underworld | `#181414` | `#4B606B` | `#AC541F` | `#4F2313` | `#584D4A` | `#625A56` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mountain/mountain` | Undergrowth | `procedural/undergrowth/mountain/creeping-pine` |
+|  | Rocks | `procedural/rocks/highland/crag` |
+|  | Ground | `procedural/ground/scree` |
+|  | Remains | `procedural/remains/cairn` |
+| `mountain/mountain-extended` | Undergrowth | `procedural/undergrowth/mountain/heath-cushions` |
+|  | Rocks | `procedural/rocks/highland/needles`, `procedural/rocks/highland/slate-shelves` |
+|  | Ground | `procedural/ground/scree` |
 
 ## Children
 
@@ -67,8 +92,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `alpine` (26..350); combined authored contribution `26..350` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 block(s) at slope >= 3.95: `minecraft:stone`, `minecraft:cobblestone`; 1 block(s) at slope 0-4: `minecraft:grass_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, `minecraft:oxeye_daisy`, and 4 more.
-- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-2.6: `minecraft:basalt`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 block(s) at slope >= 3.95: `minecraft:blackstone`; 1 block(s) at slope 0-4: `minecraft:basalt`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`, `minecraft:air`.
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block at slope <= 2.6: `minecraft:grass_block`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 blocks at slope >= 3.95: `minecraft:stone`, `minecraft:cobblestone`; 1 block at slope <= 4: `minecraft:grass_block`; 3 blocks at slope <= 3: `minecraft:dirt`; ground cover `minecraft:short_grass`, `minecraft:short_dry_grass`, `minecraft:allium`, `minecraft:white_tulip`, `minecraft:stone_button`.
+- **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block at slope <= 2.6: `minecraft:basalt`; 2-4 blocks at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 blocks at slope >= 3.95: `minecraft:blackstone`; 1 block at slope <= 4: `minecraft:basalt`; 3 blocks at slope <= 3: `minecraft:blackstone`; ground cover `minecraft:warped_roots`, `minecraft:bone_block`, `minecraft:fire`.
 
 Direct-root children continue on their own pages: [`mountain/cliffs`](/iris/biomes/mountain/cliffs).
 

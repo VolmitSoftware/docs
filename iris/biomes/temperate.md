@@ -2,7 +2,7 @@
 title: "Temperate Biomes"
 description: "Navigation for the built-in temperate biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biomes, overworld, underworld, temperate"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,10 +43,10 @@ Overworld land and water biomes inherit native spawn tables from their configure
 | [Reaching Forest Violet](/iris/biomes/temperate/reaching-forest-violet) | `temperate/reaching-forest-violet` | Land | Forests |
 | [Roughplains](/iris/biomes/temperate/roughplains) | `temperate/roughplains` | Land | Temperate |
 | [Sakura Forest](/iris/biomes/temperate/sakura-forest) | `temperate/sakura-forest` | Land | Temperate |
-| [Sea / Ocean](/iris/biomes/temperate/sea/ocean) | `temperate/sea/ocean` | Sea | Estranged, Magnetics, Temperate |
-| [Sea / Ocean Deep](/iris/biomes/temperate/sea/ocean-deep) | `temperate/sea/ocean-deep` | Sea | Estranged, Magnetics, Temperate |
+| [Sea / Ocean](/iris/biomes/temperate/sea/ocean) | `temperate/sea/ocean` | Sea | Estranged, Temperate, The Magnetics |
+| [Sea / Ocean Deep](/iris/biomes/temperate/sea/ocean-deep) | `temperate/sea/ocean-deep` | Sea | Estranged, Temperate, The Magnetics |
 | [Shattered Plains](/iris/biomes/temperate/shattered-plains) | `temperate/shattered-plains` | Land | Temperate |
-| [Shorelines](/iris/biomes/shorelines) | `temperate/shore/beach` | Shore | Estranged, Forests, Magnetics, Temperate |
+| [Shorelines](/iris/biomes/shorelines) | `temperate/shore/beach` | Shore | Estranged, Forests, Temperate, The Magnetics |
 | [Shorelines](/iris/biomes/shorelines) | `temperate/shore/oak-beach` | Shore | Estranged, Forests, Temperate |
 | [Stranged Plains](/iris/biomes/temperate/stranged-plains) | `temperate/stranged-plains` | Land | Temperate |
 | [Wilds](/iris/biomes/temperate/wilds) | `temperate/wilds` | Land | Temperate |

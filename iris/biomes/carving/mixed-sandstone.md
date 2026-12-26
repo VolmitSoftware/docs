@@ -2,7 +2,7 @@
 title: "Sandstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mixed-sandstone"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,11 +46,30 @@ No surface generator band is declared; this biome supplies biome treatment to an
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, and 1 more. Decorator blocks: `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:dead_bush`. Object set: `clutter/rdesertpost1`, `clutter/rdesertpost2`, `clutter/rdesertpost3`, `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/rock1`, `clutter/rock2`, and 5 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:red_sandstone`, `minecraft:smooth_red_sandstone`, `minecraft:cut_sandstone`, and 1 more. Decorator blocks: `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:dead_bush`. Registered biome: `overworld:carving_mixed_sandstone`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:nether_sprouts`. Object set: `underworld/soul/clutter/rdesertpost1`, `underworld/soul/clutter/rdesertpost2`, `underworld/soul/clutter/rdesertpost3`, `underworld/soul/clutter/desertpost1`, `underworld/soul/clutter/desertpost2`, `underworld/soul/clutter/desertpost3`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, and 5 more. Custom registered biome id: `underworld_carving_mixed_sandstone_84ec6aac`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:nether_sprouts`. Registered biome: `underworld:underworld_carving_mixed_sandstone_84ec6aac`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/mixed-sandstone` | Overworld | `#AD9377` | `#7B6046` | `#5F958A` | `#153932` | `#B1A666` | `#939050` |
+| `carving/mixed-sandstone-child` | Overworld | `#A48E70` | `#735C3F` | `#548C85` | `#0D3430` | `#A6A264` | `#888B4F` |
+| `carving/mixed-sandstone` | Underworld | `#10191C` | `#285048` | `#577B82` | `#2B4448` | `#627377` | `#7F9399` |
+| `carving/mixed-sandstone-child` | Underworld | `#12191D` | `#25504A` | `#628E9A` | `#294148` | `#69797F` | `#7B8E94` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/mixed-sandstone`, `carving/mixed-sandstone-child` | Rocks | `procedural/rocks/cavern/sand-pillars`, `procedural/rocks/cavern/sandstone-rubble`, `procedural/rocks/cavern/sandstone-slab` |
 
 ## Child and floating variants
 
@@ -58,7 +77,7 @@ These variants are reached through this biome; they are not regional slots.
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/mixed-sandstone-child` | Child-only | Sandstone Cavern Child; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, and 4 more | Underworld Sandstone Cavern Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
+| `carving/mixed-sandstone-child` | Child-only | Sandstone Cavern Child; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:red_sandstone` | Underworld Sandstone Cavern Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
 
 ## Inspect it in game
 

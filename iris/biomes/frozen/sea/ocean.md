@@ -2,7 +2,7 @@
 title: "Frozen Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for frozen/sea/ocean"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,20 +12,14 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses blackstone and crying obsidian for these forms.
 
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `frozen/sea/ocean` uses `procedural/formations/ice/crooked-ice-spire`, `procedural/formations/ice/ice-shard-fan`, `procedural/formations/ice/ice-spiral`, `procedural/formations/ice/ice-overhang`, `procedural/formations/ice/snow-drift`, `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs`.
-
 ## Selection role and weight
 
 Biome and region `rarity` values contribute relative weight as `1 / rarity`; slot fractions below show this key's entries in each region role list, not a whole-world probability.
 
 | Pack | Role and regional slots | Declared biome rarity | Relative biome weight |
 |------|-------------------------|-----------------------|-----------------------|
-| Overworld | `frozen` (1/4 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
-| Underworld | `frozen` (1/4 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Overworld | `frozen` (1/2 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
+| Underworld | `frozen` (1/2 slots; region rarity 1, weight `1/1`) | `1` | `1/1` |
 
 ## Terrain and generator
 
@@ -37,11 +31,30 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 The Overworld root adds `snippet/procedural-objects/ice/ice-spires`; Underworld pairs the same role with `snippet/procedural-objects/ice/blackstone-spires`.
 
-Derivative `minecraft:frozen_ocean`; vanilla derivative `minecraft:frozen_ocean`. Primary sea palette: `minecraft:dirt`, `minecraft:gravel`, `minecraft:stone`, `minecraft:sand`, `minecraft:clay`, `minecraft:ice`, `minecraft:packed_ice`, `minecraft:blue_ice`.
+Derivative `minecraft:frozen_ocean`; vanilla derivative `minecraft:frozen_ocean`. Primary sea palette: `minecraft:dirt`, `minecraft:gravel`, `minecraft:stone`, `minecraft:sand`, `minecraft:clay`, `minecraft:ice`, `minecraft:packed_ice`, `minecraft:blue_ice`, and 1 more. Registered biome: `overworld:frozen_sea_ocean`.
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`. Entity spawners: `nether/lava`, `nether/cave`. Custom registered biome id: `underworld_frozen_sea_ocean_bdf64c5c`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary sea palette: `minecraft:blackstone`, `minecraft:gravel`, `minecraft:magma_block`. Entity spawners: `nether/lava`, `nether/cave`. Registered biome: `underworld:underworld_frozen_sea_ocean_bdf64c5c`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#ABC9DF` | `#D4E4EE` | `#4F7FAA` | `#20405B` | `#C7DBEA` | `#A6C3D4` |
+| Underworld | `#1A1616` | `#506582` | `#B04B1A` | `#4F1E15` | `#5D524E` | `#6F6661` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Formations | `procedural/formations/ice/`: `crooked-ice-spire`, `ice-shard-fan`, `ice-spiral`, `ice-overhang`, `snow-drift` |
+| Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
+| Wrecks and sunken ruins | `procedural/shipwrecks/sunken-longship`, `procedural/shipwrecks/sunken-whaler`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/cold-town`, `procedural/sunken-ruins/cold-hamlet` |
 
 ## Child and floating variants
 

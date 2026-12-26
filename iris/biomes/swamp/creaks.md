@@ -2,7 +2,7 @@
 title: "Biome Atlas — The Creaks"
 description: "Iris biome atlas entry for swamp/creaks in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,8 +15,8 @@ The percentage is this biome's weighted share after Iris selects its region and 
 
 | Pack | Region | List occurrences | Rarity divisor | Combined raw weight | Effective land-list share |
 |---|---|---:|---:|---:|---:|
-| Overworld | `swamp` (Swamp) | 1 | 15 | 0.0667 | 0.78% |
-| Underworld | `swamp` (Swamp) | 1 | 15 | 0.0667 | 0.78% |
+| Overworld | `swamp` (Swamp) | 1 | 15 | 0.0667 | 0.88% |
+| Underworld | `swamp` (Swamp) | 1 | 15 | 0.0667 | 0.88% |
 
 Each repeated entry contributes another `1 / rarity` weight.
 
@@ -42,18 +42,44 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:dark_forest`; custom identities `pale_garden1`, `pale_garden2`, `pale_garden3`, `pale_garden4`, and 2 more.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:pale_moss_block`; 2-4 block(s): `minecraft:dirt`, `minecraft:pale_moss_block`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `trees/oak/troofed1`, `trees/oak/troofed2`, `trees/oak/troofed3`, `trees/oak/troofed4`, `trees/oak/troofed5`, `trees/oak/troofed6`, `trees/oak/troofed7`, and 46 more. 5 decorator rule(s) using `minecraft:pale_oak_sapling`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:pale_moss_carpet`, `minecraft:crimson_fungus`, `minecraft:dead_bubble_coral_fan`, `minecraft:dead_tube_coral`, `minecraft:short_grass`.
+- **Minecraft identity:** derivative `minecraft:swamp`; native-structure derivative `minecraft:dark_forest`; custom identities `swamp_creaks_1`, `swamp_creaks_2`, `swamp_creaks_3`, `swamp_creaks_4`, `swamp_creaks_5`, `swamp_creaks_6`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:pale_moss_block`; 2-4 blocks: `minecraft:dirt`, `minecraft:pale_moss_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
+- **Ground cover:** `minecraft:pale_oak_sapling`, `minecraft:closed_eyeblossom`, `minecraft:open_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:pale_moss_carpet`, `minecraft:crimson_fungus`, `minecraft:dead_bubble_coral_fan`, `minecraft:dead_tube_coral`, `minecraft:short_grass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_swamp_creaks_f436feb9`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:warped_wart_block`; 2-4 block(s): `minecraft:netherrack`, `minecraft:warped_wart_block`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
-- **Content:** 8 object placement rule(s) drawing from 53 object key(s), including `underworld/warped/trees/oak/troofed1`, `underworld/warped/trees/oak/troofed2`, `underworld/warped/trees/oak/troofed3`, `underworld/warped/trees/oak/troofed4`, `underworld/warped/trees/oak/troofed5`, `underworld/warped/trees/oak/troofed6`, `underworld/warped/trees/oak/troofed7`, and 46 more. 6 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:crimson_fungus`, `minecraft:warped_wart_block`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:warped_wart_block`; 2-4 blocks: `minecraft:netherrack`, `minecraft:warped_wart_block`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:netherrack`, `minecraft:basalt`.
+- **Ground cover:** `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:crimson_fungus`, `minecraft:warped_wart_block`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld, `swamp_creaks_1` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#858687` |
+| Overworld, `swamp_creaks_2` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#7B7A7B` |
+| Overworld, `swamp_creaks_3` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#717273` |
+| Overworld, `swamp_creaks_4` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#8F8F90` |
+| Overworld, `swamp_creaks_5` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#979899` |
+| Overworld, `swamp_creaks_6` | `#333333` | `#333333` | `#373E43` | `#171C20` | `#353839` | `#A2A1A2` |
+| Underworld | `#082223` | `#0E0924` | `#27A996` | `#065958` | `#229083` | `#1F7C77` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/swamp/creaking-oak`, `procedural/trees/swamp/creaking-snag`, `procedural/trees/swamp/crooked-ink-cap` |
+| Undergrowth | `procedural/undergrowth/swamp/thorn-tangle` |
+| Rocks | `procedural/rocks/pale/split-boulder` |
+| Ground | `procedural/ground/pale-moss-bed` |
+| Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
 
 ## Children
 

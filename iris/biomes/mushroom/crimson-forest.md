@@ -2,7 +2,7 @@
 title: "Biome Atlas — Crimson Mushroom Swamp"
 description: "Iris biome atlas entry for mushroom/crimson-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,20 +43,42 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-Overworld mobs follow this biome's native derivative spawn table. See [Mushroom ecology](/iris/biomes/mushroom#ecology).
-
 - **Minecraft identity:** derivative `minecraft:crimson_forest`; native-structure derivative `minecraft:mushroom_fields`; custom identities `mushroom_crimson_forest`.
-- **Surface:** 1 block(s): `minecraft:crimson_nylium`; 8-9 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:crimson_hyphae`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`; 8-9 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:crimson_hyphae`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:red_mushroom`.
+Overworld mobs follow this biome's native derivative spawn table. See [Mushroom ecology](/iris/biomes/mushroom#ecology).
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:crimson_forest`; native-structure derivative `minecraft:crimson_forest`; custom identities `underworld_mushroom_crimson_forest_e2558e59`.
-- **Surface:** 1 block(s): `minecraft:crimson_nylium`; 8-9 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:crimson_hyphae`.
-- **Content:** 6 object placement rule(s) drawing from 27 object key(s), including `underworld/crimson/trees/mushroom/mushclut1`, `underworld/crimson/trees/mushroom/mushclut2`, `underworld/crimson/trees/mushroom/mushclut3`, `underworld/crimson/trees/mushroom/mushclut4`, `underworld/crimson/trees/mushroom/mushclut5`, `underworld/crimson/trees/mushroom/mushclut6`, `underworld/crimson/trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:crimson_nylium`; 8-9 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: `minecraft:crimson_hyphae`.
+- **Ground cover:** `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:red_mushroom`.
 - **Entity spawners:** `nether/surface/crimson-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `mushroom/crimson-forest` | Overworld | `#A96E6A` | `#9F4C4A` | `#8F3734` | `#501414` | `#973B3C` | `#893541` |
+| `mushroom/crimson-forest-extended` | Overworld | `#A16367` | `#96414A` | `#852E33` | `#4B0E14` | `#8E3642` | `#812F46` |
+| `mushroom/crimson-forest` | Underworld | `#310508` | `#3D131B` | `#D9431D` | `#7E0F1D` | `#B8373C` | `#932D44` |
+| `mushroom/crimson-forest-extended` | Underworld | `#360904` | `#2D0C00` | `#CC4333` | `#711317` | `#B73135` | `#8F1E28` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `mushroom/crimson-forest` | Trees | `procedural/trees/mushroom/crimson-stiltcap`, `procedural/trees/mushroom/crimson-veilcap`, `procedural/trees/mushroom/bleeding-tooth` |
+|  | Rocks | `procedural/rocks/mushroom/crimson-mushroom-rock`, `procedural/rocks/mushroom/crimson-boulder-nest` |
+| `mushroom/crimson-forest-extended` | Trees | `procedural/trees/mushroom/crimson-veilcap`, `procedural/trees/mushroom/bleeding-tooth`, `procedural/trees/mushroom/crimson-stiltcap` |
+|  | Rocks | `procedural/rocks/mushroom/crimson-boulder-nest` |
+|  | Remains | `procedural/remains/rising-spine` |
 
 ## Children
 
@@ -67,8 +89,8 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `ledges` (21..110); combined authored contribution `21..110` blocks relative to fluid height. `ledges` makes stacked level slabs with sudden drops.
 
-- **Overworld:** `minecraft:crimson_forest` identity; surface 1 block(s): `minecraft:crimson_nylium`; 8-9 block(s): `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 6 object placement rule(s) drawing from 27 object key(s), including `trees/mushroom/mushclut1`, `trees/mushroom/mushclut2`, `trees/mushroom/mushclut3`, `trees/mushroom/mushclut4`, `trees/mushroom/mushclut5`, `trees/mushroom/mushclut6`, `trees/mushroom/mushclut7`, and 20 more. 3 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`.
-- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block(s): `minecraft:crimson_nylium`; 8-9 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 6 object placement rule(s) drawing from 27 object key(s), including `underworld/crimson/trees/mushroom/mushclut1`, `underworld/crimson/trees/mushroom/mushclut2`, `underworld/crimson/trees/mushroom/mushclut3`, `underworld/crimson/trees/mushroom/mushclut4`, `underworld/crimson/trees/mushroom/mushclut5`, `underworld/crimson/trees/mushroom/mushclut6`, `underworld/crimson/trees/mushroom/mushclut7`, and 20 more. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:air`.
+- **Overworld:** `minecraft:crimson_forest` identity; surface 1 block: `minecraft:crimson_nylium`; 8-9 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:resin_clump`.
+- **Underworld:** `minecraft:crimson_forest` identity; surface 1 block: `minecraft:crimson_nylium`; 8-9 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:polished_blackstone_button`, `minecraft:crimson_button`, `minecraft:crimson_fungus`, `minecraft:crimson_roots`, `minecraft:resin_clump`.
 
 ## Floating variants
 

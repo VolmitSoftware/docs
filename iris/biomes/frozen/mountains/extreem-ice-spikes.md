@@ -2,7 +2,7 @@
 title: "Biome Atlas — Glacial"
 description: "Iris biome atlas entry for frozen/mountains/extreem-ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -42,18 +42,35 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:frozen_peaks`; no custom or scatter identities.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:blue_ice`, `minecraft:packed_ice`.
-- **Content:** 2 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:icicle`, `minecraft:ice_crystal`.
+- **Minecraft identity:** derivative `minecraft:frozen_peaks`; native-structure derivative `minecraft:frozen_peaks`; custom identities `frozen_mountains_extreem_ice_spikes`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:blue_ice`, `minecraft:packed_ice`.
+- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_frozen_mountains_extreem_ice_spikes_9d844e62`.
-- **Surface:** 1 block(s) at slope 0-2.6: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
-- **Content:** 3 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:air`, `minecraft:bone_block`, `minecraft:soul_fire`.
+- **Surface:** 1 block at slope <= 2.6: `minecraft:blackstone`. Wall palette: `minecraft:blackstone`.
+- **Ground cover:** `minecraft:bone_block`, `minecraft:soul_fire`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#96C5E2` | `#C6DFEC` | `#58A3C5` | `#22546A` | `#C2DCEB` | `#A1C4D5` |
+| Underworld | `#171313` | `#47667C` | `#C74019` | `#56251B` | `#544B46` | `#6B625C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/frost/pressure-ridge` |
 
 ## Children
 

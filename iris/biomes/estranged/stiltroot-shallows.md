@@ -2,20 +2,14 @@
 title: "Biome Atlas — Stiltroot Shallows"
 description: "Iris biome atlas entry for estranged/stiltroot-shallows in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `estranged/stiltroot-shallows` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
-The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack and can add crying obsidian at the tips.
-
-## Procedural objects
-
-Use the [named recipe](/iris/17-procedural-objects) in the corresponding pack to change a shape. Edit the placement in the biome or region to change its frequency.
-
-- **Both packs** · `estranged/stiltroot-shallows` uses `procedural/trees/estranged/stiltroot`.
+The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
 
 ## Selection and weighting
 
@@ -54,18 +48,38 @@ The named tree recipes use `heartwood` for ground contact and `crown` for foliag
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:mangrove_swamp`; native-structure derivative `minecraft:mangrove_swamp`; custom identities `estranged_stiltroot`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:mud`, `minecraft:dirt`; 2-3 block(s): `minecraft:mud`, `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`.
-- **Content:** 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:short_grass`, `minecraft:fern`, `minecraft:brown_mushroom`.
+- **Minecraft identity:** derivative `minecraft:mangrove_swamp`; native-structure derivative `minecraft:mangrove_swamp`; custom identities `estranged_stiltroot_shallows`.
+- **Surface:** 1 block: `minecraft:grass_block`, `minecraft:mud`, `minecraft:dirt`; 2-3 blocks: `minecraft:mud`, `minecraft:dirt`. Wall palette: `minecraft:stone`, `minecraft:mossy_cobblestone`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:mangrove_propagule`, `minecraft:big_dripleaf`, `minecraft:brown_mushroom`, `minecraft:blue_orchid`, `minecraft:lily_pad`, `minecraft:seagrass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:warped_forest`; native-structure derivative `minecraft:warped_forest`; custom identities `underworld_estranged_stiltroot_shallows_8e684f5a`.
-- **Surface:** 1 block(s): `minecraft:warped_nylium`, `minecraft:netherrack`; 2-3 block(s): `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
-- **Content:** 5 decorator rule(s) (3 shared snippet reference(s)) using `minecraft:nether_sprouts`, `minecraft:warped_fungus`.
+- **Surface:** 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2-3 blocks: `minecraft:netherrack`. Wall palette: `minecraft:netherrack`, `minecraft:blackstone`.
+- **Ground cover:** `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`, `minecraft:warped_fungus`, `minecraft:brown_mushroom`.
 - **Entity spawners:** `nether/surface/warped-forest`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#90B0C3` | `#AECCC4` | `#4C7A66` | `#1B3B2E` | `#5E8A3C` | `#54803A` |
+| Underworld | `#071C20` | `#120B26` | `#2CA590` | `#0C5E56` | `#389F9B` | `#328885` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Trees | `procedural/trees/estranged/stiltroot` |
+| Undergrowth | `procedural/undergrowth/swamp/reed-bed` |
+| Rocks | `procedural/rocks/swamp/bog-stones` |
+| Ground | `procedural/ground/cracked-mud` |
 
 ## Children
 

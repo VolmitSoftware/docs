@@ -2,7 +2,7 @@
 title: "Amethyst Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/amethyst"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/amethyst` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Amethyst clutter keeps its authored scale in both packs so each bud retains its solid support. Other clutter keeps its configured scale.
 
 Ordinary Overworld geodes come from [vanilla placed features](/iris/35-vanilla-passthrough). Look for smooth basalt around calcite and budding amethyst. These small geodes can form outside Terralost. The cave command below locates the large Terralost gallery.
 
@@ -58,11 +56,31 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:deepslate`. Decorator blocks: `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`. Object set: `clutter/amethyst-cluster1`, `clutter/amethyst-cluster2`, `clutter/amethyst-cluster3`, `clutter/amethyst-cluster4`, `clutter/amethyst-cluster5`, `clutter/rock1`, `clutter/rock2`, `clutter/rock3`, and 4 more.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:deepslate`. Decorator blocks: `minecraft:amethyst_cluster`, `minecraft:small_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:large_amethyst_bud`. Registered biome: `overworld:carving_amethyst`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Object set: `underworld/soul/clutter/amethyst-cluster1`, `underworld/soul/clutter/amethyst-cluster2`, `underworld/soul/clutter/amethyst-cluster3`, `underworld/soul/clutter/amethyst-cluster4`, `underworld/soul/clutter/amethyst-cluster5`, `underworld/soul/clutter/rock1`, `underworld/soul/clutter/rock2`, `underworld/soul/clutter/rock3`, and 4 more. Custom registered biome id: `underworld_carving_amethyst_c079f51d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Registered biome: `underworld:underworld_carving_amethyst_c079f51d`.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `carving/amethyst` | Overworld | `#796C96` | `#483D66` | `#706BAC` | `#27224A` | `#608C74` | `#4C7A66` |
+| `carving/amethyst-child` | Overworld | `#77658D` | `#46375E` | `#6D60A1` | `#251C43` | `#598672` | `#457464` |
+| `carving/amethyst` | Underworld | `#10151A` | `#234856` | `#578186` | `#2D484B` | `#6A7E81` | `#7A9496` |
+| `carving/amethyst-child` | Underworld | `#11181E` | `#244756` | `#567F89` | `#243C3E` | `#6C8086` | `#687B80` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `carving/amethyst`, `carving/amethyst-child` | Rocks | `procedural/rocks/cavern/chalk-rubble` |
+|  | Crystals | `procedural/crystals/geodes/amethyst-shards`, `procedural/crystals/geodes/geode`, `procedural/crystals/geodes/great-geode` |
 
 ## Child and floating variants
 

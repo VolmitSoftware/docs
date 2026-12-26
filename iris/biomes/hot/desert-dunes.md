@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Desert Dunes"
 description: "Iris biome atlas entry for hot/desert-dunes in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,18 +44,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; no custom or scatter identities.
-- **Surface:** 3-10 block(s) at slope 4.5-20: `minecraft:terracotta`; 5 block(s): `minecraft:sand`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `clutter/desertpost1`, `clutter/desertpost2`, `clutter/desertpost3`, `clutter/sphinx1`, `clutter/brksphinx1`. 4 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:air`.
+- **Minecraft identity:** derivative `minecraft:desert`; native-structure derivative `minecraft:desert`; custom identities `hot_desert_dunes`.
+- **Surface:** 3-10 blocks at slope >= 4.5: `minecraft:terracotta`; 5 blocks: `minecraft:sand`. Wall palette: none.
+- **Ground cover:** `minecraft:cactus`, `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_hot_desert_dunes_05362482`.
-- **Surface:** 3-10 block(s) at slope 4.5-20: `minecraft:netherrack`; 5 block(s): `minecraft:netherrack`. Wall palette: none.
-- **Content:** 2 object placement rule(s) drawing from 5 object key(s), including `underworld/wastes/clutter/desertpost1`, `underworld/wastes/clutter/desertpost2`, `underworld/wastes/clutter/desertpost3`, `underworld/wastes/clutter/sphinx1`, `underworld/wastes/clutter/brksphinx1`. 5 decorator rule(s) (2 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:crimson_fungus`.
+- **Surface:** 3-10 blocks at slope >= 4.5: `minecraft:netherrack`; 5 blocks: `minecraft:netherrack`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_stem`, `minecraft:crimson_roots`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|
+| Overworld | `#9EC4D8` | `#E7D9BD` | `#59ABAE` | `#25585A` | `#BDB372` | `#9F9C58` |
+| Underworld | `#270A08` | `#3D1912` | `#C95B0C` | `#66130C` | `#6C3421` | `#7F3B2C` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Kind | Recipes |
+|---|---|
+| Rocks | `procedural/rocks/desert/yardang`, `procedural/rocks/desert/desert-stones`, `procedural/rocks/desert/window-arch` |
+| Remains | `procedural/remains/saurian-skull`, `procedural/remains/sphinx` |
 
 ## Children
 

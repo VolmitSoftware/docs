@@ -2,7 +2,7 @@
 title: "Biome Atlas — Long tree forest"
 description: "Iris biome atlas entry for temperate/longtree-forest in Overworld and Underworld"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T12:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,18 +43,44 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `longtree_forest`.
-- **Surface:** 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`. Wall palette: none.
-- **Content:** 6 object placement rule(s) drawing from 32 object key(s), including `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt7`, and 25 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:sugar_cane`, `minecraft:stone_button`, `minecraft:sunflower`, `minecraft:bamboo`, `minecraft:short_grass`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:peony`, `minecraft:lilac`, and 6 more.
+- **Minecraft identity:** derivative `minecraft:forest`; native-structure derivative `minecraft:forest`; custom identities `temperate_longtree_forest`.
+- **Surface:** 1 block: `minecraft:moss_block`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: none.
+- **Ground cover:** `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:lilac`, `minecraft:rose_bush`, `minecraft:bamboo`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:nether_wastes`; native-structure derivative `minecraft:nether_wastes`; custom identities `underworld_temperate_longtree_forest_7c38d192`.
-- **Surface:** 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`. Wall palette: none.
-- **Content:** 6 object placement rule(s) drawing from 32 object key(s), including `underworld/wastes/clutter/stoneclutt1`, `underworld/wastes/clutter/stoneclutt2`, `underworld/wastes/clutter/stoneclutt3`, `underworld/wastes/clutter/stoneclutt4`, `underworld/wastes/clutter/stoneclutt5`, `underworld/wastes/clutter/stoneclutt6`, `underworld/wastes/clutter/stoneclutt7`, and 25 more. 12 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Surface:** 1 block: `minecraft:nether_wart_block`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`. Wall palette: none.
+- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:crimson_stem`, `minecraft:fire`.
 - **Entity spawners:** `nether/surface/nether-wastes`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
+
+## Colors
+
+The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
+
+| Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
+|---|---|---|---|---|---|---|---|
+| `temperate/longtree-forest` | Overworld | `#85B9D7` | `#B9D5DC` | `#3D8D9B` | `#11454D` | `#5DAC44` | `#5E992F` |
+| `temperate/longtree-forest-extended` | Overworld | `#8FBCDC` | `#BFD8E1` | `#46929A` | `#17484D` | `#70B048` | `#6F9D35` |
+| `temperate/longtree-forest` | Underworld | `#2D0704` | `#340F14` | `#EB5E0E` | `#691F03` | `#783525` | `#905736` |
+| `temperate/longtree-forest-extended` | Underworld | `#290A07` | `#361114` | `#D46304` | `#781A08` | `#722D1C` | `#8B5034` |
+
+## Procedural objects
+
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+
+| Biome | Kind | Recipes |
+|---|---|---|
+| `temperate/longtree-forest` | Trees | `procedural/trees/temperate/long-tree`, `procedural/trees/temperate/young-long-tree` |
+|  | Undergrowth | `procedural/undergrowth/temperate/mossy-log`, `procedural/undergrowth/temperate/bramble-thicket` |
+|  | Rocks | `procedural/rocks/woodland/boulder-nest`, `procedural/rocks/woodland/fieldstones` |
+|  | Remains | `procedural/remains/woodland-lean-to` |
+| `temperate/longtree-forest-extended` | Trees | `procedural/trees/temperate/long-tree`, `procedural/trees/temperate/young-long-tree` |
+|  | Undergrowth | `procedural/undergrowth/temperate/coppice-stool`, `procedural/undergrowth/temperate/windthrown-oak` |
+|  | Rocks | `procedural/rocks/woodland/split-boulder`, `procedural/rocks/woodland/outcrop` |
+|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 
@@ -65,8 +91,8 @@ In that immediate child choice it contributes `5` of `6` slots (83.33%); later c
 
 **Shared terrain:** `woodland` (7..29), `old-hills` (0..96); combined authored contribution `7..125` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
-- **Overworld:** `minecraft:forest` identity; surface 1 block(s): `minecraft:grass_block`, `minecraft:gravel`; 1 block(s): `minecraft:dirt`; 6-18 block(s): `minecraft:stone`, `minecraft:andesite`; 6 object placement rule(s) drawing from 32 object key(s), including `clutter/stoneclutt1`, `clutter/stoneclutt2`, `clutter/stoneclutt3`, `clutter/stoneclutt4`, `clutter/stoneclutt5`, `clutter/stoneclutt6`, `clutter/stoneclutt7`, and 25 more. 11 decorator rule(s) (4 shared snippet reference(s)) using `minecraft:sugar_cane`, `minecraft:stone_button`, `minecraft:sunflower`, `minecraft:bamboo`, `minecraft:short_grass`, `minecraft:oak_leaves`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:peony`, `minecraft:lilac`, and 6 more.
-- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block(s): `minecraft:netherrack`, `minecraft:gravel`; 1 block(s): `minecraft:netherrack`; 6-18 block(s): `minecraft:netherrack`, `minecraft:basalt`; 6 object placement rule(s) drawing from 32 object key(s), including `underworld/wastes/clutter/stoneclutt1`, `underworld/wastes/clutter/stoneclutt2`, `underworld/wastes/clutter/stoneclutt3`, `underworld/wastes/clutter/stoneclutt4`, `underworld/wastes/clutter/stoneclutt5`, `underworld/wastes/clutter/stoneclutt6`, `underworld/wastes/clutter/stoneclutt7`, and 25 more. 12 decorator rule(s) (5 shared snippet reference(s)) using `minecraft:crimson_stem`, `minecraft:polished_blackstone_button`, `minecraft:crimson_fungus`, `minecraft:fire`, `minecraft:nether_wart_block`, `minecraft:nether_sprouts`, `minecraft:air`.
+- **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:moss_block`, `minecraft:grass_block`; 1 block: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:lilac`, `minecraft:rose_bush`, `minecraft:bamboo`.
+- **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:nether_wart_block`, `minecraft:crimson_nylium`, `minecraft:netherrack`; 1 block: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:crimson_stem`, `minecraft:fire`.
 
 ## Floating variants
 
