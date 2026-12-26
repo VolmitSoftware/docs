@@ -2,7 +2,7 @@
 title: "Mod Worldgen"
 description: "Use mod biomes, features, structures, dimension types, and dimensions with Iris on Fabric, Forge, and NeoForge"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-15T01:53:36.000Z
@@ -18,6 +18,7 @@ On Fabric, Forge, and NeoForge, the ores, trees, plants and structures of mods g
 | Bring the biomes, ores and plants of mods into a pack | [Bring mod content into a pack](#bring-mod-content-into-a-pack) |
 | Keep a mod dimension's sky, fog, and lighting | [Borrow a dimension type](#borrow-a-dimension-type) |
 | Generate an existing mod dimension with an Iris pack | [Replace a mod dimension](#replace-a-mod-dimension) |
+| Give a region the complete land of a datapack or mod dimension | [48b - Datapack Land](/iris/48b-datapack-land) |
 
 ## How mod worldgen reaches Iris terrain
 
@@ -30,7 +31,7 @@ Iris always picks biomes from the pack. Mod content enters through these control
 | Structures | Generate by default in biomes that present as an eligible biome. Deny them with `importedStructures`. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
 | Dimension types | Dimension `borrowedDimensionType` |
 | Dimensions | `/iris replace` or `modded.json` `dimensionReplacements` |
-| Carvers and surface rules | Never used. The pack supplies caves and surfaces |
+| Carvers and surface rules | Used only in [datapack land](/iris/48b-datapack-land). Everywhere else the pack supplies caves and surfaces |
 
 ## Read the worldgen catalog
 
@@ -60,7 +61,7 @@ A level stem is a dimension. Its `dimensionType` names the type that dimension u
 
 ## Adopt a mod biome
 
-Set a pack biome's `derivative` to the mod biome key. The biome then presents as the mod biome: grass and water tint, sounds, mob spawns, and biome tags. The structures and placed features of that biome generate there too.
+Set a pack biome's `derivative` to the mod biome key. The biome then presents as the mod biome: grass and water tint, sounds, mob spawns, and biome tags. The structures and placed features of that biome generate there too. If the biome also has a `vanillaDerivative`, the mob spawns, tags, structures and features come from that one.
 
 ```json
 {
@@ -97,7 +98,7 @@ A pack made this way still loads on a server without the mod:
 
 `/iris pack compat` lists everything that a server leaves out. See [Version content compatibility](/iris/25-pack-management#version-content-compatibility).
 
-A world remembers which blocks, biomes and entities it was made without. When you add the mod later, new chunks of that world continue the land that is there. The new biomes and blocks join with the next [world update](/iris/06-worlds-lifecycle). Items, loot and structures join at once.
+A world remembers which blocks, biomes, entities and particles it was made without. When you add the mod later, new chunks of that world continue the land that is there. The new biomes and blocks join with the next [world update](/iris/06-worlds-lifecycle). Items, loot and structures join at once.
 
 A world that was made with a mod does not load after you remove the mod. Iris names what is missing. Put the mod back to open the world again.
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: All settings"
 description: "Every setting of every file in a pack, and how to read the lists"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -30,7 +30,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 40 | [Settings](/iris/studio/41-edit-settings) |
 | [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
-| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 29 | [Settings](/iris/studio/41-edit-settings) |
+| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Settings](/iris/studio/41-edit-settings) |
 | [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
 | [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 5 | [Structures](/iris/studio/63-structures) |
 

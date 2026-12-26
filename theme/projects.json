@@ -511,6 +511,14 @@
               {
                 "title": "Mod Worldgen",
                 "href": "/iris/48-mod-worldgen"
+              },
+              {
+                "title": "Add Datapacks",
+                "href": "/iris/48a-add-datapacks"
+              },
+              {
+                "title": "Datapack Land",
+                "href": "/iris/48b-datapack-land"
               }
             ]
           },

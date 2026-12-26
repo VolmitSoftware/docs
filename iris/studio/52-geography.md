@@ -2,7 +2,7 @@
 title: "Iris Studio: Geography"
 description: "Decide how large continents, regions and biomes are, which biomes a region has, how high the land rises and where the world ends"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris, iris-studio, geography, regions, biomes, terrain, world height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -61,7 +61,7 @@ The dimension, a region and a biome each have their own settings. This page take
 |---|---|
 | ![Bays and straits](https://media.volmitsoftware.com/iris-assets/studio/world/geo-dim-start.webp) | ![Many round seas in one large piece of land](https://media.volmitsoftware.com/iris-assets/studio/world/geo-coast-style.webp) |
 
-> A sea needs sea biomes. A region without any keeps its land biomes under the water line, so look at its **Sea** list when an ocean looks wrong.
+> A sea needs sea biomes. A region without any keeps its land biomes under the water line, so look at its **Sea biomes** when an ocean looks wrong.
 {.is-info}
 
 ## The size of regions and biomes
@@ -153,10 +153,10 @@ The four lists hold the biomes. They have the same buttons, weights and order as
 
 | List | Where these biomes appear | If it is empty |
 |---|---|---|
-| **Land** | On dry ground | Not possible, a region keeps at least one |
-| **Sea** | Below the sea level | Land biomes continue under the water |
-| **Shore** | On the strip between land and sea | The coast has no beach |
-| **Caves** | On walls, floors and ceilings below the ground | Caves are bare rock |
+| **Land biomes** | On dry ground | Not possible, a region keeps at least one |
+| **Sea biomes** | Below the sea level | Land biomes continue under the water |
+| **Shore biomes** | On the strip between land and sea | The coast has no beach |
+| **Cave biomes** | On walls, floors and ceilings below the ground | Caves are bare rock |
 
 | Setting | What it does | Start | What changes |
 |---|---|---|---|
@@ -190,6 +190,36 @@ With a width of 0 the height of the land decides alone: the shore begins one blo
 | **Volcanic** | 0.05 | 0 |
 
 More rain gives more and larger streams, and a higher pond density gives more ponds. Both work only when the dimension has water switched on. The tab [Water](/iris/studio/60-hydrology#rules-for-one-region-or-biome) has the other water rules of a region.
+
+### Land from another dimension
+
+The field **Land** below **Rarity** says where the land of a region comes from. **Iris** means your biomes. Every other entry is a dimension, and the region becomes a piece of it: with its hills, water, caves and biomes.
+
+<div class="studio-demo">
+<p><strong>Give a region the land of the Overworld</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/world/land-dimension-editor.webm" aria-label="Choosing the Overworld as the land of the region Golden orchards, moving Bend and widening Border" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open a region and click **Land**.
+2. Choose **Overworld**.
+3. Move **Bend** to the left when the Iris side should give way, to the right when this land should.
+4. Type in **Border** over how many blocks both sides bend.
+
+The biome lists, their sizes and the climate go away, because this land brings its own. Undo brings them back, and so does choosing **Iris** again.
+
+![The settings Land, Bend and Border of a region with Overworld land](https://media.volmitsoftware.com/iris-assets/studio/world/land-dimension.webp)
+
+| | Name | What it does | Start |
+|---|---|---|---|
+| 1 | **Land** | The dimension the land comes from | Iris |
+| 2 | **Bend** | Which side takes the height difference at the border, 0 to 1 | 0.5 |
+| 3 | **Border** | How many blocks from the border each side bends, 16 to 512 | 96 |
+
+With a [connected server](/iris/studio/70-connect-server) the list shows the dimensions of that server with all its datapacks and mods. Without one it shows those of Minecraft and of the [mods in the project](/iris/studio/57-blocks-mods). **Incomplete** behind a dimension means that the mods named there keep parts of its ground in their code. Iris refuses such a dimension.
+
+The map and the 3D view show the terrain, the water, the caves and the biomes of that land. Trees, plants, ores and villages are placed by the game, so you see them on a server and not here. In the browser, 3D is an estimate: heights and biomes are right, the ground has the blocks that its biome usually has, and the caves of that land are missing.
+
+Studio never saves this land in your project. Exports and folders hold only the name of the dimension, and [48b - Datapack Land](/iris/48b-datapack-land) says what the server needs.
 
 ## A biome
 

@@ -2,12 +2,14 @@
 title: "Native Structures & Datapacks"
 description: "Use vanilla structures and structure datapacks in an Iris world"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A native structure is any structure in the registry of the running server: from Minecraft, a datapack or a mod. Its key has a namespace, such as `minecraft:village_plains`. Minecraft builds it, with its own blocks, entities, spawners and loot. Iris fits it to the terrain, and your pack decides whether it generates and where.
+
+This page is about datapack structures on Iris terrain. To have the terrain of a datapack as well, see [48b - Datapack Land](/iris/48b-datapack-land).
 
 For structures that Iris builds from your own objects, see [21c - Generated Structures](/iris/21c-generated-structures). Ores, geodes, snow, vanilla mobs and saplings are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
 
@@ -329,14 +331,12 @@ A field you leave out keeps the value of the structure, and so does `SOURCE`. Th
 
 ## Add a structure datapack
 
-Iris uses the datapacks that Minecraft loads. You install one the normal way:
+Iris uses the datapacks that Minecraft loads.
 
-1. Choose a datapack made for the Minecraft version of your server.
-2. Put its ZIP into the `datapacks` folder of the main world, for example `world/datapacks/`. The main world is the one that `level-name` in `server.properties` names. In singleplayer, it is the save.
-3. Restart the server. Minecraft reads structures only when it starts.
-4. Run `/iris structure list <dimension>` and find the keys of the datapack in the file it writes.
-5. Run `/iris structure verify <dimension>`, or `/iris structure verify <key>` on a mod loader. If no biome allows the structure, give an Iris biome a matching [`vanillaDerivative`](#biomes) or [place the structure yourself](#place-a-native-structure-yourself).
-6. Go to new terrain and run `/iris goto structure <key>`.
+1. Put the ZIP into the `datapacks` folder of the main world and restart. [Add Datapacks](/iris/48a-add-datapacks) has every step, also for singleplayer and studio worlds.
+2. Run `/iris structure list <dimension>` and find the keys of the datapack in the file it writes.
+3. Run `/iris structure verify <dimension>`, or `/iris structure verify <key>` on a mod loader. If no biome allows the structure, give an Iris biome a matching [`vanillaDerivative`](#biomes) or [place the structure yourself](#place-a-native-structure-yourself).
+4. Go to new terrain and run `/iris goto structure <key>`.
 
 A datapack reaches every world of the server, vanilla worlds and Iris worlds alike. To keep it out of an Iris dimension, add its namespace to `importedStructures.disabled` there. If a datapack replaces vanilla structures, such as `minecraft:village_plains`, that applies to all worlds too.
 

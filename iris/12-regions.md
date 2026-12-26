@@ -2,12 +2,14 @@
 title: "Regions"
 description: "Iris documentation: Regions"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 A region selects the biomes and content allowed in part of a dimension. Files live at `regions/<loadKey>.json`. Each region defines land, sea, shore, and cave biome lists, their zoom levels, and the shoreline band width.
+
+A region can also take its whole land from Minecraft, a datapack or a mod. It then has a `land` in place of the biome lists. See [48b - Datapack Land](/iris/48b-datapack-land).
 
 The [Geography](/iris/studio/52-geography) editor of Iris Studio arranges regions and their biomes next to a map. The settings list for [regions](/iris/studio/settings/regions) has every key with its default and its limits.
 
@@ -187,10 +189,11 @@ For steep coastlines, set `shoreMinimumWidth` or adjust the terrain slope in the
 
 | Field | Type | Required | What it does |
 |-------|------|----------|--------------|
-| `landBiomes` | keys or weighted biomes | Yes | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
+| `landBiomes` | keys or weighted biomes | Yes, unless the region has `land` | Candidates for columns whose height ends up above the shore band. This is the list that defines the character of the region. |
 | `seaBiomes` | keys or weighted biomes | No | Candidates for columns below the water line. When empty, those columns keep their land biome. See [Land-only dimensions](#land-only-dimensions). |
 | `shoreBiomes` | keys or weighted biomes | No | Candidates for the vertical band around the water line. Usually beaches and stony shores. Land biomes with a negative summed generator `min` never take a shore biome; see [Land biomes below the water line](#land-biomes-below-the-water-line). |
 | `caveBiomes` | keys or weighted biomes | No | Candidates for the biome used underground for layers, decorators and the [structures that start there](/iris/18-structures-overview#natural-placement). Omitted or empty lists use the surface biome for biome queries and saved generation history, unless a dimension carving band selects another biome. |
+| `land` | object | No | Takes the land from another dimension. Goes in place of the biome lists, `caves`, `caveProfile` and `hydrologyPolicy`. See [48b - Datapack Land](/iris/48b-datapack-land). |
 
 Packs without caves, including superflat packs, can omit `caveBiomes`. This fallback does not enable cave generation or add entries to the cave decoration.
 

@@ -390,6 +390,7 @@ A pack authored on a newer Minecraft can name blocks, entities, and vanilla biom
 | `vanillaDerivative` | The entry is dropped. Structure eligibility falls back to `derivative` and the biome keeps generating |
 | A `biomeScatter` or `biomeSkyScatter` entry | That entry is dropped from the list. Remaining entries still disperse; an emptied list falls through to `biomeScatter`, then to `derivative` |
 | An entity in a `customDerivitives` spawn | The spawn is dropped before the custom-biome datapack JSON is written, so the datapack stays loadable and the custom biome keeps generating |
+| The `ambientParticle` of a `customDerivitives` entry | The custom biome has no ambient particle and keeps generating |
 | A potion effect in `effects` | The effect is dropped individually. The biome keeps generating |
 | An entity in a referenced `IrisEntity`, or a spawner with nothing left | The entity is excluded, spawns naming it are dropped, and a spawner left with no spawns is excluded and its references dropped. See [23b - Entities & Spawners](/iris/23b-entities-spawners) |
 | A block only used by an object palette | The object is dropped from that placement's pool, not the biome. See [20 - Object Placement](/iris/20-object-placement) |

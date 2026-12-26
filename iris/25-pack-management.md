@@ -344,7 +344,7 @@ Lists that only select blocks which already exist are never gated: `edit[].find`
 
 ### When a mod comes or goes later
 
-Every world records the blocks, biomes and entities that its pack names and the server lacks. When you install the mod later, these stay out of that world, so new chunks continue the land beside them. They join with the next [world update](#stage-a-production-world-update). Items, loot tables, structures, effects and [placed features](/iris/35-vanilla-passthrough#features-of-mods-and-datapacks) of the mod join new chunks at once.
+Every world records the blocks, biomes, entities and particles that its pack names and the server lacks. When you install the mod later, these stay out of that world, so new chunks continue the land beside them. They join with the next [world update](#stage-a-production-world-update). Items, loot tables, structures, effects and [placed features](/iris/35-vanilla-passthrough#features-of-mods-and-datapacks) of the mod join new chunks at once.
 
 A world that was made with the mod's blocks or biomes does not load without them, and the console names what is missing. Install the mod again to open the world.
 

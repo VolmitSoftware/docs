@@ -288,6 +288,7 @@ The label at the top left of the map tells you what is missing. Without a label,
 |---|---|
 | **Estimate  ·  sketched rivers** | The land is exact. The water, and the valleys it cuts, are a sketch |
 | **Estimate  ·  no 3D terrain**, **no terrain transform** | On the layer **Height**: the pack uses one of the two and the browser leaves it out |
+| **Estimate  ·  no bend at borders** | The map is zoomed out and shows [land from another dimension](/iris/studio/52-geography#land-from-another-dimension). Where it meets other ground, the map leaves out the slope between the two. Zoom in to see it |
 | **Refining…** | You see a quick map, and the exact one is on its way |
 | **Planning water…** | Iris is still working out where the water runs |
 | **Partial coverage** | The layer **Rivers** was stopped before it was finished |

@@ -2,13 +2,13 @@
 title: "Settings from A to Z"
 description: "Every setting by its name in the file, with the page that explains it"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1079 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1082 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -84,7 +84,7 @@ All 1079 names that settings have in the files of a pack. Look a name up with yo
 | `bed`{#key-bed} | [Cave pools of an area](/iris/studio/settings/water-policy#cavepoolpolicy-bed), [Blocks around water](/iris/studio/settings/water#hydrologymaterials-bed), [River size](/iris/studio/settings/water#hydrologytier-bed), [Moat](/iris/studio/settings/structure-layouts#wallmoat-bed) |
 | `bedrock`{#key-bedrock} | [Dimensions](/iris/studio/settings/dimensions#bedrock) |
 | `bedWorks`{#key-bedWorks} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-bedWorks) |
-| `bend`{#key-bend} | [Roof](/iris/studio/settings/procedural-buildings#partroof-bend), [Stem](/iris/studio/settings/procedural-parts#partstem-bend) |
+| `bend`{#key-bend} | [Land from elsewhere](/iris/studio/settings/regions#regionland-bend), [Roof](/iris/studio/settings/procedural-buildings#partroof-bend), [Stem](/iris/studio/settings/procedural-parts#partstem-bend) |
 | `bendAsymmetry`{#key-bendAsymmetry} | [River size](/iris/studio/settings/water#hydrologytier-bendAsymmetry) |
 | `bendCurve`{#key-bendCurve} | [Stem](/iris/studio/settings/procedural-parts#partstem-bendCurve) |
 | `bendLength`{#key-bendLength} | [Bends](/iris/studio/settings/water#hydrologymeander-bendLength) |
@@ -107,6 +107,7 @@ All 1079 names that settings have in the files of a pack. Look a name up with yo
 | `blocks`{#key-blocks} | [Furniture](/iris/studio/settings/procedural-buildings#roomfurniture-blocks), [Part](/iris/studio/settings/procedural-parts#proceduralpart-blocks), [Cloister](/iris/studio/settings/structure-layouts#compoundcloister-blocks), [Fence](/iris/studio/settings/structure-layouts#layoutfence-blocks), [Defensive wall](/iris/studio/settings/structure-layouts#layoutwall-blocks), [Block drops](/iris/studio/settings/loot#blockdrops-blocks) |
 | `blocksPerPixel`{#key-blocksPerPixel} | [Image maps](/iris/studio/settings/image-maps#blocksPerPixel) |
 | `boots`{#key-boots} | [Entities](/iris/studio/settings/entities#boots) |
+| `border`{#key-border} | [Land from elsewhere](/iris/studio/settings/regions#regionland-border) |
 | `bore`{#key-bore} | [Object placement](/iris/studio/settings/object-placement#objectplacement-bore), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-bore) |
 | `boreExtendMaxY`{#key-boreExtendMaxY} | [Object placement](/iris/studio/settings/object-placement#objectplacement-boreExtendMaxY) |
 | `boreExtendMinY`{#key-boreExtendMinY} | [Object placement](/iris/studio/settings/object-placement#objectplacement-boreExtendMinY) |
@@ -288,6 +289,7 @@ All 1079 names that settings have in the files of a pack. Look a name up with yo
 | `detailDensityStyle`{#key-detailDensityStyle} | [Noise cave](/iris/studio/settings/caves#caveprofile-detailDensityStyle) |
 | `detailWeight`{#key-detailWeight} | [Noise cave](/iris/studio/settings/caves#caveprofile-detailWeight) |
 | `dig`{#key-dig} | [Assembly](/iris/studio/settings/structure-layouts#assemblylayout-dig) |
+| `dimension`{#key-dimension} | [Land from elsewhere](/iris/studio/settings/regions#regionland-dimension) |
 | `dimensionHeight`{#key-dimensionHeight} | [Dimensions](/iris/studio/settings/dimensions#dimensionHeight) |
 | `dimensionOptions`{#key-dimensionOptions} | [Dimensions](/iris/studio/settings/dimensions#dimensionOptions) |
 | `dimensionPaddingBottom`{#key-dimensionPaddingBottom} | [Changes to a structure of Minecraft](/iris/studio/settings/structure-placement#jigsawconfiguration-dimensionPaddingBottom) |
@@ -544,6 +546,7 @@ All 1079 names that settings have in the files of a pack. Look a name up with yo
 | Setting | Where it is |
 |---|---|
 | `lakes`{#key-lakes} | [Water of the dimension](/iris/studio/settings/water#hydrology-lakes) |
+| `land`{#key-land} | [Regions](/iris/studio/settings/regions#land) |
 | `landBiomes`{#key-landBiomes} | [Regions](/iris/studio/settings/regions#landBiomes) |
 | `landBiomeStyle`{#key-landBiomeStyle} | [Dimensions](/iris/studio/settings/dimensions#landBiomeStyle) |
 | `landBiomeZoom`{#key-landBiomeZoom} | [Regions](/iris/studio/settings/regions#landBiomeZoom) |

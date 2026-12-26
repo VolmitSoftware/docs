@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and mods"
 description: "Bring the ores, trees, biomes and blocks of mods and datapacks into a pack, name blocks and give them a replacement"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris, iris-studio, blocks, mods, datapacks, plugins, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -52,7 +52,7 @@ Plugins that bring blocks, such as ItemsAdder or Nexo, stand in the list by them
 
 ### Where Studio keeps them
 
-A mod stays with your project on this computer, and is there again when you open the project. It does not go into the pack, not into an exported ZIP and not to a server. When you duplicate a project, the copy has the same mods.
+A mod stays with your project on this computer, and is there again when you open the project. It does not go into the pack, not into an exported ZIP and not to a server. To install a datapack on a server, see [Add Datapacks](/iris/48a-add-datapacks). When you duplicate a project, the copy has the same mods.
 
 **There is no room to store the mods of this project.** appears when the browser or the disk is full. Everything works until you close Studio. Add the file again afterwards.
 

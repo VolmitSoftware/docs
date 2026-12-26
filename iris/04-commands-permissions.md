@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -382,7 +382,7 @@ See [18 - Structures Overview](/iris/18-structures-overview), [21c - Generated S
 | `status` | — | Check the dimension types of Iris dimensions against the heights of their packs |
 | `install` | — | Install the datapack with the dimension types of the loaded Iris dimensions |
 
-Datapacks from other authors go into the `datapacks` folder of the main world and load after a restart. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks).
+Datapacks from other authors go into the `datapacks` folder of the main world and load after a restart. See [48a - Add Datapacks](/iris/48a-add-datapacks).
 
 ---
 

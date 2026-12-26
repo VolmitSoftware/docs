@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -717,9 +717,11 @@ Explained on [Geography](/iris/studio/52-geography).
 | **All decorators** | Opens the full list of small plants and blocks in the **Settings** tab. |
 | **All settings of … …** | Opens this entry in the **Settings** tab, with every setting it can have. |
 | **Apply limits** | Writes the limits into the dimension. Works only when you changed something and no problem is left. |
+| **Bend** | Which side takes the height difference at the border. In the middle, both sides bend halfway. |
 | **Biome only** | Covers the whole preview with your biome. |
 | **… biomes** | The list where you pick a biome of that kind for the region. |
 | **Blocks** | The blocks of the plant, each with its weight. |
+| **Border** | How many blocks from the border each side bends. |
 | **Branching oak** | Makes an oak under the name you typed and places it in this biome. You can edit it as a procedural object. |
 | **Broken tips** | How roughly those columns end. 0 keeps their tips whole, and higher numbers make them shorter and rougher. |
 | **Build limits** | The lowest and the highest block of the world. Opens the window where you change them, the sea level and the logical height. |
@@ -753,7 +755,7 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Ground cover** | The small plants on the ground, such as ferns or wildflowers. |
 | **In region** | Shows your biome in the preview together with the other biomes of the region. |
 | **Into the ground** | How many blocks the legs go on below the surface of the ground. |
-| **Land** | Above the map, this shows the land biomes. As a list, it adds a land biome to the region. |
+| **Land** | Above the map, this shows the land biomes. As a list, it adds a land biome to the region. Where the ground of the region comes from: from your pack, or from a dimension of Minecraft, a datapack or a mod. See [Datapack Land](/iris/48b-datapack-land). |
 | **Land region** | The region that the biome is added to. |
 | **Linked policy** | Opens the link to a shared water policy in the **Settings** tab. Shown in place of the numbers when the file has such a link. |
 | **Locate …** | Opens that region or biome. The number is its share of the map. |
@@ -764,8 +766,8 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Minecraft biome** | The biome that Minecraft takes this place for. |
 | **Move up … …** | Moves the entry one place up in its list. |
 | **Name** | The name of what you make, such as a region, a biome or a tree. The file name is made from it. |
-| **Object …** | An object that this biome places. A click shows its settings below the row. |
 | **Object** | What stands in the biome: a generated tree, a boulder or another generated object. |
+| **Object …** | An object that this biome places. A click shows its settings below the row. |
 | **Percent of height** | Reads **Stack** as a percentage of the cave height instead of blocks. Only in cave biomes. |
 | **Place** | Where the cover goes: anywhere on the ground, along the shore, on or under water, or on the ceilings and walls of caves. |
 | **Pond density** | How many ponds form here, compared with the usual number. It counts when hydrology is enabled in the dimension. |
@@ -778,12 +780,13 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Recipe …** | A recipe that this biome places. A click shows its settings below the row. |
 | **Regions** | The list where you pick a region for the dimension. |
 | **Reset elevation shift** | Sets the elevation shift back to 0. |
+| **Retry** | Asks for the list of dimensions again. Shown after an error. |
 | **Rooms** | The list where you pick a biome that grows in patches inside this cave biome. |
 | **Sea** | Above the map, this shows the sea biomes. As a list, it adds a sea biome to the region. |
 | **Sea level** | The height of the water surface. |
 | **Sea level Y** | Moves the sea level between the lowest and the highest height that it can have. |
+| **Search models and spawners** | The same list in a region with land from elsewhere. Caves are missing there, because that land brings its own. |
 | **Search models, caves and spawners** | Filters the files below by name. Click a file to place it in the open dimension, region or biome. |
-| **Shore** | The list where you pick a shore biome for the region. |
 | **Shore width** | The least width of the shore in blocks. Above 0, steep coasts get a wider beach too. |
 | **Show surface materials** | Colors the rivers map by its blocks. |
 | **Show water features** | Colors the rivers map by the kind of water, such as rivers and ponds. |

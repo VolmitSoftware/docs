@@ -2,7 +2,7 @@
 title: "Settings: Regions"
 description: "A part of the world with its own set of biomes"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -43,7 +43,6 @@ The file `regions/hills.json`:
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Name**<br>`name`{#regions-name} | The name people see for this region. | Text | **Required.** Starts as `A Region` |
-| **Land biomes**<br>`landBiomes`{#landBiomes} | The land biomes of this region, as names or as a biome with a weight. Leave out biomes that are already children of another one. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) or [biome with a weight](/iris/studio/settings/biomes#biomeentry) | **Required** |
 | **Effects**<br>`effects`{#effects} | Potion effects, sounds and particles around each player in this area. Every player gets their own, and one that has started can carry on for a moment after the player has left the area. | List. Each entry: [effect](/iris/studio/settings/effects#effect) | Empty |
 | **Entity spawners**<br>`entitySpawners`{#entitySpawners} | The spawners that keep mobs appearing in this region. | List. Each entry: name of a file in [`spawners`](/iris/studio/settings/spawners) | Empty |
 | **Rarity**<br>`rarity`{#rarity} | How rare the region is among the others in the dimension. 1 is the most common, and a higher number makes it rarer. | Whole number, 1 to 128 | `1` |
@@ -64,6 +63,8 @@ The file `regions/hills.json`:
 | **Cave mode**<br>`caveMode`{#caveMode} | How the list in caves works together with the one from the level above. `ADD` keeps those shapes and adds yours, `REPLACE` uses only yours, and `DISABLE` leaves shaped caves out here. | `ADD`, `REPLACE` or `DISABLE`, see [what they do](/iris/studio/settings/caves#values-mode) | `ADD` |
 | **Cave profile**<br>`caveProfile`{#caveProfile} | Settings of a noise cave written right here. Leave it off when caves names a noise profile. | [Noise cave](/iris/studio/settings/caves#caveprofile) | The defaults of [Noise cave](/iris/studio/settings/caves#caveprofile) |
 | **Hydrology policy**<br>`hydrologyPolicy`{#hydrologyPolicy} | Water settings for this region: rainfall, pond density, where streams and ponds may form, and the fluid that fills them. A value left unset comes from the dimension. | [Water of an area](/iris/studio/settings/water-policy#hydrologypolicy) | Not set |
+| **Land**<br>`land`{#land} | Land from another dimension, such as `minecraft:overworld`, in place of this region's own biomes, caves and water. | [Land from elsewhere](#regionland) | Not set |
+| **Land biomes**<br>`landBiomes`{#landBiomes} | The land biomes of this region, as names or as a biome with a weight. A region needs at least one, unless its `land` comes from elsewhere. Leave out biomes that are already children of another one. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) or [biome with a weight](/iris/studio/settings/biomes#biomeentry) | Empty |
 | **Sea biomes**<br>`seaBiomes`{#seaBiomes} | The sea biomes of this region, as names or as a biome with a weight. Leave the list empty in a world without a sea. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) or [biome with a weight](/iris/studio/settings/biomes#biomeentry) | Empty |
 | **Shore biomes**<br>`shoreBiomes`{#shoreBiomes} | The biomes between land and sea, as names or as a biome with a weight. Leave the list empty in a world without a sea. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) or [biome with a weight](/iris/studio/settings/biomes#biomeentry) | Empty |
 | **Cave biomes**<br>`caveBiomes`{#caveBiomes} | The biomes of the caves below this region, as names or as a biome with a weight. | List. Each entry: name of a file in [`biomes`](/iris/studio/settings/biomes) or [biome with a weight](/iris/studio/settings/biomes#biomeentry) | Empty |
@@ -71,3 +72,15 @@ The file `regions/hills.json`:
 | **Deposit variants**<br>`depositVariants`{#depositVariants} | Swaps ores between two heights in this region. The rules of the biome come before these and the rules of the dimension after them, and the first rule that fits wins. | List. Each entry: [swapped ores](/iris/studio/settings/surface#depositvariant) | Empty |
 | **Color**<br>`color`{#color} | The color of this region on maps, such as `#4f8f3a`. It has no effect in the world. | Color, such as `#d08c3a` | Not set |
 | **Ores**<br>`ores`{#ores} | Generators that scatter single ore blocks through the rock. | List. Each entry: [scattered ore](/iris/studio/settings/surface#oregenerator) | Empty |
+
+## Land from elsewhere {#regionland}
+
+Ground, water, caves and biomes from a dimension of Minecraft, a datapack or a mod.
+
+Used by [Land](#land).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Dimension**<br>`dimension`{#regionland-dimension} | The dimension the land comes from, such as `minecraft:overworld`. | Text | **Required** |
+| **Bend**<br>`bend`{#regionland-bend} | How much of the height difference at the border this land takes. 0 bends only the Iris side, 1 bends only this land. | Number, 0 to 1 | `0.5` |
+| **Border**<br>`border`{#regionland-border} | How many blocks from the border each side bends. | Whole number, 16 to 512 | `96` |

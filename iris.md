@@ -2,7 +2,7 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -99,6 +99,8 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Object Placement](/iris/20-object-placement)
 - [Vanilla Passthrough](/iris/35-vanilla-passthrough)
 - [Mod Worldgen](/iris/48-mod-worldgen)
+- [Add Datapacks](/iris/48a-add-datapacks)
+- [Datapack Land](/iris/48b-datapack-land)
 {.links-list}
 
 ### Surfaces and loot
