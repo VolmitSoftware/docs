@@ -35,8 +35,8 @@ Each mastery costs **20 Chronos knowledge**. Its learned members share one power
 ### Backstep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.bef93d848e30-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.10044f1f9179-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.0026c6d9ba2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.645ffc7177d7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Backstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-pack.f73b145f1cd2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Backstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-pack.295b700d6337-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Backstep, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-plain.e9b9d3ae2bb8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -50,8 +50,8 @@ After a Rewind, press again within 3 seconds to go back where you were.
 ### Borrowed Hours
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.0b1afddbdec5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.9ecc962a9092-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.f94ef5665b8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.1f91f50bc912-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-pack.22c9628fab3b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-pack.a564506a584e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-plain.ba50fd0d9671-pov.webm" muted loop playsinline controls preload="none"></video>

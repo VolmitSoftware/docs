@@ -44,7 +44,7 @@ Personal controls: Activation gesture (While sneaking/While not sneaking/Always)
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.c6b50459fc11-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.952114ce0249-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sundering Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-pack.40ed4fb6e868-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Sundering Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-plain.bbd568c099b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -77,8 +77,8 @@ Personal controls: Ignore passive mobs (on/off); Affect players (on/off).
 ### Worldsplitter (`upgraded-axes-worldsplitter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.d9640d312d02-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.21576a1a757e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.c15a0eb8ffec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Worldsplitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter.b06cf0479957-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Worldsplitter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter-pack.b034ab8ab6c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Worldsplitter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter-pack.993eadf38ee0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Worldsplitter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-worldsplitter-plain.996d1dbfff4c-pov.webm" muted loop playsinline controls preload="none"></video>

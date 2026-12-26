@@ -22,8 +22,8 @@ Blocking leading Agility makes the **Fleet Bulwark**. [Swap lead to Agility](/ad
 ### Overvault
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.f14ce0a6ccfb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.67919f3b0907-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.7aaf86d18a12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overvault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault.2b2d0bcc64e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overvault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault-pack.0d4cea079a5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Overvault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault-pack.de82300c07d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overvault, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/1-overvault-plain.d92d34e680ec-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -54,7 +54,7 @@ How to use: Parry, then jump.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.8aadb8cfa232-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.f868b109ae6b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guarded Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride.82dc55f9605f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Guarded Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride-pack.47228bef33e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guarded Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride-pack.8ae7c5f2b764-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Guarded Stride, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/2-guarded-stride-plain.d0eda4060536-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -75,7 +75,7 @@ Passive: while your shield is raised you walk at a steady pace instead of a craw
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e214ae4ae0b7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.e89b81af68a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Linebreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker.980afc5836ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Linebreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker-pack.083ca10c843d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Linebreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker-pack.d935dbc22de9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Linebreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-agility/3-linebreaker-plain.337c87d30af8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -178,7 +178,7 @@ Your shield bashes slam the target into a wall, laying one from your blocks if n
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.d2c81c2ed0f3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.3f75ddcaa3f2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warden of Works" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works.7463af453188-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Warden of Works, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works-pack.3e2da6b9d65f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Warden of Works, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works-pack.eed01bcfd98a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Warden of Works, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-architect/3-warden-of-works-plain.1f7f8c7be5f7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -233,7 +233,7 @@ With an axe in hand, each hit your shield blocks adds a Sundering Cleave shred s
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.5be01386fdb5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.021fde6c9e21-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash.7cba9e4e8c3c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felling Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash-pack.416ee6fda74a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felling Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash-pack.cb3d43d13b68-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Felling Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/2-felling-bash-plain.6b34ac272139-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -264,7 +264,7 @@ A shield bash with an axe in your main hand fells the line behind your target. E
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e198c71fac56-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.e45b9c4b7013-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heartwood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood.6ab7d8489792-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heartwood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-pack.9b61b9aa3d47-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heartwood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-pack.096fd274fc4c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heartwood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-axes/3-heartwood-plain.3cfe3ae72b67-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -294,7 +294,7 @@ Blocking leading Brewing makes the **Distilled Bulwark**. [Swap lead to Brewing]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guarded Sip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip.27833c580a7d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guarded Sip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip.bc0f60dad24c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guarded Sip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip.a5403bb3924f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Guarded Sip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip-pack.df82151c253c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guarded Sip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip-pack.72366bcda1d9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Guarded Sip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/1-guarded-sip-plain.ce23fe08d516-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -321,8 +321,8 @@ How to use: Drink a potion with a shield in your off hand.
 ### Tincture Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.10e8f1a73699-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.45b147b7d2b8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.3a6a6724aaee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tincture Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash.35b263beb64d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tincture Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash-pack.f1f62cbc1735-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tincture Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash-pack.4b00f31f33ec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tincture Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/2-tincture-bash-plain.f182a1c527a3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -350,7 +350,7 @@ How to use: Land a shield bash with a harmful splash or lingering potion in your
 ### Antidote Rim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.799a5ec79805-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.8179c6b40719-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Antidote Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim.26d6eeb7c808-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Antidote Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim-pack.b84ce942afe7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Antidote Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-brewing/3-antidote-rim-pack.a1efd9ad8faa-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -383,8 +383,8 @@ Blocking leading Chronos makes the **Timeless Bulwark**. [Swap lead to Chronos](
 ### Held Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.58d3f345b774-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.ce00b2f16644-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.46b9ac868b0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley.5cceb3541a53-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Held Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley-pack.3337080d05f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Held Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley-pack.16f15c86dff3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Held Volley, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/1-held-volley-plain.05573b6a82d7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -405,8 +405,8 @@ Passive: shots your raised shield blocks stop and hang in the air in front of yo
 ### Stopped Clock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.9eb317b16966-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.77ce9507dc82-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.29f8ec2bb4a4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock.5b88e4fbdac0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stopped Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock-pack.a391b09575b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stopped Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock-pack.5736efb2150d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stopped Clock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/2-stopped-clock-plain.eb66e42aeafe-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -433,8 +433,8 @@ A parried melee attacker freezes in time. Your hits on a frozen mob are held and
 ### Hindsight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.46d73b82481b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.fd80aff24c75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.266f6db34c6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hindsight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight.1e3ba455e598-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hindsight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight-pack.5400fbb4acb0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hindsight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight-pack.44e841423d34-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hindsight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-chronos/3-hindsight-plain.d3600ac74bf7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -499,7 +499,7 @@ How to use: Craft a shield with 4 iron ingots or 1 iron ingot.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage.5d566a081b31-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage.f23ca5adb658-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage.b16b7a3a80de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Salvage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage-pack.562cb71d228c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Salvage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage-pack.d9af0e46c70a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Salvage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-crafting/2-field-salvage-plain.d189d1f0cc05-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -574,8 +574,8 @@ Parry a species you have studied and, for a few seconds, your hits on it ignore 
 ### Foresight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.4fa8afb8c234-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.1f173e58f685-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.e9a2b3d8c4e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Foresight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight.a99b0d8a2bdf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Foresight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight-pack.7bbee55a5436-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Foresight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight-pack.65d82b0a0aa7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Foresight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-discovery/2-foresight-plain.21894a8d5ba5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -662,8 +662,8 @@ While your shield faces it, harming magic, evoker fangs, guardian beams, dragon 
 ### Runic Riposte
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.4caf69317401-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.f637a1dfb97e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.9b32da348279-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Runic Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte.d9cba6a4f996-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Runic Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte-pack.7e3b4d600f55-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Runic Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte-pack.81eba27a46d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Runic Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-enchanting/2-runic-riposte-plain.8cad5354a60f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -722,8 +722,8 @@ Blocking leading Excavation makes the **Earthen Bulwark**. [Swap lead to Excavat
 ### Ground Swell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.285a83a0e887-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.c2ab2222b315-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.2c3e8bb95ad0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ground Swell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell.9883caa87b16-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ground Swell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell-pack.9edd0722b299-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ground Swell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell-pack.6b041e81c0f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ground Swell, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/1-ground-swell-plain.7ae5108cd94a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -755,7 +755,7 @@ How to use: Raise the shield and press swap-hands.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Turf Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram.edcc24bdc4ca-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turf Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram.b89d71b02b5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turf Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram.5bb36f2c2169-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Turf Ram, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram-pack.608060c61c44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Turf Ram, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram-pack.32ad2af15bbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Turf Ram, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-excavation/2-turf-ram-plain.3c2a7408cd35-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -827,7 +827,7 @@ Blocking leading Golemancy makes the **Clockwork Bulwark**. [Swap lead to Golema
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.080712421239-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.39bfec924026-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter.6b661f61cad2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter-pack.66544411da03-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter-pack.cefb90271523-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Counter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/1-iron-counter-plain.a488c3933ed6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -861,7 +861,7 @@ Every parry sends the combat golems you own nearby, and your Bulwark Golem where
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.9c351ca34307-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.4d88d770d139-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem.372150c53cee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem-pack.52e0be0f7d33-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem-pack.0c39bc54f182-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark Golem, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/2-bulwark-golem-plain.79beb1b46435-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -890,8 +890,8 @@ How to use: Raise the shield and press swap-hands.
 ### Anvil Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.26112372748e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.894cf2fd327d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.bb6d3afbbfc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anvil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw.10a1c5543b4e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Anvil Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw-pack.cc4a68d0db59-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Anvil Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw-pack.4267949ef537-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Anvil Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-golemancy/3-anvil-throw-plain.1bb0e60f4837-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -928,8 +928,8 @@ Blocking leading Herbalism makes the **Verdant Bulwark**. [Swap lead to Herbalis
 ### Hive Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.5640b3619226-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.4ead1c6f8480-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.ff4dc224dd50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hive Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard.8477e3e9b583-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hive Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard-pack.c9b0775bb086-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hive Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard-pack.90ba56def0ad-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hive Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/1-hive-guard-plain.04f54ed7ad45-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -982,7 +982,7 @@ Your shield bash raises a patch of berry brambles around the target for several 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.9a112384d636-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.69785ebc3a75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spider&#x27;s Parlour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour.6f7012508a0f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spider&#x27;s Parlour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour-pack.a14ecd36aa01-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spider&#x27;s Parlour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour-pack.e213f634c1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spider&#x27;s Parlour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-herbalism/3-spiders-parlour-plain.485493f1fda8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1063,8 +1063,8 @@ A landed bash roots the mob in place and starts your Apex Predator stacks on it 
 ### Quarry Mark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.fd9596b0ed3d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.07924549ecbe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.1d8d94db143c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quarry Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark.532a8df56ba6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quarry Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark-pack.5edd1ad97a22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quarry Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark-pack.b0fe16620b62-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quarry Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-hunter/3-quarry-mark-plain.2f49f99197be-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1096,7 +1096,7 @@ Blocking leading Kinetics makes the **Kinetic Bulwark**. [Swap lead to Kinetics]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Recoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil.c8ee2eb25e80-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Recoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil.84094928ba17-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil.efb4dc8d13eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Recoil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil-pack.3fc42805a73f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recoil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil-pack.e6d843108f30-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Recoil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/1-recoil-plain.bcfae2e3ead9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1126,8 +1126,8 @@ Hits your shield blocks store their force. Your next mace or spear hit within 4 
 ### Primed Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.aa2cca9f939c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.e1257d3b62b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.6b5fe97ebb13-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Primed Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash.1a41cdb9fb0b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Primed Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash-pack.e7de182ee3f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Primed Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash-pack.046c83c4eeef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Primed Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/2-primed-smash-plain.1e6037607de7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1155,7 +1155,7 @@ How to use: Parry with a mace in hand, then swing.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.4d4e9e135ca5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.8dfc8e489284-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash.98f282fc6648-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Momentum Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash-pack.f566e07d509a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Momentum Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash-pack.085832c976d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Momentum Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-kinetics/3-momentum-bash-plain.c8d1768925ed-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1359,7 +1359,7 @@ Blocking leading Ranged makes the **Far-Sighted Bulwark**. [Swap lead to Ranged]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pavise Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw.72561e8db41e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pavise Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw.fa78be39844b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pavise Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw.dfa442a762ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pavise Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw-pack.a0965a0855d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pavise Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw-pack.1658d70eee47-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pavise Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/1-pavise-draw-plain.77b42435dc5d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1390,7 +1390,7 @@ How to use: Draw a bow or charge a crossbow with a shield in your off hand.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.850aad83088b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.f6a09ec29454-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ricochet Mirror" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror.950585e84af8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ricochet Mirror, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror-pack.07e843da1826-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ricochet Mirror, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror-pack.681a9cfc3d6e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ricochet Mirror, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/2-ricochet-mirror-plain.b3d45840ef19-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1415,7 +1415,7 @@ Shots your shield sends back fly as Stormshot arrows: faster, harder, piercing, 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.4f501d9848b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.cd0a1983f2bf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver.d0a86ac3b375-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver-pack.ea18dcd649e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver-pack.282a8c03ab5f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Quiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-ranged/3-borrowed-quiver-plain.2a1e893f109d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1486,8 +1486,8 @@ Your shield bash knocks a hostile mob through a rift, landing it several blocks 
 ### Interdiction
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.a164ed52e309-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.0b5851b574d3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.017e43b64ed7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Interdiction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction.077efd226f57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Interdiction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction-pack.dee118d26140-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Interdiction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction-pack.585a68287ab4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Interdiction, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-rift/3-interdiction-plain.865a73116356-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1517,7 +1517,7 @@ Blocking leading Seaborne makes the **Tidal Bulwark**. [Swap lead to Seaborne](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.e0ee9ed19b49-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.96d5e9c971f4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breakwater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater.b6fa3d92dd5d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breakwater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater-pack.69f276298b89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breakwater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater-pack.b0907cf44d66-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breakwater, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/1-breakwater-plain.4fb0ecc2dc86-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1577,7 +1577,7 @@ How to use: Carry a trident on your hotbar and parry.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.7c11bc36a333-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.beb4f4056e41-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidal Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash.1da10a1a764d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidal Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash-pack.0877bfcd9c78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tidal Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash-pack.68068c30fa94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidal Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-seaborne/3-tidal-bash-plain.86a8bd2f10b9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1611,7 +1611,7 @@ Blocking leading Stealth makes the **Silent Bulwark**. [Swap lead to Stealth](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.8d32a14d4848-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.1b189d249779-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunkered Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down.c7e21f8512ea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunkered Down, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down-pack.36dcfc1ca828-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunkered Down, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down-pack.f7b72e8ebb45-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunkered Down, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/1-hunkered-down-plain.63225f85c943-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1635,8 +1635,8 @@ Crouch behind a shield to lose pursuers and evade arrows from behind. Leave cove
 ### Parry Fade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.4b8e08d86ad0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.272ea2311e36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.e47745f0ff3c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Parry Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade.250536ee6f87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Parry Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade-pack.0193f3592e5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Parry Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade-pack.c0de80d18eba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Parry Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/2-parry-fade-plain.4d4755c74db5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1657,8 +1657,8 @@ Parry to slip aside and leave a double in your place. Your first melee strike ag
 ### Ghost Board
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.a758d347febe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.18d60ba45db6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.1b4d2d99aad3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghost Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board.213b63bd2b82-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghost Board, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board-pack.4216f6f94313-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghost Board, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board-pack.ab7543940522-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghost Board, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-stealth/3-ghost-board-plain.3341926424f5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1687,7 +1687,7 @@ Blocking leading Swords makes the **Bladed Bulwark**. [Swap lead to Swords](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.c910e2b6cb71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.ff41f9c2f2b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Parry Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut.1f51e44eb76a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Parry Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut-pack.758dfee2152d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Parry Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut-pack.91aa1a23ab8e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Parry Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/1-parry-cut-plain.12e2c4991282-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1713,7 +1713,7 @@ Parry with a sword to cut back immediately. The riposte makes the attacker bleed
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.6d0af0340f04-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.64f9b1c8f559-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Interposed Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark.17094996a086-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Interposed Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark-pack.eed0466770a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Interposed Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark-pack.43d2d34a4dcd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Interposed Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/2-interposed-mark-plain.1abd88e39d01-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1734,7 +1734,7 @@ When something hits an ally, pet or villager beside you while your shield is up,
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.2bf7947f8027-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.9003ed9e53b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow.bdfa360452cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steady Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow-pack.0665c048748f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steady Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow-pack.bd19ab1a120e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steady Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-swords/3-steady-flow-plain.a5f00ff765a0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1763,7 +1763,7 @@ Blocking leading Taming makes the **Wild Bulwark**. [Swap lead to Taming](/adapt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shieldbearer's Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack.d2c9c68f85d7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shieldbearer&#x27;s Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack.0777517bd85b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shieldbearer&#x27;s Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack.e2e166a30daf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shieldbearer's Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack-pack.da05691b22a9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shieldbearer&#x27;s Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack-pack.94ca4edb30cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shieldbearer's Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/1-shieldbearers-pack-plain.a7e24b2d324c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1788,7 +1788,7 @@ Passive: while your shield is raised, your pets standing close behind you take n
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.86dc98849fa0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.adb8bed80cde-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose.4781f0d2c0ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pet Interpose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose-pack.5d93e53e3a78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pet Interpose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose-pack.62a1c358c3a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pet Interpose, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/2-pet-interpose-plain.8498f933a0a6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1809,7 +1809,7 @@ Sneak while blocking with a shield, and part of the damage your pets near you ta
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.1da2521f75e9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.607aa4300b2c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter.eed6c8e6cd46-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter-pack.628a11f243e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter-pack.2ca63d713ba6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Counter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-taming/3-pack-counter-plain.d1dab801aa5b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1835,7 +1835,7 @@ Blocking leading TragOul makes the **Sanguine Bulwark**. [Swap lead to TragOul](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.0e3bf8fa63f8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.13d67989730b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leeching Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard.1488ad0f5a38-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leeching Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard-pack.4763d867a359-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leeching Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard-pack.0723425c7e81-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Leeching Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/1-leeching-guard-plain.6de0bac30b18-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1859,7 +1859,7 @@ Blocked blows drain health from attackers. Hard hits return more health, and a c
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.b008c5ede126-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.014a79cb27e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim.7b40f3ac70cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marrow Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim-pack.eb8cb84c5b04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marrow Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim-pack.7b5d920a5618-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marrow Rim, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-tragoul/2-marrow-rim-plain.bd7d84206a9e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1913,7 +1913,7 @@ Blocking leading Unarmed makes the **Iron-Fisted Bulwark**. [Swap lead to Unarme
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.1866212c192f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.86b8c3eea729-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catch and Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw.74c912b9187b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Catch and Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw-pack.c58d4060157a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Catch and Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw-pack.438c1b70b1f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Catch and Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/1-catch-and-throw-plain.9248786e4379-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1939,8 +1939,8 @@ Parry a melee hit from a mob (raise your shield just before it lands, facing the
 ### Bash Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.7e4c1bc4a7d2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.3eb926e0db00-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.307ea09e9c79-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo.40cf162b28cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bash Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo-pack.5c8f51ca35ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bash Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo-pack.4d13d835780d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bash Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/2-bash-combo-plain.9efdaee0d5c9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1963,7 +1963,7 @@ Land a Bulwark Bash with an empty main hand (sprint, jump and hit a target while
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.07a68fbb5871-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.ea1aac0a34c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pressure Counter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter.e75c975d52a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pressure Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter-pack.c589c443d0a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pressure Counter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter-pack.436ee389c4cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pressure Counter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/blocking-unarmed/3-pressure-counter-plain.b5849731d5a4-pov.webm" muted loop playsinline controls preload="none"></video>

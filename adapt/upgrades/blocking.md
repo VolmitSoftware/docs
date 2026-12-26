@@ -14,8 +14,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Blocki
 ### Mirror Guard (`upgraded-blocking-mirror-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.53e61f2fcd01-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.86ba30b5feea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.eed7ae742806-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mirror Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard.0cb1e045b98b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mirror Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard-pack.bfc3e218580d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mirror Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard-pack.9285c9fc88b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mirror Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-mirror_guard-plain.7335706b73bd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -91,8 +91,8 @@ Personal controls: Protected allies (All permitted nearby players/Same scoreboar
 ### Tempered Aegis (`upgraded-blocking-tempered-aegis`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.c68982f786a5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.9f20f913cea3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.7d97716a3d6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempered Aegis" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis.4dfb47833ec8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tempered Aegis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis-pack.dd230b6ebdd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tempered Aegis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis-pack.897278cc4ef8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tempered Aegis, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-tempered_aegis-plain.b9f02bbd4747-pov.webm" muted loop playsinline controls preload="none"></video>

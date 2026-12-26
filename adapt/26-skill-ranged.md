@@ -20,7 +20,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up.a5baaf716536-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up.cdf8861aeefb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up-pack.efaebab4e076-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up-plain.04c6a2386c53-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -50,7 +50,7 @@ Projectile changes do not apply to Heartseeker seeking arrows. Those shots use t
 ### Force Shot (`ranged-force`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.a5540a1cf406-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.2a63cbaae99a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Force Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force-pack.92348d43ba09-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Force Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force-plain.dd5e2f335e28-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -70,7 +70,7 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 ### Arrow Piercing (`ranged-piercing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.7d98de104a70-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.e735c2240e0a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Piercing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing-pack.e976f287dd21-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrow Piercing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing-plain.85de6ddb9f08-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -108,8 +108,8 @@ Hit a living target for a chance to recover an arrow you spent. It goes into you
 ### Lunge Shot (`ranged-lunge-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.c71ab68e3ced-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.88345d3c9fd8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.d45e900cc1ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.ee3658cd816f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lunge Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-pack.d868e7f76bd1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lunge Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-pack.b36299a6da62-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lunge Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-plain.411e91561761-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -145,7 +145,7 @@ Learning it registers a recipe of eight cobwebs around a snowball. The throw pla
 ### Trajectory Sight (`ranged-trajectory-sight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.906a5bd3b0ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.c466c487daf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trajectory Sight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight-pack.637cd20d8f82-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trajectory Sight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight-plain.ca0f0d393d9d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -340,7 +340,7 @@ Arrow, trident, snowball, and egg launches interpolate a speed penalty and a dam
 ### Heartseeker (`ranged-heartseeker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.dc6749a9216c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.20ca168da600-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heartseeker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker-pack.f3d6dcc08709-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heartseeker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker-plain.428ba6ecda4e-pov.webm" muted loop playsinline controls preload="none"></video>

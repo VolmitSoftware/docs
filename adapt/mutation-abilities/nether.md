@@ -1247,7 +1247,7 @@ In the Nether, while burning or with Fire Resistance, loose flaming arrows. From
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.96a3c4e67560-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.d97e9cdc9b63-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sighted Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull.05f26696cdfb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sighted Skull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull-pack.87f14b147516-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sighted Skull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull-pack.444a88d4b5b6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sighted Skull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/2-sighted-skull-plain.c73f6fbcd154-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1415,7 +1415,7 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.f0af82dff78d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.9cf452a2c24f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.2c7585ca32ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.d55595bfaf9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.69baf6ddd390-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hot Spring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-plain.4425123299ec-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -23,7 +23,7 @@ Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.cc87f337528c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.f2285af61ef9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.afd156cf169f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.df6ceb8cec5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.1c66a02aff26-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Handhold, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-plain.cfd6ec99252f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -59,8 +59,8 @@ How to use: Jump, Air Dash or Wall Jump with your crosshair on the top edge of a
 ### Uncharted Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.a8a2ad2646bb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.c01ac5aade5c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.92c64fa91c66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.4d90da3d352d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Uncharted Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-pack.8009a39da212-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Uncharted Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-pack.8414e36e4c3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Uncharted Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-plain.c1b714749fa1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -81,8 +81,8 @@ Setting foot in a chunk you have never entered resets your Agility moves, refill
 ### Clean Getaway
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.8320cc01639f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.f555f3b400de-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.ecfc990a973c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.b3f0b3a4f56d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clean Getaway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-pack.9a24f5533187-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clean Getaway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-pack.76e6e4ba4ccc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clean Getaway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-plain.99a40c816d15-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -137,7 +137,7 @@ How to use: Right-click with the Mason's Template inside a generated structure, 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.f4ddc5c80e1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.d37d79438025-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.18884a645a15-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Panic Room, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-pack.b62cb1edea67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Panic Room, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-pack.9f2e1b137cbc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Panic Room, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-plain.2bf621748d28-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -202,8 +202,8 @@ Discovery leading Axes makes the **Cleaving Seeker**. [Swap lead to Axes](/adapt
 ### Pack Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.e7be5e71d278-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.4f8220928fa0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.d73eac3b6d2f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.6a128ba7aa14-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-pack.1af3b6c4849d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-pack.db736fee713a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-plain.0cf990b44f75-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -228,7 +228,7 @@ How to use: Hit a creature of a species you have studied with an axe.
 ### Read the Grain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Read the Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain.ec1def8d3b2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Read the Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain.b8c5c5394566-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Read the Grain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain-pack.2c652385e5d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Read the Grain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain-plain.a8f1686405a9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -255,7 +255,7 @@ How to use: Look at a creature for half a second, then hit it with an axe or a t
 ### Seeking Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw.509cd1671201-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seeking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw.0d0febd8f155-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seeking Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw-pack.aac37e00f231-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Seeking Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw-plain.305f4d45694a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -329,7 +329,7 @@ While your shield is raised it blocks melee hits and shots from every side by sp
 ### Lesson Learned
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lesson Learned" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned.5907a5119409-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lesson Learned" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned.6fc583e0a9c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lesson Learned, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned-pack.7057bb2b8bdb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lesson Learned, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned-plain.5da9e706aac3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -353,7 +353,7 @@ Discovery leading Brewing makes the **Distilled Seeker**. [Swap lead to Brewing]
 ### Ready Remedy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.d493b75533ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.e141216963f0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.f6fd3dd7b01c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ready Remedy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-pack.94c50e154892-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ready Remedy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-pack.e22e1e2111ec-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -382,8 +382,8 @@ Discovery spots lava, long falls, drowning water and poisoning creatures ahead o
 ### Potion Pawn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.17838299cfc3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.8bce7b3392dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.c2191878399f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.1952976ece28-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Potion Pawn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-pack.2e803fe452f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Potion Pawn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-pack.4a732ae971c3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Potion Pawn, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-plain.60bbe46c05d7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -408,7 +408,7 @@ How to use: Carry a Healing, Regeneration or Absorption potion.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.40cbce5f7f22-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.fa5330097014-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.95ef36282eda-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tailored Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-pack.344a2b76fb23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tailored Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-pack.251e0d9c69e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tailored Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-plain.6abec9a30a90-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -462,7 +462,7 @@ How to use: Right-click a clock and stand still for a second. Sneak and right-cl
 ### Seen It Coming
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.66b6a1e4a5e4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.d9478508d2b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.921798e8b51f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seen It Coming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-pack.5224a5ca5f04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Seen It Coming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-pack.a5ac94f7a61b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -493,8 +493,8 @@ How to use: Look at a creature for half a second.
 ### Spent Years
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.466fb06927a5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.a39f61abd74d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.bed642020179-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.c643cb0dcf33-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spent Years, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-pack.3d94866113a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spent Years, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-pack.4e7f7f049c25-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spent Years, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-plain.02521dea032e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -626,7 +626,7 @@ Structure loot you open first has its enchanted books at full strength, and from
 ### Far-Travelled
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Far-Travelled" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled.33faea698703-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Far-Travelled" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled.6045049e4c7d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Far-Travelled, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled-pack.b30cc6f72949-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Far-Travelled, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled-plain.1fad3e42efda-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -647,8 +647,8 @@ New biomes, structures and creatures build renown, and renown ascends an enchant
 ### Studied Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.249dd6a866fb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.5c8b9866c99e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.c0be5acaec78-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.f2d2a31a811d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-pack.559d79969048-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Studied Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-pack.fabe947d04ea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Studied Runes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-plain.f1ed4c79487d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -681,7 +681,7 @@ Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavat
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.39ca69e0450d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.e7e31bb01df8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.2d48bdca4a87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.65380def8988-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.180435d37568-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unearth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-plain.618267710e2d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -781,7 +781,7 @@ Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golema
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.ac5cd22883ee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.6e1540941685-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.b1d19759ae0f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.62ef882ae0c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.d2e2c79ec6e1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Field Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-plain.61e890b7961b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -806,8 +806,8 @@ How to use: Let a bound golem hit a creature of a species you hold a Field Notes
 ### Breach Team
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.a1b8ed278534-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.7cf02d1c29fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.534c25358e3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.af620b3c9294-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.0217ddc51e47-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.d8dffb013b66-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breach Team, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-plain.54cb963d648e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -840,7 +840,7 @@ How to use: Walk into a generated structure you have not stood in for 5 minutes 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.5be686ffbf06-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.ee9cb3a2d893-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.7c0c4189006a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.6e6b18fc1a38-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.4ff5b2296a5d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pointed Gaze, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-plain.5886c55cc0f8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -878,8 +878,8 @@ Discovery leading Herbalism makes the **Verdant Seeker**. [Swap lead to Herbalis
 ### While You Wander
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.fe2a9d3ce47b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.262864e4b667-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.bc85ab940dfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.a5e50c468fe8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of While You Wander, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-pack.dd8ff5018fe3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of While You Wander, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-pack.61a99bb5ffd2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of While You Wander, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-plain.c5d2b5b2b67a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -908,8 +908,8 @@ How to use: Sweep a field with Harvest Moon to keep it, then explore more than 1
 ### Harvest Lessons
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.0f3209b52904-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.b3ec6e7cf713-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.22eea7bc9f67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.97f739ec393d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Harvest Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-pack.619679ad6346-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Harvest Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-pack.83611395a856-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Harvest Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-plain.4ebd925dd649-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -932,7 +932,7 @@ Ripe crops you harvest drop experience. Crops grown by bone meal or Adapt growth
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.c2872b798342-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.781779a432fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.1631385928d7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Native Thicket, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-pack.6865e0f973bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Native Thicket, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-pack.f43f159b1ccb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Native Thicket, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-plain.8a982c66875c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -977,8 +977,8 @@ Discovery leading Hunter makes the **Feral Seeker**. [Swap lead to Hunter](/adap
 ### Sighted
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.0103c52fbabe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.6e498359c0dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.49f4e60e10e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.89c590181f76-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sighted, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-pack.bfed8a7a7acc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sighted, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-pack.641a3262e9ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sighted, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-plain.3022a03d1584-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1034,7 +1034,7 @@ How to use: Place a Hunter's Snare near where studied or read creatures will pas
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.3f847019a09e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.d61ae735e170-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.2193d84b901a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Known Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-pack.e4e4d16870d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Known Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-pack.858fa594eb84-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Known Prey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-plain.8933b7254ec8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1061,7 +1061,7 @@ Discovery leading Kinetics makes the **Kinetic Seeker**. [Swap lead to Kinetics]
 ### Pulse Leap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pulse Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap.638bbb903045-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pulse Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap.f28b4ad45d89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pulse Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap-pack.57cead5cb899-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pulse Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap-plain.341f7696a292-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1106,7 +1106,7 @@ Passive: at the top of each jump while Featherweight is active (your higher, flo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.999eca6b9e19-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.e4f92969a09a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.a96bc730e406-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.2f856ba0509b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.12eb6a6a36a0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of First Footfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-plain.594c5f7f9422-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1281,7 +1281,7 @@ Discovery leading Ranged makes the **Far-Sighted Seeker**. [Swap lead to Ranged]
 ### Studied Target
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Target" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target.f7298a7fab3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Target" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target.29fa85a75214-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Target, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target-pack.c0f9d60a03f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Studied Target, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target-plain.8483e65ecea7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1327,8 +1327,8 @@ A Cartographer Pulse while you carry a bow or crossbow also fires a burning flar
 ### Distant Lessons
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.0eaf125e3613-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.3c35051ed3f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.50bbfdfe01a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.06762ac94205-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Distant Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-pack.410e5f2d356b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Distant Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-pack.cb9a139beede-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Distant Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-plain.119baa796aa7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1399,7 +1399,7 @@ Passive: when an ender pearl you throw lands, chests and spawners around the lan
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.c24ca4241f59-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.c5586e7058e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.c556fc9ef484-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.6be9355f45e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.27eba6645d5c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Atlas Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-plain.23d24621ccbb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1430,8 +1430,8 @@ Discovery leading Seaborne makes the **Tidal Seeker**. [Swap lead to Seaborne](/
 ### Seafloor Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.0526bdb7aff6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.0a7bae9b38fe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.9554bbcc481c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.982629a71039-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seafloor Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-pack.ffbae387dcde-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Seafloor Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-pack.71abdf5fadb5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Seafloor Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-plain.b2fa277a24f3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1457,7 +1457,7 @@ Passive: while you are in water, your action bar names the nearest shipwreck, oc
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.8c36d897eee2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.c169d433c9ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.9d227402d221-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidal Brush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-pack.18fcebaa5a97-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tidal Brush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-pack.3c4a2fdb5843-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidal Brush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-plain.6e5da16dd402-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1479,7 +1479,7 @@ Passive: when you finish brushing suspicious sand or gravel while in water or ra
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.27308845c95c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.bc57468127e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.d82a68a8ae95-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brine Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-pack.83e22719bdd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brine Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-pack.8ee821041908-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brine Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-plain.992da95c68af-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1528,7 +1528,7 @@ Look at a mob and your action bar shows whether it can see you. If it can, keep 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.8a29e2c3afe6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.93ae880c2b1f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.a6a0a075bbbc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blindside Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-pack.0f70f29cbbea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blindside Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-pack.5ff1c34e3422-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blindside Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-plain.78027945c041-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1548,7 +1548,7 @@ Your Field Notes damage bonus for a species counts for more on hits that creatur
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.96fb596db7d3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.74e9acef21c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.ccd38915a077-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vanishing Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-pack.e0fd285457e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Vanishing Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-pack.3ed7ce22c0e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vanishing Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-plain.94c9aa515cee-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1595,7 +1595,7 @@ Look at a mob or player for a few seconds until sparks burst over it. Your next 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.0bbaf7180a81-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.dc9302b0c4eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.cd0f38baf912-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Last Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-pack.fecb693b73cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Last Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-pack.54ca1974a123-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Last Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-plain.550023d87e33-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1646,7 +1646,7 @@ Discovery leading Taming makes the **Wild Seeker**. [Swap lead to Taming](/adapt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.416848839522-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.424977a09634-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.e5cef0f73406-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.70769a72b280-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.cf6f84e288de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Scouts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-plain.11dac8a786c1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1673,8 +1673,8 @@ Passive: chests and spawners near your closest few pets glow for you through blo
 ### Studied Taming
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.784b7c0545e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.e691a6e77061-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.7e2d57bdbda3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.e3f937edb671-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Taming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-pack.1f39b7a0fd68-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Studied Taming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-pack.083e4acdf000-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Studied Taming, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-plain.97cba001ab40-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1696,7 +1696,7 @@ Look at an untamed animal for a moment, then feed it its taming food: Wild Empat
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.82fa86f6208a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.a88a88a27375-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.b4be5504ce81-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-pack.9fe87dcc47b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-pack.65bf33b15bf6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-plain.364f4d2a63d7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1721,8 +1721,8 @@ Discovery leading TragOul makes the **Sanguine Seeker**. [Swap lead to TragOul](
 ### Blood Ledger
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.826f3a894c1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.95f72d199f8c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.8e25534db070-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.2f46fe2e79f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Ledger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-pack.88351b94763a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Ledger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-pack.8f1e66cb3e10-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Ledger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-plain.27357ea89930-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1744,7 +1744,7 @@ Experimental Resistance can save you at zero experience. Each point of stored bl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.8e760af8a4fa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.dbd1039923e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.818086971dde-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Learned Bleeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-pack.3277a13e6ae7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Learned Bleeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-pack.ebdbd24d4864-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Learned Bleeding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-plain.3f35ce70fce8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1764,8 +1764,8 @@ Passive: when you hit a mob whose kind you have banked damage against with Explo
 ### Pilgrim's Servant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pilgrim's Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.da8a2f050f1c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pilgrim&#x27;s Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.50e891465f4f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pilgrim's Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.ed6639b481fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pilgrim&#x27;s Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.700b63e2e313-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pilgrim's Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-pack.fcc629c399ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pilgrim&#x27;s Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-pack.74fdb4e387d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pilgrim's Servant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-plain.c634db6d8b0c-pov.webm" muted loop playsinline controls preload="none"></video>

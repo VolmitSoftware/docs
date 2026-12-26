@@ -69,7 +69,7 @@ Pick 5 skills that Experimental Unity never feeds. Your XP goes to the rest.
 ### Survivor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Survivor" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor.5edbc1c8e7fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Survivor" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor.03f401f7d942-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Survivor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor-pack.3bad6d1a2f29-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Survivor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor-plain.e104ce6c1165-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

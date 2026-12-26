@@ -22,8 +22,8 @@ Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/ada
 ### Running Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.4e3fa7fc7a1e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.7f5fddb39141-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.12ccfafc1fbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.ee97b23e45e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Running Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-pack.46b25c1f30fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Running Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-pack.078ec756d371-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Running Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-plain.453d8a5554b9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -45,8 +45,8 @@ Blink, pearl or step through an anchor while sprinting and you land sprinting at
 ### Slip Through
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.5c9f49ae0767-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.6ed3f3b1bc56-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.21f108846947-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.f9a2dbb91fd5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slip Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-pack.3fa60b9a5f2c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slip Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-pack.3bab0b41b4bf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slip Through, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-plain.528ee5668977-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -67,8 +67,8 @@ While you sprint, a melee hit passes through you and you flicker a step ahead. I
 ### Skywalk
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.6e58e441f4fc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.e7b1a04c718c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.b0f7bb1fcbbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.a24ad81631cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skywalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-pack.f21dd6254c21-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skywalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-pack.b532540baf97-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skywalk, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-plain.703d7827fa82-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -94,8 +94,8 @@ Rift leading Architect makes the **Stonewrought Voidwalker**. [Swap lead to Arch
 ### Sky Footing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.be59e3cd955e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.6c0422df9439-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.4abd4dff6376-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.029cb2ab9c35-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sky Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-pack.3984597524a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sky Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-pack.87bc9d1c4bae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sky Footing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-plain.3f54676b3563-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -147,7 +147,7 @@ Brickbat hits tag the creature for Phase Step, so your next blink swaps with it 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.9e4b3f7ec3c5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.b95bdfa8b5a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.5b46fb3535b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Beat the Bounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-pack.fa434f7dcb44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Beat the Bounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-pack.5667da08647a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Beat the Bounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-plain.8c5ae9e17e86-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -190,7 +190,7 @@ Rift leading Axes makes the **Cleaving Voidwalker**. [Swap lead to Axes](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.0663945592aa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.335f6453fc3e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.a9f65de8e15c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splitting Arrival, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-pack.610fa66ad3aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splitting Arrival, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-pack.37737fca6a6d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splitting Arrival, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-plain.c6f8b935fc00-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -216,8 +216,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 ### Next in Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.b4b15cf9839d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.60b637d08286-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.adcb7d14c61b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.96968ab736d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Next in Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-pack.999b9f72cec9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Next in Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-pack.76134db66b22-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Next in Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-plain.2177af784b61-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -244,8 +244,8 @@ How to use: Kill a creature with a fully charged axe swing while another enemy i
 ### Hatchet Door
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.887a6a7e3e05-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.1d4f4d6a6f69-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.48068c7a39c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.3a3e2b02a3ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hatchet Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-pack.cd0bf69f8b11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hatchet Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-pack.f56954991f1c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hatchet Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-plain.33b3fb0cbb4f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -275,7 +275,7 @@ Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking]
 ### Blink Bulwark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.3314060c7341-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.639879f95840-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.9fa616ca1581-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blink Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-pack.ec4aa67d932c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blink Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-pack.022689d44dfb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -297,8 +297,8 @@ Passive: for a moment after each Phase Step blink (double jump to teleport where
 ### Rift Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.6279ec007a80-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.e599dbb99db4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.b29c4bc2fbf8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.c9cff84dcf2d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-pack.5d81b070f3c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-pack.d9636130e9d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-plain.0db5b4453d79-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -329,8 +329,8 @@ How to use: Plant Living Wall as usual: sneak with the shield raised for a secon
 ### Stepping Between
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.d03950c06ddd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.ba15f01c0c3e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.9ebe50765961-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.ec1a948666f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stepping Between, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-pack.18130371fb31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stepping Between, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-pack.e097a5b8df30-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stepping Between, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-plain.3a730b78c0b5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -362,8 +362,8 @@ Rift leading Brewing makes the **Distilled Voidwalker**. [Swap lead to Brewing](
 ### True Pour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.b6f5d7f02cf7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.168f60628a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.3678423790a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.d8c335eeea54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of True Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-pack.d74534ac087a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of True Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-pack.8fbc787820d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of True Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-plain.6da723dec131-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -389,7 +389,7 @@ How to use: Sneak and throw a splash or lingering potion at something in sight.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.2775a212121d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.13f41a9f6ed5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.b87c79c19dd4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slow Drip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-pack.0ef3d838dba7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slow Drip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-pack.8d914929376e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slow Drip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-plain.c4cc4063bfb2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -415,7 +415,7 @@ Beneficial potions in your ender chest are drunk one by one as their effects run
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.02e78877f8d5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.72592b873a94-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.4c5bd982f899-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Left Behind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-pack.cb4bc7ffb2da-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Left Behind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-pack.e57884f14637-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Left Behind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-plain.213809d5a676-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -445,8 +445,8 @@ Rift leading Chronos makes the **Timeless Voidwalker**. [Swap lead to Chronos](/
 ### Blink Wake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.849c03757abd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.815a50c2edcf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.7df22a524b0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.bbf5553d3f52-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blink Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-pack.09adffaa15d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blink Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-pack.69048c4fb607-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blink Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-plain.ba14b68cce96-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -468,8 +468,8 @@ Passive: each Phase Step blink (double jump to teleport where you look) or ender
 ### Taken Back
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.5400ce14be8c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.97f6b78d61e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.2dfb150d60a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.c0e1091901a3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Taken Back, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-pack.6d8216ab4b88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Taken Back, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-pack.c16f29e2b899-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Taken Back, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-plain.60d21d580737-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -495,7 +495,7 @@ How to use: Phase Step or land an ender pearl.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.d52ef6ec7d7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.1d9778e79bcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.f4c080f3b805-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-pack.c7eea0f98870-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Second Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-pack.baa3337f6c3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-plain.f1541c1727a9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -608,7 +608,7 @@ Make a structure in your Atlas a waystone and travel to it from the Rift Eye: a 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.7d27b907ef48-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.008cd1fc9371-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.a0a9a1c0b022-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Horizon Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-pack.26d3684e0016-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Horizon Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-pack.4934f2e4411e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Horizon Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-plain.ea7ad1cd91a1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -636,7 +636,7 @@ How to use: Sneak, look level and press Phase Step's blink.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.a7788aaf353c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.39b5a05c8e4b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.7a3e220518c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Far Glance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-pack.a45ea5958bf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Far Glance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-pack.da8767c0c9dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Far Glance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-plain.ad5c4aaef206-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -685,8 +685,8 @@ Passive: when you put an item in an enchanting table, lapis from your ender ches
 ### Orb Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.e56f1c6ba167-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.960a5c3c7851-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.5cd4d48146f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.68f363cc9990-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Orb Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-pack.72fd9fd1d937-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Orb Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-pack.1b566e9fec4d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Orb Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-plain.08041d892306-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -707,7 +707,7 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.ff9774204340-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.37c7f2d53e75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.ba67645063af-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Grind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-pack.944821fec478-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Grind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-pack.775f63624e0d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Grind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-plain.98fe4712a065-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -735,7 +735,7 @@ Rift leading Excavation makes the **Earthen Voidwalker**. [Swap lead to Excavati
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.5f63bba1945b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.6facfc9cb6cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.623c97eea11c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crater Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-pack.569f6463d2fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Crater Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-pack.88e76739668b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crater Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-plain.58601e60b3b7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -781,7 +781,7 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.28682500956a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.526f8f971b2e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.8909f24e4261-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthbound Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-pack.d06e8c32d62b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthbound Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-pack.869fb8daf08b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earthbound Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-plain.9b87fa1cdbca-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -808,8 +808,8 @@ Rift leading Golemancy makes the **Clockwork Voidwalker**. [Swap lead to Goleman
 ### Retinue Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.7edb95e5f9d1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.ba096cd90557-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.56cfad663e1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.4a6a08c03f47-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Retinue Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-pack.c67a9812c58d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Retinue Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-pack.e448af5804c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Retinue Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-plain.b01aec20d5cd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -829,8 +829,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look), lan
 ### Taglock Swap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.73a929187e35-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.b5a4a84d7556-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.f5b854e3ce42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.4883a2c4c103-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Taglock Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-pack.5f38a5365449-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Taglock Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-pack.aec9117af534-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Taglock Swap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-plain.20bae2a2ad1e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -849,7 +849,7 @@ Sneak and hit one of your own golems while holding a plain ender pearl to tag it
 ### Remote Cargo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Remote Cargo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo.ed2d8e955498-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Remote Cargo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo.bf1d01cd99da-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Remote Cargo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo-pack.c6f3a32671ed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Remote Cargo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo-plain.88baa1b5325c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -915,8 +915,8 @@ When Wildgrowth empties a hotbar seed stack, refill it from your ender chest. Na
 ### Chorus Escape
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.2bb5ad81782e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.4d7578bf4530-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.9bc11f6efb7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.896cfcace39b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chorus Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape-pack.e1a703aa7c4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Chorus Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape-pack.1dd76960e197-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chorus Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape-plain.9a51e9c22a9f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -965,7 +965,7 @@ Passive: your first melee hit soon after a Phase Step blink (double jump to tele
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.137ccc6b0b32-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.02b6b4ef21d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.00f2890d6ca5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trail Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-pack.bad1fc2c2cb9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trail Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-pack.6081d03107c2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trail Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-plain.160e7cfe2ca5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -985,7 +985,7 @@ Passive: while one of your Stalker's Trail blood trails shows (a trail only you 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.c2015891adff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.4ce706ea480e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.3bffa6d61808-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cornered Void, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-pack.769de8404a9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cornered Void, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-pack.a2fa0a206150-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cornered Void, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-plain.aa64463f2bf9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1014,7 +1014,7 @@ Rift leading Kinetics makes the **Kinetic Voidwalker**. [Swap lead to Kinetics](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.779351f882cf-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.c5206ff0bf05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.a1db2e0c42fa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrival Shock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-pack.9ca55d498ff9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrival Shock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-pack.9d846c35bf93-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrival Shock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-plain.1a5fb1bd2057-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1039,7 +1039,7 @@ Blink at a sprint or land an ender pearl to throw nearby mobs back and brace you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slingshot Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink.9009a78b33c5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slingshot Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink.3e73c7924e28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slingshot Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink.646f0a12a495-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slingshot Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink-pack.5eaf5c25a853-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slingshot Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink-pack.01381e58b8ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slingshot Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/2-slingshot-blink-plain.aac148ed8cf9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1115,7 +1115,7 @@ A Rift Gate channel takes less time.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.11b4f9363af4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.45cf3e665610-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.f58c932d91ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-pack.e95415942287-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-pack.43f95cf65bb6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-plain.10d6e1a34fb1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1135,7 +1135,7 @@ Passive: an item on the ground near you that lava or fire starts to burn goes in
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.4f7017667a71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.d4f13cf99fd0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.ababf24027e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Molten Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-pack.d9c670b67f5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Molten Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-pack.ff7c6aa82808-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Molten Rebound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-plain.233ca4715af4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1185,7 +1185,7 @@ Pearl into stone to cut a room and collect its drops. The bore checks claims bef
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.c6d851f72a51-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.15f0651a0b15-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.cb1bc6147798-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ore Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-pack.47cf1fa6cb41-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ore Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-pack.07cdce7b2471-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ore Taglock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-plain.6a589779c22c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1206,7 +1206,7 @@ With a pickaxe in your main hand, a pearl thrown from your off hand mines the or
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.60b2f8a18add-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.d693a19799e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.0b866a2db795-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Petrified Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-pack.057c24d6e627-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Petrified Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-pack.f8c4f073afec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Petrified Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-plain.365d32923d4e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1233,8 +1233,8 @@ Rift leading Ranged makes the **Far-Sighted Voidwalker**. [Swap lead to Ranged](
 ### Quiver Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.c67dc582bc5f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.aba8e3b75f42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.a7bbb66fe5ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.ffaed3bdb9fa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiver Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-pack.d4a437cf57a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quiver Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-pack.e2bc832064e2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quiver Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-plain.5622b5782764-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1255,7 +1255,7 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 ### Blink Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.f42b03d96354-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.705cecec1861-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.581f73e2346a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blink Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-pack.1bca41001789-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blink Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-pack.19e8a0474b0d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1280,7 +1280,7 @@ Blink while drawing or sprinting with a bow, or land a pearl with your bow ready
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.819643e67fa3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.2ca106faefe5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.0e35ece142dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.88a34486e6ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.61e059065ccd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Banked Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-plain.65ea3e529358-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1350,7 +1350,7 @@ How to use: Right-click with a Portkey, looking at the chest.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.63cec6ac698f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.6f3021eaac52-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.0a4d9d31f731-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Surface Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift-pack.af23088d935d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Surface Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift-pack.f6a8e0f0cb71-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Surface Shift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift-plain.fecc3683c142-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1375,8 +1375,8 @@ Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/ad
 ### Ghost Wake
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.f963e20209c9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.0019542ed2ea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.e5b6039ec66b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.b48953e6caaa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghost Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-pack.4282a79df633-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghost Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-pack.6925149ac517-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghost Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-plain.d80bc904da1d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1396,8 +1396,8 @@ Phase Step or throw an ender pearl to leave a decoy at your departure point. It 
 ### Hushed Magnet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.a97a476ffe5c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.75bce8821564-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.172669557c47-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.ca547ebbc4e2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hushed Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-pack.99017e86823c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hushed Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-pack.32ea14d7cefd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hushed Magnet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-plain.bedb6142631a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1418,8 +1418,8 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 ### Void Fade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.434605e9b22c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.1d5abaf5336c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.91fd2b3b395d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.f5fe44b466a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-pack.2d7501b87e3e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-pack.b7ca5e0ae7e8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-plain.b2e9a1f81fcf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1445,7 +1445,7 @@ Rift leading Swords makes the **Bladed Voidwalker**. [Swap lead to Swords](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.171155d77b1d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.967290fae962-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.0135388b5844-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Through Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-pack.a2871b3c33e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Through Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-pack.3806cde0f189-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Through Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-plain.5a67bfb28f9e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1468,8 +1468,8 @@ Passive: a Phase Step blink is a double jump to teleport where you look. When yo
 ### Parting Cut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.b5edc6a36b57-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.ec5b8b0567ad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.d51ec04c1edb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.d0af78bc551a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Parting Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-pack.50dbb88f4bc1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Parting Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-pack.d55918776124-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Parting Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-plain.39e185a2ecdf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1490,8 +1490,8 @@ Blink with a sword and your afterimage cuts the nearest hostile mob you leave be
 ### Bleeding Pull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.b09fd03c706b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.ed9f3617c042-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.5f400a23e123-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.4ef582c4eff5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bleeding Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-pack.57b4600b5569-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bleeding Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-pack.4bbfc2be2fb5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bleeding Pull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-plain.5747f80e62fa-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1519,7 +1519,7 @@ Rift leading Taming makes the **Wild Voidwalker**. [Swap lead to Taming](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.648ea3082735-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.1c59cb5271f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.2fb613e869e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-pack.4c1a53f4d81f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-pack.7ac8d81513b9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-plain.4aadd2eb5c6c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1557,8 +1557,8 @@ Sneak and right-click one of your hurt pets with an empty hand to feed it a food
 ### Pet Anchor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.c0346591f9d6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.5f51bfa0cafd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.972481d6678e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.3e2f766cf60b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pet Anchor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-pack.9b030d42aaf6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pet Anchor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-pack.9b9463c6cfe9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pet Anchor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-plain.f4a31315bfba-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1583,8 +1583,8 @@ Rift leading TragOul makes the **Sanguine Voidwalker**. [Swap lead to TragOul](/
 ### Servant Gate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.fe20b76532d0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.fe844fd5df35-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.c5175ea1c62b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.26c820f35bfe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Servant Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-pack.755365d02b80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Servant Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-pack.d3a688c02490-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Servant Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-plain.87ce4c7629f9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1604,8 +1604,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 ### Void Ossuary
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.22a356866f19-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.95b71c8a641e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.c9c25b83254a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.efb36328273b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Ossuary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-pack.04e3bdac9841-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Ossuary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-pack.7c97291a6645-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Ossuary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-plain.24e7ec0b2c1d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1626,7 +1626,7 @@ Passive: when a hit lands and you carry no bones, Deathless spends a bone from y
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.b3f9bf69a4bc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.46fbecfad71a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.05a4e77067a9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Banked Globes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-pack.0b194eec7e8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Banked Globes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-pack.e661bf5dc4c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Banked Globes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-plain.89363791ea3f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1652,7 +1652,7 @@ Rift leading Unarmed makes the **Iron-Fisted Voidwalker**. [Swap lead to Unarmed
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.b086dabc8641-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.6ff421139fc7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.44a4fc35356d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blink Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-pack.7d3522d401d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blink Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-pack.c62b59f62172-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blink Jab, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-plain.6f4bc3e6186d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1674,8 +1674,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 ### Phase Dodge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.93173037f7a5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.b26c775d98b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.50fee1503572-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.1c5a5e4929fa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Phase Dodge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-pack.8f1bd2f0a28a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Phase Dodge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-pack.d757e662d103-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Phase Dodge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-plain.d5ea9e42090a-pov.webm" muted loop playsinline controls preload="none"></video>

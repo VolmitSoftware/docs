@@ -15,7 +15,7 @@ These upgrades are available only after you merge Rift into a mutated skill ([Mu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.a768af47db82-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.c1ec7d9de596-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phase Step" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step.e307c7f27475-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Phase Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step-pack.985433359eee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Phase Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step-pack.03c38fdecb2d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Phase Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-phase_step-plain.e8bdd618115a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -109,7 +109,7 @@ Personal controls: Collection control (While sneaking/Automatic collection).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.f532c9997066-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.98faa9698ddf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Voidborn" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn.e8dd663a27c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Voidborn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn-pack.d8868c84f6a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Voidborn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn-pack.efc32b203a16-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Voidborn, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-voidborn-plain.c22382756a42-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -33,8 +33,8 @@ Each mastery costs **20 Unarmed knowledge**. Its learned members share one power
 ### Heavy Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.43787849bc92-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.22ba624cd53d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.c09a0fd4409e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.949c3ad2bdfd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heavy Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-pack.3b0ad5d04bbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heavy Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-pack.e227bb08f5cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heavy Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-plain.57d022fb1b90-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -48,8 +48,8 @@ Glass Cannon ignores leather and chainmail armor and an elytra.
 ### Rushdown
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.e756714001fd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.06ad0274bc41-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.74afa234b70a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.ed389847e47b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rushdown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-pack.54c17e8c2218-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rushdown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-pack.7b40d9c81e8b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rushdown, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-plain.415b5f413901-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -64,7 +64,7 @@ A sprinting first punch starts your combo at 3 stacks.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.85cbc9fb9c85-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.80f6187793eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.7e3d52a4bc1c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.90467bdda3c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.6f39316283cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wrestler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-plain.33ace3d3067e-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -14,7 +14,7 @@ These upgrades are available only after you merge TragOul into a mutated skill (
 ### Crimson Tide (`upgraded-tragoul-crimson-tide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.61ad9af9eba0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.1bb25612f83b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crimson Tide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-pack.3109d3d830db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crimson Tide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-plain.bd227332027e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -51,8 +51,8 @@ Personal controls: Ignore passive mobs (on/off), which keeps thorns off passive 
 ### Plague Nova (`upgraded-tragoul-plague-nova`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.ce009b78ef1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.10db19dc23ae-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.6c186a0912cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.25bf31959519-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Plague Nova, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-pack.908bee916735-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Plague Nova, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-pack.72c60299ee3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Plague Nova, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-plain.9a0cfccbe73d-pov.webm" muted loop playsinline controls preload="none"></video>

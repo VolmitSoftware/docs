@@ -65,8 +65,8 @@ Field Repair uses your repair items when a golem within 16 blocks falls below 30
 ### Bodyguards
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.f491c6d0bed3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.1b4ef29539d3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.ce9db9535339-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.7e1199b58585-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bodyguards, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-pack.d936dd7b1ae1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bodyguards, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-pack.6d982f8c2791-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bodyguards, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-plain.937344ec18bc-pov.webm" muted loop playsinline controls preload="none"></video>

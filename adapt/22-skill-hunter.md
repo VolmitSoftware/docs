@@ -14,7 +14,7 @@ Hunter gains XP from killing mobs: `killFlatXp` plus `killMaxHealthXPMultiplier`
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up.5f3fbcb56eb0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up.95b1e835b70b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up-pack.5fb7afd9315b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up-plain.b960c1e411a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -57,8 +57,8 @@ Melee damage, not bow damage, rises as health falls, from nothing at full health
 ### Hunter's Regen (`hunter-regen`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.a5ebfdb9ca93-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.5736f6fdf332-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.f2efdaef9ef4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.17c0573a3352-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Regen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-pack.bc6f85570799-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Regen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-pack.bcc3a95a0d30-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Regen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-plain.de9aad6a2cfc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -87,7 +87,7 @@ Taking a hit applies Regeneration.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.b5222a945830-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.b1a6351c639c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.3ce9a6829cfe-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.4396c90cdfc9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.9731ec59aba2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vanishing Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-plain.49a29b971f0a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -114,8 +114,8 @@ Taking a hit applies Invisibility.
 ### Hunter's Heights (`hunter-jumpboost`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.60d7f523a35f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.7cb077c3743f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.2829a17d5bb5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.df7193bf583d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Heights, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-pack.097840960372-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Heights, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-pack.b659ccf644be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Heights, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-plain.efd360142618-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -143,7 +143,7 @@ Taking a hit adds jump strength `+0.1 * (level + 1)` and safe fall distance `+(l
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.00109099051d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.0d0f61d79583-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.1282bdbe164c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.19c7e1032159-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.8471f936ad0c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-plain.8dd054231bc3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -171,7 +171,7 @@ Taking a hit adds Luck `+(level + 1)`, which affects fishing and chest loot roll
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.ec7898a1388b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.6b0580d9057f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.062950b634ce-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.48a50e74e0a7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.34bc45f6b471-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Speed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-plain.72653c943b2b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -205,8 +205,8 @@ Taking a hit accelerates horizontal velocity toward `min(maxHorizontalSpeed, bas
 ### Hunter's Strength (`hunter-strength`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.232d5a46af32-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.ece313c2c024-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.567616d970f7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.b182933f4f58-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-pack.ab8e7e164ae3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-pack.607d2cfa367a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Strength, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-plain.c120f8d0c54c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -233,8 +233,8 @@ Taking a hit adds attack damage `+3.0 * (level + 1)` unless a Strength effect is
 ### Hunter's Resistance (`hunter-resistance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.c7e736147b3d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.78770218e1c0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.7942bd44ca41-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.4d00578aa0e6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-pack.ca4e611a663d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-pack.2f04e612f1f1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-plain.a7e88fdeeec0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -261,7 +261,7 @@ Taking a hit applies Resistance.
 ### Items Drop to Inventory (`hunter-drop-to-inventory`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Items Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory.fff54d375bf9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Items Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory.3f799789e6aa-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Items Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Items Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory-pack.efe1dd278912-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Items Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory-plain.a557ed75fff9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>

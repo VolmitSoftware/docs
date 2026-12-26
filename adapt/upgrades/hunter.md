@@ -14,8 +14,8 @@ These upgrades are available only after you merge Hunter into a mutated skill ([
 ### Blood Frenzy (`upgraded-hunter-blood-frenzy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.9caf445fc30d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.0e984a5501d8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.8cd1f02ed09f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.8b1969e42fd5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Frenzy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-pack.a8679661b985-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Frenzy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-pack.fde0c9ad44d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Frenzy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-plain.c488e4b0893a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -54,7 +54,7 @@ Personal controls: Minimum hunger to activate (No extra reserve/At least 5 hunge
 ### Apex Predator (`upgraded-hunter-apex-predator`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.ade81c5b5843-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.47e811ae5d40-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Apex Predator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-pack.4fd91099188d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Apex Predator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-plain.8cd68d3af2e7-pov.webm" muted loop playsinline controls preload="none"></video>

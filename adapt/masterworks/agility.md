@@ -35,8 +35,8 @@ Each mastery costs **20 Agility knowledge**. Its learned members share one power
 ### Long Stride
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.32fd2a6db451-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.6083b31ac1b7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.acbe4c8ec3ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.c9edf93a18a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-pack.209e88c96606-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Long Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-pack.430560139948-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Stride, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-plain.20e7e0114dcc-pov.webm" muted loop playsinline controls preload="none"></video>

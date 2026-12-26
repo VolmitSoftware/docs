@@ -63,8 +63,8 @@ Beast Recall brings up to 6 pets, each with 5 seconds of Battle Bond buffs.
 ### Oathbound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.24fc5260b1b0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.c672e0db12d0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.c8b8f16ffa63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.ca72b6d63da7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Oathbound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-pack.27d3a52e76e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Oathbound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-pack.283d96adc6c7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Oathbound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-plain.a4f3a52008fc-pov.webm" muted loop playsinline controls preload="none"></video>

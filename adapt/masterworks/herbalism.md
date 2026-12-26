@@ -33,8 +33,8 @@ Each mastery costs **20 Herbalism knowledge**. Its learned members share one pow
 ### Tended Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.df1e45541361-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.2d51c8210a12-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.af5c0531997b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.f2a9b4492872-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tended Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-pack.1f751d22fe26-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tended Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-pack.0720fc9504dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tended Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-plain.c7ffb0bbeec6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -49,7 +49,7 @@ Hold a flower to apply Growth Aura where you look, up to five blocks away.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.384d0976bd7e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.b73998ba957c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.69d1205ebe7d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.1f713a7d2b8b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.efdc94ead659-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-plain.7023fce5eeb5-pov.webm" muted loop playsinline controls preload="none"></video>

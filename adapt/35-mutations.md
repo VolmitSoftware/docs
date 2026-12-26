@@ -91,8 +91,8 @@ Raised levels count as spent knowledge on the mutated skill. A power budget trim
 Each mutation lists three abilities after its six upgrades. [Browse the mutation abilities](/adapt/mutation-abilities) to watch the videos, compare levels, or see what changes when you swap the lead and partner.
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.9fb44f6fe9d0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.22f25930959e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.d755165545c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.e83ad866800f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-pack.3526a1a71b5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-pack.2cb6af2d60b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-plain.a5260780949b-pov.webm" muted loop playsinline controls preload="none"></video>

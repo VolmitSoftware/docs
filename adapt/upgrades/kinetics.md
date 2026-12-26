@@ -15,7 +15,7 @@ These upgrades are available only after you merge Kinetics into a mutated skill 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.4b0031e65c28-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.3725328ba075-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.2a6f3fe48ac1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Comet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet-pack.b9acc5d58718-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Comet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet-pack.58f6fe3c477f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Comet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet-plain.66e82b783279-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -67,8 +67,8 @@ Personal controls: Dive control (While sneaking/Every eligible fall); Hostile ta
 ### Lancer (`upgraded-kinetics-lancer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.6e7d7f688d40-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.d705312ffddd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.74f3757546f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lancer" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer.40d651a36d43-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lancer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer-pack.b29afd3b7141-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lancer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer-pack.cbf52ed78fa1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lancer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-lancer-plain.4b5f1d825c3f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -100,7 +100,7 @@ A melee spear hit gains bonus damage from your horizontal speed when you move at
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.421a13da22e7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.6c775921d375-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.ba1ab0811e9d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Featherweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight-pack.37a42182b643-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Featherweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight-pack.757d68e84bbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Featherweight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight-plain.ce1b72e7283e-pov.webm" muted loop playsinline controls preload="none"></video>

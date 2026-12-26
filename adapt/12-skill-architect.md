@@ -52,7 +52,7 @@ Personal controls: Glass selection (All eligible glass/Clear glass and panes/Sta
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.af4bb77ce1bb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.8eb30c4481d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Magic Foundation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation-pack.4453f6a566fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Magic Foundation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation-plain.fb1f51b5a607-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -204,7 +204,7 @@ Personal controls: Loose inventory (on/off); Bundles (on/off); Shulker boxes (on
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.1f90298c7a3f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.5a832a410c6e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.d13beae0a061-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steady Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands-pack.c6bca40322d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steady Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands-pack.0d8e653edfbc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steady Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands-plain.f1c42fb07efd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -331,7 +331,7 @@ Personal controls: Require stonecutter in offhand (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.3048678ae968-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.67ebba217cde-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.b54d57cc06f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brickbat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat-pack.6bc144a479fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brickbat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat-pack.18a6d65d22ad-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brickbat, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat-plain.c39fcf48cee8-pov.webm" muted loop playsinline controls preload="none"></video>

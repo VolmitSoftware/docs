@@ -23,7 +23,7 @@ Architect leading Agility makes the **Fleet Mason**. [Swap lead to Agility](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.5640d4e96549-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.409e55fcd120-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.31aaa21de1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Free Climb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb-pack.47e170f21417-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Free Climb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb-pack.1ad4d2982aa2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Free Climb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb-plain.42bb9ee7600b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -53,8 +53,8 @@ How to use: Sneak in the air beside a block you placed.
 ### Skirmisher's Brick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.b4f8066166ea-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.c3733df8cb2d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.841ad6e8e45b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skirmisher&#x27;s Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick.1578510dc0f0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skirmisher&#x27;s Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick-pack.c446e20297cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skirmisher&#x27;s Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick-pack.886a047eb5a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skirmisher&#x27;s Brick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/2-skirmishers-brick-plain.ec3dae8e6d28-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -81,8 +81,8 @@ Running lets you throw blocks harder and more often. At full speed the wait is h
 ### Slide Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.5ee6bf4c8818-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.4f7494d4efff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.4a6e788b3ee4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall.3613b8d494bb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slide Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall-pack.79fa4012d876-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slide Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall-pack.548cb9314f67-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slide Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/3-slide-wall-plain.0367d42a5e0a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -148,8 +148,8 @@ How to use: Break a natural log with an axe in the stance Timberfall does not us
 ### Stake Ring
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.78868a650ee7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.cf47d010d90d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.0439911eb4cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stake Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring.05d622f9aada-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stake Ring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring-pack.d080539502b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stake Ring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring-pack.cea74ff6ac74-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stake Ring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/2-stake-ring-plain.ff726d18cbed-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -183,7 +183,7 @@ How to use: Throw your axe with logs in your inventory.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clearcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut.1d2cdbfe8fa2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clearcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut.98e9f8c2ebcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clearcut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut.806313f4da71-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clearcut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut-pack.2e6467714a73-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clearcut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut-pack.5da48bb91280-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clearcut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/3-clearcut-plain.ccb665f8c13b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -217,7 +217,7 @@ Architect leading Blocking makes the **Shielded Mason**. [Swap lead to Blocking]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Planted Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart.04cbbe52c6c7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Planted Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart.e5a5589e98dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Planted Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart.a669d5364f4c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Planted Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart-pack.d702551fb5a1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Planted Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart-pack.0ac27b88c107-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Planted Rampart, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/1-planted-rampart-plain.acb5db050b56-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -249,7 +249,7 @@ How to use: Plant Living Wall with blocks in your hotbar.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.e273acd8b07c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.f0c24ff12c70-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.959ab593d9c2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bastion Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-pack.96806c34c663-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bastion Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-pack.a89cd404524c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bastion Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-plain.098222880346-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -283,7 +283,7 @@ How to use: Perfect Guard a melee hit.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.21e022761e6e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.dab979f9e5d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Counter Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley.f6f7dbb0c644-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Counter Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley-pack.5cd0036c0d7f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Counter Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley-pack.6f2c099d76e4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Counter Volley, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/3-counter-volley-plain.5b892f63c7a5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -318,7 +318,7 @@ Architect leading Brewing makes the **Distilled Mason**. [Swap lead to Brewing](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tinctured Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar.82ed15d21dec-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tinctured Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar.b5ca252a365f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tinctured Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar.51dda5427781-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tinctured Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar-pack.332c69355112-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tinctured Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar-pack.d088ca830919-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tinctured Mortar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-brewing/1-tinctured-mortar-plain.45d7be3f6d63-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -403,8 +403,8 @@ Architect leading Chronos makes the **Timeless Mason**. [Swap lead to Chronos](/
 ### Build Memory
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Build Memory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory.e66d8e97968b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Build Memory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory.063c01fea3c3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Build Memory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory.a4f55e50231f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Build Memory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory.647d6033e088-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Build Memory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory-pack.3ae550d70bee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Build Memory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory-pack.8bc679af2a5a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Build Memory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/1-build-memory-plain.299f5e1ca986-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -436,7 +436,7 @@ Blocks you placed that are blown up, burned or torn out by mobs grow back where 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.fe19277d6cc1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.3724418a5f6e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.43a4dbd818f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason-pack.445c7f6663f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason-pack.a32f06815609-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo Mason, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason-plain.f70c7cbcbc5b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -468,7 +468,7 @@ How to use: Sneak and swap hands with a clock.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.5d0cad3dd2e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.f6cf0ed36b8b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Held Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment.46f9315434df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Held Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment-pack.fd070188a889-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Held Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment-pack.e30eae9ec1ac-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Held Moment, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/3-held-moment-plain.c8a5ad43e2d1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -521,7 +521,7 @@ Builds and placements that run short of stairs, slabs, walls and other cut or cr
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.14db0f687009-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.e491200502d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breakdown Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge.23ed322a1e89-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breakdown Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge-pack.0be12c88ed58-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breakdown Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge-pack.068e4e663c6b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breakdown Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-crafting/2-breakdown-charge-plain.a72033a346f4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -635,7 +635,7 @@ How to use: Sneak and swap hands with a Mason's Template.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Village Founder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder.856b2fdb1963-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Village Founder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder.6b3610b5597d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Village Founder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder.2c4cd5076335-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Village Founder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder-pack.987ec009d8ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Village Founder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder-pack.c32b2a8a7b22-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Village Founder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-discovery/3-village-founder-plain.12b9f585994b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -759,7 +759,7 @@ Architect leading Excavation makes the **Earthen Mason**. [Swap lead to Excavati
 ### Spoil Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spoil Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line.c03362d390f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spoil Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line.59066935f2f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spoil Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line-pack.80bfb8c392fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spoil Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/1-spoil-line-plain.afb2200c5305-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -782,7 +782,7 @@ How to use: Dig soft ground with a chalk guide on your wand.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cut and Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill.704e946a1f7c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cut and Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill.997eb1c4ac1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cut and Fill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill.02587a794c2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cut and Fill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill-pack.8de07b33eafc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cut and Fill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill-pack.decb081d5430-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cut and Fill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/2-cut-and-fill-plain.17ada21cb73d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -811,7 +811,7 @@ How to use: Sneak-right-click the ground in a chalk guide with a shovel.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Berm Wave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave.8ec2222076d8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Berm Wave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave.68d29e044686-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Berm Wave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave.035c00327901-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Berm Wave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave-pack.a6025217c80c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Berm Wave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave-pack.0a76ace4fdf4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Berm Wave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-excavation/3-berm-wave-plain.4d8b2b634c38-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -970,7 +970,7 @@ How to use: Sneak-right-click with a hoe inside a chalk guide.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bramble Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw.b61a4f5fed5f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw.d67b1adca192-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw.95b2681fceb4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bramble Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw-pack.ccb542d2d7a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bramble Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw-pack.ab5e5deaba44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bramble Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/2-bramble-throw-plain.a9203fed1ef5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -996,8 +996,8 @@ How to use: Left-click the air with sweet berries.
 ### Greenhouse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.a950ee3b8598-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.5214cc778070-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.acbfb7254566-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Greenhouse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse.92c4b3a21ed0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Greenhouse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse-pack.bf9b106c86b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Greenhouse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse-pack.30203ebf1f44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Greenhouse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/3-greenhouse-plain.28cba1f65c45-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1125,7 +1125,7 @@ Architect leading Kinetics makes the **Kinetic Mason**. [Swap lead to Kinetics](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bounce Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad.3b0853d1222d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bounce Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad.9cd9d83f9e61-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bounce Pad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad.c47bd6552773-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bounce Pad, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad-pack.afffb2d319c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bounce Pad, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad-pack.3819d95ab737-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bounce Pad, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/1-bounce-pad-plain.4469f78eb67d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1150,8 +1150,8 @@ Mace and spear hits bounce creatures into the air. Strike one against a wall to 
 ### Momentum Brick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick.74f87bc9a56e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Momentum Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick.5b587bd9324c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Momentum Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick.b69d34feb34c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick.cf5e47b83b0d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Momentum Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick-pack.1456a748f940-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Momentum Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick-pack.472beadac31a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Momentum Brick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/2-momentum-brick-plain.d6fe905051da-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1175,7 +1175,7 @@ Running throws drive creatures backward. Hit one against a wall to double the sp
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Braced Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block.838793c7abe0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Braced Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block.256f5a2edef7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Braced Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block.38bc71062fbe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Braced Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block-pack.523d1f595e8a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Braced Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block-pack.208657736ee0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Braced Block, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-kinetics/3-braced-block-plain.e374487c60d2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1292,7 +1292,7 @@ Sneak and left-click a block while holding the same block in your main hand and 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cobble Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation.4c0f38197694-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cobble Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation.027d2bc098a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cobble Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation.61fb0465118c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cobble Foundation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation-pack.a5c1701c64e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cobble Foundation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation-pack.fa94499bdb2e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cobble Foundation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-pickaxe/2-cobble-foundation-plain.d4190ca9a106-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1402,7 +1402,7 @@ Architect leading Rift makes the **Rifted Mason**. [Swap lead to Rift](/adapt/mu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Far Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator.04ff9aca906f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Far Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator.7adb986ebb19-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Far Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator.4240222c97b1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Far Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator-pack.b3a4aa67173f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Far Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator-pack.bd4d73c7c8b5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Far Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/1-far-elevator-plain.d0044fb0afc2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1510,7 +1510,7 @@ How to use: Sneak-place scaffolding underwater.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sea Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator.ce682f4b0001-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sea Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator.737819657636-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sea Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator.b0427c0f89ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sea Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-pack.5caa2dc3aaca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sea Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-pack.a5cc055078a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sea Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-plain.0c9652af7208-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1536,7 +1536,7 @@ Architect leading Stealth makes the **Silent Mason**. [Swap lead to Stealth](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.a1cc5ca3f1d0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.98edbd8330f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hide Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall.f3da5dcad225-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hide Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall-pack.6ca2c0075fa0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hide Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall-pack.e45d1f357ac2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hide Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/1-hide-wall-plain.d141db363b13-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1559,7 +1559,7 @@ Sneak and place a block right between you and a mob that is after you, blocking 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.be7b86593106-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.3832c56c03b8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.58305319ab1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mortar Dust, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust-pack.742413d015f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mortar Dust, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust-pack.642509e0796b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mortar Dust, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust-plain.d9379a879a0e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1582,7 +1582,7 @@ Passive: when Wrecking Hand's quick break (your recent blocks break at once and 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.6ef7e918369e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.3e97dfc65e02-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thrown Distraction" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction.04419f3cf1ac-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thrown Distraction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction-pack.114213f7c557-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thrown Distraction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction-pack.2cdcfed11420-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thrown Distraction, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/3-thrown-distraction-plain.8686dccdaa7f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1629,7 +1629,7 @@ Passive: a block you throw with Brickbat (punch a mob with a block in hand to th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of High Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground.4f6ffbfe098a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of High Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground.ae5e3c9530d3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of High Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground.6c40a6db5f67-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of High Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground-pack.78f926ee7def-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of High Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground-pack.64f8f0cba483-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of High Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/2-high-ground-plain.df9aa36c9bd5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1652,7 +1652,7 @@ Passive: while you stand on a block you placed while sneaking, your sword hits o
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Bar Pikes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes.7665c9a3d6c4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Bar Pikes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes.d8a894ae51f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Bar Pikes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes.70bcad33a80d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Bar Pikes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes-pack.99ec1af2bddc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Bar Pikes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes-pack.5c627efb73f0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Bar Pikes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-swords/3-iron-bar-pikes-plain.3bf25d17ed6f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1682,7 +1682,7 @@ Architect leading Taming makes the **Wild Mason**. [Swap lead to Taming](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hod Carrier" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier.d6052788e348-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hod Carrier" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier.4bc1eaa36715-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hod Carrier" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier.2f0bde0d3ff3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hod Carrier, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier-pack.e6cad288d2ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hod Carrier, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier-pack.c41f8122c406-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hod Carrier, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/1-hod-carrier-plain.03a579af29e7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1704,7 +1704,7 @@ When your last block runs out, your chested donkey, mule or llama nearby restock
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.b51bbcffb3cd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.9bb2986e860d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.65b5fe0bd73a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kennel Yard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-pack.ad972f3b1bc6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kennel Yard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-pack.17b36f469cf3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kennel Yard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-plain.d8a92ab1cd9a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1728,7 +1728,7 @@ Passive: your pets sitting near a bed you placed heal a little every few seconds
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chalk Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash.8642c9c7ab26-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chalk Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash.16c20f1ecc1a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chalk Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash.68e86c021f9b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chalk Leash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash-pack.e4abac07d507-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Chalk Leash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash-pack.0e0d1fe6f073-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chalk Leash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/3-chalk-leash-plain.f641d179a6fe-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1754,7 +1754,7 @@ Architect leading TragOul makes the **Sanguine Mason**. [Swap lead to TragOul](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thorned Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry.fea24ceae067-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thorned Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry.57d4b8a7d943-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorned Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry.29b9fadaf061-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thorned Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry-pack.cb5c7a47b006-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thorned Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry-pack.e98632d8054e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thorned Masonry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/1-thorned-masonry-plain.1d0ed726e365-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1777,7 +1777,7 @@ Passive: blocks you placed recently carry thorns. Once a second, every hostile m
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marrow Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry.d1823556d22d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marrow Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry.0d5bcef1c5d2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry.ac97f510be8a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marrow Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry-pack.b17c04c6d076-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marrow Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry-pack.5dd62535a20a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marrow Masonry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-tragoul/2-marrow-masonry-plain.a8907bb485f7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1867,7 +1867,7 @@ Passive: Brickbat hits (punch a mob with a block in hand to throw the block at i
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hand Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel.6792a3acef89-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hand Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel.52d889605570-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hand Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel.2f554d49d0fc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hand Chisel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel-pack.b79899f84f89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hand Chisel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel-pack.431f8b60fa90-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hand Chisel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/3-hand-chisel-plain.c9e17353f3df-pov.webm" muted loop playsinline controls preload="none"></video>

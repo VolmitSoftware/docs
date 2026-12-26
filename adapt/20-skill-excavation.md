@@ -235,7 +235,7 @@ Only `FALL` damage is reduced, by `min(maxReduction, reductionBase + levelPercen
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.80868d8b7168-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.63516ba12218-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.afb347990b87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.52f0d71133b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.475ae05c8dda-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earth Mover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-plain.6bf77dc75fc3-pov.webm" muted loop playsinline controls preload="none"></video>

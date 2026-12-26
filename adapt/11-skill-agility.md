@@ -18,7 +18,7 @@ Movement on foot credits `move` and adds the distance to a running total. The ne
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/agility/level_up.e0379c631bfb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/agility/level_up.09bdb06a3058-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/agility/level_up-pack.4c223d9f9fd2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/agility/level_up-plain.a9f0cca754ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -30,8 +30,8 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 ### Wind Up (`agility-wind-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.a6b231be56b9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.ee273509bc6b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.c44a79373ede-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wind Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up.d67c9fdfb819-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wind Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up-pack.2cccfa0afdc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wind Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up-pack.893da0032a4f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wind Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wind_up-plain.c084e05a17dc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -88,7 +88,7 @@ Personal controls: Wall jump control (Hold then release sneak/Tap to latch and j
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.342363e6691c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.b28b215d7748-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.df584e8308fe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Super Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump-pack.c5a86eba437d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Super Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump-pack.58eb3c1ce232-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Super Jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump-plain.52cb25a96a57-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -110,8 +110,8 @@ Personal controls: Jump control (Sneak and jump/Every jump); Jump height (full/h
 ### Armor-Up (`agility-armor-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.3f738cffa99a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.07fb7bff093d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.15c773b5d59f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armor-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up.1999932e4869-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Armor-Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up-pack.56ccee026670-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Armor-Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up-pack.5d238532fc06-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Armor-Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/armor_up-plain.a60e1d7c68fc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -195,8 +195,8 @@ Personal controls: Food reserve (No reserve/Keep 4 food/Keep 8 food).
 ### Slipstream Slide (`agility-slipstream-slide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.9005fd43247b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.c2484ce96e36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.40a441818ba6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.1bd539a0b64b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slipstream Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-pack.542461c73e50-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slipstream Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-pack.72184033e567-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slipstream Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-plain.74ef1ec5f5f4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -227,8 +227,8 @@ Personal controls: Slide control (Tap sneak/Hold sneak); Maximum slide duration 
 ### Air Dash (`agility-air-dash`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.8672703bcdce-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.318e46f11fe3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.7c3e3fdc0330-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Air Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash.96c615d465fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Air Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash-pack.20f088721c9f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Air Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash-pack.46acc66f90c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Air Dash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/air_dash-plain.2e19461670b4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -256,8 +256,8 @@ Personal controls: Dash trigger (Left click/While sneaking/Empty hand); Dash spe
 ### Cat Reflexes (`agility-cat-reflexes`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.beb893c1dfc9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.8846060e6b9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.796b096dec6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cat Reflexes" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes.4273f36c259e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cat Reflexes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes-pack.f27ef579a36e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cat Reflexes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes-pack.77e41cdc1c4d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cat Reflexes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/cat_reflexes-plain.1fac0a0f9156-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -277,8 +277,8 @@ While sprinting, an incoming projectile can miss, cancelling the hit and applyin
 ### Featherfoot (`agility-featherfoot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.cfaf817df07c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.49381cb30ba3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.1fefe52559e3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Featherfoot" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot.26701cd4013e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Featherfoot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot-pack.c60e988dc041-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Featherfoot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot-pack.9c156d1b1878-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Featherfoot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/featherfoot-plain.8ed285de9089-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -311,7 +311,7 @@ Personal controls: Farmland protection (on/off); Pressure plate protection (on/o
 ### Vault (`agility-vault`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.418ea31d8dec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.020e78f6fb7f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault-pack.b2b6b4cbd002-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vault, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault-plain.bad4398c52c6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -331,8 +331,8 @@ Personal controls: Vault trigger (Any jump/While sprinting/While sneaking).
 ### Marathoner (`agility-marathoner`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.cfaa81799e69-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.a38213909ba3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marathoner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner.a6435902d327-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marathoner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner-pack.66c37286e21a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marathoner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/marathoner-plain.1b3207f08540-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -352,8 +352,8 @@ Sprint and sprint-jump exhaustion is reduced. Walking, attacks, and swimming kee
 ### Kip-Up (`agility-kip-up`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.b49f4609e769-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.4306771239cf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.53ef291839a0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kip-Up" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up.379e6707c233-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kip-Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up-pack.e48ac18fcf0e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kip-Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up-pack.2831aafd9a7e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kip-Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/kip_up-plain.e23eb2934fb7-pov.webm" muted loop playsinline controls preload="none"></video>

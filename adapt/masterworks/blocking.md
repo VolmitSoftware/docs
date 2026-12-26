@@ -34,7 +34,7 @@ Each mastery costs **20 Blocking knowledge**. Its learned members share one powe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.d3043375dff0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.7707a9ee086e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.f389bb7ad4e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.adcfd17cddbe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.23714925a334-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Armorer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-plain.6b49233b4a85-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -64,7 +64,7 @@ Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.fb39f1543405-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.17e742c53670-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.d6eee1d637b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.f0b858306473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.204a34691e6c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shield Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-plain.f318db97dfb1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -78,8 +78,8 @@ Bastion Stance works while sneak-walking. Allies behind your shield also resist 
 ### Shieldsmith
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.a2f5eaa4b1df-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.170d0b6a8e0f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.26cf707b930b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.276810ce1595-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shieldsmith, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-pack.c6dfe976b0ad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shieldsmith, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-pack.cea27cc27a5a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shieldsmith, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-plain.5f3918685690-pov.webm" muted loop playsinline controls preload="none"></video>

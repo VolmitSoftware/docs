@@ -22,7 +22,7 @@ Brewing leading Agility makes the **Fleet Alchemist**. [Swap lead to Agility](/a
 ### Quicksilver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.25656f524b63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.4d11aec5c9fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quicksilver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver.ac6cd2da1873-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quicksilver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver-pack.010ecc66bfc4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quicksilver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/1-quicksilver-pack.94c6204a2384-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -46,8 +46,8 @@ While a Speed potion you brewed runs on you, your Agility moves recharge faster 
 ### Blast Vault
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.db0a2bc4b9c1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.af06771cbbc4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.f193e294066c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault.21211099f5e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blast Vault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault-pack.4bf026c9bb06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blast Vault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault-pack.c6bff15730b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blast Vault, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/2-blast-vault-plain.bcfe02e872b0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -76,8 +76,8 @@ How to use: Sprint, look down and throw a splash potion you brewed at your feet.
 ### Hit and Run
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.67a40061a24f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.04054734a5f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.df1f6a6f0b0d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hit and Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run.aeabb7571a9e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hit and Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run-pack.10d845ce2d65-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hit and Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run-pack.646069654804-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hit and Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-agility/3-hit-and-run-plain.5d041fe6e655-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -109,7 +109,7 @@ Brewing leading Architect makes the **Stonewrought Alchemist**. [Swap lead to Ar
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.65999e146869-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.60be4a65bbea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mortar Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask.26569f0f093e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mortar Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask-pack.f60b59336b81-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mortar Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask-pack.9eae910662f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mortar Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/1-mortar-flask-plain.9a6e9dd1efcb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -135,7 +135,7 @@ How to use: Hold a full block in your off hand and throw a splash potion you bre
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.4c96ca98e839-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.d3d4b8a83772-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Glasswork Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask.f03ac05ac10a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Glasswork Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask-pack.94c8146d94e6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Glasswork Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask-pack.ac290a1edbeb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Glasswork Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/2-glasswork-flask-plain.8c27a202c8fd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -160,7 +160,7 @@ How to use: Sneak and throw a splash potion you brewed.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.90c7c15032a3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.6b6081174429-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Spire" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire.c65cb638d5a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tonic Spire, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire-pack.db84b8b6477d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tonic Spire, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire-pack.19722ae7392d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tonic Spire, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-architect/3-tonic-spire-plain.d4224c6dfa73-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -196,7 +196,7 @@ Brewing leading Axes makes the **Cleaving Alchemist**. [Swap lead to Axes](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.7c8108818eca-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.5f3ef7f2d72c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught.ecd9fa131e67-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splitting Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught-pack.6027d8d46da5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splitting Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught-pack.ca282f804189-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splitting Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/1-splitting-draught-plain.8cbe25f4c4cc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -219,8 +219,8 @@ While Strength or Haste you brewed is on you, Cleave hits everything in its wide
 ### Grove Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.971de9cafda1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.f44ccdd2b2c7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.51d295274c4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grove Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic.7557c4b1fb9c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grove Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic-pack.b3eb6b2ca0c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grove Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic-pack.78fe3581146a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grove Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/2-grove-tonic-plain.371253be809d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -248,7 +248,7 @@ How to use: Fell a tree with an axe.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.17080a3ed9f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.f8ca7d6747ac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rending Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist.c84398b2acdb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rending Mist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist-pack.b4e90ae471e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rending Mist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist-pack.ea6cbdabd595-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rending Mist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-axes/3-rending-mist-plain.87ef83cdf226-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -279,8 +279,8 @@ Brewing leading Blocking makes the **Shielded Alchemist**. [Swap lead to Blockin
 ### Bash Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.4f2ac3095c7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.5e6db239aed4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.be11f89f8f6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask.b57fe66691b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bash Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask-pack.98c30a01a41c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bash Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask-pack.f610de2a9dff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bash Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/1-bash-flask-plain.eacd7bd7afb4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -301,8 +301,8 @@ How to use: Land a shield bash with a harmful splash or lingering potion you bre
 ### Bulwark Cloud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.8faf5f3b668f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.78942fae0d97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.43dc04078045-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud.61e5cacbfb82-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark Cloud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud-pack.80c83486acb6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark Cloud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud-pack.944538734248-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark Cloud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/2-bulwark-cloud-plain.070d580dead1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -334,7 +334,7 @@ How to use: Throw a lingering potion you brewed, stand in its cloud and raise yo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.c7b0976dbe1a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.e3fa113c20d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guard Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught.af9499a8a046-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Guard Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught-pack.615840655650-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guard Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught-pack.2ad3858422e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Guard Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-blocking/3-guard-draught-plain.937eab09de37-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -362,7 +362,7 @@ Brewing leading Chronos makes the **Timeless Alchemist**. [Swap lead to Chronos]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.5e69501dfd13-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.6f1e2eb1144b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mended Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour.1fdc5c97460a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mended Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour-pack.f32ec531eed4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mended Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour-pack.123d6ca57b44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mended Hour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/1-mended-hour-plain.ac6d97634c2b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -386,7 +386,7 @@ A Healing or Regeneration potion you brewed, drunk or splashed, also returns you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.99b1abd5f267-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.c3f5d4e49dcf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash.0fd1cd5f7415-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash-pack.bc0db508b00e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash-pack.5f6be143c25d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo Splash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/2-echo-splash-plain.9a85064d7f05-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -410,7 +410,7 @@ Every splash potion you brewed breaks again two seconds later at the same spot, 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.f8fcf38be92b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.cc168a6c84d8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopwatch Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask.f20a3f2f197b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stopwatch Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask-pack.9dcd97573276-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stopwatch Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask-pack.a3b530633dd4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stopwatch Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-chronos/3-stopwatch-flask-plain.ceaa4ad1d7ba-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -440,7 +440,7 @@ Brewing leading Crafting makes the **Forged Alchemist**. [Swap lead to Crafting]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.3985416c7037-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.4f36e25bf126-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Infused Gear" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear.ce60b88c94fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Infused Gear, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear-pack.66011529917c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Infused Gear, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear-pack.3e0d17cc5b02-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Infused Gear, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-crafting/1-infused-gear-plain.cc55a9ac19ae-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -655,7 +655,7 @@ While a potion you brewed runs on you, enchantments that match its effect on you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.ecc8d6764875-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.e26f42bda84c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charmed Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask.fd6adb00f28b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Charmed Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask-pack.8fc17a784e10-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Charmed Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask-pack.6feaeb07bc4f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Charmed Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-enchanting/3-charmed-flask-plain.0969d2114502-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -698,7 +698,7 @@ Brewing leading Excavation makes the **Earthen Alchemist**. [Swap lead to Excava
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.0017544b69db-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.944d448a3d20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickmud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud.1952cb999364-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quickmud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud-pack.e979ea19a5d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quickmud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud-pack.2c89ea6c4dc8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quickmud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/1-quickmud-plain.888a98621b79-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -730,7 +730,7 @@ How to use: Throw a harmful splash or lingering potion you brewed at dirt, sand,
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.c851dd2d7ef5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.7a4b9b28d933-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sapper&#x27;s Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask.4b6268938daf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sapper&#x27;s Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask-pack.3a87e4c85813-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sapper&#x27;s Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask-pack.b2783a5bf2d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sapper&#x27;s Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/2-sappers-flask-plain.2798b3e7ec08-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -753,8 +753,8 @@ How to use: Sneak and throw a splash potion you brewed at soft ground with a sho
 ### Mudslinger
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.9edf9ce6ba3e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.62cdd4a6c451-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.1e741a213039-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mudslinger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger.15693fbfd4fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mudslinger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger-pack.5d7b0bc1619b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mudslinger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger-pack.cbed5d548591-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mudslinger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-excavation/3-mudslinger-plain.60f0b114ae13-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -785,8 +785,8 @@ Brewing leading Golemancy makes the **Clockwork Alchemist**. [Swap lead to Golem
 ### Quickened Frames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.f5c2dd3078dd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.4650f881ed88-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.7a48c0a61f50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickened Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames.b0dec447926b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quickened Frames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames-pack.a14b11510060-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quickened Frames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames-pack.baef8ed1d132-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quickened Frames, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/1-quickened-frames-plain.5281b5f19508-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -813,7 +813,7 @@ How to use: Throw a helpful splash or lingering potion you brewed so it reaches 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.9a9190fbf0e0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.576507376a9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flask Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer.1beaa08809ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Flask Bearer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer-pack.e066a6ce6941-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Flask Bearer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer-pack.28f6a01ba22d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Flask Bearer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/2-flask-bearer-plain.83354322f824-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -841,7 +841,7 @@ How to use: Right-click one of your golems with a potion you brewed.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.7a717f36d265-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.37248a8422c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask.f2a5e0001bbd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Siege Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask-pack.157deed5600c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Siege Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask-pack.17f5e985dde9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Siege Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-golemancy/3-siege-flask-plain.79912d225727-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -903,8 +903,8 @@ A harmful splash or lingering potion you brewed that bursts near a flying creatu
 ### Tonic Rain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.b5f268ab8735-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.88efd0091a9e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.0d24a4f72f37-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Rain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain.8c0e4ce18608-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tonic Rain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain-pack.b3ba5985130b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tonic Rain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain-pack.6086b47a5b89-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tonic Rain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/2-tonic-rain-plain.17d60ba6f7a0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -931,8 +931,8 @@ A Healing or Regeneration splash or lingering potion you brewed ripens the crops
 ### Reaping Splash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.8e5d743bc3e9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.110a6c6bff8d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.8e3a10df26f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash.a5ba814c03b3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaping Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash-pack.5555783f3f30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaping Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash-pack.c0f0488eb9f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Reaping Splash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-herbalism/3-reaping-splash-plain.d15b210b3dce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -960,7 +960,7 @@ Brewing leading Hunter makes the **Feral Alchemist**. [Swap lead to Hunter](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.b0f7288b58be-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.d3ec9b49a95a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Homing Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught.6a00fe334819-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Homing Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught-pack.8389e93496bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Homing Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught-pack.9ceca817cc05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Homing Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/1-homing-draught-plain.a3dc0f3c825e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -988,7 +988,7 @@ How to use: Throw a splash potion you brewed near a creature you hurt in the las
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a64d080df61f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.a606c1ed6cc8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lure Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud.56641e3e9541-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lure Cloud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud-pack.618873cbe025-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lure Cloud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud-pack.0ce5cbaae1fc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lure Cloud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/2-lure-cloud-plain.2e94c7674e7c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1017,8 +1017,8 @@ How to use: Throw a lingering potion you brewed near monsters.
 ### Adrenal Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.34d804972d20-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.4ee1c6b087f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.522b3d1d8378-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Adrenal Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew.2b47b5f78ced-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Adrenal Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew-pack.c615da8c64e9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Adrenal Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew-pack.089b8e68900e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Adrenal Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-hunter/3-adrenal-brew-plain.69fbb8ad23a0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1064,8 +1064,8 @@ Passive: any splash potion you throw also bursts where it lands, throwing every 
 ### Springing Mist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.38029fdc5df6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.7d6ca5b1160d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.db6225f99fa3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Springing Mist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist.a82cb457fd87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Springing Mist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist-pack.edd7c1297012-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Springing Mist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist-pack.bca972cb385e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Springing Mist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-kinetics/2-springing-mist-plain.96fef463c122-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1213,7 +1213,7 @@ Throw a harmful splash potion you brewed at stone, deepslate or ore while a pick
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.08b1b17dff4a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.9290ffb01cd4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mineral Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew.3d1b7f5d10b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mineral Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew-pack.358a9e6e2998-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mineral Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew-pack.2fbcca9d0376-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mineral Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-pickaxe/3-mineral-brew-plain.b898f229b4c7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1280,7 +1280,7 @@ Brew an Eagle Draught and drink it. While it lasts, a ring marks where each arro
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.770e6cd48ca5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.4f52d8ee2bf8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tipped Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery.9b1f3a6ab642-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tipped Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery-pack.48ee1c85227d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tipped Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery-pack.7b77048470f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tipped Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-ranged/3-tipped-recovery-plain.62ef601b46ea-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1346,7 +1346,7 @@ Passive: when a brew finishes in a brewing stand you placed while you are online
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.f356c2d508c9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.5727dd3a133e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift.595d3fb873b1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steady Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift-pack.3599c91a8421-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steady Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift-pack.cb52fb25d683-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steady Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-rift/3-steady-rift-plain.b74490690f56-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1412,7 +1412,7 @@ Brew a Brine Draught or a Tide Draught. A Brine Draught makes you regenerate hea
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.72cfd172dd25-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.f6786df17397-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle.d76cdba0cc7c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ink Bottle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle-pack.df9160e293e6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ink Bottle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle-pack.5be8212a43e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ink Bottle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-seaborne/3-ink-bottle-plain.293ce00c5088-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1542,7 +1542,7 @@ Brew Whetstone Oil and drink it with a sword in your main hand. For a few minute
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.8da38e3b56fd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.890b8a4d701e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kill Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught.6db4696709a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kill Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught-pack.c24b0b000763-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kill Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught-pack.3817ca39d250-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kill Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-swords/3-kill-draught-plain.e0c7659007cf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1569,7 +1569,7 @@ Brewing leading Taming makes the **Wild Alchemist**. [Swap lead to Taming](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.c1ddcda9d5c8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.d8eba6da3293-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic.348387416404-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pet Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic-pack.7cd11b4c2d5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pet Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic-pack.b336823d5ef6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pet Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/1-pet-tonic-plain.7369ca0dd79f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1608,7 +1608,7 @@ Drink a potion you brewed that has only helpful effects to give the same effects
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.62274119be49-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.b00f5f219ee4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Saving Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught.a0391013c0d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Saving Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught-pack.72c91da7b15d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Saving Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught-pack.42a064020273-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Saving Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-taming/3-saving-draught-plain.c3ca969faee4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1655,7 +1655,7 @@ Passive: picking up a blood globe (dropped by Bone Harvest kills) stores a blood
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.f7f86951bd8f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.7585ab31eaf4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Life Tincture" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture.c63d9e4d1bb1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Life Tincture, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture-pack.22704d0ce6a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Life Tincture, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture-pack.3b5720f541d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Life Tincture, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/2-life-tincture-plain.bb7033410874-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1674,8 +1674,8 @@ Drinking a Healing, Regeneration, Health Boost or Absorption potion you brewed w
 ### Pact Vintage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.30b6a69fd750-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.970e54a5ff4e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.57d2aa602528-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pact Vintage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage.edc2064b48aa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pact Vintage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage-pack.faa7930fc90b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pact Vintage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage-pack.db94ad1c212e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pact Vintage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-tragoul/3-pact-vintage-plain.8046a3c4d1b6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1701,7 +1701,7 @@ Brewing leading Unarmed makes the **Iron-Fisted Alchemist**. [Swap lead to Unarm
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.997f6ef2369c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.19f2f3b53a80-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knuckle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic.955480f43141-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knuckle Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic-pack.f6389942c9c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Knuckle Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic-pack.467cda314761-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Knuckle Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/brewing-unarmed/1-knuckle-tonic-plain.e46bd6af0dfe-pov.webm" muted loop playsinline controls preload="none"></video>

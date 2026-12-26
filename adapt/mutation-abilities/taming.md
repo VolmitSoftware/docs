@@ -23,7 +23,7 @@ Taming leading Agility makes the **Fleet Packmaster**. [Swap lead to Agility](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.a7c3c9d2645d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.6e9f21e2de7f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickstep Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack.0cbf0bd97f32-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quickstep Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack-pack.6c1029f0c057-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quickstep Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack-pack.5ba309546b53-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quickstep Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/1-quickstep-pack-plain.2cbdb5dbe08f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -82,8 +82,8 @@ How to use: Slide through creatures with your pets nearby.
 ### Pack Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.9b490a92ab88-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.b50f3f821391-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.612bf435c8bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line.7d810017295a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line-pack.53cdafcecd43-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line-pack.65d26f46955b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-agility/3-pack-line-plain.e3990bbad88e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -156,7 +156,7 @@ How to use: Swap hands while riding your bonded mount to turn Road mode on or of
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.317afa027633-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.544ff3347358-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Home Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard.a60167627547-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Home Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard-pack.73971e67c921-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Home Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard-pack.904c33d21184-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Home Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/2-home-guard-plain.461939462896-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -186,7 +186,7 @@ How to use: Set a pet to guard a spot with the Beastmaster's Whistle.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.54c5c2a9cbda-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.a2b2f11bd5b4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen.7df87333e4e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Pen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen-pack.9e732291ab44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Pen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen-pack.00a3b42a51ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Pen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-architect/3-pack-pen-plain.cb033e5967e6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -252,7 +252,7 @@ How to use: Swing an axe at a creature while riding your mount.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.f32d986188ae-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.81416e63bf09-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.33481462baf3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bloodied Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-pack.b606a03fe5b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bloodied Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-pack.30643b61991e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bloodied Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-plain.6500a705270f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -278,7 +278,7 @@ How to use: Hit what your pack is biting with an axe.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.c14be701cee0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.1270a6eebe99-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hurled Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound.2afba82753df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hurled Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound-pack.8c57ed24d3aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hurled Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound-pack.0411323832f6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hurled Hound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/3-hurled-hound-plain.d5f9e6d0abe7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -369,7 +369,7 @@ How to use: Hold up your shield near your pets.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.e0ccb7be545a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.f23e720b4820-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Answering Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack.006f0e0038fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Answering Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-pack.3f751ef2b6be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Answering Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-pack.60a7b59576f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Answering Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-plain.3a0fe3caa04f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -427,7 +427,7 @@ Right-click one of your pets with a drinkable potion to feed it to the pet, leav
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.25a5b79b8078-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.afa38fe2e01d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.7a1861cdadaa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-pack.b8eebf0f4f18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Second Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-pack.9b7690aba170-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-plain.ad3b5b6968c2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -451,7 +451,7 @@ A helpful splash or lingering potion that touches your pets stays on them. Each 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.effc0e528e7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.edd691bf9a86-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carrier Fangs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs.42c3a7670a82-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Carrier Fangs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs-pack.73103dfa401c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Carrier Fangs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs-pack.266e4ed13a7d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Carrier Fangs, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/3-carrier-fangs-plain.a54389066839-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -480,8 +480,8 @@ Taming leading Chronos makes the **Timeless Packmaster**. [Swap lead to Chronos]
 ### Pack Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.502609cb077a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.4b7f25ef4447-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.1be0885e978c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt.2eeb52599a4f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt-pack.341c0e0de5e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt-pack.cc3b0915183d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Debt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/1-pack-debt-plain.db54dc67c3fd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -502,7 +502,7 @@ Passive: when Blood Bond moves part of a hit you take onto your pets, each pet t
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.b65d5c9c149f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.015f68fa26b0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry.2561f6948623-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frozen Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry-pack.cfd2d0f228c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frozen Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry-pack.e7c1f195b9c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Frozen Quarry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/2-frozen-quarry-plain.50e78464124d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -524,8 +524,8 @@ Send your pets at a mob with the Beastmaster's Whistle (One Mind's right-click),
 ### Lingering Aura
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.61b748e7c826-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.95d21c1a427d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.7440cb3924ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lingering Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura.61f6b8eeb680-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lingering Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura-pack.838614277d5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lingering Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura-pack.8121d95db891-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lingering Aura, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-chronos/3-lingering-aura-plain.14b5ef8e8fbf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -576,7 +576,7 @@ Right-click a wolf, llama, horse, donkey or mule you own with an empty Boutilier
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.ee62b966cc02-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.293186a7aeac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunting Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils.0eeca9c1aeab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunting Spoils, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils-pack.84a5a0b6b37c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunting Spoils, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils-pack.585df2f6c834-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunting Spoils, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/2-hunting-spoils-plain.ef2d1f1798fb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -598,8 +598,8 @@ When your pets hunt, cooked meat heals every nearby pet once per kill. At full l
 ### Armored Interception
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.6c3b3d0df2ad-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.8c8562bf82a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.8e08a39d5759-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armored Interception" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception.445c51092c08-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Armored Interception, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception-pack.641290a2722e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Armored Interception, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception-pack.0eee96ffae81-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Armored Interception, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-crafting/3-armored-interception-plain.42a493af1187-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -625,7 +625,7 @@ Taming leading Discovery makes the **Wayfaring Packmaster**. [Swap lead to Disco
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.f4dfb9a7c684-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.36cd92424694-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pedigree Breeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding.bc477dfc946c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pedigree Breeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding-pack.2a370caa327c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pedigree Breeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding-pack.f8960ba34782-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pedigree Breeding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/1-pedigree-breeding-plain.d34093eb1086-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -671,8 +671,8 @@ Stand a wolf up empty-handed to search for buried relics immediately. Idle wolve
 ### Scout Mount
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.ddebc459622c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.473f91a6a310-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.10e27756edc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.303d2f914260-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scout Mount, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-pack.fffd4d20f96e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scout Mount, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-pack.e6686f4bba3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scout Mount, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-plain.9b2a16e8d940-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -700,7 +700,7 @@ Taming leading Enchanting makes the **Runic Packmaster**. [Swap lead to Enchanti
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.5fa00b3e0e15-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.7af39be0adaf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon.cea9c93c1a0e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pet Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon-pack.0d273063e83b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pet Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon-pack.8f6d032b5ab0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pet Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/1-pet-siphon-plain.b8ebada88979-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -747,7 +747,7 @@ Idle wolves carry distant experience orbs to you. Stand a wolf up empty-handed t
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.a691728a7f5b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.6b05510c6056-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warded Guardian" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian.64fcbc85b3cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Warded Guardian, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian-pack.251a1ca8f0b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Warded Guardian, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian-pack.d455cc952989-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Warded Guardian, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/3-warded-guardian-plain.c35a83506686-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -817,7 +817,7 @@ Passive: when you dig with a shovel and a drop does not fit in your inventory, a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.24fef79e79a7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.41ef525e6154-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dirt Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield.420f46ebe598-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dirt Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield-pack.82e2acb20167-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dirt Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield-pack.02e4d83db4a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dirt Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-excavation/3-dirt-shield-plain.d15a485cfec0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -870,7 +870,7 @@ Passive: your golems count as pets. In Alpha's aura they hit harder, have more h
 ### Iron Steed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.3b04fc5d2fab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.cadd41fefa2b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Steed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed.35228355c2f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Steed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed-pack.9b934dc06e03-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Steed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/2-iron-steed-pack.bb89380ca0d4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -905,7 +905,7 @@ How to use: Right-click your iron golem with a saddle.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.977591917b26-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.92b72469c8b8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward.c40b25320e3b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward-pack.8ecd38970e63-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward-pack.b89b98345e06-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Ward, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-golemancy/3-iron-ward-plain.a19c74b57f97-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -964,7 +964,7 @@ This ability is passive.
 ### Grazing Herd
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.5945686303b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.386a08183c7d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grazing Herd" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd.87ba68f76500-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grazing Herd, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd-pack.4fb2e665c82a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grazing Herd, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/2-grazing-herd-pack.b7f0b88fb22f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -992,7 +992,7 @@ This ability is passive.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.709de0617905-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.129adecc0103-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fed for War" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war.8519f21581f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fed for War, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war-pack.246480320fd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fed for War, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war-pack.f883ad8fef10-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fed for War, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-herbalism/3-fed-for-war-plain.dbccfc053cbd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1026,7 +1026,7 @@ Taming leading Hunter makes the **Feral Packmaster**. [Swap lead to Hunter](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hound's Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.b57178e3907d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hound&#x27;s Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.f011e08afe2d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hound&#x27;s Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry.33817c5c8cec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hound's Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry-pack.200a186c251f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hound&#x27;s Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry-pack.d52c68885bda-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hound's Quarry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/1-hounds-quarry-plain.34ab164e0b74-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1047,7 +1047,7 @@ Passive: when your pet's bite leaves a mob badly wounded, the mob leaves Stalker
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.3e6f03b77b7c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.762e4d047c97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch.e87b6745dd1e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch-pack.8fe200c1c598-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Long Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch-pack.acd63c20b7d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/2-long-fetch-plain.91ec091298c5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1071,7 +1071,7 @@ Passive: while you hold One Mind, when you kill a mob too far away for One Mind'
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.8245631a0d4c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.478daa070a22-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.0f06de9cb3a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wounded Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-pack.04a17f9efeb8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wounded Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-pack.f56af510653e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wounded Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-plain.52930c58ea9c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1098,7 +1098,7 @@ Taming leading Kinetics makes the **Kinetic Packmaster**. [Swap lead to Kinetics
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.51c97b9c625f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.7804a01251fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bouncing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack.74b36151b0df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bouncing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack-pack.990c276c5f10-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bouncing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack-pack.a3e96c886173-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bouncing Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/1-bouncing-pack-plain.d9734b8d5406-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1122,7 +1122,7 @@ Passive: while you hold Featherweight, your pets take less fall damage and bounc
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.8d7500eef32a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.d0c03f12a7e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catapult Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall.24ab026296ff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Catapult Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall-pack.604b7dbd6e53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Catapult Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall-pack.9ce85857d4cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Catapult Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/2-catapult-recall-plain.56bada9a22bb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1147,7 +1147,7 @@ Sneak and right-click with the Beastmaster's Whistle to recall your nearest pet 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.bdecb526e005-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.5be747ce8272-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunging Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard.755c4304dbaa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lunging Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard-pack.5c6d705b05b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lunging Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard-pack.a7acd09d0d7c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lunging Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-kinetics/3-lunging-guard-plain.ad1c8c913861-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1324,7 +1324,7 @@ Taming leading Ranged makes the **Far-Sighted Packmaster**. [Swap lead to Ranged
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.8ff9f28d1256-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.e03dd55a03fa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Llama Artillery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery.11fc15ea3931-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Llama Artillery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery-pack.b39d02d98c51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Llama Artillery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery-pack.629baba422db-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Llama Artillery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/1-llama-artillery-plain.ea1834134dbf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1357,7 +1357,7 @@ Your llamas within 32 blocks come to your side when you fight and spit at whatev
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.835aef09b0b9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.9462da89da94-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.5da4c9d996ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Hounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-pack.88bc2e5874e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrow Hounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-pack.ea6250060dc9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrow Hounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-plain.90d81cce219a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1379,8 +1379,8 @@ Idle wolves retrieve missed arrows. Stand a wolf up empty-handed to send it for 
 ### Pack Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.1f6f5e9e59a2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.045f68d544b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.481f49028628-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley.6c44ab1c3c2d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley-pack.9fe9fab73fd2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley-pack.f32f9c3c85c0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Volley, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/3-pack-volley-plain.be85bb61dd8c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1406,7 +1406,7 @@ Taming leading Rift makes the **Rifted Packmaster**. [Swap lead to Rift](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.bcb13aff3789-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.85f2fa066cf2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinking Pets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets.1895c24ec96d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blinking Pets, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets-pack.60d59a5a8b8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blinking Pets, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets-pack.4cd55a128cd6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blinking Pets, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/1-blinking-pets-plain.1d1417716b72-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1456,8 +1456,8 @@ Wolves carry nearby drops into your ender chest. Stand a wolf up empty-handed to
 ### Gate Home
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.f92e6e4bdcfb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.01a7426475a0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.64621ee5375f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gate Home" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home.789d3dd44b2e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gate Home, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home-pack.4476cad1cbf5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gate Home, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home-pack.f0a346fc335e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gate Home, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-rift/3-gate-home-plain.608e9f627ae4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1530,7 +1530,7 @@ Right-click an axolotl with a bucket of tropical fish, or a turtle with seagrass
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.a078c47b52c2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.1af20529f5bd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drowned Glory" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory.c85a919f5f0b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drowned Glory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory-pack.17fbc2bc0dad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Drowned Glory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory-pack.c891bb88eafa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drowned Glory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-seaborne/3-drowned-glory-plain.12998dbec83a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1557,7 +1557,7 @@ Taming leading Stealth makes the **Silent Packmaster**. [Swap lead to Stealth](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.ee62e9a52697-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.9b33ef1156db-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flanking Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack.1daa868d1327-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Flanking Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack-pack.14f22fc909d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Flanking Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack-pack.376209f53e64-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Flanking Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/1-flanking-pack-plain.446f143e353b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1578,7 +1578,7 @@ Passive: while you hold Death Mark, a mob bitten by one of your pets loses track
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.bb45e59faa43-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.bc5a1dffafb5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cutpurse Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound.c3cd4870a711-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cutpurse Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound-pack.faf6178a450b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cutpurse Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound-pack.4b7b241e405b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cutpurse Hound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/2-cutpurse-hound-plain.11d76d0f01e7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1601,7 +1601,7 @@ Passive: while you hold Death Mark, your pet's first bite on a pillager, vindica
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.b5041fc6ea1d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.ac5aecf93e02-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Covering Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke.984a0f0d85ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Covering Smoke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke-pack.4e3839f95608-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Covering Smoke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke-pack.30c99f235d71-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Covering Smoke, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-stealth/3-covering-smoke-plain.b0b784e7ca0f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1628,7 +1628,7 @@ Taming leading Swords makes the **Bladed Packmaster**. [Swap lead to Swords](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.5dcc86be91a2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.50cc43650458-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blade Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack.9faa66382adf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blade Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack-pack.205b466e1425-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blade Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack-pack.f3388f74ae3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blade Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/1-blade-pack-plain.bfb9aad6d4f3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1653,7 +1653,7 @@ Passive: your pets' bites slow a target that is running away. While you hold Due
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.44d2cc54f5ed-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.f6b4520b66b6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flowing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack.6c4505feb1a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Flowing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack-pack.9ef372871519-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Flowing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack-pack.731c0dce0e8b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Flowing Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-swords/2-flowing-pack-plain.215ed85a0d16-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1705,8 +1705,8 @@ Taming leading TragOul makes the **Sanguine Packmaster**. [Swap lead to TragOul]
 ### Pack Carrion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.f1c7edbd6a58-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.6c710b524b4f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.1516208b0c23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Carrion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion.980df86258ad-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Carrion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion-pack.e3b40fe28667-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Carrion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion-pack.d38580e17126-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Carrion, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/1-pack-carrion-plain.2809fb95a8c0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1727,7 +1727,7 @@ Passive: when one of your pets kills a mob, the body bursts in Plague Nova's blo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.9025e47e9999-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.ea97555251e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Collar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar.1dad1c273293-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Collar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar-pack.5ac69b52141c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Collar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar-pack.870b55ddf175-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Collar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/2-bone-collar-plain.8418351bdfe7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1748,7 +1748,7 @@ Passive: while you hold Blood Bond, when one of your pets dies anyway (its Blood
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.973537f334ca-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.ba992aaaa022-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frailty Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite.4b1d6880b5ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frailty Bite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite-pack.3cc46382290c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frailty Bite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite-pack.f986b42864a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Frailty Bite, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-tragoul/3-frailty-bite-plain.dfefff63ab95-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1776,7 +1776,7 @@ Taming leading Unarmed makes the **Iron-Fisted Packmaster**. [Swap lead to Unarm
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.fad47845ba4c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.44ea5330b045-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brawling Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack.3733b02f986d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brawling Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack-pack.95d2bda1e761-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brawling Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack-pack.0487868961f5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brawling Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/1-brawling-pack-plain.43e55eff5eb1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1804,7 +1804,7 @@ Passive: while you hold Unbroken Combo, your pets' bites may knock the held item
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.56394f4f700b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.7cc09b837b3d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Stillness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness.e7bd4f54022d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Stillness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-pack.3fd73b95b20b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Stillness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-pack.1617d5a06086-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Stillness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-plain.388119a900c4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1825,8 +1825,8 @@ Passive: while you sneak and have absorption hearts, such as from Meditation, yo
 ### Avenged Pet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.b22020fd22c1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.7e32a1a91bae-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.97057a48e670-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Avenged Pet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet.39a065a29ef4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Avenged Pet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet-pack.3667c9eb7158-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Avenged Pet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet-pack.3445066d3548-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Avenged Pet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/3-avenged-pet-plain.263929397384-pov.webm" muted loop playsinline controls preload="none"></video>

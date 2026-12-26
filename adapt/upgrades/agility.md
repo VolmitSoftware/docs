@@ -14,8 +14,8 @@ These upgrades are available only after you merge Agility into a mutated skill (
 ### Slipstream (`upgraded-agility-slipstream`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.d21ffbec6c3b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.c766b49bab66-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.0546a7618587-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.bd35d27d7b0e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slipstream, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-pack.f0778bf7387a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slipstream, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-pack.ebd66448bf14-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slipstream, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-plain.f6aff77da16e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -60,8 +60,8 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 **Second jump**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.48790ba6f8a0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.11fb70a1f9f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.70f7284ea4ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.bf5f79a71bba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-pack.0d525991e1b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Second jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-pack.a6a0c7d35f05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-plain.7122cca8d2c9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -70,7 +70,7 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.f2bc50b27ad8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.2fa9f151162c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.a6db6b076efc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.a9bd3d881bd4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.60039310807b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skyrunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-plain.4d1aa6ac8077-pov.webm" muted loop playsinline controls preload="none"></video>

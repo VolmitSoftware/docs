@@ -33,8 +33,8 @@ Each mastery costs **20 Kinetics knowledge**. Its learned members share one powe
 ### Skyfall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.e9af7a9ecaa4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.69b6ab6b5807-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.99adcc80ea86-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.11e541fa32b3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-pack.6b06fd9c38b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skyfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-pack.63c976d5fd91-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skyfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-plain.35716f99a5b1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -49,7 +49,7 @@ A mace smash during the bounce keeps your fall height. Chains up to 3 times.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.0c87757a6656-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.caf00d3085f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.b13d500743da-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.637425798a87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.aae9a4aa46df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pikeman, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-plain.3523eee85e5e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -63,8 +63,8 @@ A pinned enemy inside your spear's dead zone is shoved back every 2.5 seconds.
 ### Charger
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.8d4ab6430c38-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.993a66b0ad7a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.9f9db4335c8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.85ff6a923afe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Charger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-pack.d0a58b7aa9dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Charger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-pack.276be4bd3779-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Charger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-plain.3641edb784b1-pov.webm" muted loop playsinline controls preload="none"></video>

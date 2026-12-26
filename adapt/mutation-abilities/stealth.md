@@ -22,8 +22,8 @@ Stealth leading Agility makes the **Fleet Shade**. [Swap lead to Agility](/adapt
 ### Gargoyle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.4e1e759b85fe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.32294d8cbfba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.4318b54b75d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gargoyle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle.274bb8b2ca33-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gargoyle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle-pack.d24f86fbb04d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gargoyle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle-pack.fddda50b5582-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gargoyle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/1-gargoyle-plain.a304bc76fd47-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -57,8 +57,8 @@ How to use: Latch onto a wall, look at a creature and wall jump.
 ### Rooftop Chain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.9b09bbca39f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.8d106aa3db8e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.8e6b1b952866-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rooftop Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain.d0c05ebc987c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rooftop Chain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain-pack.e429c29807a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rooftop Chain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain-pack.3294e4e8ecc4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rooftop Chain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/2-rooftop-chain-plain.ac4eaa80dbaa-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -83,8 +83,8 @@ How to use: Kill an unaware creature.
 ### Pounce Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.65f847f4f346-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.04724ce7f74c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.049860ccd241-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pounce Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike.ec4cf309f7e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pounce Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike-pack.6fc67b9cf9c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pounce Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike-pack.0cf0d9112c42-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pounce Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-agility/3-pounce-strike-plain.c864c5375c5a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -116,7 +116,7 @@ Stealth leading Architect makes the **Stonewrought Shade**. [Swap lead to Archit
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.d84d6882b698-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.1b71bfc1d4d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoke Cage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage.88c22a01b4d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smoke Cage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage-pack.9df5b73539f4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Smoke Cage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage-pack.27ef74993faa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smoke Cage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/1-smoke-cage-plain.8510aa69ff4d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -142,8 +142,8 @@ How to use: Throw a Smoke Pellet.
 ### Knockout Brick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.703beb8610fe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.ec02076561b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.2cfbb1e8f180-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knockout Brick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick.63757bb4057a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knockout Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick-pack.15e5458211ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Knockout Brick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick-pack.969c524557d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Knockout Brick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/2-knockout-brick-plain.dd35e000ea91-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -172,7 +172,7 @@ How to use: Throw a block at an unaware creature.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.65f296b5e22e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.e617f65afa7d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vanishing Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall.1f001a011d3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vanishing Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall-pack.820a6515b024-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Vanishing Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall-pack.5b4fe7aece5d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vanishing Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-architect/3-vanishing-wall-plain.b3807f044fd4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -205,8 +205,8 @@ Stealth leading Axes makes the **Cleaving Shade**. [Swap lead to Axes](/adapt/mu
 ### Ambush Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.9131d0167249-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.fd96b023071c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.3af2c2f95706-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ambush Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave.615bb6323269-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ambush Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave-pack.1851a7e2b1e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ambush Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave-pack.f71a2a87ce88-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ambush Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/1-ambush-cleave-plain.b61cef68a13d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -228,8 +228,8 @@ Passive: a melee hit with an axe on a target that cannot see you (you sneak whil
 ### Woodsman's Switch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.850478650434-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.f74ae6d488c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.498c761ce215-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Woodsman&#x27;s Switch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch.62a26b7d631c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Woodsman&#x27;s Switch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch-pack.60fd80a57be9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Woodsman&#x27;s Switch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch-pack.29c61b02a154-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Woodsman&#x27;s Switch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/2-woodsmans-switch-plain.6ec9f8cee633-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -253,8 +253,8 @@ How to use: Swap with your decoy while holding an axe, then swing.
 ### Headsman's Hew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.5e18c239591c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.3cf90884d44d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.68a2a22eeb64-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Headsman&#x27;s Hew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew.d252c7195e7b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Headsman&#x27;s Hew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew-pack.63ab639a738f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Headsman&#x27;s Hew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew-pack.3389b8c1c62f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Headsman&#x27;s Hew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-axes/3-headsmans-hew-plain.7b4082f0bb33-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -285,8 +285,8 @@ Stealth leading Blocking makes the **Shielded Shade**. [Swap lead to Blocking](/
 ### Bulwark Double
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.e42cfb10ca04-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.57797404a22e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.36159a354b54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double.c4bef0af9f5e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark Double, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double-pack.1548d6483f06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark Double, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double-pack.492025ee2d0c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark Double, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/1-bulwark-double-plain.e195487d6e77-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -316,8 +316,8 @@ How to use: Make a decoy with a shield in your inventory.
 ### Blindside Bash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.372fd007cb37-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.2e9915706c80-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.531d5b33893d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.d345f9a22991-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blindside Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-pack.1ff448f0adb3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blindside Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-pack.ae9dc6cb1ae3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blindside Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-plain.d4c8bc09f3bb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -350,7 +350,7 @@ How to use: Shield-bash an unaware creature.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.d10c4d61a0a9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.3802e66fd6af-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard.35b9f7937a06-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shadow Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard-pack.25fb0afdfac1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shadow Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard-pack.f4ce6f593ae3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shadow Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/3-shadow-guard-plain.0c7d2df61e63-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -384,8 +384,8 @@ Stealth leading Brewing makes the **Distilled Shade**. [Swap lead to Brewing](/a
 ### Coated Ambush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.d014ef7fb78d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.a44924d76c50-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.ec809657c068-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coated Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush.4960f71b226c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Coated Ambush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush-pack.517c8ecd47a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Coated Ambush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush-pack.da7a2e2909c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Coated Ambush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/1-coated-ambush-plain.403c59b5deb8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -411,8 +411,8 @@ How to use: Strike unseen with a harmful potion in your hotbar.
 ### Bottled Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.c0b56cfd8802-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.57f44ab9994d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.b4516d642b27-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bottled Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow.12def094801f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bottled Shadow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow-pack.1be391683268-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bottled Shadow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow-pack.14374ff5b911-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bottled Shadow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/2-bottled-shadow-plain.1d181ffc7897-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -437,8 +437,8 @@ How to use: Drink a potion of Invisibility.
 ### Cataract
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.cedfa3cb635f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.ee766dcb9330-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.78f399e9595f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cataract" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract.d25f6a9442ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cataract, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract-pack.41541b7026d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cataract, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract-pack.c8fac2cfada1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cataract, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-brewing/3-cataract-plain.eb981cb97c54-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -469,7 +469,7 @@ Stealth leading Chronos makes the **Timeless Shade**. [Swap lead to Chronos](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.98508d5f7898-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.33303bae7cd8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Still Shadows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows.b82979052eec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Still Shadows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows-pack.dc24e5f5a737-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Still Shadows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows-pack.d9468ccbdb51-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Still Shadows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/1-still-shadows-plain.fb15b1536e42-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -517,8 +517,8 @@ Passive: each decoy you leave with Phantom Decoy (a copy of you that nearby mobs
 ### Felt Before
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.26a843a95407-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.c04e2996d5dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.f2aba4f8f999-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.84853393c664-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felt Before, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-pack.2ff36244c01f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felt Before, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-pack.3c682652adfd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Felt Before, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-plain.7fd2df6b397e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -563,7 +563,7 @@ Passive: a melee hit on a mob that cannot see you (you sneak while it looks away
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.8b7f782eefd5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.a60497a793e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snatch and Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack.5ca0815ee227-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snatch and Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack-pack.35fcad408d87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Snatch and Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack-pack.55be57ce7886-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Snatch and Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/2-snatch-and-pack-plain.7c8e4038faaa-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -585,7 +585,7 @@ Passive: while you sneak, whenever your count of an ingot or gem rises to nine o
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.160d2ae5385f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.910d5ab902bd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stolen Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern.b1978fd0a890-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stolen Pattern, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern-pack.bcb0303910b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stolen Pattern, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern-pack.790ad850f0de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stolen Pattern, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-crafting/3-stolen-pattern-plain.98452a11718f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -695,7 +695,7 @@ Passive: a melee hit on a mob that cannot see you (you sneak while it looks away
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.533b42296d9e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.71c3d37c6abe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorny Double" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double.41158492926f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thorny Double, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double-pack.be528426c9ed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thorny Double, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double-pack.bfc047d9e9ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thorny Double, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/2-thorny-double-plain.98dd4aa3fae2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -719,7 +719,7 @@ Passive: each mob that strikes your decoy (the copy of you Phantom Decoy leaves)
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.dbad4558f338-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.5c982cf6d866-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enchanted Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch.1b411ebabc9a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Enchanted Snatch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch-pack.95254d16b027-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Enchanted Snatch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch-pack.249b1d2347e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Enchanted Snatch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-enchanting/3-enchanted-snatch-plain.f40c0e6845e0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -911,8 +911,8 @@ Stealth leading Herbalism makes the **Verdant Shade**. [Swap lead to Herbalism](
 ### Tall Grass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.d312f74e6450-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.36f157f62146-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.6e9baecafdfc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tall Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass.d9a70aafa27c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tall Grass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass-pack.69281345acf9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tall Grass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass-pack.79c3b24e1e2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tall Grass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/1-tall-grass-plain.c8de0ddea87d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -937,8 +937,8 @@ How to use: Walk through plant cover.
 ### Greenstep
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.6aafcef43fe2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.9c0dc0096207-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.155760cdf4aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Greenstep" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep.37e868b57ada-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Greenstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep-pack.f75370c9b070-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Greenstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep-pack.0f22fdfae579-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Greenstep, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/2-greenstep-plain.05d78c5597a3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -964,8 +964,8 @@ How to use: Look at plant cover, sneak and swap hands.
 ### Reaping
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.f54c6c1a0450-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.29b98a818956-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.bcf00b4bc27d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping.f852b87d7b88-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping-pack.14d74b448155-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping-pack.bd954403feb6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Reaping, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-herbalism/3-reaping-plain.9c2e87666b12-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -996,7 +996,7 @@ Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/m
 ### Stalker's Ramp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stalker's Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.7703ca67501a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stalker's Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.8c2fc9115d01-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stalker's Ramp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp-pack.d235e31a6f4d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stalker's Ramp, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp-plain.559a583253de-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1017,8 +1017,8 @@ How to use: Open with an unseen hit, then keep killing.
 ### Borrowed Bruises
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.f03ff29a8e71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.64ceb2516d13-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.1a9e5490dc39-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.cac68e9c2551-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Bruises, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-pack.af01dbebaa0d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Bruises, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-pack.f2169ba36678-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Bruises, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-plain.97dbbbcab6b7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1041,7 +1041,7 @@ How to use: Let mobs strike your decoy.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.45d866788c38-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.f0c1a8d1642b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wounded Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey.0f297f5e3769-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wounded Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey-pack.55941a76cb3f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wounded Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey-pack.4cc8e08661a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wounded Prey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/3-wounded-prey-plain.0eff3344a556-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1071,8 +1071,8 @@ Stealth leading Kinetics makes the **Kinetic Shade**. [Swap lead to Kinetics](/a
 ### Low Glide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.ae1f673a7601-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.d65f6887060f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.12cce145ed74-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Low Glide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide.8c017b9392de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Low Glide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide-pack.03b45a9be4ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Low Glide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide-pack.35f1ca4d5df5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Low Glide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/1-low-glide-plain.e5e82bcbc243-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1095,7 +1095,7 @@ Sneak right out of a sprint to keep sliding at a share of your sprint speed, ins
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.a96af7de9d9b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.cc0ee8d12f84-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pinned Pockets" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets.22bf2e15b2de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pinned Pockets, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets-pack.4868c0a6e3f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pinned Pockets, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets-pack.13891d2a9ae0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pinned Pockets, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/2-pinned-pockets-plain.c9ea21cac61e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1118,7 +1118,7 @@ Passive: a melee hit on a mob pinned by Lancer (slowed by your spear hit) has a 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.9ccf2d7251cc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.a78b23217995-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grounded Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost.4778a06cf20e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grounded Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost-pack.dabf12f47f93-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grounded Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost-pack.0ade7d04a7fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grounded Ghost, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-kinetics/3-grounded-ghost-plain.a92bfb14fed7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1278,7 +1278,7 @@ Stealth leading Ranged makes the **Far-Sighted Shade**. [Swap lead to Ranged](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.a4fe57cdd126-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.8cc8bc4a7e51-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Decoy Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer.9f9581aecc05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Decoy Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer-pack.fc3f8c21740a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Decoy Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer-pack.70ae5f7553c1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Decoy Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/1-decoy-archer-plain.c1cb884ed65d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1300,7 +1300,7 @@ Carry regular arrows to let your Phantom Decoy draw a bow and track a mob drawn 
 ### Smoke Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.5536c9abe812-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.8981034cd2e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smoke Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow.88204edeba3a-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smoke Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow-pack.48d0b37d6527-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smoke Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-ranged/2-smoke-arrow-plain.e3ca1b48751e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1349,7 +1349,7 @@ Stealth leading Rift makes the **Rifted Shade**. [Swap lead to Rift](/adapt/muta
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.2a516e7116ef-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.3444ce65b9da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step.b249030a1861-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step-pack.0dc310de1615-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step-pack.af62996d8a7d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/1-void-step-plain.74832026f88a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1391,7 +1391,7 @@ Throw an ender pearl while your decoy (the copy of you Phantom Decoy leaves) sta
 ### Quiet Spoils
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.57fca8e9f241-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.c71de520dda8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils.e1c03aab6d03-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiet Spoils, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils-pack.92d1d3736e40-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quiet Spoils, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-rift/3-quiet-spoils-plain.6a7c726e59e1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1459,7 +1459,7 @@ Kill a wild creature in water to refill your air. Finish it while crouched to va
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.8667dd2606e7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.a973b6e1db6a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bait Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy.c5b20e558e99-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bait Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy-pack.e7f8b2ff5abf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bait Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy-pack.9aafa1430420-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bait Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/3-bait-decoy-plain.e168ff12bef1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1487,7 +1487,7 @@ Stealth leading Swords makes the **Bladed Shade**. [Swap lead to Swords](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.965dfd33c8b8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.465727f380b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte.2c0e964191b0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shadow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte-pack.e90114ee8ec8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shadow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte-pack.c657d17f821b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shadow Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/1-shadow-riposte-plain.f3ad7aacf865-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1531,7 +1531,7 @@ While you hold a sword, your Phantom Decoy swings back at mobs that hit it. The 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.5cb1a5771d20-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.2bcbfe7bedca-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge.e50beb744c98-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silent Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge-pack.492f6084d99d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Silent Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge-pack.95c6a2127a34-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silent Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-swords/3-silent-lunge-plain.393e1090d3c9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1560,7 +1560,7 @@ Stealth leading Taming makes the **Wild Shade**. [Swap lead to Taming](/adapt/mu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.15fdb78c7050-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.b5264078a191-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack.25bef8b25852-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silent Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack-pack.d8063e98ec94-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Silent Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack-pack.5f2f98024c66-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silent Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/1-silent-pack-plain.cc63af9f6a26-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1582,7 +1582,7 @@ Passive: while you are invisible, or sneaking with no mob seeing you, mobs canno
 ### Pack Swap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.c6de0c726736-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.c47092b7f222-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap.d7c058623a55-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap-pack.b4ce2d6f6301-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Swap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-taming/2-pack-swap-plain.1b338feb867b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1648,7 +1648,7 @@ Passive: when a melee hit on a mob that cannot see you (you sneak while it looks
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.e915bb0c38cd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.3f8c55c9fd29-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood.bd022adf6a3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Umbral Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood-pack.e2242f274672-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Umbral Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood-pack.8f9f365552ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Umbral Blood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/2-umbral-blood-plain.f1e7d1ba3361-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1668,7 +1668,7 @@ Passive: with Crimson Tide, each kill you make while sneaking stores some blood 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.463069d70480-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.d3488e5c4c74-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plague Smoke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke.90aa7388c326-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Plague Smoke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke-pack.f250f48f311e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Plague Smoke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke-pack.8417b64581c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Plague Smoke, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-tragoul/3-plague-smoke-plain.bbf367b94eb3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1714,7 +1714,7 @@ Passive: a punch with an empty main hand on a target that cannot see you (you sn
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.53e338b5ed82-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.63dc9e5be594-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Swinging Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy.aab6219df742-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Swinging Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy-pack.452f95d193c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Swinging Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy-pack.abf83b20c23a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Swinging Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/2-swinging-decoy-plain.17b453bc3a2d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1734,7 +1734,7 @@ Keep tools out of your main hand to let your Phantom Decoy punch back when a mob
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.f879939444d0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.fbc6d0bcda3d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery.919c3f3b2cd3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiet Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery-pack.09833e7b27b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quiet Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery-pack.33df52e0b27e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quiet Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-unarmed/3-quiet-recovery-plain.6bb62575a824-pov.webm" muted loop playsinline controls preload="none"></video>

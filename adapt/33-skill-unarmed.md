@@ -24,7 +24,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/unarmed/level_up.4623332f7c33-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/unarmed/level_up.242cf830aafe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/unarmed/level_up-pack.c3f1aba10693-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/unarmed/level_up-plain.0bafbdefcae4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -53,8 +53,8 @@ Sucker Punch, Unarmed Power and Glass Cannon each add a share of your bare fist,
 ### Sucker Punch (`unarmed-sucker-punch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.ef18bb275af5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.d32a6c40ef36-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.a25ab685283f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.49a447328713-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sucker Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-pack.dfef5d79f03a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sucker Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-pack.212f5319e9ab-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sucker Punch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-plain.927a1ad5a65e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -74,8 +74,8 @@ A sprinting punch with the main hand exactly `AIR` adds `baseDamage + levelPerce
 ### Unarmed Power (`unarmed-power`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.3d5833febc32-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.bd729b41e63c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.4cf279dda572-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Unarmed Power" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power.18757a5f305c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unarmed Power, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power-pack.203141bbce68-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unarmed Power, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power-pack.a33732cc2d6f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unarmed Power, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/power-plain.ead562178e77-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -94,8 +94,8 @@ While neither hand holds a melee tool, attack damage gains a `MULTIPLY_SCALAR_1`
 ### Glass Cannon (`unarmed-glass-cannon`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.cf0c164e7354-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.d760e45188bb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.51494e8ea55c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Glass Cannon" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon.007c17af3f2b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Glass Cannon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon-pack.fd4009e3aec6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Glass Cannon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon-pack.bf7914ee958b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Glass Cannon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/glass_cannon-plain.877a24c03a25-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -119,8 +119,8 @@ With no armor, your fist becomes `fist * (maxDamageFactor + level * maxDamagePer
 ### Battering Charge (`unarmed-battering-charge`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.09cd4aadd27c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.1840f4cb477a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.1d563ccbbe79-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Battering Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge.4526a9eee1c6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Battering Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge-pack.78042421ebe6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Battering Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge-pack.1949e6f996ec-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Battering Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/battering_charge-plain.fe28ebe0fb49-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -146,8 +146,8 @@ A sprinting hit with empty hands, or with a shield in either hand, adds flat dam
 ### Combo Chain (`unarmed-combo-chain`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.e0770f7686b9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.e1af9b36e10a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.4ced69817c2a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Combo Chain" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain.e95962b49a68-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Combo Chain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain-pack.cc5f0118dfae-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Combo Chain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain-pack.be27b599a53d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Combo Chain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/combo_chain-plain.a191ea3925d8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -173,8 +173,8 @@ Only the main hand is checked: consecutive punches add stacks of bonus damage, a
 ### Disarm (`unarmed-disarm`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.54d13684d582-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.8d00f3f1f9f9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.d56632ba7772-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm.d894483ec62a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Disarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm-pack.6064626b63fc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Disarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm-pack.247790a1af79-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Disarm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/disarm-plain.308cb2ef7b9b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -198,8 +198,8 @@ A bare-hand hit can knock the target's main-hand item away, or an off-hand shiel
 ### Pressure Point (`unarmed-pressure-point`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.5c140c45b53e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.5de8ec5a156d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.e17b40e10568-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Pressure Point" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point.edd1f9f449ea-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pressure Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point-pack.fcb9704e131d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pressure Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point-pack.daf840430bd5-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pressure Point, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/pressure_point-plain.7b5838b8147a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -225,7 +225,7 @@ Bare-hand hits apply Slowness, and Weakness once it is unlocked, raising the cur
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.48d36bb3003b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.f9ddab69419f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.19be0e249e5d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shockwave Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap-pack.76035cb72735-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shockwave Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap-pack.a47bba28ec7f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shockwave Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap-plain.2375bc6897eb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -257,8 +257,8 @@ With both hands free of tools, sneak and left-click air or a block to shove enti
 ### Iron Fists (`unarmed-iron-fists`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.7d064856020f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.a9e2c0072942-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.ab54cb4af859-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Iron Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists.05debdd1dde5-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists-pack.c7f1d7bd2437-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists-pack.5b2c3bf41c4b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/iron_fists-plain.d67ffc32a7a8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -282,7 +282,7 @@ Bare-hand hits deal flat bonus damage. Punching dirt, sand, leaves, or any block
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.b77b442a686c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.d6a1f35e329f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.72de3c12fcf6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grapple, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple-pack.0a48142857aa-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grapple, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple-pack.8fe33f9e2320-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grapple, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple-plain.84363693c17a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -319,8 +319,8 @@ With both hands free of tools, sneak and punch to grab a target. Keep sneaking t
 ### Second Wind (`unarmed-second-wind`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.3a9d57e77ab1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.9918c8c48fa1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.fca65264e97d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind.e59cb9cb7605-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second Wind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind-pack.9ae325977153-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Second Wind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind-pack.d1dc600b7a5e-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second Wind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/second_wind-plain.754f112f564a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -346,8 +346,8 @@ A direct bare-hand kill on a non-player mob restores hunger and saturation and s
 ### Meditation (`unarmed-meditation`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.674b56b697bb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.70e2376818e2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.c4504601e618-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation.46be7d161267-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Meditation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation-pack.ecfc322eb986-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Meditation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation-pack.280631de20bb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Meditation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/meditation-plain.15ca67036b64-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>

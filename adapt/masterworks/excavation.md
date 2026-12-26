@@ -58,7 +58,7 @@ Seismic Ping outlines the whole ore vein for 20 seconds.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.600ce0057104-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.f7dd6c226dfd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.0bf3bfd001d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.d10be782ffe9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.1c128374245f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earthshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-plain.ec4932b3f78e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -73,7 +73,7 @@ Earth Mover's wave also throws a dirt clod at every mob it hits.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gravedigger&#x27;s Lot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot.cc5a0ee72bcc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gravedigger&#x27;s Lot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot.9931de74044a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravedigger&#x27;s Lot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot.34465958e257-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gravedigger&#x27;s Lot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-pack.8e59355411c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gravedigger&#x27;s Lot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-pack.b87586da204a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gravedigger&#x27;s Lot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-plain.44939b97d4ed-pov.webm" muted loop playsinline controls preload="none"></video>

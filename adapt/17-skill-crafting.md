@@ -20,7 +20,7 @@ Reversible resource conversions earn neither crafting skill XP, crafting milesto
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up.20bd6fab0c8c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up.a6dcaa065be5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up-pack.5dcb4ab1ab79-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up-plain.46eb232f640b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -84,7 +84,7 @@ Taking the delivered result of an eligible committed craft can spawn one vanilla
 ### Craftable Leather (`crafting-leather`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.346d7a14d293-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.2615d2838270-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Craftable Leather, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather-pack.ad97c24e4954-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Craftable Leather, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather-plain.5bc982e877ce-pov.webm" muted loop playsinline controls preload="none"></video>

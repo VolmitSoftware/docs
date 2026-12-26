@@ -34,7 +34,7 @@ Each mastery costs **20 Axes knowledge**. Its learned members share one power sl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.25a068405476-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.8d12da4eb771-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.9f74bf31a929-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Woodsman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman-pack.550ce09be454-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Woodsman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman-pack.a57ef0a42e2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Woodsman, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman-plain.526f200dac9d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -48,8 +48,8 @@ Sneak while breaking a log to fell the whole tree, leaves included. You gain fou
 ### Armor Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.ce5afc0cad7c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.18a548f3451c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.e8a7a9a5e4cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Armor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker.09c6d0ab6aa3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Armor Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker-pack.9ac404c7829a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Armor Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker-pack.9bc9fe45955c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Armor Breaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/armor_breaker-plain.2c34b9a00209-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -63,7 +63,7 @@ Extra hits from Cleave shred armor. At full shred, axe damage increases by 15% f
 ### Hurler
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/hurler.703e5f687479-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/hurler.575302faacd1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hurler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/hurler-pack.87a3979f3013-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hurler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/hurler-plain.a9cff5d988d7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -76,7 +76,7 @@ A thrown axe that splits a shield also deals Shield Splitter's bonus damage.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.6e3a8aaae1ce-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.af3d814b4057-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.ed88993dd56e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ironbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark-pack.acded81d4fee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ironbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark-pack.c32ab5f8c15f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ironbark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark-plain.ac7a2e43a195-pov.webm" muted loop playsinline controls preload="none"></video>

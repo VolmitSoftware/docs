@@ -14,7 +14,7 @@ Discovery awards XP once for each new block state, item, food, recipe, enchantme
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up.c4d0e7022e28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up.aa88b93a5d70-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up-pack.b521a6b7b77b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up-plain.9d6cd479f419-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -238,8 +238,8 @@ With [Gloss entity overlays](/gloss/20-entity-overlays) enabled, look directly a
 ### Trailblazer (`discovery-trailblazer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.2f4765e47b79-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.e871c0ee665f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.505513e769cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trailblazer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer-pack.af22f64d53df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trailblazer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer-plain.2b65336c8ed4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -327,7 +327,7 @@ Sneak-right-click a head, skull, music disc, armor trim template, or pottery she
 ### Sixth Sense (`discovery-sixth-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.d0f6c269f40d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.6bb5d55728ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sixth Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense-pack.466cbe5edec4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sixth Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense-plain.f6ae1a801bc6-pov.webm" muted loop playsinline controls preload="none"></video>

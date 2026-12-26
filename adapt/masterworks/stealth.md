@@ -33,8 +33,8 @@ Each mastery costs **20 Stealth knowledge**. Its learned members share one power
 ### Nightcloak
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.2e658fd449dd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.f59e7bafe4ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.b5355e9e9126-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.e414d9c0f9a0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Nightcloak, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-pack.a24cc7488a15-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Nightcloak, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-pack.d162dac0204a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Nightcloak, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-plain.f53186d51d30-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -60,7 +60,7 @@ Throw a Smoke Pellet while sneaking to place your decoy where it lands.
 ### Knife Work
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knife Work" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work.838b39440e59-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knife Work" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work.8cc5333de863-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knife Work, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work-pack.63f570cebb8c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Knife Work, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work-plain.af5bbcb9908a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

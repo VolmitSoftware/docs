@@ -45,7 +45,7 @@ Hold a full draw for 0.75 seconds to remove spread and fire heavy arrows at full
 ### Trickshot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trickshot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot.2d9ed3a0d3fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trickshot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot.08b052856fe7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trickshot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot-pack.cc56feac0522-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trickshot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot-plain.91e93551266a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -58,7 +58,7 @@ Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.e23c52398721-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.23cb81cb93e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.0b7aa65997a7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.14f3602d2c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.24af64c3a911-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hobbling Shots, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-plain.15f84edd6739-pov.webm" muted loop playsinline controls preload="none"></video>

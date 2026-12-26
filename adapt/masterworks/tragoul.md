@@ -33,7 +33,7 @@ Each mastery costs **20 TragOul knowledge**. Its learned members share one power
 ### Blood Reserve
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Reserve" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/blood_reserve.bd01daf42717-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Reserve" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/blood_reserve.d753f92cd9eb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Reserve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/blood_reserve-pack.2607740ec2bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Reserve, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/blood_reserve-plain.c6e95379edf6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -45,8 +45,8 @@ Lifesteal past full health becomes absorption, up to one more full row of hearts
 ### Hexed Hide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.7380382b24a2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.29cff4f9f86b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.397297f3f457-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hexed Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide.d3d6e0e52737-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hexed Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide-pack.dd614af05d7c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hexed Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide-pack.73f157abe125-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hexed Hide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/hexed_hide-plain.b5cbb7f95191-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -60,8 +60,8 @@ Marrow Armor absorbs 2x as much from attackers under your curse.
 ### Charnel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.a6f5af5ba199-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.40352d73390e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.4de1e2078f5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charnel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel.b0852d939a89-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Charnel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel-pack.6ce2a1e51ebf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Charnel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel-pack.8bfd940f3369-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Charnel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/charnel-plain.4c9bf30c9f91-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -76,7 +76,7 @@ Corpse Lances deal 2x damage to mobs a corpse blast already hit.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.afd590abb7e7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.c2bec7b3cd2b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.e7926747b061-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bonecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller-pack.db9748455f06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bonecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller-pack.3e33b3e4f734-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bonecaller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller-plain.2b0b0edfda0e-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -15,7 +15,7 @@ These upgrades are available only after you mutate Excavation (see [Mutations](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.039ed4abef40-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.4d42062257c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.378984893330-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Landshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-pack.3764d79a4d8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Landshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-pack.305a6320998f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Landshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-plain.dce4406b4e45-pov.webm" muted loop playsinline controls preload="none"></video>

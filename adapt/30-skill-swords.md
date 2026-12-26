@@ -15,7 +15,7 @@ Adaptations add dual-wield bonuses, low-health damage, counters, attack-speed ch
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up.ca6a0d6b4eb4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up.79c4720be5de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up-pack.5a9bd98f60c5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up-plain.9a16f8a2f83b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -65,7 +65,7 @@ Left-click with a sword to cut foliage in a sphere centered 2.25 blocks along yo
 ### Poisoned Blade (`sword-poison-blade`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Poisoned Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade.5fb99aae0238-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Poisoned Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade.6f58a8c027cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Poisoned Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Poisoned Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade-pack.01a30337a822-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Poisoned Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade-plain.7ee4c02663b9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -84,7 +84,7 @@ Sword hits apply Poison at amplifier 2 for `50 * level` ticks. Poison-immune mob
 ### Bloody Blade (`sword-bloody-blade`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bloody Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade.f2883b7c2948-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bloody Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade.d41195731dda-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bloody Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bloody Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade-pack.4a212e989deb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bloody Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade-plain.b81d62b22709-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -103,7 +103,7 @@ Direct sword hits start an armor-ignoring bleed that procs every 5 ticks, `ceil(
 ### Dual Wield Stance (`sword-dual-wield`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dual Wield Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield.e114cdd0ddcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dual Wield Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield.4f335391601f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dual Wield Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dual Wield Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield-pack.99d013f2fead-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dual Wield Stance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield-plain.beb4b216e953-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -124,7 +124,7 @@ A sword in each hand multiplies melee damage: the exact same material uses the m
 ### Executioner's Edge (`sword-executioners-edge`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Executioner&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge.ee6d97b2e4fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Executioner&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge.913590927ffe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Executioner&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Executioner&#x27;s Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge-pack.5838d4df08cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Executioner&#x27;s Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge-plain.56cf62447415-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -146,7 +146,7 @@ A sword hit deals bonus damage when the target's current health over its maximum
 ### Riposte Window (`sword-riposte-window`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Riposte Window" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window.87aa8c6e9a62-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riposte Window" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window.fc598ba2804d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Riposte Window" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Riposte Window, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window-pack.6d441b43e394-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Riposte Window, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window-plain.29fe1ac7504c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -210,8 +210,8 @@ A falling sword swing adds cyclone damage to that hit, damages other living enti
 ### Lunge Strike (`sword-lunge-strike`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.c00515ac3421-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.f49c05778a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.2147e936ef8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.88ef00a1c6b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lunge Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-pack.a3c283c26978-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lunge Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-pack.10089db02f98-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lunge Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-plain.a6a46f3a54ee-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -242,7 +242,7 @@ A sprinting sword attack lunges you forward and grants bonus entity reach for th
 ### Blade Flow (`sword-blade-flow`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blade Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow.f3af2782eba0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blade Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow.cc95c6e97c74-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blade Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blade Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow-pack.9c4c298744ab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blade Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow-plain.75d57625d9ca-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -262,7 +262,7 @@ Each sword hit adds a flow stack worth 0.10 attack speed, applied as `ADD_SCALAR
 ### Duelist's Focus (`sword-duelists-focus`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Duelist&#x27;s Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus.d5b01e0f2303-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Duelist&#x27;s Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus.aeb12a29f20d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Duelist&#x27;s Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Duelist&#x27;s Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus-pack.db0261872d9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Duelist&#x27;s Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus-plain.4a6a3e01befb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -313,7 +313,7 @@ Sneak-right-click a grindstone with a sword in the main hand to add `3.0 * (ampl
 ### Crescent Guard (`sword-crescent-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crescent Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard.e8929590d60b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crescent Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard.411623de6508-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crescent Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crescent Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard-pack.990f286f21dc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crescent Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard-plain.a881ec61f57d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -362,7 +362,7 @@ A sword hit slows a sprinting player or any other target at or above the flee sp
 ### Heirloom Edge (`sword-heirloom-edge`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heirloom Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge.04431e1882fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heirloom Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge.9ac50626a9d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heirloom Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heirloom Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge-pack.45b8a8faddd6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heirloom Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge-plain.5e802dc73722-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -22,8 +22,8 @@ Seaborne leading Agility makes the **Fleet Tidecaller**. [Swap lead to Agility](
 ### Storm Dash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.14e795d5682c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.eeefdf736689-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.db0c44e70e58-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash.e08c7e06d5d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Storm Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash-pack.9f72ed129b45-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Storm Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash-pack.0de9b8dd6507-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Storm Dash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/1-storm-dash-plain.713f17556426-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -54,7 +54,7 @@ How to use: Air Dash or slide past creatures.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Javelin Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run.5ea8d64bdcab-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Javelin Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run.332371a491f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Javelin Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run.39961ac3f5d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Javelin Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run-pack.09113e37da6b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Javelin Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run-pack.37bd6459604f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Javelin Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/2-javelin-run-plain.87d0e9ee3c5a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -84,8 +84,8 @@ How to use: Throw a trident at full sprint or within moments of an Agility move.
 ### Sky Current
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.65799ca8378f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.3315a2d1e12a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.2cab79076e99-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sky Current" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current.96724a7570cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sky Current, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current-pack.c3f9cf61e178-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sky Current, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current-pack.53db32416641-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sky Current, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-agility/3-sky-current-plain.eeca7600d879-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -120,7 +120,7 @@ Seaborne leading Architect makes the **Stonewrought Tidecaller**. [Swap lead to 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Floodgate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate.b3660be0ad25-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Floodgate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate.6d515baa4e75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Floodgate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate.32a6df0f89c3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Floodgate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate-pack.6f7e9a540a91-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Floodgate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate-pack.d6949089b1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Floodgate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/1-floodgate-plain.e5f3bf12419c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -147,7 +147,7 @@ How to use: Mark a rectangle with Chalk Line, then sneak and use a bucket inside
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mason&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident.6e48e3998fbd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mason&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident.b155b50b3ca8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mason&#x27;s Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident.044c04c2fadf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mason&#x27;s Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident-pack.4a8ddf121320-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mason&#x27;s Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident-pack.2570444dc69b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mason&#x27;s Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-architect/2-masons-trident-plain.8587c6176024-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -280,7 +280,7 @@ Seaborne leading Blocking makes the **Shielded Tidecaller**. [Swap lead to Block
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trident Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard.90934ebd8ef4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trident Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard.c9cf02d4f720-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trident Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard.d2178994ce4c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trident Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard-pack.08bddfa7f428-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trident Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard-pack.fdb71955338c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trident Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/1-trident-guard-plain.75592cf8809a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -312,8 +312,8 @@ How to use: Shield in the off hand, hold right-click with the trident to guard, 
 ### Spray Shield
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.5ee4457b2377-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.7b43d5c4bb91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.fdaf50965f86-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.1de6954d538b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spray Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-pack.3976d928cbf5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spray Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-pack.6dc95e08cdba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spray Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-plain.e4a361617c4a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -338,7 +338,7 @@ How to use: Block a hit from a mob or a player.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.19f31e64b0be-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.a9dc5ffe45e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.4c460667f338-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lightning Rod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-pack.ab117d0ced90-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lightning Rod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-pack.45b94ebb63a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lightning Rod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-plain.eb18b2860682-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -370,8 +370,8 @@ Seaborne leading Brewing makes the **Distilled Tidecaller**. [Swap lead to Brewi
 ### Rain Dilution
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.91c8d5a5c394-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.a15d6dc44dd3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.22fa2c68ea29-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rain Dilution" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution.7f20f0cbc224-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rain Dilution, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution-pack.fa21d2e7a404-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rain Dilution, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution-pack.652583cdc1dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rain Dilution, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/1-rain-dilution-plain.8667ad86d183-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -400,7 +400,7 @@ While you are wet, harmful effects on you run down faster, and at the top level 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tipped Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident.7f4c6d378b52-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tipped Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident.6f42d01240e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tipped Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident.516b056af585-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tipped Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident-pack.0dd8a767c5a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tipped Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident-pack.d91e14aa1c47-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tipped Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/2-tipped-trident-plain.3d777b7aae28-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -424,8 +424,8 @@ How to use: Hold a brewed potion in your off hand and throw.
 ### Cloudburst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.8a53672c4ce3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.48dd6a298761-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.8084d946bd63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cloudburst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst.93f8f37ff632-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cloudburst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst-pack.4b876e63884a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cloudburst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst-pack.871b19019569-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cloudburst, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-brewing/3-cloudburst-plain.507885be7137-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -456,7 +456,7 @@ Seaborne leading Chronos makes the **Timeless Tidecaller**. [Swap lead to Chrono
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.973a3dd20c5f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.c23d53429385-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident.115f6f7a4fe2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident-pack.f4a636ab8e60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident-pack.c65756338866-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/1-echo-trident-plain.40a6dcd59b7f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -478,8 +478,8 @@ Passive: a moment after a trident you throw hits a target, the hit repeats for a
 ### Frozen Bolt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.2e131ffe6116-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.d81dbbe8077d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.068790658b61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frozen Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt.82109df936b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frozen Bolt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt-pack.528856bb32c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frozen Bolt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt-pack.ec7c8150d998-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Frozen Bolt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/2-frozen-bolt-plain.5e8da6700aa0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -502,8 +502,8 @@ A thrown trident hit freezes the creature in a Stasis Field. While you are wet, 
 ### Undertow Hour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.4a0c5dd5387f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.21d72041355a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.e29b32dffead-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Undertow Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour.6e7b1a4d5f1c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Undertow Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour-pack.dee23c442663-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Undertow Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour-pack.d192b865e534-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Undertow Hour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-chronos/3-undertow-hour-plain.3455c148cc4a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -539,7 +539,7 @@ Seaborne leading Crafting makes the **Forged Tidecaller**. [Swap lead to Craftin
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.1a0bf3d14248-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.e10dbcc3ddea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.a500e0085227-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gutting Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-pack.15ff6451ea48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gutting Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-pack.e689db13074a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gutting Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-plain.c5aa5e53a44b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -600,7 +600,7 @@ Seaborne leading Discovery makes the **Wayfaring Tidecaller**. [Swap lead to Dis
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sonar Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident.d92737eb0a01-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sonar Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident.6a1cf378cef4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sonar Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident.2a8ee12e04af-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sonar Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident-pack.b713a4998d61-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sonar Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident-pack.6ecc78d2d01c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sonar Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/1-sonar-trident-plain.1d1c7ad1b958-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -651,8 +651,8 @@ How to use: Collect experience orbs.
 ### Taught Tines
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.bc08131956b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.2c0e4e7a331c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.3f59359d60b3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Taught Tines" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines.bdadfa71c28f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Taught Tines, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines-pack.e9fc0aa0f20d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Taught Tines, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines-pack.13b3104ec8b0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Taught Tines, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-discovery/3-taught-tines-plain.bfb265e1113e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -682,7 +682,7 @@ Seaborne leading Enchanting makes the **Runic Tidecaller**. [Swap lead to Enchan
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.bb0cb3a45f59-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.b8467c36c53b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.bb57d08a458a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-pack.5f0b7fdae19b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deep Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-pack.f1a8bda2eeff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Tome, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-plain.12fe99a0c408-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -720,7 +720,7 @@ Passive: when you kill a drowned that holds a trident, using a trident thrown or
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.1ddbd06e8ebd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.5ebd4ee6282e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend.fc70be0e692e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brine Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend-pack.7f446c7dd9fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brine Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend-pack.de2adf1fe40e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brine Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/3-brine-mend-plain.ec2dd9551671-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -769,7 +769,7 @@ Passive: when Maelstrom's jet (sneak while swimming) runs you into sand, gravel,
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Muddy Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters.ed3117d6aaf1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Muddy Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters.6e80e5a9e36b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Muddy Waters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters.fa64167de4f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Muddy Waters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters-pack.da7c73fde4b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Muddy Waters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters-pack.575f7a828c7f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Muddy Waters, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-excavation/2-muddy-waters-plain.4f646f6a4abd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -813,7 +813,7 @@ Seaborne leading Golemancy makes the **Clockwork Tidecaller**. [Swap lead to Gol
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.2370547719aa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.7d2960c7af04-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge.3f26649be163-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Storm Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge-pack.acbd061efef4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Storm Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge-pack.baf97181858f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Storm Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/1-storm-charge-plain.ff9d6015e573-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -838,7 +838,7 @@ Hits your bound golems land on hostile mobs call your Storm Strike bolt on them,
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.4a49fa5e124f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.6bfa825de7d2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Riptide Muster" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster.32a2fdc5149b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Riptide Muster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster-pack.c0f94eeca8a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Riptide Muster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster-pack.69d048fdf213-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Riptide Muster, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/2-riptide-muster-plain.a40edec0a289-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -866,7 +866,7 @@ How to use: Throw your trident at a creature.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.1d4a3ee69097-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.36b8510dce2b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bosun&#x27;s Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave.51b899559c4b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bosun&#x27;s Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave-pack.b9e863166bea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bosun&#x27;s Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave-pack.602b693c01d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bosun&#x27;s Heave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-golemancy/3-bosuns-heave-plain.823b89bc1993-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -935,7 +935,7 @@ Passive: while you are in water, kelp, sea pickles and coral fans around you gro
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.fed06c8ea4c3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.4086c47778b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.bb31e33db5b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chummed Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-pack.e1fa0b3df8c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Chummed Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-pack.e70a6a6e6c8d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chummed Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-plain.b1b823e52ce3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1003,7 +1003,7 @@ Your thrown trident hooks what it hits: as it recalls, the creature is dragged t
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.1000fcba0c08-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.7ff9dd34ae62-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape.bfd6bf05dda6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ink Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape-pack.9c31fc68ece5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ink Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape-pack.05a70fd6721c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ink Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/2-ink-escape-plain.652dcd6a3088-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1024,7 +1024,7 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bitten Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck.08f3ccbef71c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bitten Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck.95c6f3907bc5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bitten Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck.811d74ae0d7f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bitten Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck-pack.b15e2f4917fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bitten Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck-pack.7b3f9cbcf029-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bitten Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-hunter/3-bitten-luck-plain.a7ecc7391ec3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1074,7 +1074,7 @@ Passive: with a trident or spear in your main hand, Maelstrom's jet (sneak while
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Breach Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap.270198757dc5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breach Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap.ddc8180820ea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breach Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap.ec030e17deba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breach Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap-pack.9308e034cd1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breach Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap-pack.8c0f249b73cf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breach Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/2-breach-leap-plain.dc633f6a3321-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1097,7 +1097,7 @@ Passive: when you sprint-swim up and out of the water, you leap a few blocks hig
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gust Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident.dbfae372a3fa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gust Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident.e39df5b8583e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gust Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident.449836d8f058-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gust Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident-pack.4e610037a396-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gust Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident-pack.4b89e207e976-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gust Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-kinetics/3-gust-trident-plain.8eb1d0dc0ffd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1307,8 +1307,8 @@ Passive: a mob or player you hook with your fishing rod gets Slowness while your
 ### Rain Quiver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.9c989e7271f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.05134374fa94-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.d0fafc72d271-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rain Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver.0e5de223adf9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rain Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver-pack.224623ec50d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rain Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver-pack.bacdfb11ffc3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rain Quiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-ranged/3-rain-quiver-plain.6f7f5038a615-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1335,7 +1335,7 @@ Seaborne leading Rift makes the **Rifted Tidecaller**. [Swap lead to Rift](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.34c97be045f7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.d75c2ab0b23e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook.939233055999-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook-pack.95082f175b1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook-pack.058286bc71e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Hook, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-rift/1-rift-hook-plain.c0e76eec2e49-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1399,8 +1399,8 @@ Seaborne leading Stealth makes the **Silent Tidecaller**. [Swap lead to Stealth]
 ### Ink Shroud
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.4a5d8a518e19-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.7fb9bdb8c13c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.588362c14ce1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud.b1214e4b0675-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ink Shroud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud-pack.b90f03fcd301-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ink Shroud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud-pack.c5d0d51c2858-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ink Shroud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/1-ink-shroud-plain.66f48ae761ca-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1443,7 +1443,7 @@ Sneak while swimming to use Maelstrom’s jet. A double stays behind and draws n
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.0362cad3dae3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.8f927e1d5e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident.0207e2e5e06e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silent Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident-pack.5f9cccc4bc4e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Silent Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident-pack.de1b9f24e17a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silent Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/3-silent-trident-plain.b836915c1568-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1562,7 +1562,7 @@ Right-click a dolphin with raw cod or salmon to feed it one and make it follow y
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.b4aa688a610b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.088e4461c020-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack.18355f448510-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Storm Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-pack.ef886cfcf26e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Storm Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-pack.e57151d61b55-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Storm Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-plain.d18e4842cd62-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1583,7 +1583,7 @@ Your pets call lightning on the creatures they bite, even on dry ground. In rain
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ship's Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.1c99f3ead7c8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ship&#x27;s Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.1b0a786946c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ship&#x27;s Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat.cea98fc6b80e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ship's Cat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat-pack.2444926384a9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ship&#x27;s Cat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat-pack.34241aacdcba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ship's Cat, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/3-ships-cat-plain.dd93e1c73e93-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1615,8 +1615,8 @@ Seaborne leading TragOul makes the **Sanguine Tidecaller**. [Swap lead to TragOu
 ### Leeching Trident
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.4e53f9bdb122-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.7ad0fb247c16-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.71b763e5d1e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leeching Trident" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident.aef1231ab897-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leeching Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident-pack.7e506e4e035b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leeching Trident, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident-pack.1a07702573ae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Leeching Trident, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/1-leeching-trident-plain.30306a2f7164-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1638,7 +1638,7 @@ Passive: when a trident you throw damages a target while you are hurt, you heal 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cursed Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink.7617fd731b0e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cursed Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink.1ac0031d8700-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cursed Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink.8694d11b9bb6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cursed Ink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink-pack.6deb7ae3cb25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cursed Ink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink-pack.6e95593e3efe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cursed Ink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-tragoul/2-cursed-ink-plain.281f3b654584-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1731,7 +1731,7 @@ Finish a chain of punches to call Storm Strike even on dry ground. In rain or wa
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.894e76a5e920-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.942b180e7a5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tide Meditation" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation.4dc2af48da4a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tide Meditation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation-pack.9257a4fab436-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tide Meditation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation-pack.63a955eaf052-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tide Meditation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/3-tide-meditation-plain.219435582451-pov.webm" muted loop playsinline controls preload="none"></video>

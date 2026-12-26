@@ -22,8 +22,8 @@ Ranged leading Agility makes the **Fleet Marksman**. [Swap lead to Agility](/ada
 ### Air Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.408f334e7c0c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.e431b5102aa0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.130d9a67f989-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Air Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw.298ad473c868-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Air Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw-pack.37c3113fe9d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Air Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw-pack.b5adfca726a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Air Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/1-air-draw-plain.80015f2d2bc9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -76,8 +76,8 @@ How to use: Get hit in melee while drawing a bow.
 ### Running Release
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.c0f809efa0da-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.375cfafd0f66-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.6474d115839d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Running Release" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release.86afc4b67814-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Running Release, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release-pack.64be9d965050-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Running Release, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release-pack.af56c1a560a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Running Release, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-agility/3-running-release-plain.22dddb5d2061-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -111,7 +111,7 @@ Ranged leading Architect makes the **Stonewrought Marksman**. [Swap lead to Arch
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.d4719f0c4ccd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.dd01203de337-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Span Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot.613169c4d54d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Span Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot-pack.edc563fa4d99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Span Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot-pack.99c4a7a89fde-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Span Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/1-span-shot-plain.10dfb0c8eadb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -197,7 +197,7 @@ Ranged leading Axes makes the **Cleaving Marksman**. [Swap lead to Axes](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.77e92243df2e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.74c06550de05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows.66ee79e77bc7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splitting Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows-pack.c79c64cb3cf2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splitting Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows-pack.ac6e3a0c74ac-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splitting Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/1-splitting-arrows-plain.636462cacd70-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -224,7 +224,7 @@ How to use: Hit creatures with arrows.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.f938fe2d7931-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.02e4269e2ee9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.bf166f2ac7ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cleaving Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot-pack.ba27ebb6dbea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Cleaving Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot-plain.9909f1e09765-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -248,8 +248,8 @@ How to use: Hit a creature in a crowd.
 ### Felling Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.564fa9f05b53-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.edf58a750c45-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.6e8648526b22-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow.a37fb031528c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felling Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow-pack.bdccb7f696d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felling Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow-pack.dd981cb600f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Felling Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/3-felling-arrow-plain.2523e559c87a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -280,8 +280,8 @@ Ranged leading Blocking makes the **Shielded Marksman**. [Swap lead to Blocking]
 ### Pavise Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.42f524d5302c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.02fd02b01030-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.e5c5f3475858-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pavise Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer.1bbc96ec57cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pavise Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer-pack.7732ddc9ebcc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pavise Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer-pack.85ef3b7be3cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pavise Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/1-pavise-archer-plain.ddf8e92ae241-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -305,8 +305,8 @@ How to use: Draw a bow with a shield in your off hand.
 ### Bash Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.204e010aa7e6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.879c93851ce3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.acac77938184-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bash Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot.39f2f254ca11-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bash Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot-pack.adc6d7a9e0db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bash Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot-pack.32b42fdc0156-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bash Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/2-bash-shot-plain.7a0ee313a92b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -335,7 +335,7 @@ How to use: Take a melee hit on your shield while drawing.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.3f1c1bf355ff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.759c61e40fc3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grudge Seeker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker.e75d37a5474a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grudge Seeker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker-pack.fe6dcaa2e809-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grudge Seeker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker-pack.fff5d45e370c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grudge Seeker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-blocking/3-grudge-seeker-plain.54e0ff2ccb3c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -372,8 +372,8 @@ Ranged leading Brewing makes the **Distilled Marksman**. [Swap lead to Brewing](
 ### Vial Arrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.96f12fc525e6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.c8e92b4f43a3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.aa5d582b43c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vial Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow.cf0a30bd2fb6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vial Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow-pack.c83d26349221-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Vial Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow-pack.b1f79fb9e925-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vial Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/1-vial-arrow-plain.ea682a67a35b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -422,7 +422,7 @@ How to use: Kill a dosed creature with an arrow.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.293b12742d63-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.51b7189c6ca3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Battle Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic.1d2fa6090d95-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Battle Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic-pack.c52a98871e20-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Battle Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic-pack.85be0d5da3dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Battle Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-brewing/3-battle-tonic-plain.8a222d55ef4b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -452,7 +452,7 @@ Ranged leading Chronos makes the **Timeless Marksman**. [Swap lead to Chronos](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.f144602c493d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.6541f001fca2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Replayed Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot.00babaf497b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Replayed Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot-pack.e214e3beaf73-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Replayed Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot-pack.f53dd19d78c3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Replayed Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/1-replayed-shot-plain.a707b21bc645-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -481,7 +481,7 @@ How to use: Shoot with a full draw.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.7f569fd87e61-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.bdce3a59d8fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stopped Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley.6f292206c3a9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stopped Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley-pack.1663ea3fb1c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stopped Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley-pack.8c6fbb0519df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stopped Volley, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/2-stopped-volley-plain.bff927e8a1b0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -507,7 +507,7 @@ How to use: Press swap-hands while drawing, shoot, press again.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.ccc9e8bb2e06-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.1f80a4c445da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockstop Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows.55868a14313f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clockstop Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows-pack.288f8e48c28b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clockstop Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows-pack.c750f4c3d704-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clockstop Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-chronos/3-clockstop-arrows-plain.f2c131d81a12-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -564,7 +564,7 @@ Right-click with a bow while you carry no arrows to turn flint, sticks and feath
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.3fd14b91bbce-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.34955d34609a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kept Tips" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips.cacd6958ce25-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kept Tips, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips-pack.017441d9bd72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kept Tips, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips-pack.aed9407cda07-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kept Tips, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-crafting/2-kept-tips-plain.b45687709e61-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -679,7 +679,7 @@ Ranged leading Enchanting makes the **Runic Marksman**. [Swap lead to Enchanting
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.1d963a1f8b8c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.5f12e597e1b7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Disenchanting Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot.58eaf1b6858b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Disenchanting Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot-pack.86ce6afc56f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Disenchanting Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot-pack.a948950dd54f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Disenchanting Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-enchanting/1-disenchanting-shot-plain.e048a8a69de1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -835,7 +835,7 @@ Ranged leading Golemancy makes the **Clockwork Marksman**. [Swap lead to Goleman
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.8970757d5189-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.19559c5ae78e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spotter Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot.4cccfcb431e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spotter Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot-pack.5539b2e3237d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spotter Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot-pack.9de54005fe4a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spotter Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/1-spotter-shot-plain.1f98008746db-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -898,7 +898,7 @@ How to use: Fight with your golems between you and the enemy.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.f5e5adec80f7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.3aedad003553-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Avenging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot.8445ec6ab7d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Avenging Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot-pack.5391216b6ddc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Avenging Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot-pack.c7ab4135368d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Avenging Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/3-avenging-shot-plain.31c77bfef3b3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -930,7 +930,7 @@ Ranged leading Herbalism makes the **Verdant Marksman**. [Swap lead to Herbalism
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.8ecfe62dc8a4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.60210a06a6ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow.eba706896771-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bramble Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow-pack.739b5930c383-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bramble Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow-pack.e697a675d16f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bramble Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/1-bramble-arrow-plain.b3e4385ca16a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -960,8 +960,8 @@ How to use: Hit mobs with arrows.
 ### Poultice Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.556fe2b3ed26-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.a9ccee4ac4be-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.95d48f5d0f35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Poultice Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot.16b522ed55cf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Poultice Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot-pack.fc2b973db741-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Poultice Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot-pack.e71ecf9d4cfc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Poultice Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/2-poultice-shot-plain.8b792797b311-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -991,7 +991,7 @@ How to use: Carry crops and shoot an ally.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.74212b48cd35-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.ab2eaaf0a166-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thorn Seed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed.a2371e32b7e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thorn Seed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed-pack.c3671c8bf5e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thorn Seed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed-pack.f7540fe0a537-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thorn Seed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-herbalism/3-thorn-seed-plain.83f049e23893-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1032,7 +1032,7 @@ Ranged leading Hunter makes the **Feral Marksman**. [Swap lead to Hunter](/adapt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.90a9b3ae19d6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.27415f32aa1f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching.5b85b3243fb8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Fletching, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching-pack.89dad841934b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Fletching, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching-pack.74ef7a59b7fe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Fletching, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/1-blood-fletching-plain.6e2962a28aba-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1081,7 +1081,7 @@ Hold a crafted snare (the Stalker's Trail trap) in your off hand and shoot a ful
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.f41a4391bf1c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.2f3f3b7cd0d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steady Aim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim.dc645d915ab3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steady Aim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim-pack.c9e9f6761c43-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steady Aim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim-pack.de68f04a8427-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steady Aim, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-hunter/3-steady-aim-plain.5b10cdc41ae8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1112,7 +1112,7 @@ Ranged leading Kinetics makes the **Kinetic Marksman**. [Swap lead to Kinetics](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.9eadd7390dab-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.d1550bcebc5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Plunging Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot.54752e4e647c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Plunging Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot-pack.277f77d167e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Plunging Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot-pack.3af926b00b32-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Plunging Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/1-plunging-shot-plain.525c40e06cc3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1142,7 +1142,7 @@ Shoot downhill to scatter the crowd around your target. Each block past the firs
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.d7bc9c9f78e9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.4087c4b8df4a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recoil Hop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop.ccbb1f83cec2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Recoil Hop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop-pack.5779dd5d9271-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recoil Hop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop-pack.91b1d2d97156-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Recoil Hop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/2-recoil-hop-plain.e2e4d14c9da4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1170,7 +1170,7 @@ How to use: Move toward the target while shooting or aim down in midair.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.e41d696c0bf4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.3d520a63475b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dropped Weight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight.997d4e144f62-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dropped Weight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight-pack.de6bf2694e64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dropped Weight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight-pack.7a985977b5ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dropped Weight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-kinetics/3-dropped-weight-plain.dc11a3f11ce7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1293,7 +1293,7 @@ Passive: when your arrow hits stone, deepslate, similar rock or any ore, the blo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.3f8931799435-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.9f91489cfdca-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery.f1a06f21478c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stone Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery-pack.8b5b4f8302d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stone Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery-pack.5cbaa78c122c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stone Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/2-stone-recovery-plain.338284708e31-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1340,7 +1340,7 @@ Ranged leading Rift makes the **Rifted Marksman**. [Swap lead to Rift](/adapt/mu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.ac6532b1520c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.6a687b1fd3a9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl.642943440e4e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl-pack.363df38e505e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrow Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl-pack.d930fd7a7120-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrow Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/1-arrow-pearl-plain.5cbe845e7b1b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1362,7 +1362,7 @@ Shoot a bow with an ender pearl in your off hand to spend the pearl and teleport
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.f7e4b5d195c1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.fd06793a5c55-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch.29d331900986-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch-pack.687f6b49cd8a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch-pack.d1c69c8f8d9c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-rift/2-rift-fetch-plain.00311dc5a0a7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1410,7 +1410,7 @@ Ranged leading Seaborne makes the **Tidal Marksman**. [Swap lead to Seaborne](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.a06dcc1b0b07-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.6c239541cd89-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wet Fletching" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching.9c3e8788855e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wet Fletching, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching-pack.7c7fb1fba204-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wet Fletching, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching-pack.4ec941431090-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wet Fletching, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/1-wet-fletching-plain.0d4622499542-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1436,7 +1436,7 @@ Passive: arrows you shoot from a bow while in water or rain lose less speed unde
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.18d296b55eb3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.43721b37255c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sinker Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows.5bbe4f4f9514-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sinker Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows-pack.c7075d35a67a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sinker Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows-pack.21bac4a220b8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sinker Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/2-sinker-arrows-plain.2ea280ce7fb3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1459,7 +1459,7 @@ Passive: your arrow hits on a mob or player in water drag it down, and for a mom
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.04f8b73d5135-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.2012b913c0c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skipping Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot.88218c624e2a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skipping Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot-pack.5eff7de5525d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skipping Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot-pack.df3e53a194f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skipping Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-seaborne/3-skipping-shot-plain.059e8742d46d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1532,7 +1532,7 @@ Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk s
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.9424174f6626-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.765b5604dd6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.15d36a173311-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spotted Pin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-pack.09eb8c7eff52-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spotted Pin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-pack.123e9b28d8ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spotted Pin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-plain.577792515a50-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1589,7 +1589,7 @@ Arrows leave bleeding wounds. A hit on a badly wounded monster deals extra damag
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.a9b378644b66-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.86cd081d8560-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hamstring Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot.b74391c7947b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hamstring Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot-pack.4a43b303a578-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hamstring Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot-pack.83c7cf8293d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hamstring Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/2-hamstring-shot-plain.796fe1189424-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1613,7 +1613,7 @@ A heavy arrow steals a runner’s momentum. Monsters stop in their tracks, playe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.c121fab2d209-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.1c4b9945453c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Juggling Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot.67c887b5df18-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Juggling Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot-pack.6d39f28e82b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Juggling Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot-pack.4ad928ef8bdf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Juggling Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-swords/3-juggling-shot-plain.761e8098e408-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1642,7 +1642,7 @@ Ranged leading Taming makes the **Wild Marksman**. [Swap lead to Taming](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.604bab24023a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.c7f7fe63cd2e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marking Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot.2f5d0868ceba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marking Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot-pack.dc3f051468b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marking Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot-pack.9e69ec86baae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marking Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/1-marking-shot-plain.0fa5ae371ad6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1665,8 +1665,8 @@ Passive: when your arrow hits a mob or player, your nearest tamed wolves, cats a
 ### Horse Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.aa4d4a9551ee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.2d209a47d786-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.c695fe1ab9ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Horse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer.d68ceb1d99c1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Horse Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer-pack.123a80c75fc1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Horse Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer-pack.79fb7470522f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Horse Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-taming/2-horse-archer-plain.a75f70a79d13-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1717,7 +1717,7 @@ Ranged leading TragOul makes the **Sanguine Marksman**. [Swap lead to TragOul](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.a487bc7f583b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.a87360194b00-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows.e006ebb0c091-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marrow Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows-pack.0539e80779bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marrow Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows-pack.221d7a24b5ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marrow Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/1-marrow-arrows-plain.13d008b1d0f3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1766,7 +1766,7 @@ Passive: when you shoot a bow roughly toward mobs or players that are badly hurt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.708d9a1af664-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.9aade1a94a68-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Frail Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot.e219a0151ba1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frail Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot-pack.3daacdcb142c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frail Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot-pack.6eb49bf7ff99-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Frail Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-tragoul/3-frail-shot-plain.a999e0cc2711-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1824,7 +1824,7 @@ Your arrow slows and weakens its target. Follow with a punch to spend the stored
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.44c5dfda2bee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.1e3593a03321-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Disarming Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot.d395a4c977b6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Disarming Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot-pack.7da4a1259e00-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Disarming Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot-pack.bb08ea1bf98b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Disarming Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/2-disarming-shot-plain.bffea9cbef91-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1846,7 +1846,7 @@ Passive: when your arrow hits a mob pinned by Hunter's Web (a Snare Arrow hit cu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.9416ab3b1721-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.b866841046ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bare Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw.37e8a7db176b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bare Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw-pack.eaa40f101064-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bare Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw-pack.a79eb73d50f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bare Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-unarmed/3-bare-draw-plain.08701eeed251-pov.webm" muted loop playsinline controls preload="none"></video>

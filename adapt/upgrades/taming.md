@@ -65,7 +65,7 @@ Personal controls: Speed bonus (on/off); Pack regeneration (on/off).
 ### One Mind (`upgraded-taming-one-mind`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.49222f0b72c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.26fb202ecdfb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.337d06a72bb8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of One Mind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind-pack.92ac17e10d0d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of One Mind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind-pack.6dcddb9e8e92-observer.webm" muted loop playsinline controls preload="none"></video>

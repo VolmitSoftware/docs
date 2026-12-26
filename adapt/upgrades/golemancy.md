@@ -17,7 +17,7 @@ Each Golemancy upgrade works by giving you its fused adaptations back. While you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.711c65dd35d2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.f38a3d6ab648-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.92c6596b200e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.d25218ece7c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.4d16c6dbc903-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grand Overseer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-plain.1a7a19f31ada-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -36,8 +36,8 @@ Gives you Overseer, Golem Mending and Stasis at the levels above, and extends th
 ### Forgemaster (`upgraded-golemancy-forgemaster`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.f7b6e919bb52-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.a4802e985620-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.ea68953b2519-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.8baed3268abb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Forgemaster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-pack.fe037a05629e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Forgemaster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-pack.1337d3bc3311-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Forgemaster, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-plain.8c23694eb4d0-pov.webm" muted loop playsinline controls preload="none"></video>

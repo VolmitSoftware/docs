@@ -14,7 +14,7 @@ Enchanting gains XP when a player enchants an item, scaled by the total enchantm
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/enchanting/level_up.d5a84f341210-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/enchanting/level_up.7f46ed70998b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/enchanting/level_up-pack.a1ad25a6c895-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/enchanting/level_up-plain.afd2b87fc6dd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -195,7 +195,7 @@ Taking a completed grindstone result can return one random enchantment from an e
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.32a607f6702b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.924f9ad3c913-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.0619d4ea8374-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Curse Cleansing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing-pack.ecb6c1fd5487-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Curse Cleansing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing-pack.dfe539d5cc43-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Curse Cleansing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing-plain.f906b3842a2d-pov.webm" muted loop playsinline controls preload="none"></video>

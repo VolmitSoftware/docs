@@ -112,7 +112,7 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 **XP tracker and notifications**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of XP tracker and notifications" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast.5f82f0e86ef6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of XP tracker and notifications" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast.663007388901-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of XP tracker and notifications, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast-pack.2f803813b70a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of XP tracker and notifications, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast-plain.23c8611caf2e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

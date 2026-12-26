@@ -22,8 +22,8 @@ Axes leading Agility makes the **Fleet Reaver**. [Swap lead to Agility](/adapt/m
 ### Momentum Smash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.4f70191796d0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.c27f1af2ba10-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.1562929cd3a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash.14cb7fa3999b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Momentum Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash-pack.30431b1200cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Momentum Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash-pack.dd0fd9371ff6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Momentum Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/1-momentum-smash-plain.7ccff41b330b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -59,7 +59,7 @@ How to use: Dash in the air with an axe in your main hand and land with creature
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.fa721628253e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.c91f48ee3402-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.bb897b57112c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hatchet Tether, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether-pack.811e15f8417d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hatchet Tether, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether-pack.c4e395b1d911-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hatchet Tether, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether-plain.351d9c75fa07-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -83,8 +83,8 @@ How to use: Sneak and left-click with an axe so it sticks in a block.
 ### Headlong
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.5ea4f0652764-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.cb0ac2e3e1e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.5cf16519e529-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.f8e29e7d7182-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Headlong, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-pack.e1fa03d63194-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Headlong, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-pack.d5811b1e37a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Headlong, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-plain.7ea05dea6bce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -116,8 +116,8 @@ Axes leading Architect makes the **Stonewrought Reaver**. [Swap lead to Architec
 ### Transplant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.3281e0a80ac5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.22c5da2cb280-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.fb850380f83b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Transplant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant.b6abf6e8b8a1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Transplant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant-pack.188d513c5317-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Transplant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant-pack.fe9b59fa6861-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Transplant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/1-transplant-plain.a0800633c040-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -146,7 +146,7 @@ How to use: Fell a natural tree with Timberfall, then sneak and right-click the 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.649f46a5c175-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.20a0ece95de6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.88a1a698730e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thrown Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-pack.bde0d12882ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thrown Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-pack.941740b87a76-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thrown Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-plain.9223757a0421-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -202,7 +202,7 @@ Axes leading Blocking makes the **Shielded Reaver**. [Swap lead to Blocking](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.fbac6da781a6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.ce27ab4ef5ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Axe and Board" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board.4d7e355a2d3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Axe and Board, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board-pack.ff642f491931-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Axe and Board, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board-pack.a7b7a3686b70-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Axe and Board, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/1-axe-and-board-plain.488cfd25fb53-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -230,8 +230,8 @@ How to use: Block hits with a shield in your off hand, then swing your axe withi
 ### Bulwark Rush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.73b68da55faa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.5e3bede612cf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.e8b21bae9d28-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush.f838f488da22-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush-pack.724afe0dd4ad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush-pack.7a70b527b4ea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark Rush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/2-bulwark-rush-plain.da3f1d50e6b4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -264,8 +264,8 @@ How to use: Sneak still with your shield raised for half a second, lower it and 
 ### Splinter Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.0989b58eb906-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.e9ea9320ba91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.584723870885-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splinter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard.cb640c88a028-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splinter Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard-pack.0bfa07f80336-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splinter Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard-pack.7debfea7a68b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splinter Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-blocking/3-splinter-guard-plain.93c74d2e1f4b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -300,7 +300,7 @@ Axes leading Brewing makes the **Distilled Reaver**. [Swap lead to Brewing](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.e4fcff80a38b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.f739823631c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.9a361f436b94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steeped Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge-pack.ab0ad5060fbf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steeped Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge-pack.28d3e594daa4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steeped Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge-plain.e0a6bd93cdf2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -326,8 +326,8 @@ How to use: Right-click the air holding an axe, with the potion in your off hand
 ### Drawn Venom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.02c3d5d2cb5d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.c9a9b72d56bf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.4ccabd70ed81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drawn Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom.7557c290cab7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drawn Venom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom-pack.8e5d34c545ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Drawn Venom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom-pack.7677ac4c2ea1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drawn Venom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/2-drawn-venom-plain.09060b52d12e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -349,8 +349,8 @@ Harmful effects that land on you are drawn off into your axe and carried by its 
 ### Sundered Brew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.2ab1329ef937-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.43c3abda0ff7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.98fdcb523a5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.5fd2d05dd20e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sundered Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-pack.68fbe1a53cf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sundered Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-pack.87b9b1bf3337-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sundered Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-plain.ab8f734d3fab-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -383,7 +383,7 @@ Axes leading Chronos makes the **Timeless Reaver**. [Swap lead to Chronos](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.a88127c61311-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.966a3f059407-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.028623306d83-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hanging Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment-pack.05300f20fc6d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hanging Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment-pack.aadc2bb8709e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hanging Moment, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment-plain.63693e874bad-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -412,7 +412,7 @@ How to use: Throw your axe so it lands on a block or a creature.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.ac5bc375e885-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.a83fb7ada9d7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.de4d5219fc18-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slowing Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet-pack.749ca47c61c2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slowing Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet-pack.b1db39a3fec1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slowing Hatchet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet-plain.115864cc8f43-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -446,8 +446,8 @@ How to use: Throw your axe at a creature.
 ### Growth Rings
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.89f4d9ced932-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.40836ee8c7b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.5def33a4c2cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Growth Rings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings.38c67ad55da9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Growth Rings, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings-pack.f6e9b3668443-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Growth Rings, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings-pack.2dcaf33a5048-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Growth Rings, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/3-growth-rings-plain.4a2a4e04db44-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -475,7 +475,7 @@ Axes leading Crafting makes the **Forged Reaver**. [Swap lead to Crafting](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.54fd638dda6c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.dde19dc245d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.2a69ca7d3a08-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Salvage Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-pack.8c902a6f3c88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Salvage Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-pack.23a832a605e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Salvage Sunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-plain.09e3bc54f63c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -526,8 +526,8 @@ How to use: Left-click the air while your thrown axe is away, with a log in your
 ### Honed Bit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.474a74d1c9f0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.3aea2ad577a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.48198bb20dee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.5654de77d815-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Honed Bit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-pack.5ffef38f26db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Honed Bit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-pack.e2cf1dae9125-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Honed Bit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-plain.902d79379858-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -647,8 +647,8 @@ Axes leading Enchanting makes the **Runic Reaver**. [Swap lead to Enchanting](/a
 ### Arcane Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.fdfad46c8785-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.9c20c2c14cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.9edb8534821c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arcane Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge.aff0d472e201-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arcane Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge-pack.588315697f9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arcane Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge-pack.b7052a129859-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arcane Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/1-arcane-edge-plain.19ddefc2fb4f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -771,8 +771,8 @@ How to use: Throw your axe into dirt, sand, gravel or clay.
 ### Uproot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.097cd3e6fef5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.5256150845a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.ff8f55e418b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Uproot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot.4fda547dcbdc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Uproot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot-pack.eb91cefe8b02-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Uproot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot-pack.5eb97387317c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Uproot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/2-uproot-plain.c69e63f35d93-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -837,7 +837,7 @@ Axes leading Golemancy makes the **Clockwork Reaver**. [Swap lead to Golemancy](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.605e180cf1eb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.e848f520aa54-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Echo Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam.4ef29fce2b73-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Echo Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam-pack.7f815794c36e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Echo Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam-pack.226d244eaaff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Echo Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/1-iron-echo-slam-plain.29544de3ef85-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -867,8 +867,8 @@ How to use: Throw your axe with Worldsplitter.
 ### Ironbark Bond
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.1d582e0bf877-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.f7c71b3c43aa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.8fac8400820e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ironbark Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond.b488deeaef56-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ironbark Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond-pack.ae198b7cf270-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ironbark Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond-pack.0670fb2f0ce7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ironbark Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/2-ironbark-bond-plain.92f2abd3332a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -930,7 +930,7 @@ Axes leading Herbalism makes the **Verdant Reaver**. [Swap lead to Herbalism](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.2d12521662de-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.bbadd34f4a46-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.07e2d6de3ddb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Forest Keeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper-pack.69ec9232cfd9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Forest Keeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper-pack.5096dbc6a1fc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Forest Keeper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper-plain.4f5b0752e4e1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -957,7 +957,7 @@ How to use: Fell a natural tree with Timberfall.
 ### Green Sap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Green Sap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap.c1c7438155fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Green Sap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap.50c0a417e75f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Green Sap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap.ecb71516e10a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Green Sap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap-pack.015d2255b85d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Green Sap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/2-green-sap-pack.0f1fe8f3438c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -984,7 +984,7 @@ How to use: Hit a creature with a fully charged axe swing while hurt.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Briar Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft.b9bc54ac50f7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Briar Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft.4c061d6d742b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Briar Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft.b069a51faea0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Briar Haft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft-pack.3c0caf070270-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Briar Haft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft-pack.0e0f7f6b3882-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Briar Haft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/3-briar-haft-plain.6e2249806caf-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1016,7 +1016,7 @@ Axes leading Hunter makes the **Feral Reaver**. [Swap lead to Hunter](/adapt/mut
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.3a641bdc73c1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.486fd5ba8b14-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.5f2a58e70aa4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up-pack.d57b707d181a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up-pack.fe0edcc68adc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up-plain.fd28cfa0457f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1040,7 +1040,7 @@ How to use: Keep landing axe swings and throws.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Culling Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw.bce09c86a6e5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Culling Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw.4ea6fccb5aad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Culling Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw.a3ac32c22e12-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Culling Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw-pack.dca5473f9ee8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Culling Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw-pack.55109438b1ff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Culling Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/2-culling-throw-plain.964be4d4908f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1069,7 +1069,7 @@ How to use: Throw your axe at a badly wounded mob.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.f4a40f9dd68e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.d0f009b3d5ba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.6b3fafe6c946-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brought Low, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-pack.8293c79ba4ad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brought Low, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-pack.e31dc0ec706f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brought Low, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-plain.9f14ceb14a22-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1100,8 +1100,8 @@ Axes leading Kinetics makes the **Kinetic Reaver**. [Swap lead to Kinetics](/ada
 ### Momentum Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.42612db4ce2c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.26db1eb80385-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.2b89af02c147-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Momentum Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw.a0bc9da8ed0a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Momentum Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw-pack.489b86e46d45-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Momentum Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw-pack.4dc590f8b20a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Momentum Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/1-momentum-throw-plain.40461c234484-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1126,8 +1126,8 @@ How to use: Throw with Worldsplitter while sprinting or moving fast.
 ### Timber
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.6caf25f7c72d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.1d5d0342d9c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.ee8225766382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Timber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber.3d1d0c93c0e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Timber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber-pack.6c8292e0e59f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Timber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber-pack.17d64e303339-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Timber, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/2-timber-plain.8c0f4ec93bce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1157,8 +1157,8 @@ How to use: Kill a creature with an axe swing.
 ### Counterweight
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.87614942be7b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.01017166fec0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.7e5d9a6223c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Counterweight" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight.8a524d7f8e34-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Counterweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight-pack.7dc22d3b83b7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Counterweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight-pack.42293b8c1f4f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Counterweight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-kinetics/3-counterweight-plain.2852d9605f36-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1192,7 +1192,7 @@ Axes leading Nether makes the **Infernal Reaver**. [Swap lead to Nether](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Withering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite.81829fae9195-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Withering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite.ae27e919c3d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Bite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite.593900c1c7d9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Withering Bite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite-pack.00aa07b5aaa9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Withering Bite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite-pack.1ae457b54ee6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Withering Bite, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/1-withering-bite-plain.805ba8c30924-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1213,7 +1213,7 @@ Axe hits wither your target and every creature caught in Sundering Cleave. At fu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soulfire Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw.5045d071123d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soulfire Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw.ff3dff30ee1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulfire Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw.f07765252696-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soulfire Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw-pack.628ad42b18ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soulfire Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw-pack.747cf015cc5e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soulfire Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/2-soulfire-throw-plain.ccbb6f3b47f5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1240,7 +1240,7 @@ How to use: Throw your axe with Worldsplitter.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slag Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst.4d19c463bae6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Slag Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst.528f828c5fe5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Slag Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst.d0a327b9b619-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slag Burst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst-pack.d65615c5cf0d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slag Burst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst-pack.e37b25dc587b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slag Burst, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-nether/3-slag-burst-plain.3212d494576c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1315,7 +1315,7 @@ Hurl your axe into an ore vein to mine connected blocks at the tier of your axe.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.7594fac9cf14-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.48461d0dcbca-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quarry Swing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing.56403a3b42f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quarry Swing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing-pack.d47e4bd0e2f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quarry Swing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing-pack.ba84791c181b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quarry Swing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/3-quarry-swing-plain.d42c1955f2e9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1344,7 +1344,7 @@ Axes leading Ranged makes the **Far-Sighted Reaver**. [Swap lead to Ranged](/ada
 ### Ranger's Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ranger's Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet.2aed15d7e4c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ranger's Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet.926c9e9cee83-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ranger's Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet-pack.e28081aeb5aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ranger's Hatchet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/1-rangers-hatchet-plain.2bc8a978d3b5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1369,7 +1369,7 @@ Passive: axes you throw with Worldsplitter (left-click the air with an axe) fly 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.ca94bfc3934e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.9d9f98166b96-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Recoil Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw.0636378a4503-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Recoil Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw-pack.2e98caf979e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recoil Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw-pack.d605ff7637c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Recoil Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/2-recoil-throw-plain.87bbd14083b2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1393,7 +1393,7 @@ Arrows apply Sundering Cleave. Hit fully shredded prey to send a fan of splinter
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.ca8be85f7e71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.5aea9a58d52c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow.17b99c0ac2d5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felling Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow-pack.89beee0f7d6f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felling Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow-pack.9be1811a9812-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Felling Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-ranged/3-felling-blow-plain.d36ee40242f7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1465,7 +1465,7 @@ How to use: Right-click the air at a distant log with an axe.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.0ac1e05c403e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.9c0e6449b0bc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink.d3b9a75b0a44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splitting Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink-pack.d346c6888eb9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splitting Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink-pack.422050f8f188-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splitting Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-rift/3-splitting-blink-plain.e28421603761-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1490,7 +1490,7 @@ Axes leading Seaborne makes the **Tidal Reaver**. [Swap lead to Seaborne](/adapt
 ### Tidebound Axe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.190ea8f000a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidebound Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe.ca6905a3aad8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidebound Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe-pack.1e172ad9d0e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidebound Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/1-tidebound-axe-plain.614532ba649b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1539,7 +1539,7 @@ Hydro Jet cuts through up to eight creatures along your path. Each takes a full 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.14acb37db06c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.4bc674f79c7e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Driftwood Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide.3a7fe88b969b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Driftwood Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide-pack.300fa1526d9d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Driftwood Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide-pack.e79cec7d0775-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Driftwood Hide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/3-driftwood-hide-plain.46d2d2084cec-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1566,7 +1566,7 @@ Axes leading Stealth makes the **Silent Reaver**. [Swap lead to Stealth](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.da050c048b43-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.ea847d43a8e2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silent Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet.852af7e38f78-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silent Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet-pack.7d8d002cb7d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Silent Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet-pack.67da814675f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silent Hatchet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/1-silent-hatchet-plain.4fcb146e602d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1608,7 +1608,7 @@ Sneak and break leaves with an axe. Leaves fall from the branch as you and your 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.ddb03cb5c3a6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.be84e02d214c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blinding Splinter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter.5d9d12b09180-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blinding Splinter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter-pack.d196c8480870-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blinding Splinter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter-pack.8a45345f5e92-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blinding Splinter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/3-blinding-splinter-plain.b92ecf28d657-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1658,7 +1658,7 @@ Passive: when your axe hits a target, up to a few of the side targets Sundering 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.9d148c6474fd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.b1f08adaa5ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Axe Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte.4088d05b4cec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Axe Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte-pack.d0ce44ea0820-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Axe Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte-pack.f28d6fc08166-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Axe Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/2-axe-riposte-plain.60aff6c3c65a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1683,7 +1683,7 @@ Counter with an axe after blocking to strip armor. A critical axe hit also opens
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.01f8829c8998-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.ea7d8f7d5537-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Flowing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe.fc073a48c28b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Flowing Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe-pack.6798dded82c2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Flowing Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe-pack.65cfa52478e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Flowing Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-swords/3-flowing-axe-plain.9ed83072ea60-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1710,8 +1710,8 @@ Axes leading Taming makes the **Wild Reaver**. [Swap lead to Taming](/adapt/muta
 ### Fetch the Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.65d3374d2c2a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.e165766eb982-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.878d50701e6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fetch the Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet.7ae02df1158c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fetch the Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet-pack.77f7a171ba15-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fetch the Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet-pack.dc0c53752454-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fetch the Hatchet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/1-fetch-the-hatchet-plain.a38716e258f0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1735,8 +1735,8 @@ An idle wolf fetches your thrown axe and the others chase what it hit. With Sund
 ### Launch and Snap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.ea992081ee34-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.7c19a5c6a9d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.0c8e2cb43573-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Launch and Snap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap.5d85c3f50359-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Launch and Snap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap-pack.3fcc22bdc4a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Launch and Snap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap-pack.5373003b0b9e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Launch and Snap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/2-launch-and-snap-plain.d8659975b2ef-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1763,8 +1763,8 @@ Pets leap at creatures thrown by Ground Smash. A bite on a shredded mob pins it,
 ### Bark Coat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.5b81ecf33980-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.96608047e5b7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.f6e153fe117d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bark Coat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat.cd9b655527b9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bark Coat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat-pack.bfee5d989e3a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bark Coat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat-pack.ef93f90dee49-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bark Coat, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-taming/3-bark-coat-plain.69bb6a214564-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1796,7 +1796,7 @@ Axes leading TragOul makes the **Sanguine Reaver**. [Swap lead to TragOul](/adap
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.7f51932829fe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.03ad5902a330-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave.c0ef727a62fc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave-pack.f79c798f01cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave-pack.c4247683785d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/1-blood-cleave-plain.a2f41c335716-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1844,8 +1844,8 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 ### Bone Bark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.2efa70c61c8d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.27cf09cfc11a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.28be190ae400-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Bark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark.0f4363fcedd3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Bark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark-pack.7ed1f42ac933-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Bark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark-pack.f735b2941787-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Bark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/3-bone-bark-plain.5bb3a1bb05c5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1914,7 +1914,7 @@ Passive: for a few seconds after you throw an axe with Worldsplitter (left-click
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splinter Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles.1d32cb92e40f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splinter Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles.611fb0c715f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splinter Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles.4fd520726abb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splinter Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles-pack.e91ef4e639fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splinter Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles-pack.ddb0faf430f9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splinter Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-unarmed/3-splinter-knuckles-plain.ef17ad9910e7-pov.webm" muted loop playsinline controls preload="none"></video>

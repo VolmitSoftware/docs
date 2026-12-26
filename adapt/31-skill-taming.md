@@ -27,7 +27,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/taming/level_up.64a796fa4db8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/taming/level_up.6e0603a25af3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/taming/level_up-pack.22d6f4335c69-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/taming/level_up-plain.485ccfac9a0f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -55,7 +55,7 @@ Pet presets are all supported pets, wolves, cats, or equines (horses, donkeys, m
 ### Tame Health (`tame-health`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.2f90b510e1a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.04bd0db29983-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Health, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health-pack.1b18815d7f5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tame Health, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health-plain.90bec7f8f5fa-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -98,7 +98,7 @@ While you are online, every animal you own gets the attack-damage scalar.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.4a0934adfb84-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.af87082447ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.686c36d7d2f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Regeneration, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration-pack.641b34971126-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tame Regeneration, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration-pack.e03bed438e0b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tame Regeneration, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration-plain.93db300febe2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -118,7 +118,7 @@ When one of your pets takes damage, it heals `regenBase` plus level percent squa
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.3bdcecbd0442-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.5bd6684969c7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.763f0385ca82-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Leader Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura-pack.eb373e8240d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Leader Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura-pack.3f10c042a66e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Leader Aura, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura-plain.ec96921cf7dc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -170,8 +170,8 @@ Sneak-right-click with a lead in the main hand to teleport the nearest owned pet
 ### Shared Pain (`tame-shared-pain`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.586b23592efa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.aa8d8cc160a3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.07a2f6fe9974-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain.7eadcc8cb01f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain-pack.ba40d282bb2f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain-pack.b09386af5912-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Pain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/shared_pain-plain.7cf9d77f7384-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -198,7 +198,7 @@ A share of the damage that would reach you after armor is split across nearby pe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.30b217ff5591-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.1f3c3fcc1a27-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.71f0fde0a29c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mounted Tactics, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics-pack.de80720220b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mounted Tactics, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics-pack.f11bfa4d48dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mounted Tactics, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics-plain.d99c3426afc4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -268,7 +268,7 @@ Idle tamed wolves path to a drop, pick it up within 1.5 blocks, return to within
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.a03e2d331a83-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.f51294d11f06-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.9a92d5964109-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Alpha&#x27;s Command, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command-pack.b914a8fb360e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Alpha&#x27;s Command, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command-pack.619ded211afb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Alpha&#x27;s Command, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command-plain.6af813cbcd67-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -295,7 +295,7 @@ With a bone in the main hand, sneak-left-click or sneak-melee to mark a target; 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.2814cca66dbe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.4257203d065e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.35ef93e8adf1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Guardian Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct-pack.353a41fd56d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guardian Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct-pack.317e8d1c563c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Guardian Instinct, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct-plain.9ea10d22b81d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -324,7 +324,7 @@ A nearby pet can intercept an incoming projectile, lunge toward you, take the sh
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.92074c80443e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.86a91965fa91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.b50caa9e3f9e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stable Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand-pack.95806880e96a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stable Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand-pack.979c2ce78579-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stable Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand-plain.5aaaa268bde6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -368,8 +368,8 @@ Right-click an untamed animal with its taming food to roll an instant tame that 
 ### Battle Bond (`tame-battle-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.803b3cd4514b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.c8b6256d7524-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.0717461c0199-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Battle Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond.c1ec8b9a9992-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Battle Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond-pack.6ec1d7d63a99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Battle Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond-pack.c6dc4abbf9cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Battle Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/battle_bond-plain.454bd089d3d2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -394,7 +394,7 @@ When one of your pets lands a kill, you and nearby owned pets gain Speed, Regene
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.5bce06591e8a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.139242bd9bfc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.42e21fec9929-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Last Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath-pack.f2cade279de7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Last Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath-pack.d6b780ad4953-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Last Breath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath-plain.f01859fbec06-pov.webm" muted loop playsinline controls preload="none"></video>

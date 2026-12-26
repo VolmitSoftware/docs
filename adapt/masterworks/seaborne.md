@@ -34,7 +34,7 @@ Each mastery costs **20 Seaborne knowledge**. Its learned members share one powe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deepdiver" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver.7c33dfff1b2f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deepdiver" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver.318d0e50f597-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deepdiver" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver.062d6fc7b67f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deepdiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-pack.1ce3d8e377f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deepdiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-pack.d11d1cc7842b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deepdiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-plain.eb430d3a9afe-pov.webm" muted loop playsinline controls preload="none"></video>

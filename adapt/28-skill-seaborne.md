@@ -372,8 +372,8 @@ In water, while swimming, or with rain falling on the player, Regeneration is ap
 ### Storm Strike (`seaborne-storm-strike`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.7d264a891f21-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.86c3bd4e8ce0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.c92209b31101-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Storm Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike.3e6a8e7e9fd5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Storm Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike-pack.facb2ec8531a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Storm Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike-pack.05d5908821fe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Storm Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/storm_strike-plain.75176f0da1f4-pov.webm" muted loop playsinline controls preload="none"></video>

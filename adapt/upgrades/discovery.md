@@ -64,7 +64,7 @@ Craft it from a book, an empty map and a compass (shapeless). Right-click it to 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.f7b60a9d19e6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.2524fe4006c1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.3c7c150df00c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.cd05c9725e60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.3a446e60b1bb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unity Prime, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-plain.d0bc0232d6ae-pov.webm" muted loop playsinline controls preload="none"></video>
