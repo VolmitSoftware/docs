@@ -15,7 +15,7 @@ These upgrades are available only after you mutate Seaborne (see [Mutations](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.206d3c9f93c6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e8b1bbc22736-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.755c50a33444-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.4c28b0e0ea91-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.0adeb5ee9942-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Leviathan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-plain.70f82285bc74-pov.webm" muted loop playsinline controls preload="none"></video>

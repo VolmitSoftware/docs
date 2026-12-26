@@ -33,7 +33,7 @@ Each mastery costs **20 Taming knowledge**. Its learned members share one power 
 ### Pack Strength
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.798e475f7d8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.ba98e405d637-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.fe073f5acde9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-pack.c8ea3cd56671-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-pack.6c962d7d3f02-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -48,7 +48,7 @@ The leader aura passes from pet to pet within 8 blocks of each other.
 ### Whistle Call
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.bf7338c8acbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.e6f1ab4eb8de-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.a582c881c917-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Whistle Call, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-pack.c8ac3928d7c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Whistle Call, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-pack.7a3fa9b051dc-observer.webm" muted loop playsinline controls preload="none"></video>

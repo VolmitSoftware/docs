@@ -14,7 +14,7 @@ Chronos gains XP from movement, sleep, Speed effects, and survival time. Carryin
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up.8b489c0a4b5f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up.9046dd415d1d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up-pack.201bd0ca9573-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up-plain.d4e696d8f403-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -46,7 +46,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Time in a Bottle (`chronos-time-bottle`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.ff64192f89e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.1b6c858ca3b7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Time in a Bottle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-pack.8ee7c08ee892-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Time in a Bottle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-plain.a65012e64305-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -379,7 +379,7 @@ Arrows, snowballs, eggs and ender pearls echo once after a delay at reduced velo
 **Side view**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.0157fd50f5f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.45f1e3cef59f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.5d12597fcc36-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-pack.7ef1804c2b51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-pack.06b23a71e918-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -396,7 +396,7 @@ Arrows, snowballs, eggs and ender pearls echo once after a delay at reduced velo
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.e6da8f60cd0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.377bd5b0f5ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.edc89b796c50-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stasis Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-pack.4ca6aea5a316-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stasis Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-pack.797f687d5122-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -437,7 +437,7 @@ Enemies in the bubble, other players included where PvP is allowed, take 25% mor
 ### Rewind (`chronos-rewind`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.38c0e27ddf7c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.d1bef52f5642-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rewind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind-pack.f7b967c44a71-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rewind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind-plain.c369c95aa6fb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -518,7 +518,7 @@ Beneficial potion effects applied to the player gain extra duration. At max leve
 ### Accelerate (`chronos-accelerate`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.7d41314bcfd9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.a8d350a1d59f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Accelerate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-pack.8560310babc9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Accelerate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-plain.61e1d0e14af8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -583,8 +583,8 @@ Personal controls include Death-save priority: First, Normal, or Last. Only one 
 ### Pocket Watch (`chronos-pocket-watch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.0b65c061ef4d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.afe4ea261587-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.5aad122826aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.f54170ab7eb7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-pack.beec4b9f69e6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pocket Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-pack.6d46abc772f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pocket Watch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-plain.5026e0760a1d-pov.webm" muted loop playsinline controls preload="none"></video>

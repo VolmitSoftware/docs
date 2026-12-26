@@ -22,7 +22,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up.6d6f4154ef97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up.bb4051f3b9eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up-pack.52052e2b8bd3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up-plain.72700080cf1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

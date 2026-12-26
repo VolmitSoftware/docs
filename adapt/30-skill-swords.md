@@ -171,7 +171,7 @@ Blocking a hit with a raised shield in either hand arms a riposte; the window st
 ### Crimson Cyclone (`sword-crimson-cyclone`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.a729beb15bab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.8c5a42cef09f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.d6d846ea9ce8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.9d7607a5dd5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.0441b56a0613-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -287,7 +287,7 @@ While exactly one hostile mob or player is inside the engage radius, sword damag
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.429551a581f1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.becf861c49fa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.057195ec8495-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Whetstone Ritual, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-pack.3a476998915d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Whetstone Ritual, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-pack.748782336152-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Whetstone Ritual, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-plain.50b84dac049b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -335,7 +335,7 @@ A kill with a sword in the main hand grants Absorption, and a later kill never r
 ### Hamstring (`sword-hamstring`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.19cc3c1f9e8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.7a0a1ccf5dff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.3ef9d0d70fbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.ad8171a5ee30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.12f76a327bda-observer.webm" muted loop playsinline controls preload="none"></video>

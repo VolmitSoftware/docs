@@ -45,7 +45,7 @@ Grindstone Recovery saves the highest-level enchantment.
 ### Soulwright
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulwright" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright.b93982d6ead7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulwright" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright.53f99aa05ff8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soulwright, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright-pack.40b953fa53ef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soulwright, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright-plain.0f0975771e65-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

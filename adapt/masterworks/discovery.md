@@ -21,7 +21,7 @@ Max out the Field Notes bonus for a species to mark it as Studied. Insight reads
 Open [Discovery](/adapt/18-skill-discovery) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Naturalist for free. This permanently closes [mutations involving Discovery](/adapt/mutation-abilities/discovery).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery.35dcc1b0ef9c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery.0fa20e354e4f-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery-pack.e03ba920292c-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery-plain.f6bba0f8a915-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -33,7 +33,7 @@ Each mastery costs **20 Discovery knowledge**. Its learned members share one pow
 ### Field Guide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Guide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide.8d7124f7ed05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Guide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide.36d57733dee9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Guide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide-pack.14724164db31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Guide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide-plain.207dd5075a63-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -57,7 +57,7 @@ Sixth Sense skips structure types Trailblazer already logged.
 ### Scholar
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scholar" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar.c199512e7eba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scholar" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar.99cc7fbc4827-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scholar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar-pack.f98cb9e66a88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scholar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar-plain.2e45760fb6ba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

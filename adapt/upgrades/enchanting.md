@@ -49,7 +49,7 @@ Take a result from a grindstone to pull one enchantment of the ground item onto 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.478b447e4e93-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.8c5a01a4f9f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.6cb49b955cc1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.eb417af001f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.859478497ca7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fate Weaver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-plain.ee22924ddce7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -76,8 +76,8 @@ Sneak and right-click an enchanting table, or right-click while sneaking and loo
 ### Soulforged (`upgraded-enchanting-soulforged`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.2bda62bb4ce6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.dc600dc625e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.0292f59cfa76-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.89c9afce39c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soulforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-pack.f1b0d5a19545-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soulforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-pack.62bfbab6e8fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soulforged, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-plain.b384abf56b2c-pov.webm" muted loop playsinline controls preload="none"></video>

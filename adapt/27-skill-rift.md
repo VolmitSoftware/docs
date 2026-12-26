@@ -32,7 +32,7 @@ Anti-Levitation, Rift Visage, and Inflated Pocket Dimension are permanent. The m
 ### Rift Resistance (`rift-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.d20eec625417-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.c15c888e2a62-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.d25eb3c7cc8c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-pack.7e41ece97aec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-pack.faf2992d0237-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -54,7 +54,7 @@ Right-clicking air with an eye of ender or an ender pearl in the main hand grant
 ### Remote Access (`rift-access`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.ef2b5e774517-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.770334325af0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Remote Access, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-pack.11e4e55c0ed1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Remote Access, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-plain.073913a2c5c1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -165,7 +165,7 @@ Range is `baseDistance + (levelPercent * distanceFactor)`. Self-damage is `pearl
 ### Anti-Levitation (`rift-descent`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.d7968ea128bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.fecef4066132-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.46d63feaee9a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Anti-Levitation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-pack.f9cee80fe084-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Anti-Levitation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-pack.8ba014f030e5-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -234,7 +234,7 @@ The health cost does not knock the affected player back.
 ### Inflated Pocket Dimension (`rift-inflated-pocket-dimension`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.deb2e511ca1e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.914eafa3e41c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Inflated Pocket Dimension, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-pack.7fb92295e609-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Inflated Pocket Dimension, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-plain.90ef11276fb3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -256,7 +256,7 @@ Personal controls: Pull on click (on/off); Refill building stack (on/off); Store
 ### Void Magnet (`rift-void-magnet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.f6378cac65dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.989e0aeba7cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.0738787766d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-pack.acc2f2e6b366-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-pack.69db176f92f8-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -318,7 +318,7 @@ Personal controls: Death-save priority (First/Normal/Last); Plain pearl reserve 
 ### Pearl Rebound (`rift-pearl-rebound`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.1f32f677a6de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.6ef9d467e260-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.bd157cb1cda2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.b86a2eb87fe9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.576f6ed3effb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -345,7 +345,7 @@ Personal controls: Pearl rebound (on/off); Pearl damage reduction (on/off); Requ
 ### Rift Conduit (`rift-conduit`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.56986722fe11-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.d198c92e31f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Conduit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-pack.0303fcce009b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Conduit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-plain.f5ac185bf76e-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -77,7 +77,7 @@ Personal controls: Require sneak to throw (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.1ea16f208a52-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.21c964375ba9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.b00a560dc251-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fire Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist-pack.cd683fd11fe4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fire Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist-pack.07c688b46464-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fire Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist-plain.10715520c708-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -98,7 +98,7 @@ Each burn tick is cancelled with chance `fireResistBase + fireResistFactor * lev
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.f8081dda05af-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.6f3c8231edde-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Walker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker-pack.0e120c2c0484-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Lava Walker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker-plain.d412c0955536-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -125,7 +125,7 @@ Personal controls: Sneak to drop through (on/off); Food reserve (No reserve/Keep
 ### Ghast Ward (`nether-ghast-ward`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.9b16b0fbee14-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.7b44d0f89b9c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.0a20ee691932-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghast Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward-pack.8f8bf9bc9e07-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghast Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward-pack.fc7b5a9fdf29-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -187,7 +187,7 @@ Taking damage from fire, lava, or standing on magma blocks, or hitting a burning
 ### Piglin Broker (`nether-piglin-broker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.837e1b6ea439-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.b64249de67f1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Piglin Broker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker-pack.b4c02612cf50-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Piglin Broker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker-plain.e8721ef0fa6c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -242,7 +242,7 @@ Personal controls: Soul-surface slow immunity (on/off); Mastery speed burst (on/
 ### Magma Skin (`nether-magma-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.6c56daca819a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.b610d1228860-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Magma Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin-pack.1144d2bb1cd0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Magma Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin-plain.8b2f537b0f96-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -296,7 +296,7 @@ Personal controls: Mining assistance (on/off); Bonus drops (on/off).
 ### Strider Bond (`nether-strider-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.a80f9b87f3a6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.3d183470748a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.d2796497073b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.613a0e425d46-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.5086c7af71b4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>

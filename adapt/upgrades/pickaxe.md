@@ -15,7 +15,7 @@ These upgrades are available only after you mutate Pickaxes (see [Mutations](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.cd8a5d82d752-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.a6ff0cd04911-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.0e8d5ecc14a9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Motherlode, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode-pack.5f5c1d7e0ed9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Motherlode, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode-pack.552896487bd3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Motherlode, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode-plain.3be07588c6b0-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -281,7 +281,7 @@ Bare-hand hits deal flat bonus damage. Punching dirt, sand, leaves, or any block
 ### Grapple (`unarmed-grapple`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.b77b442a686c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.d97538b5ea01-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Grapple" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple.72de3c12fcf6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grapple, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple-pack.0a48142857aa-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grapple, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/grapple-pack.8fe33f9e2320-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>

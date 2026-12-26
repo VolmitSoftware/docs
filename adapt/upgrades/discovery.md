@@ -63,7 +63,7 @@ Craft it from a book, an empty map and a compass (shapeless). Right-click it to 
 ### Unity Prime (`upgraded-discovery-unity-prime`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.f7b60a9d19e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.4b792fb24121-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.3c7c150df00c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.cd05c9725e60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.3a446e60b1bb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -92,7 +92,7 @@ At every level it also runs World Armor at level 3 and Better Mending at level 6
 ### Explorer's Luck (`upgraded-discovery-explorers-luck`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.255846cb362d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.4433fbf3b981-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Explorer&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-pack.72ee08792d4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Explorer&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-plain.bf616d424c04-pov.webm" muted loop playsinline controls preload="none"></video>

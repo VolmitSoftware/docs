@@ -16,7 +16,7 @@ Rain counts as wet only where rain actually falls on the player: during a storm,
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/seaborne/level_up.3570893926e4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/seaborne/level_up.15655f571453-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/seaborne/level_up-pack.17b2e2bb7cc4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/seaborne/level_up-plain.d5e58b7308ae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -28,7 +28,7 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 ### Organic Oxygen Tank (`seaborne-oxygen`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.9e04fc19ec4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.2ec48f7fceb9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Organic Oxygen Tank, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen-pack.b6f457756972-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Organic Oxygen Tank, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen-plain.cbfcae87c2a9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -48,7 +48,7 @@ Passive oxygen bonus is `level * airPerLevelTics / 75`, clamped to 1, and 1 is a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.43c8808eca7c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.bf0a2225161b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dolphin&#x27;s Grace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed-pack.212ca0cdf788-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dolphin&#x27;s Grace, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed-plain.072f5a6d69df-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -165,7 +165,7 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 ### Tidal Ward (`seaborne-pressure-diver`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.4ddfa645f5b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.5a009a776a29-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.b68d359c1ada-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidal Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver-pack.c82b29f8de5c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tidal Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver-pack.b83fe3a92635-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -242,7 +242,7 @@ Personal controls: Container outlines (on/off); Outlined containers (All treasur
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.9c1b0976f336-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.aadad23dbfdf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.16567f5d824a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ink Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil-pack.e970f590cc18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ink Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil-pack.3bafb014bdc6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ink Veil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil-plain.5d96f751cf99-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -323,7 +323,7 @@ Personal controls: Attract fish (on/off); Animal combat assistance (on/off); Fis
 ### Hydro Jet (`seaborne-hydro-jet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.43393c069d36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.530ec58317d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hydro Jet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet-pack.55a2d7e0f75e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hydro Jet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet-plain.be1f9f2b77f2-pov.webm" muted loop playsinline controls preload="none"></video>

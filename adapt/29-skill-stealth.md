@@ -118,7 +118,7 @@ Use the personal controls to toggle automatic steps up and down or set maximum s
 ### Item Snatch (`stealth-snatch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.09941ad30de2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.861510cff61f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Item Snatch" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch.d968de2444c3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Item Snatch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch-pack.dcb788e7efc1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Item Snatch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/snatch-pack.065fdd150658-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -160,7 +160,7 @@ While you are alive and not being hit, a bonus armor buffer refills; the next hi
 ### Stealth Vision (`stealth-vision`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.3c1e631252e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.5aeb9d3ba4f0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.344fb7b1324c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stealth Vision, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision-pack.52b433e1a9b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stealth Vision, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision-plain.b1ef6fac2483-pov.webm" muted loop playsinline controls preload="none"></video>

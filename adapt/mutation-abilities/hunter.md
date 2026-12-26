@@ -51,7 +51,7 @@ How to use: Look at a creature and air dash.
 ### Run Down
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Run Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down.c9530ae63570-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Run Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down.743723d53535-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Run Down" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down.669df97b864b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Run Down, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down-pack.f41163965c8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Run Down, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/2-run-down-pack.47fcb795e17b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -103,7 +103,7 @@ Hunter leading Architect makes the **Stonewrought Predator**. [Swap lead to Arch
 ### Snap Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snap Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover.57fc6f2fdbfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snap Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover.644cc93f2b3a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snap Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover.9984e6ed0521-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snap Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover-pack.7f1141c8bbcc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Snap Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/1-snap-cover-pack.9dee8d88d8f9-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -129,8 +129,8 @@ How to use: Get hit by a shot from a mob or player.
 ### Killing Pen
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.a2e71c80867a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.e712bc42e5e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.ada51a653ac0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Killing Pen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen.40843cfd110b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Killing Pen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen-pack.809aec96fc82-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Killing Pen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen-pack.d3f36e1546e7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Killing Pen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/2-killing-pen-plain.16f997f4f125-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -200,7 +200,7 @@ Hunter leading Axes makes the **Cleaving Predator**. [Swap lead to Axes](/adapt/
 ### Deadfall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deadfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall.3be03406351b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deadfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall.dea21dcb7ab0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deadfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall.6c2387ac813b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deadfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall-pack.5fce360e1cc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deadfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/1-deadfall-pack.4246fbb8c3e6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -235,7 +235,7 @@ How to use: Fell a natural tree with Timberfall while a hostile mob stands ahead
 ### Marking Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw.fc5399cc2f2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw.0419c25cdefe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw.d35510a514f0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marking Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw-pack.f999b28390ab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marking Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/2-marking-throw-pack.441a1ddccb2e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -257,7 +257,7 @@ How to use: Throw your axe with Worldsplitter and hit a creature.
 ### Wild Turn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.1f9c9fad4cba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.e015c55b2d28-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wild Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn.14f162775a8b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wild Turn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn-pack.fcc3bbb98c25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wild Turn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-axes/3-wild-turn-pack.afd3ee74ddd4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -288,7 +288,7 @@ Hunter leading Blocking makes the **Shielded Predator**. [Swap lead to Blocking]
 ### Cornered Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.79c4101397cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.98451201b4ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cornered Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry.287493f18add-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cornered Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry-pack.c3f9a2d45f23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cornered Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/1-cornered-quarry-pack.35ba8a698a33-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -313,7 +313,7 @@ With a shield in your off hand, front hits from the creature you are ramping are
 ### Braced Fury
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.db4fcc58574f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.ed6ba79e0cc4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Braced Fury" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury.af9d12411fe7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Braced Fury, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury-pack.cc2eb706ea86-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Braced Fury, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/2-braced-fury-pack.1eca5383eb0b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -363,7 +363,7 @@ Hunter leading Brewing makes the **Distilled Predator**. [Swap lead to Brewing](
 ### Marked Dose
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marked Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose.23804c669009-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marked Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose.3eaff35a8850-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marked Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose.e755ed335ced-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marked Dose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose-pack.ce6915f913c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marked Dose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-brewing/1-marked-dose-pack.db794647aeda-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -445,7 +445,7 @@ Hunter leading Chronos makes the **Timeless Predator**. [Swap lead to Chronos](/
 ### Wound Clock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wound Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock.954f18db2656-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wound Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock.269cac30e92b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wound Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock.df60f6aff4eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wound Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock-pack.5a748ad94276-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wound Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/1-wound-clock-pack.afa6e2939aa8-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -473,7 +473,7 @@ How to use: Throw a Frozen Moment field, then hit each creature inside it once.
 ### Reprise
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.4b389e4ba154-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.546e952b443e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reprise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise.f92ae90fa6d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reprise, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise-pack.62109a13a3e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reprise, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/2-reprise-pack.c95163c9e300-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -499,7 +499,7 @@ How to use: Kill creatures at full Apex Predator ramp, then rewind with Second C
 ### Slow Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.86b3a0b0b86c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.fe9536d14638-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slow Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood.bef6a21494c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slow Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood-pack.85cc7ea77e98-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slow Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-chronos/3-slow-blood-pack.29c093d81451-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -572,7 +572,7 @@ Hunter's Luck from a hit also raises your Masterwork rolls for a few minutes: ge
 ### Honed Focus
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.3878f7970c25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.415afa30fe13-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Honed Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus.d1a23bfbb501-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Honed Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus-pack.63c7439e1f72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Honed Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/3-honed-focus-pack.cba028e4431e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -621,7 +621,7 @@ Omniscience points out the biggest wild game near you: a ravager, warden or elde
 ### First Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of First Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy.bb0a00ff46f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of First Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy.cefcde5c00df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of First Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy-pack.1cce656a34d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of First Trophy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/2-first-trophy-plain.8fe0594993a8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -638,7 +638,7 @@ Passive: the first time you kill each kind of mob (the kill Explorer's Luck rewa
 ### Snare Alarm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.9b71cb8ab5b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.f35d80d7db5c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snare Alarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm.b203a8d1ed30-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snare Alarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm-pack.da7fd2254768-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Snare Alarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/3-snare-alarm-pack.470f1d1fadf4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -665,7 +665,7 @@ Hunter leading Enchanting makes the **Runic Predator**. [Swap lead to Enchanting
 ### Enchanted Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.0b3501ee80cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.f9d53e82e581-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Enchanted Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry.07e3d2eb842e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Enchanted Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry-pack.85149b207292-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Enchanted Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/1-enchanted-quarry-pack.69a552546669-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -685,7 +685,7 @@ Passive: killing a mob on your blood trail that wears or holds enchanted gear ma
 ### Trophy Tome
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.828eab166392-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.dba28f90b53d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trophy Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome.232f750148d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome-pack.020b53602f65-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trophy Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/2-trophy-tome-pack.79109e55cc26-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -707,7 +707,7 @@ A clean kill of big game, from hoglins and ghasts to ravagers, can leave an ench
 ### Rune Trail
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.ddb33859d107-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.8be380533bdb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rune Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail.eeaa940264bd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rune Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail-pack.f247e0395734-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rune Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-enchanting/3-rune-trail-pack.c77229722704-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -826,7 +826,7 @@ Hunter leading Golemancy makes the **Clockwork Predator**. [Swap lead to Goleman
 ### Shared Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.62376a68d4c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.24cda5ac2b8e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shared Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct.28eb97929639-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct-pack.cde9a0db8b3a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/1-shared-instinct-pack.e12cd460147c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -848,7 +848,7 @@ Passive: when a hit you take sets off Blood Frenzy, your golems near you get Str
 ### Gatherer Spoils
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.ad03201e929c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.c166eb2c450f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gatherer Spoils" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils.dd395dfd7f08-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gatherer Spoils, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils-pack.20947405fa9f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gatherer Spoils, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/2-gatherer-spoils-pack.bb0341673592-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -868,7 +868,7 @@ Passive: when you kill a mob and its drops do not all fit in your inventory, the
 ### Iron Adrenaline
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline.7a0cf07baef0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline.12d62d5cff7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Adrenaline, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline-pack.bcb450bd115a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Adrenaline, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-golemancy/3-iron-adrenaline-plain.f24f5de42e93-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -952,7 +952,7 @@ While Wildgrowth's aura runs, hostile mobs near you that stand on or beside plan
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.443558bf3064-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.effd950a47cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Larder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder.2c94072beb51-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Larder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder-pack.77caaedb6d0c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Larder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder-pack.c7e8c8107a1b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Larder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/3-hunters-larder-plain.9d64f5be33ec-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1151,7 +1151,7 @@ Passive: once you have killed enough mobs that came out of one spawner, breaking
 ### Stone Trail
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.edbcf3678220-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.cc7f78cd3fd1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.af31ba8790bf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stone Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-pack.c3457240b533-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stone Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-pack.68579ef22c71-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1173,7 +1173,7 @@ Passive: when the nearest mob on your blood trail is hidden from you behind a fe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.6703e329dc6a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.c285154de111-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.ec454af9e197-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hard Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide-pack.022dee860e67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hard Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide-pack.73ea8e170573-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hard Hide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide-plain.16acd8b8f915-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1198,7 +1198,7 @@ Hunter leading Ranged makes the **Far-Sighted Predator**. [Swap lead to Ranged](
 ### Called Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Called Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/1-called-shot.c9c69d61cb5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Called Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/1-called-shot.44b13e1f34fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Called Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/1-called-shot-pack.1b3f40de4643-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Called Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/1-called-shot-plain.4852ced175ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1277,7 +1277,7 @@ Hunter leading Rift makes the **Rifted Predator**. [Swap lead to Rift](/adapt/mu
 ### Pearl Yank
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.ecd901053458-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.6c136021d534-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pearl Yank" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank.e023a91162fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pearl Yank, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank-pack.2cb31d89e669-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pearl Yank, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/1-pearl-yank-pack.842a460d471c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1347,8 +1347,8 @@ Hunter leading Seaborne makes the **Tidal Predator**. [Swap lead to Seaborne](/a
 ### Blood in the Water
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.2be9e0bc3f82-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.3c7b8436e4c1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.3ced3181ff05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood in the Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water.75e00de52fa2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood in the Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water-pack.f0120c9c345f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood in the Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water-pack.3b3a8a670a2a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood in the Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/1-blood-in-the-water-plain.f9b919551683-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1370,7 +1370,7 @@ Passive: when you hit a mob on your blood trail while it is in water, nearby dol
 ### Shark Burst
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.71e718ae3aaa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.99e1293282e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shark Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst.229fa38155ae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shark Burst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst-pack.8241e84efa41-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shark Burst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-seaborne/2-shark-burst-pack.1518bcce1cdb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1420,7 +1420,7 @@ Hunter leading Stealth makes the **Silent Predator**. [Swap lead to Stealth](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.38ad09cda6b5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.2bd2eedafc60-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.cae4edee9bd8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ambush Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct-pack.e1fb3b35ae42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ambush Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct-pack.e7eb66376b1e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ambush Instinct, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct-plain.0eb9331de248-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1462,7 +1462,7 @@ Passive: when a hit you take sets off Blood Frenzy and you carry gunpowder, one 
 ### Shadow Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.c0a8b5ef5ff1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.fc9fe98eb2aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shadow Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend.ee6b7d907d55-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shadow Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend-pack.89cc9dd25895-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shadow Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/3-shadow-mend-pack.ca4e9f92c7e3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1488,7 +1488,7 @@ Hunter leading Swords makes the **Bladed Predator**. [Swap lead to Swords](/adap
 ### Patient Kill
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.e8ca5a90e545-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.44d04a9c546f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Patient Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill.12fe2313b7a7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Patient Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill-pack.1b37e75f2645-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Patient Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/1-patient-kill-pack.a82446e11123-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1531,7 +1531,7 @@ Passive: when you sprint and hit a target on your blood trail with a sword, you 
 ### Desperate Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.2214e9ca97f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.94f035520793-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Desperate Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed.64ac16f93742-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Desperate Bleed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed-pack.9f6545e6913f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Desperate Bleed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/3-desperate-bleed-pack.cb0b9ee988f3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1557,7 +1557,7 @@ Hunter leading Taming makes the **Wild Predator**. [Swap lead to Taming](/adapt/
 ### Pack Hunt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt.8b1ebc5933ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt.6aa411f8ebe7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt.0ee710dea94c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Hunt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt-pack.a1fd6c246f0a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Hunt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/1-pack-hunt-pack.3878b30d9a80-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1605,7 +1605,7 @@ Passive: when a hit you take sets off Blood Frenzy, your pets near you get Speed
 ### Trophy Treats
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats.da9ed1c3c82d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Treats" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats.7626b3f3d77c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Treats, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats-pack.a7b1008b9238-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Treats, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-taming/3-trophy-treats-plain.9fd2a8516ee0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1630,7 +1630,7 @@ Hunter leading TragOul makes the **Sanguine Predator**. [Swap lead to TragOul](/
 ### Bleeding Kin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.7da6d138f460-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.061f644f3ffb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bleeding Kin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin.869afca51fce-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bleeding Kin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin-pack.f7bc514c5fd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bleeding Kin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/1-bleeding-kin-pack.8da0d3079fee-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1651,7 +1651,7 @@ Passive: each melee hit on a mob on your blood trail also hurts the nearest othe
 ### Bleeding Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.b2bc6da96bd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.7cdd1ad395cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bleeding Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare.2789a04131ef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bleeding Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare-pack.5274f34fccc4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bleeding Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-tragoul/2-bleeding-snare-pack.9aada073b38d-observer.webm" muted loop playsinline controls preload="none"></video>

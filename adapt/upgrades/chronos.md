@@ -14,7 +14,7 @@ These upgrades are available only after you merge Chronos into a mutated skill (
 ### Second Chance (`upgraded-chronos-second-chance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.65b5d9404c00-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.5e3c31b612d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Second Chance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance-pack.34be73b1c4e5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Second Chance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance-plain.b08dd18b779c-observer.webm" muted loop playsinline controls preload="none"></video>

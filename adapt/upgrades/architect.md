@@ -18,13 +18,13 @@ Each Architect upgrade works through the originals it fuses. While you hold the 
 **Overcharge**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-overcharge.54cf2a90a35a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-overcharge.1c03092cfa22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overcharge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-overcharge-pack.c556a57ccaac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overcharge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-overcharge-plain.8950d84254cf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.094f57a23bf4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.2bb872515c9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Master Builder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-pack.aef3c252a000-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Master Builder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-plain.e19833a0712f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -69,7 +69,7 @@ Personal controls: Chalk fill shape (Outline/Solid/Wall), Overcharge (On/Off).
 **Overcharge**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-overcharge.1f633fc55081-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-overcharge.943b2221daa4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overcharge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-overcharge-pack.36b55c127fa1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overcharge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-overcharge-plain.448c7b39be55-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

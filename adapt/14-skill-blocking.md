@@ -50,7 +50,7 @@ Damage to another entity also runs the normal PvP and PvE checks.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.2143439b7ee1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.c687874ba40a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Multi-Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor.c109636c250d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Multi-Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor-pack.c76eaead58a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Multi-Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor-pack.4e7cf764ffca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Multi-Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/multiarmor-plain.566a6fa774a5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -138,8 +138,8 @@ Each hit blocked with a shield adds a counter stack. A later incoming hit can sp
 ### Bastion Stance (`blocking-bastion-stance`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.d8e880d4c694-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.f7d77a3b2bb3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.776c81fa4216-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance.0ecb8c95e4bf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bastion Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance-pack.9a7ad557a6b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bastion Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance-pack.175c3fbb2ff8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bastion Stance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bastion_stance-plain.b32722d6a62b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -240,7 +240,7 @@ With a shield in the off hand and not on cooldown, sprint, jump, and strike whil
 ### Shield Wall (`blocking-shield-wall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.a30e685d7d81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.9699a86ae4d9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shield Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall.e9de77fd464b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shield Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall-pack.38aa10f81fd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shield Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shield_wall-pack.aa9567835013-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -267,7 +267,7 @@ While blocking, projectile damage to players behind the shield is reduced for bl
 ### Perfect Guard (`blocking-perfect-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.ec19279b3b6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.9d7c59edefa3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Perfect Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard.18bfebecf68c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Perfect Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard-pack.c435347bb75e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Perfect Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/perfect_guard-pack.b64b8d3b48aa-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -321,7 +321,7 @@ When a blocked hit spends shield durability, a roll may repair the shield first,
 ### Shieldbearer's Resolve (`blocking-shieldbearers-resolve`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.b7cbb51f946a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.072f0b60046a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shieldbearer&#x27;s Resolve" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve.beed75700d19-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shieldbearer&#x27;s Resolve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve-pack.17077d8c909d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shieldbearer&#x27;s Resolve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/shieldbearers_resolve-pack.2851d9efdb38-observer.webm" muted loop playsinline controls preload="none"></video>

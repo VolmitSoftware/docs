@@ -48,7 +48,7 @@ Hold a flower to apply Growth Aura where you look, up to five blocks away.
 ### Field Hand
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.384d0976bd7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.57988c6f6d3b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.69d1205ebe7d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.1f713a7d2b8b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.efdc94ead659-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -63,7 +63,7 @@ Each replant sweep resets Seed Sower's cooldown. Compost Cascade reaches 4 block
 ### Forager's Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forager&#x27;s Table" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table.d05ff794149f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forager&#x27;s Table" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table.0eee99dcdb83-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Forager&#x27;s Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table-pack.17b092f7cc42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Forager&#x27;s Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table-plain.b099583e3ffb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

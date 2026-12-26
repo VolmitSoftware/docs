@@ -21,7 +21,7 @@ Your Shadow Decoy attacks creatures it has drawn in, dealing 40% of your weapon 
 Open [Stealth](/adapt/29-skill-stealth) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Living Shadow for free. This permanently closes [mutations involving Stealth](/adapt/mutation-abilities/stealth).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.a36f3860d3df-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.b39ac7667521-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth-pack.28a1b3a2d7e5-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth-plain.f57d66500706-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

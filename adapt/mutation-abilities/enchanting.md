@@ -51,8 +51,8 @@ How to use: Sprint-jump, then left-click the air with a weapon in your main hand
 ### Updraft Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.99f2486831d3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.d097bd986454-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.b563b0d1e47c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Updraft Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge.52cd61290491-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Updraft Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge-pack.507a88c318b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Updraft Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge-pack.7982ca844bff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Updraft Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-agility/2-updraft-edge-plain.2e833e1df9e1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -168,7 +168,7 @@ How to use: Apply an Efficiency book to your Chalk Wand.
 ### Silken Erasure
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silken Erasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure.35fc617d2787-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silken Erasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure.f3850aab5684-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silken Erasure, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure-pack.2b36fd4df036-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silken Erasure, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/3-silken-erasure-plain.537f29ec5a3d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -312,7 +312,7 @@ How to use: Apply books to your shield.
 ### Spellguard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.df779149373f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.83bb4ce60d92-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spellguard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard.d6e00a4baf97-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spellguard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard-pack.4ab6208d7078-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spellguard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/2-spellguard-pack.96630c8d2e41-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -412,7 +412,7 @@ How to use: Brew an Awkward potion with an enchanted book, then drink it.
 ### Coated Steel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.6fd7989f2ef2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.f863108211c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Coated Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel.fae63f8f183c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Coated Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel-pack.0ac8fe195f33-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Coated Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/2-coated-steel-pack.537a9a3b4c07-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -441,7 +441,7 @@ How to use: Left-click a potion onto a weapon or armor piece in your inventory.
 ### Runed Splash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.b13dffc6ac6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.197de6e2d0d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Runed Splash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash.16e603d64ef2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Runed Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash-pack.a9f2ffcce4ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Runed Splash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-brewing/3-runed-splash-pack.b0e4c2cbd80e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -476,7 +476,7 @@ Enchanting leading Chronos makes the **Timeless Runesmith**. [Swap lead to Chron
 ### Stasis Script
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.812a12769056-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.627ac41d887c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stasis Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script.1b88a2cf7694-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stasis Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script-pack.f1018a22bb31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stasis Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/1-stasis-script-pack.e0825a8a233f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -500,7 +500,7 @@ How to use: Throw a Frozen Moment shard with an enchanted weapon in hand or on y
 ### Replayed Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.ed6b011f5793-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.107024ef2d33-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Replayed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes.eded8936f6b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Replayed Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes-pack.4a2c194b2c58-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Replayed Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-chronos/2-replayed-runes-pack.eb10e37e7c7c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -748,7 +748,7 @@ Enchanting leading Golemancy makes the **Clockwork Runesmith**. [Swap lead to Go
 ### Golem Inscription
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.5786a5d84c6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.edfe0257ba59-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Inscription" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription.d4fe822f256c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Inscription, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription-pack.b03a97686316-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Inscription, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/1-golem-inscription-pack.985a42e9627f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -773,7 +773,7 @@ Right-click a golem you built with Golemancy while holding an enchanted book to 
 ### Golem Tooling
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.1abfe11722a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.d42f3a481519-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Tooling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling.c9f42975fe6d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Tooling, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling-pack.6993d2a9d4bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Tooling, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/2-golem-tooling-pack.595aebedcaa9-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -804,7 +804,7 @@ How to use: Use a Fortune, Silk Touch, Fire Aspect, Knockback, Thorns, Power, Pu
 ### Rune Link
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.97f7f0d2da41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.44099c5763f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rune Link" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link.1e10679d6932-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rune Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link-pack.9a62c213c2d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rune Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-golemancy/3-rune-link-pack.b9ec2f39a6c9-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -938,7 +938,7 @@ How to use: Sneak + right-click an enchanting table.
 ### Siphon Focus
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.1d5e90392138-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.d6c1edc6979f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Siphon Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus.f51813f007ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Siphon Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus-pack.b69761be1c91-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Siphon Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/3-siphon-focus-pack.64cff2209759-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1192,7 +1192,7 @@ Enchanting leading Ranged makes the **Far-Sighted Runesmith**. [Swap lead to Ran
 ### Book Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Book Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot.2d6b105115d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Book Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot.593c178faeff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Book Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot-pack.7ad9899badf1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Book Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/1-book-shot-plain.b1e513ee04a0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1216,7 +1216,7 @@ Passive: while an enchanted book is in your off hand, your bow and crossbow shot
 ### Distant Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Distant Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending.b058afa361b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Distant Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending.b2a2b000618d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Distant Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending-pack.34fe5ad86992-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Distant Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-ranged/2-distant-mending-plain.95a510386cd8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1441,7 +1441,7 @@ Enchant leggings at an enchanting table while sneaking, and the top offer become
 ### Hidden Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.67a2f1bc315d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.f6f616c70690-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hidden Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study.b08a2639cb9f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hidden Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study-pack.5748cb54e3e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hidden Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/2-hidden-study-pack.fd5b4da818c3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1491,7 +1491,7 @@ Enchanting leading Swords makes the **Bladed Runesmith**. [Swap lead to Swords](
 ### Blood Ink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink.aa6d1228cc92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink.b0a6d4e67850-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Ink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink-pack.84135d52dce9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Ink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/1-blood-ink-plain.91b8903b72ba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1525,7 +1525,7 @@ Passive: anvil work on a sword that has banked damage from Heirloom Edge (a name
 ### Rune Reader
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.2c8106a85160-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.d819d2c1ca4b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rune Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader.3509460c06bf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rune Reader, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader-pack.cc9c28341670-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rune Reader, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/3-rune-reader-pack.53dd3964b0da-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1554,7 +1554,7 @@ Enchanting leading Taming makes the **Wild Runesmith**. [Swap lead to Taming](/a
 ### Collar Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Collar Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding.cf6ca46af324-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Collar Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding.dc9d8ae599d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Collar Binding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding-pack.20e879709cee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Collar Binding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/1-collar-binding-plain.4e2f90289149-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1593,7 +1593,7 @@ Passive: while a cat you tamed sits near an enchanting table you use, the table'
 ### Bred Knowledge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.63bfd8ff9e53-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.715537557180-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bred Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge.3af95c7ed158-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bred Knowledge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge-pack.c6d00a453738-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bred Knowledge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/3-bred-knowledge-pack.3d44119547f9-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1687,7 +1687,7 @@ Enchanting leading Unarmed makes the **Iron-Fisted Runesmith**. [Swap lead to Un
 ### Knuckle Script
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.306b1193b8a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.ece32304b39e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knuckle Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script.72b163b1a7d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knuckle Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script-pack.0253d29a0ad2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Knuckle Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/1-knuckle-script-pack.253152d5d89f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1708,7 +1708,7 @@ Sneak and right-click the air holding an enchanted book with Sharpness, Smite, F
 ### Thorny Knuckles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.92f4c95fd251-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.12b5d683a06f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thorny Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles.3c7f64cda450-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thorny Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles-pack.f6d035ca8785-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thorny Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/2-thorny-knuckles-pack.8c5c6e602234-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1729,7 +1729,7 @@ Passive: your bare-hand punches deal extra damage for each Thorns level on the a
 ### Hex Punch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.fa65d5c1597d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.146f86a83c13-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hex Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch.e9c56f9e3552-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hex Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch-pack.0437e2bc2d34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hex Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-unarmed/3-hex-punch-pack.412747faeb0a-observer.webm" muted loop playsinline controls preload="none"></video>

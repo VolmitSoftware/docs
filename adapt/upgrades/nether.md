@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 ### Hellwalker (`upgraded-nether-hellwalker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.a190e1006964-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.6c4d7aecdf5d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.3efb213af449-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellwalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-pack.3f64062a99b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellwalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-pack.33ae599e2eee-observer.webm" muted loop playsinline controls preload="none"></video>

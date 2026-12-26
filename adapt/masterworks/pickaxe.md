@@ -34,7 +34,7 @@ Each mastery costs **20 Pickaxe knowledge**. Its learned members share one power
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.0691a778ec2b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.bd58fcb7d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.3d87de836ab6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.3787ba4a2aa0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.98f01f91af94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Veinbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-plain.756b1416a04f-pov.webm" muted loop playsinline controls preload="none"></video>

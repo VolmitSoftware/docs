@@ -54,7 +54,7 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 ### Unbroken Combo (`upgraded-unarmed-unbroken-combo`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.8cb00cad4247-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.c9d2e4942f0a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.ef79462ee98a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unbroken Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-pack.3c0a9c666e57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unbroken Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-pack.08893cc03232-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -33,7 +33,7 @@ Each mastery costs **20 Axes knowledge**. Its learned members share one power sl
 ### Woodsman
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.25a068405476-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.5b1d41604652-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Woodsman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman.9f74bf31a929-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Woodsman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman-pack.550ce09be454-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Woodsman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/woodsman-pack.a57ef0a42e2f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -75,7 +75,7 @@ A thrown axe that splits a shield also deals Shield Splitter's bonus damage.
 ### Ironbark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.6e3a8aaae1ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.2d9f4a9c8308-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ironbark" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark.ed88993dd56e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ironbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark-pack.acded81d4fee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ironbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/axes/ironbark-pack.c32ab5f8c15f-observer.webm" muted loop playsinline controls preload="none"></video>

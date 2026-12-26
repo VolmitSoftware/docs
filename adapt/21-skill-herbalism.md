@@ -130,7 +130,7 @@ Hoe Drop to Inventory sends the loot to the inventory.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.462f5795b04b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.a1eb9325ebb6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hungry Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield.a76dddf36ac1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hungry Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield-pack.5c39ac3d79ca-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hungry Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield-pack.426c993fd7f0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hungry Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hungry_shield-plain.fb78c2d6fa3c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -155,7 +155,7 @@ Damage is reduced by moving `min(damage * effectiveness, max(0, foodLevel + satu
 ### Herbalist's Hippo (`herbalism-hippo`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.c12ea38a3755-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.9cd93449535a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Hippo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo-pack.46943eb0f5ee-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Hippo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo-plain.83b34a09de20-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -323,8 +323,8 @@ Sneak-right-click a composter, or one looked at within 5 blocks, to pull in near
 ### Rooted Footing (`herbalism-rooted-footing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.81fd8fd6a170-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.38463ba6007b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.b9e5ee12ab68-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rooted Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing.fb7849bd107d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rooted Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing-pack.4c62662c692d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rooted Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing-pack.1e23dc01fb84-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rooted Footing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/rooted_footing-plain.c282126d111d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -389,7 +389,7 @@ Supported flowers include tulip, dandelion, poppy, blue orchid, allium, azure bl
 ### Spore Bloom (`herbalism-spore-bloom`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.2eb259a73485-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.084fb2a96961-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.b4d6ee04b8be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spore Bloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom-pack.5e2066ea25df-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spore Bloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom-pack.5f8ec06a31ef-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>

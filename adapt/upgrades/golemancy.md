@@ -16,7 +16,7 @@ Each Golemancy upgrade works by giving you its fused adaptations back. While you
 ### Grand Overseer (`upgraded-golemancy-grand-overseer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.711c65dd35d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.71c3f23280c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.92c6596b200e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.d25218ece7c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.4d16c6dbc903-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -53,7 +53,7 @@ No upgrade-specific config keys.
 ### Runeforged (`upgraded-golemancy-runeforged`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runeforged" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged.cc5459a1ab41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runeforged" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged.2279e4569aa1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Runeforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged-pack.3202d0cde8e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Runeforged, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged-plain.2f0a4a860e94-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

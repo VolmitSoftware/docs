@@ -99,7 +99,7 @@ A melee spear hit gains bonus damage from your horizontal speed when you move at
 ### Featherweight (`upgraded-kinetics-featherweight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.421a13da22e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.8bdfd41a9cd7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Featherweight" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight.ba1ab0811e9d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Featherweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight-pack.37a42182b643-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Featherweight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-featherweight-pack.757d68e84bbb-observer.webm" muted loop playsinline controls preload="none"></video>

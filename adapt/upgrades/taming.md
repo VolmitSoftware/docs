@@ -66,7 +66,7 @@ Personal controls: Speed bonus (on/off); Pack regeneration (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.26fb202ecdfb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.337d06a72bb8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of One Mind" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind.ce5aa55fe61b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of One Mind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind-pack.92ac17e10d0d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of One Mind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind-pack.6dcddb9e8e92-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of One Mind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-one_mind-plain.c770cfe867e4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -111,7 +111,7 @@ Personal controls: Eligible pet types; Command targets; Include sitting pets (on
 ### Blood Bond (`upgraded-taming-blood-bond`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.fced5b13d007-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.d515d83ef109-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond.14db3971e334-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond-pack.5632efaccf77-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/upgrade-blood_bond-pack.a00f9dde659e-observer.webm" muted loop playsinline controls preload="none"></video>

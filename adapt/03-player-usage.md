@@ -15,7 +15,7 @@ Open the menu by clicking a side of the activator block, which is a bookshelf by
 **Client panel**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Client panel" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel.a33c61b90b1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Client panel" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel.cb9628b4c966-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Client panel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel-pack.1bce594dcbc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Client panel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel-plain.7978185a3e3b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -104,7 +104,7 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 **Insight HUD**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Insight HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud.b615a91e52e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Insight HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud.009153a2906d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Insight HUD, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud-pack.0839d7154aef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Insight HUD, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud-plain.64fbf9fe5646-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

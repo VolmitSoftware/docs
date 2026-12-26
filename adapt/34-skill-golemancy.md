@@ -74,12 +74,12 @@ On Paper 26.2 and 26.3, custom ingredients keep their recipe identity when their
 ## Bound golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bound golem bodies" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-bodies-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bound golem bodies" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-bodies.c7c2bbd9a8d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bound golem bodies" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-bodies-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem modes" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-modes-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem modes" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-modes.a6d30e7ade8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem modes" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-modes-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -190,7 +190,7 @@ Only one copy of each golem stays bound. Your roster records the golem's newest 
 ## Animus Plinth
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Animus Plinth ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-plinth-ritual-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Animus Plinth ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-plinth-ritual.80cc10b303df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Animus Plinth ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-plinth-ritual-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -591,7 +591,7 @@ Bound copper golems never turn into statues as they oxidize. Each oxidation stag
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.f5dd6aa8c59a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.b68b4e3ff738-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame-pack.4c90298264a3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Iron Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame-plain.a07416cae7bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -635,7 +635,7 @@ While you are online, anyone who repairs one of your bound iron golems with an i
 ### Bone Frame (`golem-bone-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.a39689772694-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.4ac0c8983e76-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame-pack.c04942a7c301-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame-plain.b75b1f70e9da-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -750,7 +750,7 @@ With `guardWhileOwnerOffline` on in the skill configuration, your Guardians stay
 ### Gatherer Core (`golem-gatherer-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core.da7e57bbb0f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core.26602a2da865-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gatherer Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core.58c8debfe9a6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gatherer Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core-pack.9801d45b292d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gatherer Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/gatherer_core-pack.42e0574387ec-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -872,7 +872,7 @@ Each harvested crop pays `workXpPerCrop` work XP, as described in Earning XP; ti
 ### Lumber Core (`golem-lumber-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core.6400d61cd892-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core.e6c833ff1774-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lumber Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core.9a60771edc35-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lumber Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core-pack.0a18eb16121c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lumber Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/lumber_core-pack.4e318741db8f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1001,7 +1001,7 @@ Each broken block pays `workXpPerBlock` work XP, as described in Earning XP. Gol
 ### Rancher Core (`golem-rancher-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core.58d1b92e6e72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core.01f0ef71c1ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rancher Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core.825fd1aca93c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rancher Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core-pack.8e919e921aba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rancher Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/rancher_core-pack.e4bf85fbf480-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1069,7 +1069,7 @@ A Rancher delivers what it carries to a Deposit Node or its home chest like any 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.496336606a32-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.92e313416052-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.8fefe4f5a6c5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sorter Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core-pack.be2027d0b29e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sorter Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core-pack.9a8d1a6a164d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sorter Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core-plain.0b5b0c488724-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1153,7 +1153,7 @@ Each stack a Sorter puts away, restocks, or brings you pays `workXpPerStack` wor
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.895b0d877dbd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.029093415e33-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.c264fedbbedc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Angler Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core-pack.1fc5ab551669-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Angler Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core-pack.13b79b002591-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Angler Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core-plain.ed260088421d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1355,7 +1355,7 @@ Unbound Skeletal Servants use the separate [Bone Lattice rules](/adapt/34-skill-
 ### Overseer (`golem-overseer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer.c0d166d1fffd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer.492b65d58681-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer.7877522a808d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer-pack.426d26cd75cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/overseer-pack.58a1261b8868-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1482,7 +1482,7 @@ Shift-right-click a shattered golem in the Roster GUI to release it for good. It
 ### Stasis (`golem-stasis`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis.93e6826b3c56-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis.ac9b5cd2c5db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis.6f3f9bdeb92e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stasis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis-pack.ccfe883e702e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stasis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/stasis-pack.18be94e2f8af-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1532,7 +1532,7 @@ Shift-right-click a packed golem in the Roster GUI to release it for good. Its D
 ### Golem Masterwork (`golem-masterwork`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/masterwork.58aa1857c20f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/masterwork.f818ef01bd1f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Masterwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/masterwork-pack.7de0dd620b84-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Masterwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/masterwork-plain.61fbf058cffb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1621,7 +1621,7 @@ What each command does: [04 - Commands & Permissions](/adapt/04-commands-permiss
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.60b082aa4a4c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.1a2c3299f6a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.b343504e92ad-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up-pack.8c681fbf3cbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up-pack.503e52643839-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up-plain.f5a9de363cdb-pov.webm" muted loop playsinline controls preload="none"></video>

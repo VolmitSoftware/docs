@@ -135,7 +135,7 @@ Golemancy leading Architect makes the **Stonewrought Artificer**. [Swap lead to 
 ### Builder Golem
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.7490a94a444a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.0bdf03bc49c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Builder Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem.9a859eb4d51e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Builder Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem-pack.50e7d38a98cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Builder Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/1-builder-golem-pack.b3bae3aa816e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -166,7 +166,7 @@ How to use: Right-click a golem with a previewed Mason's Template.
 ### Mason's Watch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.f5579b26b275-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.d6344c36b75a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mason&#x27;s Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch.3892d87691ac-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mason&#x27;s Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch-pack.8c192d8d7a7f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mason&#x27;s Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/2-masons-watch-pack.019d5fb604ed-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -200,7 +200,7 @@ How to use: Right-click one of your golems with the Chalk Line after marking two
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.f48d8049f6b8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.c041d2a92890-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.a5e8f8cb6456-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Siege Ladder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-pack.7ed006b1ff34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Siege Ladder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-pack.527b6c41e93f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Siege Ladder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-plain.c675b79d0209-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -272,7 +272,7 @@ How to use: Fell a tree with Wood-Miner near your golems.
 ### Golem Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.7a2d6bba272d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.4b803f9a03b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave.3c66e5571a32-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave-pack.de24cc50f9d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/2-golem-cleave-pack.6f2d607fc467-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -305,7 +305,7 @@ This ability is passive.
 ### Relay Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.7ce3a67ac48c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.b6d783550089-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Relay Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw.3c374ce3a66e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Relay Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw-pack.6520281410fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Relay Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-axes/3-relay-throw-pack.b87e93842dac-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -341,7 +341,7 @@ Golemancy leading Blocking makes the **Shielded Artificer**. [Swap lead to Block
 ### Shieldbearing Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.3dc959510432-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.a9b1dc66b5b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shieldbearing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems.9f63c725d135-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shieldbearing Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems-pack.f2aa48b5bd51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shieldbearing Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/1-shieldbearing-golems-pack.c667654b535a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -365,7 +365,7 @@ Passive: while one of your Guardian golems (golems bound with a Guardian Core) i
 ### Tower Shields
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.51815c41dcf2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.fc99ac109491-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tower Shields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields.b9cfb17686be-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tower Shields, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields-pack.bbd3ac80542e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tower Shields, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/2-tower-shields-pack.4cd5ed7b161c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -396,7 +396,7 @@ How to use: Sneak + right-click a golem with a shield.
 ### Bastion Rally
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.c2c23ba48a8e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.870031084591-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bastion Rally" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally.679a6c47b295-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bastion Rally, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally-pack.9bf9463dfadb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bastion Rally, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-blocking/3-bastion-rally-pack.67c210df8080-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -456,7 +456,7 @@ How to use: Sneak + right-click a brewing stand with a potion.
 ### Censer Walk
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.b221d6c460ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.9b1ed93a573c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Censer Walk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk.eaccbe0455ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Censer Walk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk-pack.0adeb6126416-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Censer Walk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-brewing/2-censer-walk-pack.690372d7c58f-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -545,7 +545,7 @@ Every golem in Work mode runs its node's whole work area in fast time while you 
 ### Still Sentry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.3829bf082e2d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.1b48df9aa2e3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry.0d0d77cc8c96-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Still Sentry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry-pack.4b6df59408ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Still Sentry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-chronos/2-still-sentry-pack.21f54727a7df-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -607,7 +607,7 @@ Golemancy leading Crafting makes the **Forged Artificer**. [Swap lead to Craftin
 ### Assembly Golem
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.6be4f7d1bf6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.f42240e08b60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.b84335bb51a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Assembly Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-pack.6ec04a820b5e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Assembly Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-pack.28a2ce0db1b5-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -633,7 +633,7 @@ How to use: Put an item in an item frame on a crafting table.
 ### Scrap Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.93d1db02c00b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.72c1ce055a1c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scrap Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands.d976c6d69960-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scrap Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands-pack.e737c8f0a3c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scrap Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/2-scrap-hands-pack.a4312dcc45d2-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -660,7 +660,7 @@ This ability is passive.
 ### Powder Gallery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.c2a8cfc65b57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.544c01593345-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Powder Gallery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery.b88585370c03-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Powder Gallery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery-pack.1a7eb3151a35-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Powder Gallery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/3-powder-gallery-pack.5805dc105034-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -697,7 +697,7 @@ Golemancy leading Discovery makes the **Wayfaring Artificer**. [Swap lead to Dis
 ### Pathfinder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.4d1127e0796e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.97b675d04a49-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pathfinder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder.685dc4d01679-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pathfinder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder-pack.167c706c2225-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pathfinder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/1-pathfinder-pack.b53e7f6c7ea2-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -759,7 +759,7 @@ This ability is passive.
 ### Watchful Frames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.aede5dcc3d5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.7123376bc8ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Watchful Frames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames.5495ca9771df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Watchful Frames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames-pack.bbebf44305f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Watchful Frames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-discovery/3-watchful-frames-pack.d62e971b9fe7-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -805,7 +805,7 @@ Golemancy leading Enchanting makes the **Runic Artificer**. [Swap lead to Enchan
 ### Essence Shelves
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.1470a106f744-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.94c5f998a8ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Essence Shelves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves.ee37d9ee19e8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Essence Shelves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves-pack.fa667e66888e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Essence Shelves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-enchanting/1-essence-shelves-pack.7cdd6604b199-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -895,7 +895,7 @@ Passive: a Breaker golem mines the blocks a Breaker Node lists. When one with a 
 ### Golem Stomp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.13674f065fe7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.1b3509bff88f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Stomp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp.64dee87c61ac-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Stomp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp-pack.861d2b0a5765-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Stomp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/2-golem-stomp-pack.11bd4f79bd3e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -918,7 +918,7 @@ Passive: when one of your iron golems punches a mob, the mob is knocked up into 
 ### Sinkhole Retreat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.a6db302ed770-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.5cf84e9acaab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sinkhole Retreat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat.780ed2f3c0a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sinkhole Retreat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat-pack.d49caf2bcfe3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sinkhole Retreat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-excavation/3-sinkhole-retreat-pack.3053f2602346-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -976,7 +976,7 @@ Passive: with Wildgrowth, your Harvester golems (golems that harvest and replant
 ### Sowing Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.664283fd6aac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.64c921fe75c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sowing Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems.d1c6c040fcc7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sowing Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems-pack.6b2f8a497f17-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sowing Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-herbalism/2-sowing-golems-pack.6b1954a7dc2e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1025,7 +1025,7 @@ Golemancy leading Hunter makes the **Feral Artificer**. [Swap lead to Hunter](/a
 ### Trail Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.59e5af32a64c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.ed6c70e3d0bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trail Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems.d732021c6523-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trail Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems-pack.1b2c0a38fcf8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trail Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/1-trail-golems-pack.dc898fe08374-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1068,7 +1068,7 @@ Passive: with Stalker's Trail, animals your Rancher golems (golems that tend ani
 ### Giant Killers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.e9a018d92410-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.17b4d4f4a739-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Giant Killers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers.c65293608a65-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Giant Killers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers-pack.f33d19e3367f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Giant Killers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-hunter/3-giant-killers-pack.03bb8558b13c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1123,7 +1123,7 @@ Your own golem counts as a slime block for you: land on it or right beside it to
 ### Ground Pound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.3c4cee316ad2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.89d28be1411a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound.4399320ba6b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ground Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound-pack.8549123100c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ground Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/2-ground-pound-pack.7c3e82dbdf2d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1148,7 +1148,7 @@ Passive: when one of your iron golems punches a mob, that mob and a few mobs rig
 ### Pocket Rider
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.8a14e774a98b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.1965d26d7f7b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.a938156d1e42-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Rider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-pack.f61d92607069-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pocket Rider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-pack.6b0554c99c46-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1178,7 +1178,7 @@ Golemancy leading Nether makes the **Infernal Artificer**. [Swap lead to Nether]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.0b169d2e1ef4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.7ebecea8d0d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Barterer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer.66abd0cb4760-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Barterer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer-pack.03a05949f16c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Barterer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer-pack.d2ec7e4d5f0d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Barterer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-nether/1-golem-barterer-plain.efe922ac375a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1324,7 +1324,7 @@ Golemancy leading Ranged makes the **Far-Sighted Artificer**. [Swap lead to Rang
 ### Archer Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.44e313fedbbd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.8c75970bf919-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Archer Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems.8642f9400751-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Archer Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems-pack.fb48ee246976-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Archer Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/1-archer-golems-pack.0947b958fbfe-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1353,7 +1353,7 @@ Passive: every few seconds your iron golems and Guardian golems near you shoot t
 ### Pinning Snow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.9e18166cb1e3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.5c7af0e9a82f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pinning Snow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow.7bf66d8db741-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pinning Snow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow-pack.5cf8407f0cc7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pinning Snow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-ranged/2-pinning-snow-pack.80d07835c418-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1421,7 +1421,7 @@ Passive: a golem whose home chest is an ender chest puts everything it carries i
 ### Pocket Stasis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis.615da8428041-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Stasis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis.c02c91c4ff6a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Stasis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis-pack.8dea5a434fc6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pocket Stasis, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/2-pocket-stasis-plain.dc727a386607-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1438,7 +1438,7 @@ Passive: when you pack a golem into a Dormant Golem with the Crook, the block mo
 ### Magnet Gatherers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.c4a8b7c75c3b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.d321f7290d53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Magnet Gatherers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers.e87bba792903-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Magnet Gatherers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers-pack.01a3e1d12d19-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Magnet Gatherers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-rift/3-magnet-gatherers-pack.e6c084e35736-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1546,7 +1546,7 @@ Golemancy leading Stealth makes the **Silent Artificer**. [Swap lead to Stealth]
 ### Silent Sentry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.477b79edb67b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.f08ba6529694-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Silent Sentry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry.ab05b8515fcd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silent Sentry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry-pack.e3ecd8de6633-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Silent Sentry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/1-silent-sentry-pack.bc6558e8a73e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1573,7 +1573,7 @@ Passive: your Guardian golems (golems bound with a Guardian Core) near you turn 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.6372414e117f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.8cb9933eb7d0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoking Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame.fc82d8513b2e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smoking Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame-pack.94405688423d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Smoking Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame-pack.df2fccecbd3c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smoking Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-stealth/2-smoking-frame-plain.b9181a48303f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1624,7 +1624,7 @@ Golemancy leading Swords makes the **Bladed Artificer**. [Swap lead to Swords](/
 ### Drilled Golems
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.e4091386ac49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.9994b61e54b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Drilled Golems" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems.30cb5fac57eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drilled Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems-pack.ea1053aa05a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Drilled Golems, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/1-drilled-golems-pack.c31b92f64899-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1652,7 +1652,7 @@ Your golems fighting beside you while you hold a sword strike with your sword sk
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.6e900c0bddee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.d11958f69c78-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte.fdffd5266ce5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte-pack.80b4aa3f6ec4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte-pack.57395a87ef4e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/2-golem-riposte-plain.d53ce676d970-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1671,7 +1671,7 @@ Passive: when a mob hits one of your Guardian golems (golems bound with a Guardi
 ### Golem Whetstone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.db49890a3fd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.121274761131-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Whetstone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone.65ed43f3e66f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Whetstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone-pack.f73978441fa6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Whetstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-swords/3-golem-whetstone-pack.627227e49c64-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1729,7 +1729,7 @@ Passive: animals you feed their breeding food or breed become yours to keep. Eve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.5d0001223776-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.9894538153d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pet Warden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden.ebe31bf7ced2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pet Warden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden-pack.0ad705cb67a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pet Warden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden-pack.0443207103e5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pet Warden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/2-pet-warden-plain.9ca7ac9281bb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1749,7 +1749,7 @@ Passive: when a mob hurts one of your pets, your nearest Guardian golem (a golem
 ### Stasis Kennel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.4deaedd020ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stasis Kennel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel.d205fb3d4712-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stasis Kennel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel-pack.78214f627fd9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stasis Kennel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-taming/3-stasis-kennel-plain.288b02d275c4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1773,7 +1773,7 @@ Golemancy leading TragOul makes the **Sanguine Artificer**. [Swap lead to TragOu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.7cd90b0daeb3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.0e1c27bb164e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Legion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion.987e93cb576e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Legion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion-pack.42a843d2dd1f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Legion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion-pack.ece7130da7cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Legion, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/1-bone-legion-plain.c863d964bd59-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1796,8 +1796,8 @@ Right-click one of your skeletal servants while holding a Blank Animus Core or a
 ### Bone Shift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.bdd66ffbd070-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.35e97a151e8c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.939fcf816d51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift.bd1aca1e68dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift-pack.5062996c4fbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift-pack.ce55539dcfce-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Shift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/2-bone-shift-plain.33fae2600eed-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1817,7 +1817,7 @@ Passive: when one of your golems dies near you, a skeletal servant rises where i
 ### Painful Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.c4befe13120e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.1dd15756fba3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Painful Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard.5e1ab160949d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Painful Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard-pack.c9cb3c3b8b77-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Painful Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-tragoul/3-painful-guard-pack.b4b68f16eac4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1843,7 +1843,7 @@ Golemancy leading Unarmed makes the **Iron-Fisted Artificer**. [Swap lead to Una
 ### Brawler Frame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.663e3876738f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.27218a3633e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.aa746dafa4d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brawler Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-pack.95fac0b76f06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brawler Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-pack.aeee13db070b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1869,7 +1869,7 @@ Passive: each of your iron golems counts its punches, and when it lands enough i
 ### Golem Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.4a8a5196cf6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.5aef940856d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap.c7070557c2a6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap-pack.7abc60e1ce3b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/2-golem-clap-pack.38dbc94cc72e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1894,7 +1894,7 @@ Passive: when enough hostile mobs crowd close around you and one of your Guardia
 ### Opening Bell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.2326be30df5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.c59fa48a3bf5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Opening Bell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell.938beb923439-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Opening Bell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell-pack.56c9ee829e76-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Opening Bell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/3-opening-bell-pack.c7162e91d3e7-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -125,7 +125,7 @@ Anvil combine, repair, and rename costs become `max(minimumCost, ceil(oldCost * 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.0446f10308c3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.11bbc1e762ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.8fc4714974f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Offer Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll-pack.2414cf5bb84b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Offer Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll-pack.50cdc7b44992-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Offer Reroll, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll-plain.0f29af49daca-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -236,7 +236,7 @@ Dropping exactly one book that stores two or more enchantments, while looking at
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.f0cd7b634d5b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.e5034abbeb1c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.f93fd9b2a7f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soul Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link-pack.04ab4c92bcb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soul Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link-pack.f04347ca9b11-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soul Link, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link-plain.e99a97548517-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -260,7 +260,7 @@ Sneak-right-click an anvil block while holding an enchanted item or book in the 
 ### Arcane Siphon (`enchanting-arcane-siphon`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.59fca4b223ff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.5192a7627982-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arcane Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon-pack.92b8b5d49fbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arcane Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon-plain.badb215a69e4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -322,7 +322,7 @@ With an empty cursor and without sneaking, right-click the left anvil slot, whic
 ### Echo of Knowledge (`enchanting-echo-of-knowledge`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.fc36c872f19f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.dca610db376f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo of Knowledge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge-pack.25f3b72a04ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo of Knowledge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge-plain.9ceef060e67b-pov.webm" muted loop playsinline controls preload="none"></video>

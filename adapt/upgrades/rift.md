@@ -51,7 +51,7 @@ A plain ender pearl you throw bounces once off the first block it hits, steered 
 ### Pocket Realm (`upgraded-rift-pocket-realm`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.614f04c88dee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e6d61ba8b8d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Realm" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Realm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm-pack.e32d85af6348-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pocket Realm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/upgrade-pocket_realm-plain.7f14dddaa269-pov.webm" muted loop playsinline controls preload="none"></video>

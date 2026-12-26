@@ -72,7 +72,7 @@ Shoot while sneaking to pin a target or in midair to make it levitate. Each effe
 ### Skirmisher
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.b5e59d138fbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.e3b59adfe8ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.21e6bc466dbe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.b1717724b108-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.addfa2f29b3b-observer.webm" muted loop playsinline controls preload="none"></video>

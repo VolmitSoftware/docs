@@ -39,7 +39,7 @@ The seven struck buffs fire on most damage, but not on fall, void, lava, hot flo
 ### Adrenaline (`hunter-adrenaline`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline.ca0c1dafbf56-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline.90a12629f87a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Adrenaline, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline-pack.83d3e1b27ff5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Adrenaline, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline-plain.8bf927d6a9af-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -274,7 +274,7 @@ Drops from any mob kill go to the inventory regardless of the held item; block d
 ### Trophy Skinner (`hunter-trophy-skinner`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.48cfefa373e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.33b81c7c5317-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.920b5580475b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.9110f2006141-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.e6c03578e3be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -303,7 +303,7 @@ A kill is clean when the shot covered the minimum range or the killing blow was 
 ### Predator Focus (`hunter-predator-focus`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Predator Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus.96b570a67fa2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Predator Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus.1b6de769b39d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Predator Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Predator Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus-pack.8a34159734d1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Predator Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus-plain.6cd068457f0a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -326,7 +326,7 @@ Melee hits on the same target add `perStackBonus * (stacks - 1)` damage after th
 ### Big Game Hunter (`hunter-big-game`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game.90b7c9b582ff-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Big Game Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game.ce860129bd13-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Big Game Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Big Game Hunter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game-pack.e59309e607ce-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Big Game Hunter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game-plain.430222632208-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -349,7 +349,7 @@ Melee damage increases against `RAVAGER`, `IRON_GOLEM`, `WARDEN`, `WITHER`, `END
 ### Blood Trail (`hunter-blood-trail`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail.d1e1a532fd37-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Blood Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail.d5ad2136245e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Blood Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail-pack.09e9908d0a78-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail-plain.0e9931eab234-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -382,7 +382,7 @@ A melee hit that leaves a mob at or below `woundHealthFraction` of max health st
 ### Snare Line (`hunter-snare-line`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Line" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line.41c471026108-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Snare Line" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line.876307f707e4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Snare Line" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snare Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line-pack.19bd39728bf8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Snare Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line-plain.63957472d54a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>

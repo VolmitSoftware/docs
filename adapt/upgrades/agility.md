@@ -69,7 +69,7 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.f2bc50b27ad8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.714e22af0572-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.a6db6b076efc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.a9bd3d881bd4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.60039310807b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -115,8 +115,8 @@ Wall latching needs the gravity attribute and high jumps need the jump strength 
 ### Untouchable (`upgraded-agility-untouchable`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.4a0ae09891c4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.bd97f5f477d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.ed918a92b83d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.a7a901072256-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Untouchable, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-pack.45f70035361c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Untouchable, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-pack.0f485edde4bd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Untouchable, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-plain.661561129ac8-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -252,7 +252,7 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 ### Skeletal Servant (`tragoul-skeletal-servant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.d3752ee6ccdf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.196b599126ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.705d9053c847-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skeletal Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-pack.4b628d9ed0c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skeletal Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-pack.ea4fe2d1a852-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -327,8 +327,8 @@ Unlearning Skeletal Servant dismisses your ordinary servants and bound bone gole
 ### Marrow Armor (`tragoul-marrow-armor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.8ee15bc5dfee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.7ea798c16bb2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.190a40c01570-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.e7377c8863b8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marrow Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-pack.82d0fe299843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Marrow Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-pack.50ac4967ef99-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marrow Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-plain.efd86b4efc9d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -377,7 +377,7 @@ An attacker gains Weakness, and Slowness once it is unlocked; the Weakness ampli
 ### Death Sense (`tragoul-death-sense`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.a807828eed8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.304ac4090046-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Death Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-pack.0658dc8b2eec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Death Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-plain.d265dfb0171d-pov.webm" muted loop playsinline controls preload="none"></video>

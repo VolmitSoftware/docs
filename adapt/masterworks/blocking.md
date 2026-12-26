@@ -21,7 +21,7 @@ Time a Perfect Guard to open three seconds of Riposte. During that window, Count
 Open [Blocking](/adapt/14-skill-blocking) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Guard Chain for free. This permanently closes [mutations involving Blocking](/adapt/mutation-abilities/blocking).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking.271c4fd55748-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking.4e1fc5ecc8ea-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking-pack.c46f5ff57f19-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking-plain.50ea91d9db6d-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -33,7 +33,7 @@ Each mastery costs **20 Blocking knowledge**. Its learned members share one powe
 ### Armorer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.d3043375dff0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.40b4c5b8824a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.f389bb7ad4e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.adcfd17cddbe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.23714925a334-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -48,7 +48,7 @@ While you ride with your shield raised, your mount takes 45% less damage.
 ### Turnabout
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.c7d38abd98bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.e89cdbaf163d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.550026418cb9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.8265a6cf024d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.b90f0a07b8d2-observer.webm" muted loop playsinline controls preload="none"></video>

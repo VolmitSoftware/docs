@@ -59,7 +59,7 @@ Personal controls: Maximum speed (full/half/quarter).
 ### Wall Jump (`agility-wall-jump`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.fa1f5a9502c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.731de4f758b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.b31b5c3ef9bf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wall Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump-pack.722000075c2c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wall Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump-pack.726e5714c513-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -161,8 +161,8 @@ Personal controls: Upward assistance (on/off); Downward assistance (on/off); Ass
 ### Roll Landing (`agility-roll-landing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.303f7a1cf7a7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.7f5feaaa0389-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.986d27499505-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Roll Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing.862fbbebdd78-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Roll Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing-pack.607906a135fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Roll Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing-pack.9bb1cf1d5b8c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Roll Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/roll_landing-plain.30f21f5b2d86-pov.webm" muted loop playsinline controls preload="none"></video>

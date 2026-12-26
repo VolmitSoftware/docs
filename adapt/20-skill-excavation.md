@@ -20,7 +20,7 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up.aac15b8fae7a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up.b0668428128e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up-pack.90360698bd20-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up-plain.bb1a9f3fc867-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -99,7 +99,7 @@ Sneak with glow berries in the main hand and one ore block in the off hand to ou
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.c53028d7b165-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.93d030197bfc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of OMNI - T.O.O.L., resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool-pack.9feb0daea84d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of OMNI - T.O.O.L., vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool-plain.7427b385975c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -186,7 +186,7 @@ Supported blocks include clay, dirt, coarse dirt, rooted dirt, farmland, grass b
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.bb54d6315fa0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.9097f8355637-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Treasure Hunter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter-pack.cdaf50744623-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Treasure Hunter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter-plain.d52e65ca9938-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -206,8 +206,8 @@ Breaking `SAND`, `RED_SAND`, `GRAVEL`, `MUD`, or `CLAY` with a shovel can roll t
 ### Soft Fall (`excavation-soft-fall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.a2281542e6a8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.725c49666143-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.90a71526d34f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.efd5ebb8a3b0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soft Fall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-pack.b3f2d5add8eb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soft Fall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-pack.435ec708b684-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soft Fall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-plain.9c134ce346cb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -234,7 +234,7 @@ Only `FALL` damage is reduced, by `min(maxReduction, reductionBase + levelPercen
 ### Earth Mover (`excavation-earth-mover`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.80868d8b7168-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.60358e6ea116-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.afb347990b87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.52f0d71133b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.475ae05c8dda-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -274,7 +274,7 @@ Sneak-right-click with a shovel, in air or on a block, to damage hostile mobs, l
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.3c232dd5f769-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.d260c1edf4b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.8b246953aec8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-pack.ebf121db8d31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-pack.f4dc5dbec283-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-plain.61be19c0f32a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -303,7 +303,7 @@ Sneak-right-click a Tunneler shovel-friendly block with a shovel to dig `max(2, 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.1746430cf9c5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.b53815c24394-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grave Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger-pack.a21b385b8b5c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grave Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger-plain.ff4cb678c8a5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

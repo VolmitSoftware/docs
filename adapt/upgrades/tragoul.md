@@ -98,7 +98,7 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 ### Deathless (`upgraded-tragoul-deathless`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.efd7b35041ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.8df7dace7756-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.bf2f67e910dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.93acd09b9cb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.55176df9742d-observer.webm" muted loop playsinline controls preload="none"></video>

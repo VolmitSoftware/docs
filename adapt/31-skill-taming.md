@@ -97,7 +97,7 @@ While you are online, every animal you own gets the attack-damage scalar.
 ### Tame Regeneration (`tame-health-regeneration`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.4a0934adfb84-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.ace812613f34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tame Regeneration" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration.686c36d7d2f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Regeneration, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration-pack.641b34971126-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tame Regeneration, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health_regeneration-pack.e03bed438e0b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -117,7 +117,7 @@ When one of your pets takes damage, it heals `regenBase` plus level percent squa
 ### Pack Leader Aura (`tame-pack-leader-aura`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.3bdcecbd0442-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.7ac2c821e8cb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Leader Aura" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura.763f0385ca82-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Leader Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura-pack.eb373e8240d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Leader Aura, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/pack_leader_aura-pack.3f10c042a66e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -142,8 +142,8 @@ Pets inside the radius gain Speed and Regeneration for as long as they stay ther
 ### Beast Recall (`tame-beast-recall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.3eac58610b56-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.47a56f8de7a1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.40f7b3815a40-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Beast Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall.0360ccd13ecd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Beast Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall-pack.8d15753f5152-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Beast Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall-pack.2af8db29539e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Beast Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/beast_recall-plain.3acaf2923eeb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -197,7 +197,7 @@ A share of the damage that would reach you after armor is split across nearby pe
 ### Mounted Tactics (`tame-mounted-tactics`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.30b217ff5591-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.f5194d9ac4c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mounted Tactics" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics.71f0fde0a29c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mounted Tactics, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics-pack.de80720220b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mounted Tactics, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/mounted_tactics-pack.f11bfa4d48dd-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -294,7 +294,7 @@ With a bone in the main hand, sneak-left-click or sneak-melee to mark a target; 
 ### Guardian Instinct (`tame-guardian-instinct`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.2814cca66dbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.0f9d45a4dd2a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Guardian Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct.35ef93e8adf1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Guardian Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct-pack.353a41fd56d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guardian Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/guardian_instinct-pack.317e8d1c563c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -345,7 +345,7 @@ Taming or breeding an animal permanently applies the bias as a scalar on movemen
 ### Wild Empathy (`tame-wild-empathy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.4795f3b7ce64-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.c232662135d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wild Empathy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy-pack.87bac8934175-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wild Empathy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy-plain.f5dbe2b523cb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -393,7 +393,7 @@ When one of your pets lands a kill, you and nearby owned pets gain Speed, Regene
 ### Last Breath (`tame-last-breath`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.5bce06591e8a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.36f86600d42a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Last Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath.42e21fec9929-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Last Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath-pack.f2cade279de7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Last Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/last_breath-pack.d6b780ad4953-observer.webm" muted loop playsinline controls preload="none"></video>

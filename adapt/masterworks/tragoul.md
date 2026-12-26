@@ -75,7 +75,7 @@ Corpse Lances deal 2x damage to mobs a corpse blast already hit.
 ### Bonecaller
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.afd590abb7e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.d1d0fb05ac89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bonecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller.e7926747b061-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bonecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller-pack.db9748455f06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bonecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/tragoul/bonecaller-pack.3e33b3e4f734-observer.webm" muted loop playsinline controls preload="none"></video>

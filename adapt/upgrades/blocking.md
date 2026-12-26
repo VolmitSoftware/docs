@@ -48,8 +48,8 @@ Personal controls: Affect players (on/off). With it off, hits from players are s
 ### Living Wall (`upgraded-blocking-living-wall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.8daf0ad81cad-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.fa9fbc05ec26-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.91b7d92c94f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Living Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall.63c05ed07d44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Living Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall-pack.1a63c55f8b82-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Living Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall-pack.e45348746cb0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Living Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/upgrade-living_wall-plain.8c5e463c8357-pov.webm" muted loop playsinline controls preload="none"></video>

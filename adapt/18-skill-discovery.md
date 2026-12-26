@@ -63,8 +63,8 @@ Each positive vanilla XP award requests 5 Discovery XP, then requests `amount * 
 ### World Armor (`discovery-world-armor`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.edd27eee4076-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.bd1c61f61cba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.0838dd3ca097-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.d4c86f63cb05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.fe4129065a70-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.b8d87084cc20-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of World Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-plain.6e6359070aad-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -87,7 +87,7 @@ Bonus armor scales with the hardness of the surrounding blocks, including stone 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.600dd8b3eacb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.dc7c819dc4dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.d128019c3f9f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Experimental Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-pack.ca0df8704558-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Experimental Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-pack.80d02786fd1c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Experimental Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-plain.6146c96d5948-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -181,7 +181,7 @@ Brushing `SUSPICIOUS_SAND` or `SUSPICIOUS_GRAVEL` to completion can add a common
 ### Cartographer Pulse (`discovery-cartographer-pulse`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.0befe6f7e629-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.0f732f4630f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cartographer Pulse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse-pack.5fe020033df0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cartographer Pulse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse-plain.6585a5f22074-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -212,7 +212,7 @@ Sneak-right-click with a compass in the main hand to point it at the nearest sel
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.54e01aad8fc4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.42bbe4f6557b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Insight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-pack.b9e2130875fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Insight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-plain.dba0bd9a4cf1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -260,7 +260,7 @@ The first visit to each biome or structure type grants skill XP at that moment a
 ### Field Notes (`discovery-field-notes`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.0f4bacca3589-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.c5d1c62ea8f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes-pack.f4c79fd3558d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes-plain.bd566ffeefce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -283,7 +283,7 @@ The first kill of a mob species pays a skill XP bounty, and later kills of that 
 ### Polymath (`discovery-polymath`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.a9eebecd3ae4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.6ecaa5d9433d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Polymath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath-pack.c23310c54ec8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Polymath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath-plain.26feadcd6fb8-pov.webm" muted loop playsinline controls preload="none"></video>

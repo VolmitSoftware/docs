@@ -33,7 +33,7 @@ Each mastery costs **20 Architect knowledge**. Its learned members share one pow
 ### High Steel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of High Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel.848197d1fc0a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of High Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel.fc9c2462ec17-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of High Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel.038526fc3744-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of High Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel-pack.7dc8610e6e3f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of High Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/high_steel-pack.f134f7d3ef3a-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -128,7 +128,7 @@ Firing an arrow or trident while airborne subtracts the look direction times `le
 ### Web Snare (`ranged-webshot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.61852bb1f0ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.706c2eed40a1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Web Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot-pack.f9403ff6acfa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Web Snare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot-plain.64f881233375-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -221,7 +221,7 @@ A projectile hit can apply Levitation, using the level and owner stamped on that
 ### Pinning Shot (`ranged-pinning-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.0cf9602e0c9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.da432770b362-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pinning Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot-pack.fcfabbe34593-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pinning Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot-plain.5c97446eb6d4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -294,7 +294,7 @@ A block hit bounces the projectile and adds speed and flat damage on the next hi
 ### Fetch Shot (`ranged-fetch-shot`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.9e9fd1e245af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.30b3e687aebd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fetch Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot-pack.03051841f429-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fetch Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot-plain.5a3f27b51841-pov.webm" muted loop playsinline controls preload="none"></video>

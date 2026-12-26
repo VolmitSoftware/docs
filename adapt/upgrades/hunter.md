@@ -89,7 +89,7 @@ Apex Predator also unlocks the Tracker's Compass, crafted from a compass, a leat
 ### Stalker's Trail (`upgraded-hunter-stalkers-trail`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.aeecadb483cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.9ee893f40817-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stalker&#x27;s Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-pack.5336261bbadd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stalker&#x27;s Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-plain.77e12edebc1b-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -18,7 +18,7 @@ Placing a block credits `blocks.placed` by one and `blocks.placed.value` by the 
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/architect/level_up.9e6b83f36b2a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/architect/level_up.8522906734c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/architect/level_up-pack.824cd0cdd1b6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/architect/level_up-plain.46f7c1f2a725-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -115,7 +115,7 @@ Personal controls: Require sneak to activate (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.c86a126b333b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.a3da4179a5ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator-pack.6a63efb6581f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator-plain.ec5df3065fa0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -203,7 +203,7 @@ Personal controls: Loose inventory (on/off); Bundles (on/off); Shulker boxes (on
 ### Steady Hands (`architect-steady-hands`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.1f90298c7a3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.6b62db46bdf8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Steady Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands.d13beae0a061-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steady Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands-pack.c6bca40322d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steady Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/steady_hands-pack.0d8e653edfbc-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -230,14 +230,14 @@ Personal controls: Knockback protection (on/off); Fall protection (on/off).
 **Five blocks from one spot**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Five blocks from one spot" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-build.3de2983ac1fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Five blocks from one spot" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-build.7c24db38114f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Five blocks from one spot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-build-pack.d6824663bc90-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Five blocks from one spot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-build-plain.9fee84fd2450-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.5ae28eeeca73-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.5164494f8ef1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chalk Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line.6a3d3f3db34d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chalk Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-pack.6df7ee27af10-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chalk Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/chalk_line-plain.972d058a458c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -330,7 +330,7 @@ Personal controls: Require stonecutter in offhand (on/off).
 ### Brickbat (`architect-brickbat`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.3048678ae968-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.40c5b86e48f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brickbat" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat.b54d57cc06f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brickbat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat-pack.6bc144a479fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brickbat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/brickbat-pack.18a6d65d22ad-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -23,7 +23,7 @@ Excavation leading Agility makes the **Fleet Dredger**. [Swap lead to Agility](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Claw Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up.7f1c51ea9083-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Claw Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up.429fca7da3fd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Claw Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up.41dd588d89d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Claw Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-pack.7bc81537a3b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Claw Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-pack.cfdb0387c4a2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Claw Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-plain.d14fb7e05646-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -124,7 +124,7 @@ Excavation leading Architect makes the **Stonewrought Dredger**. [Swap lead to A
 ### Foundation Pour
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Foundation Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour.21608dbd5191-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Foundation Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour.ba5d26a27659-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Foundation Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour.df5676e0d015-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Foundation Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-pack.70245d6e1ea7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Foundation Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-pack.dfa6a8bbb273-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -219,8 +219,8 @@ Excavation leading Axes makes the **Cleaving Dredger**. [Swap lead to Axes](/ada
 ### Thrown Spade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.e5aeed18b328-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.f603e7af3c85-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.533376299f8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.4e7a055e90f9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thrown Spade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-pack.fe4f219eb84f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thrown Spade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-pack.5a8026a3741b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thrown Spade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-plain.000021a38844-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -319,7 +319,7 @@ Excavation leading Blocking makes the **Shielded Dredger**. [Swap lead to Blocki
 ### Counter Heave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Counter Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave.83a0d3549aad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Counter Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave.182d3d2139dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Counter Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave.bd6cb2c08085-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Counter Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-pack.83815a8eb8a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Counter Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-pack.b96e058e365e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -347,8 +347,8 @@ How to use: Block with a shield on natural ground.
 ### Rampart
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.36f8e293f149-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.22ac4a2bbfcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.abfa57084bde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.b7e5e876029a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-pack.384277c1c143-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-pack.763858036bf1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rampart, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-plain.51b54daf6039-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -379,8 +379,8 @@ How to use: Plant your shield with Living Wall on natural ground.
 ### Dug In
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.0fa20b1533ac-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.47b6448a9313-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.e883f39bc255-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.b87f7162920d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dug In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-pack.d3c0778b49ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dug In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-pack.418ecf2f9dd7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dug In, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-plain.a40ce90c3549-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -407,7 +407,7 @@ Excavation leading Brewing makes the **Distilled Dredger**. [Swap lead to Brewin
 ### Laced Slam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Laced Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam.9102b2c5301e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Laced Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam.f20ddd1f9bd1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Laced Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam.712a0da7ec29-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Laced Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-pack.ce187d3c9102-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Laced Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-pack.b0f5d6f8539a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -517,7 +517,7 @@ Each face you dig is dug again a moment later, one block deeper. Soft ground onl
 ### Still Earth
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Still Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth.7893cfab8364-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Still Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth.b593db7daf9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth.8a52c8ed936c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Still Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-pack.25ae98d764d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Still Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-pack.701af0f55e96-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -572,7 +572,7 @@ Excavation leading Crafting makes the **Forged Dredger**. [Swap lead to Crafting
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Kiln" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln.fed2c8bcc131-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Kiln" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln.b092e31f974a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Kiln" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln.7e5d38beb085-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Kiln, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-pack.7b354db9eeed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Kiln, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-pack.ef925feb76d5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Kiln, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-plain.13baac1f444d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -597,7 +597,7 @@ How to use: Press the spade key (swap hands) with a shovel in your main hand, no
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spoil Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel.beed10297971-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spoil Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel.9b77cfb67a8f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spoil Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel.d8b7a4937d9a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spoil Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-pack.363c0a4244c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spoil Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-pack.e326cd449038-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spoil Satchel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-plain.7e026964a9bb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -619,7 +619,7 @@ How to use: Sneak and press the spade key (swap hands) with a shovel in your mai
 ### Buried Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Buried Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge.0c8a8d4cf6c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Buried Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge.0b5d2166c0fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge.154aa9f6ba70-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Buried Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-pack.6d440d6d7250-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Buried Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-pack.305ff0a00082-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -662,7 +662,7 @@ Excavation leading Discovery makes the **Wayfaring Dredger**. [Swap lead to Disc
 ### Dig Site
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dig Site" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site.cd261896e8bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dig Site" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site.01df2f39b385-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dig Site" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site.15acbe8ede2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dig Site, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-pack.a2c29826896c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dig Site, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-pack.d074905023ad-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -728,7 +728,7 @@ Excavation leading Enchanting makes the **Runic Dredger**. [Swap lead to Enchant
 ### Buried Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.2e426614dcec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.d840545873b8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.6fadbc9760c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Buried Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-pack.34eebac9d44f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Buried Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-pack.a9645614b499-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -829,7 +829,7 @@ How to use: Right-click your Breaker or Gatherer golem with Grading Stakes that 
 ### Pitch to the Guard
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pitch to the Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard.a27b5226beb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pitch to the Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard.bb2ff0b03bc8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pitch to the Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard.2fa757cd7f01-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pitch to the Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-pack.834c634f2609-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pitch to the Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-pack.01c65a7fb1c0-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -860,7 +860,7 @@ How to use: Slam with Landshaper or the Earth Mover wave while a Guardian golem 
 ### Clay Sentinel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.3ea83806a843-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.1ff7a5fb8cb4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.db5401bf2d22-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clay Sentinel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-pack.3b6c9f83ec4e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clay Sentinel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-pack.5d7eb6092207-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -896,7 +896,7 @@ Excavation leading Herbalism makes the **Verdant Dredger**. [Swap lead to Herbal
 ### Furrow Digger
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Furrow Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger.971dcc050058-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Furrow Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger.1fb2e1b321c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Furrow Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger-pack.3aa634699e7e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Furrow Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger-plain.bb06456959c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -915,7 +915,7 @@ Passive: digging dirt or grass with a shovel turns the dirt under the dug block 
 ### Sifted Seeds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sifted Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds.52b2ce8487fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sifted Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds.3d3e10e5adb9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sifted Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds.7a4914348018-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sifted Seeds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-pack.c7cbb0522e1c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sifted Seeds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-pack.d0db4a522b59-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -937,7 +937,7 @@ Passive: digging dirt or grass with a shovel can turn up wheat, beetroot, pumpki
 ### Mud Planter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mud Planter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter.8cbfb8f575e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mud Planter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter.876300b9ae57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mud Planter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter-pack.97009890fe51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mud Planter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter-plain.e985ee797466-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -962,7 +962,7 @@ Excavation leading Hunter makes the **Feral Dredger**. [Swap lead to Hunter](/ad
 ### Pit Snare
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pit Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare.7b3353eced0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pit Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare.365c2a961d51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pit Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare.72e36a3e185d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pit Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-pack.e0d3c613d138-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pit Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-pack.e614d3644f76-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1006,7 +1006,7 @@ Passive: digging soft ground with a shovel makes hostile mobs near you that are 
 ### Mud Clod
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mud Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod.895048a5e47b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mud Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod.904b87d44751-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mud Clod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod-pack.53a14c1a21b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mud Clod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod-plain.00acbc0d94e9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1034,7 +1034,7 @@ Excavation leading Kinetics makes the **Kinetic Dredger**. [Swap lead to Kinetic
 ### Heavy Landing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing.dda10df726ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heavy Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing.cf4bff53cc9d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing.ec2e4cd302d5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heavy Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-pack.b7ae34a352aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heavy Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-pack.d23361e52d28-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1060,8 +1060,8 @@ Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wa
 ### Titan Digger
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.ef80159f686b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.1a92b288756a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.4a44e719330b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.fb7dd2d950ef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Titan Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-pack.203b0b7ff102-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Titan Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-pack.b9446c81aed7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Titan Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-plain.c28f1cabdfed-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1082,7 +1082,7 @@ Passive: while you are in Titan form (sneak and press swap hands while looking u
 ### Dive Burrow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dive Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow.84d462420008-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dive Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow.06840e121a51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dive Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow.b02864b8c340-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dive Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-pack.6449e0200fa4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dive Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-pack.bd3502d471fc-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1170,7 +1170,7 @@ Excavation leading Pickaxes makes the **Deep Dredger**. [Swap lead to Pickaxes](
 ### Mixed Face
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mixed Face" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face.b753621485a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mixed Face" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face.278dc4a2826e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mixed Face, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face-pack.5616f26f5ae6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mixed Face, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face-plain.007269885cba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1190,8 +1190,8 @@ Passive: when you mine stone with a pickaxe (Earthshaker) or dig soft ground wit
 ### Deep Ping
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.560f4d418ecb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.e29bbc7d5b9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.9cbbacdbccb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.b5eaba794d39-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Ping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-pack.544fe87274d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deep Ping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-pack.5d1023da7559-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Ping, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-plain.cdb4941fa9cc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1340,7 +1340,7 @@ Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hosti
 ### Dirt Ballast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dirt Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast.d313015bf1cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dirt Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast.5bcb4a455e09-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dirt Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast.f5fabbea80cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dirt Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-pack.80a221e916fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Dirt Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-pack.3e3eb489f766-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1452,7 +1452,7 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand a
 ### Quiet Digging
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.679ba05eeea0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.b6f98efc5c60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.7e153cf805d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiet Digging, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-pack.b71772091c66-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quiet Digging, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-pack.6c6d9db0e54e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1499,7 +1499,7 @@ Excavation leading Swords makes the **Bladed Dredger**. [Swap lead to Swords](/a
 ### Barrow Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.ff27b7a4aa03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.874058108e81-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.17eb4caffb1d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Barrow Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-pack.605ab325fc77-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Barrow Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-pack.70da7eab9c41-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1542,7 +1542,7 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 ### Mud Coated Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mud Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge.d052680e0ba1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mud Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge.e630622a616a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mud Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge.222cbe319703-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mud Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-pack.422580aebc6e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mud Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-pack.cac14405f8c2-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1588,8 +1588,8 @@ Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hosti
 ### Graveyard Dogs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.b839985c175a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.9930bb8c136c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.c868b1deee76-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.6fb13129c668-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Graveyard Dogs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-pack.569f86347f7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Graveyard Dogs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-pack.b606b2613a7e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Graveyard Dogs, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-plain.71838a3736f2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1640,7 +1640,7 @@ Excavation leading TragOul makes the **Sanguine Dredger**. [Swap lead to TragOul
 ### Risen Graves
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.f15ff5acc09b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.3f0d6f4bae34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.a917094a4068-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Risen Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-pack.49f751f94b39-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Risen Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-pack.c352f3dbfc6c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1664,7 +1664,7 @@ Passive: digging dirt or grass with a shovel can open a grave, raising a zombie 
 ### Plague Clods
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Plague Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods.19073a72562e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Plague Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods.d6dd9ff15959-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Plague Clods, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods-pack.a1545a50a315-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Plague Clods, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods-plain.4e190c149980-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1682,8 +1682,8 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 ### Bone Dirt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.9a66b9487c9c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.86a54015140e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.fa045595d10f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.2696a145c773-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-pack.3cdd139b6a61-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-pack.db357c0f149f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Dirt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-plain.bbf1e81cc7bd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1709,7 +1709,7 @@ Excavation leading Unarmed makes the **Iron-Fisted Dredger**. [Swap lead to Unar
 ### Mole Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mole Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands.b91638b2288e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mole Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands.de78a7d773fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mole Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands-pack.f1bd904c4743-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mole Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands-plain.a4efe3cd9daf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1732,7 +1732,7 @@ Passive: with nothing in either hand, you dig dirt, grass, sand, gravel, clay an
 ### Clod Combo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clod Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo.6581d6e7b1d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clod Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo.a1380358495b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clod Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo.fe9a19e291be-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clod Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-pack.792c995a05d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clod Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-pack.c21c5895153b-observer.webm" muted loop playsinline controls preload="none"></video>

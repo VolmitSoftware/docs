@@ -14,7 +14,7 @@ Kinetics gains XP from mace smashes, spear charges, knockback, slime or bed boun
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up.9786bd8fd4c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up.b86d185826ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up.a2ee0d422866-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up-pack.066fb8b8324e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/kinetics/level_up-pack.e196a11f1d08-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -31,7 +31,7 @@ A spear is any of the seven spear items, wooden through netherite, and a mace is
 ### Moon Jump (`kinetics-moon-jump`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.fe9f612a0187-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Moon Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump.c89cd2527a67-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Moon Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump-pack.8130ef2ef404-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Moon Jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/moon_jump-plain.4e7810bed5e9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -79,7 +79,7 @@ Personal controls: Base landing bounce (on/off); Extra springy-block bounce (on/
 ### Soft Catch (`kinetics-soft-catch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3ed1153bbfe1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3b7a9864cc6d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soft Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch-pack.ec4c70d7b3ac-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soft Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch-plain.9ea8c8586a6b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -153,7 +153,7 @@ Personal controls: Midair mode cycle (Dive then hang/Hang then dive/Dive only/Ha
 ### Heavy Frame (`kinetics-heavy-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.8d552a5ad8b0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.3341f34a77f9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Heavy Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame.19a62402f082-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heavy Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame-pack.90c8e5b54fb3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heavy Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/heavy_frame-pack.a91127241f1d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -181,7 +181,7 @@ Personal controls: Stance control (Hold sneak/Tap to toggle stance).
 ### Mass Shift (`kinetics-mass-shift`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.62cb75a95749-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Mass Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift.a31676095cfe-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mass Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift-pack.1c890ee184a9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Mass Shift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/mass_shift-plain.9bf37b579bc2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -235,7 +235,7 @@ Personal controls: Dive control (While sneaking/Every eligible fall).
 **Side view**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.1d5632162117-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.4af9a1c8fdb6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.d63757e4bfdb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side-pack.5b2e2699b02d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side-pack.405a338b3bfe-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -269,7 +269,7 @@ A landed mace smash removes armor and armor toughness from that target. At level
 ### Windburst (`kinetics-windburst`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.642450d4ce02-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.787ab4dea8fb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Windburst" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst.49a7486fb161-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Windburst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst-pack.48150d5b4be5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Windburst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/windburst-pack.1d86be56cad7-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -302,7 +302,7 @@ Personal controls: Hostile targets only (on/off); Require sneak for shockwave (o
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side.a22668b29e41-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side.059fc5e72f78-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side.1fa1d07925d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side-pack.361fc4022f28-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side-pack.f996224548f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/quake_guard-side-plain.a4799badad38-pov.webm" muted loop playsinline controls preload="none"></video>
