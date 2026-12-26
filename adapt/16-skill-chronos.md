@@ -15,6 +15,8 @@ Chronos gains XP from movement, sleep, Speed effects, and survival time. Carryin
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up.8b489c0a4b5f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up-pack.201bd0ca9573-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/chronos/level_up-plain.d4e696d8f403-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player controls
@@ -46,6 +48,8 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.ff64192f89e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Time in a Bottle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-pack.8ee7c08ee892-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Time in a Bottle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-plain.a65012e64305-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge
@@ -139,6 +143,8 @@ The stored-second price of one growth step is `naturalSeconds / steps`, times th
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.0cadc70b7f8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Aberrant Touch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch-pack.63a6c7262922-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Aberrant Touch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch-plain.b60f36473514-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 7 per level
@@ -177,11 +183,17 @@ Melee hits apply stacking slowness, and the stack threshold roots a mob. A playe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of 15 seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full.aa13554f65d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of 15 seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full.12e682002059-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of 15 seconds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full-pack.93b206a9e7d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of 15 seconds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full-pack.1eb194df3f6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of 15 seconds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full-plain.5c1f97d26c15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of 15 seconds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-full-plain.68ac468f564d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.cdb76caf4ef3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Instant Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-pack.b42db1ab2d5a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Instant Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-plain.58902677423d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -243,11 +255,16 @@ Recalling out of a Time Bomb restores your flight permissions. The server can al
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Four extra seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-extended.4c5d5bc3f876-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Four extra seconds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-extended-pack.1e60a616d6f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Four extra seconds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-extended-plain.736d7233c770-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.abb13ed13e30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.1e5877bb3918-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Time Bomb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-pack.18def2cbbe07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Time Bomb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-plain.e7cca76f76a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Time Bomb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-plain.dc471f3049f3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 7 knowledge, then 8 per level
@@ -310,6 +327,8 @@ Enemies in the field take 25% more damage from every source, and keep the bonus 
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Offensive rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-return.e57eef76d6d0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Offensive rewind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-return-pack.294e817042f6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Offensive rewind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-return-plain.ca4aa0431d6c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Melee shade**
@@ -317,11 +336,19 @@ Enemies in the field take 25% more damage from every source, and keep the bonus 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Melee shade" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee.5ff95822e6f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Melee shade" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee.087e5d1739dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Melee shade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee-pack.b86400bda6cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Melee shade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee-pack.b4e3b63528e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Melee shade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee-plain.4af3656ec3b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Melee shade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-melee-plain.0def1ed033c8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.834eb3ec25e3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Temporal Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo.01a93b0e0742-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Temporal Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-pack.ade4bf1c48fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Temporal Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-pack.20a3d5781ebe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Temporal Echo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-plain.7b0111604e46-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Temporal Echo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/temporal_echo-plain.b1cee0d25117-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -353,17 +380,27 @@ Arrows, snowballs, eggs and ender pearls echo once after a delay at reduced velo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.0157fd50f5f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side.accb3a7751a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-pack.7ef1804c2b51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-pack.06b23a71e918-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-plain.e5df2e529b97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-side-plain.57411d064b45-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Four extra seconds**
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Four extra seconds" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-extended.4760bfa7b3c9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Four extra seconds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-extended-pack.3252defcb067-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Four extra seconds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-extended-plain.a524dde2fe49-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.e6da8f60cd0f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stasis Field" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field.1f344d667963-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stasis Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-pack.4ca6aea5a316-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stasis Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-pack.797f687d5122-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stasis Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-plain.ee66e55f7a5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stasis Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/stasis_field-plain.ec0993228653-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 7 per level
@@ -401,6 +438,8 @@ Enemies in the bubble, other players included where PvP is allowed, take 25% mor
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rewind" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind.6031a3af3222-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rewind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind-pack.f7b967c44a71-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rewind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/rewind-plain.c369c95aa6fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 6 per level
@@ -430,6 +469,8 @@ On Paper, sneak and press swap hands (F by default) to mark your position, healt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.efbc674b8629-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Borrowed Time, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time-pack.0efb39d28f98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Borrowed Time, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time-plain.7d171def93ee-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 6 per level
@@ -452,6 +493,8 @@ Repaying deferred damage does not knock you back.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.05b6599b32bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Overtime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime-pack.47f5adfc4fd7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Overtime, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime-plain.ad385501f3a3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 5 per level
@@ -476,6 +519,8 @@ Beneficial potion effects applied to the player gain extra duration. At max leve
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.7d41314bcfd9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Accelerate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-pack.8560310babc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Accelerate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-plain.61e1d0e14af8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 5 per level
@@ -505,6 +550,10 @@ An unaimed aura samples nearby block columns every second and advances crop grow
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.e412ddff0fa6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hourglass Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard.7b02a03ca2e7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hourglass Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard-pack.8777e36b344b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hourglass Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard-pack.070139592ed4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hourglass Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard-plain.0ee8a0242fe9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hourglass Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/hourglass_guard-plain.df3fb88abcdd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 8 knowledge, then 9 per level
@@ -535,6 +584,10 @@ Personal controls include Death-save priority: First, Normal, or Last. Only one 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.0b65c061ef4d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch.afe4ea261587-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pocket Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-pack.beec4b9f69e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pocket Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-pack.6d46abc772f7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pocket Watch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-plain.5026e0760a1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pocket Watch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/pocket_watch-plain.248a4aab783e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level
@@ -559,6 +612,8 @@ Sneak while falling spends a per-airtime slow-falling budget. Each successful pu
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.b08cbf35212e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deja Vu, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu-pack.65621c3e171d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deja Vu, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu-plain.ec62a76e886d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 4 per level

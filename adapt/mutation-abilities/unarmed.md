@@ -24,6 +24,10 @@ Unarmed leading Agility makes the **Fleet Brawler**. [Swap lead to Agility](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Updraft Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles.570b482cc463-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Updraft Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles.aebe4f06acf0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Updraft Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles-pack.c70f923cf00f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Updraft Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles-pack.71efb50c038d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Updraft Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles-plain.7eae28f0765d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Updraft Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/1-updraft-knuckles-plain.813811a17ab4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
@@ -45,6 +49,10 @@ Punches you land in the air hold you up and give back Skyrunner charges, so a fi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hook Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide.b8ef32d7bc64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hook Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide.c759d180f420-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hook Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide-pack.1404fba5fba9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hook Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide-pack.60dafb00e867-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hook Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide-plain.2f236418a67c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hook Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/2-hook-slide-plain.8aafea7f7cb7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream) and [Titan Fists](/adapt/upgrades/unarmed#titan-fists-upgraded-unarmed-titan-fists).
@@ -71,6 +79,10 @@ How to use: Slide into a creature.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Running Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count.91a00fa773e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Running Count" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count.3bb78d012ec6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Running Count, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count-pack.a05355f82b3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Running Count, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count-pack.df1ae0cb9fe6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Running Count, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count-plain.3327198a7efe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Running Count, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-agility/3-running-count-plain.adbef2f3d1f0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -98,6 +110,10 @@ Unarmed leading Architect makes the **Stonewrought Brawler**. [Swap lead to Arch
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brick Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring.d7a6036685e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brick Ring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring.d241fe5c4581-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brick Ring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring-pack.15b2d9b4896e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brick Ring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring-pack.07e564bc7372-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Brick Ring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring-plain.db7023f32551-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Brick Ring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/1-brick-ring-plain.9f0c68ec8d89-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 45 s, 40 s, 35 s at levels 1, 2 and 3.
@@ -127,6 +143,10 @@ How to use: Right-click the air with empty hands at a creature; sneak to ring yo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.a27d3884016c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.60603c1f397a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Backstop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-pack.cf26d29f0145-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Backstop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-pack.fe16c2f1c933-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Backstop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-plain.abfbf66edb4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Backstop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-plain.3f154c90f23c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3.
@@ -157,6 +177,10 @@ How to use: Sneak and punch the air.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.261c863bcc1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hard Walls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls.7868b680ca53-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hard Walls, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls-pack.4cf630a03400-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hard Walls, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls-pack.e550b19a2ebe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hard Walls, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls-plain.9912bc40649f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hard Walls, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/3-hard-walls-plain.6f79fdbea983-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -189,6 +213,10 @@ Unarmed leading Axes makes the **Cleaving Brawler**. [Swap lead to Axes](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knife-Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand.8e9ac05ba7a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knife-Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand.cbaac0c3f9bd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Knife-Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand-pack.201c93c229bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Knife-Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand-pack.4679dc6464a9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Knife-Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand-plain.a54058c00d6a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Knife-Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/1-knife-hand-plain.3328084474b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
@@ -210,6 +238,10 @@ How to use: Punch a creature with empty hands.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.b6ac40d785c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.8b5899eb2963-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bark Plunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-pack.4ea5411b2ec2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bark Plunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-pack.9e9334b8117d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bark Plunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-plain.5f7c9b352557-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bark Plunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-plain.7d47438ee7da-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -234,6 +266,10 @@ How to use: Punch an armored creature with empty hands.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block.a7742608b590-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chopping Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block.e4313bc4510d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Chopping Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block-pack.ecd1938d2ab1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Chopping Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block-pack.0fe73ed63a5d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chopping Block, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block-plain.e78652e89684-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Chopping Block, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/3-chopping-block-plain.c61a7a811620-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
@@ -266,6 +302,10 @@ Unarmed leading Blocking makes the **Shielded Brawler**. [Swap lead to Blocking]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard.d7f917bd06e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard.42c85df0b217-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iron Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard-pack.a9c226ed7ebd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Iron Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard-pack.5539da4b0129-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Iron Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard-plain.5933350df415-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Iron Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/1-iron-guard-plain.bc836e73de03-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
@@ -292,6 +332,10 @@ Right-click with both hands empty just before a hit lands, facing the attacker, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.eb096132a07d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.76acd6149a1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Turning Palm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-pack.ba1b58d61874-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Turning Palm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-pack.51c0d67c704b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Turning Palm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-plain.67244d5768cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Turning Palm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-plain.052790a22ba6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -318,6 +362,10 @@ How to use: Sneak and punch the air.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.144ff84814ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Loaded Palms" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms.667159ba16f0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Loaded Palms, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms-pack.53ecfabbc6e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Loaded Palms, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms-pack.3e7e94c427a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Loaded Palms, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms-plain.aacbd3407562-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Loaded Palms, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/3-loaded-palms-plain.12b44003e7b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -348,6 +396,10 @@ Unarmed leading Brewing makes the **Distilled Brawler**. [Swap lead to Brewing](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.959728e0e2fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.072145406191-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stolen Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-pack.a7707481fb32-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stolen Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-pack.2b6422325119-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stolen Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-plain.87729e1ef973-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stolen Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-plain.c297a687c43d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 15 s, 11 s, 7 s at levels 1, 2 and 3.
@@ -365,6 +417,10 @@ A sprint punch rips one effect off the target. A buff is stolen as it is; Slowne
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water.29a6575843db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water.f1e73e004e20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Still Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water-pack.b3df6ceeedd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Still Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water-pack.c3a1204dbcd2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Still Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water-plain.bb78fef96fff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Still Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/2-still-water-plain.c6f09cac6609-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -381,6 +437,8 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gust Dose" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/3-gust-dose.c7a8f37626ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Gust Dose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/3-gust-dose-pack.adddd5b14ee1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Gust Dose, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/3-gust-dose-plain.cc1ca8732f93-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -412,6 +470,10 @@ Unarmed leading Chronos makes the **Timeless Brawler**. [Swap lead to Chronos](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles.1aee4d29c1de-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles.db8e72edd37a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Echo Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles-pack.5a84e7ea3140-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Echo Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles-pack.40660fe6b8eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Echo Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles-plain.277cf04861b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Echo Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/1-echo-knuckles-plain.180cf88315c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -431,6 +493,10 @@ Every combo punch echoes a second later, striking again for part of the damage. 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hung Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw.f08a46f6350d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hung Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw.16569bfd5bc8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hung Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw-pack.7c1d2d2472bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hung Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw-pack.ac466bea8797-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hung Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw-plain.52587d1f3924-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hung Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/2-hung-throw-plain.7afb4f4de66a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -448,6 +514,10 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.c62de408763a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.5f49efa83bc3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quiet Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-pack.b482e54e4f9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quiet Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-pack.88fa4ad9a068-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quiet Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-plain.2b78228a9e84-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quiet Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-plain.5c4f8c32e704-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -471,6 +541,10 @@ Unarmed leading Crafting makes the **Forged Brawler**. [Swap lead to Crafting](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scrap Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper.9d7b7bc240c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scrap Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper.ece200730c7f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Scrap Temper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper-pack.a0feee25c463-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Scrap Temper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper-pack.122e4edba14b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Scrap Temper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper-plain.5d8d5a73c388-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Scrap Temper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/1-scrap-temper-plain.46a9324aa8fa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -496,6 +570,10 @@ How to use: Sneak and press swap-hands twice with the item in hand.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.4ed6ca4f5047-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.f47783e6b811-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stripped for Parts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-pack.d8022cd5d4ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stripped for Parts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-pack.89d0a4a9ab5d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stripped for Parts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-plain.1edbaeaecb9b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stripped for Parts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-plain.775d3821f10f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
@@ -515,6 +593,10 @@ A mob you throw or finish loses its armor and weapon. The pieces hit everything 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.3b3d6ecc8c10-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tailored Fit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit.a027260868a2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tailored Fit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit-pack.ee005ee4cff7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tailored Fit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit-pack.8b2a73acefc4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tailored Fit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit-plain.924b283faa4f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tailored Fit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/3-tailored-fit-plain.5a0a49bd006d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Titan Fists](/adapt/upgrades/unarmed#titan-fists-upgraded-unarmed-titan-fists).
@@ -539,6 +621,8 @@ Unarmed leading Discovery makes the **Wayfaring Brawler**. [Swap lead to Discove
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.5a0cf041a614-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Knocking Fist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist-pack.a48c72df5745-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Knocking Fist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist-plain.ae2be9d8f476-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3.
@@ -557,6 +641,10 @@ Punch stone, deepslate, andesite, diorite, granite or tuff with an empty main ha
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.3e3ce17a4064-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass.9a6cee473429-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Still Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass-pack.13b3478a9803-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Still Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass-pack.9b8dd0860277-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Still Compass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass-plain.b61295261a67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Still Compass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/2-still-compass-plain.85db20de989b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -575,6 +663,10 @@ Passive: when you start to Meditate (sneak and stand still with both hands empty
 <div class="adapt-demo">
 <video aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.c4510b1cd351-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sifting Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.6667f5ea82dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-pack.63e80628fe7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sifting Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-pack.82ac08428b1a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-plain.87a1455f5f55-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sifting Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-plain.bf67d848afcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -597,6 +689,10 @@ Unarmed leading Enchanting makes the **Runic Brawler**. [Swap lead to Enchanting
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stripping Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow.3501da0d040e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stripping Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow.6c5282537609-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stripping Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow-pack.18804d088070-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stripping Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow-pack.0235090633b8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stripping Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow-plain.5f4cf0b65fce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stripping Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/1-stripping-blow-plain.55858d1227c3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -613,6 +709,10 @@ Unbroken Combo's finisher strips experience out of a mob. It drops a few points 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knockout Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore.e1541cb91046-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knockout Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore.0e25a63a175b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Knockout Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore-pack.bcda6c451d9b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Knockout Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore-pack.6b1cf9cad6cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Knockout Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore-plain.43a50ca20495-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Knockout Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/2-knockout-lore-plain.8c5384ab7aaf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -629,6 +729,10 @@ A bare-hand knockout feeds the enchantments on your armor. Each enchanted piece 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unwritten Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip.eeb3c2d5f75d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unwritten Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip.7895f83de579-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unwritten Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip-pack.6922b0d1dbeb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unwritten Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip-pack.299f7343d5f7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unwritten Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip-plain.75238b56d354-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unwritten Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-enchanting/3-unwritten-grip-plain.a4b4f4c187a8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -653,6 +757,10 @@ Unarmed leading Excavation makes the **Earthen Brawler**. [Swap lead to Excavati
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.01efaf5995b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.33cb802c933a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earth Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-pack.cc33d473d96e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earth Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-pack.fc154783d440-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earth Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-plain.52c94d4dea9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earth Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-plain.806da060c2e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3.
@@ -682,6 +790,10 @@ How to use: Sneak and punch the air.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.34760d7e5075-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Six Feet Under" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under.d66de6ea4015-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Six Feet Under, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under-pack.8d456522a76d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Six Feet Under, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under-pack.6d6ea1d04f89-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Six Feet Under, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under-plain.039bf896a7bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Six Feet Under, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/2-six-feet-under-plain.6b2442457a32-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
@@ -703,6 +815,10 @@ A wounded creature you throw is buried where it lands and dies. A healthier one 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.54ecf75b3ca5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sod Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin.35c77a2c7fec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sod Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin-pack.a55e05ce6941-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sod Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin-pack.0a64120ab127-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sod Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin-plain.53207b394320-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sod Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/3-sod-skin-plain.cee4c5c01656-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 0.5 s.
@@ -727,6 +843,10 @@ Unarmed leading Golemancy makes the **Clockwork Brawler**. [Swap lead to Goleman
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch.04d9c8e480cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch.3fdc50bd07e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Golem Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch-pack.dc14afe64c76-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Golem Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch-pack.75e12f05ec33-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Golem Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch-plain.ac1a2608212b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Golem Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/1-golem-catch-plain.cbe7ebd93146-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
@@ -752,6 +872,10 @@ A creature you throw with Seismic Throw curves to your nearest combat golem, whi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Squad Finisher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher.65af1c7e7f67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Squad Finisher" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher.f532dc107a25-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Squad Finisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher-pack.598754443843-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Squad Finisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher-pack.d8e44a42a269-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Squad Finisher, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher-plain.79c832f082ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Squad Finisher, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/2-squad-finisher-plain.b35204a7b394-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -776,6 +900,10 @@ Your Unbroken Combo finisher makes every combat golem of yours nearby slam the c
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss.4fb0f509c186-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Toss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss.616856c909b6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Golem Toss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss-pack.1e372b27ec4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Golem Toss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss-pack.7ef76fa92186-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Golem Toss, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss-plain.ccf9df01bfa6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Golem Toss, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-golemancy/3-golem-toss-plain.195cd940225f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -809,6 +937,8 @@ Unarmed leading Herbalism makes the **Verdant Brawler**. [Swap lead to Herbalism
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thresher's Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/1-threshers-fist.cbe907427d19-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Thresher's Fist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/1-threshers-fist-pack.8e32151e4348-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Thresher's Fist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/1-threshers-fist-plain.5bcf0eaf3eb0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -827,6 +957,10 @@ How to use: Punch a ripe crop with an empty hand.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack.eb8fcbd6c87a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack.099b115f3d0e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack-pack.d8fc67704ee4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Field Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack-pack.b4c62de36166-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Snack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack-plain.2c2d617269b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Field Snack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/2-field-snack-plain.6df9088ab35e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -843,6 +977,10 @@ Passive: when you kill a mob with no tool in either hand while you are not full,
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.1fe8fe0c1787-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.2b6f9abd11c2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Snaring Finish, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-pack.be1bbcd17874-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Snaring Finish, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-pack.21a629454bc2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Snaring Finish, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-plain.ed68ebb1a4a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Snaring Finish, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-plain.18ff12ffbefd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 7 s, 5.5 s, 4 s at levels 1, 2 and 3.
@@ -865,6 +1003,10 @@ Unarmed leading Hunter makes the **Feral Brawler**. [Swap lead to Hunter](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.14603b2ee8b7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.bc26f4ff1ea2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ground and Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-pack.2aad99ef88f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ground and Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-pack.d03a2d863f72-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ground and Pound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-plain.6c07f8018a5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ground and Pound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-plain.7d3e9f3721b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -886,6 +1028,10 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wounded Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm.0730a5469c37-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wounded Calm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm.fc419d594923-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wounded Calm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm-pack.fa4d40ed6f25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wounded Calm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm-pack.06a91b6ffb1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wounded Calm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm-plain.e8309843b8e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wounded Calm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/2-wounded-calm-plain.1df2223b4b2b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -906,6 +1052,10 @@ Meditate in sight of a hostile mob to build absorption faster before a fight. Be
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snatched Weapon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon.f6315b0e9009-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snatched Weapon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon.67795e8c8f1c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Snatched Weapon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon-pack.809388f613b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Snatched Weapon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon-pack.c9bc04ecaca1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Snatched Weapon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon-plain.9b12c50d8f24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Snatched Weapon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/3-snatched-weapon-plain.677cae598dd2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -928,6 +1078,10 @@ Unarmed leading Kinetics makes the **Kinetic Brawler**. [Swap lead to Kinetics](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Falling Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap.6a83d3e4bad2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Falling Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap.680d6671fe8f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Falling Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap-pack.4b24da7de287-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Falling Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap-pack.04f06669c846-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Falling Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap-plain.47134ade1719-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Falling Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/1-falling-clap-plain.1f840b95c85f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
@@ -952,6 +1106,10 @@ Sneak and punch the air or a block, with no tool in either hand, while falling f
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Running Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram.cb1e278b86e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Running Ram" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram.71e418182673-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Running Ram, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram-pack.a30b8acacfa4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Running Ram, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram-pack.33b4bfd04f28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Running Ram, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram-plain.a37ec4b1ff97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Running Ram, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/2-running-ram-plain.5d21a366e9b5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -971,6 +1129,10 @@ Sprint and punch a mob or player with an empty main hand for bonus damage that g
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace.011f5a54d8bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Brace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace.96217bd34eff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iron Brace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace-pack.dec671ce41cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Iron Brace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace-pack.e1e4168b59e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Iron Brace, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace-plain.ab67282837af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Iron Brace, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-kinetics/3-iron-brace-plain.64cbd4f8667e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s.
@@ -994,6 +1156,8 @@ Unarmed leading Nether makes the **Infernal Brawler**. [Swap lead to Nether](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flint Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/1-flint-knuckles.44ade1ed212b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Flint Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/1-flint-knuckles-pack.a648904355f0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Flint Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/1-flint-knuckles-plain.5952e38f9309-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1014,6 +1178,10 @@ Passive: once your Unbroken Combo (each hit without a melee weapon adds a stack)
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.b147a12be902-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.9f41520733b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rock Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-pack.ffd11fd80f1b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rock Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-pack.eca7c49d9127-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rock Breaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-plain.9ec82f3103f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rock Breaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-plain.50e0315dd6c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1033,6 +1201,8 @@ Passive: with an empty main hand you break netherrack, soul sand and soul soil f
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Smothering Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/3-smothering-blow.d9bb6acb269f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Smothering Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/3-smothering-blow-pack.31ca5f55ac5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Smothering Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/3-smothering-blow-plain.be4dfd61b8e3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1055,6 +1225,10 @@ Unarmed leading Pickaxes makes the **Deep Brawler**. [Swap lead to Pickaxes](/ad
 <div class="adapt-demo">
 <video aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.85433c7dddc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.0f84313334e4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-pack.85bb3ad99bfb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Knuckle Chisel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-pack.f0ce7622c58f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-plain.4358b67784e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Knuckle Chisel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-plain.3fbb0759abdc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s.
@@ -1073,6 +1247,10 @@ Punch natural ore with an empty main hand for a chance to knock off one drop. Fr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wall Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver.74af78e5d67d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wall Driver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver.ccb7761ca89d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wall Driver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver-pack.3d12bd53a813-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wall Driver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver-pack.6fee27c9f67e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wall Driver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver-plain.1ba9b9be808c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wall Driver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/2-wall-driver-plain.1726119a6e01-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1091,6 +1269,10 @@ Passive: when a mob or player you throw with Seismic Throw hits a wall of stone,
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.1b17aef2f10f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.91bc0ff1d0f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quarry Rest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-pack.7f0fdf009ef5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quarry Rest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-pack.67fb88e91bbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quarry Rest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-plain.333f2b015ea9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quarry Rest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-plain.ff144ac59a78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -1114,6 +1296,10 @@ Unarmed leading Ranged makes the **Far-Sighted Brawler**. [Swap lead to Ranged](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Living Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow.6fed431ff69f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Living Arrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow.80225ac55d00-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Living Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow-pack.6cf721cfcde9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Living Arrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow-pack.a7a8f64e03f2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Living Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow-plain.25b03567ba44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Living Arrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/1-living-arrow-plain.c0f491765429-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -1135,6 +1321,10 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.77bb996cce44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.3fa74dedb469-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arrow Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-pack.ce4f509f5a95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Arrow Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-pack.f769aec4a9f6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrow Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-plain.561101db9b5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Arrow Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-plain.dbc9350bbd3c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -1151,6 +1341,10 @@ Arrows that fly at you from the front while your main hand is empty are caught b
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo.32ddb25748ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Banked Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo.c165cb5749b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Banked Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo-pack.debf6f575473-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Banked Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo-pack.798d6f292a05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Banked Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo-plain.85f20555c520-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Banked Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/3-banked-combo-plain.94342c7dad1b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1176,6 +1370,10 @@ Unarmed leading Rift makes the **Rifted Brawler**. [Swap lead to Rift](/adapt/mu
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.0d2900c390be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.3dcd7809ae0b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Punt Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-pack.cd798d3d324f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Punt Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-pack.87d5f2a27b9b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Punt Through, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-plain.800bb97c89cf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Punt Through, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-plain.231ea72bc6be-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 7.5 s, 5 s at levels 1, 2 and 3.
@@ -1193,6 +1391,10 @@ Sprint and punch a mob with an empty main hand to send it through a rift. It tel
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pocket Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm.e3984c13bf99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Disarm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm.ce1570e5bdf2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pocket Disarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm-pack.fc28d1a92bbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pocket Disarm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm-pack.33c77c8ff548-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pocket Disarm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm-plain.e55de8b580be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pocket Disarm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/2-pocket-disarm-plain.4c3fd4806aa9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -1210,6 +1412,10 @@ Disarm sends eligible drops to your ender chest. If it is full, they go in your 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge.3abc5fb5383c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge.ecd1823b501a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge-pack.bb78bb34af93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge-pack.debbeb3f6a39-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge-plain.775f7ac17b4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/3-blink-charge-plain.d606e8509b09-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1237,6 +1443,10 @@ Unarmed leading Seaborne makes the **Tidal Brawler**. [Swap lead to Seaborne](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.f2ff529c7c54-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.b13ad7a3c0a0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Drowning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-pack.5eec67261697-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Drowning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-pack.23b4ca8e3d05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Drowning Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-plain.212962d86605-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Drowning Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-plain.fdf457a4e7b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Seismic Throw](/adapt/upgrades/unarmed#seismic-throw-upgraded-unarmed-seismic-throw).
@@ -1254,6 +1464,8 @@ Grapple a submerged creature to pull it under and take its remaining air for you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tidal Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap.cce0373ce61c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tidal Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap-pack.c9ffeb6bd46f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tidal Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap-plain.41db54b1c059-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1277,6 +1489,8 @@ Sneak and punch the air or a block, with no tool in either hand, while you are i
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Breath Taken" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken.b07c1ca79c2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Breath Taken, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken-pack.9fdc1b6299e4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Breath Taken, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken-plain.6d649fae6888-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1299,6 +1513,10 @@ Unarmed leading Stealth makes the **Silent Brawler**. [Swap lead to Stealth](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.79cea97b5eb9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickpocket Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab.d4aaada7ecea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pickpocket Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab-pack.89f39b59301e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pickpocket Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab-pack.68077a743211-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pickpocket Jab, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab-plain.a67bd1df598a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pickpocket Jab, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/1-pickpocket-jab-plain.c2c697cd440c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 5.5 s, 3.5 s at levels 1, 2 and 3.
@@ -1313,6 +1531,8 @@ A sneaking jab on a mob that has not noticed you lifts the item from its hand. I
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Nerve Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike.88089726d9f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Nerve Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike-pack.1484267f1052-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Nerve Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/2-nerve-strike-plain.fcf690ea277f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1332,6 +1552,10 @@ Passive: while you have Unbroken Combo, a punch with no tool in either hand on a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.e599c11341ba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smoke Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap.bbc0e7768120-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Smoke Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap-pack.55589c85af04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Smoke Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap-pack.614e9a64f98d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Smoke Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap-plain.e1fc1db6c7ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Smoke Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-stealth/3-smoke-clap-plain.099f842f2f29-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -1361,6 +1585,8 @@ Unarmed leading Swords makes the **Bladed Brawler**. [Swap lead to Swords](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.494291b80950-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.b2da06c03c54-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Catch Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-pack.41756db76c02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Catch Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-pack.a5c194660e7d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).
@@ -1378,6 +1604,10 @@ Catch the sword your finisher takes from a mob. Your first strike with that blad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hand to Hilt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt.d88fd0bd20b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hand to Hilt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt.e984ddd50741-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hand to Hilt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt-pack.13ff5778e2c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hand to Hilt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt-pack.86707970e359-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hand to Hilt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt-plain.608c0cd16e8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hand to Hilt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/2-hand-to-hilt-plain.58517110b5f8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1395,6 +1625,10 @@ Switch to a sword while your Unbroken Combo has stacks to turn them into Tempest
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Low Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle.46b4d1b8f9e9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Low Tackle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle.359d993f21af-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Low Tackle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle-pack.7e2f8298b795-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Low Tackle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle-pack.af20c09ff938-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Low Tackle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle-plain.379bede78616-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Low Tackle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/3-low-tackle-plain.44469d295d76-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1418,6 +1652,10 @@ Unarmed leading Taming makes the **Wild Brawler**. [Swap lead to Taming](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo.8a00e000fa08-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo.92cbab40d983-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo-pack.afd0a474628a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo-pack.5b99e92c476f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo-plain.47d2aef654f0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/1-pack-combo-plain.404b6008e4d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1437,6 +1675,8 @@ Passive: while your Unbroken Combo has stacks, each punch with no tool in either
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tossed to the Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/2-tossed-to-the-pack.627e693dfcba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tossed to the Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/2-tossed-to-the-pack-pack.622bf42b8d4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tossed to the Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/2-tossed-to-the-pack-plain.58dacf9be0c7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1455,6 +1695,8 @@ Passive: when you throw a mob or player with Seismic Throw (sneak and punch to g
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.0ccf3ee3a7a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.7b6c87b0e711-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Second Wind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind-pack.a76db90c287f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Second Wind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind-plain.f35e8d1d793c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1478,6 +1720,10 @@ Unarmed leading TragOul makes the **Sanguine Brawler**. [Swap lead to TragOul](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Red Haymaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker.39f82c1ae25b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Red Haymaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker.f594f6fc6689-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Red Haymaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker-pack.64e052ce19f1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Red Haymaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker-pack.6fd2b64c5c1a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Red Haymaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker-plain.4561aff4fbc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Red Haymaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/1-red-haymaker-plain.48117a3d7fdf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1496,6 +1742,10 @@ Passive: Unbroken Combo's finisher (sneak and punch at full combo stacks) spends
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood.267f32c99212-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood.6563da265385-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Still Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood-pack.93319118d4ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Still Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood-pack.ef2577d5e5ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Still Blood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood-plain.07c0760b8b2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Still Blood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/2-still-blood-plain.dc414bf86b24-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation).
@@ -1512,6 +1762,8 @@ Passive: while you Meditate (sneak and stand still with both hands empty, out of
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plague Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap.cb4dfbb169bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plague Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap-pack.af770ae2b995-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plague Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-tragoul/3-plague-clap-plain.747229c87538-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.

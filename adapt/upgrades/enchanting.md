@@ -16,6 +16,8 @@ These upgrades are available only after you mutate Enchanting (see [Mutations](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.beae52418f5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arcane Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand-pack.7cca4af054a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arcane Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand-plain.5de043075db5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Quick-Click Enchant, Infusion Transfer and Tome Rebinding
@@ -48,6 +50,10 @@ Take a result from a grindstone to pull one enchantment of the ground item onto 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.478b447e4e93-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.8c5a01a4f9f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.eb417af001f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.859478497ca7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fate Weaver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-plain.ee22924ddce7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fate Weaver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-plain.ff0901c03ac0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Offer Reroll, Rune Sight and Bookshelf Attunement
@@ -72,6 +78,10 @@ Sneak and right-click an enchanting table, or right-click while sneaking and loo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.2bda62bb4ce6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soulforged" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged.dc600dc625e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soulforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-pack.f1b0d5a19545-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Soulforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-pack.62bfbab6e8fd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soulforged, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-plain.b384abf56b2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Soulforged, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-soulforged-plain.7372060bd99c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Soul Link, Echo of Knowledge and Curse Cleansing

@@ -24,6 +24,10 @@ Pickaxes leading Agility makes the **Fleet Delver**. [Swap lead to Agility](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.34d4cbff15c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.2a75a7e915bb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cragbite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-pack.c998cf84cb08-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cragbite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-pack.d8040708d30b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cragbite, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-plain.0762361836a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cragbite, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-plain.a8c3c2829385-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Wall Jump](/adapt/11-skill-agility#wall-jump-agility-wall-jump).
@@ -49,6 +53,8 @@ How to use: Hold jump against natural rock.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tunnel Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint.5e9518026ef1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tunnel Sprint, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint-pack.02a63b4c23c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tunnel Sprint, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint-plain.755370e7ab58-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Wind Up](/adapt/11-skill-agility#wind-up-agility-wind-up).
@@ -80,6 +86,10 @@ How to use: Sprint into natural rock with a pickaxe.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.9eaddd2eb1ab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.051b127884a9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seam Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-pack.b04c46d61ea5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seam Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-pack.b1df53ff3519-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seam Hook, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-plain.05fc8e0c048b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seam Hook, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-plain.5ae3cc39dd63-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Wall Jump](/adapt/11-skill-agility#wall-jump-agility-wall-jump).
@@ -113,6 +123,8 @@ Pickaxes leading Architect makes the **Stonewrought Delver**. [Swap lead to Arch
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tunnel Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder.18e8aaff187c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tunnel Builder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder-pack.324865dde9b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tunnel Builder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder-plain.03a25b14c33c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -137,6 +149,8 @@ Passive: each Earthshaker bore finishes its tunnel with cobblestone or cobbled d
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cut to Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan.d829edfdec10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cut to Plan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan-pack.c0ce7faf43af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cut to Plan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan-plain.0d9d6372326a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
@@ -161,6 +175,8 @@ How to use: Sneak-mine inside your chalk rectangle.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spanwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork.36c93f68bf6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spanwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork-pack.00ffbf946e77-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spanwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork-plain.a91c9b93752f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
@@ -188,6 +204,10 @@ Pickaxes leading Axes makes the **Cleaving Delver**. [Swap lead to Axes](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.85fd0580c00a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.5363281fd4c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pick Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-pack.2ced9eed9ce0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pick Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-pack.47a39303eeeb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pick Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-plain.f931546564e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pick Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-plain.08f73a73f0b1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
@@ -217,6 +237,10 @@ How to use: Swap-hands with a pickaxe.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pillar Fell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell.0fe24c8cd1c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pillar Fell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell.25fdc8d72431-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pillar Fell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell-pack.72ea43a4337c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pillar Fell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell-pack.93bf5161dba7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pillar Fell, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell-plain.95dc564f3142-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pillar Fell, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/2-pillar-fell-plain.db8c4e3073f4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall).
@@ -248,6 +272,10 @@ How to use: Mine the base of a free-standing natural rock pillar with a pickaxe.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.6291bee0b11d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hafted Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick.3faab44d851b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hafted Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick-pack.02a1ad426489-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hafted Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick-pack.40856e21aa2b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hafted Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick-plain.f73661cbee61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hafted Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/3-hafted-pick-plain.b4b0df47b1de-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Cleave](/adapt/13-skill-axes#cleave-axe-cleave).
@@ -284,6 +312,10 @@ Pickaxes leading Blocking makes the **Shielded Delver**. [Swap lead to Blocking]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Miner's Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.076386970852-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Miner&#x27;s Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.3501b5d554ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Miner's Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-pack.b33bed797874-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Miner&#x27;s Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-pack.90aa72191ce7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Miner's Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-plain.9fd11193fbe5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Miner&#x27;s Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-plain.06a56cc545a7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -308,6 +340,8 @@ Passive: for 2 seconds after each natural block you break with a pickaxe, the sh
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarried Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall.3bc4c970f289-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quarried Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall-pack.99248aa6734f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quarried Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall-plain.3995d1d77120-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
@@ -330,6 +364,8 @@ How to use: Face an opening, sneak still with the shield raised for 1 second, th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Plate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-ore-plate.b3b6e84a0793-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Plate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-ore-plate-pack.66fcb1be2327-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Plate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/3-ore-plate-plain.72810fce5568-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -359,6 +395,8 @@ Pickaxes leading Brewing makes the **Distilled Delver**. [Swap lead to Brewing](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rush Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic.9f3fbdf194fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rush Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic-pack.9c3424af84de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rush Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic-plain.8492de02f179-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -381,6 +419,10 @@ Passive: Haste from a potion you brewed and drank works one level higher while y
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.e0d1b58612a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.ac4b4909a52d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blackdamp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-pack.178ea2c0bb7d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blackdamp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-pack.f317be49334d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blackdamp, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-plain.6c83e942696e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blackdamp, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-plain.8f87b112d23f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
@@ -406,6 +448,8 @@ How to use: Set a Prospector's Charge with a harmful brew in your Bandolier; pic
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Philter Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin.3041f3467f06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Philter Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin-pack.fdb6b71b4ef9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Philter Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin-plain.6113583b0731-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -431,6 +475,10 @@ Pickaxes leading Chronos makes the **Timeless Delver**. [Swap lead to Chronos](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.8e5a09e49b7b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.80c5184d9547-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rewound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-pack.87636edd0a67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rewound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-pack.988089fb6dd3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rewound Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-plain.02d9cce77f1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rewound Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-plain.57f6564e74f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 2 min, 90 s, 1 min at levels 1, 2 and 3.
@@ -447,6 +495,10 @@ Sneak and right-click air to rewind wear from the pick type in this slot. Unbrea
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.73477c083ba4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stone Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt.f537db83df57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt-pack.ad5910dadc21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stone Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt-pack.2c912f8d7202-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Debt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt-plain.71475565f96b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stone Debt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/2-stone-debt-plain.5596f5868784-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
@@ -464,6 +516,8 @@ Passive: while Eternal Pick's mining Resistance is on you (every few blocks you 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.e802616fe4aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lasting Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey-pack.2800b6ec291b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lasting Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey-plain.a73d9af56020-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -490,6 +544,8 @@ Pickaxes leading Crafting makes the **Forged Delver**. [Swap lead to Crafting](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.52b800b48876-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Vein to Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block-pack.97ecfdd9e534-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Vein to Block, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block-plain.77576b02b91e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -506,6 +562,10 @@ After Motherlode breaks a vein, Vein to Block packs matching materials from your
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.919f0b4bc961-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.baf12f65403c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Maker Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-pack.4d9c0c7eae11-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Maker Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-pack.386163e2abf4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Maker Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-plain.680b8946c5e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Maker Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-plain.4c60c21eff08-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
@@ -523,6 +583,10 @@ Carry damaged gear in your off hand. Each natural ore you strike repairs it in b
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.234b7ce5d6c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.20c4591cad54-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-pack.7d3b712296b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Field Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-pack.93fe114e0193-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-plain.7d4b589f02b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Field Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-plain.d314e34afafd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -545,6 +609,8 @@ Pickaxes leading Discovery makes the **Wayfaring Delver**. [Swap lead to Discove
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey.945cb2d715b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey-pack.90c9f64b07bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey-plain.1efc8e3b6750-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Quarry Sense](/adapt/25-skill-pickaxes#quarry-sense-pickaxe-quarry-sense).
@@ -569,6 +635,8 @@ How to use: Scan with Quarry Sense.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mineral Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes.9c10a6e90d30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mineral Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes-pack.4fd498d21a6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mineral Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes-plain.b2172f3500d5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Quarry Sense](/adapt/25-skill-pickaxes#quarry-sense-pickaxe-quarry-sense).
@@ -593,6 +661,8 @@ How to use: Mine natural ore, then scan with Quarry Sense.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cave Map" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map.ab02f0d98444-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cave Map, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map-pack.c6956c12b376-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cave Map, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map-plain.81f3c011f219-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -624,6 +694,10 @@ Pickaxes leading Enchanting makes the **Runic Delver**. [Swap lead to Enchanting
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Book Bound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick.c750970ae7b8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Book Bound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick.a942ad9ed2d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Book Bound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick-pack.75387b713a02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Book Bound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick-pack.ef31f398d4d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Book Bound Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick-plain.99992d6ff283-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Book Bound Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/1-book-bound-pick-plain.5ab210f534b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -641,6 +715,10 @@ Passive: when the enchanting table gives your pickaxe neither Fortune nor Silk T
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.0b1a07822888-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.5edfdcbe4161-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mending Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-pack.d44e5939e5e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Mending Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-pack.9c30ca84573a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mending Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-plain.1632da4a691f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Mending Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-plain.416307a86b3e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4.5 s, 3.5 s, 2.5 s at levels 1, 2 and 3.
@@ -681,6 +759,10 @@ Pickaxes leading Excavation makes the **Earthen Delver**. [Swap lead to Excavati
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.88e5d93606fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.aa9fbb54cbf1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pick and Sieve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-pack.ad3893408797-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pick and Sieve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-pack.f7234be6c751-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pick and Sieve, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-plain.0da83a710475-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pick and Sieve, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-plain.3864e9b0c737-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -699,6 +781,8 @@ Passive: your pickaxe digs dirt, sand, gravel, mud and clay at close to shovel s
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.4aa544666b89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clay Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein-pack.97a07a02c45e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clay Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein-plain.cce257107811-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Veinminer](/adapt/25-skill-pickaxes#veinminer-pickaxe-veinminer).
@@ -715,6 +799,10 @@ While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.5b8b75e414f3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.2e093e0978b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shared Rhythm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-pack.0fa61e241839-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Shared Rhythm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-pack.31b48c1afc0a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shared Rhythm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-plain.39f12a378b20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shared Rhythm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-plain.9bc98dc707bc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
@@ -737,6 +825,8 @@ Pickaxes leading Golemancy makes the **Clockwork Delver**. [Swap lead to Goleman
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.a5224fe19ba9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ember Smelter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter-pack.2d356ca82a68-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ember Smelter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter-plain.162f5b5ec56f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Autosmelt](/adapt/25-skill-pickaxes#autosmelt-pickaxe-autosmelt).
@@ -754,6 +844,10 @@ Passive: while one of your golems is near, iron, gold and copper ore you mine wi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.0d1126bc1869-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.c0aa8aad5862-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Chisel Feed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-pack.395aa3aead63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Chisel Feed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-pack.097238a0a1e4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chisel Feed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-plain.5f4432eeed06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Chisel Feed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-plain.f248b2e900fb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1 s. Requires [Ore Chisel](/adapt/25-skill-pickaxes#ore-chisel-pickaxe-chisel).
@@ -772,6 +866,10 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.18f077d4f334-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.ab3343af6442-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spare Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-pack.e30838ef96d5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spare Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-pack.cf9143330084-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spare Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-plain.ffb3657e0fe4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spare Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-plain.baff1cf82bda-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 min, 2 min, 1 min at levels 1, 2 and 3.
@@ -795,6 +893,8 @@ Pickaxes leading Herbalism makes the **Verdant Delver**. [Swap lead to Herbalism
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.5adfe544f7bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Geode Picking, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking-pack.7c8a2f71530e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Geode Picking, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking-plain.0a81cce56ba7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -810,6 +910,8 @@ Passive: an amethyst cluster, glow lichen or cave vines you mine with a pickaxe 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.c848de6e932a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lush Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense-pack.a4b7abaef437-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lush Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense-plain.343d7c9b5f56-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -828,6 +930,8 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.4fd41b31fcfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fungus Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein-pack.2b2a8e85608d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fungus Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein-plain.5c021828350b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Veinminer](/adapt/25-skill-pickaxes#veinminer-pickaxe-veinminer).
@@ -850,6 +954,10 @@ Pickaxes leading Hunter makes the **Feral Delver**. [Swap lead to Hunter](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.120bc9d8b272-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.77b41cb66c08-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Listener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-pack.4e33f38828f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stone Listener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-pack.5b0a28692487-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Listener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-plain.0a57c530be6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stone Listener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-plain.b7b0409bb497-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -868,6 +976,10 @@ Passive: when Earthshaker bores a face or Motherlode breaks a vein (every connec
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.8120c3ad9ebb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.471bc7740fb9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spawner Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-pack.cee31edc4843-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spawner Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-pack.2b3c91ee6a6a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spawner Trophy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-plain.b0c1cfc778d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spawner Trophy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-plain.f3e702f28296-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -885,6 +997,10 @@ Passive: a natural spawner you break with a pickaxe also drops trophy materials 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.088a67441e9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pit Trap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap.a2555314848f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pit Trap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap-pack.64d238c50315-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pit Trap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap-pack.84291c48d6c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pit Trap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap-plain.6959a864fdd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pit Trap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/3-pit-trap-plain.2dced0b9844c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3.
@@ -909,6 +1025,8 @@ Pickaxes leading Kinetics makes the **Kinetic Delver**. [Swap lead to Kinetics](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.7937f6b42cc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Drop Shaft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft-pack.6e321dae8975-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Drop Shaft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft-plain.ab281721a2d0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -927,6 +1045,8 @@ Break the block under your feet with a pickaxe, without sneaking, and you keep d
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rockhammer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer.b518e004a3ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rockhammer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer-pack.5fce7773aef5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rockhammer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer-plain.5e2f52f3b380-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4 s.
@@ -951,6 +1071,10 @@ How to use: Mine natural blocks until your mace glints, then hit a creature with
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.9343746da01d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.54cc71ff3a04-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Titan Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-pack.dac67f5c9252-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Titan Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-pack.3cf539cc4d15-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Titan Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-plain.923462112776-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Titan Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-plain.8aaa960337eb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Mass Shift](/adapt/23-skill-kinetics#mass-shift-kinetics-mass-shift) and [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
@@ -979,6 +1103,10 @@ Pickaxes leading Nether makes the **Infernal Delver**. [Swap lead to Nether](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.ce679786740c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.5899eca6aeb2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Highway Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-pack.7616e942f5c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Highway Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-pack.4ebf5f517ec2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Highway Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-plain.025a613d86d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Highway Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-plain.c8344d8ac343-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker) and [Netherrack Mason](/adapt/24-skill-nether#netherrack-mason-nether-netherrack-mason).
@@ -1001,6 +1129,10 @@ How to use: Sneak and mine netherrack, basalt or blackstone with a pickaxe.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.d860197594da-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.ca2722208daf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hellblast Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-pack.72c4f2253228-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hellblast Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-pack.64e262458d7f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hellblast Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-plain.b43cc6e8505c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hellblast Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-plain.4ad6ca84c0b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Earthshaker](/adapt/upgrades/pickaxe#earthshaker-upgraded-pickaxe-earthshaker).
@@ -1025,6 +1157,10 @@ How to use: Set a Prospector's Charge on netherrack, basalt, blackstone or nethe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.e9a05ee162d3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.0d25e680d648-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hellforge Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-pack.fd2c44b8b85d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hellforge Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-pack.c5a060840234-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hellforge Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-plain.5959db7c23af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hellforge Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-plain.8e4bbc89e245-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Hellwalker](/adapt/upgrades/nether#hellwalker-upgraded-nether-hellwalker).
@@ -1051,6 +1187,8 @@ Pickaxes leading Ranged makes the **Far-Sighted Delver**. [Swap lead to Ranged](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.5e85bb5b4529-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Splinters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters-pack.c31265fba1bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Splinters, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters-plain.56c4b6a979ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Tunnel Bore](/adapt/25-skill-pickaxes#tunnel-bore-pickaxe-tunnel-bore).
@@ -1070,6 +1208,8 @@ Passive: each extra block Earthshaker bores (mining rock with a pickaxe also bre
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.8614f090fc7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Chisel Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot-pack.186713d2bc50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chisel Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot-plain.55f0ecaf858e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s, 2 s, 1.2 s at levels 1, 2 and 3. Requires [Ore Chisel](/adapt/25-skill-pickaxes#ore-chisel-pickaxe-chisel).
@@ -1088,6 +1228,10 @@ With Motherlode, aim at natural ore beyond arm’s reach and right-click the air
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.5c376be2c24e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.f71e6f156869-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quarry Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-pack.a53292fcce58-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quarry Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-pack.ca7e51990f1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quarry Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-plain.b70ce39bfa7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quarry Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-plain.22b2c1903037-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
@@ -1111,6 +1255,8 @@ Pickaxes leading Rift makes the **Rifted Delver**. [Swap lead to Rift](/adapt/mu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.ae7f9cb78139-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Pocket Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick-pack.63b2ac77f46d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Pocket Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick-plain.b080fccfde17-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1127,6 +1273,10 @@ Passive: when your inventory is full, drops from blocks you mine with a pickaxe 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.6232bf74ece0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.7e0af28c3f37-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spare Pick Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-pack.fea3f6247749-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spare Pick Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-pack.d0bfbbc2ff75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spare Pick Pull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-plain.2a3c3b04df2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spare Pick Pull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-plain.98fce2d8c0ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2 min, 1 min, 30 s at levels 1, 2 and 3.
@@ -1143,6 +1293,10 @@ Sneak and right-click air with a pick to exchange it for the best spare in your 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.9cdb6491faa5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.689e5747eb0d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of End Stone Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-pack.45f6e72839d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of End Stone Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-pack.349c68384422-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of End Stone Rush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-plain.6c038624ce41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of End Stone Rush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-plain.74f83ceaf815-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Obsidian Rush](/adapt/25-skill-pickaxes#obsidian-rush-pickaxe-obsidian-rush).
@@ -1165,6 +1319,8 @@ Pickaxes leading Seaborne makes the **Tidal Delver**. [Swap lead to Seaborne](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.c24a3827d5d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dry Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore-pack.cf219f9dc97a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dry Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore-plain.22912815522d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Tunnel Bore](/adapt/25-skill-pickaxes#tunnel-bore-pickaxe-tunnel-bore).
@@ -1180,6 +1336,8 @@ Passive: when Earthshaker bores a face (mining rock with a pickaxe also breaks t
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.02e693e8b2bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Salvage Scan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan-pack.660d52c26cc5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Salvage Scan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan-plain.2894d0fc3bc9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1197,6 +1355,8 @@ Passive: a Quarry Sense scan (sneak and right-click with an iron or better picka
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.f8a486006321-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quench Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike-pack.6bdc5548c30b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quench Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike-plain.4a519666161a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1220,6 +1380,10 @@ Pickaxes leading Stealth makes the **Silent Delver**. [Swap lead to Stealth](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.2f0227e73ebc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.6c0285a66446-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Muffled Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-pack.1689f82311c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Muffled Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-pack.c87da6c65b08-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Muffled Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-plain.2e3b9843de55-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Muffled Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-plain.43fb1b415f3c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1235,6 +1399,8 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.5dc1ef64f24b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cave Ambush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush-pack.e0a5813463da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cave Ambush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush-plain.0051862dcdd3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s. Requires [Assassinate](/adapt/29-skill-stealth#assassinate-stealth-assassinate).
@@ -1254,6 +1420,9 @@ While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.51707f89ae28-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.a373701fa519-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rock Skin Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost-pack.217d304646f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rock Skin Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost-pack.c0c459561923-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rock Skin Ghost, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost-plain.c8cb5f1ec0e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Ghost's Armor](/adapt/29-skill-stealth#ghosts-armor-stealth-ghost-armor) and [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin).
@@ -1276,6 +1445,10 @@ Pickaxes leading Swords makes the **Bladed Delver**. [Swap lead to Swords](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.de71db77162b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.c57357d01bac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Whetstone Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-pack.c607fa283405-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Whetstone Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-pack.1913b903bd84-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Whetstone Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-plain.a6585cd4e61b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Whetstone Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-plain.cd21b858909a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1294,6 +1467,8 @@ Passive: while a sword is on your hotbar, every so many ores Motherlode breaks a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.ae0d7a8c4a51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shared Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact-pack.50fe38896e02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shared Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact-plain.bf9056bae889-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Unbreakable Pact](/adapt/25-skill-pickaxes#unbreakable-pact-pickaxe-unbreakable-pact).
@@ -1309,6 +1484,8 @@ Passive: while you hold Eternal Pick, damage that would break one of your swords
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.a4f7812c9eed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trophy Notch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch-pack.ba480c7a8c9d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trophy Notch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch-plain.4002bea2c779-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1331,6 +1508,8 @@ Pickaxes leading Taming makes the **Wild Delver**. [Swap lead to Taming](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.3f463e211e3a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.6727849bc63c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound-pack.7cf950fb18aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Hound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound-plain.e879547701dc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
@@ -1350,6 +1529,8 @@ Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Animal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal.ea68e2643320-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Animal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal-pack.656b54ace3fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Animal, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal-plain.4d7aad7748b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1367,6 +1548,10 @@ Passive: when your inventory has no room, drops from ore and blocks you mine wit
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.763b9e5e9d6c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.214671bbe5cf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rhythm Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-pack.82d205db3832-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rhythm Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-pack.a521a273d4cf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rhythm Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-plain.7ccbecfa036c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rhythm Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-plain.f86c751d2fed-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Repair Rhythm](/adapt/25-skill-pickaxes#repair-rhythm-pickaxe-repair-rhythm).
@@ -1391,6 +1576,10 @@ Pickaxes leading TragOul makes the **Sanguine Delver**. [Swap lead to TragOul](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.3467e9639f42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.051dcee1a5e8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blooded Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-pack.20fc71a96ba7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blooded Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-pack.7096f3c6376b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blooded Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-plain.29e678140db4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blooded Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-plain.1521b66cd593-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1409,6 +1598,8 @@ Natural ore repairs the pick and gives you health back. Between veins a worn pic
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.f3aa4fe40646-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fossil Raise, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise-pack.3bb7165b2a9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fossil Raise, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise-plain.7b5ece8a7fe1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1426,6 +1617,10 @@ Mine a vein to raise a skeletal servant to guard the dig. A fossil calls one imm
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.81da74de45b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.aef4b71a61f2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grave Robber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-pack.b1fe4363e044-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Grave Robber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-pack.f7f8506682f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grave Robber, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-plain.faffdf4800e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Grave Robber, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-plain.ec4abb6f85ea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s. Requires [Bone Harvest](/adapt/32-skill-tragoul#bone-harvest-tragoul-bone-harvest).
@@ -1450,6 +1645,10 @@ Pickaxes leading Unarmed makes the **Iron-Fisted Delver**. [Swap lead to Unarmed
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarry Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles.542773ca10af-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles.701bee010c13-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quarry Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles-pack.9858cf3fe73c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quarry Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles-pack.099f73a75b33-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quarry Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles-plain.59d30e5ae93d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quarry Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/1-quarry-knuckles-plain.409994cd85c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1468,6 +1667,10 @@ Passive: each stone or deepslate block you mine with a pickaxe stores a little e
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.d63ed11324ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Warmed Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip.5eb786810682-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Warmed Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip-pack.7ffd1d775681-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Warmed Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip-pack.3a91aef6d906-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Warmed Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip-plain.155dd5aa7081-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Warmed Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/2-warmed-grip-plain.657a8b33c84e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1485,6 +1688,10 @@ Passive: after you kill a hostile mob with your bare hands, your pickaxe bites i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.3784ff2e7ebb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rockslide Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge.099399280bf8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rockslide Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge-pack.381002945f2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rockslide Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge-pack.b6b66878f2e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rockslide Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge-plain.7188caf3c36e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rockslide Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-unarmed/3-rockslide-charge-plain.3ef8cc5a794d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Stone Skin](/adapt/25-skill-pickaxes#stone-skin-pickaxe-stone-skin) and [Battering Charge](/adapt/33-skill-unarmed#battering-charge-unarmed-battering-charge).

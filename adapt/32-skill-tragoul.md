@@ -25,6 +25,8 @@ If Adapt's global hardcore reset is on, death wipes all skill data. Otherwise, w
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/tragoul/level_up.1b39967bd7fe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/tragoul/level_up-pack.cb5bbc24f3cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/tragoul/level_up-plain.0d0612cc897b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -49,6 +51,9 @@ Blood Pact, Curse of Frailty, Last Rites, Soul Siphon, and Healing have the enab
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.5f06771e4398-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.6050b2f1da00-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Thorns, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-pack.53fb1185847a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Thorns, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-plain.bdb8e1bcf769-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Thorns, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-plain.8881719395f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -65,6 +70,10 @@ A hit, including a projectile, reflects `damageMultiplierPerLevel` times the lea
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.55465ea7ce45-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.914444f4000a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Globe of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-pack.d2be4d33b6dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Globe of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-pack.97fd355e7901-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Globe of Pain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-plain.876796b0f3f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Globe of Pain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-plain.ab097437aea2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -84,6 +93,8 @@ A melee hit is split as `originalDamage / (sharedTargets + 1)` plus the per-leve
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.565342a84f84-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Will of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing-pack.b086cc962adb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Will of Pain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing-plain.f27695ccfb49-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -102,6 +113,10 @@ A living attacker that damages you loses a fixed amount of health, and you are h
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.325b49c0ce35-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Corpse Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance.9e68d31713ba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Corpse Lances, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance-pack.c8048cc6e6b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Corpse Lances, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance-pack.7f1cf39c86d8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Corpse Lances, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance-plain.2457eded2119-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Corpse Lances, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/lance-plain.4de1f030b485-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -126,6 +141,10 @@ The health cost does not knock the affected player back.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.160bfffc0ec6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.1a596032a8c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-pack.663acb13456c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blood Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-pack.8c05c1cb2b6c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-plain.ca6de7b6834e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blood Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-plain.1ad80b9df0ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -153,6 +172,8 @@ A hit at or above the damage trigger can grant a random set of Speed, Regenerati
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.bad5656f34f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bone Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest-pack.bba5db06b0bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bone Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest-plain.f1573f71b093-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -179,6 +200,10 @@ A kill can drop an owner-locked globe, chosen at random, tagged `adapt:tragoul-g
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.598d33df9e9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Corpse Explosion" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion.a8b027f62405-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Corpse Explosion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion-pack.2aef48ba0b1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Corpse Explosion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion-pack.dd538b0065f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Corpse Explosion, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion-plain.558e6f0fad20-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Corpse Explosion, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/corpse_explosion-plain.980ab7e08836-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -204,6 +229,8 @@ Every mob you or a servant kills damages nearby hostile mobs for a flat amount p
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.a1d3f0e375d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soul Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon-pack.316d44d7577a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soul Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon-plain.1761b777dab9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -226,6 +253,10 @@ Damage you are credited for heals you, including melee, arrows, TNT you lit, lin
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.d3752ee6ccdf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skeletal Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant.76dbfdaa491d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skeletal Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-pack.4b628d9ed0c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Skeletal Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-pack.ea4fe2d1a852-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skeletal Servant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-plain.4cbe57efe748-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Skeletal Servant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/skeletal_servant-plain.db4c4426b913-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -297,6 +328,10 @@ Unlearning Skeletal Servant dismisses your ordinary servants and bound bone gole
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.8ee15bc5dfee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marrow Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor.7ea798c16bb2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Marrow Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-pack.82d0fe299843-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Marrow Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-pack.50ac4967ef99-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Marrow Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-plain.efd86b4efc9d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Marrow Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/marrow_armor-plain.6e931cb2e130-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -319,6 +354,8 @@ A hit at or above the trigger consumes one bone from your inventory and removes 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.d55a4fb513bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Curse of Frailty, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-pack.320dd68bbeaf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Curse of Frailty, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-plain.ab8aa233892e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -341,6 +378,8 @@ An attacker gains Weakness, and Slowness once it is unlocked; the Weakness ampli
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.a807828eed8c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Death Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-pack.0658dc8b2eec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Death Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-plain.d265dfb0171d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -363,6 +402,10 @@ Wounded damageable entities and players inside the radius glow through walls for
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.4f653d685844-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Plague Bearer" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer.d56c9788e6ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plague Bearer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer-pack.a04dc737c365-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Plague Bearer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer-pack.9a33ab732679-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plague Bearer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer-plain.1006f2120fcf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Plague Bearer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/plague_bearer-plain.1d66fb1c877e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -387,6 +430,10 @@ Poison or Wither you applied, including a splash plus your own hit, jumps to nea
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.6d2cfd97c66e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Last Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites.87050df02a55-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Last Rites, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites-pack.94e2293a9f7f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Last Rites, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites-pack.493da22a0cf9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Last Rites, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites-plain.7378fa265b09-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Last Rites, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/last_rites-plain.7e89391a4208-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge

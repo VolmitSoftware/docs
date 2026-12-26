@@ -15,6 +15,8 @@ Hunter gains XP from killing mobs: `killFlatXp` plus `killMaxHealthXPMultiplier`
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up.5f3fbcb56eb0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up-pack.5fb7afd9315b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/hunter/level_up-plain.b960c1e411a1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -39,6 +41,8 @@ The seven struck buffs fire on most damage, but not on fall, void, lava, hot flo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline.ca0c1dafbf56-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Adrenaline" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Adrenaline, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline-pack.83d3e1b27ff5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Adrenaline, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/adrenaline-plain.8bf927d6a9af-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -55,6 +59,10 @@ Melee damage, not bow damage, rises as health falls, from nothing at full health
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.a5ebfdb9ca93-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Regen" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen.5736f6fdf332-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Regen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-pack.bc6f85570799-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Regen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-pack.bcc3a95a0d30-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Regen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-plain.de9aad6a2cfc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Regen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/regen-plain.98b8e7d67ac9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -80,6 +88,10 @@ Taking a hit applies Regeneration.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.b5222a945830-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.b1a6351c639c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.4396c90cdfc9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.9731ec59aba2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Vanishing Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-plain.49a29b971f0a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Vanishing Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-plain.866200c39079-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -104,6 +116,10 @@ Taking a hit applies Invisibility.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.60d7f523a35f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Heights" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost.7cb077c3743f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Heights, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-pack.097840960372-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Heights, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-pack.b659ccf644be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Heights, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-plain.efd360142618-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Heights, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/jumpboost-plain.174980e7bb2e-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -128,6 +144,10 @@ Taking a hit adds jump strength `+0.1 * (level + 1)` and safe fall distance `+(l
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.00109099051d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.0d0f61d79583-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.19c7e1032159-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.8471f936ad0c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-plain.8dd054231bc3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-plain.2ff5a1f95eaf-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -152,6 +172,10 @@ Taking a hit adds Luck `+(level + 1)`, which affects fishing and chest loot roll
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.ec7898a1388b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.6b0580d9057f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.48a50e74e0a7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.34bc45f6b471-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Speed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-plain.72653c943b2b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Speed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-plain.ef39d825bd0e-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -183,6 +207,10 @@ Taking a hit accelerates horizontal velocity toward `min(maxHorizontalSpeed, bas
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.232d5a46af32-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength.ece313c2c024-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-pack.ab8e7e164ae3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-pack.607d2cfa367a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Strength, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-plain.c120f8d0c54c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Strength, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/strength-plain.f28e32a8b1e1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -207,6 +235,10 @@ Taking a hit adds attack damage `+3.0 * (level + 1)` unless a Strength effect is
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.c7e736147b3d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance.78770218e1c0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-pack.ca4e611a663d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-pack.2f04e612f1f1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-plain.a7e88fdeeec0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunter&#x27;s Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/resistance-plain.4f5508c3e557-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 4 per level
@@ -231,6 +263,8 @@ Taking a hit applies Resistance.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Items Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory.fff54d375bf9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Items Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Items Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory-pack.efe1dd278912-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Items Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/drop_to_inventory-plain.a557ed75fff9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1 level · 2 knowledge
@@ -242,6 +276,8 @@ Drops from any mob kill go to the inventory regardless of the held item; block d
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.48cfefa373e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.55e9f1b38a6d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.9110f2006141-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trophy Skinner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-plain.bcfd4ba7c3bc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -267,6 +303,8 @@ A kill is clean when the shot covered the minimum range or the killing blow was 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Predator Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus.96b570a67fa2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Predator Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Predator Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus-pack.8a34159734d1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Predator Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/predator_focus-plain.6cd068457f0a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level
@@ -288,6 +326,8 @@ Melee hits on the same target add `perStackBonus * (stacks - 1)` damage after th
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Big Game Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game.90b7c9b582ff-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Big Game Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Big Game Hunter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game-pack.e59309e607ce-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Big Game Hunter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/big_game-plain.430222632208-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 7 knowledge, then 6 per level
@@ -309,6 +349,8 @@ Melee damage increases against `RAVAGER`, `IRON_GOLEM`, `WARDEN`, `WITHER`, `END
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail.d1e1a532fd37-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Blood Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail-pack.09e9908d0a78-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/blood_trail-plain.0e9931eab234-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level
@@ -340,6 +382,8 @@ A melee hit that leaves a mob at or below `woundHealthFraction` of max health st
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Snare Line" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line.41c471026108-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Snare Line" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Snare Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line-pack.19bd39728bf8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Snare Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/snare_line-plain.63957472d54a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level

@@ -16,6 +16,8 @@ These upgrades are available only after you mutate Brewing (see [Mutations](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.2acd38ee35a8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Master Distiller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller-pack.b970dcd15743-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Master Distiller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller-plain.6056c9055be0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Lingering Brew and Super Heated Brew
@@ -46,6 +48,10 @@ Personal controls: Extended potion lore (on/off).
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.4d9b20b56593-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.16468e4ef467-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Witch&#x27;s Shelf, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-pack.495297f7c101-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Witch&#x27;s Shelf, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-pack.c24b30afdaef-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Witch&#x27;s Shelf, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-plain.561376501ac6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Witch&#x27;s Shelf, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-plain.129d9cb21599-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Bottled Blindness, Bottled Darkness, Bottled Decay, Bottled Fatigue, Bottled Hunger and Bottled Nausea
@@ -70,6 +76,8 @@ Mixing: put two finished splash potions with only harmful effects and a glowston
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary.32c8ea76bc8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Apothecary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary-pack.5ba1ec3b06ff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Apothecary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary-plain.3a81b01d4bf1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Bottled Absorption, Bottled Life, Bottled Resistance and Bottled Saturation

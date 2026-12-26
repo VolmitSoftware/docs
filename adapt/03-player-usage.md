@@ -16,18 +16,24 @@ Open the menu by clicking a side of the activator block, which is a bookshelf by
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Client panel" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel.a33c61b90b1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Client panel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel-pack.1bce594dcbc0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Client panel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/native-panel-plain.7978185a3e3b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Skill details**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page.b2866720795a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skill details, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page-pack.83b1297957be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skill details, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page-plain.4d0facdcb6b7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Browsing skills**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Browsing skills" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour.526975b1d83c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Browsing skills, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour-pack.12bd797e227c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Browsing skills, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour-plain.d55bb2f47191-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 The block click opens the menu when all of these conditions hold:
@@ -49,18 +55,24 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unlearning and refunds" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund.11e8d1362bec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unlearning and refunds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund-pack.ab402100544a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unlearning and refunds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund-plain.d874ac7fe70f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Buying an upgrade**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Buying an upgrade" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade.e563f64bcea1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Buying an upgrade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade-pack.18f3b907052b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Buying an upgrade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade-plain.27b57806a561-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Learning an adaptation**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learning an adaptation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn.144f57400931-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Learning an adaptation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-pack.6ec634c18c15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Learning an adaptation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-plain.f6807e96d1f1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Buying levels charges knowledge for each level between your current and selected levels. Learning a new adaptation needs one free power unless another member of a mastery you own already holds the slot. Further levels use no extra power. Vault currency also applies when `learningEconomy.enabled` is true. Pick a level above yours to learn up to it, or a level you own to unlearn back down. The first purchase of a `permanent` adaptation asks you to confirm.
@@ -85,24 +97,31 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Changing preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences.28417921f8ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Changing preferences, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences-pack.9e2de63e8f23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Changing preferences, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences-plain.6d59d37b4d79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Insight HUD**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Insight HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud.b615a91e52e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Insight HUD, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud-pack.0839d7154aef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Insight HUD, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/insight-hud-plain.64fbf9fe5646-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **XP tracker and notifications**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of XP tracker and notifications" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast.5f82f0e86ef6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of XP tracker and notifications, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast-pack.2f803813b70a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of XP tracker and notifications, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-xp-tracker-toast-plain.23c8611caf2e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Ability resources**
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ability resources" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources.72ede238b0f1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ability resources, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources-pack.0e7570a94ba0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Editing the HUD**

@@ -22,6 +22,8 @@ Open [Blocking](/adapt/14-skill-blocking) at skill level 15 and select **Masterw
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking.271c4fd55748-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking-pack.c46f5ff57f19-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Blocking, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/blocking-plain.50ea91d9db6d-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Blocking knowledge**. Its learned members share one powe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.d3043375dff0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Armorer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer.7707a9ee086e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.adcfd17cddbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Armorer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-pack.23714925a334-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Armorer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-plain.6b49233b4a85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Armorer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/armorer-plain.61d37b1d9f8d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 While you ride with your shield raised, your mount takes 45% less damage.
@@ -44,6 +50,10 @@ While you ride with your shield raised, your mount takes 45% less damage.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.c7d38abd98bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.6752fd752463-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.8265a6cf024d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.b90f0a07b8d2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Turnabout, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-plain.d41e1cd72833-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Turnabout, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-plain.b53fba2200db-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
@@ -55,6 +65,10 @@ Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.fb39f1543405-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.17e742c53670-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.f0b858306473-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.204a34691e6c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shield Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-plain.f318db97dfb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shield Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-plain.3d76994149b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Bastion Stance works while sneak-walking. Allies behind your shield also resist knockback.
@@ -66,6 +80,10 @@ Bastion Stance works while sneak-walking. Allies behind your shield also resist 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.a2f5eaa4b1df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shieldsmith" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith.170d0b6a8e0f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shieldsmith, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-pack.c6dfe976b0ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Shieldsmith, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-pack.cea27cc27a5a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shieldsmith, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-plain.5f3918685690-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shieldsmith, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shieldsmith-plain.fa50669ed92b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A shield bash ends your shield's cooldown and gives Resistance for 3 seconds.

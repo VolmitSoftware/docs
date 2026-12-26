@@ -16,6 +16,10 @@ These upgrades are available only after you mutate Excavation (see [Mutations](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.039ed4abef40-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Landshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper.4d42062257c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Landshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-pack.3764d79a4d8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Landshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-pack.305a6320998f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Landshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-plain.dce4406b4e45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Landshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-landshaper-plain.db330ec84c91-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Tunneler, Burrow and Hasty Excavator
@@ -70,6 +74,8 @@ In each column, soft ground above the plane is dug, up to 3 blocks at level 1, 5
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.5ec294426692-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Sight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight-pack.7075daab6c61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Sight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight-plain.d739f982c7b7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Super-Seeing Spelunker and Seismic Ping
@@ -101,6 +107,8 @@ Breaking any block with a shovel or pickaxe scans the ground around it and outli
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.59a852356264-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Gravekeeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper-pack.e4effb2c86f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Gravekeeper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper-plain.497a743a1d2d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Treasure Hunter, Grave Digger and Mudlark

@@ -24,6 +24,10 @@ Swords leading Agility makes the **Fleet Duelist**. [Swap lead to Agility](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Passing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut.4f9c780d128f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Passing Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut.55d0b4d958ea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Passing Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut-pack.74b8655a2a81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Passing Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut-pack.d174ad1f263c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Passing Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut-plain.651383cbc937-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Passing Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/1-passing-cut-plain.14b462ed2ca8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -50,6 +54,10 @@ How to use: Air Dash through enemies with a sword.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.c6eb25551d9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Footwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork.998af2d5aa7d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Footwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork-pack.a7987de6c15b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Footwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork-pack.b9c6fedf6121-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Footwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork-plain.a0ce7349c861-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Footwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/2-footwork-plain.92be442f0a0c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -71,6 +79,10 @@ Sword hits while sprinting no longer stop your sprint or reset your built-up spe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slipped Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow.287c43772649-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slipped Blow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow.28b250789f97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Slipped Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow-pack.bddd4d57f38c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slipped Blow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow-pack.fa6592fe44d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Slipped Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow-plain.f1e022f69a96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slipped Blow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-agility/3-slipped-blow-plain.cb544b9ecc62-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -97,6 +109,10 @@ Swords leading Architect makes the **Stonewrought Duelist**. [Swap lead to Archi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.886073115abd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.030e4078352b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Orrery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-pack.a58ae23f1b0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Orrery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-pack.868ac38a5f93-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Orrery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-plain.271611c9e8f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Orrery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-plain.46f515520509-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -137,6 +153,8 @@ How to use: Release Crimson Cyclone while carrying building blocks.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.45b8b5cf18fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.4ef60d1f67ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Load-Bearing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-pack.d8a504786854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Load-Bearing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-plain.5c857816da3a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -161,6 +179,10 @@ While you hold a sword, a heavy hit crumbles one building block from your invent
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.6779bde75266-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.d47b2c522a1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-pack.3af38557d906-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-pack.b9974ca0fa86-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-plain.7dcb19bbde08-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-plain.6158e42af0b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -189,6 +211,10 @@ Swords leading Axes makes the **Cleaving Duelist**. [Swap lead to Axes](/adapt/m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guardbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker.fed4a45f9ab5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Guardbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker.a610cc9844f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Guardbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker-pack.0fec26346827-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Guardbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker-pack.d39f3f29dfab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Guardbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker-plain.aa28c3f3a205-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Guardbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/1-guardbreaker-plain.a25a56d250ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
@@ -210,6 +236,10 @@ A sprinting Lunge Strike hit lands like an axe. A raised shield is disabled, the
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.b1f6276a52d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Flying Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge.d9a2e30a14a4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Flying Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge-pack.bf957f29c14c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Flying Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge-pack.3bfb9b14d64e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Flying Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge-plain.1eae1fa0aac4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Flying Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/2-flying-edge-plain.198840bc4c7d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3.
@@ -235,6 +265,10 @@ How to use: Sneak and left-click air at a creature out of reach.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.dda45274d769-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.a3e894e604a4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Barkblood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-pack.d1752d21fe52-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Barkblood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-pack.522a31284498-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Barkblood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-plain.fd492c3b3125-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Barkblood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-plain.b9c3948fbe0e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -259,6 +293,8 @@ Swords leading Blocking makes the **Shielded Duelist**. [Swap lead to Blocking](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.c81fb394e12e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.ed164adea590-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deflecting Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge-pack.5dfd84a4590e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deflecting Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge-plain.188308877397-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
@@ -280,6 +316,10 @@ Swing a sword (left-click) as an arrow flies at you to send it back at whoever s
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riposte Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash.b720cd6f6a3c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Riposte Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash.4cc514a466c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Riposte Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash-pack.eec515f00310-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Riposte Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash-pack.34a5838c8e50-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Riposte Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash-plain.f98d4ba3bc5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Riposte Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/2-riposte-bash-plain.fe6042202a25-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Riposte Window](/adapt/30-skill-swords#riposte-window-sword-riposte-window).
@@ -302,6 +342,10 @@ The sword hit that spends your Riposte Window also strikes every other hostile c
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.a47d45713488-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pent Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut.6a8ab13e6f3c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pent Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut-pack.8fb1cc4c0979-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pent Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut-pack.f385465b6ce0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pent Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut-plain.b126613c3834-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pent Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/3-pent-cut-plain.fcd987e28a93-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -328,6 +372,8 @@ Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.9c7327758761-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.0f3a5788a827-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-pack.eb7a7a099617-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Coated Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-plain.d0434119db78-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -353,6 +399,10 @@ How to use: Sneak and right-click with your sword while a harmful potion is in y
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.5cb86ce9acff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.9edca9dcc9b0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tonic Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-pack.0ee85ddc7733-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tonic Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-pack.fee616bd34ce-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tonic Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-plain.a1c95c79e6cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tonic Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-plain.d06ec9e11fa4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -371,6 +421,10 @@ Each different beneficial effect on you that came from a potion adds sword damag
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.9c3384b20a8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Splash Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut.c8cf44b0c856-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Splash Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut-pack.f44de01ff99c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Splash Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut-pack.29f9212b96c8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Splash Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut-plain.02e04d363c65-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Splash Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/3-splash-cut-plain.e13e25741c91-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow).
@@ -398,6 +452,10 @@ Swords leading Chronos makes the **Timeless Duelist**. [Swap lead to Chronos](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stolen Second" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second.e67a61e501bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stolen Second" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second.22b89a0d0957-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stolen Second, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second-pack.f9c257750a78-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stolen Second, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second-pack.a301ee10f8ad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stolen Second, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second-plain.2c23cb652382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stolen Second, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/1-stolen-second-plain.85e2d7467138-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3, counted from when it ends. Requires [Time in a Bottle](/adapt/16-skill-chronos#time-in-a-bottle-chronos-time-bottle).
@@ -421,6 +479,8 @@ How to use: Land a critical hit with a charged chrono bottle on you.
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Echoed Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-echoed-wounds.a7d3c8ea860c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Echoed Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-echoed-wounds-pack.4bb2268929cd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Echoed Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/2-echoed-wounds-plain.035978fa732f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance).
@@ -446,6 +506,10 @@ How to use: Rewind with Second Chance after a fight.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Read the Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel.1b359060c275-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Read the Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel.66fe829f62e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Read the Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel-pack.9935ca2e9cce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Read the Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel-pack.792186f5b28b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Read the Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel-plain.c67d13fa4732-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Read the Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-chronos/3-read-the-duel-plain.9af16b09d080-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3. Requires [Deja Vu](/adapt/16-skill-chronos#deja-vu-chronos-deja-vu) and [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
@@ -473,6 +537,8 @@ Swords leading Crafting makes the **Forged Duelist**. [Swap lead to Crafting](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Strip the Fallen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/1-strip-the-fallen.483302fea2d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Strip the Fallen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/1-strip-the-fallen-pack.ace5a0bde9e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Strip the Fallen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/1-strip-the-fallen-plain.482cb3e2d124-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -488,6 +554,8 @@ Kill an armored mob with a sword for a chance to salvage one armor piece. You ge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Weaver's Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/2-weavers-machete.13fd509e3bdd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Weaver's Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/2-weavers-machete-pack.f1ab5e3be7cf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Weaver's Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/2-weavers-machete-plain.6b81b8f7a2fd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
@@ -504,6 +572,8 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Headsman's Due" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/3-headsmans-due.68f732de5feb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Headsman's Due, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/3-headsmans-due-pack.31d3e32eed90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Headsman's Due, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-crafting/3-headsmans-due-plain.6c0cf9632741-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge).
@@ -526,6 +596,10 @@ Swords leading Discovery makes the **Wayfaring Duelist**. [Swap lead to Discover
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.1bd3bde2a953-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.0b79c781eb95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Learned Weakness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-pack.83d594fffe25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Learned Weakness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-pack.13aa058e47a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Learned Weakness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-plain.f8a375bf7c02-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Learned Weakness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-plain.7059130fc602-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -545,6 +619,8 @@ Once you have killed enough of a species, every sword hit on it is a critical hi
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Delver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver.e16830e1922a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Delver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver-pack.95adf8aac5c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Delver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver-plain.83ca58d909ff-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -563,6 +639,8 @@ Inside a generated structure with a sword in hand, your sword hits deal more dam
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Duel Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes.106ee481ba9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Duel Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes-pack.ac0381b41b1b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Duel Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes-plain.171be9e9f6d3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -590,6 +668,8 @@ Swords leading Enchanting makes the **Runic Duelist**. [Swap lead to Enchanting]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stolen Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/1-stolen-runes.30fc721cc77a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stolen Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/1-stolen-runes-pack.a4492e93fc2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stolen Runes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/1-stolen-runes-plain.3dc584d9ee3d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -606,6 +686,8 @@ Passive: a sword hit on a mob or player wearing or holding enchanted gear takes 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lapis Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone.1b0e4313deb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lapis Hone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone-pack.38f9c31d8779-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lapis Hone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone-plain.7b29d97f2c02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot.
@@ -625,6 +707,10 @@ Hold lapis lazuli in your off hand while you do Whetstone Ritual (sneak and righ
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flowing Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script.d226d459e885-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Flowing Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script.db0a4a75a3b4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Flowing Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script-pack.8cc30675960f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Flowing Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script-pack.ed17d3c89ffa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Flowing Script, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script-plain.be12ea52f3c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Flowing Script, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/3-flowing-script-plain.0322459ef37c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow) and [Echo of Knowledge](/adapt/19-skill-enchanting#echo-of-knowledge-enchanting-echo-of-knowledge).
@@ -648,6 +734,8 @@ Swords leading Excavation makes the **Earthen Duelist**. [Swap lead to Excavatio
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trench Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete.aa6e11660ce9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trench Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete-pack.e2d4ea220674-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trench Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete-plain.695a0c046a87-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
@@ -664,6 +752,10 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Graveside Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill.1e4a76a8f0b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Graveside Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill.192b76cd3750-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Graveside Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill-pack.9c90e210d3dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Graveside Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill-pack.640e89ab80fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Graveside Kill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill-plain.77074b2c6d3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Graveside Kill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/2-graveside-kill-plain.d6d7e51a114d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -681,6 +773,10 @@ Passive: a sword kill on a mob standing on dirt, sand, gravel or similar soft gr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ground Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte.5ef62906412b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte.a8d613d8dafe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ground Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte-pack.bc456622f18a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ground Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte-pack.289a46440b9b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ground Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte-plain.fa95126741b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ground Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/3-ground-riposte-plain.47d040198ff7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -707,6 +803,10 @@ Swords leading Golemancy makes the **Clockwork Duelist**. [Swap lead to Golemanc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel.1c9deb21b464-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel.d976b9ba9671-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Second Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel-pack.b478df9e9f86-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Second Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel-pack.7f7244407aa4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Second Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel-plain.6174bebc2b31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Second Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/1-second-duel-plain.04c68f5f1b92-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
@@ -723,6 +823,8 @@ Passive: hostile mobs and players fighting one of your golems close to it do not
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Crescent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/2-shared-crescent.11a8d78f7f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shared Crescent, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/2-shared-crescent-pack.434804012a38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shared Crescent, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/2-shared-crescent-plain.0491eab411ce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -740,6 +842,10 @@ Passive: when your sword hit kills a mob or player, your nearest golem gets Abso
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.931c21d83352-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.dab4776b3a79-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Paired Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-pack.404bc8916a3c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Paired Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-pack.a2b312ca104b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Paired Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-plain.580ec081ff69-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Paired Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-plain.807b27432206-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -763,6 +869,8 @@ Swords leading Herbalism makes the **Verdant Duelist**. [Swap lead to Herbalism]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Reaping Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/1-reaping-machete.7b32d6726e92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Reaping Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/1-reaping-machete-pack.72d37daeb2ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Reaping Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/1-reaping-machete-plain.88d2cef213f6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1.5 s, 1.25 s, 1 s at levels 1, 2 and 3.
@@ -780,6 +888,10 @@ Passive: each Machete swing (left-click with a sword, which cuts plants in front
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flower Oil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil.016d049bb96d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Flower Oil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil.d1617d6ba8e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Flower Oil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil-pack.424422d8418d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Flower Oil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil-pack.8d56d7e42aba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Flower Oil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil-plain.2de1577bcca0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Flower Oil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/2-flower-oil-plain.3aa1fc66f813-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -796,6 +908,8 @@ Hold a wither rose, lily of the valley or oxeye daisy in your off hand during Wh
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fed Furrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/3-fed-furrows.77dabe900ad3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fed Furrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/3-fed-furrows-pack.dba84c9b6dc0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fed Furrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-herbalism/3-fed-furrows-plain.88f4948f0f67-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -820,6 +934,10 @@ Swords leading Hunter makes the **Feral Duelist**. [Swap lead to Hunter](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bleeding Track" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track.bb0c5a98b10f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bleeding Track" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track.66a59e52d02d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bleeding Track, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track-pack.d59aba72afc0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bleeding Track, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track-pack.1e4645a09854-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bleeding Track, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track-plain.2ac7ac3f57e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bleeding Track, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/1-bleeding-track-plain.092b31d75773-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Bloody Blade](/adapt/30-skill-swords#bloody-blade-sword-bloody-blade).
@@ -841,6 +959,10 @@ Passive: a sword hit on a mob that has Witherblade's Wither (your sword hits wit
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge.761a3b020ed5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trophy Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge.ed76e30d85c7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trophy Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge-pack.08eb88522506-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trophy Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge-pack.423e0f8d8f15-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trophy Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge-plain.5f8aeb8b602f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Trophy Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/2-trophy-edge-plain.54c761c9ed3a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Predator Focus](/adapt/22-skill-hunter#predator-focus-hunter-predator-focus).
@@ -881,6 +1003,8 @@ Swords leading Kinetics makes the **Kinetic Duelist**. [Swap lead to Kinetics](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plunging Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut.6cc92f94468a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Plunging Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut.feab67623d26-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plunging Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-pack.65fa1904b1ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Plunging Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-pack.adccd5968501-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow).
@@ -902,6 +1026,10 @@ Run at a foe to put your speed into each sword hit. A falling Crimson Cyclone sl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Duelist's Space" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space.4326853a1b3e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Duelist&#x27;s Space" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space.f16944c84c83-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Duelist's Space, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space-pack.1347429ca3fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Duelist&#x27;s Space, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space-pack.ef61aa873601-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Duelist's Space, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space-plain.471d785559f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Duelist&#x27;s Space, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/2-duelists-space-plain.936e0da9f28b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
@@ -922,6 +1050,10 @@ Turn aside a close duel strike, shove your opponent away and land a stronger cou
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.31eae320014f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.8cd3cd794a17-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wind Cutter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-pack.fdfea3844d04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wind Cutter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-pack.582e741be64e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wind Cutter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-plain.db6305ec7c1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wind Cutter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-plain.87e74cd25a68-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s. Requires [Moon Jump](/adapt/23-skill-kinetics#moon-jump-kinetics-moon-jump).
@@ -952,6 +1084,10 @@ Swords leading Nether makes the **Infernal Duelist**. [Swap lead to Nether](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cinder Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone.74bee0817610-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cinder Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone.0ee818a771bc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cinder Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone-pack.413c65f4775a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cinder Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone-pack.fa7c570e248e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cinder Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone-plain.dfac73aa0c0a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cinder Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/1-cinder-cyclone-plain.e0a2d0a51eb2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -969,6 +1105,10 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blaze Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom.2be0694266a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blaze Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom.60f4cba2d54d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blaze Heirloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom-pack.ef7adda1d016-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blaze Heirloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom-pack.1eba31de9848-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blaze Heirloom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom-plain.d8e411b1e83c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blaze Heirloom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/2-blaze-heirloom-plain.69cdaa769f3c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -986,6 +1126,10 @@ Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks da
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.9eb3d7c5b7dc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.209d4c8b30a4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lava Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-pack.4210c81a5382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lava Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-pack.a464ce7d6dcb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lava Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-plain.9958a16c70cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lava Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-plain.405c54479649-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6.5 s, 4.5 s, 3 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
@@ -1014,6 +1158,10 @@ Swords leading Pickaxes makes the **Deep Duelist**. [Swap lead to Pickaxes](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pickblade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade.e07c3e7acb9d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickblade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade.affc20ead5aa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pickblade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade-pack.61847f8be4df-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pickblade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade-pack.e577597c7c88-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pickblade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade-plain.623d9fd90422-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pickblade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/1-pickblade-plain.230835ec10e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1036,6 +1184,10 @@ How to use: Hit a creature with a pickaxe while a sword is on your hotbar.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.635f02def98c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.0371258a3497-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-pack.adbccebfcdd8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deep Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-pack.c0436caac7b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Kill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-plain.2d2d7d984a51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deep Kill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-plain.a0099355f7e4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1058,6 +1210,10 @@ How to use: Fight underground with a sword or Pickblade.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.7d9ce3800439-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shatter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter.a4764594d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shatter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter-pack.83b8c03b9bf6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Shatter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter-pack.3b0ec051925f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shatter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter-plain.b25b2a589d65-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shatter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/3-shatter-plain.ee79d97b7947-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1090,6 +1246,10 @@ Swords leading Ranged makes the **Far-Sighted Duelist**. [Swap lead to Ranged](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marked Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut.21c9f6b63d74-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marked Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut.64f7d2791654-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Marked Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut-pack.7f5977ed7fc4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Marked Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut-pack.5127bc6d2dc4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Marked Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut-plain.e1822d5cfda0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Marked Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/1-marked-cut-plain.2f2ce4b5da00-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3. Requires [Heartseeker](/adapt/26-skill-ranged#heartseeker-ranged-heartseeker).
@@ -1106,6 +1266,10 @@ Passive: a sword hit makes the target your Trueflight lock (arrows you shoot cur
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.6802b081a5a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.376a87e0ddfa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arrow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-pack.d1710ff63646-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Arrow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-pack.c1bb80baf5e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrow Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-plain.f502e4da9bc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Arrow Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-plain.1b47fbfd6974-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1122,6 +1286,10 @@ Passive: when your raised shield blocks a projectile, your next arrow that hits 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pulled Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts.6f1a922a280b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pulled Shafts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts.e10ddb3e7243-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pulled Shafts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts-pack.f619d109f974-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pulled Shafts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts-pack.b0b5ea5795ee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pulled Shafts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts-plain.5cd3a54fc11f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pulled Shafts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/3-pulled-shafts-plain.83fa2c322a61-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge).
@@ -1145,6 +1313,7 @@ Swords leading Rift makes the **Rifted Duelist**. [Swap lead to Rift](/adapt/mut
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.1afff78d7f95-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.2d88f82072f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge-plain.c9ff6d57822e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4.5 s at levels 1, 2 and 3. Requires [Lunge Strike](/adapt/30-skill-swords#lunge-strike-sword-lunge-strike).
@@ -1163,6 +1332,10 @@ Sprint and left-click the air with a sword at a mob or player a few blocks beyon
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Killing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step.e11eba39f615-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Killing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step.9df467ef88b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Killing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step-pack.16bf7671610c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Killing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step-pack.000936c936c7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Killing Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step-plain.d72ff3ce7b46-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Killing Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/2-killing-step-plain.4111f173c1ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Rift Blink](/adapt/27-skill-rift#rift-blink-rift-blink).
@@ -1181,6 +1354,10 @@ Passive: a sword kill readies a free blink (no ender pearl) for a few seconds: p
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Behind You" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you.3624f26fb310-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Behind You" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you.9eab4cd3ec91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Behind You, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you-pack.aa37d1fa41eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Behind You, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you-pack.2ca289748704-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Behind You, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you-plain.1b1c1bde9415-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Behind You, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/3-behind-you-plain.e9877347f3c2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6.5 s, 5 s at levels 1, 2 and 3.
@@ -1203,6 +1380,10 @@ Swords leading Seaborne makes the **Tidal Duelist**. [Swap lead to Seaborne](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whirlpool Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone.54c8936a24d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Whirlpool Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone.5d0d5942997e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Whirlpool Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone-pack.9757a523f854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Whirlpool Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone-pack.b0d381458b6a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Whirlpool Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone-plain.e8e3521c08d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Whirlpool Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/1-whirlpool-cyclone-plain.61311471ef48-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1225,6 +1406,8 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Kelp Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete.483da9bf006f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Kelp Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete-pack.9a08288b3ec8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Kelp Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete-plain.ec004fafb21c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 1.2 s, 0.9 s, 0.6 s at levels 1, 2 and 3.
@@ -1242,6 +1425,10 @@ Passive: while you are in water, each Machete swing (left-click with a sword, wh
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.ed8210fd3e71-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.e3e5ced71146-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brine Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-pack.42a535cab07b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brine Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-pack.f6122a256bea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Brine Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-plain.16c9f8bac9d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Brine Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-plain.f254c3eb94ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Riposte Window](/adapt/30-skill-swords#riposte-window-sword-riposte-window).
@@ -1265,6 +1452,10 @@ Swords leading Stealth makes the **Silent Duelist**. [Swap lead to Stealth](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unseen Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade.dc19f3cd9e3f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unseen Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade.c66e9879f908-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unseen Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-pack.66b7249a4b7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unseen Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-pack.e6e03c038611-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unseen Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-plain.f05f685cafa7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unseen Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-plain.cb4597234276-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s.
@@ -1286,6 +1477,9 @@ Passive: a critical sword hit (one landed while falling) on a target that cannot
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hamstring Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade.f60781d1ef78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hamstring Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade.087c43a95932-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hamstring Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-pack.d22cabfa9927-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hamstring Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-pack.258847b44b70-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hamstring Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-plain.74956f95a45d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1303,6 +1497,10 @@ Passive: after your Hamstring slows a mob (a sword hit on a running target slows
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blind Side" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side.ee8961b1efa6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blind Side" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side.6114f7d57392-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blind Side, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side-pack.6638ecb042cf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blind Side, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side-pack.5e0d8940d2fd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blind Side, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side-plain.9412b295bbc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blind Side, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/3-blind-side-plain.4c3f53fbe21b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge) and [Duelist's Verdict](/adapt/upgrades/swords#duelists-verdict-upgraded-swords-duelists-verdict).
@@ -1327,6 +1525,10 @@ Swords leading Taming makes the **Wild Duelist**. [Swap lead to Taming](/adapt/m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Scent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent.c9aa0bc3b5e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Scent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent.10904e0df480-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Scent, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent-pack.24abee99d680-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blood Scent, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent-pack.5028366828f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Scent, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent-plain.e333a9b3790e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blood Scent, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/1-blood-scent-plain.6283d7c03503-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Bloody Blade](/adapt/30-skill-swords#bloody-blade-sword-bloody-blade).
@@ -1346,6 +1548,10 @@ Passive: a sword hit on a target that has Witherblade's Wither (your sword hits 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel.ca95d1c8bc07-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Duel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel.a9aa902e419f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel-pack.15be667dd730-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Duel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel-pack.e9f0a9ed246d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel-plain.7360824aedd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Duel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/2-pack-duel-plain.1681aaf5a974-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Duelist's Focus](/adapt/30-skill-swords#duelists-focus-sword-duelists-focus).
@@ -1362,6 +1568,10 @@ Passive: hostile mobs and players busy fighting one of your pets near you do not
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte.dc65c7640565-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pet Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte.d0b1218f6823-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pet Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte-pack.26298a3da268-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pet Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte-pack.1adfaee018ad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pet Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte-plain.6d183fd6ebf1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pet Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-taming/3-pet-riposte-plain.e577fb373844-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1385,6 +1595,10 @@ Swords leading TragOul makes the **Sanguine Duelist**. [Swap lead to TragOul](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.3afc460a1b1f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.b91cf0e53992-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Reaping Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-pack.5bda2bb44f61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaping Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-pack.c473e02ff5b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Reaping Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-plain.9f2f56933cf3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaping Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-plain.6f36f2edb3ea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1402,6 +1616,8 @@ Passive: a mob hit by your Tempest Flow slash (a critical hit at full stacks tha
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Execution Burst" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/2-execution-burst.3a57a9d02c8a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Execution Burst, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/2-execution-burst-pack.4c2a6307483d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Execution Burst, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/2-execution-burst-plain.8b869013f5a0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Executioner's Edge](/adapt/30-skill-swords#executioners-edge-sword-executioners-edge) and [Corpse Explosion](/adapt/32-skill-tragoul#corpse-explosion-tragoul-corpse-explosion).
@@ -1422,6 +1638,10 @@ Passive: when your sword kills a target that was already at low health (Duelist'
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Marrow Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow.72276a20307c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Marrow Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow.d1ac34937252-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Marrow Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow-pack.fbb8abecee47-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Marrow Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow-pack.4bfbbc43f420-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Marrow Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow-plain.8e14479cdaab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Marrow Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/3-marrow-flow-plain.b6764d1d6be5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Marrow Armor](/adapt/32-skill-tragoul#marrow-armor-tragoul-marrow-armor).
@@ -1446,6 +1666,10 @@ Swords leading Unarmed makes the **Iron-Fisted Duelist**. [Swap lead to Unarmed]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pommel Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike.4ab829084bf8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pommel Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike.2f7210cc2e80-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pommel Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike-pack.186a1f13ec07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pommel Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike-pack.0583a6f8085d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pommel Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike-plain.5364dfebeb96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pommel Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/1-pommel-strike-plain.0d1dae8b9fae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1466,6 +1690,10 @@ Passive: with your off hand empty, every few sword hits while you hold Tempest F
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.74a9dedd0d6d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.092d2ad9ae50-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Honed Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-pack.a5c9ee72cd8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Honed Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-pack.09b10a94bf3c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Honed Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-plain.2070536b0d98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Honed Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-plain.0564f632aea6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Requires [Iron Fists](/adapt/33-skill-unarmed#iron-fists-unarmed-iron-fists).
@@ -1484,6 +1712,10 @@ Whetstone Ritual done with a bare hand hones your knuckles: Iron Fists hits hard
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Broken Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade.3f0bc740b226-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Broken Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade.7234692e31f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Broken Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade-pack.8ca1cd28ed51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Broken Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade-pack.79a8a7031cee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Broken Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade-plain.df7779adb937-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Broken Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/3-broken-blade-plain.6d4bcf1ec14a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 4.5 s, 3 s at levels 1, 2 and 3. Requires [Combo Chain](/adapt/33-skill-unarmed#combo-chain-unarmed-combo-chain).

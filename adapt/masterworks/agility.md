@@ -24,6 +24,8 @@ Open [Agility](/adapt/11-skill-agility) at skill level 15 and select **Masterwor
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Agility, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility.2ce6507a8faf-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Agility, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility-pack.e4a0340da5b6-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Agility, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility-plain.b84d5041cd55-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -35,6 +37,10 @@ Each mastery costs **20 Agility knowledge**. Its learned members share one power
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.32fd2a6db451-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Long Stride" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride.6083b31ac1b7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Long Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-pack.209e88c96606-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Long Stride, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-pack.430560139948-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Long Stride, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-plain.20e7e0114dcc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Long Stride, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/long_stride-plain.6733532a2b34-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Stop sprinting up to 2 seconds without losing built-up sprint speed and armor.
@@ -46,6 +52,10 @@ Stop sprinting up to 2 seconds without losing built-up sprint speed and armor.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.a3e9ef1467d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.b9ba481215a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Freerunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-pack.4ca22d6725d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Freerunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-pack.7663b1cb620b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Freerunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-plain.6fc8f4e2e639-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Freerunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-plain.75940162fb3a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Wall Jump gives you two more wall grabs before you have to land.
@@ -57,6 +67,10 @@ Wall Jump gives you two more wall grabs before you have to land.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.9bd5c7894ba0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.2adba0b561c2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Momentum Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-pack.c2836d155434-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Momentum Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-pack.566deb351a91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Momentum Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-plain.3a5fb9bdcca8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Momentum Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-plain.916bb979125e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Air Dash holds 2 dashes. Sliding gives 1 back.

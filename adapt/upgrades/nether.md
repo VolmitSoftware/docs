@@ -16,6 +16,10 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.a190e1006964-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker.3efb213af449-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hellwalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-pack.3f64062a99b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hellwalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-pack.33ae599e2eee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hellwalker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-plain.2fee574cbaaf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hellwalker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-hellwalker-plain.d1b4ccba006a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Lava Walker, Fire Resistance, Ashwalker and Soul Strider
@@ -51,6 +55,8 @@ These upgrades are available only after you mutate Nether (see [Mutations](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.7b2b8d8b2282-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wither King" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wither King, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king-pack.46798cf0c453-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wither King, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-wither_king-plain.1c6ffc338833-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Wither Skull Throw, Wither Resistance and Wither Harvest
@@ -84,6 +90,8 @@ Personal controls: Require sneak to throw (on/off).
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.6cf7c52403f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brimstone" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone.750fa26-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brimstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone-pack.76b767594941-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Brimstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/upgrade-brimstone-plain.a7f19efeac59-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Magma Skin, Blaze Leech and Ghast Ward

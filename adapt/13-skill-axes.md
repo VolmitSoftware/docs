@@ -24,6 +24,10 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up.97929fe5ce07-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up.80e64118dcd0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up-pack.5dbb8ceb9dcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up-pack.335aa7758d7d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up-plain.adaa573d459e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/axes/level_up-plain.3346e67f6b2e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -51,6 +55,10 @@ Extra broken blocks use the player's own break action. A denied claim does not b
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Ground Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash.32e2b52a6c0e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Axe Ground Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash.b57c4ad7e221-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Axe Ground Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash-pack.da3358433f26-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Axe Ground Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash-pack.bb948e159662-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Axe Ground Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash-plain.016bb81d262b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Axe Ground Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/ground_smash-plain.f724ad061a35-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 8 knowledge, then 6 per level
@@ -74,6 +82,10 @@ With a main-hand axe, jump, hold sneak in the air, and land while still sneaking
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Chop" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop.9f65d73435f2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Axe Chop" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop.99d44e55b2f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Axe Chop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop-pack.afdc51d38483-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Axe Chop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop-pack.677022546baf-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Axe Chop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop-plain.a04422bca8a2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Axe Chop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/chop-plain.9b2505b004fd-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 2 knowledge, then 3 per level
@@ -93,6 +105,8 @@ Sneak and right-click a log with a main-hand axe to remove the top log of the co
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory.89246c95a28f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Axe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Axe Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory-pack.2659abc0e61c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Axe Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory-plain.eb760b377645-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1 level · 3 knowledge
@@ -104,6 +118,8 @@ Logs and leaves broken with an axe go into the inventory. Drops blocked by prote
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leaf-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Leaf-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer.8773702015b2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Leaf-Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer-pack.5df68e7a20f4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Leaf-Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer-plain.1c605d9e7d19-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 1 knowledge, then 6 per level
@@ -138,6 +154,10 @@ Registers only when Iris is installed. Sneak-break a naturally generated Iris tr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wood-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer.c7ede2f82f54-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Wood-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer.a596b2f65ac4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wood-Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer-pack.f3a00463d829-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wood-Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer-pack.030b6beb3fdc-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wood-Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer-plain.f3efb6f52311-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wood-Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/wood_veinminer-plain.a84033403ed5-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -157,6 +177,8 @@ Sneak-break a log or wood block with a main-hand axe to break matching blocks in
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.9bbe65cf0e89-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap-pack.20d57fa97e57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap-plain.db1e16564638-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1 level · 2 knowledge
@@ -168,6 +190,8 @@ Shapeless crafting turns eight logs of one type plus one sapling into eight logs
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Throwing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe.757ed67f9c2d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Throwing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Throwing Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe-pack.61997688e757-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Throwing Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe-plain.0ea44e85b67d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 4 levels · 5 knowledge
@@ -197,6 +221,8 @@ Left-click air with a main-hand axe to throw it. The axe leaves the inventory, a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder.c679643e46d5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder-pack.65eb0a64bd5a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder-plain.205fa3ec1f4b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -220,6 +246,8 @@ Each axe hit strips armor and a share of armor toughness, stacking up to the cap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave.1750b42-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave.c9ed556ce98c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave-pack.be34d666a4e9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave-plain.00f50a49aa84-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 3 levels · 6 knowledge, then 5 per level
@@ -245,6 +273,8 @@ An axe hit also damages other living entities in a forward cone. Armor stands ar
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bark Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide.fae079977749-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Bark Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bark Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide-pack.8627dcd90c63-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bark Hide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide-plain.9b4c4e3ea6e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -264,6 +294,8 @@ Each log broken with an axe adds one absorption stack. One stack is 4 absorption
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shield Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter.ff2c634123c2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Shield Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter.c2a5cbb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shield Splitter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter-pack.62d936b047e6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shield Splitter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter-plain.5b2d6d1e5157-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 4 levels · 4 knowledge

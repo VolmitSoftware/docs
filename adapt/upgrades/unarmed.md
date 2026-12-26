@@ -16,6 +16,10 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Unarme
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.39245ef86e35-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.a07f5ce248ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Titan Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-pack.e7cc0f04311b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Titan Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-pack.69c80ed35bdd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Titan Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-plain.f1ccc76f1981-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Titan Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-plain.f63f31f008a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Unarmed Power, Iron Fists, Glass Cannon, Sucker Punch and Battering Charge
@@ -52,6 +56,10 @@ Personal controls: Unarmed damage bonus (on/off); Faster soft block breaking (on
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.8cb00cad4247-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unbroken Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo.38be7d49f962-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unbroken Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-pack.3c0a9c666e57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unbroken Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-pack.08893cc03232-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unbroken Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-plain.71bfa2321df2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unbroken Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-unbroken_combo-plain.df56ab431aee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Combo Chain, Pressure Point and Disarm
@@ -86,6 +94,10 @@ A sneaking bare-hand hit at full stacks is a finisher, once every 8 seconds. It 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.115b4ecbb373-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seismic Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw.0874170a7149-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seismic Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw-pack.54a3993ff9fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seismic Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw-pack.43fb75840a64-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seismic Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw-plain.662fc1ca7123-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seismic Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-seismic_throw-plain.281cf73a8f54-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Grapple and Shockwave Clap

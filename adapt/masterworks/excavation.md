@@ -22,6 +22,8 @@ Open [Excavation](/adapt/20-skill-excavation) at skill level 15 and select **Mas
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Excavation, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/excavation.ea353c7b2c65-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Excavation, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/excavation-pack.c3f1c23b3c2b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Excavation, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/excavation-plain.cbf51194cdcf-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,6 +34,8 @@ Each mastery costs **20 Excavation knowledge**. Its learned members share one po
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Groundbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/groundbreaker.eb2b6392918b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Groundbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/groundbreaker-pack.00d528915776-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Groundbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/groundbreaker-plain.df6e0f451400-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Tunneler's plane lines up with the block face you hit.
@@ -42,6 +46,8 @@ Tunneler's plane lines up with the block face you hit.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dowser" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/dowser.d3c01fcff8b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dowser, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/dowser-pack.843538b9a52b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dowser, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/dowser-plain.99f5e2ebb833-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Seismic Ping outlines the whole ore vein for 20 seconds.
@@ -53,6 +59,10 @@ Seismic Ping outlines the whole ore vein for 20 seconds.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.600ce0057104-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.f7dd6c226dfd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.d10be782ffe9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.1c128374245f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earthshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-plain.ec4932b3f78e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earthshaper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-plain.1f5030dee439-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Earth Mover's wave also throws a dirt clod at every mob it hits.
@@ -64,6 +74,10 @@ Earth Mover's wave also throws a dirt clod at every mob it hits.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gravedigger&#x27;s Lot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot.cc5a0ee72bcc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gravedigger&#x27;s Lot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot.9931de74044a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Gravedigger&#x27;s Lot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-pack.8e59355411c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Gravedigger&#x27;s Lot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-pack.b87586da204a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Gravedigger&#x27;s Lot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-plain.44939b97d4ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Gravedigger&#x27;s Lot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/gravediggers_lot-plain.df6caa67fb5d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Dug-up treasure goes to your inventory. Disturbing a grave gives Resistance for 4 seconds.

@@ -16,6 +16,10 @@ These upgrades are available only after you merge Hunter into a mutated skill ([
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.9caf445fc30d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Frenzy" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy.0e984a5501d8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Frenzy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-pack.a8679661b985-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blood Frenzy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-pack.fde0c9ad44d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Frenzy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-plain.c488e4b0893a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blood Frenzy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-blood_frenzy-plain.50a00f7753b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Adrenaline, Hunter's Strength, Hunter's Speed and Hunter's Regen
@@ -52,6 +56,8 @@ Personal controls: Minimum hunger to activate (No extra reserve/At least 5 hunge
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.ade81c5b5843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Apex Predator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-pack.4fd91099188d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Apex Predator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-plain.8cd68d3af2e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Predator Focus and Big Game Hunter
@@ -85,6 +91,8 @@ Apex Predator also unlocks the Tracker's Compass, crafted from a compass, a leat
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.aeecadb483cb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stalker&#x27;s Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-pack.5336261bbadd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stalker&#x27;s Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-plain.77e12edebc1b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Blood Trail, Snare Line and Trophy Skinner

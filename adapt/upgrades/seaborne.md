@@ -16,6 +16,10 @@ These upgrades are available only after you mutate Seaborne (see [Mutations](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.206d3c9f93c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.e8b1bbc22736-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.4c28b0e0ea91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.0adeb5ee9942-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Leviathan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-plain.70f82285bc74-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Leviathan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-plain.ba95a249a690-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Organic Oxygen Tank, Dolphin's Grace and Brine Skin · Fuses Tidal Ward and Rain-Fed
@@ -59,6 +63,10 @@ The effects are yours alone; other players in the water get nothing from your sh
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.055aa5aa5283-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.ee86a80ff9bb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.61338e7c5569-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.7b582383d792-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Maelstrom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-plain.b4249732d039-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Maelstrom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-plain.9ef469a5dc78-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Tidecaller, Hydro Jet and Trident Mastery · Fuses Storm Strike
@@ -100,6 +108,8 @@ Trident hits, thrown or melee, deal 43%, 57% or 70% more damage, and each hit on
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.8bf7fae4c8b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Fortune, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune-pack.5e7752ce1ff3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Fortune, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune-plain.10ec71d2d216-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Fisher's Fantasy, Fish Whisperer and Deep Salvager

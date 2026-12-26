@@ -22,6 +22,8 @@ Open [Enchanting](/adapt/19-skill-enchanting) at skill level 15 and select **Mas
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting.6862ac35fba7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting-pack.d5185ae5d819-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting-plain.2c6f841c1834-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,6 +34,8 @@ Each mastery costs **20 Enchanting knowledge**. Its learned members share one po
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grinder&#x27;s Art" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art.d639376e7ab3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grinder&#x27;s Art, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art-pack.ab85ef2772d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grinder&#x27;s Art, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art-plain.58ddc77c5861-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Grindstone Recovery saves the highest-level enchantment.
@@ -42,6 +46,8 @@ Grindstone Recovery saves the highest-level enchantment.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soulwright" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright.b93982d6ead7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soulwright, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright-pack.40b953fa53ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soulwright, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/soulwright-plain.0f0975771e65-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Bonus XP from killing enchanted mobs also charges your enchant-upgrade book, wherever it sits.

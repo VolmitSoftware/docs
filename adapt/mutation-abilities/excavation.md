@@ -24,6 +24,10 @@ Excavation leading Agility makes the **Fleet Dredger**. [Swap lead to Agility](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Claw Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up.7f1c51ea9083-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Claw Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up.429fca7da3fd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Claw Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-pack.7bc81537a3b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Claw Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-pack.cfdb0387c4a2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Claw Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-plain.d14fb7e05646-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Claw Up, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/1-claw-up-plain.7aae99dcd5ff-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -51,6 +55,10 @@ How to use: Hold jump against a wall of soil or stone with a shovel in hand.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plough Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run.1b60b7403179-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Plough Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run.6086d4d1f8a9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plough Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run-pack.1fccb80f79d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Plough Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run-pack.8192f2f8c57b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plough Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run-plain.22102b8cc11c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Plough Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/2-plough-run-plain.285aa970432d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -77,6 +85,10 @@ How to use: Sprint at soft ground two or more blocks high with a shovel in hand.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slide Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam.70f8ab970488-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slide Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam.68cfdab71d87-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Slide Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam-pack.3995a8c4dadd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slide Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam-pack.5570d016c27e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Slide Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam-plain.6d5e97de772f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slide Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-agility/3-slide-slam-plain.a51f749fa5cc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper) and [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
@@ -114,6 +126,10 @@ Excavation leading Architect makes the **Stonewrought Dredger**. [Swap lead to A
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Foundation Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour.21608dbd5191-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Foundation Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour.bbe7764cde2f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Foundation Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-pack.70245d6e1ea7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Foundation Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-pack.dfa6a8bbb273-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Foundation Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-plain.5f39b18ed602-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Foundation Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/1-foundation-pour-plain.9a92880fba70-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper) and [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
@@ -135,6 +151,10 @@ How to use: Plant the second stake with a block in your off hand, or sneak-right
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lift Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft.af7f5c7e3726-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lift Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft.a787775eff42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lift Shaft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft-pack.4a7076d41c8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lift Shaft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft-pack.93c4083434f4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lift Shaft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft-plain.14919d80f3c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lift Shaft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/2-lift-shaft-plain.6720aec5372b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -163,6 +183,10 @@ How to use: Sneak-dig with a block in your off hand, or sneak-right-click a shaf
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Room Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut.fd7942244ebb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Room Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut.600eb20c79c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Room Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut-pack.c228871f1db2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Room Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut-pack.5ef4442efe71-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Room Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut-plain.5e21808b3aa6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Room Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-architect/3-room-cut-plain.73df8da5e833-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -197,6 +221,10 @@ Excavation leading Axes makes the **Cleaving Dredger**. [Swap lead to Axes](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.e5aeed18b328-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thrown Spade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade.f603e7af3c85-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Thrown Spade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-pack.fe4f219eb84f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Thrown Spade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-pack.5a8026a3741b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Thrown Spade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-plain.000021a38844-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Thrown Spade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/1-thrown-spade-plain.45b193e8f3db-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s, 3 s, 2 s at levels 1, 2 and 3.
@@ -226,6 +254,10 @@ How to use: Press the spade key (swap hands) with a shovel in your main hand, no
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Widowmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker.c277316ef3aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Widowmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker.dfe05533cb32-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Widowmaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker-pack.0bb74b15c953-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Widowmaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker-pack.9167140bcae1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Widowmaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker-plain.4409412ee8de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Widowmaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/2-widowmaker-plain.7238d51e1f24-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -258,6 +290,10 @@ How to use: Sneak and right-click the lowest log of a natural tree with an axe, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam.e06fb9e7955f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Felling Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam.e973a607cfea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Felling Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam-pack.58e36ef8ccfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Felling Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam-pack.398f557d3a71-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Felling Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam-plain.a41498e0fed2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Felling Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-axes/3-felling-slam-plain.9d95414cbf26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -285,6 +321,10 @@ Excavation leading Blocking makes the **Shielded Dredger**. [Swap lead to Blocki
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Counter Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave.83a0d3549aad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Counter Heave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave.e2f8ceffa79e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Counter Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-pack.83815a8eb8a4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Counter Heave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-pack.b96e058e365e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Counter Heave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-plain.560f5bf30bbc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Counter Heave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/1-counter-heave-plain.b7b2027073f6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 2 s. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -309,6 +349,10 @@ How to use: Block with a shield on natural ground.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.36f8e293f149-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rampart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart.22ac4a2bbfcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-pack.384277c1c143-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rampart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-pack.763858036bf1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rampart, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-plain.51b54daf6039-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rampart, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/2-rampart-plain.b533d18f7072-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall) and [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -337,6 +381,10 @@ How to use: Plant your shield with Living Wall on natural ground.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.0fa20b1533ac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dug In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in.47b6448a9313-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dug In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-pack.d3c0778b49ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Dug In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-pack.418ecf2f9dd7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dug In, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-plain.a40ce90c3549-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Dug In, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-blocking/3-dug-in-plain.8970f01fa040-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -361,6 +409,10 @@ Excavation leading Brewing makes the **Distilled Dredger**. [Swap lead to Brewin
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Laced Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam.9102b2c5301e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Laced Slam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam.0e6df8607305-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Laced Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-pack.ce187d3c9102-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Laced Slam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-pack.b0f5d6f8539a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Laced Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-plain.2e757244fdf8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Laced Slam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/1-laced-slam-plain.fb9bbd4c812a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -382,6 +434,10 @@ How to use: Slam with Landshaper or Earth Mover while Brewing Fuel can draw a po
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steeped Spoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil.16c5025b7e8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Steeped Spoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil.61396cb72603-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Steeped Spoil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil-pack.43330df07315-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Steeped Spoil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil-pack.dc1ebf16ee1f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Steeped Spoil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil-plain.efc21d14a07b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Steeped Spoil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/2-steeped-spoil-plain.ab87251fa48d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -403,6 +459,8 @@ How to use: Dig natural soft ground with a shovel while a drunk or splashed bene
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vitriol" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/3-vitriol.23a9fe1fd357-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Vitriol, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/3-vitriol-pack.01fea18019c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Vitriol, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-brewing/3-vitriol-plain.4d9f73602694-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -435,6 +493,10 @@ Excavation leading Chronos makes the **Timeless Dredger**. [Swap lead to Chronos
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Dig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig.6287d3f8aa4f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo Dig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig.c75bea2d41fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Echo Dig, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig-pack.7838f2acbfcd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Echo Dig, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig-pack.221b38122943-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Echo Dig, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig-plain.9e4350a4b63e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Echo Dig, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/1-echo-dig-plain.ced064f569ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -457,6 +519,10 @@ Each face you dig is dug again a moment later, one block deeper. Soft ground onl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth.7893cfab8364-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth.0973349412b8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Still Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-pack.25ae98d764d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Still Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-pack.701af0f55e96-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Still Earth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-plain.3a9f6a028dde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Still Earth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/2-still-earth-plain.ba525abbcd04-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -476,6 +542,8 @@ Creatures your slam hits freeze in place, and shots crossing the line hang in th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Time" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/3-deep-time.79766ee95764-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Time, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/3-deep-time-pack.d45feced5a1b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Time, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-chronos/3-deep-time-plain.f2273dc78a5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -505,6 +573,10 @@ Excavation leading Crafting makes the **Forged Dredger**. [Swap lead to Crafting
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Kiln" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln.fed2c8bcc131-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Kiln" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln.b092e31f974a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Kiln, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-pack.7b354db9eeed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Field Kiln, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-pack.ef925feb76d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Kiln, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-plain.13baac1f444d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Field Kiln, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/1-field-kiln-plain.baffc96d2c94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -526,6 +598,10 @@ How to use: Press the spade key (swap hands) with a shovel in your main hand, no
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spoil Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel.beed10297971-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spoil Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel.9b77cfb67a8f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spoil Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-pack.363c0a4244c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spoil Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-pack.e326cd449038-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spoil Satchel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-plain.7e026964a9bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spoil Satchel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/2-spoil-satchel-plain.8e3b5041add8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -545,6 +621,10 @@ How to use: Sneak and press the spade key (swap hands) with a shovel in your mai
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Buried Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge.0c8a8d4cf6c2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge.7205d6eec398-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Buried Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-pack.6d440d6d7250-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Buried Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-pack.305ff0a00082-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Buried Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-plain.a8c394970c81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Buried Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-crafting/3-buried-charge-plain.66ce85a9d5e5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 4 s.
@@ -584,6 +664,10 @@ Excavation leading Discovery makes the **Wayfaring Dredger**. [Swap lead to Disc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dig Site" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site.cd261896e8bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dig Site" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site.8f4edb83d8bc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dig Site, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-pack.a2c29826896c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Dig Site, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-pack.d074905023ad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dig Site, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-plain.8ff1915728e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Dig Site, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/1-dig-site-plain.116ca0a9aa1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -602,6 +686,8 @@ Passive: digging dirt, grass, sand or gravel with a shovel near a structure can 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fossil Find" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/2-fossil-find.efe4febd4be5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fossil Find, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/2-fossil-find-pack.ee5ed4bfe5fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fossil Find, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/2-fossil-find-plain.d6342ec87d42-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -618,6 +704,8 @@ Passive: digging dirt, grass, sand, gravel, mud or clay with a shovel can turn u
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Survey Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/3-survey-burrow.f332d783b9ff-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Survey Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/3-survey-burrow-pack.730126325fae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Survey Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-discovery/3-survey-burrow-plain.fdd97f41dc3f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -642,6 +730,10 @@ Excavation leading Enchanting makes the **Runic Dredger**. [Swap lead to Enchant
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.2e426614dcec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library.10816a9e6dc2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Buried Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-pack.34eebac9d44f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Buried Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-pack.a9645614b499-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Buried Library, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-plain.974c0aac9e7d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Buried Library, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/1-buried-library-plain.1ad4a37160be-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -659,6 +751,8 @@ Uncover enchanted books in loose soil, twice as often in water or rain. Higher r
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Enchanted Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/2-enchanted-clods.1c2c71c4afd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Enchanted Clods, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/2-enchanted-clods-pack.35f34abe8fec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Enchanted Clods, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/2-enchanted-clods-plain.e9fe82626c2a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -675,6 +769,10 @@ Passive: clods from Clod Hurler (blocks your shovel digs and flings at a hostile
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Buried Curse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse.aa796bf3c0fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Curse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse.00c2d15c0394-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Buried Curse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse-pack.743ad689d96f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Buried Curse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse-pack.a6baf896ef73-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Buried Curse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse-plain.f28d9d447393-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Buried Curse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-enchanting/3-buried-curse-plain.991ab735da5f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -699,6 +797,10 @@ Excavation leading Golemancy makes the **Clockwork Dredger**. [Swap lead to Gole
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew.293f44abfab6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew.59f2168fd8ed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earthwork Crew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew-pack.37e47ab3535e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earthwork Crew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew-pack.f0fd82cd002d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earthwork Crew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew-plain.fcf4fb901e88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earthwork Crew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/1-earthwork-crew-plain.0be749f547a2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -729,6 +831,10 @@ How to use: Right-click your Breaker or Gatherer golem with Grading Stakes that 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pitch to the Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard.a27b5226beb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pitch to the Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard.e8bfd920b463-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pitch to the Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-pack.834c634f2609-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pitch to the Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-pack.01c65a7fb1c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pitch to the Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-plain.0e7104e79254-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pitch to the Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/2-pitch-to-the-guard-plain.15a354a35f7d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -756,6 +862,8 @@ How to use: Slam with Landshaper or the Earth Mover wave while a Guardian golem 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.3ea83806a843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.52989be6fc95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clay Sentinel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-pack.3b6c9f83ec4e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clay Sentinel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-plain.392968847b68-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 90 s, 75 s, 1 min at levels 1, 2 and 3, counted from when it ends.
@@ -787,6 +895,8 @@ Excavation leading Herbalism makes the **Verdant Dredger**. [Swap lead to Herbal
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Furrow Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger.971dcc050058-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Furrow Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger-pack.3aa634699e7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Furrow Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/1-furrow-digger-plain.bb06456959c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -805,6 +915,10 @@ Passive: digging dirt or grass with a shovel turns the dirt under the dug block 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sifted Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds.52b2ce8487fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sifted Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds.2df003d02ca6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sifted Seeds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-pack.c7cbb0522e1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sifted Seeds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-pack.d0db4a522b59-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sifted Seeds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-plain.41723cc7a1c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sifted Seeds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/2-sifted-seeds-plain.47a1bd40880d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -822,6 +936,8 @@ Passive: digging dirt or grass with a shovel can turn up wheat, beetroot, pumpki
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mud Planter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter.8cbfb8f575e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mud Planter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter-pack.97009890fe51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mud Planter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-herbalism/3-mud-planter-plain.e985ee797466-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -846,6 +962,10 @@ Excavation leading Hunter makes the **Feral Dredger**. [Swap lead to Hunter](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pit Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare.7b3353eced0b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pit Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare.a5348abf8f0d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pit Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-pack.e0d3c613d138-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pit Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-pack.e614d3644f76-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pit Snare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-plain.94feb865889d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pit Snare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/1-pit-snare-plain.4e11bdeea481-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -866,6 +986,8 @@ Dig soft ground with a shovel while a hostile mob is nearby to leave a pit in th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ground Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/2-ground-listener.2faec1a849a6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ground Listener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/2-ground-listener-pack.37fc6bc45646-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ground Listener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/2-ground-listener-plain.c8d448ad41b8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s.
@@ -883,6 +1005,8 @@ Passive: digging soft ground with a shovel makes hostile mobs near you that are 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mud Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod.895048a5e47b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mud Clod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod-pack.53a14c1a21b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mud Clod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-hunter/3-mud-clod-plain.00acbc0d94e9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
@@ -910,6 +1034,10 @@ Excavation leading Kinetics makes the **Kinetic Dredger**. [Swap lead to Kinetic
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heavy Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing.dda10df726ac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing.b1a12731ecb9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Heavy Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-pack.b7ae34a352aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Heavy Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-pack.d23361e52d28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Heavy Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-plain.1b2ee47311b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Heavy Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/1-heavy-landing-plain.698bc90ae4a2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -932,6 +1060,10 @@ Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wa
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.ef80159f686b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Titan Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger.1a92b288756a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Titan Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-pack.203b0b7ff102-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Titan Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-pack.b9446c81aed7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Titan Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-plain.c28f1cabdfed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Titan Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/2-titan-digger-plain.4b19ca52b9b3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -950,6 +1082,10 @@ Passive: while you are in Titan form (sneak and press swap hands while looking u
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dive Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow.84d462420008-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dive Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow.8cfe402aa1b6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dive Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-pack.6449e0200fa4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Dive Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-pack.bd3502d471fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dive Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-plain.3312d3d0c72b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Dive Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-kinetics/3-dive-burrow-plain.34ffe6d3254f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 18 s, 13 s, 8 s at levels 1, 2 and 3.
@@ -972,6 +1108,8 @@ Excavation leading Nether makes the **Infernal Dredger**. [Swap lead to Nether](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Burning Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/1-burning-clods.ae7455de392c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Burning Clods, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/1-burning-clods-pack.7d4402fa4c6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Burning Clods, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/1-burning-clods-plain.5e27d9df7a29-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
@@ -988,6 +1126,8 @@ Crouch to throw a burning clod that weakens the monster it hits. Soul sand and s
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soul Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/2-soul-burrow.f3314e8f1b60-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soul Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/2-soul-burrow-pack.8d433eed251e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soul Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/2-soul-burrow-plain.7fbfee5231aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1004,6 +1144,10 @@ Sneak and dig soul sand or soul soil with a shovel to sink a Landshaper shaft. F
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ashen Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing.4f974c5e0deb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ashen Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing.930ad43314d7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ashen Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing-pack.62dafeab06ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ashen Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing-pack.14455e3e9a1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ashen Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing-plain.ac9bac4f1096-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ashen Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-nether/3-ashen-landing-plain.726b523a33d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1025,6 +1169,8 @@ Excavation leading Pickaxes makes the **Deep Dredger**. [Swap lead to Pickaxes](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mixed Face" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face.b753621485a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mixed Face, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face-pack.5616f26f5ae6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mixed Face, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/1-mixed-face-plain.007269885cba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1044,6 +1190,10 @@ Passive: when you mine stone with a pickaxe (Earthshaker) or dig soft ground wit
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.560f4d418ecb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping.e29bbc7d5b9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Ping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-pack.544fe87274d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deep Ping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-pack.5d1023da7559-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Ping, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-plain.cdb4941fa9cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deep Ping, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/2-deep-ping-plain.75b2cce82e5f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2.5 s, 2 s, 1.5 s at levels 1, 2 and 3.
@@ -1056,12 +1206,14 @@ Passive: digging soft ground with a shovel outlines the nearest ores around the 
 | `baseRange` | `0` | Ping range in blocks before the level bonus. |
 | `extraRangeByLevel` | `6, 8, 10` | Blocks of range at levels 1, 2 and 3; the sweep caps at 8. |
 | `maxMarks` | `8` | Most ores one ping outlines. |
-| `pulses` | `3` | Times the outline flashes, a second apart. |
+| `pulses` | `3` | Seconds the outline stays up. |
 
 ### Deep Burrow
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/3-deep-burrow.dd6f77c006ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/3-deep-burrow-pack.0964e15cae23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-pickaxe/3-deep-burrow-plain.2f9ca154a950-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1085,6 +1237,8 @@ Excavation leading Ranged makes the **Far-Sighted Dredger**. [Swap lead to Range
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Loaded Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/1-loaded-clods.34baf8a7a7a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Loaded Clods, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/1-loaded-clods-pack.6d207e37f22d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Loaded Clods, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/1-loaded-clods-plain.5d2aa5291cc6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1104,6 +1258,8 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hanging Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/2-hanging-launch.4c516fabd7c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hanging Launch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/2-hanging-launch-pack.6971040b6936-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hanging Launch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/2-hanging-launch-plain.d8f915e4bcf1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1121,6 +1277,8 @@ Sneak and right-click with a shovel to launch hostile mobs with Earth Mover's wa
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Foxhole Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/3-foxhole-draw.b232bf5c0e7f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Foxhole Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/3-foxhole-draw-pack.cf72d4d602df-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Foxhole Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-ranged/3-foxhole-draw-plain.e7bc5491f60c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -1145,6 +1303,8 @@ Excavation leading Rift makes the **Rifted Dredger**. [Swap lead to Rift](/adapt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ender Spoil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/1-ender-spoil.0f5686cb850b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ender Spoil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/1-ender-spoil-pack.cd7b716e7112-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ender Spoil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/1-ender-spoil-plain.891d1bac74bd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 40 s, 28 s, 15 s at levels 1, 2 and 3.
@@ -1162,6 +1322,8 @@ Passive: drops from blocks you break with a shovel that do not fit in your inven
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sinkhole Clod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/2-sinkhole-clod.bdd43cd57806-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sinkhole Clod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/2-sinkhole-clod-pack.7cd062fd5fdf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sinkhole Clod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/2-sinkhole-clod-plain.e11268ee7b1e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1178,6 +1340,10 @@ Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hosti
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dirt Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast.d313015bf1cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dirt Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast.13d7220c0f3b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dirt Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-pack.80a221e916fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Dirt Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-pack.3e3eb489f766-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dirt Ballast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-plain.ff0ae466dcc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Dirt Ballast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-rift/3-dirt-ballast-plain.da42b715c07d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 45 s, 30 s, 20 s at levels 1, 2 and 3.
@@ -1200,6 +1366,8 @@ Excavation leading Seaborne makes the **Tidal Dredger**. [Swap lead to Seaborne]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dry Dig" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/1-dry-dig.f3f7df809d8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dry Dig, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/1-dry-dig-pack.d12333c52308-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dry Dig, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/1-dry-dig-plain.5fad3753cbaa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1218,6 +1386,8 @@ Passive: soft ground you dig with a shovel next to water leaves an air pocket th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Silt Cloud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/2-silt-cloud.922b3d247300-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Silt Cloud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/2-silt-cloud-pack.81e7c3726a8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Silt Cloud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/2-silt-cloud-plain.bf7e637fcb1e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3.
@@ -1235,6 +1405,8 @@ Passive: digging sand, gravel or mud with a shovel in or next to water stirs up 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riverbed Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/3-riverbed-burrow.0df7fb169bb8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Riverbed Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/3-riverbed-burrow-pack.47820dd90595-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Riverbed Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-seaborne/3-riverbed-burrow-plain.4248304d9ffa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
@@ -1259,6 +1431,8 @@ Excavation leading Stealth makes the **Silent Dredger**. [Swap lead to Stealth](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shaft Foxhole" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole.ece8b3501a12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shaft Foxhole, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole-pack.bdd8e7d3b6fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shaft Foxhole, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/1-shaft-foxhole-plain.3c990fbfce2d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1278,6 +1452,10 @@ Sneak and dig soft ground with a shovel to sink a Landshaper shaft, then stand a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.679ba05eeea0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Digging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging.4c2ef9fa67fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quiet Digging, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-pack.b71772091c66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quiet Digging, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-pack.6c6d9db0e54e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quiet Digging, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-plain.89c89379f17c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quiet Digging, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/2-quiet-digging-plain.f25c0105c678-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1295,6 +1473,8 @@ Sneak and dig soft ground with a shovel, and for a moment after each dig no mob 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ambush Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/3-ambush-launch.a31864ccfa49-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ambush Launch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/3-ambush-launch-pack.bd7c95098d85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ambush Launch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-stealth/3-ambush-launch-plain.c635f758ca0d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 14 s, 10 s, 7 s at levels 1, 2 and 3.
@@ -1319,6 +1499,10 @@ Excavation leading Swords makes the **Bladed Dredger**. [Swap lead to Swords](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.ff27b7a4aa03-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Barrow Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade.181c632d315c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Barrow Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-pack.605ab325fc77-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Barrow Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-pack.70da7eab9c41-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Barrow Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-plain.98be38ac3c5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Barrow Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/1-barrow-blade-plain.866295a75ce8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -1339,6 +1523,8 @@ Passive: digging dirt or grass with a shovel can open a grave, raising a zombie 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dirt in the Eyes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/2-dirt-in-the-eyes.222616b4964a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dirt in the Eyes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/2-dirt-in-the-eyes-pack.64fb8b722c93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dirt in the Eyes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/2-dirt-in-the-eyes-plain.8175f01bf6aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1356,6 +1542,10 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mud Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge.d052680e0ba1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mud Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge.94967099fc64-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mud Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-pack.422580aebc6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Mud Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-pack.cac14405f8c2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mud Coated Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-plain.64278b7e527c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Mud Coated Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-swords/3-mud-coated-edge-plain.6c3543ea7379-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1378,6 +1568,8 @@ Excavation leading Taming makes the **Wild Dredger**. [Swap lead to Taming](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clod Call" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/1-clod-call.6220058aef5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clod Call, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/1-clod-call-pack.602b054e459b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clod Call, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/1-clod-call-plain.10c34c846aa0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1396,6 +1588,10 @@ Passive: when a Clod Hurler clod (a block your shovel digs and flings at a hosti
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.b839985c175a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Graveyard Dogs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs.9930bb8c136c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Graveyard Dogs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-pack.569f86347f7a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Graveyard Dogs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-pack.b606b2613a7e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Graveyard Dogs, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-plain.71838a3736f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Graveyard Dogs, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/2-graveyard-dogs-plain.d15d2738f804-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot.
@@ -1416,6 +1612,9 @@ Passive: digging dirt or grass with a shovel can open a grave, raising a zombie 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soft Landing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack.9b19ee998c62-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soft Landing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack.41cc65c5e3a6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soft Landing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-pack.5264260bd7f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Soft Landing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-pack.4aa7267734b2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Soft Landing Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-plain.1304f91b4e2b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1440,6 +1639,10 @@ Excavation leading TragOul makes the **Sanguine Dredger**. [Swap lead to TragOul
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.f15ff5acc09b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Risen Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves.89dc433be6dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Risen Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-pack.49f751f94b39-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Risen Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-pack.c352f3dbfc6c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Risen Graves, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-plain.fec786fdf40c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Risen Graves, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/1-risen-graves-plain.9b665ec898b7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -1459,6 +1662,8 @@ Passive: digging dirt or grass with a shovel can open a grave, raising a zombie 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plague Clods" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods.19073a72562e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plague Clods, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods-pack.a1545a50a315-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plague Clods, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/2-plague-clods-plain.4e190c149980-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1476,6 +1681,10 @@ Passive: Clod Hurler clods (blocks your shovel digs and flings at a hostile mob 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.9a66b9487c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bone Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt.86a54015140e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bone Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-pack.3cdd139b6a61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bone Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-pack.db357c0f149f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bone Dirt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-plain.bbf1e81cc7bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bone Dirt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-tragoul/3-bone-dirt-plain.6f51f1098be3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1498,6 +1707,8 @@ Excavation leading Unarmed makes the **Iron-Fisted Dredger**. [Swap lead to Unar
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mole Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands.b91638b2288e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mole Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands-pack.f1bd904c4743-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mole Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/1-mole-hands-plain.a4efe3cd9daf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1520,6 +1731,10 @@ Passive: with nothing in either hand, you dig dirt, grass, sand, gravel, clay an
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clod Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo.6581d6e7b1d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clod Combo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo.8f3218f82f17-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clod Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-pack.792c995a05d5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Clod Combo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-pack.c21c5895153b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clod Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-plain.1eeb0ae1d1b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Clod Combo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/2-clod-combo-plain.d50aa4cf2bec-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1538,6 +1753,10 @@ Passive: each Clod Hurler clod (a block your shovel digs and flings at a hostile
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fistful of Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt.e38d6eb2976a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fistful of Dirt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt.16848b4f628d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fistful of Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt-pack.d4516e1ddc1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fistful of Dirt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt-pack.7496ae623007-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fistful of Dirt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt-plain.d07bbf4d427c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fistful of Dirt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-unarmed/3-fistful-of-dirt-plain.18ae7f9abb50-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4.5 s at levels 1, 2 and 3.

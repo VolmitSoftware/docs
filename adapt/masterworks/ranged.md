@@ -22,6 +22,8 @@ Open [Ranged](/adapt/26-skill-ranged) at skill level 15 and select **Masterwork*
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.3747c7ba2c6a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged-pack.ba3d4a00e750-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged-plain.51d5f6598fc0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,6 +34,8 @@ Each mastery costs **20 Ranged knowledge**. Its learned members share one power 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Long Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw.9c774ec67d77-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Long Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw-pack.2d5ad5acf7c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Long Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw-plain.2a9c3b4dda24-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Hold a full draw for 0.75 seconds to remove spread and fire heavy arrows at full speed.
@@ -42,6 +46,8 @@ Hold a full draw for 0.75 seconds to remove spread and fire heavy arrows at full
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trickshot" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot.2d9ed3a0d3fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trickshot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot-pack.cc56feac0522-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trickshot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/trickshot-plain.91e93551266a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
@@ -53,6 +59,8 @@ Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.e23c52398721-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.23cb81cb93e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.14f3602d2c9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.24af64c3a911-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Shoot while sneaking to pin a target or in midair to make it levitate. Each effect has its own five-second cooldown.
@@ -64,6 +72,10 @@ Shoot while sneaking to pin a target or in midair to make it levitate. Each effe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.b5e59d138fbc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.0ea009bb3788-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.b1717724b108-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.addfa2f29b3b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skirmisher, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-plain.cf9f7531346b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Skirmisher, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-plain.790899dd6ac2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Lunge Shot's backward kick cancels your fall damage.

@@ -16,6 +16,8 @@ Adaptations add dual-wield bonuses, low-health damage, counters, attack-speed ch
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up.ca6a0d6b4eb4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up-pack.5a9bd98f60c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/swords/level_up-plain.9a16f8a2f83b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -43,6 +45,8 @@ Nearly every adaptation needs a sword in the main hand: wooden, stone, copper, i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/machete.2c94cdf7ba43-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/machete.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/machete-pack.a7855b7987b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/machete-plain.e6faf5e04980-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 7 knowledge, then 4 per level
@@ -63,6 +67,8 @@ Left-click with a sword to cut foliage in a sphere centered 2.25 blocks along yo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Poisoned Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade.5fb99aae0238-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Poisoned Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Poisoned Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade-pack.01a30337a822-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Poisoned Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/poison_blade-plain.7ee4c02663b9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 7 knowledge
@@ -80,6 +86,8 @@ Sword hits apply Poison at amplifier 2 for `50 * level` ticks. Poison-immune mob
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bloody Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade.f2883b7c2948-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bloody Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bloody Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade-pack.4a212e989deb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bloody Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/bloody_blade-plain.b81d62b22709-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 7 knowledge
@@ -97,6 +105,8 @@ Direct sword hits start an armor-ignoring bleed that procs every 5 ticks, `ceil(
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dual Wield Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield.e114cdd0ddcd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dual Wield Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dual Wield Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield-pack.99d013f2fead-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dual Wield Stance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/dual_wield-plain.beb4b216e953-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -116,6 +126,8 @@ A sword in each hand multiplies melee damage: the exact same material uses the m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Executioner&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge.ee6d97b2e4fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Executioner&#x27;s Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Executioner&#x27;s Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge-pack.5838d4df08cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Executioner&#x27;s Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/executioners_edge-plain.56cf62447415-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 6 levels · 4 knowledge, then 3 per level
@@ -136,6 +148,8 @@ A sword hit deals bonus damage when the target's current health over its maximum
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riposte Window" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window.87aa8c6e9a62-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Riposte Window" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Riposte Window, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window-pack.6d441b43e394-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Riposte Window, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/riposte_window-plain.29fe1ac7504c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -159,6 +173,10 @@ Blocking a hit with a raised shield in either hand arms a riposte; the window st
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.a729beb15bab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.8b4ec230127a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.9d7607a5dd5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.0441b56a0613-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Crimson Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-plain.e0b10af52f6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Crimson Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-plain.cd3013c639ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -194,6 +212,7 @@ A falling sword swing adds cyclone damage to that hit, damages other living enti
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.c00515ac3421-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.f49c05778a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lunge Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-plain.c19fb5ecf589-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -222,6 +241,8 @@ A sprinting sword attack lunges you forward and grants bonus entity reach for th
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blade Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow.f3af2782eba0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blade Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blade Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow-pack.9c4c298744ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blade Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/blade_flow-plain.75d57625d9ca-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -240,6 +261,8 @@ Each sword hit adds a flow stack worth 0.10 attack speed, applied as `ADD_SCALAR
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Duelist&#x27;s Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus.d5b01e0f2303-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Duelist&#x27;s Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Duelist&#x27;s Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus-pack.db0261872d9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Duelist&#x27;s Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/duelists_focus-plain.4a6a3e01befb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -262,6 +285,10 @@ While exactly one hostile mob or player is inside the engage radius, sword damag
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.429551a581f1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Whetstone Ritual" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual.becf861c49fa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Whetstone Ritual, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-pack.3a476998915d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Whetstone Ritual, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-pack.748782336152-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Whetstone Ritual, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-plain.50b84dac049b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Whetstone Ritual, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/whetstone_ritual-plain.70ec5977f183-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge for level 1, 13 in all
@@ -285,6 +312,8 @@ Sneak-right-click a grindstone with a sword in the main hand to add `3.0 * (ampl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crescent Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard.e8929590d60b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crescent Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Crescent Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard-pack.990f286f21dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Crescent Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crescent_guard-plain.a881ec61f57d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -305,6 +334,10 @@ A kill with a sword in the main hand grants Absorption, and a later kill never r
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.19cc3c1f9e8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.df88b8b1add5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.ad8171a5ee30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.12f76a327bda-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hamstring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-plain.33eff2c4e75a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hamstring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-plain.2ac3e758a7ad-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -328,6 +361,8 @@ A sword hit slows a sprinting player or any other target at or above the flee sp
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heirloom Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge.04431e1882fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heirloom Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Heirloom Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge-pack.45b8a8faddd6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Heirloom Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/heirloom_edge-plain.5e802dc73722-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge

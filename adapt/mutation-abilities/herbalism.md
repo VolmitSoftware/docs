@@ -24,6 +24,10 @@ Herbalism leading Agility makes the **Fleet Warden**. [Swap lead to Agility](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trail Mix" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix.285964a3397a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trail Mix" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix.4e1afe2dde39-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trail Mix, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix-pack.e413d8384be2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trail Mix, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix-pack.10c37b843217-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trail Mix, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix-plain.9efc603a89bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Trail Mix, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/1-trail-mix-plain.35f52ff76074-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
@@ -49,6 +53,10 @@ How to use: Eat any Hungry Hippo food; golden apples, chorus fruit, suspicious s
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thistledown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown.a4caa4ffe540-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thistledown" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown.50ecae40a297-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Thistledown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown-pack.9da2fd92f306-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Thistledown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown-pack.7bcbba895cc9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Thistledown, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown-plain.cab6d3e39b3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Thistledown, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/2-thistledown-plain.dcbddbf11a08-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
@@ -74,6 +82,10 @@ How to use: Hold jump while falling after an air dash, high jump or wall kick; h
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Canopy Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring.98dbdeacec2b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Canopy Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring.879aaaa87739-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Canopy Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring-pack.a8b810b543fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Canopy Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring-pack.affc73f79f60-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Canopy Spring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring-plain.53729a2d74b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Canopy Spring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-agility/3-canopy-spring-plain.3e1d8cedd86e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
@@ -104,6 +116,10 @@ Herbalism leading Architect makes the **Stonewrought Warden**. [Swap lead to Arc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grafted Template" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template.9319bf47c50b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grafted Template" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template.99e3e52f8ca3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grafted Template, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template-pack.4cd60c11c4ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Grafted Template, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template-pack.7885be26e1dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grafted Template, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template-plain.c5b129482d21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Grafted Template, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/1-grafted-template-plain.f203ca9e5e98-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook).
@@ -132,6 +148,10 @@ How to use: Copy and stamp with a Mason's Template as usual. Logs you lack cost 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.549bf00dbb40-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.1560e4bd07d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Overgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-pack.e30efcec0695-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Overgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-pack.c0a5710a43f4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Overgrowth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-plain.c113346b93fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Overgrowth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-plain.1907649fd0f2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Wrecking Hand](/adapt/upgrades/architect#wrecking-hand-upgraded-architect-wrecking-hand).
@@ -169,6 +189,10 @@ How to use: Sneak + right-click the air with bone meal to pick Meadow, Moss, Ove
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Living Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar.f9c10bbedddd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Living Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar.803135dc8ba6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Living Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar-pack.f73588d97f36-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Living Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar-pack.22eb4748c01e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Living Mortar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar-plain.33238e2f267a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Living Mortar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/3-living-mortar-plain.0bcb09f6fb29-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Master Builder](/adapt/upgrades/architect#master-builder-upgraded-architect-master-builder).
@@ -203,6 +227,10 @@ Herbalism leading Axes makes the **Cleaving Warden**. [Swap lead to Axes](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cleaver&#x27;s Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper.54bf47021970-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cleaver&#x27;s Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper.c1613dda3719-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cleaver&#x27;s Supper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper-pack.20767c7aee65-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cleaver&#x27;s Supper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper-pack.aca5d39d33cb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cleaver&#x27;s Supper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper-plain.90599345883e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cleaver&#x27;s Supper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/1-cleavers-supper-plain.013ee49f1672-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave) and [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -225,6 +253,10 @@ How to use: Hit monsters with an axe; Sundering Cleave's arc and Worldsplitter's
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lumber Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon.97259e62bb1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lumber Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon.abbb9401f573-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lumber Moon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon-pack.7a6981530b72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lumber Moon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon-pack.4ebebf4b840b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lumber Moon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon-plain.4aabf95f9925-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lumber Moon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/2-lumber-moon-plain.a6a846b41cc8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 3 s. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall) and [Harvest Moon](/adapt/upgrades/herbalism#harvest-moon-upgraded-herbalism-harvest-moon).
@@ -249,6 +281,8 @@ How to use: Right-click a log, melon, pumpkin, sugar cane, bamboo, cactus or rip
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Honeyed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge.e15a1ba08308-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Honeyed Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge-pack.ed83986a88aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Honeyed Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge-plain.1177130266f7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
@@ -280,6 +314,10 @@ Herbalism leading Blocking makes the **Shielded Warden**. [Swap lead to Blocking
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hedgerow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow.e2c834bbfc6d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hedgerow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow.d35e1038e151-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hedgerow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow-pack.739ed06b6510-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hedgerow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow-pack.cd3ef70139f2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hedgerow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow-plain.b4b6c5f73f04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hedgerow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/1-hedgerow-plain.8294a3d328e7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
@@ -310,6 +348,10 @@ How to use: Plant Living Wall with 4 saplings or 8 seeds or crops on you. The he
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Gut Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard.a43304a97d5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Gut Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard.efea6816f770-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Gut Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard-pack.460916ab4543-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Gut Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard-pack.577e97dffb70-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Gut Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard-plain.ea6857dec381-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Gut Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/2-gut-guard-plain.b4ba8ab4a015-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -330,6 +372,9 @@ How to use: Hold your shield raised. At Iron Stomach's food floor an axe disable
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spore Boss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-spore-boss.5c0d7ce82782-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spore Boss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-spore-boss.5e573766b90a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spore Boss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-spore-boss-pack.155b20e5f1d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spore Boss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-spore-boss-pack.4e879efe6828-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spore Boss, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-blocking/3-spore-boss-plain.df07164eda0e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot.
@@ -368,6 +413,10 @@ Herbalism leading Brewing makes the **Distilled Warden**. [Swap lead to Brewing]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.999dc140734e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.fb1196fa68b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Steeped Meal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-pack.267f51d9cd53-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Steeped Meal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-pack.e988dc5bc434-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Steeped Meal, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-plain.0199b365fc44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Steeped Meal, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-plain.bef16a1eb2d9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Herbalist's Hippo](/adapt/21-skill-herbalism#herbalists-hippo-herbalism-hippo).
@@ -388,6 +437,10 @@ Every food point a Herbalist's Hippo meal restores adds time to each helpful pot
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fermented Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut.4b40bbf96fde-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fermented Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut.7f87be122c54-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fermented Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut-pack.328f0eb184db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fermented Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut-pack.22d17e51b4f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fermented Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut-plain.b8cf2662c198-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fermented Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/2-fermented-gut-plain.ed3c4829adba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Herbalist's Hippo](/adapt/21-skill-herbalism#herbalists-hippo-herbalism-hippo).
@@ -413,6 +466,10 @@ Harmful effects from mobs, clouds and other people's potions are removed after a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Physic Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden.725382639aa6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Physic Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden.ca03c46bb0b0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Physic Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden-pack.1038d344e6aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Physic Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden-pack.deb07d77f932-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Physic Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden-plain.52a51e04fda9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Physic Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/3-physic-garden-plain.944cd06b671f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Master Distiller](/adapt/upgrades/brewing#master-distiller-upgraded-brewing-master-distiller).
@@ -451,6 +508,10 @@ Herbalism leading Chronos makes the **Timeless Warden**. [Swap lead to Chronos](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.4570a1253649-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.309c84d3f30f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sap Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-pack.733d15c56f1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sap Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-pack.1c7df4d82f7e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sap Clock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-plain.ec8cef6c6819-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sap Clock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-plain.6140d609633d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Growth Aura](/adapt/21-skill-herbalism#growth-aura-herbalism-growth-aura).
@@ -474,6 +535,10 @@ Monsters inside your growth aura move, attack and shoot slower.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.3b7510b90195-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.22b3d8a831a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Autumn Fuse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-pack.af56806c3de5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Autumn Fuse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-pack.b3629c698fba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Autumn Fuse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-plain.9f1b5533118c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Autumn Fuse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-plain.2ec42553fd04-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Frozen Moment](/adapt/upgrades/chronos#frozen-moment-upgraded-chronos-frozen-moment).
@@ -503,6 +568,9 @@ How to use: Throw a Time Bomb with Frozen Moment.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deferred Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-deferred-wounds.7fa7d7f1311e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deferred Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-deferred-wounds.e2c2377eeddb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deferred Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-deferred-wounds-pack.8a94177eeb27-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deferred Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-deferred-wounds-plain.c77934d136ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deferred Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/3-deferred-wounds-plain.637e230dd184-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Second Chance](/adapt/upgrades/chronos#second-chance-upgraded-chronos-second-chance).
@@ -527,6 +595,8 @@ Herbalism leading Crafting makes the **Forged Warden**. [Swap lead to Crafting](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fieldfletch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-fieldfletch.63ed437d0934-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fieldfletch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-fieldfletch-pack.d29754d7748f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fieldfletch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/1-fieldfletch-plain.89d963ed7eac-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -545,6 +615,8 @@ How to use: Put eight arrows around the crop at a crafting table. With Field Wor
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Herbal Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper.67c173476453-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Herbal Temper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper-pack.f1c504039e5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Herbal Temper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper-plain.18c788c84397-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Grand Artisan](/adapt/upgrades/crafting#grand-artisan-upgraded-crafting-grand-artisan).
@@ -567,6 +639,10 @@ How to use: Reforge at a smithing table with Grand Artisan, eight of a temper cr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Green Poultice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice.6affa1eb2ec1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Green Poultice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice.98a75cdee71b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Green Poultice, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-pack.1870cbde3ea3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Green Poultice, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-pack.f2da46103991-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Green Poultice, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-plain.5feb3ada96f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Green Poultice, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-plain.57bff1d26718-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3.
@@ -595,6 +671,10 @@ Herbalism leading Discovery makes the **Wayfaring Warden**. [Swap lead to Discov
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Terroir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir.1668633bf057-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Terroir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir.a0e7701d0b3d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Terroir, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir-pack.7af6fe6f0a8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Terroir, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir-pack.68ed3872cb29-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Terroir, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir-plain.eeab25885080-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Terroir, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/1-terroir-plain.864b9ec14e77-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -626,6 +706,8 @@ How to use: Eat berries, glow berries, leaf apples, melon slices, chorus fruit o
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whispering Grass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-whispering-grass.3b346d849849-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Whispering Grass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-whispering-grass-pack.43d6d7b0e4b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Whispering Grass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/2-whispering-grass-plain.27ba1f55df02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Omniscience](/adapt/upgrades/discovery#omniscience-upgraded-discovery-omniscience).
@@ -649,6 +731,10 @@ Creatures moving through or standing in grass, crops, flowers or leaves near you
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tasting Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes.973cb619e288-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tasting Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes.8067750c78c8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tasting Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes-pack.13db0ee171e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tasting Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes-pack.ce106594ce28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tasting Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes-plain.71c67eec8aa8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tasting Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-discovery/3-tasting-notes-plain.8148a51a275a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -675,6 +761,10 @@ Herbalism leading Enchanting makes the **Runic Warden**. [Swap lead to Enchantin
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Harvest Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore.aae617c627ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Harvest Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore.445c7ba36295-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Harvest Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore-pack.90d0dd1376ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Harvest Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore-pack.a9b6e4eff7f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Harvest Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore-plain.f73f876a0e6d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Harvest Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/1-harvest-lore-plain.d91aaf01e5ba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Harvest Moon](/adapt/upgrades/herbalism#harvest-moon-upgraded-herbalism-harvest-moon) and [Soulforged](/adapt/upgrades/enchanting#soulforged-upgraded-enchanting-soulforged).
@@ -695,6 +785,10 @@ How to use: Sweep a ripe field with Harvest Moon. Up to 3000 points an hour.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spellseed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed.50a21073de74-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spellseed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed.456c87802ea0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spellseed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed-pack.b6931b3861aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spellseed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed-pack.0915d1d84856-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spellseed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed-plain.44ae5f1eae56-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spellseed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/2-spellseed-plain.66ffc910cec7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -722,6 +816,10 @@ How to use: Right-click farmland with a single-enchantment book. Planting costs 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bramble Mail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail.4f7ae85a25b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bramble Mail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail.5286c6debed6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bramble Mail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail-pack.2b3682f9b1cf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bramble Mail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail-pack.e6eed48b43ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bramble Mail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail-plain.ff6e0c2d54de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bramble Mail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-enchanting/3-bramble-mail-plain.a3cb11a06938-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -749,6 +847,10 @@ Herbalism leading Excavation makes the **Earthen Warden**. [Swap lead to Excavat
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthen Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut.baa1887929e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthen Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut.64369e4db6e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earthen Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-pack.9483045fba04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earthen Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-pack.746280ef65a6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earthen Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-plain.a32820804d14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earthen Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-plain.8049a6189854-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -770,6 +872,10 @@ How to use: Dig natural dirt, sand, gravel, clay or mud with a shovel.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sod Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar.43d964ee7a70-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sod Mortar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar.7020a51ca41f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sod Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar-pack.5cb840347005-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sod Mortar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar-pack.688611334f9d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sod Mortar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar-plain.6eac36ccf32f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sod Mortar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/2-sod-mortar-plain.31dec38f551f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 4 s, 3.5 s, 3 s at levels 1, 2 and 3. Requires [Clod Hurler](/adapt/20-skill-excavation#clod-hurler-excavation-clod-hurler).
@@ -801,6 +907,9 @@ How to use: Dig natural earth with a shovel while a hostile is in Clod Hurler's 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rootway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway.59b7b531c954-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rootway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway.ee2dd4a27c33-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rootway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway-pack.95e521cf6b23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rootway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway-pack.5b997be438c9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rootway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway-plain.036d3178a16f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Landshaper](/adapt/upgrades/excavation#landshaper-upgraded-excavation-landshaper).
@@ -832,6 +941,10 @@ Herbalism leading Golemancy makes the **Clockwork Warden**. [Swap lead to Golema
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Granary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary.7fda8e21cf20-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Granary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary.f52244e02054-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iron Granary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary-pack.2be4d9784de1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Iron Granary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary-pack.ad619fee2ec6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Iron Granary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary-plain.df5b344f97af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Iron Granary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/1-iron-granary-plain.27f45e63f668-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Forgemaster](/adapt/upgrades/golemancy#forgemaster-upgraded-golemancy-forgemaster).
@@ -854,6 +967,10 @@ This ability is passive. Each crop pays for 4 damage, taken from the golem's hom
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Granary Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed.72cb7e10665d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Granary Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed.5bb365b2d9ba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Granary Fed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed-pack.9d1c5dc5e5ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Granary Fed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed-pack.a34674280d19-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Granary Fed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed-plain.c95a1dc04440-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Granary Fed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/2-granary-fed-plain.cfa529d1b713-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Forgemaster](/adapt/upgrades/golemancy#forgemaster-upgraded-golemancy-forgemaster).
@@ -878,6 +995,10 @@ This ability is passive. Each golem eats 1 crop a minute from its home chest or 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Straw Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame.529c583851e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Straw Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame.f1aafa251313-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Straw Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame-pack.80e6a4891cf2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Straw Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame-pack.03d226407bdb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Straw Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame-plain.c87e1a903e58-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Straw Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-golemancy/3-straw-frame-plain.ca72e8835c0b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Forgemaster](/adapt/upgrades/golemancy#forgemaster-upgraded-golemancy-forgemaster).
@@ -911,6 +1032,10 @@ Herbalism leading Hunter makes the **Feral Warden**. [Swap lead to Hunter](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.be36e6215f0b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.fc789f562f78-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wild Vigor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-pack.6e05ce7b7af8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wild Vigor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-pack.e141f3307779-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wild Vigor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-plain.058beeb5f8a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wild Vigor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-plain.64e269c82760-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy).
@@ -929,6 +1054,10 @@ Blood Frenzy no longer leaves you hungry: each frenzy feeds you instead, and it 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leash Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy.db03d3d4ff22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Leash Ivy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy.79cbdc3e3e9f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Leash Ivy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy-pack.73f2b21f5327-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Leash Ivy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy-pack.69a43050267e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Leash Ivy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy-plain.5fd80f5bd821-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Leash Ivy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/2-leash-ivy-plain.50bef8e1c0d5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Apex Predator](/adapt/upgrades/hunter#apex-predator-upgraded-hunter-apex-predator).
@@ -956,6 +1085,10 @@ A creature you ramp to 3 Apex Predator stacks is tethered by ivy and cannot run 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hollow Hunger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger.2a9ac78fca99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hollow Hunger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger.2191498f4b30-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hollow Hunger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger-pack.baed794fa0f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hollow Hunger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger-pack.f71f1a8b06f4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hollow Hunger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger-plain.94e5e238fe8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hollow Hunger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/3-hollow-hunger-plain.1b1fc10929c9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Blood Frenzy](/adapt/upgrades/hunter#blood-frenzy-upgraded-hunter-blood-frenzy) and [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -979,6 +1112,10 @@ Herbalism leading Kinetics makes the **Kinetic Warden**. [Swap lead to Kinetics]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vine Lash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash.06cd473d6f9f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Vine Lash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash.efc2472c3c13-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Vine Lash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash-pack.1584eba908c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Vine Lash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash-pack.1c52a6d71557-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Vine Lash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash-plain.fc07c93535b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Vine Lash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/1-vine-lash-plain.bd82f9e7bc8d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 6 s at levels 1, 2 and 3. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -1009,6 +1146,10 @@ How to use: Sneak + right-click a creature with a mace or spear in your main han
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulrush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush.ae2b0d27bb24-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulrush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush.87ad51b6ef1f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bulrush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush-pack.ca0ef5bf4cab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bulrush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush-pack.2ccd415d6302-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bulrush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush-plain.e0f8e3497024-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bulrush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/2-bulrush-plain.8405c016c232-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Lancer](/adapt/upgrades/kinetics#lancer-upgraded-kinetics-lancer).
@@ -1033,6 +1174,10 @@ A spear or mace charge ploughs through a crowd: your stomach pays for every blow
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Coiled Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut.887cff659eb0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Coiled Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut.86d3514ad6ed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Coiled Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut-pack.57ad8c922a7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Coiled Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut-pack.15da53e10f81-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Coiled Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut-plain.d499f38e5f7f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Coiled Gut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-kinetics/3-coiled-gut-plain.d551076f344d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach).
@@ -1058,6 +1203,10 @@ Herbalism leading Nether makes the **Infernal Warden**. [Swap lead to Nether](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wither Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden.9a49653703b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wither Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden.c40f4c0ec900-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wither Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden-pack.7afc93828eab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wither Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden-pack.5d38673a85dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wither Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden-plain.377b35055594-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wither Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/1-wither-garden-plain.39f5cb4bc497-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1082,6 +1231,8 @@ How to use: Kill a burning or withered monster, or land a Wither King skull. Ros
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Twisting Ascent" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-twisting-ascent.45e455a335a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Twisting Ascent, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-twisting-ascent-pack.5e8c56bd9930-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Twisting Ascent, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/2-twisting-ascent-plain.93ad58cee94c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3. Requires [Hellwalker](/adapt/upgrades/nether#hellwalker-upgraded-nether-hellwalker).
@@ -1105,6 +1256,10 @@ How to use: Sneak, look up or down, and press the swap hands key. Costs 1 food.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Kindling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field.ad50a8f8d9ef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Kindling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field.49e8521446e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Kindling Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field-pack.091370fc2ea4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Kindling Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field-pack.8213f512cb5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Kindling Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field-plain.d4bd6631a952-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Kindling Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-nether/3-kindling-field-plain.159277caaf0f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Brimstone](/adapt/upgrades/nether#brimstone-upgraded-nether-brimstone).
@@ -1131,6 +1286,10 @@ Herbalism leading Pickaxes makes the **Deep Warden**. [Swap lead to Pickaxes](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.c967b0bb576d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.c321b974840b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cave Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-pack.41e089b4c106-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cave Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-pack.43852335e243-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cave Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-plain.b9cbe8f103c2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cave Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-plain.dbc112d1fd54-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Growth Aura](/adapt/21-skill-herbalism#growth-aura-herbalism-growth-aura).
@@ -1149,6 +1308,8 @@ Passive: while there are blocks above your head, such as underground, a pulse ar
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Moss Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom.bd907356035a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Moss Bloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom-pack.25c5aa63c0e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Moss Bloom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/2-moss-bloom-plain.2b3a0d937a7c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3. Requires [Spore Bloom](/adapt/21-skill-herbalism#spore-bloom-herbalism-spore-bloom).
@@ -1166,6 +1327,10 @@ Sneak and place a moss block on stone, deepslate, tuff, andesite, diorite or gra
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Miner's Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.c8be52c782b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Miner&#x27;s Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.b09d4da118b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Miner's Lunch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-pack.725dc2df7d71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Miner&#x27;s Lunch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-pack.5170fb5b59dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Miner's Lunch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-plain.c910dd7090d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Miner&#x27;s Lunch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-plain.fa56002737c8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Herbalist's Hippo](/adapt/21-skill-herbalism#herbalists-hippo-herbalism-hippo).
@@ -1189,6 +1354,10 @@ Herbalism leading Ranged makes the **Far-Sighted Warden**. [Swap lead to Ranged]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hive Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark.e5e22be061c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hive Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark.78bd7dd18d91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hive Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark-pack.c34a28fe4048-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hive Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark-pack.c11047fab559-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hive Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark-plain.6f6940db0596-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hive Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/1-hive-mark-plain.06dcaeb48230-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 4 s.
@@ -1210,6 +1379,10 @@ Your arrow marks the mob it hits: bees rise from the plants around you to hunt i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seeded Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows.a5f8d876ac48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seeded Arrows" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows.c79d134e56da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seeded Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows-pack.edc449422856-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seeded Arrows, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows-pack.ceb014b28982-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seeded Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows-plain.5621f966a71c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seeded Arrows, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/2-seeded-arrows-plain.734d7ae9b393-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Growth Aura](/adapt/21-skill-herbalism#growth-aura-herbalism-growth-aura).
@@ -1230,6 +1403,10 @@ Passive: an arrow you shoot into farmland makes a few of the crops around it gro
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver.35870f9334e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fed Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver.ab4e6e8879c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fed Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver-pack.1b7a33d5a0a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fed Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver-pack.aabd4c05dc1a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fed Quiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver-plain.3bd233291984-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fed Quiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-ranged/3-fed-quiver-plain.a1ca594ba55c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Hungry Shield](/adapt/21-skill-herbalism#hungry-shield-herbalism-hungry-shield).
@@ -1251,6 +1428,8 @@ Herbalism leading Rift makes the **Rifted Warden**. [Swap lead to Rift](/adapt/m
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/1-rift-harvest.7d4058eb375b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/1-rift-harvest-pack.78b7b86eef54-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/1-rift-harvest-plain.0e8efc8ead74-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1267,6 +1446,8 @@ Passive: produce from your Harvest Moon sweeps (right-click a ripe crop with a h
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost.63d39c0c3b93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Compost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost-pack.d59985eb6811-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Compost, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/2-void-compost-plain.c3b39f116f63-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Compost Cascade](/adapt/21-skill-herbalism#compost-cascade-herbalism-compost-cascade).
@@ -1285,6 +1466,10 @@ Compost ordinary items from your ender chest. Extra full measures produce bone m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chorus Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck.7f21e6409b25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chorus Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck.3072447d895e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Chorus Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck-pack.d67d0afec2ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Chorus Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck-pack.fa5d4d2a5e57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chorus Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck-plain.b1a04161f67b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Chorus Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-rift/3-chorus-luck-plain.4a52b676c36c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1306,6 +1491,8 @@ Herbalism leading Seaborne makes the **Tidal Warden**. [Swap lead to Seaborne](/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Monsoon Fields" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields.19df5178f4e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Monsoon Fields, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields-pack.17ce00e3296b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Monsoon Fields, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/1-monsoon-fields-plain.754bf6a740d8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1326,6 +1513,8 @@ Passive: while you stand in water or rain and have Wildgrowth, a second growth p
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fish Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer.3e3455219e12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fish Fertilizer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer-pack.cc0c345f526a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fish Fertilizer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/2-fish-fertilizer-plain.7601d7e338cc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Compost Cascade](/adapt/21-skill-herbalism#compost-cascade-herbalism-compost-cascade).
@@ -1343,6 +1532,9 @@ Passive: when you sneak and right-click a composter to run Harvest Moon's compos
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rain Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield.a10505156d97-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rain Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield.9b2cb8010cdd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rain Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield-pack.dd2b7d43c1bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rain Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield-pack.b95de2dd200d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rain Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-seaborne/3-rain-shield-plain.780237a38f97-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 3 s, 2.5 s, 2 s at levels 1, 2 and 3. Requires [Hungry Shield](/adapt/21-skill-herbalism#hungry-shield-herbalism-hungry-shield).
@@ -1366,6 +1558,10 @@ Herbalism leading Stealth makes the **Silent Warden**. [Swap lead to Stealth](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.0f89167b9681-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Swarm Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover.7ab972b1055c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Swarm Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover-pack.73c6c325e10d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Swarm Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover-pack.ab39173138c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Swarm Cover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover-plain.c0da2600c402-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Swarm Cover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/1-swarm-cover-plain.c19d59615504-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 15 s, 11 s, 8 s at levels 1, 2 and 3.
@@ -1385,6 +1581,8 @@ When a mob locks on to you while you sneak, bees rise from the plants around you
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.431ffac5d8a1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.b4472374bfe9-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quiet Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest-pack.f2064621793f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quiet Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest-plain.9730ee859186-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Harvest Moon](/adapt/upgrades/herbalism#harvest-moon-upgraded-herbalism-harvest-moon).
@@ -1401,6 +1599,10 @@ While invisible from Umbral Form or a potion, sneak and right-click a ripe crop 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.e0769f02d30f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.138d7873d9f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Night Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-pack.39d3f1ffbbca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Night Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-pack.f4b1e1e81a86-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Night Snack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-plain.9996db305600-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Night Snack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-plain.46ed1d5fcdf8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 22 s, 15 s at levels 1, 2 and 3.
@@ -1423,6 +1625,10 @@ Herbalism leading Swords makes the **Bladed Warden**. [Swap lead to Swords](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Swarm Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade.153b705c4a11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Swarm Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade.b102294be260-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Swarm Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade-pack.a3458bd0aef8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Swarm Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade-pack.678854783a39-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Swarm Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade-plain.4436757dde2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Swarm Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/1-swarm-blade-plain.dab375ed7685-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 5 s.
@@ -1446,6 +1652,10 @@ Strike a mob among grass, flowers or crops and bees rise from the plants to guar
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tangling Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse.59751cdd0f6e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tangling Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse.3c6ecbd979da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tangling Pulse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse-pack.03ec10045c8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tangling Pulse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse-pack.04ec87612aed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tangling Pulse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse-plain.008831d60f85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tangling Pulse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/2-tangling-pulse-plain.8d5bffbbe95e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 9 s, 7 s, 5 s at levels 1, 2 and 3. Requires [Growth Aura](/adapt/21-skill-herbalism#growth-aura-herbalism-growth-aura).
@@ -1465,6 +1675,10 @@ Passive: while you hold a sword and have Wildgrowth, roots catch the hostile mob
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rooted Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance.f54cc03d87c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rooted Stance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance.6a4727986668-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rooted Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance-pack.d19be9109a30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rooted Stance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance-pack.d6a74251ad1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rooted Stance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance-plain.61d829da025a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rooted Stance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-swords/3-rooted-stance-plain.421155293956-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1486,6 +1700,8 @@ Herbalism leading Taming makes the **Wild Warden**. [Swap lead to Taming](/adapt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shepherd's Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/1-shepherds-field.e9547950b42d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shepherd's Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/1-shepherds-field-pack.4506ffb53e99-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shepherd's Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/1-shepherds-field-plain.4461bcae7fa6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 20 s.
@@ -1507,6 +1723,8 @@ Harvest a ripe crop to feed and heal nearby pets and livestock you have fed befo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Supper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper.82c1ef4bd249-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shared Supper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper-pack.ff7a901b2b05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shared Supper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/2-shared-supper-plain.494c5cbe6cdf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1524,6 +1742,10 @@ Passive: when you eat, each hurt pet near you heals a little for every hunger po
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Flower Lure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure.d1648d71b210-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Flower Lure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure.126552b8758a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Flower Lure, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure-pack.5fdaae7c3971-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Flower Lure, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure-pack.e47445af04c3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Flower Lure, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure-plain.2687f61fc5c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Flower Lure, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-taming/3-flower-lure-plain.d9a84e264058-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Wild Empathy](/adapt/31-skill-taming#wild-empathy-tame-wild-empathy).
@@ -1547,6 +1769,8 @@ Herbalism leading TragOul makes the **Sanguine Warden**. [Swap lead to TragOul](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grave Compost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost.f79d0474c2d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grave Compost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost-pack.90d6bcd7ed5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grave Compost, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/1-grave-compost-plain.1c124cfd5df4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Compost Cascade](/adapt/21-skill-herbalism#compost-cascade-herbalism-compost-cascade).
@@ -1567,6 +1791,10 @@ Compost Cascade also takes the rotten flesh in your inventory and the flesh, bon
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer.f77e19a6d2d2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Fertilizer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer.8c8647fedc28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Fertilizer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer-pack.4d2e4bec153d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blood Fertilizer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer-pack.a403f26cc272-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Fertilizer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer-plain.bad990a61378-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blood Fertilizer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/2-blood-fertilizer-plain.425dc271249e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Wildgrowth](/adapt/upgrades/herbalism#wildgrowth-upgraded-herbalism-wildgrowth).
@@ -1585,6 +1813,10 @@ Crouch with a hoe to spend blood on nearby crops. Blood also feeds Wildgrowth wh
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hungry Reservoir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir.55b79b6eba3b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hungry Reservoir" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir.9b067c0bd7f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hungry Reservoir, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir-pack.ae7f551d5c13-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hungry Reservoir, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir-pack.8987fd7d6d9b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hungry Reservoir, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir-plain.008d9351442a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hungry Reservoir, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-tragoul/3-hungry-reservoir-plain.45b51dcb7fab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Iron Stomach](/adapt/upgrades/herbalism#iron-stomach-upgraded-herbalism-iron-stomach) and [Crimson Tide](/adapt/upgrades/tragoul#crimson-tide-upgraded-tragoul-crimson-tide).
@@ -1608,6 +1840,10 @@ Herbalism leading Unarmed makes the **Iron-Fisted Warden**. [Swap lead to Unarme
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Well Fed Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists.fe365ce495e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Well Fed Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists.a5336d081af2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Well Fed Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists-pack.2f6004761236-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Well Fed Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists-pack.11019cd99b62-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Well Fed Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists-plain.db092c225a46-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Well Fed Fists, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/1-well-fed-fists-plain.10d89b889aa0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Herbalist's Hippo](/adapt/21-skill-herbalism#herbalists-hippo-herbalism-hippo).
@@ -1626,6 +1862,10 @@ Passive: when a food you eat would fill your food bar past full, each hunger poi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grounded Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath.e4ba9393b78f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grounded Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath.0c0b63a16749-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grounded Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath-pack.630700e47820-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Grounded Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath-pack.3f24959bece2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grounded Breath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath-plain.75106b84db89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Grounded Breath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/2-grounded-breath-plain.829e36366889-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Meditation](/adapt/33-skill-unarmed#meditation-unarmed-meditation) and [Hungry Shield](/adapt/21-skill-herbalism#hungry-shield-herbalism-hungry-shield).
@@ -1643,6 +1883,10 @@ Passive: sneak and stand still with both hands empty, as you do to Meditate, and
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Planted Feet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet.67202f7bfa72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Planted Feet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet.e34ca5a15c47-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Planted Feet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet-pack.bd40600a32b3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Planted Feet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet-pack.921d07dcbe29-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Planted Feet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet-plain.84c3a6e9ccd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Planted Feet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-unarmed/3-planted-feet-plain.f26463433e20-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

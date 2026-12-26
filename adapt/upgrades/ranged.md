@@ -16,6 +16,8 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Ranged
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.91854866a30f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stormshot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot-pack.8f3c712aabc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stormshot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot-plain.bf0113320542-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Force Shot, Heavy Draw and Arrow Piercing
@@ -44,6 +46,8 @@ Personal controls: Eligible projectiles (All permitted/Bow arrows/Crossbow arrow
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.7be4b9d05f9b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Web, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web-pack.959d9c72cf22-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Web, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web-plain.5505c11ee43b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Pinning Shot and Floaters · Fuses Web Snare
@@ -67,6 +71,8 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.5e1086f14407-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trueflight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-pack.c97b5fcc47ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trueflight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-plain.6fddc5141cdf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Heartseeker, Ricochet Bolt and Trajectory Sight

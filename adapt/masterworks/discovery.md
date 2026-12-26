@@ -22,6 +22,8 @@ Open [Discovery](/adapt/18-skill-discovery) at skill level 15 and select **Maste
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery.35dcc1b0ef9c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery-pack.e03ba920292c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Discovery, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/discovery-plain.f6bba0f8a915-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,6 +34,8 @@ Each mastery costs **20 Discovery knowledge**. Its learned members share one pow
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Guide" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide.8d7124f7ed05-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Guide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide-pack.14724164db31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Guide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/field_guide-plain.207dd5075a63-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Field Notes kills of a species Insight is reading bank 2x progress.
@@ -42,6 +46,8 @@ Field Notes kills of a species Insight is reading bank 2x progress.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Long Road" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road.aba83df9e34f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Long Road, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road-pack.78d022ddeb0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Long Road, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road-plain.d3e62f086b76-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Sixth Sense skips structure types Trailblazer already logged.
@@ -52,6 +58,8 @@ Sixth Sense skips structure types Trailblazer already logged.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scholar" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar.c199512e7eba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Scholar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar-pack.f98cb9e66a88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Scholar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/scholar-plain.2e45760fb6ba-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Pick 5 skills that Experimental Unity never feeds. Your XP goes to the rest.
@@ -62,6 +70,8 @@ Pick 5 skills that Experimental Unity never feeds. Your XP goes to the rest.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Survivor" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor.5edbc1c8e7fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Survivor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor-pack.3bad6d1a2f29-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Survivor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/survivor-plain.e104ce6c1165-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 World Armor gives 3 more armor and stays 7 seconds after you leave cover.

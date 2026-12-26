@@ -22,6 +22,8 @@ Open [Herbalism](/adapt/21-skill-herbalism) at skill level 15 and select **Maste
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism.ec15ce52e9f7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism-pack.9dde70deded6-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism-plain.031441034adc-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,8 @@ Each mastery costs **20 Herbalism knowledge**. Its learned members share one pow
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.df1e45541361-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.2d51c8210a12-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tended Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-plain.c7ffb0bbeec6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tended Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-plain.bbf047388287-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Hold a flower to apply Growth Aura where you look, up to five blocks away.
@@ -44,6 +48,10 @@ Hold a flower to apply Growth Aura where you look, up to five blocks away.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.384d0976bd7e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand.b73998ba957c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.1f713a7d2b8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Field Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-pack.efdc94ead659-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-plain.7023fce5eeb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Field Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/field_hand-plain.f5cf865cbc3a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Each replant sweep resets Seed Sower's cooldown. Compost Cascade reaches 4 blocks farther.
@@ -54,6 +62,8 @@ Each replant sweep resets Seed Sower's cooldown. Compost Cascade reaches 4 block
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Forager&#x27;s Table" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table.d05ff794149f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Forager&#x27;s Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table-pack.17b092f7cc42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Forager&#x27;s Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/foragers_table-plain.b099583e3ffb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A Hungry Hippo meal that runs past full gives Resistance I for 5 seconds.

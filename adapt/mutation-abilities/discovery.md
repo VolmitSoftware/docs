@@ -24,6 +24,9 @@ Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.cc87f337528c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.f2285af61ef9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.df6ceb8cec5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Handhold, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-plain.cfd6ec99252f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Handhold, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-plain.688db819f497-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -57,6 +60,10 @@ How to use: Jump, Air Dash or Wall Jump with your crosshair on the top edge of a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.a8a2ad2646bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Uncharted Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground.c01ac5aade5c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Uncharted Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-pack.8009a39da212-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Uncharted Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-pack.8414e36e4c3f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Uncharted Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-plain.c1b714749fa1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Uncharted Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/2-uncharted-ground-plain.2eacd0b3809f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -75,6 +82,10 @@ Setting foot in a chunk you have never entered resets your Agility moves, refill
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.8320cc01639f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clean Getaway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway.f555f3b400de-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clean Getaway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-pack.9a24f5533187-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Clean Getaway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-pack.76e6e4ba4ccc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clean Getaway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-plain.99a40c816d15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Clean Getaway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/3-clean-getaway-plain.f7d3e283014d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -102,6 +113,8 @@ Discovery leading Architect makes the **Stonewrought Seeker**. [Swap lead to Arc
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Plans" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-borrowed-plans.dda2d576d5e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Borrowed Plans, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-borrowed-plans-pack.608472223d8d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Borrowed Plans, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/1-borrowed-plans-plain.280e088d4f1b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s. Requires [Skyhook](/adapt/upgrades/architect#skyhook-upgraded-architect-skyhook).
@@ -124,6 +137,10 @@ How to use: Right-click with the Mason's Template inside a generated structure, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.f4ddc5c80e1a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Panic Room" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room.d37d79438025-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Panic Room, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-pack.b62cb1edea67-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Panic Room, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-pack.9f2e1b137cbc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Panic Room, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-plain.2bf621748d28-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Panic Room, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/2-panic-room-plain.1eaa0458ce70-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -146,6 +163,10 @@ When Experimental Resistance saves you, mobs beside you are shoved away and a gl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of False Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door.66ea27dd4e25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of False Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door.de4aa4b4846e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of False Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door-pack.e71b988be7ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of False Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door-pack.539f6381d86f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of False Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door-plain.bdd18cb5086d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of False Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-architect/3-false-door-plain.967e48fcd333-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3. Requires [Mason's Eraser](/adapt/12-skill-architect#masons-eraser-architect-demolition).
@@ -182,6 +203,10 @@ Discovery leading Axes makes the **Cleaving Seeker**. [Swap lead to Axes](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.e7be5e71d278-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave.4f8220928fa0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-pack.1af3b6c4849d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-pack.db736fee713a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-plain.0cf990b44f75-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/1-pack-cleave-plain.fe8cee606d99-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Cleave](/adapt/13-skill-axes#cleave-axe-cleave).
@@ -203,6 +228,8 @@ How to use: Hit a creature of a species you have studied with an axe.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Read the Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain.ec1def8d3b2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Read the Grain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain-pack.2c652385e5d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Read the Grain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/2-read-the-grain-plain.a8f1686405a9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Requires [Sunder](/adapt/13-skill-axes#sunder-axe-sunder).
@@ -228,6 +255,8 @@ How to use: Look at a creature for half a second, then hit it with an axe or a t
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seeking Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw.509cd1671201-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seeking Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw-pack.aac37e00f231-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seeking Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-axes/3-seeking-throw-plain.305f4d45694a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
@@ -257,6 +286,8 @@ Discovery leading Blocking makes the **Shielded Seeker**. [Swap lead to Blocking
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Read the Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike.d7a954f0599c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Read the Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike-pack.2f3257451fcb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Read the Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike-plain.42681d7f6cb5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -277,6 +308,10 @@ Passive: while you hold a shield in either hand, the next attack from the mob or
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.3d8846c0868f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Known Habits" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits.2303f4c910ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Known Habits, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits-pack.ab6d63e98f9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Known Habits, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits-pack.761b23372469-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Known Habits, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits-plain.024337f340d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Known Habits, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/2-known-habits-plain.c47ee55d5c26-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -294,6 +329,8 @@ While your shield is raised it blocks melee hits and shots from every side by sp
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lesson Learned" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned.5907a5119409-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lesson Learned, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned-pack.7057bb2b8bdb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lesson Learned, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/3-lesson-learned-plain.5da9e706aac3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -317,6 +354,10 @@ Discovery leading Brewing makes the **Distilled Seeker**. [Swap lead to Brewing]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.d493b75533ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ready Remedy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy.f6fd3dd7b01c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ready Remedy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-pack.94c50e154892-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ready Remedy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-pack.e22e1e2111ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ready Remedy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-plain.74347f999e21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ready Remedy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/1-ready-remedy-plain.54ae4fb1d62e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -342,6 +383,10 @@ Discovery spots lava, long falls, drowning water and poisoning creatures ahead o
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.17838299cfc3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Potion Pawn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn.8bce7b3392dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Potion Pawn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-pack.2e803fe452f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Potion Pawn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-pack.4a732ae971c3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Potion Pawn, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-plain.60bbe46c05d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Potion Pawn, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/2-potion-pawn-plain.5b9cb97d4cac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -363,6 +408,10 @@ How to use: Carry a Healing, Regeneration or Absorption potion.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.40cbce5f7f22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tailored Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew.fa5330097014-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tailored Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-pack.344a2b76fb23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tailored Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-pack.251e0d9c69e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tailored Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-plain.6abec9a30a90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tailored Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-brewing/3-tailored-brew-plain.0d2a5a90611c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -388,6 +437,8 @@ Discovery leading Chronos makes the **Timeless Seeker**. [Swap lead to Chronos](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of First Sight Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/1-first-sight-mark.b1229cefed6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of First Sight Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/1-first-sight-mark-pack.02276bc4c97b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of First Sight Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/1-first-sight-mark-plain.b7d53beeb2ec-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 min, 45 s, 30 s at levels 1, 2 and 3.
@@ -412,6 +463,10 @@ How to use: Right-click a clock and stand still for a second. Sneak and right-cl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.66b6a1e4a5e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seen It Coming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming.921798e8b51f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seen It Coming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-pack.5224a5ca5f04-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seen It Coming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-pack.a5ac94f7a61b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seen It Coming, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-plain.a10afa0aa5ac-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seen It Coming, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/2-seen-it-coming-plain.19e29b9c549f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -439,6 +494,9 @@ How to use: Look at a creature for half a second.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.466fb06927a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.a39f61abd74d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spent Years, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-pack.3d94866113a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spent Years, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-plain.02521dea032e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spent Years, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-plain.69f33809d3ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -465,6 +523,8 @@ Discovery leading Crafting makes the **Forged Seeker**. [Swap lead to Crafting](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Remembered Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-remembered-stores.8ee3fe5a90a0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Remembered Stores, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-remembered-stores-pack.e824eaf81902-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Remembered Stores, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/1-remembered-stores-plain.0633b85483c7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -486,6 +546,8 @@ How to use: Click a recipe in the recipe book at any crafting grid.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pattern Book" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-pattern-book.83c7fef4ed7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pattern Book, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-pattern-book-pack.8198f346446c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pattern Book, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/2-pattern-book-plain.8b9fe370ca38-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -508,6 +570,10 @@ How to use: Sneak + right-click the air holding found gear; then craft that kind
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trim Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore.15113aa04a54-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trim Lore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore.37b508ba42e4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trim Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore-pack.c3ef8ea6cf5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trim Lore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore-pack.aff8e005f6be-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trim Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore-plain.f41b9ef2aa59-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Trim Lore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-crafting/3-trim-lore-plain.23a1644cba44-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -539,6 +605,8 @@ Discovery leading Enchanting makes the **Runic Seeker**. [Swap lead to Enchantin
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lorekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/1-lorekeeper.d56192cb9ce9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lorekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/1-lorekeeper.9c0e94bd259f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lorekeeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/1-lorekeeper-pack.999fb70562b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lorekeeper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/1-lorekeeper-plain.a8c4bfccc6eb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -557,6 +625,8 @@ Structure loot you open first has its enchanted books at full strength, and from
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Far-Travelled" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled.33faea698703-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Far-Travelled, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled-pack.b30cc6f72949-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Far-Travelled, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/2-far-travelled-plain.1fad3e42efda-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -577,6 +647,10 @@ New biomes, structures and creatures build renown, and renown ascends an enchant
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.249dd6a866fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Studied Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes.5c8b9866c99e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Studied Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-pack.559d79969048-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Studied Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-pack.fabe947d04ea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Studied Runes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-plain.f1ed4c79487d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Studied Runes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-enchanting/3-studied-runes-plain.13148cc52d4e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -606,6 +680,10 @@ Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavat
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.39ca69e0450d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.e7e31bb01df8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.65380def8988-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.180435d37568-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unearth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-plain.618267710e2d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unearth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-plain.ff199c95bade-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 20 s, 15 s at levels 1, 2 and 3.
@@ -633,6 +711,10 @@ How to use: Sneak and press swap-hands with a shovel, looking at natural soft gr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Underway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway.d22826fb57b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Underway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway.7fce721f496a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Underway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway-pack.d8c79168929c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Underway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway-pack.67ef360b0b03-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Underway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway-plain.25527b1ea506-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Underway, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/2-underway-plain.40c362e23545-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -663,6 +745,10 @@ How to use: Sprint and press swap-hands with a shovel, facing natural soft groun
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.2d005fbb7c64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dig In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in.c50b77bccd5f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Dig In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in-pack.34c88af4f90b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Dig In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in-pack.3ec3c5b7e03d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Dig In, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in-plain.9cebb10d535d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Dig In, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/3-dig-in-plain.8bb6742265c2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -694,6 +780,10 @@ Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golema
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.ac5cd22883ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.6e1540941685-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.62ef882ae0c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.d2e2c79ec6e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shared Field Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-plain.61e890b7961b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shared Field Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-plain.0943fa453f1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -716,6 +806,9 @@ How to use: Let a bound golem hit a creature of a species you hold a Field Notes
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.a1b8ed278534-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.7cf02d1c29fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.0217ddc51e47-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.d8dffb013b66-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Breach Team, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-plain.957a0cd5274f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -745,6 +838,9 @@ How to use: Walk into a generated structure you have not stood in for 5 minutes 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.5be686ffbf06-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pointed Gaze" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze.ee9cb3a2d893-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.6e6b18fc1a38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.4ff5b2296a5d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pointed Gaze, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-plain.5886c55cc0f8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -780,6 +876,10 @@ Discovery leading Herbalism makes the **Verdant Seeker**. [Swap lead to Herbalis
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.fe2a9d3ce47b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of While You Wander" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander.262864e4b667-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of While You Wander, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-pack.dd8ff5018fe3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of While You Wander, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-pack.61a99bb5ffd2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of While You Wander, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-plain.c5d2b5b2b67a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of While You Wander, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/1-while-you-wander-plain.1c8b2f3a8b94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -806,6 +906,10 @@ How to use: Sweep a field with Harvest Moon to keep it, then explore more than 1
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.0f3209b52904-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Harvest Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons.b3ec6e7cf713-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Harvest Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-pack.619679ad6346-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Harvest Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-pack.83611395a856-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Harvest Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-plain.4ebd925dd649-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Harvest Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/2-harvest-lessons-plain.d110cc9cb4c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -825,6 +929,10 @@ Ripe crops you harvest drop experience. Crops grown by bone meal or Adapt growth
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.c2872b798342-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Native Thicket" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket.781779a432fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Native Thicket, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-pack.6865e0f973bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Native Thicket, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-pack.f43f159b1ccb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Native Thicket, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-plain.8a982c66875c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Native Thicket, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-herbalism/3-native-thicket-plain.7c3ddc2dd9e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 30 s, 25 s, 20 s at levels 1, 2 and 3.
@@ -867,6 +975,10 @@ Discovery leading Hunter makes the **Feral Seeker**. [Swap lead to Hunter](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.0103c52fbabe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sighted" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted.6e498359c0dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sighted, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-pack.bfed8a7a7acc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sighted, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-pack.641a3262e9ed-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sighted, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-plain.3022a03d1584-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sighted, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/1-sighted-plain.8e2225466e50-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -893,6 +1005,10 @@ How to use: Look at a mob for three quarters of a second, then hit it.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tripwire Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct.c7e078a03d4a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tripwire Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct.502bf0a1d77e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tripwire Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct-pack.b9b0af0754ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tripwire Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct-pack.6d16cf2f7c81-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tripwire Instinct, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct-plain.2e294b107460-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tripwire Instinct, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/2-tripwire-instinct-plain.b77e464a7345-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot.
@@ -915,6 +1031,10 @@ How to use: Place a Hunter's Snare near where studied or read creatures will pas
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.3f847019a09e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Known Prey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey.d61ae735e170-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Known Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-pack.e4e4d16870d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Known Prey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-pack.858fa594eb84-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Known Prey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-plain.8933b7254ec8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Known Prey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-hunter/3-known-prey-plain.26443e942bee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -938,6 +1058,8 @@ Discovery leading Kinetics makes the **Kinetic Seeker**. [Swap lead to Kinetics]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pulse Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap.638bbb903045-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pulse Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap-pack.57cead5cb899-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pulse Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/1-pulse-leap-plain.341f7696a292-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 35 s, 25 s, 15 s at levels 1, 2 and 3.
@@ -958,6 +1080,10 @@ Sneak and right-click with a compass to send a Cartographer Pulse: when it finds
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.f55df31ebf87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.fe5e3353603f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Summit Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-pack.948717d98fdb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Summit Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-pack.61fa73dcc145-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Summit Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-plain.305f218d3d7e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Summit Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-plain.069d337f2168-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 4 s at levels 1, 2 and 3. Requires [Moon Jump](/adapt/23-skill-kinetics#moon-jump-kinetics-moon-jump).
@@ -977,6 +1103,10 @@ Passive: at the top of each jump while Featherweight is active (your higher, flo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.999eca6b9e19-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.e4f92969a09a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.2f856ba0509b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.12eb6a6a36a0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of First Footfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-plain.594c5f7f9422-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of First Footfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-plain.23375e9eb347-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1003,16 +1133,11 @@ Discovery leading Nether makes the **Infernal Seeker**. [Swap lead to Nether](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ember Eye with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye.df265e66632a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ember Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye.41051a542b9c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ember Eye with the Adapt client, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-pack.e8e1a53cf243-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ember Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-pack.59478d66adbf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ember Eye with the Adapt client, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.4591f43f2304-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ember Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.1ee1ae63fa8f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
-
-<details class="col-12 col-md-6 mx-0 pa-0">
-<summary class="ma-0">Watch in plain Minecraft</summary>
-<div class="d-flex">
-<div class="adapt-demo ma-0 flex-grow-1">
-<video aria-label="First-person demonstration of Ember Eye in plain Minecraft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.20b28a226c9b-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-</div>
-</details>
 
 First slot. No cooldown.
 
@@ -1030,6 +1155,10 @@ Passive: ancient debris, gilded blackstone, chests and spawners near you glow fo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Basalt Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor.ed7c7c521c4a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Basalt Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor.f1cb13bf6e7f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Basalt Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor-pack.3c1a64c8e5fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Basalt Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor-pack.0569f21329da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Basalt Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor-plain.70bff85aae6c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Basalt Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/2-basalt-armor-plain.cc7eac07a4e3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1048,16 +1177,9 @@ Passive: basalt, blackstone and nether bricks around you count as extra hard roc
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Reading with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading.1e8bef5cc4e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lava Reading with the Adapt client, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-pack.797b411cc32f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lava Reading with the Adapt client, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-plain.70fb54a5d420-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
-
-<details class="col-12 col-md-6 mx-0 pa-0">
-<summary class="ma-0">Watch in plain Minecraft</summary>
-<div class="d-flex">
-<div class="adapt-demo ma-0 flex-grow-1">
-<video aria-label="First-person demonstration of Lava Reading in plain Minecraft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-plain.ee5db2fc1879-pov.webm" muted loop playsinline controls preload="none"></video>
-</div>
-</div>
-</details>
 
 Third slot. No cooldown.
 
@@ -1083,6 +1205,10 @@ Discovery leading Pickaxes makes the **Deep Seeker**. [Swap lead to Pickaxes](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Prospector's Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye.d9b251f45f1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Prospector&#x27;s Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye.68ec72b1bd3f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Prospector's Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye-pack.63a4f764b100-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Prospector&#x27;s Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye-pack.b647c5cc5643-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Prospector's Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye-plain.1acf96448ed7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Prospector&#x27;s Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/1-prospectors-eye-plain.060175f8b1b6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1102,6 +1228,8 @@ Passive: ore within a few blocks in front of you glows for you through stone, fo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lode Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/2-lode-compass.3191ccfc10d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lode Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/2-lode-compass-pack.42ae9eb4504f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lode Compass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/2-lode-compass-plain.aa81fa78a7e5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 30 s, 18 s, 10 s at levels 1, 2 and 3. Requires [Cartographer Pulse](/adapt/18-skill-discovery#cartographer-pulse-discovery-cartographer-pulse).
@@ -1121,6 +1249,10 @@ Sneak and right-click with a compass while holding an ore, raw ore, ingot or gem
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Bound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound.968d6bd740dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stone Bound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound.3c02f64c1c10-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Bound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound-pack.2058c94d4409-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stone Bound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound-pack.aecef00a0684-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Bound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound-plain.2578e052d8db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stone Bound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-pickaxe/3-stone-bound-plain.8def1820790e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1146,6 +1278,8 @@ Discovery leading Ranged makes the **Far-Sighted Seeker**. [Swap lead to Ranged]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Target" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target.f7298a7fab3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Studied Target, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target-pack.c0f9d60a03f7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Studied Target, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/1-studied-target-plain.8483e65ecea7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1169,6 +1303,10 @@ Look at a mob for a moment to lock onto it for a while, shown by a red ring. You
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pulse Flare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare.aeff39de2110-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pulse Flare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare.58acdbc6cc16-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pulse Flare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare-pack.aa432ca9726e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pulse Flare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare-pack.b7edf00cedb4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pulse Flare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare-plain.2c5f6d5dc194-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pulse Flare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/2-pulse-flare-plain.8f7a060bcb7b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Cartographer Pulse](/adapt/18-skill-discovery#cartographer-pulse-discovery-cartographer-pulse).
@@ -1187,6 +1325,10 @@ A Cartographer Pulse while you carry a bow or crossbow also fires a burning flar
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.0eaf125e3613-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Distant Lessons" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons.3c35051ed3f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Distant Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-pack.410e5f2d356b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Distant Lessons, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-pack.cb9a139beede-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Distant Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-plain.119baa796aa7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Distant Lessons, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-ranged/3-distant-lessons-plain.e292fff473fe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -1212,6 +1354,10 @@ Discovery leading Rift makes the **Rifted Seeker**. [Swap lead to Rift](/adapt/m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seeker's Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye.ff677072b461-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seeker&#x27;s Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye.b3cf45cf8217-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seeker's Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye-pack.99b978a14ea0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seeker&#x27;s Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye-pack.a1693796826f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seeker's Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye-plain.5a979e1042f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seeker&#x27;s Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/1-seekers-eye-plain.cfc5d6ae8544-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1230,6 +1376,8 @@ Sneak and left-click with an ender eye to choose a structure kind, then right-cl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Survey Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/2-survey-pearl.a5ed730d26ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Survey Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/2-survey-pearl-pack.9248f12c8ff0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Survey Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/2-survey-pearl-plain.c55e7a52260e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1248,6 +1396,9 @@ Passive: when an ender pearl you throw lands, chests and spawners around the lan
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.c24ca4241f59-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Atlas Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall.c5586e7058e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.6be9355f45e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.27eba6645d5c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Atlas Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-plain.23d24621ccbb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1276,6 +1427,10 @@ Discovery leading Seaborne makes the **Tidal Seeker**. [Swap lead to Seaborne](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.0526bdb7aff6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seafloor Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey.0a7bae9b38fe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seafloor Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-pack.ffbae387dcde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seafloor Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-pack.71abdf5fadb5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seafloor Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-plain.b2fa277a24f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seafloor Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/1-seafloor-survey-plain.b5ef87ea090a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1298,6 +1453,10 @@ Passive: while you are in water, your action bar names the nearest shipwreck, oc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.8c36d897eee2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tidal Brush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush.c169d433c9ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tidal Brush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-pack.18fcebaa5a97-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tidal Brush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-pack.3c4a2fdb5843-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tidal Brush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-plain.6e5da16dd402-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Tidal Brush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/2-tidal-brush-plain.17f4416972ee-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1316,6 +1475,10 @@ Passive: when you finish brushing suspicious sand or gravel while in water or ra
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.27308845c95c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brine Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending.bc57468127e9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brine Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-pack.83e22719bdd5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brine Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-pack.8ee821041908-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Brine Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-plain.992da95c68af-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Brine Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-seaborne/3-brine-mending-plain.6d78b8dbb1af-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1338,6 +1501,10 @@ Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.37350ce5a636-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.36a132d205c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unseen Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-pack.3a293bc99808-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unseen Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-pack.cabdac73fcb4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unseen Study, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-plain.406f458bde93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unseen Study, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-plain.01dadc2ebe2b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -1357,6 +1524,10 @@ Look at a mob and your action bar shows whether it can see you. If it can, keep 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.8a29e2c3afe6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blindside Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes.93ae880c2b1f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blindside Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-pack.0f70f29cbbea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blindside Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-pack.5ff1c34e3422-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blindside Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-plain.78027945c041-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blindside Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/2-blindside-notes-plain.f384fd4f0bb4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -1373,6 +1544,10 @@ Your Field Notes damage bonus for a species counts for more on hits that creatur
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.96fb596db7d3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Vanishing Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson.74e9acef21c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Vanishing Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-pack.e0fd285457e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Vanishing Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-pack.3ed7ce22c0e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Vanishing Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-plain.94c9aa515cee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Vanishing Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/3-vanishing-lesson-plain.a5e23660885c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1395,6 +1570,8 @@ Discovery leading Swords makes the **Bladed Seeker**. [Swap lead to Swords](/ada
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike.6dea479e0fb4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Studied Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike-pack.82c3a217c966-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Studied Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike-plain.1bbf79813387-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 18 s, 13 s, 8 s at levels 1, 2 and 3.
@@ -1414,6 +1591,10 @@ Look at a mob or player for a few seconds until sparks burst over it. Your next 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.0bbaf7180a81-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Last Lesson" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson.dc9302b0c4eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Last Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-pack.fecb693b73cc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Last Lesson, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-pack.54ca1974a123-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Last Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-plain.550023d87e33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Last Lesson, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/2-last-lesson-plain.ae0a3605c600-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1431,6 +1612,10 @@ Passive: after Experimental Resistance saves you (it spends experience levels to
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ground Truth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth.16a28718de87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground Truth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth.71e41c169a08-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ground Truth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth-pack.7aec7c27e0ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ground Truth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth-pack.78c8f3076e45-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ground Truth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth-plain.8c59f1ab5c01-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ground Truth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/3-ground-truth-plain.469670d82cba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1457,6 +1642,10 @@ Discovery leading Taming makes the **Wild Seeker**. [Swap lead to Taming](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.416848839522-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.424977a09634-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.70769a72b280-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.cf6f84e288de-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Scouts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-plain.11dac8a786c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Scouts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-plain.654a6ab45824-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1481,6 +1670,10 @@ Passive: chests and spawners near your closest few pets glow for you through blo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.784b7c0545e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Studied Taming" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming.e691a6e77061-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Studied Taming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-pack.1f39b7a0fd68-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Studied Taming, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-pack.083e4acdf000-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Studied Taming, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-plain.97cba001ab40-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Studied Taming, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/2-studied-taming-plain.67305727c53f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1499,6 +1692,10 @@ Look at an untamed animal for a moment, then feed it its taming food: Wild Empat
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.82fa86f6208a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes.a88a88a27375-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-pack.9fe87dcc47b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-pack.65bf33b15bf6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-plain.364f4d2a63d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/3-pack-notes-plain.e7f1a02fd176-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Field Notes](/adapt/18-skill-discovery#field-notes-discovery-field-notes).
@@ -1521,6 +1718,10 @@ Discovery leading TragOul makes the **Sanguine Seeker**. [Swap lead to TragOul](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.826f3a894c1a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Ledger" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger.95f72d199f8c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blood Ledger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-pack.88351b94763a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blood Ledger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-pack.8f1e66cb3e10-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blood Ledger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-plain.27357ea89930-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blood Ledger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/1-blood-ledger-plain.4ea9d8174c9c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1539,6 +1740,10 @@ Experimental Resistance can save you at zero experience. Each point of stored bl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.8e760af8a4fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Learned Bleeding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding.dbd1039923e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Learned Bleeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-pack.3277a13e6ae7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Learned Bleeding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-pack.ebdbd24d4864-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Learned Bleeding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-plain.3f35ce70fce8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Learned Bleeding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/2-learned-bleeding-plain.ae3a873fe890-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1556,6 +1761,10 @@ Passive: when you hit a mob whose kind you have banked damage against with Explo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pilgrim's Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.da8a2f050f1c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pilgrim&#x27;s Servant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant.50e891465f4f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pilgrim's Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-pack.fcc629c399ca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pilgrim&#x27;s Servant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-pack.74fdb4e387d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pilgrim's Servant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-plain.c634db6d8b0c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pilgrim&#x27;s Servant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-tragoul/3-pilgrims-servant-plain.fac9ab6aa5c2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 90 s, 1 min, 45 s at levels 1, 2 and 3.
@@ -1578,6 +1787,8 @@ Discovery leading Unarmed makes the **Iron-Fisted Seeker**. [Swap lead to Unarme
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/1-stone-knuckles.66d8d778e419-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/1-stone-knuckles-pack.3f84cba84bc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/1-stone-knuckles-plain.ce89faef4128-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1594,6 +1805,8 @@ Passive: while World Armor gives you armor (bonus armor from hard blocks like st
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Weak Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/2-weak-point.2feb81793678-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Weak Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/2-weak-point-pack.c738696b48d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Weak Point, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/2-weak-point-plain.f484cfac51e2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1612,6 +1825,10 @@ Punch an unfamiliar creature to inflict Slowness II and Weakness II. Sneak and p
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bare Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing.29d434ff1c2b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bare Brushing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing.9a225cb79d5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bare Brushing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing-pack.f03d527950df-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bare Brushing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing-pack.202d673b2064-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bare Brushing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing-plain.a9bbfb7d8144-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bare Brushing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-unarmed/3-bare-brushing-plain.8f2a389981f5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

@@ -16,6 +16,10 @@ These upgrades are available only after you merge Agility into a mutated skill (
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.d21ffbec6c3b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slipstream" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream.c766b49bab66-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Slipstream, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-pack.f0778bf7387a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slipstream, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-pack.ebd66448bf14-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Slipstream, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-plain.f6aff77da16e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slipstream, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-slipstream-plain.dc510ae048ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Wind Up, Slipstream Slide and Marathoner
@@ -58,11 +62,17 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.48790ba6f8a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump.11fb70a1f9f1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Second jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-pack.0d525991e1b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Second jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-pack.a6a0c7d35f05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Second jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-plain.7122cca8d2c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Second jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-jump-plain.8d609a5552af-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.f2bc50b27ad8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.2fa9f151162c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.a9bd3d881bd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skyrunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-plain.4d1aa6ac8077-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Wall Jump, Super Jump and Air Dash
@@ -105,6 +115,10 @@ Wall latching needs the gravity attribute and high jumps need the jump strength 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.4a0ae09891c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Untouchable" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable.bd97f5f477d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Untouchable, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-pack.45f70035361c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Untouchable, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-pack.0f485edde4bd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Untouchable, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-plain.661561129ac8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Untouchable, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-untouchable-plain.2d3704564d02-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Cat Reflexes, Roll Landing and Kip-Up

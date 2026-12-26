@@ -16,6 +16,8 @@ These upgrades are available only after you mutate Discovery (see [Mutations](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.795fa139fd23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Omniscience, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience-pack.b40a268d17ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Omniscience, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience-plain.fbfcbfc71531-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Insight, Keen Eye and Sixth Sense
@@ -63,6 +65,10 @@ Craft it from a book, an empty map and a compass (shapeless). Right-click it to 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.f7b60a9d19e6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unity Prime" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime.2524fe4006c1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.cd05c9725e60-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Unity Prime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-pack.3a446e60b1bb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unity Prime, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-plain.d0bc0232d6ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Unity Prime, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-unity_prime-plain.9a5b152e2947-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Experimental Unity and Polymath
@@ -88,6 +94,8 @@ At every level it also runs World Armor at level 3 and Better Mending at level 6
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.255846cb362d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Explorer&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-pack.72ee08792d4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Explorer&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-plain.bf616d424c04-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Trailblazer, Field Notes and Relic Appraiser

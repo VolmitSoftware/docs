@@ -22,6 +22,8 @@ Open [Kinetics](/adapt/23-skill-kinetics) at skill level 15 and select **Masterw
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics.021f554a69cc-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics-pack.d76ca14922b5-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics-plain.ce593185a999-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Kinetics knowledge**. Its learned members share one powe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.e9af7a9ecaa4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyfall" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall.69b6ab6b5807-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skyfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-pack.6b06fd9c38b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Skyfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-pack.63c976d5fd91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skyfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-plain.35716f99a5b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Skyfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/skyfall-plain.77a3239e10a8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A mace smash during the bounce keeps your fall height. Chains up to 3 times.
@@ -44,6 +50,10 @@ A mace smash during the bounce keeps your fall height. Chains up to 3 times.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.0c87757a6656-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.caf00d3085f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.637425798a87-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.aae9a4aa46df-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pikeman, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-plain.3523eee85e5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pikeman, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-plain.9177ebb4d85c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A pinned enemy inside your spear's dead zone is shoved back every 2.5 seconds.
@@ -55,6 +65,10 @@ A pinned enemy inside your spear's dead zone is shoved back every 2.5 seconds.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.8d4ab6430c38-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Charger" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger.993a66b0ad7a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Charger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-pack.d0a58b7aa9dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Charger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-pack.276be4bd3779-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Charger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-plain.3641edb784b1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Charger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/charger-plain.a82d42db1915-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Your spear lunge's dash speed counts fully toward speed damage.

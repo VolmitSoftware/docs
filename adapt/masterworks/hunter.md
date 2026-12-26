@@ -22,6 +22,8 @@ Open [Hunter](/adapt/22-skill-hunter) at skill level 15 and select **Masterwork*
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.fecef8c31b8f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter-pack.4f132d4ec590-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter-plain.ba15e8be91d5-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Hunter knowledge**. Its learned members share one power 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cornered" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered.b9483b3e9fd1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cornered" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered.335eef9adf6c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cornered, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered-pack.e624079ac490-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cornered, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered-pack.35ba09986a62-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cornered, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered-plain.d15f5b6736ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cornered, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/cornered-plain.124f0465b61d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Below 60% health, your own hits also trigger your when-struck boons.
@@ -43,6 +49,8 @@ Below 60% health, your own hits also trigger your when-struck boons.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stalker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/stalker.794822451521-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/stalker-pack.13120d2ea2da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stalker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/stalker-plain.8e30be3846e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Your first hit on a mob your snare holds lands at your full Predator Focus ramp.
@@ -53,6 +61,8 @@ Your first hit on a mob your snare holds lands at your full Predator Focus ramp.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/trophy_hunter.d52e32bc2015-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trophy Hunter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/trophy_hunter-pack.c9e7df0b56d8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trophy Hunter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/hunter/trophy_hunter-plain.f47706d15f9e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Big Game Hunter's bonus damage also hits any mob with 50+ max health.

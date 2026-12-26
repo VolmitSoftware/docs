@@ -22,6 +22,8 @@ Open [Rift](/adapt/27-skill-rift) at skill level 15 and select **Masterwork** to
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Rift, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift.66b5cfeb9a0c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Rift, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift-pack.4da01452f57f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Rift, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift-plain.60068cd3f7d3-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,8 @@ Each mastery costs **20 Rift knowledge**. Its learned members share one power sl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.1a51a6c80981-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.9206ddeffd19-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blinkstrider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-pack.a0b357724e27-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blinkstrider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-plain.d02781865752-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Sneak while your pearl flies to arrive instantly. Every teleport gives 3 seconds of Resistance.
@@ -44,6 +48,8 @@ Sneak while your pearl flies to arrive instantly. Every teleport gives 3 seconds
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.72ca91b3e22b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.f8b6a1316147-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Last Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-plain.4f4f9330274b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Last Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-plain.f964bcc50e34-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 When Void Skin saves your life, you turn invisible for 10 seconds.

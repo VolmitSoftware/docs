@@ -16,6 +16,8 @@ These upgrades are available only after you merge TragOul into a mutated skill (
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.61ad9af9eba0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Crimson Tide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-pack.3109d3d830db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Crimson Tide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-plain.bd227332027e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Soul Siphon, Will of Pain and Thorns
@@ -51,6 +53,10 @@ Personal controls: Ignore passive mobs (on/off), which keeps thorns off passive 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.ce009b78ef1a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Plague Nova" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova.10db19dc23ae-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Plague Nova, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-pack.908bee916735-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Plague Nova, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-pack.72c60299ee3f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plague Nova, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-plain.9a0cfccbe73d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Plague Nova, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-plague_nova-plain.ad3ef574bbdd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Corpse Explosion, Plague Bearer and Corpse Lances
@@ -94,6 +100,10 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.efd7b35041ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.306ed4a9d42d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.93acd09b9cb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.55176df9742d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deathless, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-plain.e32d47c2cf65-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deathless, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-plain.b7905af0717a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Last Rites and Marrow Armor

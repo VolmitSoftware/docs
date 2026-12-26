@@ -15,6 +15,8 @@ Discovery awards XP once for each new block state, item, food, recipe, enchantme
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up.c4d0e7022e28-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up-pack.b521a6b7b77b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/discovery/level_up-plain.9d6cd479f419-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player controls
@@ -45,6 +47,8 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Experimental Unity" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity.674fc27d4a68-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Experimental Unity" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Experimental Unity, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity-pack.bb3dd609dbf8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Experimental Unity, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/unity-plain.b69b05247609-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 3 knowledge, then 2 per level
@@ -61,6 +65,9 @@ Each positive vanilla XP award requests 5 Discovery XP, then requests `amount * 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.edd27eee4076-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.bd1c61f61cba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.fe4129065a70-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.b8d87084cc20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of World Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-plain.ce0c634f1ccf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 3 knowledge, then 2 per level
@@ -80,6 +87,10 @@ Bonus armor scales with the hardness of the surrounding blocks, including stone 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.600dd8b3eacb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Experimental Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist.dc7c819dc4dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Experimental Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-pack.ca0df8704558-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Experimental Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-pack.80d02786fd1c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Experimental Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-plain.6146c96d5948-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Experimental Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/xp_resist-plain.b12f80c8e2de-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 5 per level
@@ -101,6 +112,8 @@ A hit that would fall below `triggerHealthThreshold` after armor, or kill, spend
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Villager Attraction" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att.59a43bcca334-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Villager Attraction" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Villager Attraction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att-pack.834c779e6a8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Villager Attraction, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/villager_att-plain.8ef579119c21-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 1 per level
@@ -120,6 +133,8 @@ Right-clicking a villager with the main hand can apply a temporary Hero of the V
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Better Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending.a0e491e92885-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Better Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Better Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending-pack.c964250b1652-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Better Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/better_mending-plain.ecbc672cb184-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -141,6 +156,8 @@ Sneak-left-click air or a block with a damaged Mending item in the main hand to 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Archaeologist" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist.e32e31dd94cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Archaeologist" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Archaeologist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist-pack.b63532733d55-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Archaeologist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/archaeologist-plain.193871f614da-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -165,6 +182,8 @@ Brushing `SUSPICIOUS_SAND` or `SUSPICIOUS_GRAVEL` to completion can add a common
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.0befe6f7e629-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cartographer Pulse" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cartographer Pulse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse-pack.5fe020033df0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cartographer Pulse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/cartographer_pulse-plain.6585a5f22074-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge
@@ -187,11 +206,15 @@ Sneak-right-click with a compass in the main hand to point it at the nearest sel
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side.4955a0a634ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side-pack.076d88a5e43e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side-plain.8394f582fae4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.54e01aad8fc4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Insight" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Insight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-pack.b9e2130875fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Insight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-plain.dba0bd9a4cf1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 2 knowledge
@@ -216,6 +239,8 @@ With [Gloss entity overlays](/gloss/20-entity-overlays) enabled, look directly a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.2f4765e47b79-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trailblazer" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trailblazer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer-pack.af22f64d53df-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trailblazer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/trailblazer-plain.2b65336c8ed4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 2 per level
@@ -236,6 +261,8 @@ The first visit to each biome or structure type grants skill XP at that moment a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.0f4bacca3589-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes-pack.f4c79fd3558d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Field Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/field_notes-plain.bd566ffeefce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -257,6 +284,8 @@ The first kill of a mob species pays a skill XP bounty, and later kills of that 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.a9eebecd3ae4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Polymath" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Polymath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath-pack.c23310c54ec8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Polymath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/polymath-plain.26feadcd6fb8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -275,6 +304,8 @@ Each skill line at or above the threshold adds a bonus to all XP gain, up to the
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Relic Appraiser" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser.b38d98874353-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Relic Appraiser" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Relic Appraiser, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser-pack.7179112ae5b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Relic Appraiser, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/relic_appraiser-plain.700e62449ad9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 2 per level
@@ -297,6 +328,8 @@ Sneak-right-click a head, skull, music disc, armor trim template, or pottery she
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.d0f6c269f40d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sixth Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sixth Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense-pack.466cbe5edec4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sixth Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/sixth_sense-plain.f6ae1a801bc6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 2 per level
@@ -318,6 +351,8 @@ The action-bar center shows `{symbol} {structure} {direction} {distance}m` (N, N
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Keen Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye.1a70e0756493-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Keen Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Keen Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye-pack.67154671592f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Keen Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/keen_eye-plain.cd6dedbd71aa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 2 per level

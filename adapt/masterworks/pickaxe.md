@@ -22,6 +22,8 @@ Open [Pickaxe](/adapt/25-skill-pickaxes) at skill level 15 and select **Masterwo
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe.9ebd78ebf6a0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe-pack.035cf32ffc0d-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe-plain.08ef0a1bddc6-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Pickaxe knowledge**. Its learned members share one power
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.0691a778ec2b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.bd58fcb7d8a3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.3787ba4a2aa0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.98f01f91af94-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Veinbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-plain.756b1416a04f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Veinbreaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-plain.8df1f7389cc7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Veinminer jumps a 1-block stone gap to the same ore.
@@ -43,6 +49,8 @@ Veinminer jumps a 1-block stone gap to the same ore.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer.bfb97801b8bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Borer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer-pack.037273c6fe38-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Borer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer-plain.af83a82dad14-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Deepslate and obsidian speed boosts last 5 seconds longer.
@@ -53,6 +61,8 @@ Deepslate and obsidian speed boosts last 5 seconds longer.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader.2bf1c38d6f2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Reader, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader-pack.cab995b5e9c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Reader, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader-plain.20a6d82ceeed-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Glow Miner's range is multiplied by 2 for 60 seconds after a Quarry Sense scan.

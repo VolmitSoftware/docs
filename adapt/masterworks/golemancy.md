@@ -24,6 +24,8 @@ Open [Golemancy](/adapt/34-skill-golemancy) at skill level 15 and select **Maste
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy.89e58b8ed364-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy-pack.670584566e5b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy-plain.12236c7ec138-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -65,6 +67,10 @@ Field Repair uses your repair items when a golem within 16 blocks falls below 30
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.f491c6d0bed3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bodyguards" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens.1b4ef29539d3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bodyguards, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-pack.d936dd7b1ae1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bodyguards, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-pack.6d982f8c2791-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bodyguards, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-plain.937344ec18bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bodyguards, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/golemancy/wardens-plain.fcf460e62758-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Hit a creature near your guard golem or skeleton to slow the target by 20% and direct your guards to attack it.

@@ -22,6 +22,8 @@ Open [Unarmed](/adapt/33-skill-unarmed) at skill level 15 and select **Masterwor
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.5989fd62bfd0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed-pack.29ccbb4e787e-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed-plain.8eb840da4210-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Unarmed knowledge**. Its learned members share one power
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.43787849bc92-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands.22ba624cd53d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Heavy Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-pack.3b0ad5d04bbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Heavy Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-pack.e227bb08f5cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Heavy Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-plain.57d022fb1b90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Heavy Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/heavy_hands-plain.6b23ad25ab24-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Glass Cannon ignores leather and chainmail armor and an elytra.
@@ -44,6 +50,10 @@ Glass Cannon ignores leather and chainmail armor and an elytra.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.e756714001fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rushdown" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown.06ad0274bc41-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rushdown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-pack.54c17e8c2218-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rushdown, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-pack.7b40d9c81e8b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rushdown, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-plain.415b5f413901-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rushdown, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/rushdown-plain.ef36158ca6c2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A sprinting first punch starts your combo at 3 stacks.
@@ -55,6 +65,8 @@ A sprinting first punch starts your combo at 3 stacks.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.85cbc9fb9c85-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.80f6187793eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.90467bdda3c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wrestler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-plain.33ace3d3067e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A player you hold gains Weakness. You disarm mobs you grab. Throwing a target creates a shockwave on landing.

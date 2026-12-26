@@ -22,6 +22,8 @@ Open [Stealth](/adapt/29-skill-stealth) at skill level 15 and select **Masterwor
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth.a36f3860d3df-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth-pack.28a1b3a2d7e5-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Stealth, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/stealth-plain.f57d66500706-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Stealth knowledge**. Its learned members share one power
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.2e658fd449dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Nightcloak" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak.f59e7bafe4ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Nightcloak, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-pack.a24cc7488a15-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Nightcloak, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-pack.d162dac0204a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Nightcloak, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-plain.f53186d51d30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Nightcloak, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/nightcloak-plain.5cf9ecad18b3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 After you attack, invisibility returns twice as fast.
@@ -43,6 +49,8 @@ After you attack, invisibility returns twice as fast.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Self" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self.d8fcf509a9c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Second Self, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self-pack.ffdc98fc4528-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Second Self, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self-plain.65bb9976dc80-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Throw a Smoke Pellet while sneaking to place your decoy where it lands.
@@ -53,6 +61,8 @@ Throw a Smoke Pellet while sneaking to place your decoy where it lands.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knife Work" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work.838b39440e59-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Knife Work, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work-pack.63f570cebb8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Knife Work, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/knife_work-plain.af5bbcb9908a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 An Assassinate kill hides you 2 seconds and refills your ghost armor.

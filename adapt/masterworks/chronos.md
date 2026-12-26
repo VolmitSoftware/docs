@@ -24,6 +24,8 @@ Open [Chronos](/adapt/16-skill-chronos) at skill level 15 and select **Masterwor
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.156b2b3e07ff-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-pack.0ec404712468-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-plain.4c03b9281493-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -35,6 +37,10 @@ Each mastery costs **20 Chronos knowledge**. Its learned members share one power
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.bef93d848e30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Backstep" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep.10044f1f9179-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Backstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-pack.f73b145f1cd2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Backstep, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-pack.295b700d6337-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Backstep, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-plain.e9b9d3ae2bb8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Backstep, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/backstep-plain.416875868da8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 After a Rewind, press again within 3 seconds to go back where you were.
@@ -46,6 +52,10 @@ After a Rewind, press again within 3 seconds to go back where you were.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.0b1afddbdec5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours.9ecc962a9092-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Borrowed Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-pack.22c9628fab3b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Borrowed Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-pack.a564506a584e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Borrowed Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-plain.ba50fd0d9671-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Borrowed Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/borrowed_hours-plain.7084c2ab5df3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 An Hourglass Guard save makes Deja Vu remember every damage type for 10 seconds.
@@ -57,6 +67,10 @@ An Hourglass Guard save makes Deja Vu remember every damage type for 10 seconds.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Still Point" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point.50b3c957290a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Still Point" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point.9d9b0075b4fc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Still Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point-pack.60bdff557627-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Still Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point-pack.38da0f9c751d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Still Point, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point-plain.7799dd637161-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Still Point, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/chronos/still_point-plain.d69632ae926b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Hits on mobs in your Stasis Field add 2 Aberrant Touch stacks.

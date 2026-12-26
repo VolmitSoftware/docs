@@ -16,6 +16,10 @@ These upgrades are available only after you mutate Herbalism (see [Mutations](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.a7affe43b095-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wildgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth.ac4fa8d6db6b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wildgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth-pack.914ac8d6580e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wildgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth-pack.0ab548807f65-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wildgrowth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth-plain.768853245dcf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wildgrowth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-wildgrowth-plain.670f26ac6f16-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Growth Aura, Bee Shepherd and Seed Sower
@@ -45,6 +49,10 @@ At most once every 2 seconds the pulse also sows seeds from your hotbar onto emp
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.82686b4bc60d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Harvest Moon" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon.9f7d4e216e4c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Harvest Moon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon-pack.6be1ceb126f1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Harvest Moon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon-pack.6a506d379976-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Harvest Moon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon-plain.5ccf42c972b4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Harvest Moon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-harvest_moon-plain.d7520fdc4d52-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Harvest & Replant and Herbalist's Luck · Fuses Compost Cascade
@@ -81,6 +89,8 @@ Personal controls: enable switch; `materials` limits the sweep to all plants or 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.2c4baa3e923f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iron Stomach, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach-pack.66bed45d8386-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Iron Stomach, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach-plain.5a89b898538d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Hungry Shield and Herbalist's Hippo

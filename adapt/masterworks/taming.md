@@ -22,6 +22,8 @@ Open [Taming](/adapt/31-skill-taming) at skill level 15 and select **Masterwork*
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Taming, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming.d089b63f8bd7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Taming, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming-pack.0638cc45ee97-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Taming, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming-plain.de3b261a8988-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Taming knowledge**. Its learned members share one power 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.798e475f7d8b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Strength" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength.4b17c479ae53-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-pack.c8ea3cd56671-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Strength, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-pack.6c962d7d3f02-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Strength, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-plain.66a3fda1ff7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Strength, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/pack_strength-plain.a8a35b48ef30-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 The leader aura passes from pet to pet within 8 blocks of each other.
@@ -44,6 +50,10 @@ The leader aura passes from pet to pet within 8 blocks of each other.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.bf7338c8acbd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Whistle Call" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call.70d9f0ea99b6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Whistle Call, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-pack.c8ac3928d7c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Whistle Call, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-pack.7a3fa9b051dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Whistle Call, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-plain.506ca5cfd016-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Whistle Call, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/whistle_call-plain.73da548d9a31-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Beast Recall brings up to 6 pets, each with 5 seconds of Battle Bond buffs.
@@ -55,6 +65,10 @@ Beast Recall brings up to 6 pets, each with 5 seconds of Battle Bond buffs.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.24fc5260b1b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Oathbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound.c672e0db12d0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Oathbound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-pack.27d3a52e76e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Oathbound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-pack.283d96adc6c7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Oathbound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-plain.a4f3a52008fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Oathbound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/taming/oathbound-plain.cfa08bb5e396-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A pet that takes your share gains Resistance I for 3 seconds.

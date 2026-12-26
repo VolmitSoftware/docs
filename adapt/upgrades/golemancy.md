@@ -18,6 +18,10 @@ Each Golemancy upgrade works by giving you its fused adaptations back. While you
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.711c65dd35d2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grand Overseer" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer.f38a3d6ab648-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.d25218ece7c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Grand Overseer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-pack.4d16c6dbc903-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grand Overseer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-plain.1a7a19f31ada-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Grand Overseer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-grand_overseer-plain.21d3c1d03bfe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Overseer, Golem Mending and Stasis
@@ -34,6 +38,10 @@ Gives you Overseer, Golem Mending and Stasis at the levels above, and extends th
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.f7b6e919bb52-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Forgemaster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster.a4802e985620-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Forgemaster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-pack.fe037a05629e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Forgemaster, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-pack.1337d3bc3311-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Forgemaster, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-plain.8c23694eb4d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Forgemaster, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-forgemaster-plain.f11e87369523-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Fuses Animus Binding, Node Weaving, Guardian Core, Gatherer Core, Harvester Core, Lumber Core, Breaker Core, Rancher Core, Sorter Core, Angler Core, Frost Frame, Copper Frame, Iron Frame and Bone Frame
@@ -46,6 +54,8 @@ No upgrade-specific config keys.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Runeforged" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged.cc5459a1ab41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Runeforged, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged-pack.3202d0cde8e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Runeforged, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/upgrade-runeforged-plain.2f0a4a860e94-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Fuses Runic Augments and Masterwork

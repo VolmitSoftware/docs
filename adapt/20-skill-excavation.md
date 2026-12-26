@@ -21,6 +21,8 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up.aac15b8fae7a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up-pack.90360698bd20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/excavation/level_up-plain.bb1a9f3fc867-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player controls
@@ -53,6 +55,8 @@ Tunneler, Burrow, Clod Hurler and the upgrades that dig soil dig the vanilla soi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste.0572513f472a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hasty Excavator" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hasty Excavator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste-pack.a2e01d9ede12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hasty Excavator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/haste-plain.e620bf7dd879-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 3 knowledge, then 2 per level
@@ -70,6 +74,8 @@ Starting to break any block, not only shovel blocks, adds a block-break speed mo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker.4756a3a60f8e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Super-Seeing Spelunker" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Super-Seeing Spelunker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker-pack.a01bce961be4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Super-Seeing Spelunker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/spelunker-plain.508920fbd47a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 10 knowledge, then 5 per level
@@ -94,6 +100,8 @@ Sneak with glow berries in the main hand and one ore block in the off hand to ou
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.c53028d7b165-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of OMNI - T.O.O.L." src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of OMNI - T.O.O.L., resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool-pack.9feb0daea84d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of OMNI - T.O.O.L., vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/omnitool-plain.7427b385975c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge, then 10 per level
@@ -114,6 +122,8 @@ Sneak-drop the combined tool to separate its components, preserving their names,
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory.66c469ef175b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shovel Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shovel Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory-pack.49bab7dc939c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shovel Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/drop_to_inventory-plain.f23b0ffecf9a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -125,6 +135,8 @@ Blocks broken with a shovel send their drops to the inventory and pay 2 skill XP
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping.918a45d26ae5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seismic Ping" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seismic Ping, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping-pack.cb355fd38d1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seismic Ping, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/seismic_ping-plain.b69d5285b525-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -151,6 +163,8 @@ Breaking a block while holding an item whose name ends in `_SHOVEL` or `_PICKAXE
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler.206ad9111580-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tunneler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tunneler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler-pack.859256344955-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tunneler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/tunneler-plain.3cb1b72d2d72-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge
@@ -173,6 +187,8 @@ Supported blocks include clay, dirt, coarse dirt, rooted dirt, farmland, grass b
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.bb54d6315fa0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Treasure Hunter" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Treasure Hunter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter-pack.cdaf50744623-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Treasure Hunter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/treasure_hunter-plain.d52e65ca9938-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -192,6 +208,10 @@ Breaking `SAND`, `RED_SAND`, `GRAVEL`, `MUD`, or `CLAY` with a shovel can roll t
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.a2281542e6a8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soft Fall" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall.725c49666143-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Soft Fall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-pack.b3f2d5add8eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Soft Fall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-pack.435ec708b684-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soft Fall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-plain.9c134ce346cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Soft Fall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/soft_fall-plain.e4320c6b780d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -216,6 +236,10 @@ Only `FALL` damage is reduced, by `min(maxReduction, reductionBase + levelPercen
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.80868d8b7168-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earth Mover" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover.63516ba12218-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.52f0d71133b3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earth Mover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-pack.475ae05c8dda-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earth Mover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-plain.6bf77dc75fc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earth Mover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/earth_mover-plain.9107158a274a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 7 knowledge, then 6 per level
@@ -251,6 +275,10 @@ Sneak-right-click with a shovel, in air or on a block, to damage hostile mobs, l
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.3c232dd5f769-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow.d260c1edf4b3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-pack.ebf121db8d31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-pack.f4dc5dbec283-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-plain.61be19c0f32a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/burrow-plain.b0ae5579989e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 5 per level
@@ -276,6 +304,8 @@ Sneak-right-click a Tunneler shovel-friendly block with a shovel to dig `max(2, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.1746430cf9c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Grave Digger" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Grave Digger, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger-pack.a21b385b8b5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Grave Digger, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/grave_digger-plain.ff4cb678c8a5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -302,6 +332,8 @@ Digging `DIRT`, `GRASS_BLOCK`, `COARSE_DIRT`, `ROOTED_DIRT`, `PODZOL`, `MYCELIUM
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark.0c55c398c7ad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mudlark" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mudlark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark-pack.3b386d613311-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mudlark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/mudlark-plain.926ebfb7bff0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 3 knowledge
@@ -322,6 +354,8 @@ Breaking `CLAY`, `MUD`, `MUDDY_MANGROVE_ROOTS`, `SOUL_SAND`, or `SOUL_SOIL` with
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clod Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler.665be2dc4542-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clod Hurler" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Clod Hurler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler-pack.f7bcc35379c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Clod Hurler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/clod_hurler-plain.dd7f9ba559e0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge for level 1, 42 in all

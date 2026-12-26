@@ -21,6 +21,8 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up.a5baaf716536-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up-pack.efaebab4e076-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/ranged/level_up-plain.04c6a2386c53-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -50,6 +52,8 @@ Projectile changes do not apply to Heartseeker seeking arrows. Those shots use t
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.a5540a1cf406-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Force Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Force Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force-pack.92348d43ba09-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Force Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/force-plain.dd5e2f335e28-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 5 knowledge, then 2 per level
@@ -68,6 +72,8 @@ Launch speed is multiplied by `1 + (levelPercent * speedFactor)`. Each hit pays 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.7d98de104a70-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Piercing" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arrow Piercing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing-pack.e976f287dd21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrow Piercing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/piercing-plain.85de6ddb9f08-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 8 knowledge, then 3 per level
@@ -84,6 +90,8 @@ Arrows gain pierce levels equal to the adaptation level, applied once at launch.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.c0c290021e2a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arrow Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery-pack.665e2a7fd2a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrow Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery-plain.19a9339e0019-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 8 levels · 5 knowledge
@@ -102,6 +110,10 @@ Hit a living target for a chance to recover an arrow you spent. It goes into you
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.c71ab68e3ced-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lunge Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot.88345d3c9fd8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lunge Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-pack.d868e7f76bd1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lunge Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-pack.b36299a6da62-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lunge Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-plain.411e91561761-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lunge Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/lunge_shot-plain.96cfa51bb02b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 8 knowledge, then 3 per level
@@ -118,6 +130,8 @@ Firing an arrow or trident while airborne subtracts the look direction times `le
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.61852bb1f0ed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Web Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Web Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot-pack.f9403ff6acfa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Web Snare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/webshot-plain.64f881233375-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 1 knowledge, then 5 per level
@@ -133,6 +147,8 @@ Learning it registers a recipe of eight cobwebs around a snowball. The throw pla
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.906a5bd3b0ca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trajectory Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trajectory Sight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight-pack.637cd20d8f82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trajectory Sight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/trajectory_sight-plain.ca0f0d393d9d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -183,6 +199,8 @@ Drawing a bow, or sneaking with a bow, crossbow, trident, snowball, egg, ender p
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.b007950fa154-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Floaters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters-pack.86fa2b0a8a0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Floaters, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters-plain.f2099461552b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -205,6 +223,8 @@ A projectile hit can apply Levitation, using the level and owner stamped on that
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.0cf9602e0c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pinning Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pinning Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot-pack.fcfabbe34593-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pinning Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/pinning_shot-plain.5c97446eb6d4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 6 levels · 4 knowledge
@@ -234,6 +254,8 @@ A hit can apply a hardcoded movement-speed modifier of `-min(1.0, 0.15 * (amplif
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.72ac8762054b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ricochet Bolt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt-pack.d8fc8e8ffb56-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ricochet Bolt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt-plain.b09a2b292759-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -274,6 +296,8 @@ A block hit bounces the projectile and adds speed and flat damage on the next hi
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.9e9fd1e245af-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fetch Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fetch Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot-pack.03051841f429-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fetch Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/fetch_shot-plain.5a3f27b51841-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge, then 3 per level
@@ -295,6 +319,8 @@ A projectile impact moves nearby dropped items into the inventory. Fish hooks an
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.45a003110c92-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Heavy Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw-pack.f09a0e215eb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Heavy Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw-plain.65fcdeb68b51-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6 knowledge, then 4 per level
@@ -316,6 +342,8 @@ Arrow, trident, snowball, and egg launches interpolate a speed penalty and a dam
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.dc6749a9216c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heartseeker" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Heartseeker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker-pack.f3d6dcc08709-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Heartseeker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heartseeker-plain.428ba6ecda4e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 8 knowledge, then 6 per level

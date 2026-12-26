@@ -54,6 +54,8 @@ In this [Chronos walkthrough](/adapt/masterworks/chronos), Stop the Clock starts
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.e53320a394ca-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-pack.0ec404712468-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-plain.4c03b9281493-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## How power and levels work

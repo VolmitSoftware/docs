@@ -22,6 +22,8 @@ Open [Seaborne](/adapt/28-skill-seaborne) at skill level 15 and select **Masterw
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Seaborne, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/seaborne.3daa1508712b-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Seaborne, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/seaborne-pack.c45cdfb1a29c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Seaborne, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/seaborne-plain.de7ad2ee8349-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Seaborne knowledge**. Its learned members share one powe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deepdiver" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver.7c33dfff1b2f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deepdiver" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver.318d0e50f597-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deepdiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-pack.1ce3d8e377f6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deepdiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-pack.d11d1cc7842b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deepdiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-plain.eb430d3a9afe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deepdiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/deepdiver-plain.7bcae22620ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 You count as wet for 15 seconds after leaving water.
@@ -43,6 +49,8 @@ You count as wet for 15 seconds after leaving water.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tideguard" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/tideguard.0b002eab6c95-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tideguard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/tideguard-pack.8d832a0a0003-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tideguard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/tideguard-plain.182dbeee722d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Wet regeneration and free-hunger effects last 20 seconds after you dry.
@@ -54,6 +62,8 @@ Wet regeneration and free-hunger effects last 20 seconds after you dry.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stormlord" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord.d6e1e871c473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stormlord" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord.9567315f626c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stormlord, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-pack.e80eba1afac3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stormlord, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-plain.48e4dd27dab0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Tidecaller's surge soaks creatures for 8 seconds. Lightning strikes work on soaked creatures.

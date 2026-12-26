@@ -21,6 +21,8 @@ Reversible resource conversions earn neither crafting skill XP, crafting milesto
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up.20bd6fab0c8c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up-pack.5dcb4ab1ab79-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/crafting/level_up-plain.46eb232f640b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player controls
@@ -47,6 +49,8 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction.bc4519ede6d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deconstruction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction-pack.505065fe985d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deconstruction, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/deconstruction-plain.2a9d8e0b8cd6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 8 knowledge
@@ -62,6 +66,8 @@ Sneak-right-click a pickup-allowed dropped item with shears in the main hand to 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crafting XP" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp.6e2e99c37df5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crafting XP" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Crafting XP, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp-pack.95d3937cf4ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Crafting XP, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/xp-plain.675ba2f8c4fb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 3 knowledge, then 2 per level
@@ -80,6 +86,8 @@ Taking the delivered result of an eligible committed craft can spawn one vanilla
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.346d7a14d293-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Leather" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Craftable Leather, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather-pack.ad97c24e4954-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Craftable Leather, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/leather-plain.5bc982e877ce-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -91,6 +99,8 @@ Right-click a campfire with rotten flesh to cook it into leather (`crafting-leat
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Craftable Skulls" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls.bd78bd02f7b4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Craftable Skulls" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Craftable Skulls, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls-pack.82468f2aabc8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Craftable Skulls, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/skulls-plain.135e624bcf2b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -102,6 +112,8 @@ Five shaped recipes place eight of a ring material around one `BONE_BLOCK`: `cra
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Backpacks" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks.909ac0fdab85-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Backpacks" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Backpacks, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks-pack.d06c7610ed00-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Backpacks, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/backpacks-plain.fe74a8048db6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -121,6 +133,8 @@ Right-click a backpack crafted from `LEATHER` and `CHEST` to open its inventory.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Portable Tables" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations.644115862850-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Portable Tables" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Portable Tables, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations-pack.f30a5e39fb2f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Portable Tables, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/stations-plain.ece0460b20dd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -138,6 +152,8 @@ Right-click air, left-click air, or left-click a block with the station in the m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Reconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction.fe6f8696d6a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Reconstruction" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Reconstruction, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction-pack.9eaabee4acb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Reconstruction, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/reconstruction-plain.7f9e72831d0f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -149,6 +165,8 @@ Nineteen shapeless recipes turn eight drops plus one host into one ore: `STONE` 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulk Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan.b16953365118-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulk Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bulk Artisan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan-pack.3d8b40c51a5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bulk Artisan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/bulk_artisan-plain.17806002d34a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -167,6 +185,8 @@ A completed shift-click craft pulls matching ingredients from the inventory and 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Thrifty Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands.df633cd6ad53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thrifty Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Thrifty Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands-pack.21d0e395254a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Thrifty Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/thrifty_hands-plain.ad5968790d95-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level
@@ -188,6 +208,8 @@ Ingredient refunds apply only after you take the result. Each occupied recipe sl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork.944a24b0eade-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Masterwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork-pack.54db43fe18db-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Masterwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/masterwork-plain.f40544be3acb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level
@@ -213,6 +235,8 @@ Each crafted tool or armor output, wolf armor included, rolls independently, inc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor.011a640c12a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor.fe5782f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Compactor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor-pack.fe4d3cbee243-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Compactor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/compactor-plain.c9db499cc0a7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 4 knowledge
@@ -224,6 +248,8 @@ Sneak and press swap-hands while looking at a `CRAFTING_TABLE` within 5 blocks, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tinkerer" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer.6290a5457b16-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tinkerer" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tinkerer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer-pack.d8afcd176f83-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tinkerer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/tinkerer-plain.be36aa5d3dc3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 4 per level
@@ -240,6 +266,8 @@ Combining two damaged tools of the same type writes the higher level of each enc
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Provisioner" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner.ad1b367353ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Provisioner" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner.f01732c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Provisioner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner-pack.5fa94b1b9927-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Provisioner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/provisioner-plain.4efe867ad21c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 3 per level

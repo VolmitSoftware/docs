@@ -19,6 +19,8 @@ Every teleport increments `rift.teleports`. Teleport XP is cooldown-gated. Throw
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/rift/level_up.5b936c58aad2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/rift/level_up-pack.7674da9181c2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/rift/level_up-plain.0016ee39361e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Adaptations
@@ -32,6 +34,10 @@ Anti-Levitation, Rift Visage, and Inflated Pocket Dimension are permanent. The m
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.d20eec625417-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist.436fef2168c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-pack.7e41ece97aec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-pack.faf2992d0237-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-plain.7973fa12d1f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/resist-plain.77da15e24679-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 5 knowledge
@@ -50,6 +56,8 @@ Right-clicking air with an eye of ender or an ender pearl in the main hand grant
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.ef2b5e774517-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Remote Access, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-pack.11e4e55c0ed1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Remote Access, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-plain.073913a2c5c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 15 knowledge
@@ -63,6 +71,8 @@ Personal controls: Confirm unbinding (on/off); Confirm binding (on/off); Require
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.fb726f3e21df-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Easy Enderchest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest-pack.be6dc2216f66-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Easy Enderchest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest-plain.f1eb8beb4453-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 10 knowledge
@@ -76,6 +86,8 @@ Personal controls: Open gesture (Left click or right-click air/Left click only/R
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.0377e512b347-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.a74d2c8daefd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-plain.6359360131b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-plain.c096b834ff37-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 30 knowledge
@@ -96,6 +108,10 @@ Personal controls: Confirm binding (on/off); Confirm unbinding (on/off); Channel
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.cf51949845c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink.9f8d6dbc48c1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink-pack.2fa9ede66eee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink-pack.384c112254eb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink-plain.2f52179086d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/blink-plain.77781c511b9b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 1 knowledge, then 7 per level
@@ -149,6 +165,10 @@ Range is `baseDistance + (levelPercent * distanceFactor)`. Self-damage is `pearl
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.d7968ea128bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Anti-Levitation" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent.4b5e9910fa06-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Anti-Levitation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-pack.f9cee80fe084-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Anti-Levitation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-pack.8ba014f030e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Anti-Levitation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-plain.fa17f28b670a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Anti-Levitation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/descent-plain.3a24d58c6c96-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -166,6 +186,10 @@ Personal controls: Levitation cancellation (Press sneak/Automatic).
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.5be5b5ca389e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.6120454dfd7c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Visage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-pack.cde5d9e2a092-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Visage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-pack.269fd410c7d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Visage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-plain.c5f08fe1e68b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Visage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-plain.b66731be9ccb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 2 knowledge
@@ -177,6 +201,10 @@ An enderman does not target a player who has at least one ender pearl anywhere i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.e69d9bb141e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ender Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock.76a75472d8ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ender Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock-pack.2cd9e690741c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ender Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock-pack.701a4e019846-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ender Taglock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock-plain.30707f6533a2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ender Taglock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/ender_taglock-plain.a65ddf97ae86-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 7 knowledge
@@ -206,6 +234,8 @@ The health cost does not knock the affected player back.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.deb2e511ca1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Inflated Pocket Dimension, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-pack.7fb92295e609-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Inflated Pocket Dimension, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-plain.90ef11276fb3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 7 knowledge
@@ -226,6 +256,10 @@ Personal controls: Pull on click (on/off); Refill building stack (on/off); Store
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.f6378cac65dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet.7109aa3757e2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-pack.acc2f2e6b366-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-pack.69db176f92f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Magnet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-plain.0d0a19388946-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Magnet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_magnet-plain.7e74cea7cba4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -251,6 +285,10 @@ Personal controls: Collection control (While sneaking/Automatic collection); Pic
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.c173aa435791-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin.dc2cc228c853-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin-pack.393c10c5571e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin-pack.d95d48930862-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin-plain.271563a33e5c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/void_skin-plain.22edb77b6c59-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 6 knowledge, then 8 per level
@@ -280,6 +318,10 @@ Personal controls: Death-save priority (First/Normal/Last); Plain pearl reserve 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.1f32f677a6de-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.75e8ff8a8f9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.b86a2eb87fe9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.576f6ed3effb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pearl Rebound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-plain.1950643ab00c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pearl Rebound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-plain.9e479d64157f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 3 knowledge, then 5 per level
@@ -303,6 +345,8 @@ Personal controls: Pearl rebound (on/off); Pearl damage reduction (on/off); Requ
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.56986722fe11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Conduit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-pack.0303fcce009b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Conduit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-plain.f5ac185bf76e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 8 knowledge

@@ -22,6 +22,8 @@ Open [Nether](/adapt/24-skill-nether) at skill level 15 and select **Masterwork*
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Nether, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/nether.afb20b58c3e7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Nether, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/nether-pack.44dfbf521b9c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Nether, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/nether-plain.5d44e68f52ea-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -33,6 +35,10 @@ Each mastery costs **20 Nether knowledge**. Its learned members share one power 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fireproof" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof.db609be90b4a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fireproof" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof.b5197a313537-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fireproof, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof-pack.f95481fd7b92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fireproof, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof-pack.6f8bf39ae0ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fireproof, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof-plain.af2293f7864d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fireproof, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/fireproof-plain.367220d2b913-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Ghast Ward fireballs leave no fire and 50% of the knockback.
@@ -43,6 +49,8 @@ Ghast Ward fireballs leave no fire and 50% of the knockback.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Witherbound" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/witherbound.f6c2b331bb25-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Witherbound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/witherbound-pack.2df1b9f0548e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Witherbound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/nether/witherbound-plain.2325a37a3270-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A mob that dies while withered by you spreads Wither to mobs within 8 blocks.

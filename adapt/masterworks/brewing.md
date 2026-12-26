@@ -22,6 +22,8 @@ Open [Brewing](/adapt/15-skill-brewing) at skill level 15 and select **Masterwor
 
 <div class="adapt-demo">
 <video aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing.75d94780208c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing-pack.456d80e3376a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing-plain.9269c2e5e9fd-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Masteries
@@ -32,6 +34,8 @@ Each mastery costs **20 Brewing knowledge**. Its learned members share one power
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Poisoner&#x27;s Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack.ebe594bd5de3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Poisoner&#x27;s Rack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack-pack.17daa73e54d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Poisoner&#x27;s Rack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack-plain.4d43ab315042-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Splash potions of the six harmful brews leave a 3-block cloud for 4 seconds.
@@ -42,6 +46,8 @@ Splash potions of the six harmful brews leave a 3-block cloud for 4 seconds.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tonic Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack.17e02613cb1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tonic Rack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack-pack.e56f2e56c292-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tonic Rack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack-plain.352c3a178a07-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Every tonic you drink except Saturation lasts 25% longer.

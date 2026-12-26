@@ -27,6 +27,8 @@ A mutation combines two skills into one. The new skill earns XP from both and tr
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Choosing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate.ce01955b2a5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Choosing a mutation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate-pack.3583838e05e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Choosing a mutation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate-plain.a2e189789af5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1. Open the skill menu and open the skill that should lead.
@@ -58,6 +60,8 @@ The Mutate screen shows this before you confirm, with a `Cost` line for the leve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mutated skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page.88ad83b274e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mutated skill details, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page-pack.e51b85586ebc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mutated skill details, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page-plain.fd9d890b349d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 - One skill in place of two. Everything either parent earns XP for goes to it. When one action pays both parents, it gets the larger award plus a quarter of the smaller one. Its XP allowance is 1.5 times a normal skill's.
@@ -89,6 +93,10 @@ Each mutation lists three abilities after its six upgrades. [Browse the mutation
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.9fb44f6fe9d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike.22f25930959e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Echo Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-pack.3526a1a71b5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Echo Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-pack.2cb6af2d60b4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Echo Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-plain.a5260780949b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Echo Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-swords/1-echo-strike-plain.0fbe6e12dd0b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 [Echo Strike](/adapt/mutation-abilities/chronos#echo-strike), from Chronos leading Swords.
@@ -188,6 +196,8 @@ Tools that place or break many blocks work a few blocks per tick. Each placed bl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Undoing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate.e460d273b55e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Undoing a mutation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate-pack.8396409fac69-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Undoing a mutation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate-plain.23aece59ff5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Players cannot undo their own mutations. An admin can with `/adapt unmutate`. A player in debug mode (`/adapt debug mode`) also gets an Unmutate button on the mutated skill.

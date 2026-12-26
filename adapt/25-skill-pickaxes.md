@@ -23,6 +23,8 @@ Base damage XP and its damage milestones use final damage after mitigation, capp
 
 <div class="adapt-demo">
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up.6d6f4154ef97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up-pack.52052e2b8bd3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/pickaxe/level_up-plain.72700080cf1d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 ## Player preferences
@@ -49,6 +51,8 @@ Deep Core, Obsidian Rush, Repair Rhythm, Stone Skin, Gem Polish, and Glow Miner 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel.bc5b9825c473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Chisel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel-pack.04bee3d7c9e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Chisel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/chisel-plain.dd6863c69955-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 7 levels · 5 knowledge, then 6 per level
@@ -76,6 +80,8 @@ A chip can give coal, raw copper, raw gold from gold or Nether gold ore, raw iro
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Veinminer" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer.0063a4e6e3b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Veinminer" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Veinminer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer-pack.1eedeb44b9f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Veinminer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/veinminer-plain.831c48e87f44-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 6 per level
@@ -94,6 +100,8 @@ Sneak-breaking ore, obsidian, or ancient debris with a pickaxe also breaks conne
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Autosmelt" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt.e2dd9bf55e72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Autosmelt" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Autosmelt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt-pack.1e1233a01dec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Autosmelt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/autosmelt-plain.309ebd0af436-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 6 per level
@@ -105,6 +113,8 @@ Iron, gold, and copper ore, including deepslate variants, drop ingots when the p
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pickaxe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory.7629b5eda15b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickaxe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pickaxe Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory-pack.93447056dbdb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pickaxe Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/drop_to_inventory-plain.3957e5d0db71-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 3 knowledge
@@ -116,6 +126,10 @@ Pickaxe breaks put drops into the inventory. Overflow falls at the player's feet
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.f60b03be9c5d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pickaxe Silk-Spawner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner.fc0fffb917ce-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pickaxe Silk-Spawner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner-pack.0cec6ff0e3fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pickaxe Silk-Spawner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner-pack.85afa68e380c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pickaxe Silk-Spawner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner-plain.45737fa0ccab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pickaxe Silk-Spawner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/silk_spawner-plain.e5bfd3f71422-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 2 levels · 4 knowledge, then 6 per level
@@ -127,6 +141,8 @@ A spawner broken with the correct pickaxe drops a spawner item that keeps only t
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quarry Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense.b72a92fa7821-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quarry Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense-pack.0e0d5fd7c863-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quarry Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/quarry_sense-plain.38b77a396122-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge
@@ -156,6 +172,8 @@ A sneak-right-click with an iron, diamond, or netherite pickaxe consumes the cli
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tunnel Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore.4c210504368a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tunnel Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tunnel Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore-pack.3c62cf5957eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Tunnel Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/tunnel_bore-plain.62b6781d4dae-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge, then 5 per level
@@ -171,6 +189,8 @@ Sneaking and breaking `STONE`, `COBBLESTONE`, `MOSSY_COBBLESTONE`, `DEEPSLATE`, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Core" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core.cac35ea8e2a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Core" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core-pack.dd4a80517fb7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/deep_core-plain.4a00f4e95e21-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 3 knowledge, then 4 per level
@@ -188,6 +208,8 @@ Hitting `DEEPSLATE`, `COBBLED_DEEPSLATE`, `POLISHED_DEEPSLATE`, `DEEPSLATE_BRICK
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Obsidian Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush.6dfeee4e8f9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Obsidian Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Obsidian Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush-pack.9066470cb1f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Obsidian Rush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/obsidian_rush-plain.72a1c5355192-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge, then 5 per level
@@ -205,6 +227,8 @@ Hitting `OBSIDIAN` or `CRYING_OBSIDIAN` with a diamond or netherite pickaxe refr
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unbreakable Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact.0abb814acee0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unbreakable Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Unbreakable Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact-pack.c25f3ed51f74-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Unbreakable Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/unbreakable_pact-plain.5a4eab0758b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 5 knowledge, then 6 per level
@@ -222,6 +246,8 @@ A durability hit that would break the pickaxe stops at 1 remaining durability, i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Repair Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm.fbb506b57118-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Repair Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Repair Rhythm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm-pack.e2859ac803b5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Repair Rhythm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/repair_rhythm-plain.d37d83579d03-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 5 per level
@@ -241,6 +267,8 @@ Any block broken with a pickaxe, not only stone, can cancel that break's durabil
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Polish" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish.c16b4f03fdd4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trophy Polish" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trophy Polish, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish-pack.d23967b1cb0b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trophy Polish, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/gem_polish-plain.a00200261c07-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 4 knowledge, then 6 per level
@@ -261,6 +289,10 @@ Breaking a naturally generated skeleton, wither skeleton, zombie, player, creepe
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.fa9026776c33-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin.48d4197a1c12-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stone Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin-pack.4fa237069c2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stone Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin-pack.44846d77e06b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin-plain.8103831e9ba8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stone Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/stone_skin-plain.006ce98ffc89-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 5 per level
@@ -278,6 +310,8 @@ Each break of a Tunnel Bore block adds one stack and refreshes Resistance. Ampli
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Glow Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/glow_miner.aae0aebbd053-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Glow Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/glow_miner-pack.18ac4031e2ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Glow Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/glow_miner-plain.42ac429cd47f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 1 level · 6 knowledge

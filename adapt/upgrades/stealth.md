@@ -16,6 +16,10 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Stealt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.67d03bf2f35a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Umbral Form" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form.7351cf37b16b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Umbral Form, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form-pack.1f23c035b1f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Umbral Form, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form-pack.9d3075400d01-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Umbral Form, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form-plain.d8c390b5bfd7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Umbral Form, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-umbral_form-plain.21ce316b338c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shadowmeld, Ghost's Armor and Sneak Speed
@@ -36,6 +40,8 @@ While you sneak and no living creature within 16 blocks can see you, you turn in
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.986f365f2e97-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.c480a7577bcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Death Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark-pack.287923dc65ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Death Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark-plain.69ea3da6abef-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Assassinate and Cutpurse
@@ -63,6 +69,8 @@ After a Shadow Step from Phantom Decoy, your first hit within 2 seconds on the c
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.a9cc68728f18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.52009160de8a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Phantom Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy-pack.2b16499ef7cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Phantom Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy-plain.43266de0d764-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Shadow Decoy, Decoy Swap and Smoke Pellet

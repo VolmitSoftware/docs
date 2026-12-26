@@ -16,6 +16,8 @@ These upgrades are available only after you merge Chronos into a mutated skill (
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second Chance" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance.f1fa88ef4c85-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Second Chance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance-pack.34be73b1c4e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Second Chance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-second_chance-plain.b08dd18b779c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Rewind, Instant Recall and Hourglass Guard
@@ -53,6 +55,8 @@ Personal controls: Death-save priority (First/Normal/Last); Clock sounds (on/off
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.a7e30d3fc265-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.3fe5048-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Time Lord, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord-pack.732856b9e8e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Time Lord, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord-plain.0b75095fc97b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Time in a Bottle, Accelerate and Overtime
@@ -101,11 +105,19 @@ Restoration: sneak and right-click a block with a clock to bring back what explo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side.cb8e670987b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side.78cf111762ef-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side-pack.ae5ef806c736-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side-pack.9cb157d76ea7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side-plain.90c2fe146451-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-side-plain.3d492b207bae-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Frozen Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment.a7b7ec76abfb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Frozen Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment.61b2ca741697-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Frozen Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-pack.55dca9c020bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Frozen Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-pack.c61d3bae3691-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Frozen Moment, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-plain.5efbc13ff53f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Frozen Moment, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-frozen_moment-plain.feb7565e9619-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Stasis Field and Aberrant Touch · Fuses Time Bomb

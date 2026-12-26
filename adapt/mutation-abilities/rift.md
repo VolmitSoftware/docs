@@ -24,6 +24,10 @@ Rift leading Agility makes the **Fleet Voidwalker**. [Swap lead to Agility](/ada
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.4e3fa7fc7a1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Running Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink.7f5fddb39141-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Running Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-pack.46b25c1f30fd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Running Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-pack.078ec756d371-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Running Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-plain.453d8a5554b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Running Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/1-running-blink-plain.7658be30b887-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Slipstream](/adapt/upgrades/agility#slipstream-upgraded-agility-slipstream).
@@ -43,6 +47,10 @@ Blink, pearl or step through an anchor while sprinting and you land sprinting at
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.5c9f49ae0767-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slip Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through.6ed3f3b1bc56-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Slip Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-pack.3fa60b9a5f2c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slip Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-pack.3bab0b41b4bf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Slip Through, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-plain.528ee5668977-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slip Through, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/2-slip-through-plain.15e2b7d7d870-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot.
@@ -61,6 +69,10 @@ While you sprint, a melee hit passes through you and you flicker a step ahead. I
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.6e58e441f4fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skywalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk.e7b1a04c718c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Skywalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-pack.f21dd6254c21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Skywalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-pack.b532540baf97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skywalk, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-plain.703d7827fa82-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Skywalk, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-agility/3-skywalk-plain.bd50588d2442-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step) and [Skyrunner](/adapt/upgrades/agility#skyrunner-upgraded-agility-skyrunner).
@@ -84,6 +96,10 @@ Rift leading Architect makes the **Stonewrought Voidwalker**. [Swap lead to Arch
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.be59e3cd955e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sky Footing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing.6c0422df9439-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sky Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-pack.3984597524a4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sky Footing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-pack.87bc9d1c4bae-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sky Footing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-plain.3f54676b3563-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sky Footing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/1-sky-footing-plain.57c8387e0131-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -108,6 +124,10 @@ Blink into open air and you land on a glass floor that holds you for a while. Bu
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.eea256ca53ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mortar Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark.dde8d465aa49-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Mortar Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark-pack.4a89c19c55ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Mortar Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark-pack.cf9a23712106-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Mortar Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark-plain.420e4bdfe6cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Mortar Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/2-mortar-mark-plain.882f19b76a53-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step) and [Brickbat](/adapt/12-skill-architect#brickbat-architect-brickbat).
@@ -128,6 +148,10 @@ Brickbat hits tag the creature for Phase Step, so your next blink swaps with it 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.9e4b3f7ec3c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Beat the Bounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds.b95bdfa8b5a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Beat the Bounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-pack.fa434f7dcb44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Beat the Bounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-pack.5667da08647a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Beat the Bounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-plain.8c5ae9e17e86-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Beat the Bounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-architect/3-beat-the-bounds-plain.ea22ed143bba-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Chalk Line](/adapt/12-skill-architect#chalk-line-architect-chalk-line).
@@ -167,6 +191,10 @@ Rift leading Axes makes the **Cleaving Voidwalker**. [Swap lead to Axes](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.0663945592aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Splitting Arrival" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival.335f6453fc3e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Splitting Arrival, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-pack.610fa66ad3aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Splitting Arrival, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-pack.37737fca6a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Splitting Arrival, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-plain.c6f8b935fc00-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Splitting Arrival, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/1-splitting-arrival-plain.f61c7270e4e0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -190,6 +218,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.b4b15cf9839d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Next in Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line.60b637d08286-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Next in Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-pack.999b9f72cec9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Next in Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-pack.76134db66b22-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Next in Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-plain.2177af784b61-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Next in Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/2-next-in-line-plain.72234cef72fc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -214,6 +246,10 @@ How to use: Kill a creature with a fully charged axe swing while another enemy i
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.887a6a7e3e05-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hatchet Door" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door.1d4f4d6a6f69-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hatchet Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-pack.cd0bf69f8b11-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hatchet Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-pack.f56954991f1c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hatchet Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-plain.33b3fb0cbb4f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hatchet Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-axes/3-hatchet-door-plain.bb9c55826815-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter), [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave) and [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
@@ -241,6 +277,10 @@ Rift leading Blocking makes the **Shielded Voidwalker**. [Swap lead to Blocking]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.3314060c7341-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark.9fa616ca1581-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-pack.ec4aa67d932c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-pack.022689d44dfb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-plain.b19c54904ac5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/1-blink-bulwark-plain.7540700f1cb7-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Rift Blink](/adapt/27-skill-rift#rift-blink-rift-blink).
@@ -259,6 +299,10 @@ Passive: for a moment after each Phase Step blink (double jump to teleport where
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.6279ec007a80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall.e599dbb99db4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-pack.5d81b070f3c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-pack.d9636130e9d3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-plain.0db5b4453d79-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Rift Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/2-rift-wall-plain.ac816a074b99-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Living Wall](/adapt/upgrades/blocking#living-wall-upgraded-blocking-living-wall).
@@ -287,6 +331,10 @@ How to use: Plant Living Wall as usual: sneak with the shield raised for a secon
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.d03950c06ddd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stepping Between" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between.ba15f01c0c3e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stepping Between, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-pack.18130371fb31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stepping Between, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-pack.e097a5b8df30-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stepping Between, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-plain.3a730b78c0b5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stepping Between, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-blocking/3-stepping-between-plain.811ce6db5939-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 9 s, 7 s at levels 1, 2 and 3. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
@@ -316,6 +364,10 @@ Rift leading Brewing makes the **Distilled Voidwalker**. [Swap lead to Brewing](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.b6f5d7f02cf7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of True Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour.168f60628a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of True Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-pack.d74534ac087a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of True Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-pack.8fbc787820d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of True Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-plain.6da723dec131-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of True Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/1-true-pour-plain.4a172c22149c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 1 s.
@@ -338,6 +390,10 @@ How to use: Sneak and throw a splash or lingering potion at something in sight.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.2775a212121d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slow Drip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip.13f41a9f6ed5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Slow Drip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-pack.0ef3d838dba7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slow Drip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-pack.8d914929376e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Slow Drip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-plain.c4cc4063bfb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slow Drip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/2-slow-drip-plain.227ecdfb86a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -360,6 +416,9 @@ Beneficial potions in your ender chest are drunk one by one as their effects run
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.02e78877f8d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Left Behind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind.72592b873a94-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Left Behind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-pack.cb4bc7ffb2da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Left Behind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-plain.213809d5a676-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Left Behind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-brewing/3-left-behind-plain.a035834a87fe-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 20 s, 15 s, 10 s at levels 1, 2 and 3.
@@ -387,6 +446,10 @@ Rift leading Chronos makes the **Timeless Voidwalker**. [Swap lead to Chronos](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.849c03757abd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake.815a50c2edcf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-pack.09adffaa15d0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-pack.69048c4fb607-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-plain.ba14b68cce96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/1-blink-wake-plain.07adbacd388b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -406,6 +469,10 @@ Passive: each Phase Step blink (double jump to teleport where you look) or ender
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.5400ce14be8c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Taken Back" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back.97f6b78d61e3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Taken Back, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-pack.6d8216ab4b88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Taken Back, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-pack.c16f29e2b899-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Taken Back, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-plain.60d21d580737-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Taken Back, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/2-taken-back-plain.28ff73b5c95b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3.
@@ -428,6 +495,10 @@ How to use: Phase Step or land an ender pearl.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.d52ef6ec7d7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand.1d9778e79bcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Second Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-pack.c7eea0f98870-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Second Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-pack.baa3337f6c3a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Second Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-plain.f1541c1727a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Second Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-chronos/3-second-hand-plain.7571f74fef88-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 8 s, 7 s, 6 s at levels 1, 2 and 3.
@@ -457,6 +528,10 @@ Rift leading Crafting makes the **Forged Voidwalker**. [Swap lead to Crafting](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor.1767f591c04a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor.c246b2ba3678-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Compactor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor-pack.75a7ea3bdc30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Compactor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor-pack.49d76658b240-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Compactor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor-plain.2fead76660b5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Compactor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/1-void-compactor-plain.8b9e9f8f5216-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s, 15 s, 6 s at levels 1, 2 and 3. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
@@ -472,6 +547,8 @@ Passive: Pocket Realm's magnet pulls nearby drops into your ender chest. While y
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Conduit Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/2-conduit-crafter.1eafe86e0bf7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Conduit Crafter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/2-conduit-crafter-pack.36de388c3cb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Conduit Crafter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/2-conduit-crafter-plain.edf7ead27f6a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -489,6 +566,8 @@ Passive: crafters touching one of your Rift Conduit containers (two containers l
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return.c300a3098c4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return-pack.fa5dfea439bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return-plain.1ce8232d6653-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -510,6 +589,8 @@ Rift leading Discovery makes the **Wayfaring Voidwalker**. [Swap lead to Discove
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Waystones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones.d1849ed343fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Waystones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones-pack.65a4aaa721b8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Waystones, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones-plain.444d7ac770e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Pocket Realm](/adapt/upgrades/rift#pocket-realm-upgraded-rift-pocket-realm).
@@ -527,6 +608,10 @@ Make a structure in your Atlas a waystone and travel to it from the Rift Eye: a 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.7d27b907ef48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Horizon Leap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap.008cd1fc9371-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Horizon Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-pack.26d3684e0016-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Horizon Leap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-pack.4934f2e4411e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Horizon Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-plain.ea7ad1cd91a1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Horizon Leap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/2-horizon-leap-plain.a9339f02dfb5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 45 s, 30 s, 20 s at levels 1, 2 and 3. Requires [Phase Step](/adapt/upgrades/rift#phase-step-upgraded-rift-phase-step).
@@ -551,6 +636,10 @@ How to use: Sneak, look level and press Phase Step's blink.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.a7788aaf353c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Far Glance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance.39b5a05c8e4b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Far Glance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-pack.a45ea5958bf7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Far Glance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-pack.da8767c0c9dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Far Glance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-plain.ad5c4aaef206-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Far Glance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/3-far-glance-plain.b2bab80f9b38-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -579,6 +668,8 @@ Rift leading Enchanting makes the **Runic Voidwalker**. [Swap lead to Enchanting
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lapis Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift.091f72af2836-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lapis Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift-pack.57fa766465b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lapis Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift-plain.13e07eb02125-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
@@ -595,6 +686,10 @@ Passive: when you put an item in an enchanting table, lapis from your ender ches
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.e56f1c6ba167-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Orb Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift.960a5c3c7851-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Orb Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-pack.72fd9fd1d937-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Orb Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-pack.1b566e9fec4d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Orb Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-plain.08041d892306-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Orb Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/2-orb-rift-plain.6f75366b3923-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -612,6 +707,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.ff9774204340-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind.37c7f2d53e75-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Grind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-pack.944821fec478-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Grind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-pack.775f63624e0d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Grind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-plain.98fe4712a065-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Grind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/3-void-grind-plain.57956111c626-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
@@ -636,6 +735,9 @@ Rift leading Excavation makes the **Earthen Voidwalker**. [Swap lead to Excavati
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.5f63bba1945b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crater Landing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing.6facfc9cb6cc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Crater Landing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-pack.569f6463d2fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Crater Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-plain.58601e60b3b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Crater Landing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/1-crater-landing-plain.6c28e59f3cb9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 10 s, 8 s, 5 s at levels 1, 2 and 3.
@@ -656,6 +758,10 @@ Passive: when an ender pearl lands you on soft ground (dirt, sand, gravel, clay,
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow.d3e8319b6e23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Burrow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow.da28fedd3f08-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow-pack.fb0242ce46d4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Burrow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow-pack.736da3ba42dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow-plain.6f979fb4799f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Burrow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/2-blink-burrow-plain.c30e67a8d0b8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 15 s, 10 s, 6 s at levels 1, 2 and 3.
@@ -674,6 +780,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.28682500956a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthbound Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl.526f8f971b2e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Earthbound Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-pack.d06e8c32d62b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Earthbound Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-pack.869fb8daf08b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Earthbound Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-plain.9b87fa1cdbca-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Earthbound Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-excavation/3-earthbound-pearl-plain.dbe15e7316b6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -698,6 +808,10 @@ Rift leading Golemancy makes the **Clockwork Voidwalker**. [Swap lead to Goleman
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.7edb95e5f9d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Retinue Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift.ba096cd90557-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Retinue Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-pack.c67a9812c58d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Retinue Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-pack.e448af5804c9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Retinue Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-plain.b01aec20d5cd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Retinue Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/1-retinue-rift-plain.9b369cb39af2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -715,6 +829,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look), lan
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.73a929187e35-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Taglock Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap.b5a4a84d7556-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Taglock Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-pack.5f38a5365449-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Taglock Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-pack.aec9117af534-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Taglock Swap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-plain.20bae2a2ad1e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Taglock Swap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/2-taglock-swap-plain.994cfdf9f30c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
@@ -730,6 +848,8 @@ Sneak and hit one of your own golems while holding a plain ender pearl to tag it
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Remote Cargo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo.ed2d8e955498-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Remote Cargo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo-pack.c6f3a32671ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Remote Cargo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-golemancy/3-remote-cargo-plain.88baa1b5325c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -751,6 +871,8 @@ Rift leading Herbalism makes the **Verdant Voidwalker**. [Swap lead to Herbalism
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chorus Orchard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/1-chorus-orchard.8f98fe105b65-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Chorus Orchard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/1-chorus-orchard-pack.a8cd57d6384e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chorus Orchard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/1-chorus-orchard-plain.c315252a10d1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot.
@@ -773,6 +895,10 @@ Each mature crop or chorus stem you harvest grows the living chorus flowers on n
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seed Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply.5467b489276d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seed Supply" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply.270fd12d26c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Seed Supply, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply-pack.3e3a78a63827-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Seed Supply, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply-pack.974aa6110740-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Seed Supply, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply-plain.5b9176dbe283-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Seed Supply, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/2-seed-supply-plain.b7474e855a37-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Seed Sower](/adapt/21-skill-herbalism#seed-sower-herbalism-seed-sower) and [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
@@ -789,6 +915,8 @@ When Wildgrowth empties a hotbar seed stack, refill it from your ender chest. Na
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.2bb5ad81782e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Chorus Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape.4d7578bf4530-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chorus Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape-plain.9a51e9c22a9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Chorus Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-herbalism/3-chorus-escape-plain.72ae7f7a54f1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Void Skin](/adapt/27-skill-rift#void-skin-rift-void-skin).
@@ -811,6 +939,10 @@ Rift leading Hunter makes the **Feral Voidwalker**. [Swap lead to Hunter](/adapt
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Predator Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink.429da4ee4d3c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Predator Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink.e992a7e58d35-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Predator Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink-pack.7912863b432e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Predator Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink-pack.7d0b7437dc9d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Predator Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink-plain.9de19754ca8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Predator Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/1-predator-blink-plain.20c6fb5770ad-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -830,6 +962,10 @@ Passive: your first melee hit soon after a Phase Step blink (double jump to tele
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.137ccc6b0b32-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trail Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl.02b6b4ef21d5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Trail Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-pack.bad1fc2c2cb9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trail Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-pack.6081d03107c2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Trail Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-plain.160e7cfe2ca5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Trail Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/2-trail-pearl-plain.728855d33ecf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 18 s, 14 s, 9 s at levels 1, 2 and 3.
@@ -846,6 +982,10 @@ Passive: while one of your Stalker's Trail blood trails shows (a trail only you 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.c2015891adff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cornered Void" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void.4ce706ea480e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Cornered Void, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-pack.769de8404a9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Cornered Void, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-pack.a2fa0a206150-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cornered Void, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-plain.aa64463f2bf9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Cornered Void, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-hunter/3-cornered-void-plain.76c09a25240d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -871,6 +1011,10 @@ Rift leading Kinetics makes the **Kinetic Voidwalker**. [Swap lead to Kinetics](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.779351f882cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrival Shock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock.c5206ff0bf05-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Arrival Shock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-pack.9ca55d498ff9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Arrival Shock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-pack.9d846c35bf93-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrival Shock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-plain.1a5fb1bd2057-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Arrival Shock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/1-arrival-shock-plain.e60b22ede6ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 15 s, 12 s, 10 s at levels 1, 2 and 3.
@@ -911,6 +1055,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Anchor Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift.60bf78c14272-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Anchor Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift.6d2c057ae0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Anchor Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift-pack.9f5e5675f40a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Anchor Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift-pack.2a256c85515a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Anchor Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift-plain.bfa60fab2393-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Anchor Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-kinetics/3-anchor-rift-plain.dc09fe497457-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3. Requires [Anti-Levitation](/adapt/27-skill-rift#anti-levitation-rift-descent).
@@ -942,6 +1090,8 @@ Rift leading Nether makes the **Infernal Voidwalker**. [Swap lead to Nether](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shortcut Through Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/1-shortcut-through-hell.4daaf845e19b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Shortcut Through Hell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/1-shortcut-through-hell-pack.8daf2ce2c073-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Shortcut Through Hell, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/1-shortcut-through-hell-plain.b3f75700ae2d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -958,6 +1108,10 @@ A Rift Gate channel takes less time.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.11b4f9363af4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lava Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch.45cf3e665610-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lava Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-pack.e95415942287-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lava Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-pack.43f95cf65bb6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lava Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-plain.10d6e1a34fb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lava Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/2-lava-catch-plain.e21c4efca887-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
@@ -974,6 +1128,9 @@ Passive: an item on the ground near you that lava or fire starts to burn goes in
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.4f7017667a71-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Molten Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound.d4f13cf99fd0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Molten Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-pack.d9c670b67f5f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Molten Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-pack.ff7c6aa82808-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Molten Rebound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-nether/3-molten-rebound-plain.d61710f94cb4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -998,6 +1155,10 @@ Rift leading Pickaxes makes the **Deep Voidwalker**. [Swap lead to Pickaxes](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.923c8cfdbd96-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.8bf1b86f27ef-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Burrowing Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-pack.ef9c46e9f3bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Burrowing Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-pack.54cb7e3593aa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Burrowing Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-plain.59da39d101dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Burrowing Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-plain.7f9d5bf84839-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 12 s, 8 s, 5 s at levels 1, 2 and 3.
@@ -1016,6 +1177,10 @@ Pearl into stone to cut a room and collect its drops. The bore checks claims bef
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.c6d851f72a51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Taglock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock.15f0651a0b15-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ore Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-pack.47cf1fa6cb41-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ore Taglock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-pack.07cdce7b2471-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ore Taglock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-plain.6a589779c22c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ore Taglock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/2-ore-taglock-plain.62d2e7a360ea-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 18 s, 12 s, 7 s at levels 1, 2 and 3.
@@ -1033,6 +1198,10 @@ With a pickaxe in your main hand, a pearl thrown from your off hand mines the or
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.60b2f8a18add-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Petrified Escape" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape.d693a19799e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Petrified Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-pack.057c24d6e627-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Petrified Escape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-pack.f8c4f073afec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Petrified Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-plain.365d32923d4e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Petrified Escape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/3-petrified-escape-plain.e795eef37809-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1057,6 +1226,10 @@ Rift leading Ranged makes the **Far-Sighted Voidwalker**. [Swap lead to Ranged](
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.c67dc582bc5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quiver Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift.aba8e3b75f42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Quiver Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-pack.d4a437cf57a4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Quiver Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-pack.e2bc832064e2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Quiver Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-plain.5622b5782764-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Quiver Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/1-quiver-rift-plain.20ae0ec7ef57-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1075,6 +1248,10 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.f42b03d96354-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw.581f73e2346a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-pack.1bca41001789-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-pack.19e8a0474b0d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-plain.7db6da14fa2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/2-blink-draw-plain.1d5d2b6f96bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1095,6 +1272,10 @@ Blink while drawing or sprinting with a bow, or land a pearl with your bow ready
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.819643e67fa3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.2ca106faefe5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.88a34486e6ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.61e059065ccd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Banked Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-plain.65ea3e529358-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Banked Pearl, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-plain.f00759f86c5c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Ricochet Bolt](/adapt/26-skill-ranged#ricochet-bolt-ranged-ricochet-bolt).
@@ -1117,6 +1298,8 @@ Rift leading Seaborne makes the **Tidal Voidwalker**. [Swap lead to Seaborne](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.cc202bfcd5e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.0de94595282f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink-pack.cd6ea7717559-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deep Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink-pack.b00897a5e45a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1135,6 +1318,10 @@ Passive: a Phase Step blink (double jump to teleport where you look) that you st
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.1a4de95a121e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.089a72bc2742-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Salvage Portkey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-pack.62ad2f30cc87-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Salvage Portkey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-pack.a28f144986fb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Salvage Portkey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-plain.0959def5b0e9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Salvage Portkey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-plain.33859851a80e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1153,6 +1340,8 @@ How to use: Right-click with a Portkey, looking at the chest.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.63cec6ac698f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Surface Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift.6f3021eaac52-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Surface Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift-pack.af23088d935d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Surface Shift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/3-surface-shift-pack.f6a8e0f0cb71-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 50 s, 35 s, 20 s at levels 1, 2 and 3.
@@ -1175,6 +1364,10 @@ Rift leading Stealth makes the **Silent Voidwalker**. [Swap lead to Stealth](/ad
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.f963e20209c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ghost Wake" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake.0019542ed2ea-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ghost Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-pack.4282a79df633-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Ghost Wake, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-pack.6925149ac517-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ghost Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-plain.d80bc904da1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Ghost Wake, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/1-ghost-wake-plain.20f317abc9db-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3.
@@ -1192,6 +1385,9 @@ Phase Step or throw an ender pearl to leave a decoy at your departure point. It 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.a97a476ffe5c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hushed Magnet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet.75bce8821564-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Hushed Magnet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-pack.99017e86823c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hushed Magnet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-plain.bedb6142631a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hushed Magnet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/2-hushed-magnet-plain.a4f7a06de30b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
@@ -1210,6 +1406,10 @@ Passive: while you sneak with Pocket Realm's magnet (it pulls nearby drops into 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.434605e9b22c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade.1d5abaf5336c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-pack.2d7501b87e3e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-pack.b7ca5e0ae7e8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-plain.b2e9a1f81fcf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-stealth/3-void-fade-plain.08bc990599a3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1232,6 +1432,10 @@ Rift leading Swords makes the **Bladed Voidwalker**. [Swap lead to Swords](/adap
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.171155d77b1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Through Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut.967290fae962-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Through Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-pack.a2871b3c33e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Through Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-pack.3806cde0f189-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Through Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-plain.5a67bfb28f9e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Through Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/1-through-cut-plain.e6597d5a7925-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 8 s, 6 s, 4.5 s at levels 1, 2 and 3.
@@ -1252,6 +1456,9 @@ Passive: a Phase Step blink is a double jump to teleport where you look. When yo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.b5edc6a36b57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Parting Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut.ec5b8b0567ad-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Parting Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-pack.50dbb88f4bc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Parting Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-plain.39e185a2ecdf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Parting Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/2-parting-cut-plain.ffa007b17292-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1270,6 +1477,9 @@ Blink with a sword and your afterimage cuts the nearest hostile mob you leave be
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.b09fd03c706b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bleeding Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull.ed9f3617c042-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bleeding Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-pack.57b4600b5569-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Bleeding Pull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-plain.5747f80e62fa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bleeding Pull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-swords/3-bleeding-pull-plain.e1e54f268891-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
@@ -1294,6 +1504,10 @@ Rift leading Taming makes the **Wild Voidwalker**. [Swap lead to Taming](/adapt/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.648ea3082735-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step.1c59cb5271f3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pack Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-pack.4c1a53f4d81f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pack Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-pack.7ac8d81513b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pack Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-plain.4aadd2eb5c6c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pack Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/1-pack-step-plain.509810bbc49d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1311,6 +1525,8 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/2-void-rations.2eb802ab1bde-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Rations, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/2-void-rations-pack.48c84fb51690-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Rations, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/2-void-rations-plain.db3b25c5a1a2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Inflated Pocket Dimension](/adapt/27-skill-rift#inflated-pocket-dimension-rift-inflated-pocket-dimension).
@@ -1327,6 +1543,10 @@ Sneak and right-click one of your hurt pets with an empty hand to feed it a food
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.c0346591f9d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pet Anchor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor.5f51bfa0cafd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Pet Anchor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-pack.9b030d42aaf6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Pet Anchor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-pack.9b9463c6cfe9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pet Anchor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-plain.f4a31315bfba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pet Anchor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-taming/3-pet-anchor-plain.a3d5ad6951d9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Void Skin](/adapt/27-skill-rift#void-skin-rift-void-skin).
@@ -1349,6 +1569,10 @@ Rift leading TragOul makes the **Sanguine Voidwalker**. [Swap lead to TragOul](/
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.fe20b76532d0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Servant Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate.fe844fd5df35-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Servant Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-pack.755365d02b80-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Servant Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-pack.d3a688c02490-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Servant Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-plain.87ce4c7629f9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Servant Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/1-servant-gate-plain.0a161870406b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1366,6 +1590,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) or l
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.22a356866f19-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Ossuary" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary.95b71c8a641e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Void Ossuary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-pack.04e3bdac9841-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Void Ossuary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-pack.7c97291a6645-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Ossuary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-plain.24e7ec0b2c1d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Ossuary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/2-void-ossuary-plain.5f3fe578824a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 2.5 s, 2 s, 1.5 s at levels 1, 2 and 3. Requires [Marrow Armor](/adapt/32-skill-tragoul#marrow-armor-tragoul-marrow-armor).
@@ -1383,6 +1611,10 @@ Passive: when a hit lands and you carry no bones, Deathless spends a bone from y
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.b3f9bf69a4bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Banked Globes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes.46fbecfad71a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Banked Globes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-pack.0b194eec7e8f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Banked Globes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-pack.e661bf5dc4c9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Banked Globes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-plain.89363791ea3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Banked Globes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-tragoul/3-banked-globes-plain.1493a5c8ab12-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1405,6 +1637,10 @@ Rift leading Unarmed makes the **Iron-Fisted Voidwalker**. [Swap lead to Unarmed
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.b086dabc8641-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Jab" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab.6ff421139fc7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blink Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-pack.7d3522d401d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Jab, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-pack.c62b59f62172-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Blink Jab, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-plain.6f4bc3e6186d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blink Jab, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/1-blink-jab-plain.6bd6b80819a5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 7 s, 5.5 s, 4 s at levels 1, 2 and 3.
@@ -1424,6 +1660,10 @@ Passive: when you Phase Step blink (double jump to teleport where you look) whil
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.93173037f7a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Phase Dodge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge.b26c775d98b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Phase Dodge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-pack.8f1bd2f0a28a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Phase Dodge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-pack.d757e662d103-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Phase Dodge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-plain.d5ea9e42090a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Phase Dodge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/2-phase-dodge-plain.3ca032f5b01b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s.
@@ -1440,6 +1680,8 @@ Passive: while both your hands are empty, a melee hit on you has a chance to mis
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knuckle Stash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/3-knuckle-stash.c3d3c4d40772-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Knuckle Stash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/3-knuckle-stash-pack.d7a5454d1f12-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Knuckle Stash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-unarmed/3-knuckle-stash-plain.9d850a18c30e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Void Magnet](/adapt/27-skill-rift#void-magnet-rift-void-magnet).
