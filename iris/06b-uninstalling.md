@@ -2,7 +2,7 @@
 title: "Uninstalling Iris"
 description: "Remove Iris with its worlds, datapacks, and files, or reinstall it from a clean state"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -63,7 +63,7 @@ While Iris is still installed:
 
 | Delete | Contents |
 |---|---|
-| `plugins/Iris/` | Settings (`iris.json`, `compat.json`), saved original server timeouts (`server-timeouts.json`), installed packs and Studio projects (`packs/`, with backups from `overwrite=true` downloads in `packs/.backups/`), downloaded libraries and caches (`cache/`), language files and players' language choices (`languages/`), the Java agent (`agent.jar`), and queued world deletions and replacements |
+| `plugins/Iris/` | Settings (`iris.json`), saved original server timeouts (`server-timeouts.json`), installed packs and Studio projects (`packs/`, with backups from `overwrite=true` downloads in `packs/.backups/`), downloaded libraries and caches (`cache/`), language files and players' language choices (`languages/`), the Java agent (`agent.jar`), and queued world deletions and replacements |
 | `<level-root>/datapacks/iris/` | The datapack Iris builds from installed packs: custom biomes, biome tags, dimension types, and the dimension entries of Iris worlds. Keep it if you keep a main world, Nether, or End that Iris generated; see [Main world, Nether, and End](#main-world-nether-and-end) |
 | Other folders and ZIPs in `<level-root>/datapacks/` | Datapacks you added for your Iris worlds. They also work without Iris, so delete only the ones you do not want |
 | `<level-root>/iris/` | The Iris world registry (`worlds.json`) and empty world folders Iris set aside (`husks/`) |

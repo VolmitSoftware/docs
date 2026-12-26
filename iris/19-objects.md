@@ -2,7 +2,7 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -189,7 +189,7 @@ Select one or more objects in the **Objects** view and choose **Export objects**
 
 ### 6.1 With Iris Studio
 
-[Import into a pack](#import-into-a-pack) is the shortest way for `.schem`, `.nbt` and `.iob` files, and it keeps block entities.
+[Import into a pack](#import-into-a-pack) is the shortest way for `.schem`, `.nbt` and `.iob` files. It takes many files at once and keeps block entities.
 
 ### 6.2 From a world
 
@@ -204,23 +204,9 @@ Use this way for a build that stands in a world, or for a file format that only 
 
 The save reads the live blocks, so it keeps their block entities.
 
-### 6.3 On the server: `/iris object convert`
-
-On Bukkit-family servers this command turns a whole folder of schematics into objects.
-
-1. Drop Sponge `.schem` files into `<data>/convert/` (created on first use).
-2. Run `/iris object convert`.
-3. Each `foo.schem` becomes `foo.iob` **in that same folder**, cut to its tightest box. Move it into a pack yourself.
-
-- It reads Sponge Schematic versions 2 and 3. It rejects MCEdit `.schematic`, `.litematic` and Sponge version 1.
-- It converts **blocks only**. Chests come out empty, signs blank and spawners at their default. Use Studio or a world when you need them.
-- It **deletes** the source `.schem` after a successful conversion. Keep a copy elsewhere.
-- Files outside that folder, or not ending in `.schem`, produce no output at all.
-- Large conversions show the same progress meter as object saves.
-
 ## 7. Origin, rotation, and loot
 
-**Center and anchoring.** The center is always the middle of the bounding box. Wand saves keep the selection box, so asymmetric padding survives and shifts the center. `convert` and `shrink` shrinkwrap and re-center. At generation the object is centered on its column in X and Z and lifted so its bottom sits on the anchor. Everything past that is the placement `mode` ([20 - Object Placement](/iris/20-object-placement)).
+**Center and anchoring.** The center is always the middle of the bounding box. Wand saves keep the selection box, so asymmetric padding survives and shifts the center. `shrink` cuts the box to the blocks and re-centers the object. At generation the object is centered on its column in X and Z and lifted so its bottom sits on the anchor. Everything past that is the placement `mode` ([20 - Object Placement](/iris/20-object-placement)).
 
 **Rotation is never baked in.** A `.iob` stores exactly one orientation. Rotation ranges belong to the placement. `paste rotate=90` rotates a throwaway copy and does not touch the file.
 
@@ -250,7 +236,6 @@ All under `/iris object` (alias `/iris o`). On Bukkit, optional parameters are `
 | `undo` | `u` | `amount=1` |
 | `analyze` | | `<object>` |
 | `shrink` | | `<object>` |
-| `convert` | | Bukkit only |
 | `dust` | `d` | |
 
 Related: `/iris studio open <dimension> [seed=]`, `/iris studio close`, `/iris find object <object> [teleport=true]` (alias `/iris goto object`).

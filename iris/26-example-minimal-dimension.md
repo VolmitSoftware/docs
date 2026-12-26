@@ -2,7 +2,7 @@
 title: "Example - Minimal Dimension"
 description: "Iris documentation: Example - Minimal Dimension"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -32,14 +32,12 @@ The folder name is the pack key. The dimension file name without `.json` is the 
 
 Iris can write the skeleton for you:
 
-| Platform / method | Command or action |
-|-------------------|-------------------|
-| Bukkit starter (no template) | `/iris studio create name=minimal` |
-| Bukkit template copy | `/iris studio create name=minimal template=overworld` |
-| Modded (always uses a template. `example` by default) | `/iris studio create minimal` |
-| Modded template copy | `/iris studio create minimal overworld` |
+| Platform | Command |
+|----------|---------|
+| Bukkit | `/iris studio create name=minimal` |
+| Fabric / Forge / NeoForge | `/iris studio create minimal` |
 
-The Bukkit starter writes the same four resource types below. Modded studio create always copies a template, so build the tree by hand when you want exactly this baseline on a mod loader.
+The starter pack has the same four resource types as the files below.
 
 ## 2. Write the dimension
 

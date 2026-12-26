@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -40,13 +40,19 @@ overworld/
 
 ## 1. Fork the pack
 
-- Bukkit: `/iris studio create name=my-overworld template=overworld`
-- Modded: `/iris studio create my-overworld overworld`
+Make the fork in [Iris Studio](/iris/studio), in the browser or in the desktop app:
 
-Pack creation is asynchronous and may report that a restart is required before the new pack can be opened. Then validate and open:
+1. Pack the folder `packs/overworld/` of your server into a ZIP file. In Studio, click **Open ZIP** on the start page and choose the file. Studio works on a copy, so the pack on the server stays as it is.
+2. Open **Pack** and click **Dimension**. Click **Manage resource**, the three dots at the top right, type `my-overworld` into **Name** and click **Rename**. The file of the dimension is now `dimensions/my-overworld.json`.
+3. Click **Export dimension** at the bottom right, then **Save ZIP**. The ZIP holds a folder with the name of the dimension.
+4. Stop the server, unpack the ZIP into the packs root and start the server again. The dimension has to be at `packs/my-overworld/dimensions/my-overworld.json`.
+
+Then validate and open:
 
 - Bukkit: `/iris pack validate pack=my-overworld`, then `/iris studio open my-overworld seed=1337`
 - Modded: `/iris pack validate my-overworld`, then `/iris studio open my-overworld 1337`
+
+If Iris asks for another restart before it opens the pack, restart the server and run `open` again.
 
 Forking copies the whole tree under a new pack key so upstream Overworld updates cannot clobber your work, and a mistake is one folder deletion away from being undone. Create your worlds from the fork, not from `overworld`.
 
@@ -90,7 +96,7 @@ Each setting makes the biome easy to spot in the game:
 
 Do not copy this file into the original `overworld` folder.
 
-You can also open the fork in [Iris Studio](/iris/studio), which lists the generators of the pack and marks a wrong key at once.
+You can also [connect Iris Studio](/iris/studio/70-connect-server) to the server and edit the fork there. Studio lists the generators of the pack and marks a wrong key at once.
 
 ## 3. Attach it and focus on it
 
@@ -230,7 +236,7 @@ On Fabric, Forge, and NeoForge use `/iris world update <dimension> my-overworld`
 | Try out edits | A studio world of the pack in `packs/` |
 | Deploy pack changes into an existing survival world | Back up, then `update-world … confirm=true` |
 | One generation era with no historical transition | New world from the updated pack |
-| Experimental or partial changes | Fork the pack with `studio create` |
+| Experimental or partial changes | Fork the pack, as in [step 1](#1-fork-the-pack) |
 
 An in-place update cannot change the seed, `dimensionHeight`, `logicalHeight`, `environment`, coordinate scale, dimension type, or dimension file key. Iris rejects a candidate that changes that world contract.
 

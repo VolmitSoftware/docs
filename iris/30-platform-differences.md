@@ -2,7 +2,7 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -14,7 +14,7 @@ The mod jars target Minecraft 1.21.1 on Java 21 and Minecraft 26.1.2, 26.2, 26.3
 ## What actually differs
 
 - Bukkit commands use `key=value` options; most mod-loader commands use positional arguments.
-- Bukkit has a few more tools for pack authors, such as the WorldEdit import and the schematic converter. [Iris Studio](/iris/studio) connects to every platform.
+- Bukkit has a few more tools for pack authors, such as the WorldEdit import and `/iris studio spawn`. [Iris Studio](/iris/studio) connects to every platform.
 - Bukkit requires `iris.all` for `/iris` commands. Mod loaders allow inspection commands for all players and require gamemaster access for changes.
 - Packs and settings use different directories on mod loaders.
 
@@ -88,7 +88,6 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | Object contract / shift selection | yes | yes | yes | yes |
 | Object expand selection | no | yes | yes | yes |
 | Object WorldEdit import (`we`) | with WorldEdit installed | message only | message only | message only |
-| Schematic convert (`.schem` → `.iob`) | yes | message only | message only | message only |
 | Structure list / info / place / verify | yes | yes | yes | yes |
 | Dimension-type datapack install / status | not applicable | yes | yes | yes |
 | Dimension `borrowedDimensionType` | rejected by pack validation | yes | yes | yes |

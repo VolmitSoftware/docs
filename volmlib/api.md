@@ -2,7 +2,7 @@
 title: "VolmLib API"
 description: "VolmLib documentation: API overview for plugin developers"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-26T12:00:00.000Z
 tags: "volmlib, api"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
@@ -80,9 +80,7 @@ Future completion does not grant ownership of world or entity state. Schedule an
 
 `MCABlockStateCodecSupport.encodeBlockState` and `decodeBlockStateString` require an explicit `Format`. Use `CAPITALIZED` for the `Name` and `Properties` fields used through Minecraft 26.2, or `LOWERCASE` for the `id` and `properties` fields used by Minecraft 26.3. Select the format from the target server version when writing and the source data version when reading.
 
-Decoders and MCA palette reader functions accept `Tag<?>`. The `LOWERCASE` format also reads propertyless states stored as strings, including the empty-key wrappers used in mixed palettes. Encoding returns a compound tag in the selected format.
-
-`NBTWorldSupport.blockStateCodec` accepts a `BlockStateCodecOptions` record containing the resolver, fallback supplier, block-data string function, material-key function, and format. Each codec caches encoded states for its selected format; use separate codec instances for different formats.
+Decoders accept `Tag<?>`. The `LOWERCASE` format also reads propertyless states stored as strings, including the empty-key wrappers used in mixed palettes. Encoding returns a compound tag in the selected format.
 
 ## Region access and interruption
 

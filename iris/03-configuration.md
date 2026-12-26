@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ Edit `iris.json` in your platform's data folder to configure Iris. Run `/iris re
 
 | Platform | Shared settings | Packs root | Platform-only config |
 |----------|-----------------|------------|----------------------|
-| Paper / Purpur / Leaf / Folia / Canvas / Spigot | `plugins/Iris/iris.json` | `plugins/Iris/packs/` | `plugins/Iris/compat.json` |
+| Paper / Purpur / Leaf / Folia / Canvas / Spigot | `plugins/Iris/iris.json` | `plugins/Iris/packs/` | none |
 | Fabric / Forge / NeoForge | `<configDir>/iris/iris.json` | `<configDir>/irisworldgen/packs/` | `<configDir>/irisworldgen/modded.json` |
 
 `<configDir>` is the loader's `config/` directory. On mod loaders, install packs under `irisworldgen/packs/`; the separate `iris/packs/` directory is unused. See [01 - Installation & Platforms](/iris/01-installation-platforms).
@@ -239,26 +239,6 @@ Block lists take block IDs and block tags. This example lets boats climb from ic
 | `editor.trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the pairing attempt limit |
 
 See [Connect a server](/iris/studio/70-connect-server) for the link and [25 - Pack Management](/iris/25-pack-management) for Studio worlds.
-
-## Bukkit-only: `compat.json`
-
-Use `plugins/Iris/compat.json` to substitute blocks unavailable on your server. Iris writes `compat.default.json` alongside it as a reference. Iris has built-in mappings, and your entries add to them. Restart after editing; `/iris reload` does not apply this file.
-
-```json
-{
-  "blockFilters": [
-    { "when": "example:missing_block", "supplement": "minecraft:stone", "exact": false }
-  ]
-}
-```
-
-| Field | Use |
-|-------|-----|
-| `when` | Unsupported block to replace |
-| `supplement` | Supported replacement block |
-| `exact` | Match the full namespace and block-state properties when true; match the bare material name when false |
-
-Invalid JSON leaves the built-in mappings active. Mod loaders do not use these files.
 
 ## Modded-only: `modded.json`
 

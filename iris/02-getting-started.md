@@ -2,7 +2,7 @@
 title: "Getting Started"
 description: "Iris documentation: Getting Started"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -232,14 +232,14 @@ To see your changes in the game, open the pack in a Studio world. This is a temp
 ### Plugin
 
 ```none
-/iris studio create [name=…] [template=…]
+/iris studio create [name=…]
 /iris studio open <dimension> [seed=…]
 /iris studio close
 ```
 
 | Command | Aliases | Notes |
 |---|---|---|
-| `create` | `+` | Both parameters are optional, so neither takes a positional value. Use `name=mypack`. Without a template you get a minimal starter pack with one file each in `dimensions/`, `regions/`, `biomes/` and `generators/`. A template copies an installed pack |
+| `create` | `+` | The name is optional, so it takes no positional value. Use `name=mypack`. Writes a small starter pack with one file each in `dimensions/`, `regions/`, `biomes/` and `generators/` |
 | `open` | `o` | `dimension` is required and positional. `seed` (alias `s`) defaults to `1337` |
 | `close` | `x` | Discards the Studio world |
 
@@ -252,14 +252,14 @@ The group has the aliases `std` and `s`. The default name for `create` is `studi
 ### Mod
 
 ```none
-/iris studio create [name] [template]
+/iris studio create [name]
 /iris studio open <pack> [seed]
 /iris studio close
 ```
 
 | Command | Aliases | Notes |
 |---|---|---|
-| `create` | `+` | The name defaults to `studio` and the template to `example`. The template pack must be installed |
+| `create` | `+` | The name defaults to `studio`. Writes the same starter pack as the plugin |
 | `open` | `o` | The pack is required. The seed defaults to `1337` |
 | `close` | `x` | Discards the Studio world |
 
@@ -267,7 +267,7 @@ The group has the aliases `std` and `s`. The default name for `create` is `studi
 /iris studio open overworld 1337
 ```
 
-`studio spawn`, `object we` and `object convert` work on Bukkit only. On a mod loader they print a message.
+`studio spawn` and `object we` work on Bukkit only. On a mod loader they print a message.
 
 ## Quick reference
 

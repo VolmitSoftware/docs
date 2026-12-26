@@ -2,7 +2,7 @@
 title: "Iris Studio: Connect to a server"
 description: "Open the pack of a running server in Studio with a one-time code"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, server, pairing"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -87,7 +87,6 @@ The other options of the command:
 | Option | Default | What it does |
 |---|---|---|
 | `pack` | `overworld` | The folder name in `plugins/Iris/packs`. The folder must contain a dimension file of the same name, such as `dimensions/pine-coast.json` |
-| `launch` | `manual` | For the console of a computer with a screen. `web` opens Studio in the browser there, `desktop` opens the desktop app on a Mac. `manual` opens nothing |
 | `stop` | `false` | `stop=true` ends the connection from the server's side |
 
 ## A server on the same computer

@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -99,7 +99,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 - Tab completion and help render every configurable value as its canonical `key=value`, including required values and contextual overrides. Required values also accept their bare positional form. Optional and contextual values do not. `/iris pregen start 500 true` is a parse error. Write `/iris pregen start radius=500 serial=true`.
 - A blank default means the parameter is required.
 - Names and aliases match case-insensitively. For invalid arguments, the usage line shows parameter names and fixed choices.
-- **Contextual** parameters (world, dimension, pack, location, generator, template on many nodes) default to the sender's current world or look target. Help and tab completion show which values you can override with `key=value`.
+- **Contextual** parameters (world, dimension, pack, location and generator on many nodes) default to the sender's current world or look target. Help and tab completion show which values you can override with `key=value`.
 
 ### Modded
 
@@ -304,7 +304,6 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `shrink` | | Both | `<object>` | Shrink the object to its minimum bounds |
 | `undo` | `u` | Both | `[amount=1]` | Undo pastes |
 | `we` | | **Bukkit** | — | Wand plus import of the WorldEdit selection |
-| `convert` | | **Bukkit** | — | Convert the `.schem` files in the `convert/` folder to `.iob` |
 
 The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fix trees whose leaves would decay.
 
@@ -321,9 +320,9 @@ The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fi
 | `regen-stop` | | Both | — | Player only. Stop the current world's job after any write in progress. Completed changes remain |
 | `tpstudio` | `stp` | Both | — | Teleport into the open Studio |
 | `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |
-| `create` | `+` | Both | **Bukkit:** `[name=studio] [template]`. **Modded:** `[name] [template=example]` | Create a pack project |
+| `create` | `+` | Both | **Bukkit:** `[name=studio]`. **Modded:** `[name]`, `studio` by default | Create a small starter pack |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
-| `editor` | | Both | `[pack=overworld] [stop=false] [apply=false] [pregen=false] [launch=manual]` | Link one installed pack to [Iris Studio](/iris/studio/70-connect-server) |
+| `editor` | | Both | `[pack=overworld] [stop=false] [apply=false] [pregen=false]` | Link one installed pack to [Iris Studio](/iris/studio/70-connect-server) |
 | `scoreboard` | `board`, `sidebar`, `sb` | **Bukkit** | — | Toggle the studio debug scoreboard; supported clients hide the numeric score column |
 | `spawn` | `summon` | **Bukkit** | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
 
@@ -338,7 +337,6 @@ The command prints a private code that you enter in Iris Studio. A player needs 
 | `pack` | The installed pack that Studio opens |
 | `pregen=true` | Studio may pause and cancel pregeneration |
 | `apply=true` | Studio may write reviewed changes to a pack that no running world uses. Console only |
-| `launch=web`, `launch=desktop` | Open Iris Studio on the computer that runs the server. Console only |
 | `stop=true` | Close the link |
 
 See [Connect a server](/iris/studio/70-connect-server).
@@ -414,7 +412,7 @@ Bukkit uses root `create` / `loadWorld` / `unloadWorld` / `remove` / `evacuate` 
 | Worldgen catalog | — | `catalog` |
 | Seed print | — | `/iris seed` |
 | Object expand | — | `/iris object expand` |
-| `object we` and `object convert` | yes | — |
+| `object we` | yes | no |
 | `studio spawn` and `studio scoreboard` | yes | — |
 | Datapack status/install (dimension types) | — | yes |
 | Pregen flags | `serial`, center string | `sync`, `nocache`, `at x z` |

@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -679,7 +679,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 
 ## Build a dimension, step by step
 
-1. Create the pack. `/iris studio create name=mypack` on Bukkit writes a four-file starter skeleton. `/iris studio create mypack` on a mod loader copies the `example` template instead. Either way you get a loadable pack to edit.
+1. Create the pack. Use `/iris studio create name=mypack` on Bukkit. Use `/iris studio create mypack` on modded. Both write a starter pack of four files that loads as it is.
 2. Open `dimensions/mypack.json`. Set the contract fields deliberately: `dimensionHeight`, `logicalHeight`, `environment`, `dimensionOptions`, and `fullbright`. Set terrain fields such as `fluidHeight` and `mode.type` for the world you want. Check the multiple-of-16 rules now, not after the world exists.
 3. Make sure every key in `regions` has a file under `regions/`. That region must have at least one land biome with at least one generator ([12 - Regions](/iris/12-regions), [13 - Biomes](/iris/13-biomes)).
 4. Validate. Use `/iris pack validate pack=mypack` on Bukkit. Use `/iris pack validate mypack` on modded. Fix blocking errors first. Iris does not open a studio world for a pack that cannot load.

@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -61,7 +61,7 @@ You need operator access on Bukkit or gamemaster access on a mod loader. Keep th
 
 ### Create a pack
 
-`/iris studio create name=mypack` on Bukkit writes a small pack:
+`/iris studio create name=mypack` on Bukkit and `/iris studio create mypack` on mod loaders write a small pack:
 
 ```none
 packs/mypack/
@@ -73,11 +73,9 @@ packs/mypack/
 
 The starter region uses the one `starter` biome for land, sea and shore. The biome is flat ground at Y 96 with one layer of grass blocks. [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension) shows all four files.
 
-A template copies an installed pack instead: `/iris studio create name=mypack template=overworld`. The template must be installed and loadable. Iris does not download it for you.
+To start from a copy of an installed pack, such as the Overworld, open it in Iris Studio and [rename its dimension](/iris/studio/40-workspace#rename-copy-and-delete). [27 - Example - Configuring Overworld](/iris/27-example-configuring-overworld) shows the steps.
 
-Project names are lowercase and may contain `a-z`, `0-9`, `_` and `-`, up to 64 characters. If the folder already exists, Iris changes nothing. Without a name, the pack is called `studio`, then `studio2`, `studio3` and so on.
-
-On Fabric, Forge and NeoForge, `create` always copies a template: `/iris studio create mypack` uses the pack `example`, and `/iris studio create mypack overworld` uses another one.
+Project names are lowercase and may contain `a-z`, `0-9`, `_` and `-`, up to 64 characters. If the folder already exists, Iris changes nothing. Without a name, the pack is called `studio`. On Bukkit, Iris uses `studio2`, `studio3` and so on when that name is taken.
 
 ### Edit and test
 
@@ -164,7 +162,7 @@ The root is `/iris studio`, with the aliases `std` and `s`. Permissions and the 
 | `hotload` | `refresh` | Reloads the active pack and reports the result |
 | `regen [radius=5]` | `rg` | Rebuilds existing chunks around you with the active pack |
 | `regen-stop` | | Stops regeneration in your current world |
-| `create [name=studio] [template=<dimension>]` | `+` | Creates a pack under `packs/<name>` |
+| `create [name=studio]` | `+` | Writes a starter pack to `packs/<name>` |
 | `editor [pack=overworld]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to the pack |
 | `version [dimension=default]` | | Prints the dimension's `version` field |
 | `scoreboard` | `board`, `sidebar`, `sb` | Toggles a sidebar with the region and biome under you, including cave and flooded biomes. Works in a studio world |
@@ -182,7 +180,7 @@ Arguments are positional.
 | `hotload` | `refresh` | Reloads the pack of your studio world |
 | `regen [radius]` | `rg` | Rebuilds existing chunks around you. The default radius is 5 |
 | `regen-stop` | | Stops regeneration in your current world |
-| `create [name] [template]` | `+` | Copies a template pack. The defaults are `studio` and `example` |
+| `create [name]` | `+` | Writes a starter pack to `packs/<name>`. The default name is `studio` |
 | `editor [options]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to a pack |
 | `version [pack]` | | Prints the dimension's `version` field |
 | `status` | | Shows the open studio world and pending definitions |
