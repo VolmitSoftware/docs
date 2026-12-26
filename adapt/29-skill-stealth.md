@@ -141,7 +141,7 @@ Personal controls: Collection control (While sneaking/Automatic collection); Col
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.74304967c9b1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.4c13de8d1508-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghost&#x27;s Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor.9d2436ab7bbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghost&#x27;s Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor-pack.18614f821fec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghost&#x27;s Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/ghost_armor-plain.65bde732372b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -161,7 +161,7 @@ While you are alive and not being hit, a bonus armor buffer refills; the next hi
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.5aeb9d3ba4f0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.344fb7b1324c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stealth Vision" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision.5d1e703846e1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stealth Vision, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision-pack.52b433e1a9b5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stealth Vision, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/vision-plain.b1ef6fac2483-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -181,7 +181,7 @@ Personal controls: Night vision (on/off); Prevent blindness (on/off); Invisible 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.5ad4a136ace9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.aa5ee0924376-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enderveil" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil.522701f012fa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Enderveil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil-pack.0c60b848fe92-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Enderveil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/enderveil-plain.f7236a3e8cfc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -194,7 +194,7 @@ Endermen cannot target you while you sneak at level 1, and cannot target you at 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.67e54ece8a13-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.3de7460ac57f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shadow Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy.be7ee1abb398-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shadow Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy-pack.7fad2f78a322-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shadow Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/shadow_decoy-plain.2825fa4fe24f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -289,7 +289,7 @@ Personal controls: Gunpowder hand (Either hand/Main hand/Off hand); Smoke gestur
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.a9cd47e2db9d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.b20b0a2bd440-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cutpurse" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse.82825a70f390-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cutpurse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse-pack.4a76722c74a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cutpurse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/cutpurse-plain.0f2d3c29e883-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -316,7 +316,7 @@ Personal controls: Eligible targets (All eligible mobs/Illagers/Piglins).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.5edde284686f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.a61d7ab1f1e7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trap Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense.ef6d67398b3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trap Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense-pack.71f7f94f0858-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trap Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/trap_sense-plain.3ec80668dc55-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -338,7 +338,7 @@ Personal controls: Private trap outlines (on/off); Trapped chests (on/off); Trip
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.ceae83b9d5b1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.1f8d857a568e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Assassinate" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate.b4e0f80545bd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Assassinate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate-pack.35fd501435bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Assassinate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/assassinate-plain.d40da1d43689-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -365,7 +365,7 @@ Personal controls: Require sneaking (on/off); Eligible targets (All eligible mob
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.dfb3ea7d3507-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.374b09d2f8b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Decoy Swap" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap.9939d80f4cff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Decoy Swap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap-pack.1f624410b721-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Decoy Swap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/decoy_swap-plain.bac65dd4b2e3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -390,7 +390,7 @@ Personal controls: Swap gesture (Double sneak/Sneak and swap hands). The alterna
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.c5e7d093c91c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.234447409f1d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Umbral Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery.5c357e5377f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Umbral Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery-pack.908fbad851e3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Umbral Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/umbral_recovery-plain.8259f51d16c2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

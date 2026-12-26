@@ -55,7 +55,7 @@ Personal controls: Minimum hunger to activate (No extra reserve/At least 5 hunge
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.47e811ae5d40-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Apex Predator" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator.14828dda3e1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Apex Predator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-pack.4fd91099188d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Apex Predator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-apex_predator-plain.8cd68d3af2e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -90,7 +90,7 @@ Apex Predator also unlocks the Tracker's Compass, crafted from a compass, a leat
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.9ee893f40817-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stalker&#x27;s Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail.dc92df08b4d8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stalker&#x27;s Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-pack.5336261bbadd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stalker&#x27;s Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/upgrade-stalkers_trail-plain.77e12edebc1b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

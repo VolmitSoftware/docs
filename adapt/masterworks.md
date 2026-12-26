@@ -53,7 +53,7 @@ Open a skill to watch its walkthrough. The total covers every mastery and the ca
 In this [Chronos walkthrough](/adapt/masterworks/chronos), Stop the Clock starts with an eight-block radius and a three-second freeze. Buying Backstep, Borrowed Hours and Still Point unlocks the capstone. Buying the capstone extends the freeze to ten blocks and four seconds.
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.e53320a394ca-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos.b9170cf232c7-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-pack.0ec404712468-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Chronos, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/chronos-plain.4c03b9281493-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -23,7 +23,7 @@ You also get one midair jump. Each Wall Jump kick restores it. If you use double
 Open [Agility](/adapt/11-skill-agility) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Flow State for free. This permanently closes [mutations involving Agility](/adapt/mutation-abilities/agility).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Agility, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility.2ce6507a8faf-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Agility, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility.812c61fa79e5-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Agility, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility-pack.e4a0340da5b6-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Agility, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/agility-plain.b84d5041cd55-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -51,7 +51,7 @@ Stop sprinting up to 2 seconds without losing built-up sprint speed and armor.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.0661a219e646-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.b9ba481215a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Freerunner" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner.00585f1f5415-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Freerunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-pack.4ca22d6725d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Freerunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-pack.7663b1cb620b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Freerunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/freerunner-plain.6fc8f4e2e639-pov.webm" muted loop playsinline controls preload="none"></video>

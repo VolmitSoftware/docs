@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Enchanting (see [Mutations](/
 ### Arcane Hand (`upgraded-enchanting-arcane-hand`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.beae52418f5a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.fa2e27178c6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arcane Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand.f699c407245d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arcane Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand-pack.7cca4af054a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arcane Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-arcane_hand-plain.5de043075db5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -48,7 +48,7 @@ Take a result from a grindstone to pull one enchantment of the ground item onto 
 ### Fate Weaver (`upgraded-enchanting-fate-weaver`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.478b447e4e93-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.aa43eda96826-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fate Weaver" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver.6cb49b955cc1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.eb417af001f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fate Weaver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/upgrade-fate_weaver-pack.859478497ca7-observer.webm" muted loop playsinline controls preload="none"></video>

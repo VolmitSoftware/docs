@@ -88,7 +88,7 @@ Personal controls: enable switch; `materials` limits the sweep to all plants or 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.d915d054067e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.c3c3e95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Iron Stomach" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach.94c0f0d88d43-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Iron Stomach, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach-pack.66bed45d8386-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Stomach, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/upgrade-iron_stomach-plain.5a89b898538d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

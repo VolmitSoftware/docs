@@ -162,8 +162,8 @@ How to use: Shoot a block face with a block in your off hand.
 ### Watchtower
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.f7585f29aceb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.d3fa9e27219e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.30500a8f0619-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Watchtower" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower.ccf13c56094f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Watchtower, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower-pack.c068b0c90246-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Watchtower, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower-pack.28efcfff41c2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Watchtower, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-architect/3-watchtower-plain.f6b4abd30daa-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -223,7 +223,7 @@ How to use: Hit creatures with arrows.
 ### Cleaving Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.f938fe2d7931-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.21274b195377-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cleaving Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot.bf166f2ac7ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cleaving Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot-pack.ba27ebb6dbea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Cleaving Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-axes/2-cleaving-shot-plain.9909f1e09765-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1313,7 +1313,7 @@ Passive: some of your plain arrows that hit stone, deepslate, similar rock or an
 ### Sighted Ore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sighted Ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore.b5227211806c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sighted Ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore.4b78eb86e334-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sighted Ore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore-pack.714ff7edeb6f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sighted Ore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-pickaxe/3-sighted-ore-plain.800f336ca454-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

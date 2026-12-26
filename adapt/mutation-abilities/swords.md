@@ -107,7 +107,7 @@ Swords leading Architect makes the **Stonewrought Duelist**. [Swap lead to Archi
 ### Orrery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.886073115abd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.c24aa6ff1f17-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Orrery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery.3085c2012b63-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Orrery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-pack.a58ae23f1b0b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Orrery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/1-orrery-pack.868ac38a5f93-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -179,8 +179,8 @@ While you hold a sword, a heavy hit crumbles one building block from your invent
 ### Bulwark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.6779bde75266-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.d47b2c522a1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.85528b68b585-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark.04c7a549a55e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-pack.3af38557d906-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-pack.b9974ca0fa86-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/3-bulwark-plain.7dcb19bbde08-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -265,8 +265,8 @@ How to use: Sneak and left-click air at a creature out of reach.
 ### Barkblood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.dda45274d769-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.a3e894e604a4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.10399738e491-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Barkblood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood.60984b86c2af-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Barkblood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-pack.d1752d21fe52-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Barkblood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-pack.522a31284498-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Barkblood, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-axes/3-barkblood-plain.fd492c3b3125-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -294,7 +294,7 @@ Swords leading Blocking makes the **Shielded Duelist**. [Swap lead to Blocking](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.4281ee2b9bfe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.ed164adea590-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deflecting Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge.7c8634fcde40-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deflecting Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge-pack.5dfd84a4590e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deflecting Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-blocking/1-deflecting-edge-plain.188308877397-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -642,7 +642,7 @@ Inside a generated structure with a sword in hand, your sword hits deal more dam
 ### Duel Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Duel Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes.106ee481ba9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Duel Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes.5ba252b308ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Duel Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes-pack.ac0381b41b1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Duel Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/3-duel-notes-plain.171be9e9f6d3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -689,7 +689,7 @@ Passive: a sword hit on a mob or player wearing or holding enchanted gear takes 
 ### Lapis Hone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lapis Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone.1b0e4313deb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lapis Hone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone.8c4e46cdc454-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lapis Hone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone-pack.38f9c31d8779-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lapis Hone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-enchanting/2-lapis-hone-plain.7b29d97f2c02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -737,7 +737,7 @@ Swords leading Excavation makes the **Earthen Duelist**. [Swap lead to Excavatio
 ### Trench Machete
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trench Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete.aa6e11660ce9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trench Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete.244ba5a0a242-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trench Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete-pack.e2d4ea220674-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trench Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-excavation/1-trench-machete-plain.695a0c046a87-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1192,8 +1192,8 @@ How to use: Hit a creature with a pickaxe while a sword is on your hotbar.
 ### Deep Kill
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.635f02def98c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.0371258a3497-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.e7a02f32ca07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Kill" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill.cf701428decc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-pack.adbccebfcdd8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deep Kill, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-pack.c0436caac7b1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Kill, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-pickaxe/2-deep-kill-plain.2d2d7d984a51-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1274,8 +1274,8 @@ Passive: a sword hit makes the target your Trueflight lock (arrows you shoot cur
 ### Arrow Riposte
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.6802b081a5a4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.376a87e0ddfa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.23c2b76b63a9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arrow Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte.45c4b0c9e250-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-pack.d1710ff63646-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrow Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-pack.c1bb80baf5e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrow Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-ranged/2-arrow-riposte-plain.f502e4da9bc6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1418,7 +1418,7 @@ Passive: when a sword hit releases Tempest Flow's slash (a critical hit at full 
 ### Kelp Machete
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kelp Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete.483da9bf006f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kelp Machete" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete.1a8901a52bf5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kelp Machete, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete-pack.9a08288b3ec8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kelp Machete, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/2-kelp-machete-plain.ec004fafb21c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

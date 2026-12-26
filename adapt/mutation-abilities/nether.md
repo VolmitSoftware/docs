@@ -51,8 +51,8 @@ Passive: after a second of sprinting, your path burns behind you. Anything that 
 ### Brimstone Dash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.766f739dcf24-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.d9bcb1a383ec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.36e2e9950cd0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.5248b56d5b4b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brimstone Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-pack.1839170d3fa4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brimstone Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-pack.a2934711c5db-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brimstone Dash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-plain.7eac0a8c736f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -81,8 +81,8 @@ How to use: Sprint, jump and left-click the air to Air Dash into a creature.
 ### Thermals
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.652425ff1db3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.db155bb58cde-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.3ccc78d09af8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Thermals" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals.a7c8fd0733f2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thermals, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals-pack.29abb1ce5d8f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Thermals, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals-pack.533b68b1609a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thermals, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/3-thermals-plain.43b4ec80f5c0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -110,8 +110,8 @@ Nether leading Architect makes the **Stonewrought Ashwalker**. [Swap lead to Arc
 ### Lava Casting
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.c118a369228b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.d805e1447674-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.3fdf936a17fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Casting" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting.a00f8e68faa0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Casting, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting-pack.c33ca7a04d38-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Casting, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting-pack.5c0d77115331-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Casting, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/1-lava-casting-plain.338e7a9a6884-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -133,8 +133,8 @@ Passive: when an Architect build lays basalt or blackstone you have run out of, 
 ### Hellroad
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.0d2beddc06ab-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.ec0e1d73b7f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.b446c3cfc44a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellroad" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad.92704739cb6f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellroad, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad-pack.43bc104ce020-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellroad, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad-pack.30d96d74eb05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellroad, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/2-hellroad-plain.71815d5fc106-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -162,8 +162,8 @@ How to use: Sneak-right-click with the chalk wand, pickaxe in the off hand.
 ### Cooling Field
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.8fc0ac8d0175-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.1fbf86ba9072-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.d1da307b9112-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cooling Field" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field.ee07544748c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cooling Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field-pack.b728341f9ede-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cooling Field, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field-pack.4439ae75240f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cooling Field, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-architect/3-cooling-field-plain.28aeb723d0ed-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -193,8 +193,8 @@ Nether leading Axes makes the **Cleaving Ashwalker**. [Swap lead to Axes](/adapt
 ### Brand Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.0424f9c3dc02-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.2f67c5c1bc04-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.93ef4e6e281a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brand Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave.7014bfec66c7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brand Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave-pack.b3ae82ec8c98-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brand Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave-pack.f3b35a312437-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brand Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/1-brand-cleave-plain.f9da664ab950-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -243,7 +243,7 @@ How to use: Left-click the air with an axe to throw it with Worldsplitter.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.2f161cc5e39e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.f86e82a21da7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Splitting Heat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat.3dff72ed440e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Splitting Heat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat-pack.5d84ce3fd245-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Splitting Heat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat-pack.ebe02aada2b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Splitting Heat, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-axes/3-splitting-heat-plain.2bcf18a32fdb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -282,8 +282,8 @@ Nether leading Blocking makes the **Shielded Ashwalker**. [Swap lead to Blocking
 ### Heat Sink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.8095d92d4fd3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.098c0f76971a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.910a01b9a09e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heat Sink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink.f74cedd4d480-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heat Sink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink-pack.ea90135e48ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heat Sink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink-pack.4d1b15ae418f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heat Sink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/1-heat-sink-plain.e270e0334870-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -316,8 +316,8 @@ How to use: Swap-hands while blocking.
 ### Molten Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.925318778187-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.b463a42d4d3c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.f33d4cd0b10f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Molten Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall.e84856b7d75a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Molten Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall-pack.f56c32f61a2c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Molten Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall-pack.1394b7a6d286-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Molten Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/2-molten-wall-plain.5907de948c48-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -349,8 +349,8 @@ How to use: Plant a Living Wall, then pick it up.
 ### Scorched Rim
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.cd752d9f80f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.f1608d38a069-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.e35066cdbd63-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scorched Rim" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim.989ced406949-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scorched Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim-pack.0ba4693246ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scorched Rim, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim-pack.d732002fa9e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scorched Rim, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-blocking/3-scorched-rim-plain.df205675b5c4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -403,7 +403,7 @@ Passive: every splash or lingering potion you throw leaves a patch of soul fire.
 ### Skull Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.3572e24fbc13-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask.2c1320f6fab7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask-pack.e8e2d6e1669f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Flask, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/2-skull-flask-plain.31267dd7b75e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -428,8 +428,8 @@ How to use: Sneak-right-click with a splash or lingering potion.
 ### Burning Draught
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.9c94a42445fd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.76558a132700-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.6c156b9e2a10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.42d351c27892-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burning Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-pack.a6c118833bf8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burning Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-pack.388151d3854f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burning Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-plain.59016514d9a7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -461,7 +461,7 @@ Nether leading Chronos makes the **Timeless Ashwalker**. [Swap lead to Chronos](
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.baf9dd15025d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.4426ca403b6b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Hour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour.d74570ffaab6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Withering Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour-pack.56756a3b8c23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Withering Hour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour-pack.63e007b065ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Withering Hour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/1-withering-hour-plain.ff40c0634595-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -488,8 +488,8 @@ How to use: Throw an amethyst shard to open a Frozen Moment field.
 ### Quickened Flame
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.562998bf1627-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.ded429acc46d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.a7b88cc08ac4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quickened Flame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame.bbb3f960347e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quickened Flame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame-pack.fee7b1fbd57a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quickened Flame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame-pack.d27ba565eec5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quickened Flame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-chronos/2-quickened-flame-plain.e913663ca2d8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -543,8 +543,8 @@ Nether leading Crafting makes the **Forged Ashwalker**. [Swap lead to Crafting](
 ### Brick Mason
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.807f856599b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.efd605610e54-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.c582972ea0aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brick Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason.f7b7f97b45f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brick Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason-pack.ef43a94a43f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brick Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason-pack.585d7c130385-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brick Mason, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/1-brick-mason-plain.8125c39ecae8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -563,8 +563,8 @@ Mine netherrack for nether bricks. Higher ranks polish basalt and blackstone. Sn
 ### Double Barter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.d404ca3acae3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.2978bb7d00de-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.c97d2999bf24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Double Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter.c7236acf02f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Double Barter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter-pack.161f18bad5bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Double Barter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter-pack.844c5c797db7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Double Barter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/2-double-barter-plain.5be25293b9e3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -583,8 +583,8 @@ Passive: when a piglin near you finishes a barter, it can hand over all of its i
 ### Smelted Wounds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.4a51aaa70ef2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.a26bbb75819b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.c88a5eb20de0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.d1d50d7eec30-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smelted Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-pack.4340e674b24d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Smelted Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-pack.2c8dc352e42b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smelted Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-plain.e3ca469eaafb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -613,8 +613,8 @@ Nether leading Discovery makes the **Wayfaring Ashwalker**. [Swap lead to Discov
 ### Bastion Barter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.00ac3d2dde66-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.74ad5927c1b2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.96e980e9cb46-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bastion Barter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter.f69a890e24b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bastion Barter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter-pack.7cb56523b91a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bastion Barter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter-pack.b312b7ed9b6e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bastion Barter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/1-bastion-barter-plain.02e7542b6fa4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -634,8 +634,8 @@ Passive: when a piglin near you finishes a barter, it can give one bastion treas
 ### Rubble Finds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.b199d8690bbd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.dba39e4bf046-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.418f54ecac98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rubble Finds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds.0526e77467ef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rubble Finds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds-pack.8749dd5d8118-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rubble Finds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds-pack.0deae425e09f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rubble Finds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/2-rubble-finds-plain.f5d297319f08-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -655,8 +655,8 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 ### Skull Seek
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.517b8c00773e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.facb2cef7d21-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.8164b8620fd9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Seek" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek.56680725dd29-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Seek, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek-pack.0391e11b45e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skull Seek, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek-pack.01ac16986d01-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Seek, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-discovery/3-skull-seek-plain.144baf2d2d56-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -684,8 +684,8 @@ Nether leading Enchanting makes the **Runic Ashwalker**. [Swap lead to Enchantin
 ### Soul Kindling
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.d7252027ca2e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.5f0f8d757e85-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.b7d372da7ddf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soul Kindling" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling.236402cfccb8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soul Kindling, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling-pack.1fe8a113f766-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soul Kindling, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling-pack.ecd3eaae2c44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soul Kindling, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/1-soul-kindling-plain.0e2445333324-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -709,8 +709,8 @@ Passive: Fire Aspect and Flame burn with soul fire for you: stronger, and even f
 ### Kindled Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.25e7ff637772-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.f0abc328c0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.34aa5e18fa21-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kindled Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade.a7e74972229b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kindled Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade-pack.752e575bdee5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kindled Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade-pack.78bbc71c01b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kindled Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-enchanting/2-kindled-blade-plain.fe7c0e17c154-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -770,7 +770,7 @@ Nether leading Excavation makes the **Earthen Ashwalker**. [Swap lead to Excavat
 ### Blasting Skull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.df5dcee84211-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blasting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull.7a9c292838d1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blasting Skull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull-pack.7e35f0c3960c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blasting Skull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/1-blasting-skull-plain.ed08d0aa7020-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -787,8 +787,8 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 ### Ash Treasure
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.242733254a89-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.e02360a39401-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.017c186552a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ash Treasure" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure.0290f2239440-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ash Treasure, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure-pack.30025d6a9205-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ash Treasure, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure-pack.83ec2f26f6cf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ash Treasure, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/2-ash-treasure-plain.e6fa53c76103-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -808,8 +808,8 @@ Passive: Nether stone you break (netherrack, basalt, blackstone and their polish
 ### Crater Salvage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.cee4c164750c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.01c9b3d41cfd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.fd68a282b786-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crater Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage.301814f578e1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crater Salvage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage-pack.214e0e91b3ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Crater Salvage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage-pack.5404fdbf53d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crater Salvage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-excavation/3-crater-salvage-plain.709a3f2445a5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -835,8 +835,8 @@ Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golema
 ### Hellforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.160d733a3689-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.bb67cf46ea1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.f46b821d05be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.c00974eddfef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-pack.4a14135a26fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-pack.b6607e5c7cfa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellforge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-plain.d0c5ec6a97f2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -860,8 +860,8 @@ Passive: your golems cannot be hurt by fire, lava or magma, walk on lava, and sh
 ### Skull Battery
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.aaaff1c5af60-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.e1158cebb498-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.318e8e67f629-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Battery" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery.daf3eb653227-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Battery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery-pack.fe36b1ff0ccc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skull Battery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery-pack.61ac5ee300f0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Battery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/2-skull-battery-plain.ea4099203dce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -889,8 +889,8 @@ Passive: some of your golems hurl wither skulls at whatever they are fighting, e
 ### Furnace Heart
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.36b81bd77629-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.174d67e88f51-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.f69895d35bfb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Furnace Heart" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart.8b342e672b5b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Furnace Heart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart-pack.5d93ad9d46e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Furnace Heart, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart-pack.c2cc1d000ce9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Furnace Heart, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/3-furnace-heart-plain.1ef2c8128244-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -922,8 +922,8 @@ Nether leading Herbalism makes the **Verdant Ashwalker**. [Swap lead to Herbalis
 ### Fungal Diet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.7f066bd010e2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.c5f496094582-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.6a17c8d41d58-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fungal Diet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet.2cc57c72af57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fungal Diet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet-pack.99d9eb10e41a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fungal Diet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet-pack.ac32a0f82fe3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fungal Diet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/1-fungal-diet-plain.a6e1e1fd787a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -942,8 +942,8 @@ Passive: each Nether plant you eat with Crimson Feast (right-click a fungus, roo
 ### Fungus Rein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.8032d96df091-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.b2058f4291d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.91ad805cc2f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fungus Rein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein.78ba948cbe54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fungus Rein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein-pack.40a0f7a1b9ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fungus Rein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein-pack.dc28798b40d7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fungus Rein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/2-fungus-rein-plain.9a4b01d04d34-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -963,8 +963,8 @@ Passive: while you ride a strider and carry warped fungus, the strider eats one 
 ### Leech Feast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.5f4c46b67c2a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.ddd8568b4a7d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.a86400d770bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.d3d49d7049ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leech Feast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-pack.a94c3e7d9eea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leech Feast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-pack.5af684f182d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Leech Feast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-plain.207f0cf238ae-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -994,8 +994,8 @@ Nether leading Hunter makes the **Feral Ashwalker**. [Swap lead to Hunter](/adap
 ### Hunting Skull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.6de0ce4a575d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.cb512ea0d3dc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.d58c8949c0d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunting Skull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull.2425bac7c5e7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunting Skull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull-pack.aa442650d733-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunting Skull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull-pack.c7bc9b7c4425-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunting Skull, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/1-hunting-skull-plain.35381cba5737-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1027,8 +1027,8 @@ How to use: Swap-hands while trailing a wounded creature.
 ### Firebrand Quarry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.cc8f106aac9e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.acc16d56c68a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.33c966b455e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Firebrand Quarry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry.67412521c644-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Firebrand Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry-pack.488b200eb26a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Firebrand Quarry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry-pack.023d446029d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Firebrand Quarry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/2-firebrand-quarry-plain.9e6dd480ceb0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1053,8 +1053,8 @@ Passive: creatures you set on fire are marked as your prey. You see them through
 ### Kindled Ramp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.9c0521594ce4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.4c50c218f07e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.af041ffbed39-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Kindled Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp.d44a135a3245-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kindled Ramp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp-pack.7c4d3b263fef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Kindled Ramp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp-pack.4edf0958d43e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kindled Ramp, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-hunter/3-kindled-ramp-plain.c65e6f7c64be-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1080,8 +1080,8 @@ Nether leading Kinetics makes the **Kinetic Ashwalker**. [Swap lead to Kinetics]
 ### Lava Skater
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.57afb27c901a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.9499ea1015a8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.499a67ff722e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Skater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater.6ccb133514af-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Skater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater-pack.2f386334289a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Skater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater-pack.5636138c25b3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Skater, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/1-lava-skater-plain.2b50751829f7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1102,8 +1102,8 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 ### Ghast Launch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.644c0d8e515a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.1000363f6ce7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.f77a171f0172-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghast Launch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch.dcf2244eb4ea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghast Launch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch-pack.7aca5529703a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghast Launch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch-pack.f68dac5aa8ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghast Launch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-kinetics/2-ghast-launch-plain.0fd138840c51-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1152,8 +1152,8 @@ Nether leading Pickaxes makes the **Deep Ashwalker**. [Swap lead to Pickaxes](/a
 ### Forge Hands
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.0492de2413db-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.9ddbca265700-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.65f7a9aacb0d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Forge Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands.8a533bfc2b07-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Forge Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands-pack.06bae6c67db7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Forge Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands-pack.c35623e07851-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Forge Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/1-forge-hands-plain.aaf4c457acd2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1174,7 +1174,7 @@ Smelt ore as you mine in the Nether, near heat, while burning or with Fire Resis
 ### Skull Blast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.43057e14d815-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Blast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast.9e1a53e54c4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Blast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast-pack.2b3d92eed8c5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Blast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/2-skull-blast-plain.40962c0a60b0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1191,8 +1191,8 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 ### Brimstone Skin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.3a2ebc844b03-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.b8c428387409-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.155c09f94ae3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brimstone Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin.64cf7888ac70-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brimstone Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin-pack.2d70442d8a4b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brimstone Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin-pack.a647822b096b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brimstone Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-pickaxe/3-brimstone-skin-plain.346c8744c285-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1221,7 +1221,7 @@ Nether leading Ranged makes the **Far-Sighted Ashwalker**. [Swap lead to Ranged]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.4c0fd43d25b8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.ec6fd50b177d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Quiver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver.437d1fc5e6a9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burning Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver-pack.98ca720952c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burning Quiver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver-pack.882cccf13d2d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burning Quiver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/1-burning-quiver-plain.761ed52e26d7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1268,8 +1268,8 @@ Start sneaking with a wither skeleton skull in your main hand to see a line, sho
 ### Shrugged Wither
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.e28c847a938e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.cf6f7329269e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.70aa34360c81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shrugged Wither" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither.c66203b77a90-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shrugged Wither, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither-pack.4973b3ef916e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shrugged Wither, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither-pack.f20a813db28f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shrugged Wither, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-ranged/3-shrugged-wither-plain.03ced930ad83-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1296,8 +1296,8 @@ Nether leading Rift makes the **Rifted Ashwalker**. [Swap lead to Rift](/adapt/m
 ### Ashen Return
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c9802704432a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c01b732aa135-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.5c18972eee23-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.59b25278e8d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ashen Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-pack.ed67bde637c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ashen Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-pack.ded28b2b378a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ashen Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-plain.36f6a68c58bc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1317,8 +1317,8 @@ A fall into lava or a dangerous burn sends you back to your last safe footing fo
 ### Warped Step
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.9e45c41b7365-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.04c8b2654cdc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.3bb977c9fd5d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Warped Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step.fd1068219d50-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Warped Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step-pack.e38dc92dd242-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Warped Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step-pack.b3e833ca07f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Warped Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/2-warped-step-plain.2b5d552f4ddb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1337,8 +1337,8 @@ Eat warped roots or warped fungus with Crimson Feast to blink toward the farthes
 ### Strider Gate
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.4fe18862243e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.dda3a2ae979e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.d1c0481158da-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Strider Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate.915bea17df8a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Strider Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate-pack.677f06bffd25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Strider Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate-pack.83c9145d91f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Strider Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/3-strider-gate-plain.412b2ea1c70b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1365,8 +1365,8 @@ Nether leading Seaborne makes the **Tidal Ashwalker**. [Swap lead to Seaborne](/
 ### Steam Walker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.3c112a380b99-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.e3e071727c48-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.b035bd263dc3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steam Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker.eb2ce6e6dc19-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steam Walker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker-pack.f95fb92ec522-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steam Walker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker-pack.1545f750622c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steam Walker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/1-steam-walker-plain.6adb2dddbe0d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1394,7 +1394,7 @@ Step onto lava while wet, or within a few seconds of leaving water or rain, to s
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.1a68c3469661-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.2a118cb093a6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scalding Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin.48bb137117e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scalding Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin-pack.7a64a84c7ded-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scalding Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin-pack.a624aa1f1ab7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scalding Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/2-scalding-skin-plain.2e4b266ba1ae-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1414,7 +1414,7 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 ### Hot Spring
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.f0af82dff78d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.f83ee945a04b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.2c7585ca32ab-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.d55595bfaf9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.69baf6ddd390-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1443,8 +1443,8 @@ Nether leading Stealth makes the **Silent Ashwalker**. [Swap lead to Stealth](/a
 ### Smoldering Veil
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.e41c7967372d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.867c09df8953-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.a0113cea3e7f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smoldering Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil.d86b43b62d11-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smoldering Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil-pack.4bc3e098f072-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Smoldering Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil-pack.fda624da9bc8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smoldering Veil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/1-smoldering-veil-plain.108a446dabee-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1464,8 +1464,8 @@ Crouch in the Nether or under Fire Resistance to drop smoke and lose nearby purs
 ### Gilded Shadow
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.ed7b66167ae9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.f7bc54cff532-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.8dfb676a9372-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gilded Shadow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow.633c4182364e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gilded Shadow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow-pack.c28a8beb49dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gilded Shadow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow-pack.eb110c5bab48-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gilded Shadow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/2-gilded-shadow-plain.afcaa05b297c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1485,8 +1485,8 @@ Passive: piglins do not target you while you sneak, and at the top level not at 
 ### Ash Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.d1cef211218d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.5dcc814c6fc6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.0078bd58d6c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ash Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover.6ead4c8c739c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ash Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover-pack.53d32ac547d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ash Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover-pack.efe2b4a873b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ash Cover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-stealth/3-ash-cover-plain.ab17ad3a765f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1513,8 +1513,8 @@ Nether leading Swords makes the **Bladed Ashwalker**. [Swap lead to Swords](/ada
 ### Ember Bleed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.c1dbdd4b2965-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.f451a1943fde-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.beea4ecd48c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ember Bleed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed.c31cb65396cf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ember Bleed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed-pack.95f2cace3159-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ember Bleed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed-pack.92ab49890183-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ember Bleed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/1-ember-bleed-plain.46d8de83e9be-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1542,8 +1542,8 @@ While burning, open a bleed with a critical sword strike. Its pulses ignite the 
 ### Skull Opener
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.2c15b823b902-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.def220524702-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.a4ba32b3775a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skull Opener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener.192f60fd9327-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Opener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener-pack.6b4bb7921887-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skull Opener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener-pack.39b9e3857909-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Opener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/2-skull-opener-plain.acfcd27155be-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1564,7 +1564,7 @@ Passive: when a wither skull you throw with Wither King (right-click with a with
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.0821546bacbc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.f04abe2dfec6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hot Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow.5ad33b0bb2fe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hot Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow-pack.e40ca961aa9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hot Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow-pack.f05effa23900-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hot Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-swords/3-hot-flow-plain.122c4a618111-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1591,8 +1591,8 @@ Nether leading Taming makes the **Wild Ashwalker**. [Swap lead to Taming](/adapt
 ### Hounds of Hell
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.619651a6308a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.6b18daa0e50d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.6af6c874c702-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hounds of Hell" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell.7614e471cb87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hounds of Hell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell-pack.3a7cff2171e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hounds of Hell, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell-pack.e6fb38612090-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hounds of Hell, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/1-hounds-of-hell-plain.038924cffff0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1612,8 +1612,8 @@ Passive: your pets near you take no fire, lava or magma damage, and their melee 
 ### Lava Leash
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.01e4c47e0348-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.da2f86df8528-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.e8a102b47802-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Leash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash.422963ec55f5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Leash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash-pack.629821d7f8c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Leash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash-pack.7ef9c2878c5c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Leash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/2-lava-leash-plain.05f98cef126e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1637,8 +1637,8 @@ Passive: while you stride across lava with Hellwalker (moving on lava pushes you
 ### Blast Cover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.fe5b5d601730-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.83f9dfd40a00-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.8ba19b5a5807-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blast Cover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover.529da148b0de-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blast Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover-pack.4ddb47ee0784-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blast Cover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover-pack.732bc0dd539f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blast Cover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-taming/3-blast-cover-plain.85ba4080ccf8-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1664,7 +1664,7 @@ Nether leading TragOul makes the **Sanguine Ashwalker**. [Swap lead to TragOul](
 ### Skull Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skull Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon.ee518f691473-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skull Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon.b869eef61aa1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skull Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon-pack.50479b11ac11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skull Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/1-skull-siphon-plain.1c3be124759d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1686,8 +1686,8 @@ Passive: damage from a wither skull you throw with Wither King (right-click with
 ### Burning Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.ffc33c86b278-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.b5b65dfb9e22-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.7a23907e9d72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon.70dd57016d87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burning Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon-pack.d1a5c6391dbf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burning Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon-pack.791b73d98dc3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burning Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/2-burning-siphon-plain.82ce3f7cad50-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1706,8 +1706,8 @@ Draw health from your attacks with Soul Siphon while in the Nether, under Fire R
 ### Hellfire Burial
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.7233189f83b2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.b8fb6ecc0c13-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.3bd4c30341e7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Burial" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial.028e8dafa38d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellfire Burial, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial-pack.ed4665c75319-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellfire Burial, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial-pack.d5e3d5072c38-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellfire Burial, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-tragoul/3-hellfire-burial-plain.c338ac3720a3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1736,8 +1736,8 @@ Nether leading Unarmed makes the **Iron-Fisted Ashwalker**. [Swap lead to Unarme
 ### Banked Embers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.cc4c9254485a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.70d2143d5736-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.d6ca72982355-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Banked Embers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers.a88b4e78b1a6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Banked Embers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers-pack.ca63e850589d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Banked Embers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers-pack.b29e1b7d9e98-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Banked Embers, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/1-banked-embers-plain.875c01f12fce-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1758,8 +1758,8 @@ Passive: while you stand in fire or lava, on a magma block or campfire, or are b
 ### Burning Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.b32a0556a735-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.51bbd2c55bfd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.2cd71a9b0c4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Burning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip.14450e90a999-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip-pack.975b4e90ceab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip-pack.8996d1a2444e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burning Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/2-burning-grip-plain.b24608f28d53-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1783,8 +1783,8 @@ How to use: While on fire, sneak and punch with no tool in either hand; keep sne
 ### Hellfire Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.3d6d4ade14bd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.6562794391e7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.aa308e4e8188-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley.4c86de4539b3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellfire Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley-pack.c8525510e37a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellfire Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley-pack.995c0d0089f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellfire Volley, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-unarmed/3-hellfire-volley-plain.7ffc9fd246f7-pov.webm" muted loop playsinline controls preload="none"></video>

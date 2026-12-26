@@ -32,8 +32,8 @@ Placements and breaks re-check `adapt.use` on every block.
 ### Silk-Touch Glass (`architect-glass`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.e6a2fd7d85d3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.93885a1695c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Silk-Touch Glass" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass.d37ee18e41b8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Silk-Touch Glass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass-pack.678018491129-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Silk-Touch Glass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/glass-plain.9d588b86c3c4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -51,7 +51,7 @@ Personal controls: Glass selection (All eligible glass/Clear glass and panes/Sta
 ### Magic Foundation (`architect-foundation`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.138349d60ab2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Magic Foundation" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation.8eb30c4481d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Magic Foundation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation-pack.4453f6a566fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Magic Foundation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/foundation-plain.fb1f51b5a607-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -73,8 +73,8 @@ Personal controls: Foundation control (Hold sneak/Tap sneak to start or stop); R
 ### Builder's Wand (`architect-placement`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.5597d659cf56-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.c45bafab6c6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Builder's Wand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement.d350e750998b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Builder's Wand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement-pack.323dbf40cd35-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Builder's Wand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/placement-plain.22641d1e327a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -95,8 +95,8 @@ Personal controls: Building control (Sneak to build/All eligible placements); Pl
 ### Redstone Remote (`architect-wireless-redstone`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.741e838d9ee7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.fe5782f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.5e19d900b9ae-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Redstone Remote" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone.4140c972a158-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Redstone Remote, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone-pack.d58632143dcb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Redstone Remote, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/wireless_redstone-plain.eae7a6d26dc1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -114,7 +114,7 @@ Personal controls: Require sneak to activate (on/off).
 ### Elevator (`architect-elevator`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.1750b42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.b6efc7919e62-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator.a3da4179a5ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator-pack.6a63efb6581f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/elevator-plain.ec5df3065fa0-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -135,8 +135,8 @@ Personal controls: Upward travel (on/off); Downward travel (on/off); Require sne
 ### Smart Shape (`architect-smart-shape`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.a59665458304-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.a0f831d1457a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Smart Shape" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape.6d76ad55ac94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smart Shape, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape-pack.d0f3685a5623-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smart Shape, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/smart_shape-plain.c4ff844c0ab5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -156,7 +156,7 @@ Personal controls: Block families (All eligible orientations/Facing blocks/Signs
 ### Scaffolder (`architect-scaffolder`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.54419a1dce96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.4d5c017d42cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.bb87723adb86-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scaffolder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder-pack.20a69cd7bc78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scaffolder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder-pack.d0c5548c50bb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -182,8 +182,8 @@ Personal controls: Scaffold control (Sneak-place/All eligible placements); Block
 ### Supply Line (`architect-supply-line`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.40315e06d8d4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.ca434d34377d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Supply Line" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line.06db4610623f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Supply Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line-pack.83d469a7c3e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Supply Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/supply_line-plain.76c3293ebb82-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -284,8 +284,8 @@ Personal controls: Guide color (Shape color/Aqua/Gold/Purple); Guide density (fu
 ### Mason's Eraser (`architect-demolition`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.69e1092f8833-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.dcfc3e96f767-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Mason&#x27;s Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition.1065e9dd6564-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mason&#x27;s Eraser, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition-pack.8e7ef2c980fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mason&#x27;s Eraser, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/demolition-plain.12efa517c7ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -310,8 +310,8 @@ Personal controls: Require sneaking (on/off); Block selection (All eligible bloc
 ### Stonecutter Savant (`architect-stonecutter-savant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.8928534e31ef-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.bd5631c7e449-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stonecutter Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant.2f285a6ce3d5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stonecutter Savant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant-pack.2d4a20146971-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stonecutter Savant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/stonecutter_savant-plain.ce820d31bacc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

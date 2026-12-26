@@ -21,7 +21,7 @@ Rift Blink holds three charges and deals you no damage. Each creature you pass t
 Open [Rift](/adapt/27-skill-rift) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Riftwalker for free. This permanently closes [mutations involving Rift](/adapt/mutation-abilities/rift).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Rift, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift.66b5cfeb9a0c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Rift, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift.9a6424d38183-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Rift, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift-pack.4da01452f57f-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Rift, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/rift-plain.60068cd3f7d3-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

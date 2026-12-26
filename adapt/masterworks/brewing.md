@@ -21,7 +21,7 @@ Hit a creature with a splash or lingering potion you brewed while a different br
 Open [Brewing](/adapt/15-skill-brewing) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Volatile Mix for free. This permanently closes [mutations involving Brewing](/adapt/mutation-abilities/brewing).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing.75d94780208c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing.4aabf0ee5dae-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing-pack.456d80e3376a-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Brewing, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/brewing-plain.9269c2e5e9fd-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -45,7 +45,7 @@ Splash potions of the six harmful brews leave a 3-block cloud for 4 seconds.
 ### Tonic Rack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tonic Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack.17e02613cb1a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tonic Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack.cc572dab763d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tonic Rack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack-pack.e56f2e56c292-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tonic Rack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/tonic_rack-plain.352c3a178a07-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

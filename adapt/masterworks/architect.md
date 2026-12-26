@@ -21,7 +21,7 @@ Draw a rectangle up to 16 by 16 with Chalk Line. Hold the block you want in your
 Open [Architect](/adapt/12-skill-architect) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Master Plan for free. This permanently closes [mutations involving Architect](/adapt/mutation-abilities/architect).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Architect, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect.6b39a627bc90-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Architect, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect.9050460222ff-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Architect, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect-pack.05b55cba0e52-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Architect, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/architect-plain.4b45706f0950-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -48,7 +48,7 @@ Your temporary scaffolds and foundations stay up to 300 seconds past their timer
 ### Site Stores
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Site Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/site_stores.dc334ecb74fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Site Stores" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/site_stores.c918e831d34b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Site Stores, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/site_stores-pack.689b70a9b461-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Site Stores, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/architect/site_stores-plain.920c66754876-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

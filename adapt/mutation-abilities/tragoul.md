@@ -102,7 +102,7 @@ TragOul leading Architect makes the **Stonewrought Bloodbinder**. [Swap lead to 
 ### Ossuary Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ossuary Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/1-ossuary-wall.422d13aa7dd3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ossuary Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/1-ossuary-wall.a91dc91f3175-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ossuary Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/1-ossuary-wall-pack.926dd87a49eb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ossuary Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/1-ossuary-wall-plain.0d6af95da26d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -137,7 +137,7 @@ How to use: Sneak + swap hands holding a block, aiming at a block.
 ### Blood Masonry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/2-blood-masonry.3a41ea748a59-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/2-blood-masonry.451183ad594e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/2-blood-masonry-pack.13ca5cff0f07-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Masonry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-architect/2-blood-masonry-plain.9cbfcf33d98d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -383,7 +383,7 @@ Passive: when a mob dies carrying a harmful potion effect you gave it, every suc
 ### Witch's Blood
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Witch&#x27;s Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-witchs-blood.24dc7aad4941-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Witch&#x27;s Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-witchs-blood.88c8c966083e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Witch&#x27;s Blood" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-witchs-blood.219dc77d86bb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Witch&#x27;s Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-witchs-blood-pack.36ce93e4f736-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Witch&#x27;s Blood, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/2-witchs-blood-pack.ae268f44a91b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -591,7 +591,7 @@ TragOul leading Discovery makes the **Wayfaring Bloodbinder**. [Swap lead to Dis
 ### Omen
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Omen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/1-omen.8a798d0e0180-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Omen" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/1-omen.f9ab897318f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Omen, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/1-omen-pack.00c29b0cafb4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Omen, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/1-omen-plain.5648e8f173d5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -689,7 +689,7 @@ Passive: each enchanted armor piece you wear makes Crimson Tide punish attackers
 ### Marrow Lapis
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Marrow Lapis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/2-marrow-lapis.dc2b235fc402-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Marrow Lapis" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/2-marrow-lapis.addf4232aff3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Marrow Lapis, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/2-marrow-lapis-pack.12a5fb0d92c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Marrow Lapis, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/2-marrow-lapis-plain.1c151556a7b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -752,7 +752,7 @@ Dig up a kill on soft ground for two to four extra Grave Digger rolls. Keep up t
 ### Buried Alive
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Buried Alive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive.34d34c64589a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Buried Alive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive.7899d3ecffd3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Buried Alive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive.4e0b9f382f86-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Buried Alive, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-pack.1b061aab6684-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Buried Alive, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-pack.121bfa02c022-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -773,8 +773,8 @@ Last Rites pulls you under soft ground. Stay in the refuge to recover up to half
 ### Grave Soil Siphon
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Soil Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon.861a6e430081-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grave Soil Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon.306aa1b60a21-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Soil Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon.008d462f8539-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Soil Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon.dbab457629ae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grave Soil Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon-pack.e699d6e45c1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grave Soil Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon-pack.f967ab8728cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grave Soil Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/3-grave-soil-siphon-plain.731cf2619a68-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1111,7 +1111,7 @@ Passive: when you kill a mob, a few hostile mobs around its body get Wither for 
 ### Wither Servants
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/2-wither-servants.c815b4304cb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wither Servants" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/2-wither-servants.af5a2a1ff308-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wither Servants, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/2-wither-servants-pack.213cb3e310da-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wither Servants, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/2-wither-servants-plain.82ee86ae251f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1130,8 +1130,8 @@ How to use: Sneak + right-click with bones in the Nether.
 ### Fed Flames
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.ad7669378de0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.741ddcd151b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.d04d02655498-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fed Flames" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames.a64494daa74e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fed Flames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames-pack.2328ed3fe511-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fed Flames, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames-pack.e96bbf55ad33-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fed Flames, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-nether/3-fed-flames-plain.f21b790c5876-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1158,8 +1158,8 @@ TragOul leading Pickaxes makes the **Deep Bloodbinder**. [Swap lead to Pickaxes]
 ### Bone Diggers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Diggers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers.7744b6aca7d2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Diggers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers.4aa289b6e862-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Diggers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers.1e2b471bb341-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Diggers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers.679ea088a87c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Diggers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers-pack.607c9b8ce6c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Diggers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers-pack.fa51a36b3aaf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Diggers, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/1-bone-diggers-plain.5c5766983eb6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1201,7 +1201,7 @@ Passive: while you have Resistance, such as the Resistance Eternal Pick builds a
 ### Cave In
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in.7a48728bf605-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in.bd6ed3fb7c16-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cave In" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in.d3870dda84b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cave In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in-pack.10e1fc23adf4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cave In, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-pickaxe/3-cave-in-pack.34f3e8a851bf-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1478,7 +1478,7 @@ Passive: your skeletal servants make no sound, and the first hit each one lands 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.3f0e3658920e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.d8ba4b783246-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Shroud" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud.0001c6aac65b-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grave Shroud, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud-pack.23bda77ba807-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grave Shroud, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-stealth/3-grave-shroud-plain.2ad8218ff8e6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1609,7 +1609,7 @@ Passive: each time Deathless spends a bone to soak up part of a hit (one bone pe
 ### Pain Shared Out
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.848a7da9245f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.565b8c5a4bd7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pain Shared Out" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out.a7e378730665-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pain Shared Out, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out-pack.54c071c10f54-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pain Shared Out, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/3-pain-shared-out-pack.30f9a2f0e0ca-observer.webm" muted loop playsinline controls preload="none"></video>

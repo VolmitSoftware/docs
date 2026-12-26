@@ -161,7 +161,7 @@ How to use: Sneak and press swap hands with a weapon or tool near your prey.
 ### Site Watch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Site Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch.3fd0dc0bf081-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Site Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch.fdfcb7e10f9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Site Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch.27c4e0f0e722-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Site Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch-pack.8b92f4dac0b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Site Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-architect/3-site-watch-pack.ac14b17c6541-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -333,8 +333,8 @@ Hits you stop with your shield set off Blood Frenzy as if they had landed, and a
 ### Snaring Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.9f5055e9095a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.bfeb3252284d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.075b615c2c6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Snaring Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall.855c0894cca1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snaring Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall-pack.6843365ec46b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Snaring Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall-pack.97a41eaf0cba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Snaring Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-blocking/3-snaring-wall-plain.ce023b8b5252-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -554,7 +554,7 @@ Passive: with Field Workshop, a few of the drops from each mob you kill are turn
 ### Lucky Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.0e6f0797ffa6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lucky Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft.f459c3d423c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lucky Craft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft-pack.12d3c8cadd5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lucky Craft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-crafting/2-lucky-craft-plain.df8710e2a5a3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -599,7 +599,7 @@ Hunter leading Discovery makes the **Wayfaring Predator**. [Swap lead to Discove
 ### Big Game Compass
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.db43675c1fa6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.1b7982279809-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.f0df7878d885-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.37849d286859-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.e1d7073955c5-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -735,7 +735,7 @@ Hunter leading Excavation makes the **Earthen Predator**. [Swap lead to Excavati
 ### Go to Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.72ae2dacd1e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.ed049aab44d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Go to Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground.4b78eac1d5b0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Go to Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground-pack.a423dae8c4ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Go to Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/1-go-to-ground-pack.afd576ffb0e6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -767,8 +767,8 @@ How to use: Sneak and dig the block under you with a shovel.
 ### Grit Blind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.4585832d77e2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.cb0812306422-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.a76d60784420-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grit Blind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind.add45c33d88d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grit Blind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind-pack.eb5fe8e8c102-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grit Blind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind-pack.694f21c6e921-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grit Blind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/2-grit-blind-plain.bb57a09b18dd-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -795,8 +795,8 @@ How to use: Dig soft ground with a shovel while a mob is in sight.
 ### Tripping Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.f8b274e616c0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.744650da5558-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.7391794bde81-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tripping Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground.ddf1f00f38e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tripping Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground-pack.e7bd0cd61e3f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tripping Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground-pack.6733a8bd782d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tripping Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-excavation/3-tripping-ground-plain.b5f6571a06f0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -925,8 +925,8 @@ When something hurts you with a plant within 8 blocks, bees burst out of the pla
 ### Bramble Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.4f5e3f88ca98-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.55e374112f8e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.e7cb813ac59d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bramble Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground.68aeb4fd3d3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bramble Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground-pack.45e054d07acc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bramble Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground-pack.02c5573c3a61-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bramble Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-herbalism/2-bramble-ground-plain.c3237fb8f288-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1063,8 +1063,8 @@ Hunter leading Nether makes the **Infernal Predator**. [Swap lead to Nether](/ad
 ### Fire Blooded
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.bd70e1445b53-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.906b587120bd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.6560dfaef0e6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fire Blooded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded.00bb7ffdcc4d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fire Blooded, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded-pack.3198b2789c67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fire Blooded, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded-pack.eba47b79dc80-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fire Blooded, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/1-fire-blooded-plain.8a36ec6a5319-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1083,8 +1083,8 @@ Strike a burning wild monster to start Blood Frenzy. Lava and magma also set it 
 ### Nether Trophies
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.678580482146-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.e4cbc4c8c568-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.c6250bc90e0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Nether Trophies" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies.3079bfb4c32f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Nether Trophies, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies-pack.b5db85af64f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Nether Trophies, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies-pack.3f260ba7d5c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Nether Trophies, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-nether/2-nether-trophies-plain.3cf983242d48-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1129,8 +1129,8 @@ Hunter leading Pickaxes makes the **Deep Predator**. [Swap lead to Pickaxes](/ad
 ### Spawner Hunt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.92283283ad3f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.371143ea2a18-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.6e85cc939b9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spawner Hunt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt.3a22cf38f57c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spawner Hunt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt-pack.8351ed4a9b51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spawner Hunt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt-pack.4a161ddc2e8b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spawner Hunt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/1-spawner-hunt-plain.899ff7386d88-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1172,7 +1172,7 @@ Passive: when the nearest mob on your blood trail is hidden from you behind a fe
 ### Hard Hide
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.6703e329dc6a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.cec2802ddfe5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hard Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide.ec454af9e197-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hard Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide-pack.022dee860e67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hard Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/3-hard-hide-pack.73ea8e170573-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1419,7 +1419,7 @@ Hunter leading Stealth makes the **Silent Predator**. [Swap lead to Stealth](/ad
 ### Ambush Instinct
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.38ad09cda6b5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.72d1c729ff36-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ambush Instinct" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct.cae4edee9bd8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ambush Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct-pack.e1fb3b35ae42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ambush Instinct, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-stealth/1-ambush-instinct-pack.e7eb66376b1e-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -55,7 +55,7 @@ Right-clicking air with an eye of ender or an ender pearl in the main hand grant
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.770334325af0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Remote Access" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access.472f2e306ac3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Remote Access, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-pack.11e4e55c0ed1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Remote Access, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/access-plain.073913a2c5c1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -70,7 +70,7 @@ Personal controls: Confirm unbinding (on/off); Confirm binding (on/off); Require
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.6975c9b1bee8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Easy Enderchest" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest.0e1b217ebdb4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Easy Enderchest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest-pack.be6dc2216f66-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Easy Enderchest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/enderchest-plain.f1eb8beb4453-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -186,8 +186,8 @@ Personal controls: Levitation cancellation (Press sneak/Automatic).
 ### Rift Visage (`rift-visage`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.5be5b5ca389e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.6120454dfd7c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.d76add4371c7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Visage" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage.a58424e72c83-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Visage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-pack.cde5d9e2a092-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Visage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-pack.269fd410c7d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Visage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/visage-plain.c5f08fe1e68b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -235,7 +235,7 @@ The health cost does not knock the affected player back.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.914eafa3e41c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Inflated Pocket Dimension" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension.20bc93d5ae80-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Inflated Pocket Dimension, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-pack.7fb92295e609-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Inflated Pocket Dimension, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/inflated_pocket_dimension-plain.90ef11276fb3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -346,7 +346,7 @@ Personal controls: Pearl rebound (on/off); Pearl damage reduction (on/off); Requ
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.d198c92e31f5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Conduit" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit.64cdd884f3e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Conduit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-pack.0303fcce009b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Conduit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/conduit-plain.f5ac185bf76e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

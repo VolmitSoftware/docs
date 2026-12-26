@@ -69,8 +69,8 @@ Left-click an elytra onto a chestplate, or the reverse, to merge them. One of th
 ### Chains of Mephistopheles (`blocking-chainarmorer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.edd02a76d6f0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.a8ed01caa432-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chains of Mephistopheles" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer.16af17c3febf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chains of Mephistopheles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer-pack.43baccce37d3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chains of Mephistopheles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/chainarmorer-plain.97fc5cfa200c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -82,8 +82,8 @@ Adds the four vanilla armor shapes as `blocking-chainarmorer-helmet`, `blocking-
 ### Craftable Saddle (`blocking-saddlecrafter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.b3ed5ec0d494-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.7fd728d6da9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Craftable Saddle" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter.2704b745912c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Craftable Saddle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter-pack.16722a476448-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Craftable Saddle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/saddlecrafter-plain.2c5bc2a008fb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -95,8 +95,8 @@ Adds `blocking-saddlecrafter`: five `LEATHER` shaped `I I` over `III`. `permanen
 ### Craftable Horse Armor (`blocking-horsearmorer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.014ed3e5b8e3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.494c8210e935-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Craftable Horse Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer.557af558dcf3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Craftable Horse Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer-pack.197347802b32-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Craftable Horse Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/horsearmorer-plain.48f9bcdf5a3b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -112,8 +112,8 @@ Adds `blocking-horsearmorerleather`, `blocking-horsearmoreriron`, `blocking-hors
 ### Counter Guard (`blocking-counter-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.3d55eab547e3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.1bd870013251-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Counter Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard.d93f078b9de1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Counter Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard-pack.19d1528935c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Counter Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/counter_guard-plain.ebddd1eedd62-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -298,8 +298,8 @@ A hit that lands while the shield is still coming up, or soon after it is up, ca
 ### Tempered Guard (`blocking-tempered-guard`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.46140284ef7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.1750b42-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.78716771935d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempered Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard.44a3ba7b0e20-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tempered Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard-pack.2e64d67c27ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tempered Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/tempered_guard-plain.a26a7c0f4a20-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -348,8 +348,8 @@ An axe swing that puts the shield on cooldown grants Resistance and removes part
 ### Phalanx Crafter (`blocking-phalanx-crafter`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.ab193bcdccf1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.42fdfad78146-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phalanx Crafter" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter.9ad53e511335-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Phalanx Crafter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter-pack.dedd778b07ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Phalanx Crafter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/phalanx_crafter-plain.9656cf28d40c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

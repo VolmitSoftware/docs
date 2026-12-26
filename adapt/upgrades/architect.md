@@ -25,7 +25,7 @@ Each Architect upgrade works through the originals it fuses. While you hold the 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.2bb872515c9e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Master Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder.cc5c9447f025-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Master Builder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-pack.aef3c252a000-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Master Builder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-master_builder-plain.e19833a0712f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -75,8 +75,8 @@ Personal controls: Chalk fill shape (Outline/Solid/Wall), Overcharge (On/Off).
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.46ed92b837f2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.cf2cc57fcc69-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skyhook" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook.7c09bf77d5e2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyhook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-pack.7076e7ab657a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skyhook, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-skyhook-plain.c1b8bdf4055f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -117,14 +117,14 @@ Personal controls: Gap between repeated stamps (None/1 block/2 blocks/4 blocks),
 **Overcharge**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-overcharge.00a88d825c31-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overcharge" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-overcharge.55135bf4f9c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overcharge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-overcharge-pack.d4a902e83543-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overcharge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-overcharge-plain.dc2d562ccadd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.f9155da700a5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.bf8fe36-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.cba8abba0692-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wrecking Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand.72a6db631bd0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wrecking Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-pack.b1e46d7d8781-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wrecking Hand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/upgrade-wrecking_hand-plain.98c138b8c239-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

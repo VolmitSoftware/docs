@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Pickaxes (see [Mutations](/ad
 ### Motherlode (`upgraded-pickaxe-motherlode`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.cd8a5d82d752-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.4f4f9712cce3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Motherlode" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode.0e8d5ecc14a9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Motherlode, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode-pack.5f5c1d7e0ed9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Motherlode, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-motherlode-pack.552896487bd3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -44,8 +44,8 @@ From level 2, a spawner mined while sneaking with a pickaxe without Silk Touch d
 ### Earthshaker (`upgraded-pickaxe-earthshaker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.df99f5bb08aa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.f4be0b022edf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.4291cea60354-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthshaker" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker.f28cf16f618b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthshaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker-pack.8784736bf0b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthshaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker-pack.098aa4e1f7f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earthshaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-earthshaker-plain.5738e1e795c9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -75,8 +75,8 @@ Earthshaker also unlocks Prospector's Charges, crafted shapeless from gunpowder,
 ### Eternal Pick (`upgraded-pickaxe-eternal-pick`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.1cf4df4980f6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.bd99ef377f4a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.6c516318431a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Eternal Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick.9d0dc185c1e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Eternal Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick-pack.dfc8d5289872-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Eternal Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick-pack.b2a7bf46cce2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Eternal Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/pickaxe/upgrade-eternal_pick-plain.7dee75b8422c-pov.webm" muted loop playsinline controls preload="none"></video>

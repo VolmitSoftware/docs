@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Discovery (see [Mutations](/a
 ### Omniscience (`upgraded-discovery-omniscience`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.795fa139fd23-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.01a0d4c2c760-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Omniscience" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience.7d36c1bfc922-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Omniscience, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience-pack.b40a268d17ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Omniscience, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-omniscience-plain.fbfcbfc71531-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -93,7 +93,7 @@ At every level it also runs World Armor at level 3 and Better Mending at level 6
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.4433fbf3b981-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Explorer&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck.e9a7197e3bb2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Explorer&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-pack.72ee08792d4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Explorer&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/upgrade-explorers_luck-plain.bf616d424c04-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

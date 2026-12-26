@@ -29,7 +29,7 @@ Every adaptation has an Enabled control at the bottom of its level screen. Perso
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.2ec48f7fceb9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Organic Oxygen Tank" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen.67b8de7cda89-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Organic Oxygen Tank, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen-pack.b6f457756972-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Organic Oxygen Tank, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/oxygen-plain.cbfcae87c2a9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -47,7 +47,7 @@ Passive oxygen bonus is `level * airPerLevelTics / 75`, clamped to 1, and 1 is a
 ### Dolphin's Grace (`seaborne-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.43c8808eca7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.d109d0f4c476-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Dolphin&#x27;s Grace" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed.bf0a2225161b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dolphin&#x27;s Grace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed-pack.212ca0cdf788-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dolphin&#x27;s Grace, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/speed-plain.072f5a6d69df-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -68,8 +68,8 @@ Water movement efficiency is `level / maxLevel`, capped at 1, and sprint-swimmin
 ### Fisher's Fantasy (`seaborne-fishers-fantasy`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.17bf69a58b17-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.95c736798d98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fisher&#x27;s Fantasy" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy.4b0eef23c27d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fisher&#x27;s Fantasy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy-pack.711d933315aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fisher&#x27;s Fantasy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fishers_fantasy-plain.b8c18b8c71e1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -91,8 +91,8 @@ Each committed fish catch makes one roll, with chance interpolated from `bonusCh
 ### Turtle Miner (`seaborne-turtles-mining-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.4b217c0b938a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.82ab51b26663-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turtle Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed.4ed63ba04f99-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Turtle Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed-pack.4f9192f84853-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Turtle Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/turtles_mining_speed-plain.a1f3afbb9ea6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -117,8 +117,8 @@ Personal controls: Compensate floating penalty (on/off).
 ### Tidecaller (`seaborne-tidecaller`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.e62d1bac1b12-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.35a59b2b90f6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.42f9a590e8e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidecaller" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller.1e148584ab83-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller-pack.e3a4405b487b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tidecaller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller-pack.932bf87e8cc8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidecaller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/tidecaller-plain.c1d78893fa9f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -192,8 +192,8 @@ While the player is wet (in water, swimming, or in rain that falls on them), the
 ### Coral Gardener (`seaborne-coral-gardener`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.e3427b982ddb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.307d94a8d491-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Coral Gardener" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener.4a47e60f2248-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Coral Gardener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener-pack.31d1f879c809-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Coral Gardener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/coral_gardener-plain.8e129b7ec12f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -216,8 +216,8 @@ Personal controls: Preserve placed coral (on/off); Bonemeal coral growth (on/off
 ### Deep Salvager (`seaborne-deep-salvager`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.c797cef5500d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.0ebf8a9499e1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Salvager" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager.372c61efd679-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Salvager, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager-pack.477ac5712782-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Salvager, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/deep_salvager-plain.8ba3203cd17c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -241,7 +241,7 @@ Personal controls: Container outlines (on/off); Outlined containers (All treasur
 ### Ink Veil (`seaborne-ink-veil`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.9c1b0976f336-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.b010dbd50e05-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ink Veil" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil.16567f5d824a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ink Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil-pack.e970f590cc18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ink Veil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/ink_veil-pack.3bafb014bdc6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -272,8 +272,8 @@ Personal controls: Own ink density (full/half/quarter). Own ink density changes 
 ### Trident Mastery (`seaborne-trident-mastery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.f2292bf7f7d2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.cf92a9a5ca94-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trident Mastery" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery.778ba8997902-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trident Mastery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery-pack.987280066e7e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trident Mastery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/trident_mastery-plain.1be96aa647cf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -298,8 +298,8 @@ Personal controls: Trident recall (on/off).
 ### Fish Whisperer (`seaborne-fish-whisperer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.61f60ebe699d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.80ba9afcee14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fish Whisperer" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer.3e4c56f2e50b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fish Whisperer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer-pack.141289a783b8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fish Whisperer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/fish_whisperer-plain.f2e18c8225e4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -324,7 +324,7 @@ Personal controls: Attract fish (on/off); Animal combat assistance (on/off); Fis
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.530ec58317d7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hydro Jet" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet.89adcbf6916c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hydro Jet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet-pack.55a2d7e0f75e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hydro Jet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/hydro_jet-plain.be1f9f2b77f2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -352,7 +352,7 @@ Personal controls: Jet gesture (Single sneak/Double sneak); Food reserve (No res
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.7b1900f91c67-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.072271542e4a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brine Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin-pack.b65be7532b36-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brine Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin-plain.c0d9e4824c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -406,7 +406,7 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.a97da1ee4ce2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.8f8c69f4fbea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rain-Fed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed-pack.14954dfde717-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rain-Fed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed-plain.0538ee6749ac-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

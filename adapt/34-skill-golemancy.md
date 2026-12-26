@@ -32,7 +32,7 @@ Every core, rune and Masterwork Heart names the golem bodies it fits in its tool
 ## Items and crafting
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crafting Golemancy items" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-crafting-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Crafting Golemancy items" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-crafting.1e255b389ee0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Crafting Golemancy items" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-crafting-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -124,7 +124,7 @@ Setting golem status labels to hidden in the Animus Binding settings (`status-la
 ### Golem GUI
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem GUI tour" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-golem-gui-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem GUI tour" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-golem-gui.4e2b61b573fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem GUI tour" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-golem-gui-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -164,7 +164,7 @@ A golem whose home chest holds no suitable tool, or that has no home chest, skip
 ### Golem roster
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem roster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-roster-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem roster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-roster.ee792f2a8751-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem roster" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-roster-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -282,7 +282,7 @@ A material name never matches a Golemancy item made from that material, so a Mas
 ## Player preferences
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Player preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-preferences-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Player preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-preferences.92bf7f215bc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Player preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-preferences-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -391,13 +391,13 @@ A Companion golem, bound with a Blank Animus Core, follows you by default. Its G
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving.67990c5f7a83-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Node Weaving" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving.558adde1136a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Node Weaving, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving-pack.973b01a42578-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Node Weaving, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/node_weaving-plain.42a955231f51-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Node clicks" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-node-config-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Node clicks" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-node-config.c90f61a6b4c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Node clicks" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golemancy-node-config-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -590,7 +590,7 @@ Bound copper golems never turn into statues as they oxidize. Each oxidation stag
 ### Iron Frame (`golem-iron-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.76906f1f85ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame.b68b4e3ff738-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Iron Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame-pack.4c90298264a3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Iron Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/iron_frame-plain.a07416cae7bd-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -636,7 +636,7 @@ While you are online, anyone who repairs one of your bound iron golems with an i
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.4ac0c8983e76-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame.17ddd7b9c95b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame-pack.c04942a7c301-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/bone_frame-plain.b75b1f70e9da-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -683,7 +683,7 @@ A bone golem works like your other bound golems, with these differences:
 ### Guardian Core (`golem-guardian-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.712a3d3ce14c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.4f5de16d26c8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guardian Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core-pack.8e70f2f4d368-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Guardian Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core-plain.7818a707e0ce-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -939,8 +939,8 @@ Each felled log or stem pays `workXpPerLog` work XP, as described in Earning XP;
 ### Breaker Core (`golem-breaker-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breaker Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core.fe8822c0fe67-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Breaker Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core.9db47540b54f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breaker Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core.3edf3df6c275-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Breaker Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core.cd00cfbd251f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breaker Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core-pack.fd10ff321bf2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breaker Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core-pack.9857d6a3b393-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breaker Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/breaker_core-plain.f33471bdb2f7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1068,7 +1068,7 @@ A Rancher delivers what it carries to a Deposit Node or its home chest like any 
 ### Sorter Core (`golem-sorter-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.496336606a32-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.fed42b0e8653-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sorter Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core.8fefe4f5a6c5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sorter Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core-pack.be2027d0b29e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sorter Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/sorter_core-pack.9a8d1a6a164d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1230,7 +1230,7 @@ Each catch pays `workXpPerCatch` work XP, as described in Earning XP, including 
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runic Augments" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-runic-augments-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runic Augments" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-runic-augments.619294ae0cf4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Runic Augments" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-runic-augments-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1413,7 +1413,7 @@ A signal reaches your awake golems within your level's `radiusByLevel` blocks of
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.2dbec08f315d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.210da1a6f937-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending-pack.eb2ea9f89a48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending-plain.e02c39487953-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1538,7 +1538,7 @@ Shift-right-click a packed golem in the Roster GUI to release it for good. Its D
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-masterwork-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-masterwork.1e9049da0cde-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/golem-masterwork-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

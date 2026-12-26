@@ -556,8 +556,8 @@ Axes leading Discovery makes the **Wayfaring Reaver**. [Swap lead to Discovery](
 ### Weak Grain
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.087173a7ab9d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.583a89727145-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.30682e6338fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Weak Grain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain.2e375f4c24b1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Weak Grain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain-pack.1fcce1c2a63b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Weak Grain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain-pack.4059f369d46b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Weak Grain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/1-weak-grain-plain.979a7a55393f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -582,8 +582,8 @@ How to use: Hit a creature you have Field Notes on with an axe, by swing or arc,
 ### Long Look
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.7846d65c17c6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.c4d080cddff2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.981cfa7b1f6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Look" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look.126f673f9d06-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Look, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look-pack.acec566e0299-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Long Look, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look-pack.47740dd37874-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Look, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/2-long-look-plain.56b391d57c23-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -609,8 +609,8 @@ How to use: Throw your axe with Worldsplitter and let it land.
 ### Hackles
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.a1c07f481d3f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.d724f0e40870-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.5c12680f9b32-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hackles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles.9d0a3d25ba4e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hackles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles-pack.6d4713585f17-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hackles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles-pack.ce8f77d3c4c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hackles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-discovery/3-hackles-plain.e3fa55709fe6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -671,7 +671,7 @@ How to use: Hit a creature with an axe, or land a Worldsplitter throw, with more
 ### Spellbark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spellbark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark.040214a342bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spellbark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark.773a1bf81b9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spellbark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark.6f965c4fac44-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spellbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark-pack.cd592f8157f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spellbark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/2-spellbark-pack.bea8cdfb153b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -695,8 +695,8 @@ How to use: Take a hit with an axe in hand and no Bark Hide left.
 ### Inscribed Ground
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.12cffef8a5f3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.c8b801d9ffac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.ee816819c03f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Inscribed Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground.74ad271da8e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Inscribed Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground-pack.884a0c1010d2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Inscribed Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground-pack.92b0636e3989-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Inscribed Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-enchanting/3-inscribed-ground-plain.a83a6141478e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1015,7 +1015,7 @@ Axes leading Hunter makes the **Feral Reaver**. [Swap lead to Hunter](/adapt/mut
 ### Blood Up
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.3a641bdc73c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.f32fb495e932-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blood Up" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up.5f2a58e70aa4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up-pack.d57b707d181a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Up, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/1-blood-up-pack.fe0edcc68adc-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1274,8 +1274,8 @@ Axes leading Pickaxes makes the **Deep Reaver**. [Swap lead to Pickaxes](/adapt/
 ### Floor Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.eeecdd9484a6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.332292478b56-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.e4f5d837cfc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Floor Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker.f10f06dbc583-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Floor Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker-pack.63117f86f64f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Floor Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker-pack.83bea5ad458f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Floor Breaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-pickaxe/1-floor-breaker-plain.a72542e5286d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1513,8 +1513,8 @@ A thrown axe returns faster when wet. In rain the impact calls lightning. Nearby
 ### Jet Cleave
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.dd65a01643ca-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.c179fa73cdda-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.4a9a28954306-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Jet Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave.78532ef53e13-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Jet Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave-pack.51831aea4c56-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Jet Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave-pack.f428b9a868aa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Jet Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-seaborne/2-jet-cleave-plain.34441c4bd916-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1589,7 +1589,7 @@ Passive: when an axe you throw with Worldsplitter (left-click the air with an ax
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.1076b23821af-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.370e02044d91-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Leaf Curtain" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain.9f60f31cd3e8-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leaf Curtain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain-pack.936392e57a1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Leaf Curtain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-stealth/2-leaf-curtain-plain.0b85d3965cd9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

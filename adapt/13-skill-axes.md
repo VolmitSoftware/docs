@@ -104,7 +104,7 @@ Sneak and right-click a log with a main-hand axe to remove the top log of the co
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Axe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory.85a3056dfd86-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Axe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Axe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory.dabce2742ad2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Axe Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory-pack.2659abc0e61c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Axe Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/drop_to_inventory-plain.eb760b377645-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -116,7 +116,7 @@ Logs and leaves broken with an axe go into the inventory. Drops blocked by prote
 ### Leaf-Miner (`axe-leaf-veinminer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leaf-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer.4de0f57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Leaf-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer.35a7cd48d20a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Leaf-Miner" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer.87685eed7362-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leaf-Miner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer-pack.5df68e7a20f4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Leaf-Miner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/leaf_veinminer-plain.1c605d9e7d19-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -179,8 +179,8 @@ Sneak-break a log or wood block with a main-hand axe to break matching blocks in
 ### Lucy's Log-Swapper (`axe-logswap`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.9bbe65cf0e89-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.4de0f57-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.9280c9838d18-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Lucy&#x27;s Log-Swapper" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap.374b89ca7a2a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap-pack.20d57fa97e57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lucy&#x27;s Log-Swapper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/logswap-plain.db1e16564638-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -193,7 +193,7 @@ Shapeless crafting turns eight logs of one type plus one sapling into eight logs
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Throwing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe.f932cab7a67d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Throwing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Throwing Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe.b4edc8cfde89-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Throwing Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe-pack.61997688e757-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Throwing Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/throwing_axe-plain.0ea44e85b67d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -224,7 +224,7 @@ Left-click air with a main-hand axe to throw it. The axe leaves the inventory, a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder.4817b4cc2b64-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder.de296f033f97-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder-pack.65eb0a64bd5a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/sunder-plain.205fa3ec1f4b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -248,7 +248,7 @@ Each axe hit strips armor and a share of armor toughness, stacking up to the cap
 ### Cleave (`axe-cleave`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave.1750b42-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave.ee1d8bcf51e8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave.d232da9a6264-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave-pack.be34d666a4e9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/cleave-plain.00f50a49aa84-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -276,7 +276,7 @@ An axe hit also damages other living entities in a forward cone. Armor stands ar
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bark Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide.145050c20757-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Bark Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide.1750b42-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Bark Hide" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide.c7f3084b0288-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bark Hide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide-pack.8627dcd90c63-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bark Hide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/bark_hide-plain.9b4c4e3ea6e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -297,7 +297,7 @@ Each log broken with an axe adds one absorption stack. One stack is 4 absorption
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shield Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter.118b751d4e57-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Shield Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter.c2a5cbb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Shield Splitter" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter.e3a223c28e23-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shield Splitter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter-pack.62d936b047e6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shield Splitter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/shield_splitter-plain.5b2d6d1e5157-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>

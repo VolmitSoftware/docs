@@ -56,7 +56,7 @@ Pet presets are all supported pets, wolves, cats, or equines (horses, donkeys, m
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.04bd0db29983-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tame Health" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health.ff533dda4c26-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Health, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health-pack.1b18815d7f5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tame Health, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/health-plain.90bec7f8f5fa-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -77,7 +77,7 @@ While you are online, every animal you own gets the max-health scalar.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.779c48f8bc66-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.7847cca-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.15c3d626450d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Damage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage-pack.1154bda440cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tame Damage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage-plain.988c82cd654a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -238,7 +238,7 @@ While you ride a horse-type mount (horses, donkeys, mules, and llamas), a stride
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.fcb981687848-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.0f03b460bb53-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch-pack.1c2f7e63789f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch-plain.272815e72729-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -346,7 +346,7 @@ Taming or breeding an animal permanently applies the bias as a scalar on movemen
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.c232662135d4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wild Empathy" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy.ebafd16b6001-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wild Empathy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy-pack.87bac8934175-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wild Empathy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/wild_empathy-plain.f5dbe2b523cb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

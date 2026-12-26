@@ -23,7 +23,7 @@ For bonuses on crafted tools and armor, see the Masterwork adaptation in [Crafti
 Open [Crafting](/adapt/17-skill-crafting) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Workshop for free. This permanently closes [mutations involving Crafting](/adapt/mutation-abilities/crafting).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting.50b84a453e7a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting.2e736507157c-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting-pack.cd27f112c8bc-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Crafting, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/crafting-plain.5403e36a6cdb-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -35,7 +35,7 @@ Each mastery costs **20 Crafting knowledge**. Its learned members share one powe
 ### Production Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Production Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/production_line.8ed8ec0b1b14-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Production Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/production_line.bf5f2e16964f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Production Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/production_line-pack.edda6e3aed42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Production Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/production_line-plain.029f29969c86-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -47,7 +47,7 @@ Shift-click a stack into a furnace to split it across up to three touching furna
 ### Field Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/field_kit.36fc3e9597f4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/field_kit.e557cd47aadf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Kit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/field_kit-pack.9d509dc02520-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Kit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/crafting/field_kit-plain.9d967153e646-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -513,7 +513,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.782c66dfac2a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.5f49efa83bc3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours.71b831d33524-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiet Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-pack.b482e54e4f9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quiet Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-pack.88fa4ad9a068-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quiet Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-chronos/3-quiet-hours-plain.2b78228a9e84-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -620,7 +620,7 @@ Unarmed leading Discovery makes the **Wayfaring Brawler**. [Swap lead to Discove
 ### Knocking Fist
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.5a0cf041a614-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Knocking Fist" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist.d37a7abb3808-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knocking Fist, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist-pack.a48c72df5745-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Knocking Fist, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/1-knocking-fist-plain.ae2be9d8f476-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -661,7 +661,7 @@ Passive: when you start to Meditate (sneak and stand still with both hands empty
 ### Sifting Fists
 
 <div class="adapt-demo">
-<video aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.c4510b1cd351-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.645e953219fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sifting Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists.0abb9fd2d4d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Sifting Fists turns sand into bricks on a successful sift and leaves sand on a miss, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-pack.63e80628fe7c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sifting Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-discovery/3-sifting-fists-pack.82ac08428b1a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1176,8 +1176,8 @@ Passive: once your Unbroken Combo (each hit without a melee weapon adds a stack)
 ### Rock Breaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.b147a12be902-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.9f41520733b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.8fb48b9d8280-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rock Breaker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker.64bcd952b3a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rock Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-pack.ffd11fd80f1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rock Breaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-pack.eca7c49d9127-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rock Breaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-nether/2-rock-breaker-plain.9ec82f3103f4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1223,8 +1223,8 @@ Unarmed leading Pickaxes makes the **Deep Brawler**. [Swap lead to Pickaxes](/ad
 ### Knuckle Chisel
 
 <div class="adapt-demo">
-<video aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.85433c7dddc0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.0f84313334e4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.c611c658528a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knuckle Chisel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel.b5fd3ebd3910-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-pack.85bb3ad99bfb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Knuckle Chisel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-pack.f0ce7622c58f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Knuckle Chisel gives one diamond across two bare-handed punches on the same ore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/1-knuckle-chisel-plain.4358b67784e5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1267,8 +1267,8 @@ Passive: when a mob or player you throw with Seismic Throw hits a wall of stone,
 ### Quarry Rest
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.1b17aef2f10f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.91bc0ff1d0f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.c41963631692-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quarry Rest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest.6141dbff3c18-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quarry Rest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-pack.7f0fdf009ef5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quarry Rest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-pack.67fb88e91bbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quarry Rest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-pickaxe/3-quarry-rest-plain.333f2b015ea9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1319,7 +1319,7 @@ Passive: a mob or player you throw with Seismic Throw (sneak and punch to grab i
 ### Arrow Catch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.77bb996cce44-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.6747da4e05cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch.8069521d0924-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-pack.ce4f509f5a95-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrow Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-ranged/2-arrow-catch-pack.f769aec4a9f6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1441,8 +1441,8 @@ Unarmed leading Seaborne makes the **Tidal Brawler**. [Swap lead to Seaborne](/a
 ### Drowning Grip
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.f2ff529c7c54-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.b13ad7a3c0a0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.8ed2e51d8837-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Drowning Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip.c1badf7af8d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drowning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-pack.5eec67261697-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Drowning Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-pack.23b4ca8e3d05-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drowning Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/1-drowning-grip-plain.212962d86605-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1463,7 +1463,7 @@ Grapple a submerged creature to pull it under and take its remaining air for you
 ### Tidal Clap
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tidal Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap.cce0373ce61c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tidal Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap.b7251c21cb9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidal Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap-pack.c9ffeb6bd46f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidal Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/2-tidal-clap-plain.41db54b1c059-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1488,7 +1488,7 @@ Sneak and punch the air or a block, with no tool in either hand, while you are i
 ### Breath Taken
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Breath Taken" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken.b07c1ca79c2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Breath Taken" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken.c831f8b089d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breath Taken, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken-pack.9fdc1b6299e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Breath Taken, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-seaborne/3-breath-taken-plain.6d649fae6888-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1696,7 +1696,7 @@ Passive: when you throw a mob or player with Seismic Throw (sneak and punch to g
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.4ef832b94fd0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.7b6c87b0e711-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pack Second Wind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind.51643428604c-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Second Wind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind-pack.a76db90c287f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Second Wind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-taming/3-pack-second-wind-plain.f35e8d1d793c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

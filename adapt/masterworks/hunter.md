@@ -21,7 +21,7 @@ Each hit you take raises your Struck boons by one level for eight seconds, up to
 Open [Hunter](/adapt/22-skill-hunter) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Bloodrush for free. This permanently closes [mutations involving Hunter](/adapt/mutation-abilities/hunter).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.fecef8c31b8f-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter.efa1b33ea706-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter-pack.4f132d4ec590-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Hunter, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/hunter-plain.ba15e8be91d5-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

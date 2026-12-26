@@ -21,7 +21,7 @@ Sneak with empty hands to block half the damage from the front. Start sneaking i
 Open [Unarmed](/adapt/33-skill-unarmed) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Iron Body for free. This permanently closes [mutations involving Unarmed](/adapt/mutation-abilities/unarmed).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.5989fd62bfd0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed.58120845aceb-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed-pack.29ccbb4e787e-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Unarmed, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/unarmed-plain.8eb840da4210-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

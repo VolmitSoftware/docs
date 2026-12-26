@@ -16,8 +16,8 @@ Grand Artisan and Field Workshop work through the originals they fuse, and Unmak
 ### Grand Artisan (`upgraded-crafting-grand-artisan`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.27a3fdd84ca2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.78bd0623b1f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grand Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan.224f5802d9e4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grand Artisan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan-pack.268922b02ed6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grand Artisan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-grand_artisan-plain.3c80338c1d02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -45,8 +45,8 @@ Personal controls: enable switch; `reforge-lock` keeps nothing, the durability b
 ### Unmaker (`upgraded-crafting-unmaker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.d9d26bf2e7b7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.23c3bb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.06092d2f5e10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unmaker" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker.08d3410261cc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unmaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker-pack.0f7f974be3eb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unmaker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-unmaker-plain.b2acc37191f6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -67,8 +67,8 @@ Personal controls: enable switch; `materials` limits compacting to all, minerals
 ### Field Workshop (`upgraded-crafting-field-workshop`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.9d2af3dc0550-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.ccad0e1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.7e9e7375e774-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Workshop" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop.8f2e8316e3b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Workshop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop-pack.c262890db1c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Workshop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/crafting/upgrade-field_workshop-plain.8d2d748e4808-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

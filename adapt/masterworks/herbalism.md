@@ -21,7 +21,7 @@ Break a ripe crop with a hoe to harvest up to 128 connected ripe crops of the sa
 Open [Herbalism](/adapt/21-skill-herbalism) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Harvest Moon for free. This permanently closes [mutations involving Herbalism](/adapt/mutation-abilities/herbalism).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism.ec15ce52e9f7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism.13997a41e237-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism-pack.9dde70deded6-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Herbalism, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/herbalism-plain.031441034adc-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

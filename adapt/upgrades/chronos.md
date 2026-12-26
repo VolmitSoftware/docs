@@ -54,7 +54,7 @@ Personal controls: Death-save priority (First/Normal/Last); Clock sounds (on/off
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.69126a4c152f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.3fe5048-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Time Lord" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord.bc0522b06ca4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Time Lord, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord-pack.732856b9e8e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Time Lord, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/upgrade-time_lord-plain.0b75095fc97b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

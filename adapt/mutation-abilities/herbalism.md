@@ -146,8 +146,8 @@ How to use: Copy and stamp with a Mason's Template as usual. Logs you lack cost 
 ### Overgrowth
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.549bf00dbb40-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.1560e4bd07d1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.0789ef13a247-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overgrowth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth.0fb069dfcebc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-pack.e30efcec0695-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Overgrowth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-pack.c0a5710a43f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overgrowth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-architect/2-overgrowth-plain.c113346b93fe-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -280,7 +280,7 @@ How to use: Right-click a log, melon, pumpkin, sugar cane, bamboo, cactus or rip
 ### Honeyed Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Honeyed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge.e15a1ba08308-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Honeyed Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge.0027d5a418dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Honeyed Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge-pack.ed83986a88aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Honeyed Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-axes/3-honeyed-edge-plain.1177130266f7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -413,7 +413,7 @@ Herbalism leading Brewing makes the **Distilled Warden**. [Swap lead to Brewing]
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.8c2fc09d11cc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.fb1196fa68b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Meal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal.65e83a96221b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steeped Meal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-pack.267f51d9cd53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steeped Meal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-pack.e988dc5bc434-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steeped Meal, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-brewing/1-steeped-meal-plain.0199b365fc44-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -507,8 +507,8 @@ Herbalism leading Chronos makes the **Timeless Warden**. [Swap lead to Chronos](
 ### Sap Clock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.4570a1253649-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.309c84d3f30f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.87838e1a1e6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Sap Clock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock.2c2e76d4187b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sap Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-pack.733d15c56f1a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sap Clock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-pack.1c7df4d82f7e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sap Clock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/1-sap-clock-plain.ec8cef6c6819-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -534,8 +534,8 @@ Monsters inside your growth aura move, attack and shoot slower.
 ### Autumn Fuse
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.3b7510b90195-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.22b3d8a831a5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.3f1b03d518a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Autumn Fuse" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse.5c5c92fd53eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Autumn Fuse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-pack.af56806c3de5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Autumn Fuse, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-pack.b3629c698fba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Autumn Fuse, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-chronos/2-autumn-fuse-plain.9f1b5533118c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -616,7 +616,7 @@ How to use: Put eight arrows around the crop at a crafting table. With Field Wor
 ### Herbal Temper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbal Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper.67c173476453-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Herbal Temper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper.7dfc6aefa644-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbal Temper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper-pack.f1c504039e5d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbal Temper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/2-herbal-temper-plain.18c788c84397-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -639,7 +639,7 @@ How to use: Reforge at a smithing table with Grand Artisan, eight of a temper cr
 ### Green Poultice
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Green Poultice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice.6affa1eb2ec1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Green Poultice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice.ef79f15c35dc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Green Poultice" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice.97e8759863e1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Green Poultice, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-pack.1870cbde3ea3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Green Poultice, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-crafting/3-green-poultice-pack.f2da46103991-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -847,7 +847,7 @@ Herbalism leading Excavation makes the **Earthen Warden**. [Swap lead to Excavat
 ### Earthen Gut
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut.baa1887929e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthen Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut.1e732b1d7695-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthen Gut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut.b99fee69559e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthen Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-pack.9483045fba04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthen Gut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/1-earthen-gut-pack.746280ef65a6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -907,7 +907,7 @@ How to use: Dig natural earth with a shovel while a hostile is in Clod Hurler's 
 ### Rootway
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rootway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway.59b7b531c954-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rootway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway.05d5d3ac59c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rootway" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway.01f99f51bff8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rootway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway-pack.95e521cf6b23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rootway, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-excavation/3-rootway-pack.5b997be438c9-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1033,8 +1033,8 @@ Herbalism leading Hunter makes the **Feral Warden**. [Swap lead to Hunter](/adap
 ### Wild Vigor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.be36e6215f0b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.fc789f562f78-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.8f40f0ef2996-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wild Vigor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor.3afc4933bc23-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wild Vigor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-pack.6e05ce7b7af8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wild Vigor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-pack.e141f3307779-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wild Vigor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-hunter/1-wild-vigor-plain.058beeb5f8a3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1287,8 +1287,8 @@ Herbalism leading Pickaxes makes the **Deep Warden**. [Swap lead to Pickaxes](/a
 ### Cave Garden
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.c967b0bb576d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.c321b974840b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.a213ea9503c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Cave Garden" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden.c1347bf52702-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cave Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-pack.41e089b4c106-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cave Garden, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-pack.43852335e243-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cave Garden, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/1-cave-garden-plain.b9cbe8f103c2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1328,8 +1328,8 @@ Sneak and place a moss block on stone, deepslate, tuff, andesite, diorite or gra
 ### Miner's Lunch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Miner's Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.c8be52c782b6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Miner&#x27;s Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.b09d4da118b9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Miner's Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.8ce2ef1a2f8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Miner&#x27;s Lunch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch.6efc36c8ba26-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Miner's Lunch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-pack.725dc2df7d71-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Miner&#x27;s Lunch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-pack.5170fb5b59dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Miner's Lunch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-pickaxe/3-miners-lunch-plain.c910dd7090d4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1584,7 +1584,7 @@ When a mob locks on to you while you sneak, bees rise from the plants around you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.e8afca87cff9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.b4472374bfe9-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quiet Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest.39701eaa3718-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quiet Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest-pack.f2064621793f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quiet Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/2-quiet-harvest-plain.9730ee859186-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1602,7 +1602,7 @@ While invisible from Umbral Form or a potion, sneak and right-click a ripe crop 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.ee1621597b11-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.138d7873d9f5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Night Snack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack.73c1eceed49b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Night Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-pack.39d3f1ffbbca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Night Snack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-pack.f4b1e1e81a86-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Night Snack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/herbalism-stealth/3-night-snack-plain.9996db305600-pov.webm" muted loop playsinline controls preload="none"></video>

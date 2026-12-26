@@ -36,7 +36,7 @@ Registered Adapt recipes are included in the walk. The value cache is `plugins/A
 **Browsing recipes and tools**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Browsing recipes and tools" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/recipes-tools.099bf4018d11-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Browsing recipes and tools" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/recipes-tools.9554d8fe00b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Browsing recipes and tools, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/recipes-tools-pack.dbb52c8f2e42-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Browsing recipes and tools, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/recipes-tools-plain.1df3fb2ce69d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -14,7 +14,7 @@ These upgrades are available only after you mutate Seaborne (see [Mutations](/ad
 ### Leviathan (`upgraded-seaborne-leviathan`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.206d3c9f93c6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.b133f01957f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Leviathan" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan.755c50a33444-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.4c28b0e0ea91-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leviathan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-leviathan-pack.0adeb5ee9942-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -61,7 +61,7 @@ The effects are yours alone; other players in the water get nothing from your sh
 ### Maelstrom (`upgraded-seaborne-maelstrom`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.055aa5aa5283-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.fee1a515a0f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.77d46b459411-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.61338e7c5569-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.7b582383d792-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -106,8 +106,8 @@ Trident hits, thrown or melee, deal 43%, 57% or 70% more damage, and each hit on
 ### Deep Fortune (`upgraded-seaborne-deep-fortune`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.8bf7fae4c8b3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.34c8d0389edb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Fortune" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune.5c67044b4e18-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Fortune, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune-pack.5e7752ce1ff3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Fortune, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-deep_fortune-plain.10ec71d2d216-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -39,7 +39,7 @@ While you sneak and no living creature within 16 blocks can see you, you turn in
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.135bc0dab25d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.c480a7577bcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Death Mark" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark.57b1f5fb8566-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Death Mark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark-pack.287923dc65ba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Death Mark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-death_mark-plain.69ea3da6abef-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -68,7 +68,7 @@ After a Shadow Step from Phantom Decoy, your first hit within 2 seconds on the c
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.6368e57b7ca2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.52009160de8a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phantom Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy.c1b06f41fec5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Phantom Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy-pack.2b16499ef7cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Phantom Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/stealth/upgrade-phantom_decoy-plain.43266de0d764-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

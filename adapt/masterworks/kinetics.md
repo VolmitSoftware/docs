@@ -21,7 +21,7 @@ Move faster than eight blocks per second to build up to 100 Momentum. Your next 
 Open [Kinetics](/adapt/23-skill-kinetics) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Perpetual Motion for free. This permanently closes [mutations involving Kinetics](/adapt/mutation-abilities/kinetics).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics.021f554a69cc-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics.75d3b3c6023b-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics-pack.d76ca14922b5-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Kinetics, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/kinetics-plain.ce593185a999-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -26,7 +26,7 @@ A mutation combines two skills into one. The new skill earns XP from both and tr
 **Choosing a mutation**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Choosing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate.ce01955b2a5e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Choosing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate.e3643be17c8e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Choosing a mutation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate-pack.3583838e05e6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Choosing a mutation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutate-plain.a2e189789af5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -59,7 +59,7 @@ The Mutate screen shows this before you confirm, with a `Cost` line for the leve
 **Mutated skill details**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mutated skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page.88ad83b274e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mutated skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page.65548bd1af23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mutated skill details, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page-pack.e51b85586ebc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mutated skill details, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/mutated-skill-page-plain.fd9d890b349d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -195,7 +195,7 @@ Tools that place or break many blocks work a few blocks per tick. Each placed bl
 **Undoing a mutation**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Undoing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate.e460d273b55e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Undoing a mutation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate.2a34e1ca26a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Undoing a mutation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate-pack.8396409fac69-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Undoing a mutation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unmutate-plain.23aece59ff5f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -141,7 +141,7 @@ How to use: Build with the Builder's Wand, Chalk Line or Mason's Template (at th
 ### Wide Script
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.2d12d83de95a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.9c251b120a53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wide Script" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script.ce89af497c68-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wide Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script-pack.c4fd6719a010-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wide Script, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-architect/2-wide-script-pack.a67874096599-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -348,7 +348,7 @@ How to use: Raise an enchanted shield toward the caster.
 ### Sigil Circle
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.6843c456db91-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.b146ae189f1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sigil Circle" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle.f8d40e8e0a39-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sigil Circle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle-pack.a4acaafafba5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sigil Circle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-blocking/3-sigil-circle-pack.16c462cc84ba-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -561,7 +561,7 @@ Enchanting leading Crafting makes the **Forged Runesmith**. [Swap lead to Crafti
 ### Runed Reforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Runed Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge.bea541576b26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Runed Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge.972c65badbdd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Runed Reforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge-pack.23c27ffc54d6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Runed Reforge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/1-runed-reforge-plain.6f392e1ebc3e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -579,7 +579,7 @@ Craft the Runed Book, hold it in your main hand with masterwork gear from Grand 
 ### Masterwork Offers
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Masterwork Offers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers.d6d14b5953d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Masterwork Offers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers.349a15581867-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Masterwork Offers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers-pack.01362007c3c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Masterwork Offers, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/2-masterwork-offers-plain.6fa49cd525ec-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -596,7 +596,7 @@ Passive: when you enchant gear that has a masterwork bonus (rolled by Grand Arti
 ### Donor Salvage
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Donor Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage.2600daba669a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Donor Salvage" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage.e46969a7e687-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Donor Salvage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage-pack.f1084d818637-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Donor Salvage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-crafting/3-donor-salvage-plain.340af45e5697-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -619,7 +619,7 @@ Enchanting leading Discovery makes the **Wayfaring Runesmith**. [Swap lead to Di
 ### Ruin Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ruin Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table.1e0d98c295ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ruin Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table.961963567bcf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ruin Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table-pack.9e2d8ebaabe2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ruin Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/1-ruin-table-plain.874fc6ecbb95-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -637,7 +637,7 @@ Looting a chest in a structure attunes your enchanting tables to its treasure: S
 ### Relic Grind
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Relic Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind.31d7b06706e8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Relic Grind" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind.299bce81289f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Relic Grind, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind-pack.e3159515b68a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Relic Grind, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/2-relic-grind-plain.c57461ae0216-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -655,7 +655,7 @@ Passive: enchanted gear in a structure chest whose loot you open first is marked
 ### Seeking Tome
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.63ce46ba3e79-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seeking Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome.25c74d36603e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seeking Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome-pack.fdc711fef745-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Seeking Tome, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-discovery/3-seeking-tome-plain.662d5d029cb1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -682,7 +682,7 @@ Enchanting leading Excavation makes the **Earthen Runesmith**. [Swap lead to Exc
 ### Haunted Graves
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.8889f1a3c363-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.d9f6f1d92532-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Haunted Graves" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves.8616dc4fb305-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Haunted Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves-pack.df87a4c67203-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Haunted Graves, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/1-haunted-graves-pack.1f0a53347f97-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -707,7 +707,7 @@ Passive: digging dirt, grass, podzol or similar soil with a shovel can open a gr
 ### Omni Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Omni Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding.294719255fa9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Omni Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding.22a1140cbbac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Omni Binding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding-pack.2646598f8e86-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Omni Binding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/2-omni-binding-plain.5d979b156748-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -724,7 +724,7 @@ Pick up an enchanted book and click it onto your omni-tool (several tools merged
 ### Earthen Reroll
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.8c44c4c73f4c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthen Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll.33d20e885fcd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthen Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll-pack.47db054a7f21-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earthen Reroll, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-excavation/3-earthen-reroll-plain.3a9bdaf79abb-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -836,7 +836,7 @@ Enchanting leading Herbalism makes the **Verdant Runesmith**. [Swap lead to Herb
 ### Verdant Table
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Verdant Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table.879752153c6e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Verdant Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table.26ac971f97c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Verdant Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table-pack.7e5d3766e15e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Verdant Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/1-verdant-table-plain.6801dbc10b14-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -855,7 +855,7 @@ Passive: flowers, azaleas and spore blossoms close to an enchanting table you us
 ### Fortune Seeds
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.d43fb301d466-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fortune Seeds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds.f75ed3c3fc14-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fortune Seeds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds-pack.b3926fe4249e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fortune Seeds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-herbalism/2-fortune-seeds-plain.58816b6e6b55-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -901,7 +901,7 @@ Enchanting leading Hunter makes the **Feral Runesmith**. [Swap lead to Hunter](/
 ### Bane of the Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bane of the Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy.99aff4656b74-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bane of the Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy.b485908d3de7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bane of the Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy-pack.2ee1d153161e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bane of the Trophy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/1-bane-of-the-trophy-plain.e112c0819e4e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -918,7 +918,7 @@ Enchant a melee weapon at an enchanting table while holding a zombie, skeleton, 
 ### Trophy Reroll
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.6868a9c57229-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll.cad6bf35932b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll-pack.dd7930a00a60-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Reroll, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-hunter/2-trophy-reroll-plain.003f69ea43b1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -966,7 +966,7 @@ Enchanting leading Kinetics makes the **Kinetic Runesmith**. [Swap lead to Kinet
 ### Weighted Books
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.d1da7c01a67f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.36c8b640f779-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Weighted Books" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books.a4809390973d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Weighted Books, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books-pack.ea142b9cf83d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Weighted Books, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-kinetics/1-weighted-books-pack.919181aeb021-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1058,7 +1058,7 @@ Enchanting leading Nether makes the **Infernal Runesmith**. [Swap lead to Nether
 ### Blackstone Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blackstone Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library.b12a5f311fc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blackstone Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library.68f7ea0b9d28-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blackstone Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library-pack.9e57e8bae10c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blackstone Library, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/1-blackstone-library-plain.4f7898674025-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1079,8 +1079,8 @@ Passive: nether bricks and blackstone close to an enchanting table you use count
 ### Fireproof Bond
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.8cbb3a285773-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.e420eacb71dd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.b0205fac6fd7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fireproof Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond.5cc7f5e9f9ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fireproof Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond-pack.3aeb535ded99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fireproof Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond-pack.fcd036a3d4ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fireproof Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/2-fireproof-bond-plain.242e577d06e9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1099,8 +1099,8 @@ When you die in the Nether or to fire, your most enchanted drops never burn and 
 ### Hellfire Study
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.1f7197017193-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.b4a993c3be07-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.6ce9d3530be3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellfire Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study.a36e28d0a5b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellfire Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study-pack.6fd8fac5f818-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellfire Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study-pack.b7eb7acd43b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellfire Study, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-nether/3-hellfire-study-plain.0f793f02ee1f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1126,8 +1126,8 @@ Enchanting leading Pickaxes makes the **Deep Runesmith**. [Swap lead to Pickaxes
 ### Ore Fed Echo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.c43b428bae35-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.b6250239a69c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.e9d2e813dcfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Fed Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo.2e6f581d0072-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ore Fed Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo-pack.85b645133747-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ore Fed Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo-pack.c98530551a8a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ore Fed Echo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/1-ore-fed-echo-plain.ab56826aeb6c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1147,8 +1147,8 @@ Passive: when you mine ore that drops experience while holding an enchanted book
 ### Salvaged Enchant
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.657fe4ec6856-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.307c46f257ca-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.b2cea2363a90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Salvaged Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant.3d0fd7167979-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Salvaged Enchant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant-pack.e884ebe5cce4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Salvaged Enchant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant-pack.2e4882674cf8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Salvaged Enchant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/2-salvaged-enchant-plain.d5bf73b6c8c3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1167,7 +1167,7 @@ Passive: when one of your enchanted pickaxes breaks from wear, it may leave one 
 ### Lapis Seam
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lapis Seam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam.770148bc284a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lapis Seam" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam.9db5f5587c12-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lapis Seam, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam-pack.23f8d8953693-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lapis Seam, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-pickaxe/3-lapis-seam-plain.33f32345828f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1297,7 +1297,7 @@ How to use: Hit a mob with a Knockback weapon or a Punch arrow.
 ### Soulbound Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.0599228a7e33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.cafcf5066cda-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soulbound Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift.5906988fbde8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soulbound Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift-pack.7cfc782f2ab8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Soulbound Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-rift/2-soulbound-rift-plain.7170d5801646-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1358,7 +1358,7 @@ Enchanting leading Seaborne makes the **Tidal Runesmith**. [Swap lead to Seaborn
 ### Drowned Library
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowned Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library.8692ee473097-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowned Library" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library.04142c844556-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drowned Library, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library-pack.6d124f3d2939-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drowned Library, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/1-drowned-library-plain.ed63e1475121-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1378,8 +1378,8 @@ Passive: an enchanting table with water right above it counts nearby prismarine,
 ### Catch Echo
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.44d7b68c7e1d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.70002cef3a18-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.5969916ae85e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catch Echo" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo.e92c02624d34-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Catch Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo-pack.455d19baa15e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Catch Echo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo-pack.6c40ccd9a0f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Catch Echo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/2-catch-echo-plain.bece0b82de87-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1399,7 +1399,7 @@ Passive: when you reel in a catch while holding an enchanted book in your other 
 ### Tide Binding
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.be5eaebdb932-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tide Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding.52d443dd281e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tide Binding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding-pack.fbf7704b36c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tide Binding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-seaborne/3-tide-binding-plain.0367b7aa4ae0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1424,7 +1424,7 @@ Enchanting leading Stealth makes the **Silent Runesmith**. [Swap lead to Stealth
 ### Shadow Rune
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.9f005c29c280-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shadow Rune" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune.b9e09a0e94a4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shadow Rune, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune-pack.872cf387af88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shadow Rune, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-stealth/1-shadow-rune-plain.63a62aa9abae-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1508,7 +1508,7 @@ Passive: when you kill a mob with a sword while holding an enchanted book in you
 ### Heirloom Ink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heirloom Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink.4f4560b670d2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heirloom Ink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink.17ed0045b489-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heirloom Ink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink-pack.a2abd566a0f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heirloom Ink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-swords/2-heirloom-ink-plain.bd1e67212764-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1575,7 +1575,7 @@ Right-click your pet with an enchanted book in hand to bind the book's Protectio
 ### Library Cat
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Library Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat.48be7f972d6f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Library Cat" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat.9c14ff4094f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Library Cat, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat-pack.133d25769de5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Library Cat, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-taming/2-library-cat-plain.5e4962d23180-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1620,7 +1620,7 @@ Enchanting leading TragOul makes the **Sanguine Runesmith**. [Swap lead to TragO
 ### Blood Offer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer.d4d21fe9c7ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Offer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer.448bb4e0552a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Offer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer-pack.08c48d9bf4db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Offer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/enchanting-tragoul/1-blood-offer-plain.6f0f07e0b3ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

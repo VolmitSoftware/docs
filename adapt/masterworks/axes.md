@@ -21,7 +21,7 @@ Land three axe hits on one target within four seconds. The third hit launches th
 Open [Axes](/adapt/13-skill-axes) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Heavy Blow for free. This permanently closes [mutations involving Axes](/adapt/mutation-abilities/axes).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Axes, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes.eeb6055d90db-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Axes, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes.5e4d3521b203-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Axes, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes-pack.2a34ac87b459-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Axes, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/axes-plain.b5e927b1cde1-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

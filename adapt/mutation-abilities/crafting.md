@@ -50,8 +50,8 @@ How to use: Air Dash, wall jump, vault or slide just before a hit lands.
 ### Catwalk
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.d180a29a63c9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.23727e26c10a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.75600a75a4e4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Catwalk" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk.93d66d192b4a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Catwalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk-pack.ba71d7a549a3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Catwalk, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk-pack.a9c439d1f218-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Catwalk, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-agility/2-catwalk-plain.91883aa800a2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -206,7 +206,7 @@ How to use: Throw an axe with Worldsplitter while axes you crafted sit in your h
 ### Balanced Haft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.5fa7db81e183-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.00b0a9141dd4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Balanced Haft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft.5de0a9683392-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Balanced Haft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft-pack.4032c7d3d5f4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Balanced Haft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-axes/2-balanced-haft-pack.23bc2e580d80-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -359,7 +359,7 @@ Crafting leading Brewing makes the **Distilled Artisan**. [Swap lead to Brewing]
 ### Brewed Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brewed Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations.6e2d6f56bf2e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brewed Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations.1aefb248195c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brewed Rations, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations-pack.08def971ddda-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brewed Rations, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/1-brewed-rations-plain.0cafbfecf8ca-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -647,7 +647,7 @@ Crafting leading Enchanting makes the **Runic Artisan**. [Swap lead to Enchantin
 ### Etched Reforge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Etched Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge.82c002c9af80-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Etched Reforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge.1d8153dc38a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Etched Reforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge-pack.d93c342711c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Etched Reforge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-enchanting/1-etched-reforge-plain.8ce20cfb2a46-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -718,7 +718,7 @@ Crafting leading Excavation makes the **Earthen Artisan**. [Swap lead to Excavat
 ### Stonebiter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stonebiter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter.d9b1abf413ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stonebiter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter.3376018fb138-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stonebiter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter-pack.581e5d8d87fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stonebiter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/1-stonebiter-plain.d870dd518940-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -771,7 +771,7 @@ How to use: Sneak and swap hands holding a shovel.
 ### Packed Earth
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Packed Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth.69c21d46c158-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Packed Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth.409c4cbdb4c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Packed Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth-pack.5f994f0faff4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Packed Earth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/3-packed-earth-plain.7e45442a2cc9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -913,7 +913,7 @@ Passive: hoes you craft may come out with a reach mark, shown on the hoe, coveri
 ### Homegrown Portions
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Homegrown Portions" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions.4b955475b8cb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Homegrown Portions" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions.5a6a7affe53f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Homegrown Portions, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions-pack.4605634b4be5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Homegrown Portions, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/2-homegrown-portions-plain.06e01bb78fa2-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -932,7 +932,7 @@ Passive: crops you harvest fully grown remember you, and food you craft or smelt
 ### Seed Satchel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.5dd1c4d8d353-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.b4291271cbfd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seed Satchel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel.df3b6327543b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seed Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel-pack.259045bff75d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Seed Satchel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-herbalism/3-seed-satchel-pack.55b04c918f01-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -958,7 +958,7 @@ Crafting leading Hunter makes the **Feral Artisan**. [Swap lead to Hunter](/adap
 ### Trophy Forging
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Forging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging.bbb5b6b36424-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Forging" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging.a1c7818c56c0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Forging, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging-pack.90e55bbe56b0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Forging, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/1-trophy-forging-plain.447e339e33fc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -975,7 +975,7 @@ Passive: while you have Stalker's Trail, drops from mobs you kill remember their
 ### Snare Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snare Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit.b5a5ffc25b0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snare Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit.c7d47a576367-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snare Kit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit-pack.71fc10d09072-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Snare Kit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/2-snare-kit-plain.2078018b0b96-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -993,7 +993,7 @@ Craft snares one at a time, not with a shift-click, and each craft makes more of
 ### Hunter's Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter's Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations.94684e36acb5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hunter's Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations.57bbb0dd7fba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter's Rations, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations-pack.d236293a63ef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter's Rations, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-hunter/3-hunters-rations-plain.f2a847368893-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1035,7 +1035,7 @@ Passive: when you open a workstation from your hand with Field Workshop (click t
 ### Gust Batch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gust Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch.2627cf50bc3b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gust Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch.d7bbfda545a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gust Batch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch-pack.58eb5bcb75c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gust Batch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/2-gust-batch-plain.59bfa5187913-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1056,7 +1056,7 @@ Passive: crafting wind charges gives you a few extra per craft, except with shif
 ### Ballast Packs
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.c21c4a5d7029-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.b2570b2739cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ballast Packs" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs.d5bc33c33e67-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ballast Packs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs-pack.2c84288c234d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ballast Packs, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-kinetics/3-ballast-packs-pack.1b44074b3fb1-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1083,7 +1083,7 @@ Crafting leading Nether makes the **Infernal Artisan**. [Swap lead to Nether](/a
 ### Hellforged Smithing
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforged Smithing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing.115314667b85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforged Smithing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing.f0a42a4f8b13-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellforged Smithing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing-pack.6f169fa2d484-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellforged Smithing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/1-hellforged-smithing-plain.7bbdbc58037a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1120,7 +1120,7 @@ Passive: wither skeleton skulls you craft can fly charged when you throw them wi
 ### Field Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter.f8c6c34712c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter.2f3f8801aab9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Smelter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter-pack.a78669ee34ce-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Smelter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-nether/3-field-smelter-plain.3635f4d8de91-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1145,7 +1145,7 @@ Crafting leading Pickaxes makes the **Deep Artisan**. [Swap lead to Pickaxes](/a
 ### Grid Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grid Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter.a9c324d38c0f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grid Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter.e5c732ccc096-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grid Smelter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter-pack.d274e07c9985-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grid Smelter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/1-grid-smelter-plain.65393a27b4b4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1162,7 +1162,7 @@ Put raw iron, gold or copper in the crafting grid to smelt it. One coal or charc
 ### Deep Masterwork
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork.8db3e1aebebb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Masterwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork.a9d66a454cd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Masterwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork-pack.5ae88e755499-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Masterwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/2-deep-masterwork-plain.96ce399a5066-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1180,7 +1180,7 @@ Passive: while you have Earthshaker, mining deepslate or obsidian with a pickaxe
 ### Chisel Kit
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit.02d0d7298adb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Kit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit.a907b5698e3a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chisel Kit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit-pack.d4e88082384e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chisel Kit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-pickaxe/3-chisel-kit-plain.f68e3b2e3174-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1226,7 +1226,7 @@ Passive: arrows you craft can roll a Masterwork bonus, as Grand Artisan's tools 
 ### Tipping Batch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tipping Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch.ef6a4a1a2704-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tipping Batch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch.d9885d61e1ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tipping Batch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch-pack.e0ed76c67e33-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tipping Batch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-ranged/2-tipping-batch-plain.0905533d7989-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1269,7 +1269,7 @@ Crafting leading Rift makes the **Rifted Artisan**. [Swap lead to Rift](/adapt/m
 ### Ender Workbench
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ender Workbench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench.47398bb5a3a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ender Workbench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench.220a32a07a41-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ender Workbench, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench-pack.90c823e86cdc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ender Workbench, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/1-ender-workbench-plain.886d119f1f02-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1286,7 +1286,7 @@ Passive: when you open a crafting table, placed or opened from your hand with Fi
 ### Rift Artisan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan.ed72741d2f8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Artisan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan.78aa59b44826-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Artisan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan-pack.236c5805ece1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Artisan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-rift/2-rift-artisan-plain.02ede7bfaeb6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1329,7 +1329,7 @@ Crafting leading Seaborne makes the **Tidal Artisan**. [Swap lead to Seaborne](/
 ### Trident Pattern
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trident Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern.e38eb2f5d8c9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trident Pattern" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern.6a277f65eafb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trident Pattern, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern-pack.9a78489c8599-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trident Pattern, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/1-trident-pattern-plain.414c7783e6c5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1346,7 +1346,7 @@ Craft a trident with the recipe this ability adds. A trident made this way can r
 ### Air Rations
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Air Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations.521392edc8eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Air Rations" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations.c743d3091f5e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Air Rations, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations-pack.2cec44b97988-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Air Rations, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/2-air-rations-plain.b0943d1edce3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1363,7 +1363,7 @@ Passive: fish you cook in a furnace or smoker, and food you craft with fish, giv
 ### Net Maker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.7ea456e4a0c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Net Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker.1b5c325edf53-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Net Maker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker-pack.c9b57d6d549e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Net Maker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-seaborne/3-net-maker-plain.e64f1467d3e1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1471,7 +1471,7 @@ Crafting leading Swords makes the **Bladed Artisan**. [Swap lead to Swords](/ada
 ### Bladesmith's Bench
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bladesmith's Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench.64b512c90496-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bladesmith's Bench" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench.f9d53b58ba5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bladesmith's Bench, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench-pack.22c13ce04f1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bladesmith's Bench, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-swords/1-bladesmiths-bench-plain.8b058a6dea2b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1598,7 +1598,7 @@ Crafting leading TragOul makes the **Sanguine Artisan**. [Swap lead to TragOul](
 ### Blood Set Craft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.659a8a5633bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blood Set Craft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft.14fa19572d43-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Set Craft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft-pack.8f81f29f0fc0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Set Craft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/1-blood-set-craft-plain.fe4e34f7b5dd-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1618,7 +1618,7 @@ How to use: Sneak over a Bone Harvest blood globe to keep it.
 ### Ossuary Repair
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ossuary Repair" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair.3932296ad461-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ossuary Repair" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair.047ada4712ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ossuary Repair, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair-pack.9640356518ba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ossuary Repair, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/2-ossuary-repair-plain.ea72a4120bf4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1638,7 +1638,7 @@ Craft a damaged armor piece with the repair recipe this ability adds to mend it,
 ### Charnel Compactor
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.8ea87028c491-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Charnel Compactor" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor.da532f905412-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Charnel Compactor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor-pack.f72f79533a5d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Charnel Compactor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-tragoul/3-charnel-compactor-plain.88f0218be995-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -635,7 +635,7 @@ How to use: Sneak and right-click with a mace at a creature or block in sight, w
 ### Overbuilt Charges
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overbuilt Charges" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-overbuilt-charges.3820e8af4f0a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overbuilt Charges" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-overbuilt-charges.ba455456bf5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Overbuilt Charges" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-overbuilt-charges.194b598b5b63-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overbuilt Charges, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-overbuilt-charges-pack.76bbff43cba0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Overbuilt Charges, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/3-overbuilt-charges-pack.72489c494fe0-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1210,8 +1210,8 @@ Kinetics leading Nether makes the **Infernal Meteor**. [Swap lead to Nether](/ad
 ### Withering Crater
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Withering Crater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater.858be5289f0c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Withering Crater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater.7b4e230b9a70-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Withering Crater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater.da0c8ffacaf0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Withering Crater" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater.878681bbda67-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Withering Crater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater-pack.2bff17d3dfca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Withering Crater, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater-pack.8eed1c8e68b1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Withering Crater, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/1-withering-crater-plain.0d880a20cbfe-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1240,8 +1240,8 @@ A landed smash withers the creatures around you and leaves the crater withering 
 ### Soulfire Brand
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soulfire Brand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand.64b576dcab52-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soulfire Brand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand.4159cedfb658-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soulfire Brand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand.d4643e369777-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soulfire Brand" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand.6cf2eb7bf697-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soulfire Brand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand-pack.0c150e2d2139-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soulfire Brand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand-pack.f55ea6e17336-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soulfire Brand, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-nether/2-soulfire-brand-plain.477247cf3146-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1309,7 +1309,7 @@ Kinetics leading Pickaxes makes the **Deep Meteor**. [Swap lead to Pickaxes](/ad
 ### Drill Lance
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drill Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance.21855137046b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drill Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance.02b8af893871-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Drill Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance.921c632846fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drill Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-pack.b24fdf10d3a8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Drill Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-pack.2e3ca56101fd-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1334,7 +1334,7 @@ How to use: Lunge with a spear into stone with a pickaxe in your hotbar.
 ### Shed Stone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shed Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-shed-stone.a7963b6291de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shed Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-shed-stone.1751f76ebcfb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shed Stone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-shed-stone.9374cc6cc1c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shed Stone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-shed-stone-pack.abf4b6174a6d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shed Stone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/2-shed-stone-pack.6ae92b68aee7-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1366,8 +1366,8 @@ How to use: Sneak with a mace or spear for half a second with Stone Skin on you,
 ### Struck Rock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Struck Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock.b399a7cfcf7e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Struck Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock.54a7b25135aa-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Struck Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock.fab5a8fbc3d3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Struck Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock.7231a181293a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Struck Rock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock-pack.8bce598e9dd0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Struck Rock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock-pack.c85b4cd09d68-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Struck Rock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/3-struck-rock-plain.fb7d46c617c1-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1569,8 +1569,8 @@ Kinetics leading Seaborne makes the **Tidal Meteor**. [Swap lead to Seaborne](/a
 ### Depth Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.6864d9eebfa9-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.deb1e8ce136e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.bda156c2d4b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.adfb9ccfcfc7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Depth Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-pack.c8894e1b9dd7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Depth Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-pack.4b995fc44b2c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Depth Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-plain.e50599604ac3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1682,7 +1682,7 @@ With Phantom Decoy, jab with a spear enchanted with Lunge. A moving double stays
 ### Pocket Hush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.f251d5689e98-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.a8769e2045dc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.5667429621ff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Hush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush-pack.d84cf273d5ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pocket Hush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush-pack.908ab28f362f-observer.webm" muted loop playsinline controls preload="none"></video>

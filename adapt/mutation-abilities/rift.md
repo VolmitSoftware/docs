@@ -566,7 +566,7 @@ Passive: crafters touching one of your Rift Conduit containers (two containers l
 ### Void Return
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return.c300a3098c4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return.7ac9acb7f972-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return-pack.fa5dfea439bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-crafting/3-void-return-plain.1ce8232d6653-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -589,7 +589,7 @@ Rift leading Discovery makes the **Wayfaring Voidwalker**. [Swap lead to Discove
 ### Waystones
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Waystones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones.d1849ed343fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Waystones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones.7074f8b92387-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Waystones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones-pack.65a4aaa721b8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Waystones, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-discovery/1-waystones-plain.444d7ac770e7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -668,7 +668,7 @@ Rift leading Enchanting makes the **Runic Voidwalker**. [Swap lead to Enchanting
 ### Lapis Rift
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lapis Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift.091f72af2836-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lapis Rift" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift.347ff2cf3434-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lapis Rift, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift-pack.57fa766465b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lapis Rift, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-enchanting/1-lapis-rift-plain.13e07eb02125-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1162,7 +1162,7 @@ Rift leading Pickaxes makes the **Deep Voidwalker**. [Swap lead to Pickaxes](/ad
 ### Burrowing Pearl
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.923c8cfdbd96-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.407175aa9144-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Burrowing Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl.f913c7d92e40-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burrowing Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-pack.ef9c46e9f3bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Burrowing Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-pickaxe/1-burrowing-pearl-pack.54cb7e3593aa-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1279,7 +1279,7 @@ Blink while drawing or sprinting with a bow, or land a pearl with your bow ready
 ### Banked Pearl
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.819643e67fa3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.7642dd484a04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Banked Pearl" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl.0e35ece142dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.88a34486e6ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Banked Pearl, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-ranged/3-banked-pearl-pack.61e059065ccd-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1305,7 +1305,7 @@ Rift leading Seaborne makes the **Tidal Voidwalker**. [Swap lead to Seaborne](/a
 ### Deep Blink
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.cc202bfcd5e0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.dc1edd861f89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink.365ea29370b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink-pack.cd6ea7717559-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deep Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/1-deep-blink-pack.b00897a5e45a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1327,7 +1327,7 @@ Passive: a Phase Step blink (double jump to teleport where you look) that you st
 ### Salvage Portkey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.1a4de95a121e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.a4c1bb6caa67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Salvage Portkey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey.60e39c9e090e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Salvage Portkey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-pack.62ad2f30cc87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Salvage Portkey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/rift-seaborne/2-salvage-portkey-pack.a28f144986fb-observer.webm" muted loop playsinline controls preload="none"></video>

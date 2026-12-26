@@ -100,7 +100,7 @@ Each toggle has its own server policy under `[playerPreferences.growable-<plant>
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.ec2c001483fb-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Harvest &amp; Replant" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant.d45bae97b5e9-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Harvest &amp; Replant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant-pack.9b4ccfb261b4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Harvest &amp; Replant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/replant-plain.445767b54d10-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -156,7 +156,7 @@ Damage is reduced by moving `min(damage * effectiveness, max(0, foodLevel + satu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.9cd93449535a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Herbalist&#x27;s Hippo" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo.e9e90e34dd31-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Hippo, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo-pack.46943eb0f5ee-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Hippo, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/hippo-plain.83b34a09de20-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -169,7 +169,7 @@ Eating anything on the food list adds `2 + level` food, capped at 20, and the sa
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.68fdcc2a19ad-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Hoe Drop to Inventory" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory.735433afc56a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hoe Drop to Inventory, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory-pack.435c32c64363-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hoe Drop to Inventory, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/drop_to_inventory-plain.ecc5a59feb0d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -182,7 +182,7 @@ In survival, blocks broken with a hoe in the main hand send their drops to the i
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.eee81974adc4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.5908a9a98994-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck-pack.89b64b0d1658-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck-plain.59c1298ebd4c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -199,8 +199,8 @@ Breaking grass can drop melon seeds, pumpkin seeds, or cocoa beans, and breaking
 ### Herbalist's Myconid (`herbalism-myconid`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.978aedf166b7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.740e6b2da696-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Herbalist&#x27;s Myconid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid.66eb854c10a7-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Myconid, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid-pack.be0e70341555-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Myconid, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/myconid-plain.a93e61e7e8cc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -212,8 +212,8 @@ Shapeless recipe `adapt:herbalism-dirt-myconid` turns `DIRT` + `RED_MUSHROOM` + 
 ### Herbalist's Terralid (`herbalism-terralid`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.084cb12258a9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.b99e4564baa8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Herbalist&#x27;s Terralid" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid.cbb11bafb626-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Terralid, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid-pack.d301ca7eb084-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Terralid, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/terralid-plain.be26dea40cf1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -225,8 +225,8 @@ Shaped recipe `adapt:herbalism-dirt-terralid`, `SSS` over `DDD` with `S` = `WHEA
 ### Mushroom Maker (`herbalism-mushroom-blocks`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.70104a92f1e5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.e623cc25087f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Mushroom Maker" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks.4472d1bd1a94-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mushroom Maker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks-pack.dd152112ab6d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mushroom Maker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/mushroom_blocks-plain.f4cdee7a9e0b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -238,8 +238,8 @@ Four recipes: `adapt:herbalism-redmushblock` and `adapt:herbalism-brownmushblock
 ### Webby Creator (`herbalism-cobweb`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.1b462e8cbbf4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.c73f50538f35-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Webby Creator" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb.9bc49dc468bb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Webby Creator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb-pack.55f663404e48-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Webby Creator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/cobweb-plain.8d4a9cc560dc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -252,7 +252,7 @@ Shaped recipe `adapt:herbalism-cobwebblock` turns a 3x3 of `STRING` into one `CO
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.14cac5eac911-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Seed Sower" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower.facf782edc17-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seed Sower, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower-pack.c94b6e488b70-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Seed Sower, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/seed_sower-plain.74090024b18b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>

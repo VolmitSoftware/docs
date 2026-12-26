@@ -21,7 +21,7 @@ Hold a fully drawn bow for 1.5 seconds to Focus. The shot pins its target, pierc
 Open [Ranged](/adapt/26-skill-ranged) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Called Shot for free. This permanently closes [mutations involving Ranged](/adapt/mutation-abilities/ranged).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.3747c7ba2c6a-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged.3db673520d39-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged-pack.ba3d4a00e750-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Ranged, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/ranged-plain.51d5f6598fc0-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

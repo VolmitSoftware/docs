@@ -16,7 +16,7 @@ Breaking a player-placed wither rose or a rejected replacement earns neither bas
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/nether/level_up.5f423deee55f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/nether/level_up.726b2f057c57-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/nether/level_up-pack.f99512dc128b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Reaching level 15, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/nether/level_up-plain.26f05c38c11a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -30,8 +30,8 @@ Every adaptation works in any dimension: lava, soul sand, blazes and Nether ston
 ### Wither Resistance (`nether-wither-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.ec9ba71cc330-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.2e5a2961a6e2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Wither Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist.e3774b5481e1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wither Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist-pack.f13698f1bb10-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wither Resistance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_resist-plain.2fb5c1a5c774-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -50,8 +50,8 @@ Every wither damage attempt rolls for protection. Successful protection shows it
 ### Wither Skull Throw (`nether-skull-toss`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.05357239c4e8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.ae2844a541c0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Wither Skull Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss.bbb93d51061d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wither Skull Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss-pack.464d8592865c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wither Skull Throw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/skull_toss-plain.d52dba13958c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -76,7 +76,7 @@ Personal controls: Require sneak to throw (on/off).
 ### Fire Resistance (`nether-fire-resist`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.1ea16f208a52-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.2f4a06e33f73-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Fire Resistance" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist.b00a560dc251-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fire Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist-pack.cd683fd11fe4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fire Resistance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/fire_resist-pack.07c688b46464-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -97,7 +97,7 @@ Each burn tick is cancelled with chance `fireResistBase + fireResistFactor * lev
 ### Lava Walker (`nether-lava-walker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.903f694d4c5a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Lava Walker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker.6f3c8231edde-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Walker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker-pack.0e120c2c0484-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Lava Walker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/lava_walker-plain.d412c0955536-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -126,7 +126,7 @@ Personal controls: Sneak to drop through (on/off); Food reserve (No reserve/Keep
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.7b44d0f89b9c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.0a20ee691932-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Ghast Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward.fe3cebb00189-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghast Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward-pack.8f8bf9bc9e07-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghast Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward-pack.fc7b5a9fdf29-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghast Ward, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ghast_ward-plain.7028d882ed63-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -157,8 +157,8 @@ Ghast fireballs, other explosions, and wither-skeleton arrows deal less damage, 
 ### Blaze Leech (`nether-blaze-leech`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.c9454b6e28dc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.411370ab6a5e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Blaze Leech" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech.51c43bbcd5e5-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blaze Leech, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech-pack.9b838b1fe0d4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blaze Leech, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/blaze_leech-plain.8405f1fd8e38-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -188,7 +188,7 @@ Taking damage from fire, lava, or standing on magma blocks, or hitting a burning
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.b64249de67f1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Piglin Broker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker.87d7bb303b3c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Piglin Broker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker-pack.b4c02612cf50-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Piglin Broker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/piglin_broker-plain.e8721ef0fa6c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -214,8 +214,8 @@ When a piglin barter resolves, the nearest player with this adaptation inside ra
 ### Soul Strider (`nether-soul-strider`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.7cb3c446d80f-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.56cef8b4cb06-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.97ea79cc68fe-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Soul Strider" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider.ce7b238fef40-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soul Strider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider-pack.6dd8980e49ca-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soul Strider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider-pack.87010e0a11c2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soul Strider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/soul_strider-plain.797d025ca174-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -243,7 +243,7 @@ Personal controls: Soul-surface slow immunity (on/off); Mastery speed burst (on/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.b610d1228860-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Magma Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin.dbe8f939269e-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Magma Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin-pack.1144d2bb1cd0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Magma Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/magma_skin-plain.8b2f537b0f96-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -268,8 +268,8 @@ Personal controls: Burning retaliation (on/off); Ignite struck targets (on/off).
 ### Netherrack Mason (`nether-netherrack-mason`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.e7f5366075e4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.e2b1ab095d2c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Netherrack Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason.324e668599a1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Netherrack Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason-pack.e8bfb8df1dc2-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Netherrack Mason, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/netherrack_mason-plain.6b79da8998a9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -297,7 +297,7 @@ Personal controls: Mining assistance (on/off); Bonus drops (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.3d183470748a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.d2796497073b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.d900e69e0450-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.613a0e425d46-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.5086c7af71b4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Strider Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-plain.1d7672387c6e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -327,8 +327,8 @@ Personal controls: Mounted speed (on/off); Dismount protection (on/off).
 ### Crimson Feast (`nether-crimson-feast`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.5ee232c32188-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.c6a00d86f00e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Crimson Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast.dcdaef4416af-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crimson Feast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast-pack.14d0c8294793-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crimson Feast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/crimson_feast-plain.d625dd881e14-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -356,8 +356,8 @@ Personal controls: Require sneak to eat flora (on/off); Nether meal protection (
 ### Ashwalker (`nether-ashwalker`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.3e573f58b663-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.9abbf63658c5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Ashwalker" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker.98f4daa31c26-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ashwalker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker-pack.c81460e74ee3-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Ashwalker, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/ashwalker-plain.3b102ab4c616-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -377,8 +377,8 @@ Standing on magma blocks causes no damage at any learned level, and campfire dam
 ### Wither Harvest (`nether-wither-harvest`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.0b5b905898ca-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.0a9f53656fbf-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Wither Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest.4e20eb2e5aa6-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wither Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest-pack.7e30285a8bf4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wither Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/wither_harvest-plain.3b5c3d4d639e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>

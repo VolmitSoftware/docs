@@ -104,7 +104,7 @@ Chronos leading Architect makes the **Stonewrought Timekeeper**. [Swap lead to A
 ### Restore Point
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Restore Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point.bb70b3c6ef1c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Restore Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point.cbd7fbff7820-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Restore Point" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point.0d3d1ba1d4a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Restore Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point-pack.82a69d905330-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Restore Point, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/1-restore-point-pack.db447f75d159-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -165,7 +165,7 @@ How to use: Hold a Time in a Bottle in your off hand while you place with the wa
 ### Clockwork Crew
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clockwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew.dfd25c11a382-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clockwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew.8c857eeda0c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clockwork Crew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew.7c40d87ad7c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clockwork Crew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew-pack.85c86cb08255-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clockwork Crew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/3-clockwork-crew-pack.4fa1ddfb5043-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -461,8 +461,8 @@ Chronos leading Crafting makes the **Forged Timekeeper**. [Swap lead to Crafting
 ### Heirloom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.bbed8ca45e30-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.de7a7fbe40da-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.0a62f1985263-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Heirloom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom.926190697452-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heirloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom-pack.9fc4b30b5723-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Heirloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom-pack.fe47a0795039-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heirloom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/1-heirloom-plain.67e620250d28-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -517,7 +517,7 @@ How to use: Sneak and right-click the air with a clock to see what you lost.
 ### Borrowed Makings
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Makings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings.45cb02ead42d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Makings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings.340ba667fc1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Makings" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings.de15685d2dca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Makings, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings-pack.dc888d6160a6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Makings, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-crafting/3-borrowed-makings-pack.0c6abf268227-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -674,7 +674,7 @@ While you carry stored time, your enchantments act one level past their maximum,
 ### Unworked Iron
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.c31835a31c45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.ea05901bbf89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unworked Iron" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron.c71ef45a7a47-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unworked Iron, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron-pack.e68f715928ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unworked Iron, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/2-unworked-iron-pack.bbc9407fbb55-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -729,7 +729,7 @@ Chronos leading Excavation makes the **Earthen Timekeeper**. [Swap lead to Excav
 ### Erosion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Erosion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion.b0bea4daac9f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Erosion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion.5d09c8109a04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Erosion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion.239d129c582b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Erosion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion-pack.4eaa06bbaf6c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Erosion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/1-erosion-pack.351d58908890-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -791,8 +791,8 @@ How to use: Cast Earth Mover while standing in or near one of your own Frozen Mo
 ### Weathered Rock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.d923dafa322e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.437c96158adb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.01f3ac3af263-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Weathered Rock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock.c7382483f658-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Weathered Rock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock-pack.9fd28e175900-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Weathered Rock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock-pack.506040035903-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Weathered Rock, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-excavation/3-weathered-rock-plain.f152c8d7e649-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1151,8 +1151,8 @@ Passive: your Frozen Moment stasis field catches up to a few ghast fireballs, bl
 ### Lava Hover
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.bbd7a767c348-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.b63f75671039-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.84bee0397993-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.a59c1453099e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Hover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-pack.170389fa34aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Hover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-pack.b087adb9909b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Hover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-plain.1453f1dd7663-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1172,8 +1172,8 @@ Pocket Watch holds you above lava, magma and open flames for up to five seconds,
 ### Long Ember
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.667e54b1a7dd-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.6282ef1e84a6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.02bff8222019-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Long Ember" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember.916256acb3cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Ember, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember-pack.82b6e24f62ac-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Long Ember, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember-pack.c86dfc2394e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Ember, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/3-long-ember-plain.24b854210bc5-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1199,8 +1199,8 @@ Chronos leading Pickaxes makes the **Deep Timekeeper**. [Swap lead to Pickaxes](
 ### Fast Hours
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.971c9a8e5c76-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.a9d57b24bc43-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.70d53dd47a3d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Fast Hours" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours.7458cbbbef1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fast Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours-pack.58ca587663e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fast Hours, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours-pack.3b54a0bdb317-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fast Hours, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/1-fast-hours-plain.623092da1e46-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1243,7 +1243,7 @@ Passive: while your Frozen Moment stasis field (thrown with an amethyst shard) l
 ### Ore Furnace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.5a8e45f36edf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.77a9ce72b2cf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ore Furnace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace.c1eb111b6c6a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ore Furnace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace-pack.308e6ecc6470-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ore Furnace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-pickaxe/3-ore-furnace-pack.4a3aa0f94800-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1395,8 +1395,8 @@ Passive: an ender pearl you throw while your Frozen Moment stasis field is open 
 ### Void Watch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.df9445a2ea3a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.eb6c9a2aa437-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.1f966ba7acbe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Void Watch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch.debe4fec0cd5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch-pack.95ecffb01a10-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Watch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch-pack.685919e33ea7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Void Watch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/3-void-watch-plain.3f1c1fe7e3f6-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1470,8 +1470,8 @@ How to use: Sneak and right-click sea plants or turtle eggs with a nautilus shel
 ### Borrowed Breath
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.b44a746c7afe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.dd431f39d0c4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.a6d695d9f006-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Breath" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath.8fa6e26ca83b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath-pack.8d5911f77d4a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Breath, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath-pack.c6ff9a87a010-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Breath, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-seaborne/3-borrowed-breath-plain.6c9de9a06cb9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1520,8 +1520,8 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, a 
 ### Hidden Debt
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.2c94e6393a7a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.2e8f58bd6435-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.86dc2906c3b2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hidden Debt" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt.407de5139996-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hidden Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt-pack.757df8b325f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hidden Debt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt-pack.021b2aab9033-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hidden Debt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/2-hidden-debt-plain.b1b8353dec90-pov.webm" muted loop playsinline controls preload="none"></video>

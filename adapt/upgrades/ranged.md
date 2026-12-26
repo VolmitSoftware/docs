@@ -15,7 +15,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Ranged
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.ff2b28190d8c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stormshot" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot.61e7588c82ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stormshot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot-pack.8f3c712aabc1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stormshot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-stormshot-plain.bf0113320542-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -45,7 +45,7 @@ Personal controls: Eligible projectiles (All permitted/Bow arrows/Crossbow arrow
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.0954713bd09e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hunter&#x27;s Web" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web.52bae4575101-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Web, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web-pack.959d9c72cf22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunter&#x27;s Web, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-hunters_web-plain.5505c11ee43b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -70,7 +70,7 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.c251ffc2787b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.7a1594af95be-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trueflight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-pack.c97b5fcc47ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trueflight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-plain.6fddc5141cdf-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

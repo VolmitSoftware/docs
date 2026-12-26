@@ -72,8 +72,8 @@ In each column, soft ground above the plane is dug, up to 3 blocks at level 1, 5
 ### Deep Sight (`upgraded-excavation-deep-sight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.5ec294426692-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.7b620f3a054f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deep Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight.ae074e0e6ff9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Sight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight-pack.7075daab6c61-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Sight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-deep_sight-plain.d739f982c7b7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -105,8 +105,8 @@ Breaking any block with a shovel or pickaxe scans the ground around it and outli
 ### Gravekeeper (`upgraded-excavation-gravekeeper`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.59a852356264-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.bea76e5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.419ef656ece7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravekeeper" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper.479495bd5f54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gravekeeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper-pack.e4effb2c86f5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Gravekeeper, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/excavation/upgrade-gravekeeper-plain.497a743a1d2d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

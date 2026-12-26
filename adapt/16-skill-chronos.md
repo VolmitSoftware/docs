@@ -47,7 +47,7 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.1b6c858ca3b7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Time in a Bottle" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle.6db03583e304-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Time in a Bottle, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-pack.8ee7c08ee892-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Time in a Bottle, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bottle-plain.a65012e64305-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -142,7 +142,7 @@ The stored-second price of one growth step is `naturalSeconds / steps`, times th
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.9de081ab960a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Aberrant Touch" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch.e27e4673d657-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Aberrant Touch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch-pack.63a6c7262922-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Aberrant Touch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/aberrant_touch-plain.b60f36473514-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -190,7 +190,7 @@ Melee hits apply stacking slowness, and the stack threshold roots a mob. A playe
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.4de0f57-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.9b27ee9c641f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Instant Recall" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall.baf8a2f0c80e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Instant Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-pack.b42db1ab2d5a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Instant Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/instant_recall-plain.58902677423d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -469,7 +469,7 @@ On Paper, sneak and press swap hands (F by default) to mark your position, healt
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.9fcdbbade9ec-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Borrowed Time" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time.99686da32619-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Time, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time-pack.0efb39d28f98-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Time, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/borrowed_time-plain.7d171def93ee-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -492,8 +492,8 @@ Repaying deferred damage does not knock you back.
 ### Overtime (`chronos-overtime`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.05b6599b32bc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.5b7e08d8a39a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Overtime" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime.b51b9052058a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Overtime, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime-pack.47f5adfc4fd7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Overtime, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/overtime-plain.ad385501f3a3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -519,7 +519,7 @@ Beneficial potion effects applied to the player gain extra duration. At max leve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.a8d350a1d59f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Accelerate" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate.1f01b8c07f00-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Accelerate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-pack.8560310babc9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Accelerate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/accelerate-plain.61e1d0e14af8-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -612,7 +612,7 @@ Sneak while falling spends a per-airtime slow-falling budget. Each successful pu
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.114c8a88d1db-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deja Vu" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu.1c1498b8d45a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deja Vu, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu-pack.65621c3e171d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deja Vu, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/deja_vu-plain.ec62a76e886d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

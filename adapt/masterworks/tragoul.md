@@ -21,7 +21,7 @@ Last Rites keeps you in spirit form twice as long. Get a kill as a spirit to ret
 Open [TragOul](/adapt/32-skill-tragoul) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Lichform for free. This permanently closes [mutations involving TragOul](/adapt/mutation-abilities/tragoul).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul.e0421206b110-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul.be7180ccc4fb-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul-pack.5f8a6f903c24-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork TragOul, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/tragoul-plain.8181bda61e2e-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -56,7 +56,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 ### Rubber Soul (`kinetics-rubber-soul`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.c8d6ba148d50-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.fbc00f50cd32-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rubber Soul, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-pack.15a7746ee654-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rubber Soul, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-plain.b0423fe86e74-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -80,7 +80,7 @@ Personal controls: Base landing bounce (on/off); Extra springy-block bounce (on/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3b7a9864cc6d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.3cfc1f8-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Soft Catch" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch.d9e676aa810a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soft Catch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch-pack.ec4c70d7b3ac-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soft Catch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/soft_catch-plain.9ea8c8586a6b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -319,7 +319,7 @@ Personal controls: Hostile targets only (on/off); Require sneak for shockwave (o
 </div>
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/kinetics-quake-guard-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/kinetics-quake-guard.124958a7570a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quake Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/kinetics-quake-guard-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -369,7 +369,7 @@ Personal controls: Rebound bounce (on/off); Landing cushion (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.2eb2c9399eaf-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Phalanx Reach" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach.4c6d5fcf9f90-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Phalanx Reach, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach-pack.b503441fbf1e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Phalanx Reach, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/phalanx_reach-plain.2a6b045c0188-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -425,7 +425,7 @@ Spear damage scales with recent horizontal speed and does not apply while riding
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.541cb2a8c2f5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.c2a5cbb-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Impale Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin.cdc7570b3f7c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Impale Pin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin-pack.9094c7945dc8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Impale Pin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/impale_pin-plain.a5f8e2839dc3-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>

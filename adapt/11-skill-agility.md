@@ -60,7 +60,7 @@ Personal controls: Maximum speed (full/half/quarter).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.731de4f758b1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.b31b5c3ef9bf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Wall Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump.742045c91c0b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wall Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump-pack.722000075c2c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wall Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump-pack.726e5714c513-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wall Jump, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/wall_jump-plain.cac7ac5f6ff7-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -134,8 +134,8 @@ Sprinting builds temporary armor that drains after the sprint stops. Sneak, swim
 ### Ladder Slide (`agility-ladder-slide`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.90bd8b1f46e1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.17b21d27b270-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.5a7ab25d202a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ladder Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide.321fca2b1fd9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ladder Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide-pack.96eaa18eb773-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ladder Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide-pack.af313cc50ed1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ladder Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/ladder_slide-plain.5900914e435b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -312,7 +312,7 @@ Personal controls: Farmland protection (on/off); Pressure plate protection (on/o
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.020e78f6fb7f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.4de0f57-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Vault" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault.a144e107d210-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vault, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault-pack.b2b6b4cbd002-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vault, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/vault-plain.bad4398c52c6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

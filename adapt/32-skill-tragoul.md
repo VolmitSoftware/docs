@@ -93,7 +93,7 @@ A melee hit is split as `originalDamage / (sharedTargets + 1)` plus the per-leve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.364252184f29-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Will of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing.ff5fff2fe815-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Will of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing-pack.b086cc962adb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Will of Pain, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/healing-plain.f27695ccfb49-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -172,7 +172,7 @@ A hit at or above the damage trigger can grant a random set of Speed, Regenerati
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.a5170ab2ddda-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bone Harvest" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest.10ca0d337fe2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Harvest, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest-pack.bba5db06b0bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bone Harvest, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/bone_harvest-plain.f1573f71b093-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -229,7 +229,7 @@ Every mob you or a servant kills damages nearby hostile mobs for a flat amount p
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.bbef4f263f7b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Soul Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon.338feab45f34-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soul Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon-pack.316d44d7577a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Soul Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/soul_siphon-plain.1761b777dab9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -354,7 +354,7 @@ A hit at or above the trigger consumes one bone from your inventory and removes 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.cccaf9b4567a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.cb5a08e9d7b7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Curse of Frailty, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-pack.320dd68bbeaf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Curse of Frailty, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-plain.ab8aa233892e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -378,7 +378,7 @@ An attacker gains Weakness, and Slowness once it is unlocked; the Weakness ampli
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.304ac4090046-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Death Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense.20ed87fa161f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Death Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-pack.0658dc8b2eec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Death Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/death_sense-plain.d265dfb0171d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

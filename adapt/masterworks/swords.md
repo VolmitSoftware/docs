@@ -21,7 +21,7 @@ Swing your sword in the quarter second before a melee hit lands. A successful pa
 Open [Swords](/adapt/30-skill-swords) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Parry for free. This permanently closes [mutations involving Swords](/adapt/mutation-abilities/swords).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Swords, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords.d145c04d07c7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Swords, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords.01760dcc6f50-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Swords, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords-pack.70c62d5e7576-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Swords, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/swords-plain.76c02760dc54-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

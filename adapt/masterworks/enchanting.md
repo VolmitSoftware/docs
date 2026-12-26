@@ -21,7 +21,7 @@ Anvils ignore prior work penalties and let you finish jobs that would otherwise 
 Open [Enchanting](/adapt/19-skill-enchanting) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Steady Anvil for free. This permanently closes [mutations involving Enchanting](/adapt/mutation-abilities/enchanting).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting.6862ac35fba7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting.a1e1b4ede7fd-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting-pack.d5185ae5d819-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Enchanting, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/enchanting-plain.2c6f841c1834-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -33,7 +33,7 @@ Each mastery costs **20 Enchanting knowledge**. Its learned members share one po
 ### Grinder's Art
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grinder&#x27;s Art" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art.d639376e7ab3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grinder&#x27;s Art" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art.1c0ca9aa2a37-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grinder&#x27;s Art, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art-pack.ab85ef2772d2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grinder&#x27;s Art, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/enchanting/grinders_art-plain.58ddc77c5861-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

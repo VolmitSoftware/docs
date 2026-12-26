@@ -14,8 +14,8 @@ These upgrades are available only after you mutate Brewing (see [Mutations](/ada
 ### Master Distiller (`upgraded-brewing-master-distiller`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.2acd38ee35a8-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.0c72ea6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.3d85318aa301-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Master Distiller" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller.de5b989f1e00-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Master Distiller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller-pack.b970dcd15743-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Master Distiller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-master_distiller-plain.6056c9055be0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -75,7 +75,7 @@ Mixing: put two finished splash potions with only harmful effects and a glowston
 ### Apothecary (`upgraded-brewing-apothecary`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary.32c8ea76bc8c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Apothecary" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary.ddb826e40d27-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Apothecary, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary-pack.5ba1ec3b06ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Apothecary, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-apothecary-plain.3a81b01d4bf1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

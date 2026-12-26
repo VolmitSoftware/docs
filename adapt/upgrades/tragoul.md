@@ -15,7 +15,7 @@ These upgrades are available only after you merge TragOul into a mutated skill (
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.1bb25612f83b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crimson Tide" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide.cdb4acd917f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crimson Tide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-pack.3109d3d830db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crimson Tide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-crimson_tide-plain.bd227332027e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

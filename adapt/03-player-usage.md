@@ -23,7 +23,7 @@ Open the menu by clicking a side of the activator block, which is a bookshelf by
 **Skill details**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page.b2866720795a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Skill details" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page.a10da4839e09-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skill details, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page-pack.83b1297957be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skill details, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skill-page-plain.4d0facdcb6b7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -31,7 +31,7 @@ Open the menu by clicking a side of the activator block, which is a bookshelf by
 **Browsing skills**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Browsing skills" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour.526975b1d83c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Browsing skills" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour.0b40463d6cd5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Browsing skills, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour-pack.12bd797e227c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Browsing skills, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/skills-tour-plain.d55bb2f47191-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -54,7 +54,7 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 **Unlearning and refunds**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unlearning and refunds" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund.11e8d1362bec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unlearning and refunds" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund.428588b948ab-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unlearning and refunds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund-pack.ab402100544a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unlearning and refunds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/unlearn-refund-plain.d874ac7fe70f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -62,7 +62,7 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 **Buying an upgrade**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Buying an upgrade" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade.e563f64bcea1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Buying an upgrade" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade.6383841a6827-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Buying an upgrade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade-pack.18f3b907052b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Buying an upgrade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-upgrade-plain.27b57806a561-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -70,7 +70,7 @@ The Skills menu shows your level, knowledge and power. Each menu has **Back**, *
 **Learning an adaptation**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Learning an adaptation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn.144f57400931-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Learning an adaptation" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn.9d01931e8e88-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Learning an adaptation, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-pack.6ec634c18c15-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Learning an adaptation, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/learn-plain.f6807e96d1f1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -96,7 +96,7 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 **Changing preferences**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Changing preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences.28417921f8ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Changing preferences" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences.57a860b482e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Changing preferences, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences-pack.9e2de63e8f23-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Changing preferences, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/preferences-plain.6d59d37b4d79-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -120,14 +120,14 @@ Turn the pages to buy masteries for 20 knowledge each. Each one lets its learned
 **Ability resources**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ability resources" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources.72ede238b0f1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ability resources" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources.ab271a6df028-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ability resources, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-ability-resources-pack.0e7570a94ba0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 **Editing the HUD**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Editing the HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-editor.3ec2167cc6a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Editing the HUD" src="https://media.volmitsoftware.com/adapt-assets/demos/ui/hud-editor.03c9bdebf72a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 When the server permits personal settings, every adaptation has an enable switch and any additional personal controls along the bottom of its level screen. Each skill screen also has a master switch that suppresses your adaptations in that skill while preserving their individual choices. The skill pages list input modes, filters, personal limits, and other supported controls. When `playerSettingsEnabled` is `false`, these controls and resets are hidden and server defaults apply. You can still learn and unlearn under the normal rules.

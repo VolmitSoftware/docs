@@ -22,7 +22,7 @@ Pickaxes leading Agility makes the **Fleet Delver**. [Swap lead to Agility](/ada
 ### Cragbite
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.34d4cbff15c1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.9d5866ff9a6c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cragbite" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite.36e46dc2ef40-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cragbite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-pack.c998cf84cb08-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cragbite, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/1-cragbite-pack.d8040708d30b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -52,7 +52,7 @@ How to use: Hold jump against natural rock.
 ### Tunnel Sprint
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tunnel Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint.5e9518026ef1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tunnel Sprint" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint.3fbdc41d98c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tunnel Sprint, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint-pack.02a63b4c23c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tunnel Sprint, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/2-tunnel-sprint-plain.755370e7ab58-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -84,7 +84,7 @@ How to use: Sprint into natural rock with a pickaxe.
 ### Seam Hook
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.9eaddd2eb1ab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.ff09540847b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seam Hook" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook.be7f0cd1b269-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seam Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-pack.b04c46d61ea5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Seam Hook, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-agility/3-seam-hook-pack.b1df53ff3519-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -122,7 +122,7 @@ Pickaxes leading Architect makes the **Stonewrought Delver**. [Swap lead to Arch
 ### Tunnel Builder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tunnel Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder.18e8aaff187c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tunnel Builder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder.2f28e0866200-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tunnel Builder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder-pack.324865dde9b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tunnel Builder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/1-tunnel-builder-plain.03a25b14c33c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -148,7 +148,7 @@ Passive: each Earthshaker bore finishes its tunnel with cobblestone or cobbled d
 ### Cut to Plan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cut to Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan.d829edfdec10-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cut to Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan.1b958dcae0ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cut to Plan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan-pack.c0ce7faf43af-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cut to Plan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/2-cut-to-plan-plain.0d9d6372326a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -174,7 +174,7 @@ How to use: Sneak-mine inside your chalk rectangle.
 ### Spanwork
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spanwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork.36c93f68bf6b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spanwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork.bbb3b9b6e8c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spanwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork-pack.00ffbf946e77-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spanwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-architect/3-spanwork-plain.a91c9b93752f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -202,7 +202,7 @@ Pickaxes leading Axes makes the **Cleaving Delver**. [Swap lead to Axes](/adapt/
 ### Pick Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.85fd0580c00a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.235a0c6b1284-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pick Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw.33fbcf38cd2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pick Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-pack.2ced9eed9ce0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pick Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-axes/1-pick-throw-pack.47a39303eeeb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -310,7 +310,7 @@ Pickaxes leading Blocking makes the **Shielded Delver**. [Swap lead to Blocking]
 ### Miner's Bulwark
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Miner's Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.076386970852-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Miner's Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.384e980a77ef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Miner&#x27;s Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark.0e289861f769-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Miner's Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-pack.b33bed797874-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Miner&#x27;s Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/1-miners-bulwark-pack.90aa72191ce7-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -339,7 +339,7 @@ Passive: for 2 seconds after each natural block you break with a pickaxe, the sh
 ### Quarried Wall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarried Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall.3bc4c970f289-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarried Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall.05987e7e2d0c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quarried Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall-pack.99248aa6734f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quarried Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-blocking/2-quarried-wall-plain.3995d1d77120-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -394,7 +394,7 @@ Pickaxes leading Brewing makes the **Distilled Delver**. [Swap lead to Brewing](
 ### Rush Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rush Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic.9f3fbdf194fb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rush Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic.90ba3475fe44-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rush Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic-pack.9c3424af84de-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rush Tonic, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/1-rush-tonic-plain.8492de02f179-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -417,7 +417,7 @@ Passive: Haste from a potion you brewed and drank works one level higher while y
 ### Blackdamp
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.e0d1b58612a5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.38d80311b8cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blackdamp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp.ce7706edd462-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blackdamp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-pack.178ea2c0bb7d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blackdamp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/2-blackdamp-pack.f317be49334d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -447,7 +447,7 @@ How to use: Set a Prospector's Charge with a harmful brew in your Bandolier; pic
 ### Philter Skin
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Philter Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin.3041f3467f06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Philter Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin.c73f47cd9d3e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Philter Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin-pack.fdb6b71b4ef9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Philter Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-brewing/3-philter-skin-plain.6113583b0731-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -473,7 +473,7 @@ Pickaxes leading Chronos makes the **Timeless Delver**. [Swap lead to Chronos](/
 ### Rewound Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.8e5a09e49b7b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.3d8048565ab0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rewound Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick.16a446b66beb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rewound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-pack.87636edd0a67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rewound Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/1-rewound-pick-pack.988089fb6dd3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -515,7 +515,7 @@ Passive: while Eternal Pick's mining Resistance is on you (every few blocks you 
 ### Lasting Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.e802616fe4aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lasting Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey.28b1b8fe3685-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lasting Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey-pack.2800b6ec291b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lasting Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-chronos/3-lasting-survey-plain.a73d9af56020-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -543,7 +543,7 @@ Pickaxes leading Crafting makes the **Forged Delver**. [Swap lead to Crafting](/
 ### Vein to Block
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.52b800b48876-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vein to Block" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block.8ac9f64d937a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vein to Block, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block-pack.97ecfdd9e534-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vein to Block, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/1-vein-to-block-plain.77576b02b91e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -560,7 +560,7 @@ After Motherlode breaks a vein, Vein to Block packs matching materials from your
 ### Maker Mending
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.919f0b4bc961-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.df2854a1298c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Maker Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending.ff9ee8bd0749-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Maker Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-pack.4d9c0c7eae11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Maker Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/2-maker-mending-pack.386163e2abf4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -581,7 +581,7 @@ Carry damaged gear in your off hand. Each natural ore you strike repairs it in b
 ### Field Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.234b7ce5d6c0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.77c800ace5d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend.85417caddc1e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-pack.7d3b712296b2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-crafting/3-field-mend-pack.93fe114e0193-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -608,7 +608,7 @@ Pickaxes leading Discovery makes the **Wayfaring Delver**. [Swap lead to Discove
 ### Deep Survey
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey.945cb2d715b0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey.3566dc2fb115-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey-pack.90c9f64b07bf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/1-deep-survey-plain.1efc8e3b6750-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -634,7 +634,7 @@ How to use: Scan with Quarry Sense.
 ### Mineral Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mineral Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes.9c10a6e90d30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mineral Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes.5a61da42dcd6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mineral Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes-pack.4fd498d21a6b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Mineral Notes, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/2-mineral-notes-plain.b2172f3500d5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -660,7 +660,7 @@ How to use: Mine natural ore, then scan with Quarry Sense.
 ### Cave Map
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Map" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map.ab02f0d98444-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Map" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map.883a2a875cd2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cave Map, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map-pack.c6956c12b376-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cave Map, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-discovery/3-cave-map-plain.81f3c011f219-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -713,7 +713,7 @@ Passive: when the enchanting table gives your pickaxe neither Fortune nor Silk T
 ### Mending Pact
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.0b1a07822888-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.bb87330eaf9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mending Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact.120ad8275adf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mending Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-pack.d44e5939e5e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mending Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/2-mending-pact-pack.9c30ca84573a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -736,7 +736,7 @@ Passive: when your Mending pickaxe wears below a quarter of its durability, expe
 ### Vein Experience
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vein Experience" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience.a0b9edc9a627-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Vein Experience" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience.c72f05e11646-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vein Experience, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience-pack.8f3b0ddb7b69-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Vein Experience, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-enchanting/3-vein-experience-plain.a24e6a2380d3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -759,8 +759,8 @@ Pickaxes leading Excavation makes the **Earthen Delver**. [Swap lead to Excavati
 ### Pick and Sieve
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.88e5d93606fe-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.aa9fbb54cbf1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.05ee8f231d34-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pick and Sieve" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve.40d22d5461f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pick and Sieve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-pack.ad3893408797-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pick and Sieve, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-pack.f7234be6c751-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pick and Sieve, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/1-pick-and-sieve-plain.0da83a710475-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -782,7 +782,7 @@ Passive: your pickaxe digs dirt, sand, gravel, mud and clay at close to shovel s
 ### Clay Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.4aa544666b89-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Clay Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein.1a780e4bfa2c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clay Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein-pack.97a07a02c45e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clay Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/2-clay-vein-plain.cce257107811-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -799,7 +799,7 @@ While you hold Motherlode, sneak and mine clay or gravel with a pickaxe to break
 ### Shared Rhythm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.5b8b75e414f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.25af7128e39f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shared Rhythm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm.060ed575c8e5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Rhythm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-pack.0fa61e241839-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Rhythm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-excavation/3-shared-rhythm-pack.31b48c1afc0a-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -826,7 +826,7 @@ Pickaxes leading Golemancy makes the **Clockwork Delver**. [Swap lead to Goleman
 ### Ember Smelter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.a5224fe19ba9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ember Smelter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter.47f3245cd1c3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ember Smelter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter-pack.2d356ca82a68-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ember Smelter, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/1-ember-smelter-plain.162f5b5ec56f-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -844,8 +844,8 @@ Passive: while one of your golems is near, iron, gold and copper ore you mine wi
 ### Chisel Feed
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.0d1126bc1869-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.c0aa8aad5862-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.ecb4b52e0fb9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Chisel Feed" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed.1d71a7a169f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chisel Feed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-pack.395aa3aead63-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Chisel Feed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-pack.097238a0a1e4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chisel Feed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/2-chisel-feed-plain.5f4432eeed06-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -866,7 +866,7 @@ While you hold Motherlode, right-click iron or copper ore with a pickaxe while o
 ### Spare Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.18f077d4f334-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.32164777923f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spare Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick.40ade2d88dcb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spare Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-pack.e30838ef96d5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spare Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-golemancy/3-spare-pick-pack.cf9143330084-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -894,7 +894,7 @@ Pickaxes leading Herbalism makes the **Verdant Delver**. [Swap lead to Herbalism
 ### Geode Picking
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.5adfe544f7bb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Geode Picking" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking.40426fbcc6bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Geode Picking, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking-pack.7c8a2f71530e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Geode Picking, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/1-geode-picking-plain.0a81cce56ba7-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -911,7 +911,7 @@ Passive: an amethyst cluster, glow lichen or cave vines you mine with a pickaxe 
 ### Lush Sense
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.c848de6e932a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lush Sense" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense.893b13c5c0aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lush Sense, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense-pack.a4b7abaef437-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lush Sense, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/2-lush-sense-plain.343d7c9b5f56-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -931,7 +931,7 @@ Passive: each Quarry Sense scan (sneak and right-click with an iron or better pi
 ### Fungus Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.4fd41b31fcfd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fungus Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein.0bca27d2581f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fungus Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein-pack.2b2a8e85608d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fungus Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-herbalism/3-fungus-vein-plain.5c021828350b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -954,8 +954,8 @@ Pickaxes leading Hunter makes the **Feral Delver**. [Swap lead to Hunter](/adapt
 ### Stone Listener
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.120bc9d8b272-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.77b41cb66c08-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.985fa5ef6553-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stone Listener" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener.30db88248eae-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stone Listener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-pack.4e33f38828f8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stone Listener, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-pack.5b0a28692487-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stone Listener, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/1-stone-listener-plain.0a57c530be6d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -976,8 +976,8 @@ Passive: when Earthshaker bores a face or Motherlode breaks a vein (every connec
 ### Spawner Trophy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.8120c3ad9ebb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.471bc7740fb9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.e7eb7ae48312-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Spawner Trophy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy.bf598a2d62c7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spawner Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-pack.cee31edc4843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spawner Trophy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-pack.2b3c91ee6a6a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spawner Trophy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-hunter/2-spawner-trophy-plain.b0c1cfc778d4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1026,7 +1026,7 @@ Pickaxes leading Kinetics makes the **Kinetic Delver**. [Swap lead to Kinetics](
 ### Drop Shaft
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.7937f6b42cc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drop Shaft" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft.d1da99ba5f45-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drop Shaft, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft-pack.6e321dae8975-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drop Shaft, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/1-drop-shaft-plain.ab281721a2d0-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1046,7 +1046,7 @@ Break the block under your feet with a pickaxe, without sneaking, and you keep d
 ### Rockhammer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rockhammer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer.b518e004a3ed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rockhammer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer.840d7e48685a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rockhammer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer-pack.5fce7773aef5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rockhammer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/2-rockhammer-plain.5e2f52f3b380-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1071,7 +1071,7 @@ How to use: Mine natural blocks until your mace glints, then hit a creature with
 ### Titan Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.9343746da01d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.1ec7f529e950-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Titan Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore.71e85ca5d6d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Titan Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-pack.dac67f5c9252-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Titan Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-kinetics/3-titan-bore-pack.3cf539cc4d15-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1103,8 +1103,8 @@ Pickaxes leading Nether makes the **Infernal Delver**. [Swap lead to Nether](/ad
 ### Highway Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.ce679786740c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.5899eca6aeb2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.9bdb64d32c03-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Highway Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore.14978ecf2fa4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Highway Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-pack.7616e942f5c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Highway Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-pack.4ebf5f517ec2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Highway Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/1-highway-bore-plain.025a613d86d0-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1129,8 +1129,8 @@ How to use: Sneak and mine netherrack, basalt or blackstone with a pickaxe.
 ### Hellblast Charge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.d860197594da-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.ca2722208daf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.b5926c893ac5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellblast Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge.80072b030e01-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellblast Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-pack.72c4f2253228-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellblast Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-pack.64e262458d7f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellblast Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/2-hellblast-charge-plain.b43cc6e8505c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1157,8 +1157,8 @@ How to use: Set a Prospector's Charge on netherrack, basalt, blackstone or nethe
 ### Hellforge Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.e9a05ee162d3-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.0d25e680d648-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.cd2eb32de2e3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hellforge Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick.fae6cad2faa6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellforge Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-pack.fd2c44b8b85d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hellforge Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-pack.c5a060840234-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellforge Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-nether/3-hellforge-pick-plain.5959db7c23af-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1188,7 +1188,7 @@ Pickaxes leading Ranged makes the **Far-Sighted Delver**. [Swap lead to Ranged](
 ### Stone Splinters
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.5e85bb5b4529-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stone Splinters" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters.20b6533e9d17-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stone Splinters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters-pack.c31265fba1bd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stone Splinters, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/1-stone-splinters-plain.56c4b6a979ad-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1209,7 +1209,7 @@ Passive: each extra block Earthshaker bores (mining rock with a pickaxe also bre
 ### Chisel Shot
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.8614f090fc7c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Chisel Shot" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot.e2f302bf3cfa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chisel Shot, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot-pack.186713d2bc50-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Chisel Shot, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/2-chisel-shot-plain.55f0ecaf858e-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1228,7 +1228,7 @@ With Motherlode, aim at natural ore beyond arm’s reach and right-click the air
 ### Quarry Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.5c376be2c24e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.3a8a5a297dea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Quarry Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer.d7c4de654119-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quarry Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-pack.a53292fcce58-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Quarry Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-ranged/3-quarry-archer-pack.ca7e51990f1d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1256,7 +1256,7 @@ Pickaxes leading Rift makes the **Rifted Delver**. [Swap lead to Rift](/adapt/mu
 ### Deep Pocket Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.ae7f9cb78139-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Deep Pocket Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick.58c40c006c5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Pocket Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick-pack.63b2ac77f46d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Pocket Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/1-deep-pocket-pick-plain.b080fccfde17-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1273,7 +1273,7 @@ Passive: when your inventory is full, drops from blocks you mine with a pickaxe 
 ### Spare Pick Pull
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.6232bf74ece0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.2c0c3514e071-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spare Pick Pull" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull.e353699b2ce1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spare Pick Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-pack.fea3f6247749-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spare Pick Pull, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/2-spare-pick-pull-pack.d0bfbbc2ff75-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1293,8 +1293,8 @@ Sneak and right-click air with a pick to exchange it for the best spare in your 
 ### End Stone Rush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.9cdb6491faa5-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.689e5747eb0d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.98ddfc587a62-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of End Stone Rush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush.d9a6231f73a2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of End Stone Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-pack.45f6e72839d4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of End Stone Rush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-pack.349c68384422-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of End Stone Rush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-rift/3-end-stone-rush-plain.6c038624ce41-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1320,7 +1320,7 @@ Pickaxes leading Seaborne makes the **Tidal Delver**. [Swap lead to Seaborne](/a
 ### Dry Bore
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.c24a3827d5d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Dry Bore" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore.15bf35fb0693-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Dry Bore, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore-pack.cf219f9dc97a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Dry Bore, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/1-dry-bore-plain.22912815522d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1337,7 +1337,7 @@ Passive: when Earthshaker bores a face (mining rock with a pickaxe also breaks t
 ### Salvage Scan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.02e693e8b2bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Salvage Scan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan.6704fa944a99-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Salvage Scan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan-pack.660d52c26cc5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Salvage Scan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/2-salvage-scan-plain.2894d0fc3bc9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1356,7 +1356,7 @@ Passive: a Quarry Sense scan (sneak and right-click with an iron or better picka
 ### Quench Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.f8a486006321-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quench Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike.c74ba20a1583-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quench Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike-pack.6bdc5548c30b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quench Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-seaborne/3-quench-strike-plain.4a519666161a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1380,8 +1380,8 @@ Pickaxes leading Stealth makes the **Silent Delver**. [Swap lead to Stealth](/ad
 ### Muffled Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.2f0227e73ebc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.6c0285a66446-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.92625ff582d7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Muffled Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick.b09db76f0345-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Muffled Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-pack.1689f82311c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Muffled Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-pack.c87da6c65b08-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Muffled Pick, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/1-muffled-pick-plain.2e3b9843de55-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1400,7 +1400,7 @@ Passive: while you sneak with a pickaxe in hand, sculk sensors and shriekers may
 ### Cave Ambush
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.5dc1ef64f24b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cave Ambush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush.2177d71cf222-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cave Ambush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush-pack.e0a5813463da-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Cave Ambush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/2-cave-ambush-plain.0051862dcdd3-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1420,7 +1420,7 @@ While you hold Death Mark, sneak and hit a mob with a pickaxe before it targets 
 ### Rock Skin Ghost
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.51707f89ae28-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.b159f839d9c7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rock Skin Ghost" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost.cb66a641459e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rock Skin Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost-pack.217d304646f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rock Skin Ghost, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-stealth/3-rock-skin-ghost-pack.c0c459561923-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1446,8 +1446,8 @@ Pickaxes leading Swords makes the **Bladed Delver**. [Swap lead to Swords](/adap
 ### Whetstone Vein
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.de71db77162b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.c57357d01bac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.611e82547cc9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Whetstone Vein" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein.4d5f2b1e73d9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Whetstone Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-pack.c607fa283405-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Whetstone Vein, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-pack.1913b903bd84-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Whetstone Vein, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/1-whetstone-vein-plain.a6585cd4e61b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1469,7 +1469,7 @@ Passive: while a sword is on your hotbar, every so many ores Motherlode breaks a
 ### Shared Pact
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.ae0d7a8c4a51-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact.083cea8465a7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact-pack.50fe38896e02-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/2-shared-pact-plain.bf9056bae889-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1486,7 +1486,7 @@ Passive: while you hold Eternal Pick, damage that would break one of your swords
 ### Trophy Notch
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.a4f7812c9eed-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trophy Notch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch.fc67d4e9f762-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Notch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch-pack.ba480c7a8c9d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Notch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-swords/3-trophy-notch-plain.4002bea2c779-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1509,8 +1509,8 @@ Pickaxes leading Taming makes the **Wild Delver**. [Swap lead to Taming](/adapt/
 ### Ore Hound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.3f463e211e3a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.6727849bc63c-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.dcd4d80cb0ea-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ore Hound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound.9e79c0f0625f-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ore Hound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound-pack.7cf950fb18aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ore Hound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/1-ore-hound-plain.e879547701dc-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1531,7 +1531,7 @@ Passive: when you mine an ore with a pickaxe, your nearest tamed wolf runs to th
 ### Pack Animal
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Animal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal.ea68e2643320-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Animal" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal.52b78b95efe1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Animal, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal-pack.656b54ace3fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pack Animal, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/2-pack-animal-plain.4d7aad7748b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1549,7 +1549,7 @@ Passive: when your inventory has no room, drops from ore and blocks you mine wit
 ### Rhythm Mend
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.763b9e5e9d6c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.b3895fbde27a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rhythm Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend.57f2a261588d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rhythm Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-pack.82d205db3832-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rhythm Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-taming/3-rhythm-mend-pack.a521a273d4cf-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1577,7 +1577,7 @@ Pickaxes leading TragOul makes the **Sanguine Delver**. [Swap lead to TragOul](/
 ### Blooded Pick
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.3467e9639f42-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.65be6675bcc8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blooded Pick" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick.9f4ef2634433-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blooded Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-pack.20fc71a96ba7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blooded Pick, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/1-blooded-pick-pack.7096f3c6376b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1600,7 +1600,7 @@ Natural ore repairs the pick and gives you health back. Between veins a worn pic
 ### Fossil Raise
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.f3aa4fe40646-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fossil Raise" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise.bdcbd241205f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fossil Raise, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise-pack.3bb7165b2a9a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fossil Raise, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/2-fossil-raise-plain.7b5ece8a7fe1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1618,8 +1618,8 @@ Mine a vein to raise a skeletal servant to guard the dig. A fossil calls one imm
 ### Grave Robber
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.81da74de45b0-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.aef4b71a61f2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.d2b5c9e6440d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grave Robber" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber.9e8bfe26cc6c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grave Robber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-pack.b1fe4363e044-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Grave Robber, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-pack.f7f8506682f1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grave Robber, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/pickaxe-tragoul/3-grave-robber-plain.faffdf4800e9-pov.webm" muted loop playsinline controls preload="none"></video>

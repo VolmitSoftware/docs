@@ -15,7 +15,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Axes, 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.a08514adfc31-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.8bc50eb56bd7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Timberfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall-pack.b4ecadcf9fbd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Timberfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall-plain.0ae58b795114-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -43,7 +43,7 @@ Personal controls: Activation gesture (While sneaking/While not sneaking/Always)
 ### Sundering Cleave (`upgraded-axes-sundering-cleave`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.efe7de23d0d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.952114ce0249-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sundering Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-pack.40ed4fb6e868-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Sundering Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-plain.bbd568c099b4-observer.webm" muted loop playsinline controls preload="none"></video>

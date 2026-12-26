@@ -21,7 +21,7 @@ Use Alpha's Command to send every combat pet within 32 blocks leaping at your ma
 Open [Taming](/adapt/31-skill-taming) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Pack Mind for free. This permanently closes [mutations involving Taming](/adapt/mutation-abilities/taming).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Taming, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming.d089b63f8bd7-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Taming, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming.f55383d4f702-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Taming, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming-pack.0638cc45ee97-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Taming, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/taming-plain.de3b261a8988-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

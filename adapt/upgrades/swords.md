@@ -23,7 +23,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Swords
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.3f4a3a4ed474-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Witherblade" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade.aab93e78637b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Witherblade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade-pack.579c6afbe167-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Witherblade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-witherblade-plain.601e5ed752ab-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -108,7 +108,7 @@ Personal controls: Ignore passive mobs (on/off); Bleed particles (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.fcf456183916-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.31bf2e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Duelist&#x27;s Verdict" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict.75a2717e0d52-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Duelist&#x27;s Verdict, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict-pack.1ad822c1e959-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Duelist&#x27;s Verdict, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-duelists_verdict-plain.50fbe0bffcb1-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

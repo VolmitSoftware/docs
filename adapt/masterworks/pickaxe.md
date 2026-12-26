@@ -21,7 +21,7 @@ Mine with a pickaxe from three blocks farther away. Veinminer and Tunnel Bore st
 Open [Pickaxe](/adapt/25-skill-pickaxes) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Deep Reach for free. This permanently closes [mutations involving Pickaxe](/adapt/mutation-abilities/pickaxe).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe.9ebd78ebf6a0-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe.99577b5660fa-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe-pack.035cf32ffc0d-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Pickaxe, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/pickaxe-plain.08ef0a1bddc6-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -33,7 +33,7 @@ Each mastery costs **20 Pickaxe knowledge**. Its learned members share one power
 ### Veinbreaker
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.0691a778ec2b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.c166204e4782-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Veinbreaker" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker.3d87de836ab6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.3787ba4a2aa0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Veinbreaker, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/veinbreaker-pack.98f01f91af94-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -48,7 +48,7 @@ Veinminer jumps a 1-block stone gap to the same ore.
 ### Borer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer.bfb97801b8bc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borer" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer.f04e15a68f7b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer-pack.037273c6fe38-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/borer-plain.af83a82dad14-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -60,7 +60,7 @@ Deepslate and obsidian speed boosts last 5 seconds longer.
 ### Ore Reader
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ore Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader.2bf1c38d6f2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ore Reader" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader.d0681e1faee6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ore Reader, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader-pack.cab995b5e9c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ore Reader, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/pickaxe/ore_reader-plain.20a6d82ceeed-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

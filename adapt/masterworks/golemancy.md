@@ -23,7 +23,7 @@ This choice affects your whole skill. To upgrade an individual golem, see [Maste
 Open [Golemancy](/adapt/34-skill-golemancy) at skill level 15 and select **Masterwork** to preview the choice. Select **Masterwork** again and **Confirm** to keep your learned adaptations and gain Artificer's Presence for free. This permanently closes [mutations involving Golemancy](/adapt/mutation-abilities/golemancy).
 
 <div class="adapt-demo">
-<video aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy.89e58b8ed364-ingame.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy.a0552ac5a84f-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy-pack.670584566e5b-ingame.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="How to masterwork Golemancy, buy each mastery and unlock the capstone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masterworks/golemancy-plain.12236c7ec138-ingame.webm" muted loop playsinline controls preload="none"></video>
 </div>

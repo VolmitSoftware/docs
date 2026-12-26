@@ -46,8 +46,8 @@ Toggle defaults preserve the standard behavior. Size and rate presets default to
 ### Quick-Click Enchant (`enchanting-quick-enchant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Quick-Click Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant.654ba3773a86-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Quick-Click Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Quick-Click Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant.6b369064d199-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Quick-Click Enchant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant.b26f33f12455-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Quick-Click Enchant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant-pack.75de236b4d1f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Quick-Click Enchant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/quick_enchant-plain.a971d2ddf04d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -64,8 +64,8 @@ Left-click one enchanted book from the cursor onto one non-book item in a contai
 ### Lapis Return (`enchanting-lapis-return`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lapis Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return.3fcb995aa110-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lapis Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lapis Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return.63dd00cc9063-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lapis Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return.d97e95b8da73-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lapis Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return-pack.a62981f492f3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lapis Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/lapis_return-plain.6c1b9133b406-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -84,8 +84,8 @@ Successful paid table enchants have a chance to return up to your adaptation lev
 ### XP Return (`enchanting-xp-return`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of XP Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return.c67cfdb503ed-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of XP Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of XP Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return.c7f6cd659b84-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of XP Return" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return.ca3771644858-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of XP Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return-pack.d886eee70665-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of XP Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/xp_return-plain.36f33f436b88-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -104,8 +104,8 @@ Each committed enchant in survival or adventure can return one vanilla XP orb of
 ### Anvil Savant (`enchanting-anvil-savant`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Anvil Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant.794c079e985b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Anvil Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Anvil Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant.429694d50998-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anvil Savant" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant.7be038a79ed3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Anvil Savant, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant-pack.b1495d9c750e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Anvil Savant, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/anvil_savant-plain.480bb5bc6707-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -124,7 +124,7 @@ Anvil combine, repair, and rename costs become `max(minimumCost, ceil(oldCost * 
 ### Offer Reroll (`enchanting-offer-reroll`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.0446f10308c3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.f0d046bece4d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Offer Reroll" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll.8fc4714974f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Offer Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll-pack.2414cf5bb84b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Offer Reroll, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/offer_reroll-pack.50cdc7b44992-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -149,8 +149,8 @@ Sneak-right-click an enchanting table with the main hand, or sneak-right-click a
 ### Bookshelf Attunement (`enchanting-bookshelf-attunement`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bookshelf Attunement" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement.76717e01f5fa-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bookshelf Attunement" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bookshelf Attunement" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement.560443f5344b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bookshelf Attunement" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement.fb74d9ae11e0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bookshelf Attunement, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement-pack.46ffcf4967e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bookshelf Attunement, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/bookshelf_attunement-plain.76f64cf7df49-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -168,8 +168,8 @@ Offers gain `max(1, round(powerBase + levelPercent * powerFactor))` virtual book
 ### Grindstone Recovery (`enchanting-grindstone-recovery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grindstone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery.9aaf9ac59c56-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Grindstone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grindstone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery.d5ce669f50bf-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Grindstone Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery.5235df020f10-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grindstone Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery-pack.09e3151268b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grindstone Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/grindstone_recovery-plain.8d54cf1c1607-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -194,7 +194,7 @@ Taking a completed grindstone result can return one random enchantment from an e
 ### Curse Cleansing (`enchanting-curse-cleansing`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.32a607f6702b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.e7e326ce2811-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Curse Cleansing" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing.0619d4ea8374-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Curse Cleansing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing-pack.ecb6c1fd5487-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Curse Cleansing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/curse_cleansing-pack.dfe539d5cc43-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -213,8 +213,8 @@ Sneak-click a grindstone result, with the other input empty or not, to consume o
 ### Tome Rebinding (`enchanting-tome-rebinding`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tome Rebinding" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding.0debc6bb76e2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tome Rebinding" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding.c2a5cbb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tome Rebinding" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding.06b107654998-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tome Rebinding" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding.3f826905b1aa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tome Rebinding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding-pack.0641533f5e20-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tome Rebinding, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/tome_rebinding-plain.d37d547620f9-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -235,7 +235,7 @@ Dropping exactly one book that stores two or more enchantments, while looking at
 ### Soul Link (`enchanting-soul-link`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.f0cd7b634d5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.f6caf1328204-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Soul Link" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link.f93fd9b2a7f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soul Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link-pack.04ab4c92bcb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soul Link, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/soul_link-pack.f04347ca9b11-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -261,7 +261,7 @@ Sneak-right-click an anvil block while holding an enchanted item or book in the 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.5192a7627982-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Arcane Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon.484d67dbbcaa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arcane Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon-pack.92b8b5d49fbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arcane Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/arcane_siphon-plain.badb215a69e4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -281,8 +281,8 @@ A credited kill of a living entity wearing or holding enchanted gear, not a `/ki
 ### Rune Sight (`enchanting-rune-sight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rune Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight.fcbba51f3f6a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rune Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rune Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight.fb69ff1498b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rune Sight" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight.1a5f98b9d32c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rune Sight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight-pack.f8851a8b00aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rune Sight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/rune_sight-plain.0873633b6a4d-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -299,8 +299,8 @@ Hidden enchanting-table offers are shown on the action bar as name, level, and c
 ### Infusion Transfer (`enchanting-infusion-transfer`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Infusion Transfer" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer.1d0b68ec1cd7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Infusion Transfer" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Infusion Transfer" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer.433eebdf92ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Infusion Transfer" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer.540911b77d0c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Infusion Transfer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer-pack.8e0af0d1aeb7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Infusion Transfer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/infusion_transfer-plain.29f13ac2938a-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -323,7 +323,7 @@ With an empty cursor and without sneaking, right-click the left anvil slot, whic
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.dca610db376f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.da5d0e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Echo of Knowledge" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge.386c7dbd5103-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo of Knowledge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge-pack.25f3b72a04ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Echo of Knowledge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/enchanting/echo_of_knowledge-plain.9ceef060e67b-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
