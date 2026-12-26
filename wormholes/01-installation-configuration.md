@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Install, client mod, data folder, wormholes.toml, quality profiles, and uninstalling"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "wormholes"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -85,6 +85,14 @@ The client creates this file in its `config/` folder on first launch and reads i
 | `camera-roll-ease-seconds` | `0.35` | Seconds over which the camera tilt left after crossing a twisted or upside-down portal pair eases back to level, 0–2. `0` levels the camera at once |
 
 ## Build distributions
+
+Clone the repository with its Optics submodule, or run `git submodule update --init` in an existing checkout:
+
+```sh
+git clone --recurse-submodules https://github.com/VolmitSoftware/Wormholes.git
+```
+
+`gradle.properties` names the versions of both libraries. `opticsVersion` must equal the version of the submodule `optics/`. VolmLib comes from JitPack in the version of `volmLibVersion`, or from a `VolmLib` folder beside the checkout with the same version. A different version stops the build. See [Local dependencies and logs](/volmlib/api/building#local-dependencies-and-logs).
 
 Build with Java 25 from the repository root. `./gradlew buildAll` builds and checks the plugin jar for Bukkit, Velocity, and BungeeCord, the API, and every supported Minecraft version for Fabric, Forge, and NeoForge. Minecraft versions declared under `gradle/minecraft-versions/` join the mod matrix automatically. Artifacts remain in their project or adapter build directories.
 

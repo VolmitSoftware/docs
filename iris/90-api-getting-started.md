@@ -2,7 +2,7 @@
 title: "API - Getting Started"
 description: "Iris documentation: API - Getting Started"
 published: true
-date: 2026-10-21T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -45,7 +45,7 @@ Set `iris.revision` to the selected tag or commit. Use the API jar only for comp
 
 For a local source build, run `./gradlew publishToMavenLocal`. This installs `art.arcane:iris:<irisVersion>` into local Maven. Use those coordinates with `provided` when building against your own checkout. They do not identify the JitPack artifact.
 
-Source builds use a local VolmLib checkout when available and support parallel Gradle execution. Use `-PlocalVolmLibDirectory=<path>` to select a checkout or `-PuseLocalVolmLib=false` to resolve published dependencies.
+Source builds support parallel Gradle execution. They take VolmLib from JitPack in the version of `volmLibVersion` in `gradle.properties`. A `VolmLib` folder beside the Iris checkout is used instead when it has the same version, and stops the build when it has another. Use `-PlocalVolmLibDirectory=<path>` to select another checkout or `-PuseLocalVolmLib=false` to use the published version. See [Local dependencies and logs](/volmlib/api/building#local-dependencies-and-logs).
 
 You can also compile against the full plugin jar:
 

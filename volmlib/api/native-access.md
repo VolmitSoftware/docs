@@ -2,7 +2,7 @@
 title: "Native server access"
 description: "Select versioned native capabilities for plugin integrations"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "volmlib, api, native"
 editor: markdown
 dateCreated: 2026-09-20T00:00:00.000Z
@@ -12,7 +12,7 @@ VolmLib provides typed interfaces for native server operations. Bundle the inter
 
 ## Dependencies
 
-Use the same VolmLib release for every module:
+Use the same VolmLib version for every module. [Dependency](/volmlib/api#dependency) shows the repository to add and where to read the version:
 
 ```groovy
 dependencies {
@@ -151,7 +151,7 @@ Run conversion on an IO executor. The caller owns source backups, chunk verifica
 
 ## Terrain and world generation
 
-Add `native-terrain-api` and `shared` at the same VolmLib release for terrain integrations. The 26.2, 26.3, and 26.4.1 modules provide `terrain.NativeTerrainAccess` for block, biome, registry, palette, chunk, tile, and structure operations:
+Add `native-terrain-api` and `volmlib-shared` at the same VolmLib version for terrain integrations. The 26.2, 26.3, and 26.4.1 modules provide `terrain.NativeTerrainAccess` for block, biome, registry, palette, chunk, tile, and structure operations:
 
 ```java
 NativeTerrainAccess terrain = NativeAdapters.require(NativeTerrainAccess.class);

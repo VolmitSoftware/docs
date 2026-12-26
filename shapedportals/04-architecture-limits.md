@@ -2,7 +2,7 @@
 title: "Shaped Portals: Developer reference"
 description: "Geometry constraints, the portal registry, the Wormholes handoff, and building from source"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "shapedportals, architecture, physics, limits"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -66,7 +66,7 @@ Run from the ShapedPortals repository root:
 .\gradlew.bat build
 ```
 
-The build resolves a local VolmLib checkout by walking up the directory tree. Use `-PlocalVolmLibDirectory=<path>` or `VOLMLIB_DIR` for an explicit checkout, or `-PuseLocalVolmLib=false` for remote resolution.
+The build takes VolmLib from JitPack in the version of `volmLibVersion` in `gradle.properties`. A `VolmLib` folder beside the checkout, or beside a folder above it, is used instead when it has the same version, and stops the build when it has another. Use `-PlocalVolmLibDirectory=<path>` or `VOLMLIB_DIR` for another checkout, or `-PuseLocalVolmLib=false` for the published version.
 
 `build` runs verification and creates the selected `build/libs/ShapedPortals v<version> [CraftBukkit] <versions>.jar`. The React pack is written to `build/distributions/react-api-packs/`. After registering the source workspace, `projects build shapedportals --target bukkit` in Multiplexor builds the Wormholes API dependency first and passes its verified jar to the isolated plugin build. Use a named destination to export or deliver the plugin; see [Project builds](/servermultiplexor/13-project-builds).
 

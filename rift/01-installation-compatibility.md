@@ -2,7 +2,7 @@
 title: "Rift: Installation and Compatibility"
 description: "Minecraft and Java requirements, installation, builds, and Folia limits"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "rift, installation, compatibility, java, folia"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -40,7 +40,7 @@ Build with JDK 25:
 
 Use `gradlew.bat clean build` on Windows. The verified distribution goes to `build/libs/` and `../BUILDS/Rift.jar`. `-PbuildsDirectory=<path>` changes staging. `buildSwiftSwamp` uses the same verified staging workflow. Neither workflow installs the jar on a server.
 
-Gradle uses a sibling VolmLib composite build when available. Set `-PuseLocalVolmLib=false` to use the published coordinate.
+Gradle takes VolmLib from JitPack in the version of `volmLibVersion` in `gradle.properties`. A `VolmLib` folder beside the checkout is used instead when it has the same version, and stops the build when it has another. Set `-PuseLocalVolmLib=false` to use the published version.
 
 The distribution relocates and shrinks the required VolmLib code. SlimJar downloads and relocates Gson, TOML, and Adventure runtime dependencies instead of bundling them into the main jar. The bootstrap code and reflection-dependent fields remain available after shrinking.
 

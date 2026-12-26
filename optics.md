@@ -2,7 +2,7 @@
 title: "Optics"
 description: "Java reference for portal geometry, masks, animation, projection and ClientView"
 published: true
-date: 2026-10-12T01:06:17.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "optics, api"
 editor: markdown
 dateCreated: 2026-10-08T12:00:00.000Z
@@ -15,7 +15,7 @@ These pages describe the library API. Library support for an effect does not imp
 | Item | Reference |
 |---|---|
 | Dependency | `art.arcane:optics:<opticsVersion>` |
-| Version | `opticsVersion` in the source repository's `gradle.properties` |
+| Version | Four numbers, `opticsVersion` in the source repository's `gradle.properties` |
 | Platform | Pure Java, with Fastutil and no Minecraft or mod-loader types |
 | Source | [VolmitSoftware/Optics](https://github.com/VolmitSoftware/Optics) |
 

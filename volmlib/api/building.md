@@ -2,7 +2,7 @@
 title: "Workspace builds"
 description: "Parallel plugin builds, test workers, local dependencies, and build logs"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "volmlib, development, builds, testing"
 editor: markdown
 dateCreated: 2026-09-03T03:00:00.000Z
@@ -65,9 +65,9 @@ Build for the target host with its Rust toolchain. wgpu selects an available sup
 
 ## Loader-neutral dependencies
 
-Use `com.github.VolmitSoftware.VolmLib:volmlib-localization:<version>` for language catalogs, validated message editing, locale downloads, and personal language preferences without a Bukkit dependency. Use `com.github.VolmitSoftware.VolmLib:volmlib-web:<version>` for `MclogsClient`. Use `com.github.VolmitSoftware.VolmLib:volmlib-crypto:<version>` for `Ed25519`, `Ed25519KeyFiles`, `Ed25519Tls`, and `IpRange` with no other dependencies; `shared` already contains these classes. Keep these modules on the same VolmLib version as `shared` and the native modules.
+Use `com.github.VolmitSoftware.VolmLib:volmlib-localization:<version>` for language catalogs, validated message editing, locale downloads, and personal language preferences without a Bukkit dependency. Use `com.github.VolmitSoftware.VolmLib:volmlib-web:<version>` for `MclogsClient`. Use `com.github.VolmitSoftware.VolmLib:volmlib-crypto:<version>` for `Ed25519`, `Ed25519KeyFiles`, `Ed25519Tls`, and `IpRange` with no other dependencies; `volmlib-shared` already contains these classes. Keep these modules on the same VolmLib version as `volmlib-shared` and the native modules.
 
-Local composite builds substitute `volmlib-localization` with `:localization`, `volmlib-web` with `:web`, and `volmlib-crypto` with `:crypto`. Builds using remote coordinates need those modules published at the selected revision. A dependency declared with `transitive = false` must list every module it bundles explicitly.
+Every VolmLib version on JitPack has all modules, and a [local checkout](#local-dependencies-and-logs) replaces all of them. A dependency declared with `transitive = false` must list every module it bundles explicitly.
 
 ## Build selected plugin jars
 
@@ -150,7 +150,7 @@ Keep these declarations limited to implementation packages. Public contracts and
 
 ## Parallel builds and tests
 
-Multiplexor's `--jobs`, `--memory`, and `--workers` limits apply across selected targets. Each target declares its memory and worker requirements. Independent targets from the same project can run together as soon as the shared budget allows. Local composite build outputs and Gradle user homes remain separate for each target. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits).
+Multiplexor decides how many targets run at once and how many workers and how much memory each one gets. Independent targets from the same project can run together when the machine has room. Local composite build outputs and Gradle user homes remain separate for each target. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits).
 
 Use an individual project's wrapper for standalone tasks:
 
@@ -163,13 +163,22 @@ For Iris's shared mod tests, use `./gradlew moddedTest`. Its `verifyModdedMatrix
 
 ## Local dependencies and logs
 
-Standalone plugin builds locate VolmLib by walking up from their project root. Set `-PlocalVolmLibDirectory=/path/to/VolmLib` or `VOLMLIB_DIR` to select a checkout explicitly. Use `-PuseLocalVolmLib=false` only when remote dependency resolution is intended.
+Each plugin names its VolmLib version in the line `volmLibVersion=` of the `gradle.properties` in its project root. The build downloads that version from JitPack.
 
-Managed builds use the captured local dependencies and retain per-target logs, exit codes, durations, and artifact hashes with the run. Source snapshots, working copies, logs, artifacts, and Gradle caches live under Multiplexor's [project build storage](/servermultiplexor/13-project-builds#dashboard-and-storage).
+A `VolmLib` folder beside the plugin, or beside a folder above it, is used instead when its `volmLibVersion` is the same. When it has another version, the build stops and names both. Set the two lines to the same version, or ignore the checkout.
+
+| Setting | Effect |
+|---|---|
+| `-PlocalVolmLibDirectory=/path/to/VolmLib`, `VOLMLIB_DIR`, or `localVolmLibDirectory` in `.gradle/local.properties` of the plugin | Use the checkout at this path. Its version must match too |
+| `-PuseLocalVolmLib=false` | Ignore checkouts and use the published version |
+
+To change the version of all plugins at once, run `./bump.sh <version>` in VolmLib. It writes the version to VolmLib and to every repository beside it that has a `volmLibVersion=` line. The version must be four numbers and higher than the current one. Plugins can download it from JitPack once VolmLib has a Git tag with the same four numbers, without a `v`.
+
+Managed builds use the captured local dependencies, so the VolmLib checkout registered in Multiplexor needs the same version as the plugin. They retain per-target logs, exit codes, durations, and artifact hashes with the run. Source snapshots, working copies, logs, artifacts, and Gradle caches live under Multiplexor's [project build storage](/servermultiplexor/13-project-builds#dashboard-and-storage).
 
 ## Automatic jar thinning
 
-Every plugin build applies the `art.arcane.volmit-packaging` Gradle plugin from VolmLib's `packaging` module. The local VolmLib composite supplies this build dependency. Builds without the local checkout need the matching published packaging artifact.
+Every plugin build applies the `art.arcane.volmit-packaging` Gradle plugin from VolmLib's `packaging` module. It is a `buildscript` dependency, `com.github.VolmitSoftware.VolmLib:packaging:<version>`, with the same version as the other modules. When the build uses a local checkout, the plugin comes from there.
 
 The plugin runs directly on each distributable archive task, including all four Iris platforms. Normal `shadowJar`, `jar`, and build commands use it without a workspace init script. It adds no build-tool classes to the runtime jar.
 

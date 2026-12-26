@@ -221,7 +221,7 @@ Full key list: [03 - Configuration](/iris/03-configuration).
 
 ## Native runtime dependencies
 
-Fresh Bukkit installations download required libraries from dependency repositories, including JitPack. Allow outbound HTTPS and write access to `plugins/Iris/cache/libraries/`. The native noise library for your platform comes from GitHub (`raw.githubusercontent.com` or `api.github.com`) into `plugins/Iris/cache/natives/`. When that download fails, startup logs the file's address, checksum and destination so you can place it by hand; until then Iris uses Java sampling.
+Fresh Bukkit installations download required libraries from dependency repositories, including JitPack. Allow outbound HTTPS and write access to `plugins/Iris/cache/libraries/`. The native noise library for your platform comes from GitHub (`raw.githubusercontent.com`) into `plugins/Iris/cache/natives/`. When that download fails, startup logs the file's address, checksum and destination so you can place it by hand; until then Iris uses Java sampling.
 
 Keep both caches for subsequent offline starts. Changing Iris or Minecraft versions may require another download. Do not install dependency jars as separate plugins. Fabric, Forge and NeoForge jars include their required libraries for offline startup.
 

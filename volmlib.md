@@ -2,7 +2,7 @@
 title: "VolmLib"
 description: "The shared library behind the Volmit Software plugin suite"
 published: true
-date: 2026-11-26T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "volmlib"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
@@ -17,6 +17,8 @@ These pages are for plugin developers building against it.
 | What it is | A shaded Java library |
 | Install | Nothing to install. It ships inside each plugin |
 | Provides | Scheduling, commands, localization, diagnostics, PlaceholderAPI, NBT and region-file I/O, Bukkit utilities |
+| Dependency | `com.github.VolmitSoftware.VolmLib:<module>:<version>` from JitPack |
+| Version | Four numbers, the line `volmLibVersion=` in `gradle.properties` |
 | Source | [github.com/VolmitSoftware/VolmLib](https://github.com/VolmitSoftware/VolmLib) |
 
 - [API overview *Packages, dependencies, and threading*](/volmlib/api)

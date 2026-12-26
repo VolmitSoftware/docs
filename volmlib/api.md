@@ -2,7 +2,7 @@
 title: "VolmLib API"
 description: "VolmLib documentation: API overview for plugin developers"
 published: true
-date: 2026-12-09T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "volmlib, api"
 editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
@@ -98,9 +98,23 @@ repositories {
 }
 
 dependencies {
-    implementation('com.github.VolmitSoftware:VolmLib:<version>')
+    implementation('com.github.VolmitSoftware.VolmLib:volmlib-shared:<version>')
 }
 ```
+
+`<version>` is four numbers, for example `1.0.0.0`. The current one is the line `volmLibVersion=` in VolmLib's [`gradle.properties`](https://github.com/VolmitSoftware/VolmLib/blob/master/gradle.properties). Every release is a Git [tag](https://github.com/VolmitSoftware/VolmLib/tags) with the same four numbers, without a `v`, and its files never change.
+
+| Module | Contents |
+|---|---|
+| `volmlib-shared` | The library for Bukkit plugins. It includes the classes of `volmlib-localization`, `volmlib-web` and `volmlib-crypto` |
+| `volmlib-localization`, `volmlib-web`, `volmlib-crypto` | Parts that need no Bukkit, see [Loader-neutral dependencies](/volmlib/api/building#loader-neutral-dependencies) |
+| `volmlib-editor-link` | The link between a plugin and its web editor: pairing codes, access tokens, and direct and relay connections. It needs Java 21 and no Bukkit |
+| `native-api`, `native-common`, `native-v<release>` | Native server operations, see [Native server access](/volmlib/api/native-access) |
+| `native-terrain-api` | Interfaces for blocks, biomes, registries and world generation, see [Terrain and world generation](/volmlib/api/native-access#terrain-and-world-generation) |
+| `native-minecraft26_2-sources` | Minecraft sources that a Fabric, Forge or NeoForge mod build compiles itself, see [Modded client integrations](/volmlib/api/native-access#modded-client-integrations) |
+| `packaging` | The Gradle plugin that shrinks and checks plugin jars, see [Automatic jar thinning](/volmlib/api/building#automatic-jar-thinning) |
+
+Use the same version for every module.
 
 Relocate `art.arcane.volmlib` to a package owned by your plugin when shading. Do not expose VolmLib types in a public API shared with another plugin; each plugin normally has its own relocated copy.
 

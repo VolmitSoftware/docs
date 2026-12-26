@@ -144,7 +144,7 @@ Use the Bukkit command names shown below.
 | Command | Aliases | Platforms | Params (Bukkit-style) | Description |
 |---------|---------|-----------|------------------------|-------------|
 | (empty) / help | | Both | `[section]` (modded) | Open help. Modded supports a section path and page number |
-| `debug info` | | **Bukkit-only** | — | Show the running jar, Iris and VolmLib revisions, changed diagnostic settings, pack results, JVM resources and planned pregeneration workers |
+| `debug info` | | **Bukkit-only** | — | Show the running jar, the Iris revision, the VolmLib version, changed diagnostic settings, pack results, JVM resources and planned pregeneration workers |
 | `debug dump` | | **Bukkit-only** | `[upload=true]` | Save a support report. Use `/iris debug dump upload=false` to keep it local. Requires `iris.debugdump` |
 | `metrics` | `measure` | Both | — | Show generation timings for the current Iris world. Bukkit also shows the world name and its most recent loaded chunk count |
 | `debug version` | | **Bukkit-only** | — | Print `Iris v<version>`; `/iris version` is hidden from help |

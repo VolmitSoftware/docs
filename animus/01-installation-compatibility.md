@@ -2,7 +2,7 @@
 title: "Animus: Installation and Compatibility"
 description: "Requirements, installation, data folder layout and platform differences"
 published: true
-date: 2026-12-21T07:24:09.176Z
+date: 2026-12-25T20:00:00.000Z
 tags: "animus, installation, compatibility, paper, spigot, folia, fabric, neoforge, forge"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -148,4 +148,4 @@ Building needs JDK 25. From the repository root:
 
 The plugin jar is written to `build/distributions/`. Mod jars are written to `adapters/<loader>/build/<minecraft>/libs/`, or also to `build/distributions/` with `-PincludeModDistributions=true`. The converter is installed in `converter/build/install/converter/`.
 
-The build uses a VolmLib checkout found beside or above the Animus checkout. Point it elsewhere with `-PlocalVolmLibDirectory=<path>` or the `VOLMLIB_DIR` environment variable, or use the published dependency with `-PuseLocalVolmLib=false`.
+The build takes VolmLib from JitPack in the version of `volmLibVersion` in `gradle.properties`. A `VolmLib` folder beside the Animus checkout, or beside a folder above it, is used instead when it has the same version, and stops the build when it has another. Point the build elsewhere with `-PlocalVolmLibDirectory=<path>` or the `VOLMLIB_DIR` environment variable, or use the published version with `-PuseLocalVolmLib=false`.

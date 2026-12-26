@@ -2,7 +2,7 @@
 title: "Optics Overview"
 description: "Build Optics and understand its packages, API guarantees, and integration boundaries"
 published: true
-date: 2026-12-11T00:00:00.000Z
+date: 2026-12-25T20:00:00.000Z
 tags: "optics, api"
 editor: markdown
 dateCreated: 2026-10-08T12:00:00.000Z
@@ -15,12 +15,12 @@ Optics is the Java library behind Wormholes' portal geometry and projection. It 
 | | |
 |---|---|
 | Coordinates | `art.arcane:optics` |
-| Version | `opticsVersion` in the repository's `gradle.properties` |
+| Version | Four numbers, `opticsVersion` in the repository's `gradle.properties` |
 | Java | 25, compiled with `-parameters` |
 | Runtime dependency | `it.unimi.dsi:fastutil` |
 | Source | [github.com/VolmitSoftware/Optics](https://github.com/VolmitSoftware/Optics) |
 
-Build from the repository root with `./gradlew build`. `./gradlew test` runs the unit tests alone, and `./gradlew publishToMavenLocal` installs the jar and its sources jar as `art.arcane:optics:<opticsVersion>` in the local Maven repository. Inside a Wormholes checkout the same source is the `optics/` submodule and `./gradlew :optics:test` runs its tests from there. Wormholes shades the library into every distribution, so a plugin that only talks to Wormholes never adds Optics itself.
+Build from the repository root with `./gradlew build`. `./gradlew test` runs the unit tests alone, and `./gradlew publishToMavenLocal` installs the jar and its sources jar as `art.arcane:optics:<opticsVersion>` in the local Maven repository. Inside a Wormholes checkout the same source is the `optics/` submodule and `./gradlew :optics:test` runs its tests from there. The `gradle.properties` of Wormholes has an `opticsVersion` line too, and the build stops when it differs from the submodule. To change the version, run `./bump.sh <version>` in `optics/`, which sets both lines. Wormholes shades the library into every distribution, so a plugin that only talks to Wormholes never adds Optics itself.
 
 ## Packages
 
