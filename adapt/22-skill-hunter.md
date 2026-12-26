@@ -277,7 +277,9 @@ Drops from any mob kill go to the inventory regardless of the held item; block d
 <video aria-label="First-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.48cfefa373e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.55e9f1b38a6d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.9110f2006141-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.e6c03578e3be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Skinner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-plain.bcfd4ba7c3bc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Trophy Skinner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-plain.e2cbb8abbc2a-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 5 knowledge

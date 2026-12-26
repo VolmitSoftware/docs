@@ -314,7 +314,10 @@ How to use: Shield in the off hand, hold right-click with the trident to guard, 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.5ee4457b2377-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spray Shield" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield.7b43d5c4bb91-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spray Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-pack.3976d928cbf5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spray Shield, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-pack.6dc95e08cdba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spray Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-plain.e4a361617c4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spray Shield, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/2-spray-shield-plain.46747a5d7432-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -337,7 +340,9 @@ How to use: Block a hit from a mob or a player.
 <video aria-label="First-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.19f31e64b0be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lightning Rod" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod.a9dc5ffe45e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lightning Rod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-pack.ab117d0ced90-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lightning Rod, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-pack.45b94ebb63a4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lightning Rod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-plain.eb18b2860682-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Lightning Rod, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-blocking/3-lightning-rod-plain.32c410adf75c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
@@ -537,6 +542,8 @@ Seaborne leading Crafting makes the **Forged Tidecaller**. [Swap lead to Craftin
 <video aria-label="Third-person demonstration of Gutting Table" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table.e10dbcc3ddea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Gutting Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-pack.15ff6451ea48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Gutting Table, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-pack.e689db13074a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Gutting Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-plain.c5aa5e53a44b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Gutting Table, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-crafting/1-gutting-table-plain.18a03f325a28-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -678,6 +685,8 @@ Seaborne leading Enchanting makes the **Runic Tidecaller**. [Swap lead to Enchan
 <video aria-label="Third-person demonstration of Deep Tome" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome.b8467c36c53b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deep Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-pack.5f0b7fdae19b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deep Tome, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-pack.f1a8bda2eeff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Deep Tome, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-plain.12fe99a0c408-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Deep Tome, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-enchanting/1-deep-tome-plain.3765135c34c8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -929,6 +938,8 @@ Passive: while you are in water, kelp, sea pickles and coral fans around you gro
 <video aria-label="Third-person demonstration of Chummed Water" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water.4086c47778b3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Chummed Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-pack.e1fa0b3df8c6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Chummed Water, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-pack.e70a6a6e6c8d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Chummed Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-plain.b1b823e52ce3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Chummed Water, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-herbalism/2-chummed-water-plain.19eddb4d2d5c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1187,6 +1198,8 @@ Seaborne leading Pickaxes makes the **Deep Tidecaller**. [Swap lead to Pickaxes]
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deep Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line.6e99a1a99dba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Deep Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line.88f2031b2061-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Deep Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line-pack.c2b36025cfa7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Deep Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line-pack.0c31cfd98927-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deep Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line-plain.c97c112cfd18-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Deep Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-pickaxe/1-deep-line-plain.3c357bd28253-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1410,7 +1423,10 @@ Passive: when you take damage in water and Ink Veil (kept at level 1) bursts its
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.49bdcf00878a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Jet Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy.032b570e8855-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Jet Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy-pack.1c549a5d735e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Jet Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy-pack.ea59a2643d01-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Jet Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy-plain.859dd60a91ef-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Jet Decoy, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-stealth/2-jet-decoy-plain.dbeb0769063b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 18 s, 13 s, 9 s at levels 1, 2 and 3. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).
@@ -1550,6 +1566,7 @@ Right-click a dolphin with raw cod or salmon to feed it one and make it follow y
 <video data-client="pack" aria-label="First-person demonstration of Storm Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-pack.ef886cfcf26e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Storm Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-pack.e57151d61b55-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Storm Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-plain.d18e4842cd62-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Storm Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-taming/2-storm-pack-plain.245eebd355d2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Storm Strike](/adapt/28-skill-seaborne#storm-strike-seaborne-storm-strike).
@@ -1670,8 +1687,9 @@ Seaborne leading Unarmed makes the **Iron-Fisted Tidecaller**. [Swap lead to Una
 <video aria-label="First-person demonstration of Jet Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch.0e84d418e514-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Jet Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch.56a15dfb461e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Jet Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch-pack.bcdc319b4b02-pov.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="pack" aria-label="Third-person demonstration of Jet Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch-pack.a47fffeaed8b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Jet Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch-pack.5ec76e372d2f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Jet Punch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch-plain.782d63b01266-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Jet Punch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/seaborne-unarmed/1-jet-punch-plain.de76f4aafc82-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Hydro Jet](/adapt/28-skill-seaborne#hydro-jet-seaborne-hydro-jet).

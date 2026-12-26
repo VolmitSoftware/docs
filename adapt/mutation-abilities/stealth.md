@@ -318,6 +318,8 @@ How to use: Make a decoy with a shield in your inventory.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.372fd007cb37-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blindside Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash.2e9915706c80-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Blindside Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-pack.1ff448f0adb3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blindside Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-pack.ae9dc6cb1ae3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blindside Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-plain.d4c8bc09f3bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Blindside Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-blocking/2-blindside-bash-plain.e6300c98d7ac-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -519,6 +521,7 @@ Passive: each decoy you leave with Phantom Decoy (a copy of you that nearby mobs
 <video aria-label="Third-person demonstration of Felt Before" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before.c04e2996d5dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felt Before, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-pack.2ff36244c01f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felt Before, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-pack.3c682652adfd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Felt Before, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-plain.7fd2df6b397e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Felt Before, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-chronos/3-felt-before-plain.4877b1eac80b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -994,6 +997,8 @@ Stealth leading Hunter makes the **Feral Shade**. [Swap lead to Hunter](/adapt/m
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stalker's Ramp" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp.7703ca67501a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Stalker's Ramp, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp-pack.d235e31a6f4d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stalker's Ramp, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/1-stalkers-ramp-plain.559a583253de-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1015,7 +1020,9 @@ How to use: Open with an unseen hit, then keep killing.
 <video aria-label="First-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.f03ff29a8e71-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Bruises" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises.64ceb2516d13-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Bruises, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-pack.af01dbebaa0d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Borrowed Bruises, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-pack.f2169ba36678-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Borrowed Bruises, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-plain.97dbbbcab6b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Borrowed Bruises, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-hunter/2-borrowed-bruises-plain.ce4fa520935c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Phantom Decoy](/adapt/upgrades/stealth#phantom-decoy-upgraded-stealth-phantom-decoy).
@@ -1414,6 +1421,7 @@ Stealth leading Seaborne makes the **Tidal Shade**. [Swap lead to Seaborne](/ada
 <video aria-label="Third-person demonstration of Below the Surface" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface.d4699fee9414-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Below the Surface, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface-pack.83255cccb853-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Below the Surface, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface-pack.a2df1a65acb1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Below the Surface, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface-plain.6d0a2171aed0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Below the Surface, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/stealth-seaborne/1-below-the-surface-plain.75360724117c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

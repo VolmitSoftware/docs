@@ -67,6 +67,7 @@ Each positive vanilla XP award requests 5 Discovery XP, then requests `amount * 
 <video aria-label="Third-person demonstration of World Armor" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor.bd1c61f61cba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.fe4129065a70-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of World Armor, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-pack.b8d87084cc20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of World Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-plain.6e6359070aad-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of World Armor, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/world_armor-plain.ce0c634f1ccf-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

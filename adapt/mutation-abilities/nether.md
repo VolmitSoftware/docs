@@ -54,7 +54,9 @@ Passive: after a second of sprinting, your path burns behind you. Anything that 
 <video aria-label="First-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.766f739dcf24-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brimstone Dash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash.d9bcb1a383ec-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brimstone Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-pack.1839170d3fa4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brimstone Dash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-pack.a2934711c5db-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brimstone Dash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-plain.7eac0a8c736f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Brimstone Dash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-agility/2-brimstone-dash-plain.bf1fa7876dcc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 5 s, 4 s, 3 s at levels 1, 2 and 3.
@@ -429,7 +431,9 @@ How to use: Sneak-right-click with a splash or lingering potion.
 <video aria-label="First-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.9c94a42445fd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Burning Draught" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught.76558a132700-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Burning Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-pack.a6c118833bf8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Burning Draught, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-pack.388151d3854f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Burning Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-plain.59016514d9a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Burning Draught, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/3-burning-draught-plain.f14903f07e94-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 12 s, 10 s, 8 s at levels 1, 2 and 3.
@@ -582,7 +586,9 @@ Passive: when a piglin near you finishes a barter, it can hand over all of its i
 <video aria-label="First-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.4a51aaa70ef2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smelted Wounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds.a26bbb75819b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smelted Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-pack.4340e674b24d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Smelted Wounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-pack.2c8dc352e42b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Smelted Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-plain.e3ca469eaafb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Smelted Wounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-crafting/3-smelted-wounds-plain.f9eef7309111-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -832,7 +838,9 @@ Nether leading Golemancy makes the **Clockwork Ashwalker**. [Swap lead to Golema
 <video aria-label="First-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.160d733a3689-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hellforge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge.bb67cf46ea1e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hellforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-pack.4a14135a26fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hellforge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-pack.b6607e5c7cfa-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hellforge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-plain.d0c5ec6a97f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hellforge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-golemancy/1-hellforge-plain.0b3c5e3e73e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -959,6 +967,7 @@ Passive: while you ride a strider and carry warped fungus, the strider eats one 
 <video aria-label="Third-person demonstration of Leech Feast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast.ddd8568b4a7d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Leech Feast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-pack.a94c3e7d9eea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Leech Feast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-pack.5af684f182d0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Leech Feast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-plain.207f0cf238ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Leech Feast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-herbalism/3-leech-feast-plain.4900a24a79c0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1291,6 +1300,7 @@ Nether leading Rift makes the **Rifted Ashwalker**. [Swap lead to Rift](/adapt/m
 <video aria-label="Third-person demonstration of Ashen Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return.c01b732aa135-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ashen Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-pack.ed67bde637c8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ashen Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-pack.ded28b2b378a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ashen Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-plain.36f6a68c58bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Ashen Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-rift/1-ashen-return-plain.d5c821aac565-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1408,6 +1418,7 @@ Passive: while you are wet (in water or rain) and not on fire, your melee hits d
 <video aria-label="Third-person demonstration of Hot Spring" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring.9cf452a2c24f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.d55595bfaf9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hot Spring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-pack.69baf6ddd390-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hot Spring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-plain.4425123299ec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Hot Spring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-seaborne/3-hot-spring-plain.53af3d3cffe4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

@@ -52,6 +52,7 @@ Blood Pact, Curse of Frailty, Last Rites, Soul Siphon, and Healing have the enab
 <video aria-label="First-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.5f06771e4398-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thorns" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns.6050b2f1da00-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thorns, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-pack.53fb1185847a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Thorns, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-pack.6980322caeb1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thorns, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-plain.bdb8e1bcf769-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Thorns, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/thorns-plain.8881719395f9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

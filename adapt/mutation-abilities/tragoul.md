@@ -471,6 +471,8 @@ Passive: when Second Chance rewinds you, every creature that hurt you during the
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Killing Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar.ccdb74f1c7e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Killing Jar" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar.c79aca176fcc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Killing Jar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar-pack.c152850cee26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Killing Jar, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar-pack.6248c2ecd94a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Killing Jar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar-plain.23a7b4cf6b9e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Killing Jar, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-chronos/2-killing-jar-plain.1a72a14aa776-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -754,6 +756,7 @@ Dig up a kill on soft ground for two to four extra Grave Digger rolls. Keep up t
 <video aria-label="Third-person demonstration of Buried Alive" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive.4eac0e361b9a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Buried Alive, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-pack.1b061aab6684-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Buried Alive, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-pack.121bfa02c022-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Buried Alive, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-plain.41f2b9a1fb72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Buried Alive, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-excavation/2-buried-alive-plain.d11cd0f4cf6a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -891,7 +894,9 @@ Wild kills feed nearby crops and grow mushrooms on grass from rank II. When no c
 <video aria-label="First-person demonstration of Field Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands.e12d9ac0fe84-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Field Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands.b2b7b604863b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands-pack.05321acf5129-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Field Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands-pack.f4a4a967be04-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands-plain.a516da3f4dbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Field Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/2-field-hands-plain.9c3607960672-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1010,6 +1015,7 @@ TragOul leading Kinetics makes the **Kinetic Bloodbinder**. [Swap lead to Kineti
 <video aria-label="Third-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.cbeaeb39c206-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pain Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-pack.1bcdc435a49d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pain Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-pack.ff839d6d643e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pain Ballast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-plain.5d29272b2297-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Pain Ballast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-plain.2078b0c0eecd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1388,6 +1394,7 @@ Sneak and right-click with bones to raise a skeletal servant while you stand in 
 <video aria-label="Third-person demonstration of Fish Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones.e245d23996ad-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fish Bones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-pack.62c0f48a1dbc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fish Bones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-pack.851bed262641-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fish Bones, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-plain.33b74b27b221-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Fish Bones, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-plain.bdd551a1b4e1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

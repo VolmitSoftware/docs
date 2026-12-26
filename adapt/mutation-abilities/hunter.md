@@ -26,6 +26,7 @@ Hunter leading Agility makes the **Fleet Predator**. [Swap lead to Agility](/ada
 <video aria-label="Third-person demonstration of Skyfang" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang.8c6441b93c33-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyfang, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang-pack.65c55c2d2138-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skyfang, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang-pack.cca65070f8f6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Skyfang, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang-plain.5bc9221cc4ba-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Skyfang, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-agility/1-skyfang-plain.bd8765558079-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -600,8 +601,10 @@ Hunter leading Discovery makes the **Wayfaring Predator**. [Swap lead to Discove
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.db43675c1fa6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Big Game Compass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass.03a56cd1d73b-observer.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="pack" aria-label="First-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.406901bc084e-pov.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="pack" aria-label="Third-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.e3fbb2d296ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.37849d286859-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Big Game Compass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-pack.e1d7073955c5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Big Game Compass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-plain.71eb107eed4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Big Game Compass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-discovery/1-big-game-compass-plain.8f16470120ef-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 7 s, 5 s, 3 s at levels 1, 2 and 3. Requires [Omniscience](/adapt/upgrades/discovery#omniscience-upgraded-discovery-omniscience).
@@ -1152,6 +1155,7 @@ Passive: once you have killed enough mobs that came out of one spawner, breaking
 <video aria-label="Third-person demonstration of Stone Trail" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail.15e852bc14e9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stone Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-pack.c3457240b533-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stone Trail, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-pack.68579ef22c71-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Stone Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-plain.876118c96454-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Stone Trail, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-pickaxe/2-stone-trail-plain.4bd69de39176-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1229,6 +1233,8 @@ Passive: while you hold a Tracker's Compass set to a kind of mob, the nearest wi
 <video aria-label="Third-person demonstration of Spooked Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw.25e7d8224d49-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spooked Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw-pack.2ad1f33c0cd3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spooked Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw-pack.acbc33f241f6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Spooked Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw-plain.95eb1a29eb22-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Spooked Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-ranged/2-spooked-draw-plain.a4e46775450f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 12 s, 9 s, 6 s at levels 1, 2 and 3.
@@ -1294,7 +1300,9 @@ Passive: when an ender pearl you throw lands, the nearest mob on your blood trai
 <video aria-label="First-person demonstration of Hunted Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink.3a7b2c23ab34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hunted Blink" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink.bc7b73f020c6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunted Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink-pack.febbcf344def-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Hunted Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink-pack.86a7208b01ef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hunted Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink-plain.9f70187242a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hunted Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-rift/2-hunted-blink-plain.4f0490ff40c6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1505,6 +1513,7 @@ Passive: with Duelist's Verdict, a sword hit that would leave its target below a
 <video aria-label="First-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.22d448343ff1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trail Closer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer.6c579a3a1637-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trail Closer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer-pack.33edc7d0d87c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Trail Closer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer-pack.a4962770392d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trail Closer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer-plain.7ef86d3770f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Trail Closer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-swords/2-trail-closer-plain.4de5d62e54aa-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1693,6 +1702,7 @@ Hunter leading Unarmed makes the **Iron-Fisted Predator**. [Swap lead to Unarmed
 <video aria-label="Third-person demonstration of Cornered Brawler" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler.95b106e2a143-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cornered Brawler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler-pack.7c9419e04798-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cornered Brawler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler-pack.3a08cda9c910-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Cornered Brawler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler-plain.6427255e544b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Cornered Brawler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/hunter-unarmed/1-cornered-brawler-plain.ab28af288484-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

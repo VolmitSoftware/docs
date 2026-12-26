@@ -299,7 +299,9 @@ Personal controls: Mining assistance (on/off); Bonus drops (on/off).
 <video aria-label="First-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.a80f9b87f3a6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Strider Bond" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond.d2796497073b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.613a0e425d46-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Strider Bond, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-pack.5086c7af71b4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Strider Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-plain.1d7672387c6e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Strider Bond, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/nether/strider_bond-plain.291a555b15e4-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 4 levels · 4 knowledge, then 3 per level

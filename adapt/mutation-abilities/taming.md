@@ -253,6 +253,8 @@ How to use: Swing an axe at a creature while riding your mount.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.f32d986188ae-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bloodied Axe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe.81416e63bf09-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bloodied Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-pack.b606a03fe5b6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bloodied Axe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-pack.30643b61991e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bloodied Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-plain.6500a705270f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Bloodied Axe, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-axes/2-bloodied-axe-plain.7644ae72ba4a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -371,6 +373,7 @@ How to use: Hold up your shield near your pets.
 <video data-client="pack" aria-label="First-person demonstration of Answering Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-pack.3f751ef2b6be-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Answering Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-pack.60a7b59576f7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Answering Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-plain.3a0fe3caa04f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Answering Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-blocking/3-answering-pack-plain.5b77f8a3bde1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Mirror Guard](/adapt/upgrades/blocking#mirror-guard-upgraded-blocking-mirror-guard).
@@ -426,6 +429,7 @@ Right-click one of your pets with a drinkable potion to feed it to the pet, leav
 <video aria-label="First-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.25a5b79b8078-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Second Pour" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour.afa38fe2e01d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-pack.b8eebf0f4f18-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Second Pour, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-pack.9b7690aba170-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-plain.ad3b5b6968c2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Second Pour, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-brewing/2-second-pour-plain.e37da5ede8bd-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -670,7 +674,9 @@ Stand a wolf up empty-handed to search for buried relics immediately. Idle wolve
 <video aria-label="First-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.ddebc459622c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Scout Mount" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount.473f91a6a310-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scout Mount, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-pack.fffd4d20f96e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Scout Mount, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-pack.e6686f4bba3a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scout Mount, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-plain.9b2a16e8d940-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Scout Mount, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-discovery/3-scout-mount-plain.837a39483b27-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Trailblazer](/adapt/18-skill-discovery#trailblazer-discovery-trailblazer).
@@ -721,6 +727,7 @@ Your pets recover Arcane Siphon experience and the strongest enchantment as a bo
 <video data-client="pack" aria-label="First-person demonstration of Orb Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch-pack.343bf3e2d4a2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Orb Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch-pack.2ba008c8fa1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Orb Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch-plain.ec183f8bd8f5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Orb Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-enchanting/2-orb-fetch-plain.c49e5c01a121-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown. Requires [Fetch](/adapt/31-skill-taming#fetch-tame-fetch).
@@ -1065,6 +1072,10 @@ Passive: while you hold One Mind, when you kill a mob too far away for One Mind'
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.8245631a0d4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wounded Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack.478daa070a22-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Wounded Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-pack.04a17f9efeb8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wounded Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-pack.f56af510653e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Wounded Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-plain.52930c58ea9c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wounded Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-hunter/3-wounded-pack-plain.29830ae38050-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1349,6 +1360,7 @@ Your llamas within 32 blocks come to your side when you fight and spit at whatev
 <video aria-label="Third-person demonstration of Arrow Hounds" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds.9462da89da94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Hounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-pack.88bc2e5874e0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Arrow Hounds, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-pack.ea6250060dc9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Arrow Hounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-plain.90d81cce219a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Arrow Hounds, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-ranged/2-arrow-hounds-plain.dbe0a88df80e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1796,6 +1808,7 @@ Passive: while you hold Unbroken Combo, your pets' bites may knock the held item
 <video data-client="pack" aria-label="First-person demonstration of Shared Stillness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-pack.3fd73b95b20b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Stillness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-pack.1617d5a06086-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Stillness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-plain.388119a900c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Shared Stillness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/taming-unarmed/2-shared-stillness-plain.b151414c82ca-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.

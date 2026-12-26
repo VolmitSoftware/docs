@@ -198,8 +198,9 @@ Personal controls: Food reserve (No reserve/Keep 4 food/Keep 8 food).
 <video aria-label="First-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.9005fd43247b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slipstream Slide" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide.c2484ce96e36-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slipstream Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-pack.542461c73e50-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Slipstream Slide, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-pack.72184033e567-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Slipstream Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-plain.74ef1ec5f5f4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="vanilla" aria-label="Third-person demonstration of Slipstream Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-plain.5f328cdc58ab-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Slipstream Slide, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/slipstream_slide-plain.c5f476f57c9c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 4 levels · 4 knowledge, then 3 per level

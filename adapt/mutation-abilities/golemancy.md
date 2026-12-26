@@ -203,6 +203,8 @@ How to use: Right-click one of your golems with the Chalk Line after marking two
 <video aria-label="Third-person demonstration of Siege Ladder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder.c041d2a92890-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Siege Ladder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-pack.7ed006b1ff34-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Siege Ladder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-pack.527b6c41e93f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Siege Ladder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-plain.c675b79d0209-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Siege Ladder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-architect/3-siege-ladder-plain.05afaa21b2dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot.
@@ -609,6 +611,7 @@ Golemancy leading Crafting makes the **Forged Artificer**. [Swap lead to Craftin
 <video aria-label="Third-person demonstration of Assembly Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem.b572ea6d60f4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Assembly Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-pack.6ec04a820b5e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Assembly Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-pack.28a2ce0db1b5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Assembly Golem, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-plain.c9b1929d22e1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Assembly Golem, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-crafting/1-assembly-golem-plain.790c3547c003-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1149,6 +1152,7 @@ Passive: when one of your iron golems punches a mob, that mob and a few mobs rig
 <video aria-label="Third-person demonstration of Pocket Rider" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider.a365cb9fd8c4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Rider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-pack.f61d92607069-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pocket Rider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-pack.6b0554c99c46-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Pocket Rider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-plain.118d467cca2e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Pocket Rider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-kinetics/3-pocket-rider-plain.3f19313a00c1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1467,6 +1471,10 @@ Golemancy leading Seaborne makes the **Tidal Artificer**. [Swap lead to Seaborne
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.e83ba54e0fe3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fortune Anglers" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers.ca206b00ccd1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Fortune Anglers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers-pack.40bad7d41ead-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Fortune Anglers, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers-pack.53cbd2fbaaba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Fortune Anglers, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers-plain.79cf6e56a9e4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Fortune Anglers, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-seaborne/1-fortune-anglers-plain.916d9af4fe32-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Fisher's Fantasy](/adapt/28-skill-seaborne#fishers-fantasy-seaborne-fishers-fantasy).
@@ -1837,6 +1845,10 @@ Golemancy leading Unarmed makes the **Iron-Fisted Artificer**. [Swap lead to Una
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.663e3876738f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brawler Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame.d2e6411d627a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brawler Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-pack.95fac0b76f06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brawler Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-pack.aeee13db070b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Brawler Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-plain.eb1b6b7d8e8b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Brawler Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/golemancy-unarmed/1-brawler-frame-plain.0ab430d7bab8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.

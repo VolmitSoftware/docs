@@ -863,7 +863,9 @@ How to use: Slam with Landshaper or the Earth Mover wave while a Guardian golem 
 <video aria-label="First-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.3ea83806a843-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Clay Sentinel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel.52989be6fc95-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clay Sentinel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-pack.3b6c9f83ec4e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Clay Sentinel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-pack.5d7eb6092207-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clay Sentinel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-plain.392968847b68-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Clay Sentinel, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-golemancy/3-clay-sentinel-plain.3543ae199b93-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 90 s, 75 s, 1 min at levels 1, 2 and 3, counted from when it ends.
@@ -1614,6 +1616,7 @@ Passive: digging dirt or grass with a shovel can open a grave, raising a zombie 
 <video aria-label="Third-person demonstration of Soft Landing Pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack.41cc65c5e3a6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Soft Landing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-pack.5264260bd7f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Soft Landing Pack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-pack.4aa7267734b2-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Soft Landing Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-plain.1f8e45b17af6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Soft Landing Pack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/excavation-taming/3-soft-landing-pack-plain.1304f91b4e2b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

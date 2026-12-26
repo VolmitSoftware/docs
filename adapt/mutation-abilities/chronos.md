@@ -1154,6 +1154,7 @@ Passive: your Frozen Moment stasis field catches up to a few ghast fireballs, bl
 <video aria-label="First-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.bbd7a767c348-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lava Hover" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover.b63f75671039-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Hover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-pack.170389fa34aa-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lava Hover, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-pack.b087adb9909b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lava Hover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-plain.1453f1dd7663-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Lava Hover, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-nether/2-lava-hover-plain.336d810c2162-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1302,6 +1303,7 @@ A shot that hits you while you draw a bow or crossbow stops short, and so does e
 <video aria-label="Third-person demonstration of Hanging Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw.2cf2caa958a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hanging Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw-pack.ccd007cfd368-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hanging Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw-pack.162001aa7afe-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hanging Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw-plain.5cde82fc223b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Hanging Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-ranged/2-hanging-draw-plain.76a8b9091dd3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1356,6 +1358,7 @@ Chronos leading Rift makes the **Rifted Timekeeper**. [Swap lead to Rift](/adapt
 <video data-client="pack" aria-label="First-person demonstration of Recall the Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink-pack.901af98fab11-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recall the Blink, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink-pack.ebdfcc956949-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Recall the Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink-plain.6306d648d3a7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Recall the Blink, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-rift/1-recall-the-blink-plain.535c9f1d8fe9-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 30 s.
@@ -1793,6 +1796,7 @@ Sneak and click with a clock in either hand while you have Unbroken Combo stacks
 <video aria-label="Third-person demonstration of Recall Grip" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip.9c4c0c63543e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Recall Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip-pack.915397113099-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recall Grip, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip-pack.919c389ba307-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Recall Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip-plain.20f9eaefe593-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Recall Grip, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-unarmed/2-recall-grip-plain.13291839cb3d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

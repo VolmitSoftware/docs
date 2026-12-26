@@ -496,7 +496,9 @@ Nodes are stored with their chunk and appear again with their settings when the 
 <video aria-label="First-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.532007f53d5a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.e7176c9d25cf-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frost Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-pack.33fba74bce52-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Frost Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-pack.e0780ae71703-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Frost Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-plain.75ba6d9505b9-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Frost Frame, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-plain.bdb85ebacfb8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 5 levels · 6, 6, 8, 10, 12 knowledge by level · requires Animus Binding level 1

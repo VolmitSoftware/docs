@@ -58,6 +58,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.7f9dffbbe6fa-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rubber Soul, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-pack.15a7746ee654-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rubber Soul, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-plain.b0423fe86e74-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 

@@ -63,7 +63,9 @@ Wet regeneration and free-hunger effects last 20 seconds after you dry.
 <video aria-label="First-person demonstration of Stormlord" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord.d6e1e871c473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stormlord" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord.9567315f626c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stormlord, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-pack.e80eba1afac3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Stormlord, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-pack.b7bba9a888e8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stormlord, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-plain.48e4dd27dab0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Stormlord, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/seaborne/stormlord-plain.92415c447995-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Tidecaller's surge soaks creatures for 8 seconds. Lightning strikes work on soaked creatures.

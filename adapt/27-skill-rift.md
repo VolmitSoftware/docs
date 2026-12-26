@@ -86,6 +86,8 @@ Personal controls: Open gesture (Left click or right-click air/Left click only/R
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.0377e512b347-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Gate" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate.a74d2c8daefd-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-pack.a32e7cdf656b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Gate, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-pack.d6538f57c41f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-plain.6359360131b6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rift Gate, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/gate-plain.c096b834ff37-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

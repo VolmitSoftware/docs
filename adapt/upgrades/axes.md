@@ -45,6 +45,8 @@ Personal controls: Activation gesture (While sneaking/While not sneaking/Always)
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.23c3bb1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sundering Cleave" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave.c6b50459fc11-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sundering Cleave, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-pack.40ed4fb6e868-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sundering Cleave, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-sundering_cleave-plain.bbd568c099b4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 13, 13 and 16 knowledge · Replaces Sunder and Cleave

@@ -25,6 +25,7 @@ Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/ad
 <video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.cc87f337528c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.f2285af61ef9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.df6ceb8cec5b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.1c66a02aff26-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Handhold, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-plain.cfd6ec99252f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Handhold, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-plain.688db819f497-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -495,6 +496,7 @@ How to use: Look at a creature for half a second.
 <video aria-label="First-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.466fb06927a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spent Years" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years.a39f61abd74d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spent Years, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-pack.3d94866113a3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spent Years, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-pack.4e7f7f049c25-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spent Years, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-plain.02521dea032e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Spent Years, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-chronos/3-spent-years-plain.69f33809d3ab-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -808,6 +810,7 @@ How to use: Let a bound golem hit a creature of a species you hold a Field Notes
 <video aria-label="Third-person demonstration of Breach Team" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team.7cf02d1c29fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.0217ddc51e47-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Breach Team, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-pack.d8dffb013b66-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Breach Team, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-plain.54cb963d648e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Breach Team, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/2-breach-team-plain.957a0cd5274f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -841,6 +844,7 @@ How to use: Walk into a generated structure you have not stood in for 5 minutes 
 <video data-client="pack" aria-label="First-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.6e6b18fc1a38-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pointed Gaze, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-pack.4ff5b2296a5d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pointed Gaze, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-plain.5886c55cc0f8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Pointed Gaze, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/3-pointed-gaze-plain.f600728ca2dc-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3.
@@ -1399,6 +1403,7 @@ Passive: when an ender pearl you throw lands, chests and spawners around the lan
 <video data-client="pack" aria-label="First-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.6be9355f45e7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Atlas Recall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-pack.27eba6645d5c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Atlas Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-plain.23d24621ccbb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Atlas Recall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-rift/3-atlas-recall-plain.60ea47356d23-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.

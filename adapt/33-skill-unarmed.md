@@ -56,7 +56,9 @@ Sucker Punch, Unarmed Power and Glass Cannon each add a share of your bare fist,
 <video aria-label="First-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.ef18bb275af5-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Sucker Punch" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch.d32a6c40ef36-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sucker Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-pack.dfef5d79f03a-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sucker Punch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-pack.212f5319e9ab-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Sucker Punch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-plain.927a1ad5a65e-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sucker Punch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/sucker_punch-plain.2a9978b3d8a1-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 5 levels · 4 knowledge, then 2 per level

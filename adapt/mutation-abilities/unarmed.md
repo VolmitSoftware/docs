@@ -1587,6 +1587,8 @@ Unarmed leading Swords makes the **Bladed Brawler**. [Swap lead to Swords](/adap
 <video aria-label="Third-person demonstration of Catch Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade.b2da06c03c54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Catch Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-pack.41756db76c02-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Catch Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-pack.a5c194660e7d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Catch Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-plain.e379fda21c45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Catch Blade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-swords/1-catch-blade-plain.cd938a9d3551-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 16 s, 12 s, 8 s at levels 1, 2 and 3. Requires [Unbroken Combo](/adapt/upgrades/unarmed#unbroken-combo-upgraded-unarmed-unbroken-combo).

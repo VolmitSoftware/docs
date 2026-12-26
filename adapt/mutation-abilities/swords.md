@@ -154,7 +154,9 @@ How to use: Release Crimson Cyclone while carrying building blocks.
 <video aria-label="First-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.45b8b5cf18fa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Load-Bearing" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing.4ef60d1f67ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Load-Bearing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-pack.d8a504786854-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Load-Bearing, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-pack.be79641f7649-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Load-Bearing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-plain.5c857816da3a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Load-Bearing, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-architect/2-load-bearing-plain.99a3dcb7a040-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -373,7 +375,9 @@ Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/
 <video aria-label="First-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.9c7327758761-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.0f3a5788a827-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-pack.eb7a7a099617-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-pack.c4d4c79ad780-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Coated Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-plain.d0434119db78-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Coated Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-plain.ed0a5aeac6f1-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -981,6 +985,10 @@ Passive: a sword kill on a mob you hit several times in a row (big mobs count fo
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.90d74857e77f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.aa73d0b6c280-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Riposte Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-pack.16bf5294cc72-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Riposte Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-pack.b716e6640894-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Riposte Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-plain.aa4a284e4944-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Riposte Focus, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-plain.d0912d3a27e4-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1005,6 +1013,8 @@ Swords leading Kinetics makes the **Kinetic Duelist**. [Swap lead to Kinetics](/
 <video aria-label="Third-person demonstration of Plunging Cut" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut.feab67623d26-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Plunging Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-pack.65fa1904b1ed-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Plunging Cut, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-pack.adccd5968501-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Plunging Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-plain.d345b458a809-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Plunging Cut, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/1-plunging-cut-plain.8b136fd871cb-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Tempest Flow](/adapt/upgrades/swords#tempest-flow-upgraded-swords-tempest-flow).
@@ -1313,6 +1323,9 @@ Swords leading Rift makes the **Rifted Duelist**. [Swap lead to Rift](/adapt/mut
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.1afff78d7f95-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge.2d88f82072f9-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Rift Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge-pack.cd1e30fc4a4f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Rift Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge-pack.acbcc24f78b1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Rift Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge-plain.35649f1c230a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rift Lunge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-rift/1-rift-lunge-plain.c9ff6d57822e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1479,6 +1492,7 @@ Passive: a critical sword hit (one landed while falling) on a target that cannot
 <video aria-label="Third-person demonstration of Hamstring Fade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade.087c43a95932-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hamstring Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-pack.d22cabfa9927-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hamstring Fade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-pack.258847b44b70-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hamstring Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-plain.a6621dea40fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Hamstring Fade, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/2-hamstring-fade-plain.74956f95a45d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

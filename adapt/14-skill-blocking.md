@@ -202,6 +202,8 @@ While blocking with a shield, an incoming projectile can be sent back at its sho
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.09160e9c2803-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.d9bbeee21f20-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Bulwark Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-pack.1c6bcc4274f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bulwark Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-pack.970be9ddd9f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bulwark Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-plain.470b45e3c62a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Bulwark Bash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-plain.14b90cb268d6-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

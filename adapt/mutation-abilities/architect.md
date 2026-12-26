@@ -121,6 +121,8 @@ Architect leading Axes makes the **Cleaving Mason**. [Swap lead to Axes](/adapt/
 <video aria-label="Third-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.f85629ee50d7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felling Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-pack.50fec2f21912-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felling Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-pack.a0cdbcd0ad3f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Felling Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-plain.6b8afb1555fc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Felling Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-plain.b5b685742b39-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. Cooldown: 6 s, 5 s, 4 s at levels 1, 2 and 3. Requires [Timberfall](/adapt/upgrades/axes#timberfall-upgraded-axes-timberfall).
@@ -249,7 +251,9 @@ How to use: Plant Living Wall with blocks in your hotbar.
 <video aria-label="First-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.e273acd8b07c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bastion Step" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step.f0c24ff12c70-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bastion Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-pack.96806c34c663-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Bastion Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-pack.a89cd404524c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bastion Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-plain.098222880346-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Bastion Step, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-blocking/2-bastion-step-plain.df402e966f1c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 20 s, 16 s, 12 s at levels 1, 2 and 3, counted from when it ends.
@@ -720,6 +724,8 @@ How to use: Combine blocks with a boots book in an anvil.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.7c563ac1bf36-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Inscribed Halls" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls.9ee57249945b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Inscribed Halls, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls-pack.985153f4465a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Inscribed Halls, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls-pack.a33af2fcc36a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Inscribed Halls, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls-plain.4c45a8bd5dde-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Inscribed Halls, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/3-inscribed-halls-plain.a3e362ae60d8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1507,6 +1513,7 @@ How to use: Sneak-place scaffolding underwater.
 <video aria-label="Third-person demonstration of Sea Elevator" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator.737819657636-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sea Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-pack.5caa2dc3aaca-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sea Elevator, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-pack.a5cc055078a4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sea Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-plain.0c9652af7208-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Sea Elevator, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-seaborne/3-sea-elevator-plain.f2ad077b97b2-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1699,7 +1706,9 @@ When your last block runs out, your chested donkey, mule or llama nearby restock
 <video aria-label="First-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.b51bbcffb3cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Kennel Yard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard.9bb2986e860d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Kennel Yard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-pack.ad972f3b1bc6-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Kennel Yard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-pack.17b36f469cf3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Kennel Yard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-plain.d8a92ab1cd9a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Kennel Yard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-taming/2-kennel-yard-plain.645607ec2275-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.

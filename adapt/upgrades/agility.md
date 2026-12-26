@@ -72,7 +72,9 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 <video aria-label="First-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.f2bc50b27ad8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Skyrunner" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner.2fa9f151162c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.a9bd3d881bd4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Skyrunner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-pack.60039310807b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skyrunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-plain.4d1aa6ac8077-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Skyrunner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/upgrade-skyrunner-plain.87d750e5e701-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 15, 14 and 18 knowledge · Replaces Wall Jump, Super Jump and Air Dash

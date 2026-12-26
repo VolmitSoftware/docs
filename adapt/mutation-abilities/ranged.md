@@ -864,6 +864,8 @@ How to use: Shoot near your golems.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.aa8588efe854-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iron Mantlet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet.c0f90060e954-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iron Mantlet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet-pack.22566a82c8d1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Iron Mantlet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet-pack.ec868d2a9c87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Iron Mantlet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet-plain.862c22cdd6e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Iron Mantlet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-golemancy/2-iron-mantlet-plain.ab91b67fb4be-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1531,6 +1533,8 @@ Passive: an arrow that hits a tripwire, tripwire hook, pressure plate or sculk s
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.9424174f6626-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Spotted Pin" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin.765b5604dd6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Spotted Pin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-pack.09eb8c7eff52-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Spotted Pin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-pack.123e9b28d8ed-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spotted Pin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-plain.577792515a50-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Spotted Pin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/ranged-stealth/3-spotted-pin-plain.781d4750c524-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

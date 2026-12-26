@@ -66,7 +66,9 @@ A sprinting first punch starts your combo at 3 stacks.
 <video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.85cbc9fb9c85-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.80f6187793eb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.90467bdda3c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.6f39316283cb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wrestler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-plain.33ace3d3067e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Wrestler, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-plain.0e7a5514a513-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 A player you hold gains Weakness. You disarm mobs you grab. Throwing a target creates a shockwave on landing.

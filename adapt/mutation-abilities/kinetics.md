@@ -56,6 +56,7 @@ How to use: Fall more than 1.5 blocks with a mace after a jump or a launch, hit 
 <video aria-label="First-person demonstration of Wall Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run.fe3b68b57b1b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wall Run" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run.67ea052aa396-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wall Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run-pack.cbef7ae7224a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Wall Run, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run-pack.67d9fc7b3987-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Wall Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run-plain.5492adadba51-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Wall Run, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-agility/2-wall-run-plain.5c26f89c06c5-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1311,7 +1312,9 @@ Kinetics leading Pickaxes makes the **Deep Meteor**. [Swap lead to Pickaxes](/ad
 <video aria-label="First-person demonstration of Drill Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance.21855137046b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Drill Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance.c711ffcbdef9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drill Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-pack.b24fdf10d3a8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Drill Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-pack.2e3ca56101fd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drill Lance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-plain.0a7b85560834-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Drill Lance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-pickaxe/1-drill-lance-plain.93d63896792a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown.
@@ -1479,6 +1482,7 @@ Kinetics leading Rift makes the **Rifted Meteor**. [Swap lead to Rift](/adapt/mu
 <video aria-label="First-person demonstration of Blink Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash.fe6209e4bb6a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blink Smash" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash.ea787b7c8a43-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blink Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash-pack.568e1c2d7a75-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blink Smash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash-pack.2a27f2ec1ad0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blink Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash-plain.e6c431345801-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Blink Smash, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/1-blink-smash-plain.28ffedb27ae8-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1509,6 +1513,8 @@ How to use: Blink toward a creature in sight with a mace in your main hand.
 <video aria-label="Third-person demonstration of Void Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove.f4e55a723d6d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Shove, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-pack.bcac9e078e80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Shove, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-pack.ba13d4cb04c6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Void Shove, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-plain.ae14e80b7f4a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Void Shove, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-plain.e681936d2256-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. No cooldown.
@@ -1567,6 +1573,8 @@ Kinetics leading Seaborne makes the **Tidal Meteor**. [Swap lead to Seaborne](/a
 <video aria-label="Third-person demonstration of Depth Charge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge.deb1e8ce136e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Depth Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-pack.c8894e1b9dd7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Depth Charge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-pack.4b995fc44b2c-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Depth Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-plain.e50599604ac3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Depth Charge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-seaborne/1-depth-charge-plain.f93bc8e9110c-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 First slot. No cooldown. Requires [Windburst](/adapt/23-skill-kinetics#windburst-kinetics-windburst).

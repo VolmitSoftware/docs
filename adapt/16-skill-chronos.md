@@ -263,6 +263,7 @@ Recalling out of a Time Bomb restores your flight permissions. The server can al
 <video aria-label="First-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.abb13ed13e30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Time Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb.1e5877bb3918-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Time Bomb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-pack.18def2cbbe07-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Time Bomb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-pack.7d94e043a7be-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Time Bomb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-plain.e7cca76f76a1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Time Bomb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/chronos/time_bomb-plain.dc471f3049f3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

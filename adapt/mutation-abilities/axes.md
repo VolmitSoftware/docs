@@ -85,6 +85,10 @@ How to use: Sneak and left-click with an axe so it sticks in a block.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.5ea4f0652764-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Headlong" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong.cb0ac2e3e1e0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Headlong, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-pack.e1fa03d63194-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Headlong, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-pack.d5811b1e37a1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Headlong, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-plain.7ea05dea6bce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Headlong, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/3-headlong-plain.727b222e964d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -144,7 +148,9 @@ How to use: Fell a natural tree with Timberfall, then sneak and right-click the 
 <video aria-label="First-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.649f46a5c175-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Thrown Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall.20a0ece95de6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Thrown Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-pack.bde0d12882ec-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Thrown Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-pack.941740b87a76-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Thrown Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-plain.9223757a0421-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Thrown Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-architect/2-thrown-wall-plain.ee193e2aa50d-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Second slot. Cooldown: 8 s, 6 s, 5 s at levels 1, 2 and 3. Requires [Worldsplitter](/adapt/upgrades/axes#worldsplitter-upgraded-axes-worldsplitter).
@@ -345,6 +351,10 @@ Harmful effects that land on you are drawn off into your axe and carried by its 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.2ab1329ef937-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sundered Brew" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew.43c3abda0ff7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Sundered Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-pack.68fbe1a53cf7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Sundered Brew, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-pack.87b9b1bf3337-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Sundered Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-plain.ab8f734d3fab-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Sundered Brew, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/3-sundered-brew-plain.97c07174397e-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
@@ -467,6 +477,7 @@ Axes leading Crafting makes the **Forged Reaver**. [Swap lead to Crafting](/adap
 <video aria-label="First-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.54fd638dda6c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Salvage Sunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder.dde19dc245d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Salvage Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-pack.8c902a6f3c88-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Salvage Sunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-pack.23a832a605e6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Salvage Sunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-plain.09e3bc54f63c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Salvage Sunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/1-salvage-sunder-plain.861a8ae53675-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -519,6 +530,8 @@ How to use: Left-click the air while your thrown axe is away, with a log in your
 <video aria-label="Third-person demonstration of Honed Bit" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit.3aea2ad577a7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Honed Bit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-pack.5ffef38f26db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Honed Bit, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-pack.e2cf1dae9125-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Honed Bit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-plain.902d79379858-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Honed Bit, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-crafting/3-honed-bit-plain.d854f79ec00a-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown. Requires [Sundering Cleave](/adapt/upgrades/axes#sundering-cleave-upgraded-axes-sundering-cleave).
@@ -1057,6 +1070,8 @@ How to use: Throw your axe at a badly wounded mob.
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.f4a40f9dd68e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brought Low" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low.d0f009b3d5ba-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Brought Low, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-pack.8293c79ba4ad-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Brought Low, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-pack.e31dc0ec706f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brought Low, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-plain.9f14ceb14a22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Brought Low, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-hunter/3-brought-low-plain.06aec7e1c56b-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

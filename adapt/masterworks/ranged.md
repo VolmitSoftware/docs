@@ -61,6 +61,8 @@ Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 <video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.23cb81cb93e1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.14f3602d2c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.24af64c3a911-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Hobbling Shots, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-plain.15f84edd6739-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Hobbling Shots, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-plain.d6b126a7b921-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Shoot while sneaking to pin a target or in midair to make it levitate. Each effect has its own five-second cooldown.

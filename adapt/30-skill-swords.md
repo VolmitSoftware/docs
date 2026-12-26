@@ -212,6 +212,9 @@ A falling sword swing adds cyclone damage to that hit, damages other living enti
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.c00515ac3421-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lunge Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike.f49c05778a6d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lunge Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-pack.a3c283c26978-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Lunge Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-pack.10089db02f98-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lunge Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-plain.a6a46f3a54ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Lunge Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/lunge_strike-plain.c19fb5ecf589-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 

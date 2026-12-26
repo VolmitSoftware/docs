@@ -36,7 +36,9 @@ Each mastery costs **20 Rift knowledge**. Its learned members share one power sl
 <video aria-label="First-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.1a51a6c80981-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Blinkstrider" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider.9206ddeffd19-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blinkstrider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-pack.a0b357724e27-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Blinkstrider, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-pack.057f9a40b1d7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blinkstrider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-plain.d02781865752-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Blinkstrider, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/blinkstrider-plain.272ebdff7c88-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Sneak while your pearl flies to arrive instantly. Every teleport gives 3 seconds of Resistance.
@@ -48,6 +50,8 @@ Sneak while your pearl flies to arrive instantly. Every teleport gives 3 seconds
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.72ca91b3e22b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Last Door" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door.f8b6a1316147-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Last Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-pack.094caba7f85f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Last Door, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-pack.fb8a3492a8c9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Last Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-plain.4f4f9330274b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Last Door, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/rift/last_door-plain.f964bcc50e34-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>

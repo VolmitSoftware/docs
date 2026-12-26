@@ -35,6 +35,8 @@ Each mastery costs **20 Herbalism knowledge**. Its learned members share one pow
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.df1e45541361-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tended Ground" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground.2d51c8210a12-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Tended Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-pack.1f751d22fe26-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Tended Ground, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-pack.0720fc9504dd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tended Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-plain.c7ffb0bbeec6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Tended Ground, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/herbalism/tended_ground-plain.bbf047388287-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
