@@ -178,7 +178,7 @@ The same data is available as a spreadsheet: [adaptation-costs.csv](/adapt-asset
 | Steady Hands | Bridging over open air gives no knockback, softer falls and a steadier rhythm. | 5 | Utility | 2 | 1 | 0.5 | 4 | 4, 4, 5, 6, 7 | 26 | no |
 | Brickbat | Throw blocks at creatures. Heavier blocks hit harder, and the block drops where it lands. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Elevator | Build fast vertical elevators. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | no |
-| Gravity Shift | Turn your own gravity onto a wall or the ceiling. Without the Adapt client mod, the ceiling only. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
+| Gravity Shift | Turn your own gravity onto a wall or the ceiling. Needs the Adapt client mod. | 3 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8 | 20 | no |
 | Magic Foundation | Magically lay a temporary foundation beneath you. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |
 | Redstone Remote | Toggle redstone remotely. | 1 | Core | 3 | 4 | 1 | 10 | 10 | 10 | yes |
 | Supply Line | Your hand refills from shulker boxes and bundles when a stack runs out. | 5 | Core | 3 | 2 | 0.6 | 6 | 6, 6, 8, 10, 12 | 42 | no |

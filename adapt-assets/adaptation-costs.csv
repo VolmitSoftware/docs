@@ -21,7 +21,7 @@ Architect,Silk-Touch Glass,Pick up glass blocks intact instead of shattering the
 Architect,Steady Hands,"Bridging over open air gives no knockback, softer falls and a steadier rhythm.",5,Utility,2,1,0.5,4,"4, 4, 5, 6, 7",26,no
 Architect,Brickbat,"Throw blocks at creatures. Heavier blocks hit harder, and the block drops where it lands.",5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
 Architect,Elevator,Build fast vertical elevators.,1,Core,3,4,1,10,10,10,no
-Architect,Gravity Shift,"Turn your own gravity onto a wall or the ceiling. Without the Adapt client mod, the ceiling only.",3,Core,3,2,0.6,6,"6, 6, 8",20,no
+Architect,Gravity Shift,"Turn your own gravity onto a wall or the ceiling. Needs the Adapt client mod.",3,Core,3,2,0.6,6,"6, 6, 8",20,no
 Architect,Magic Foundation,Magically lay a temporary foundation beneath you.,5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no
 Architect,Redstone Remote,Toggle redstone remotely.,1,Core,3,4,1,10,10,10,yes
 Architect,Supply Line,Your hand refills from shulker boxes and bundles when a stack runs out.,5,Core,3,2,0.6,6,"6, 6, 8, 10, 12",42,no

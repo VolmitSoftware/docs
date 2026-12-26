@@ -352,7 +352,8 @@ Personal controls: Throw at aimed targets (on/off).
 ### Gravity Shift (`architect-gravity-shift`)
 
 <div class="adapt-demo">
-<video aria-label="Third-person demonstration of Gravity Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/gravity_shift.aa1492346f97-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Gravity Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/gravity_shift.e23be2d77d43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Gravity Shift" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/gravity_shift.5c1705fdfdc0-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 6 knowledge for level 1, 20 in all
