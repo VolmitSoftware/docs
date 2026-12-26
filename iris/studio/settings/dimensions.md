@@ -2,7 +2,7 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -161,7 +161,7 @@ Used by [Mode](#dimensions-mode).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Type**<br>`type`{#dimensionmode-type} | The kind of world. | `OVERWORLD`, `SUPERFLAT`, `ENCLOSURE` or `ISLANDS`, see [what they do](#values-dimensionmodetype) | `OVERWORLD` |
+| **Type**<br>`type`{#dimensionmode-type} | The kind of world. | `OVERWORLD` or `SUPERFLAT`, see [what they do](#values-dimensionmodetype) | `OVERWORLD` |
 
 ## Trees from saplings {#treesettings}
 
@@ -291,9 +291,7 @@ Used by [Kind of world: Type](#dimensionmode-type).
 | Value | What it does |
 |---|---|
 | `OVERWORLD` | A world with ground, sky and a water level. |
-| `SUPERFLAT` | Only ground and biomes, without plants, objects and mobs. |
-| `ENCLOSURE` | A closed world with a floor and a ceiling, like the nether. |
-| `ISLANDS` | Floating islands, like the end. |
+| `SUPERFLAT` | Only ground and biomes, without caves, ores, plants, objects and Iris structures. |
 
 ### Rules of the dimension, Ultrawarm {#values-dimensiontypeoptions-tristate}
 

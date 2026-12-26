@@ -68,7 +68,7 @@ Dimensions can name biomes directly through `focus`, `carving`, `subterrainFeatu
 
 ## Engine mode
 
-`mode.type` controls which generation features are available. Use `OVERWORLD` for complete worlds, including Nether- or End-themed packs. The other modes generate only terrain and biomes.
+`mode.type` controls which generation features are available. Use `OVERWORLD` for complete worlds, including Nether- or End-themed packs: `upperDimension` gives it a ceiling, and `floatingChildBiomes` on a biome gives it floating islands. `SUPERFLAT` generates only terrain and biomes.
 
 ```json
 {
@@ -80,8 +80,6 @@ Dimensions can name biomes directly through `focus`, `carving`, `subterrainFeatu
 |------|----------------------------|-------------|
 | `OVERWORLD` | All configured terrain, biomes, caves, objects, structures, deposits, decoration and entities | Complete worlds |
 | `SUPERFLAT` | Terrain and biomes only | Noise or biome-layout previews, or a bare world |
-| `ENCLOSURE` | Same as `SUPERFLAT` | Does not add a Nether-style floor or ceiling; use `OVERWORLD` with `upperDimension` for ceiling terrain |
-| `ISLANDS` | Same as `SUPERFLAT` | For floating islands, use biome `floatingChildBiomes` in `OVERWORLD` mode |
 
 An omitted `mode` runs `OVERWORLD`; the bundled overworld pack writes it out. `mode` is a snippet type (`dimension-mode`), so `"mode": "snippet/dimension-mode/overworld"` is also valid.
 
