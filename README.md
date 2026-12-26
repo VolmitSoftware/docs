@@ -2,7 +2,7 @@
 title: "Repository readme"
 description: "How this documentation repository is structured"
 published: true
-date: 2026-12-09T00:00:00.000Z
+date: 2026-12-25T00:00:00.000Z
 tags: "meta"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -76,9 +76,11 @@ Reference table text wraps on phones. Wide tables scroll within the article, wit
 
 ### Demonstrations
 
-Wormholes demonstrations with both client modes have **No client mod** and **Client mod** tabs. Client-only demonstrations show a **Client mod** heading. Each demonstration has a **Camera** dropdown for its available perspectives. Camera selection stays synchronized with Adapt's perspective tabs and is remembered across documentation pages. Each Wormholes demonstration selects its client mode independently.
+Wormholes demonstrations with both client modes have **No client mod** and **Client mod** tabs. Client-only demonstrations show a **Client mod** heading. Each demonstration has a **Camera** dropdown for its available perspectives. Camera selection stays synchronized with Adapt's **Third person** button and is remembered across documentation pages. Each Wormholes demonstration selects its client mode independently.
 
-Gloss demonstrations label Minecraft client footage and browser editor footage separately. Single-view clips use the same playback controls. Paired client clips add **First person** and **Third person** tabs.
+Adapt demonstrations have **Client mod**, **Resource pack**, and **Vanilla** tabs when a block holds clips for more than one client. A clip without `data-client` shows the client mod. Mark a clip recorded with only the resource pack `data-client="pack"`, and a clip of the unmodified game `data-client="vanilla"`. The chosen client applies to every Adapt demonstration and is remembered across pages. A block with both perspectives has a **Third person** button on the video, and that choice also applies everywhere. A block without the chosen client or perspective shows one it has.
+
+Gloss demonstrations label Minecraft client footage and browser editor footage separately. Single-view clips use the same playback controls. Paired client clips add a **Third person** button on the video.
 
 Animus demonstrations use `.animus-demo` containers with one clip each: `-ingame.webm` for Minecraft client footage and `-editor.webm` for browser editor footage.
 

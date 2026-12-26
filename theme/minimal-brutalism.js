@@ -26,7 +26,9 @@
   const demoPlayers = new Map();
   const wormholePlayers = new Map();
   const pausedDemos = new WeakSet();
+  const demoClients = new Map([['mod', 'Client mod'], ['pack', 'Resource pack'], ['vanilla', 'Vanilla']]);
   let demoSequence = 0;
+  let demoClient = savedDemoClient();
   let demoPerspective = savedDemoPerspective();
   const demoObserver = new IntersectionObserver((entries) => {
     for (const entry of entries) {
@@ -1795,6 +1797,15 @@
     closeSectionMenu(app, false);
   }
 
+  function savedDemoClient() {
+    try {
+      const saved = window.localStorage.getItem('adapt-demo-client');
+      return demoClients.has(saved) ? saved : 'mod';
+    } catch {
+      return 'mod';
+    }
+  }
+
   function savedDemoPerspective() {
     try {
       return window.localStorage.getItem('adapt-demo-perspective') === 'third-person' ? 'third-person' : 'first-person';
@@ -1837,7 +1848,12 @@
   }
 
   function updateVideoPlayback(video, visible, playing) {
-    video.preload = visible ? 'metadata' : 'none';
+    const preload = visible ? 'metadata' : 'none';
+    // Chromium suspends a running download when preload is written again after autoplay ends.
+    // A few suspended downloads block every later clip from the same host.
+    if (video.preload !== preload) {
+      video.preload = preload;
+    }
     video.autoplay = visible && playing;
     if (!video.autoplay) {
       pauseDemo(video);
@@ -1850,15 +1866,49 @@
     }
   }
 
+  function demoView(player, client, perspective) {
+    const views = player.views.filter((view) => view.client === client);
+    const choices = views.length ? views : player.views.filter((view) => view.client === player.views[0].client);
+    return choices.find((view) => view.perspective === perspective) || choices[0];
+  }
+
+  function updateDemoTab(tab, selected, panel) {
+    tab.setAttribute('aria-selected', String(selected));
+    tab.setAttribute('aria-controls', panel.id);
+    tab.tabIndex = selected ? 0 : -1;
+  }
+
   function updateDemoPlayback(player) {
-    const selected = player.views.has(demoPerspective) ? demoPerspective : player.views.keys().next().value;
-    for (const [perspective, view] of player.views) {
-      const active = perspective === selected;
+    const shown = demoView(player, demoClient, demoPerspective);
+    for (const [client, { tab }] of player.clientTabs) {
+      updateDemoTab(tab, client === shown.client, demoView(player, client, demoPerspective).panel);
+    }
+    player.thirdPerson.hidden = player.views.filter((view) => view.client === shown.client).length < 2;
+    player.thirdPerson.setAttribute('aria-pressed', String(shown.perspective === 'third-person'));
+    for (const view of player.views) {
+      const active = view === shown;
       view.panel.hidden = !active;
-      view.tab.setAttribute('aria-selected', String(active));
-      view.tab.tabIndex = active ? 0 : -1;
       updateVideoPlayback(view.video, active && player.visible && !document.hidden, player.playing);
     }
+  }
+
+  function rememberDemoChoice(key, value) {
+    try {
+      window.localStorage.setItem(key, value);
+    } catch {
+      return;
+    }
+  }
+
+  function selectDemoClient(client) {
+    if (client === demoClient) {
+      return;
+    }
+    demoClient = client;
+    for (const player of demoPlayers.values()) {
+      updateDemoPlayback(player);
+    }
+    rememberDemoChoice('adapt-demo-client', client);
   }
 
   function selectDemoPerspective(perspective) {
@@ -1866,11 +1916,6 @@
       return;
     }
     demoPerspective = perspective;
-    for (const player of demoPlayers.values()) {
-      for (const view of player.views.values()) {
-        pauseDemo(view.video);
-      }
-    }
     for (const player of demoPlayers.values()) {
       updateDemoPlayback(player);
     }
@@ -1882,97 +1927,106 @@
       }
       updateWormholePlayback(player);
     }
-    try {
-      window.localStorage.setItem('adapt-demo-perspective', perspective);
-    } catch {
-      return;
-    }
+    rememberDemoChoice('adapt-demo-perspective', perspective);
   }
 
-  function mountDemo(container) {
-    const editor = container.querySelector('video[src$="-editor.webm"]');
-    const ingame = container.querySelector('video[src$="-ingame.webm"]');
-    const first = container.querySelector('video[src$="-pov.webm"]') || ingame || editor;
-    const third = container.querySelector('video[src$="-observer.webm"]');
-    if (!first) {
-      return;
+  function demoClips(container) {
+    const videos = Array.from(container.querySelectorAll('video'));
+    const views = [];
+    for (const client of demoClients.keys()) {
+      const clips = videos.filter((video) => (video.dataset.client || 'mod') === client);
+      const clip = (ending) => clips.find((video) => video.matches('[src$="-' + ending + '.webm"]'));
+      const first = clip('pov') || clip('editor');
+      const third = clip('observer') || clip('ingame');
+      if (first) {
+        views.push({ client, perspective: 'first-person', video: first });
+      }
+      if (third) {
+        views.push({ client, perspective: 'third-person', video: third });
+      }
     }
-    const firstLabel = first === editor ? 'Browser editor' : first === ingame ? 'Minecraft client' : 'First person';
-    const choices = [[first === editor ? 'editor' : 'first-person', firstLabel, first]];
-    if (third) {
-      choices.push(['third-person', 'Third person', third]);
+    return views;
+  }
+
+  function demoClipLabel(video) {
+    const endings = [['editor', 'Browser editor'], ['ingame', 'Minecraft client'], ['observer', 'Third person'], ['pov', 'First person']];
+    return endings.find(([ending]) => video.matches('[src$="-' + ending + '.webm"]'))[1] + ' demonstration';
+  }
+
+  function demoClientTabs(player, id, current) {
+    const choices = new Map();
+    const clients = Array.from(demoClients.keys()).filter((client) => player.views.some((view) => view.client === client));
+    if (clients.length < 2) {
+      return choices;
     }
-    const player = { views: new Map(), visible: false, playing: true };
-    demoPlayers.set(container, player);
     const header = element('div', 'demo-header');
     const tabs = element('div', 'demo-tabs');
     tabs.setAttribute('role', 'tablist');
-    tabs.setAttribute('aria-label', 'Perspective for all demonstrations');
-    header.append(tabs, element('span', 'demo-scope', 'All demos'));
-    if (choices.length > 1) {
-      container.prepend(header);
+    tabs.setAttribute('aria-label', 'Client for all demonstrations');
+    for (const client of clients) {
+      const tab = demoTabButton(tabs, id + '-' + client, demoClients.get(client));
+      tab.addEventListener('click', () => selectDemoClient(client));
+      choices.set(client, { tab });
     }
+    demoKeyboard(tabs, choices, current, selectDemoClient);
+    header.append(tabs);
+    player.container.prepend(header);
+    return choices;
+  }
+
+  function mountDemo(container) {
+    const views = demoClips(container);
+    if (!views.length) {
+      return;
+    }
+    const player = { container, views, visible: false, playing: true, thirdPerson: element('button', 'demo-third-person', 'Third person') };
+    demoPlayers.set(container, player);
     const id = 'adapt-demo-' + ++demoSequence;
-    for (const [perspective, label, video] of choices) {
+    const shown = () => demoView(player, demoClient, demoPerspective);
+    player.clientTabs = demoClientTabs(player, id, () => shown().client);
+    player.thirdPerson.type = 'button';
+    player.thirdPerson.addEventListener('click', () => selectDemoPerspective(shown().perspective === 'third-person' ? 'first-person' : 'third-person'));
+    const stage = element('div', 'demo-stage');
+    for (const view of views) {
+      const { client, perspective, video } = view;
       prepareDemo(video);
       if (container.classList.contains('adapt-demo')) {
         video.addEventListener('suspend', finishBufferedSeek);
       }
       if (!video.hasAttribute('aria-label')) {
-        video.setAttribute('aria-label', label + ' demonstration');
+        video.setAttribute('aria-label', demoClipLabel(video));
       }
-      const tab = element('button', 'demo-tab', label);
-      tab.type = 'button';
-      tab.id = id + '-' + perspective + '-tab';
-      tab.setAttribute('role', 'tab');
       const panel = element('div', 'demo-panel');
-      panel.id = id + '-' + perspective;
-      if (choices.length > 1) {
+      panel.id = id + '-' + client + '-' + perspective;
+      if (player.clientTabs.size) {
         panel.setAttribute('role', 'tabpanel');
-        panel.setAttribute('aria-labelledby', tab.id);
+        panel.setAttribute('aria-labelledby', player.clientTabs.get(client).tab.id);
       } else {
-        panel.setAttribute('aria-label', label + ' demonstration');
+        panel.setAttribute('aria-label', demoClipLabel(video));
       }
-      tab.setAttribute('aria-controls', panel.id);
       panel.append(video);
-      tabs.append(tab);
-      container.append(panel);
-      player.views.set(perspective, { tab, panel, video });
-      tab.addEventListener('click', () => selectDemoPerspective(perspective));
+      stage.append(panel);
+      view.panel = panel;
       video.addEventListener('play', () => {
         if (video.paused) {
           return;
         }
-        const selected = player.views.has(demoPerspective) ? demoPerspective : player.views.keys().next().value;
-        if (perspective !== selected || !player.visible || document.hidden) {
+        if (view !== shown() || !player.visible || document.hidden) {
           pauseDemo(video);
           return;
         }
         player.playing = true;
       });
       video.addEventListener('pause', () => {
-        if (pausedDemos.delete(video)) {
+        if (pausedDemos.delete(video) || document.hidden) {
           return;
         }
         player.playing = false;
         updateDemoPlayback(player);
       });
     }
-    tabs.addEventListener('keydown', (event) => {
-      let perspective;
-      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
-        perspective = demoPerspective === 'first-person' ? 'third-person' : 'first-person';
-      } else if (event.key === 'Home') {
-        perspective = 'first-person';
-      } else if (event.key === 'End') {
-        perspective = 'third-person';
-      } else {
-        return;
-      }
-      event.preventDefault();
-      selectDemoPerspective(perspective);
-      player.views.get(perspective).tab.focus();
-    });
+    stage.append(player.thirdPerson);
+    container.append(stage);
     container.classList.add('demo-ready');
     updateDemoPlayback(player);
     demoObserver.observe(container);
@@ -1995,7 +2049,7 @@
     for (const [container, player] of demoPlayers) {
       if (!container.isConnected) {
         demoObserver.unobserve(container);
-        for (const view of player.views.values()) {
+        for (const view of player.views) {
           pauseDemo(view.video);
         }
         demoPlayers.delete(container);
@@ -2024,16 +2078,21 @@
     }
   }
 
-  function demoTab(tabs, panel, id, label) {
+  function demoTabButton(tabs, id, label) {
     const tab = element('button', 'demo-tab', label);
     tab.type = 'button';
     tab.id = id + '-tab';
     tab.setAttribute('role', 'tab');
+    tabs.append(tab);
+    return tab;
+  }
+
+  function demoTab(tabs, panel, id, label) {
+    const tab = demoTabButton(tabs, id, label);
     panel.id = id;
     panel.setAttribute('role', 'tabpanel');
     panel.setAttribute('aria-labelledby', tab.id);
     tab.setAttribute('aria-controls', panel.id);
-    tabs.append(tab);
     return tab;
   }
 

@@ -497,7 +497,16 @@
 #root .v-application:has(.contents) .demo-tab { min-height: 44px; padding: 8px 12px; border: 1px solid transparent; border-radius: var(--volmit-radius-control); background: transparent; color: var(--volmit-muted); font-size: 13px; font-weight: 500; cursor: pointer; }
 #root .v-application:has(.contents) .demo-tab:hover { background: var(--volmit-surface-raised); color: var(--volmit-ink); }
 #root .v-application:has(.contents) .demo-tab[aria-selected="true"] { border-color: var(--volmit-line-strong); background: var(--volmit-selected); color: var(--volmit-ink); }
-#root .v-application:has(.contents) .demo-scope { padding-right: 8px; color: var(--volmit-muted); font-size: 11px; white-space: nowrap; }
+#root .v-application:has(.contents) .adapt-demo .demo-header { container-type: inline-size; }
+#root .v-application:has(.contents) .adapt-demo .demo-tabs { flex-wrap: nowrap; }
+#root .v-application:has(.contents) .adapt-demo .demo-tab { white-space: nowrap; }
+#root .v-application:has(.contents) .demo-stage { position: relative; }
+#root .v-application:has(.contents) .demo-third-person { position: absolute; z-index: 1; top: 8px; right: 8px; min-height: 32px; padding: 4px 12px; border: 1px solid rgb(255 255 255 / 0.4); border-radius: var(--volmit-radius-control); background: rgb(12 12 12 / 0.8); color: #fff; font-size: 13px; font-weight: 500; cursor: pointer; }
+#root .v-application:has(.contents) .demo-third-person::after { position: absolute; inset: -7px; content: ""; }
+#root .v-application:has(.contents) .demo-third-person:hover { border-color: #fff; background: rgb(12 12 12 / 0.95); }
+#root .v-application:has(.contents) .demo-third-person[aria-pressed="true"] { border-color: #fff; background: #fff; color: #111; }
+#root .v-application:has(.contents) .demo-third-person[aria-pressed="true"]:hover { background: rgb(224 224 224); }
+#root .v-application:has(.contents) .demo-third-person:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #000; }
 #root .v-application:has(.contents) .demo-panel { aspect-ratio: 16 / 9; background: #000; }
 #root .v-application:has(.contents) .demo-panel video { display: block; width: 100%; height: 100%; margin: 0; border: 0; border-radius: 0; object-fit: contain; }
 #root .v-application:has(.contents) .wormholes-demo .demo-tabs { min-width: 0; }
@@ -506,6 +515,10 @@
 #root .v-application:has(.contents) .wormholes-demo .demo-tab { white-space: normal; text-align: left; }
 #root .v-application:has(.contents) :is(.adapt-demo, .wormholes-demo, .gloss-demo, .animus-demo) [hidden] { display: none !important; }
 #root .v-application:has(.contents) :is(.gloss-demo, .animus-demo, .studio-demo) > p { margin: 12px 16px; }
+
+@container (max-width: 284px) {
+  #root .v-application:has(.contents) .adapt-demo .demo-tab { padding-inline: 7px; }
+}
 
 @media (max-width: 1400px) {
   #root .v-application:has(.contents) .home-directory { margin-inline: auto; }
@@ -551,7 +564,6 @@
 }
 
 @media (max-width: 700px) {
-  #root .v-application:has(.contents) .demo-scope { display: none; }
   #root .v-application:has(.contents) { --volmit-header-height: 64px; }
   #root .v-application:has(.contents) .nav-header > .v-toolbar__content > .layout.row { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 64px; gap: 0 8px; align-content: center; }
   #root .v-application:has(.contents):has(.volmit-project-page) .nav-header > .v-toolbar__content > .layout.row { grid-template-columns: minmax(0, 1fr) auto; gap: 0 8px; }

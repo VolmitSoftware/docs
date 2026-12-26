@@ -6,6 +6,54 @@ const { JSDOM } = require('jsdom');
 
 const source = fs.readFileSync(path.join(__dirname, '../../theme/minimal-brutalism.js'), 'utf8');
 
+function adaptBlock(id, clips) {
+  return '<div class="adapt-demo">' + clips.map(clip => {
+    const [client, view] = clip.split(':');
+    return `<video aria-label="${id} ${client} ${view}" src="/adapt-assets/demos/${id}.${client}-${view}.webm"${client === 'mod' ? '' : ` data-client="${client}"`} muted loop playsinline controls preload="none"></video>`;
+  }).join('') + '</div>';
+}
+
+const everyClip = ['mod:pov', 'mod:observer', 'pack:pov', 'pack:observer', 'vanilla:pov', 'vanilla:observer'];
+
+async function adaptPage(t, blocks, saved) {
+  const view = await open(t, blocks.map((clips, index) => adaptBlock('demo' + index, clips)).join(''), saved);
+  const demos = [...view.window.document.querySelectorAll('.adapt-demo')];
+  for (const demo of demos) view.visible(demo, true);
+  return { ...view, demos };
+}
+
+function tabList(demo) {
+  return demo.querySelector('[role="tablist"]');
+}
+
+function tabNames(demo) {
+  return [...demo.querySelectorAll('[role="tab"]')].map(tab => tab.textContent);
+}
+
+function tab(demo, name) {
+  return [...demo.querySelectorAll('[role="tab"]')].find(node => node.textContent === name);
+}
+
+function selectedTab(demo) {
+  return demo.querySelector('[role="tab"][aria-selected="true"]').textContent;
+}
+
+function thirdPerson(demo) {
+  return demo.querySelector('.demo-stage > button');
+}
+
+function pressed(demo) {
+  return thirdPerson(demo).getAttribute('aria-pressed') === 'true';
+}
+
+function playing(demo) {
+  return [...demo.querySelectorAll('video')].filter(video => !video.paused).map(video => video.getAttribute('aria-label').split(' ').slice(1).join(':'));
+}
+
+function press(window, node, key) {
+  node.dispatchEvent(new window.KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+}
+
 function demonstration(id, views = ['pov', 'observer'], rendererLabels = false, clients = ['standard', 'clientview']) {
   const labels = rendererLabels ? ' data-standard-label="No client mod" data-clientview-label="Crisp client mod" data-tab-label="Renderer for this demonstration"' : '';
   return `<div class="wormholes-demo" data-demo="${id}"${labels}>${clients.map(client =>
@@ -13,9 +61,8 @@ function demonstration(id, views = ['pov', 'observer'], rendererLabels = false, 
       `<video src="/wormholes-assets/demos/${id}-${client}-${view}.webm" controls></video>`).join('') + '</div>').join('')}</div>`;
 }
 
-async function page(t, perspective, single = false, reducedMotion = false, rendererLabels = false, nativeOnly = false) {
-  const dom = new JSDOM('<div id="root"><div class="v-application"><main class="v-main"><div class="contents">'
-    + ['wand-creation', 'rune-creation', 'portal-linking'].map(id => demonstration(id, single && id !== 'portal-linking' ? ['pov'] : ['pov', 'observer'], rendererLabels)).join('')
+function page(t, perspective, single = false, reducedMotion = false, rendererLabels = false, nativeOnly = false) {
+  const body = ['wand-creation', 'rune-creation', 'portal-linking'].map(id => demonstration(id, single && id !== 'portal-linking' ? ['pov'] : ['pov', 'observer'], rendererLabels)).join('')
     + (nativeOnly ? demonstration('gravity', ['pov', 'observer'], false, ['clientview']) : '')
     + '<div class="adapt-demo"><video src="/adapt-assets/demo-pov.webm"></video><video src="/adapt-assets/demo-observer.webm"></video></div>'
     + '<div class="gloss-demo"><p>Inventory menus. Minecraft client. Silent capture.</p><video src="/gloss-assets/demos/inventory-menus-pov.webm" aria-label="Inventory menus in Minecraft"></video></div>'
@@ -23,12 +70,17 @@ async function page(t, perspective, single = false, reducedMotion = false, rende
     + '<div class="animus-demo"><p>Wand selection. Minecraft client.</p><video src="/animus-assets/tutorial/03-wand-selection-ingame.webm" aria-label="Selecting NPCs with the wand"></video></div>'
     + '<div class="animus-demo"><p>Pairing. Browser editor.</p><video src="/animus-assets/tutorial/01-pair-server-editor.webm" aria-label="Pairing the web editor"></video></div>'
     + '<p><img src="https://media.volmitsoftware.com/iris-assets/studio/first/start.webp" alt="The start page"></p>'
-    + '<div class="studio-demo"><p>Create a dimension.</p><video src="/iris-assets/studio/course/create-editor.webm" aria-label="Creating a dimension in Iris Studio"></video></div>'
+    + '<div class="studio-demo"><p>Create a dimension.</p><video src="/iris-assets/studio/course/create-editor.webm" aria-label="Creating a dimension in Iris Studio"></video></div>';
+  return open(t, body, perspective ? { 'adapt-demo-perspective': perspective } : {}, reducedMotion);
+}
+
+async function open(t, body, saved = {}, reducedMotion = false) {
+  const dom = new JSDOM('<div id="root"><div class="v-application"><main class="v-main"><div class="contents">' + body
     + '</div></main></div></div>', { url: 'https://example.test/wormholes/03-building-portals', runScripts: 'outside-only' });
   t.after(() => dom.window.close());
   const { window } = dom;
   window.matchMedia = (query) => ({ matches: reducedMotion && query === '(prefers-reduced-motion: reduce)', media: query });
-  if (perspective) window.localStorage.setItem('adapt-demo-perspective', perspective);
+  for (const [key, value] of Object.entries(saved)) window.localStorage.setItem(key, value);
   const observers = [];
   window.IntersectionObserver = class {
     constructor(callback) { this.callback = callback; observers.push(this); }
@@ -87,7 +139,8 @@ test('each demonstration mounts independent client tabs and paired perspectives'
   window.dispatchEvent(new window.PopStateEvent('popstate'));
   await new Promise(resolve => setTimeout(resolve, 20));
   assert.equal(demos[0].querySelectorAll(':scope > .demo-header').length, 1);
-  assert.equal(window.document.querySelectorAll('.adapt-demo .demo-tab').length, 2);
+  assert.equal(window.document.querySelectorAll('.adapt-demo .demo-third-person').length, 1);
+  assert.equal(window.document.querySelector('.adapt-demo .demo-header'), null);
 });
 
 test('renderer comparisons keep their labels and first-person-only view', async t => {
@@ -116,6 +169,7 @@ test('single-view Gloss clips preserve labels and play independently of saved pe
     assert.equal(demo.querySelector('[role="tablist"]'), null);
     visible(demo, true);
     assert.equal(video.parentElement.hidden, false);
+    assert.equal(thirdPerson(demo).hidden, true);
     assert.equal(video.paused, false);
     assert.equal(video.getAttribute('aria-label'), label);
     visible(demo, false);
@@ -278,10 +332,11 @@ test('Wormholes shares Adapt perspective selection and remembers it across pages
     assert.equal(demo.querySelector('video[src$="standard-observer.webm"]').paused, false);
     assert.equal(demo.querySelector('select').value, 'third-person');
   }
-  assert.equal(adapt.querySelectorAll('.demo-tab')[1].getAttribute('aria-selected'), 'true');
+  assert.equal(pressed(adapt), true);
   demos[0].querySelectorAll(':scope > .demo-header button')[1].click();
   assert.equal(demos[0].querySelector('video[src$="clientview-observer.webm"]').paused, false);
-  adapt.querySelectorAll('.demo-tab')[0].click();
+  thirdPerson(adapt).click();
+  assert.equal(pressed(adapt), false);
   assert.equal(demos[0].querySelector('select').value, 'first-person');
   assert.equal(demos[0].querySelector('video[src$="clientview-pov.webm"]').paused, false);
   const restored = await page(t, 'third-person');
@@ -328,7 +383,7 @@ test('visible demonstrations autoplay muted and loop even with reduced motion en
   const camera = demos[0].querySelector('select');
   camera.value = 'first-person';
   camera.dispatchEvent(new window.Event('change', { bubbles: true }));
-  clips[0].querySelectorAll('.demo-tab')[1].click();
+  thirdPerson(clips[0]).click();
   for (const container of [...demos, ...clips]) {
     visible(container, false);
     visible(container, true);
@@ -386,4 +441,128 @@ test('native-only demonstrations expose the client heading and camera without fa
     assert.equal(paired.querySelectorAll('[role="tab"]').length, 2);
     assert.equal(paired.querySelector('select').value, 'first-person');
   }
+});
+
+test('Adapt clips offer the clients they hold and apply the choice to every demonstration', async t => {
+  const { window, demos } = await adaptPage(t, [everyClip, ['mod:pov', 'mod:observer', 'vanilla:pov', 'vanilla:observer'], ['mod:pov', 'mod:observer']]);
+  assert.deepEqual(tabNames(demos[0]), ['Client mod', 'Resource pack', 'Vanilla']);
+  assert.deepEqual(tabNames(demos[1]), ['Client mod', 'Vanilla']);
+  assert.equal(tabList(demos[2]), null);
+  for (const demo of demos) {
+    assert.equal(thirdPerson(demo).textContent, 'Third person');
+    assert.equal(thirdPerson(demo).hidden, false);
+    assert.equal(pressed(demo), false);
+  }
+  assert.deepEqual(demos.map(playing), [['mod:pov'], ['mod:pov'], ['mod:pov']]);
+  tab(demos[0], 'Vanilla').click();
+  assert.deepEqual(demos.map(playing), [['vanilla:pov'], ['vanilla:pov'], ['mod:pov']]);
+  assert.equal(window.localStorage.getItem('adapt-demo-client'), 'vanilla');
+  thirdPerson(demos[2]).click();
+  assert.deepEqual(demos.map(playing), [['vanilla:observer'], ['vanilla:observer'], ['mod:observer']]);
+  assert.deepEqual(demos.map(pressed), [true, true, true]);
+  assert.equal(selectedTab(demos[0]), 'Vanilla');
+  for (const node of demos[0].querySelectorAll('[role="tab"]')) {
+    const panel = window.document.getElementById(node.getAttribute('aria-controls'));
+    assert.equal(panel.getAttribute('aria-labelledby'), node.id);
+    assert.equal(panel.hidden, node.getAttribute('aria-selected') !== 'true');
+  }
+  thirdPerson(demos[0]).click();
+  assert.deepEqual(demos.map(playing), [['vanilla:pov'], ['vanilla:pov'], ['mod:pov']]);
+  assert.deepEqual(demos.map(pressed), [false, false, false]);
+  const restored = await adaptPage(t, [everyClip], { 'adapt-demo-client': 'pack' });
+  assert.deepEqual(restored.demos.map(playing), [['pack:pov']]);
+});
+
+test('Adapt clips fall back to a client and perspective they hold and keep the saved choice', async t => {
+  const { window, demos } = await adaptPage(t, [
+    ['mod:pov', 'mod:observer'],
+    ['mod:pov', 'mod:observer', 'pack:pov'],
+    ['mod:pov', 'vanilla:observer'],
+    ['pack:pov', 'pack:observer'],
+    ['mod:ingame', 'pack:ingame', 'vanilla:ingame']
+  ], { 'adapt-demo-client': 'vanilla', 'adapt-demo-perspective': 'third-person' });
+  assert.deepEqual(demos.map(playing), [['mod:observer'], ['mod:observer'], ['vanilla:observer'], ['pack:observer'], ['vanilla:ingame']]);
+  assert.deepEqual(demos.map(demo => thirdPerson(demo).hidden), [false, false, true, false, true]);
+  tab(demos[1], 'Resource pack').click();
+  assert.deepEqual(demos.map(playing), [['mod:observer'], ['pack:pov'], ['mod:pov'], ['pack:observer'], ['pack:ingame']]);
+  assert.equal(selectedTab(demos[1]), 'Resource pack');
+  assert.equal(thirdPerson(demos[1]).hidden, true);
+  assert.equal(window.localStorage.getItem('adapt-demo-perspective'), 'third-person');
+  tab(demos[1], 'Client mod').click();
+  assert.equal(thirdPerson(demos[1]).hidden, false);
+  assert.equal(pressed(demos[1]), true);
+  assert.deepEqual(playing(demos[1]), ['mod:observer']);
+});
+
+test('arrow keys, Home and End move within the Adapt tab list', async t => {
+  const { window, demos: [demo, partial] } = await adaptPage(t, [everyClip, ['mod:pov', 'mod:observer', 'vanilla:pov']]);
+  const clients = tabList(demo);
+  const steps = [['ArrowRight', 'Resource pack'], ['End', 'Vanilla'], ['ArrowRight', 'Client mod'], ['ArrowLeft', 'Vanilla'], ['Home', 'Client mod']];
+  for (const [key, name] of steps) {
+    press(window, clients, key);
+    assert.equal(window.document.activeElement, tab(demo, name));
+    assert.equal(selectedTab(demo), name);
+    assert.equal(pressed(demo), false);
+    assert.deepEqual([...clients.querySelectorAll('[role="tab"]')].filter(node => node.tabIndex === 0), [tab(demo, name)]);
+  }
+  press(window, clients, 'End');
+  assert.equal(selectedTab(partial), 'Vanilla');
+});
+
+test('only the selected Adapt clip in view loads', async t => {
+  const { window, demos: [demo], visible } = await adaptPage(t, [everyClip]);
+  const loading = () => [...demo.querySelectorAll('video')].filter(video => video.preload !== 'none').map(video => video.getAttribute('aria-label').split(' ').slice(1).join(':'));
+  for (const [control, clip] of [[tab(demo, 'Resource pack'), 'pack:pov'], [thirdPerson(demo), 'pack:observer'], [tab(demo, 'Vanilla'), 'vanilla:observer']]) {
+    control.click();
+    assert.deepEqual(playing(demo), [clip]);
+    assert.deepEqual(loading(), [clip]);
+  }
+  Object.defineProperty(window.document, 'hidden', { value: true, configurable: true });
+  window.document.dispatchEvent(new window.Event('visibilitychange'));
+  assert.deepEqual(loading(), []);
+  Object.defineProperty(window.document, 'hidden', { value: false, configurable: true });
+  window.document.dispatchEvent(new window.Event('visibilitychange'));
+  assert.deepEqual(playing(demo), ['vanilla:observer']);
+  visible(demo, false);
+  assert.deepEqual(playing(demo), []);
+  assert.deepEqual(loading(), []);
+});
+
+test('a clip that left the view keeps its preload untouched so its download can finish', async t => {
+  const { window, demos: [passed, current], visible } = await adaptPage(t, [everyClip, everyClip]);
+  visible(passed, false);
+  const writes = [];
+  for (const video of passed.querySelectorAll('video')) {
+    Object.defineProperty(video, 'preload', { get: () => 'none', set: value => writes.push(value) });
+  }
+  tab(current, 'Vanilla').click();
+  thirdPerson(current).click();
+  window.document.dispatchEvent(new window.Event('visibilitychange'));
+  assert.deepEqual(writes, []);
+});
+
+test('Adapt clips with an unpaired view play in view and in-game clips pair with first person', async t => {
+  const { demos } = await adaptPage(t, [['mod:observer'], ['mod:ingame'], ['mod:pov', 'mod:ingame']]);
+  assert.deepEqual(demos.map(playing), [['mod:observer'], ['mod:ingame'], ['mod:pov']]);
+  for (const demo of demos.slice(0, 2)) {
+    assert.equal(demo.querySelector('.demo-header'), null);
+    assert.equal(demo.querySelector('video').loop, true);
+  }
+  assert.deepEqual(demos.map(demo => thirdPerson(demo).hidden), [true, true, false]);
+  thirdPerson(demos[2]).click();
+  assert.deepEqual(demos.map(playing), [['mod:observer'], ['mod:ingame'], ['mod:ingame']]);
+});
+
+test('an Adapt clip paused by hand stays paused across clients, and a pause in a background tab does not count', async t => {
+  const { window, demos: [first, second] } = await adaptPage(t, [everyClip, everyClip]);
+  first.querySelector('video').pause();
+  tab(second, 'Vanilla').click();
+  assert.deepEqual(playing(first), []);
+  assert.deepEqual(playing(second), ['vanilla:pov']);
+  Object.defineProperty(window.document, 'hidden', { value: true, configurable: true });
+  [...second.querySelectorAll('video')].find(video => !video.paused).pause();
+  Object.defineProperty(window.document, 'hidden', { value: false, configurable: true });
+  window.document.dispatchEvent(new window.Event('visibilitychange'));
+  assert.deepEqual(playing(first), []);
+  assert.deepEqual(playing(second), ['vanilla:pov']);
 });
