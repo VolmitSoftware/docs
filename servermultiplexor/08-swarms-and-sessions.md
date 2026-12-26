@@ -2,7 +2,7 @@
 title: "08 - Swarms and sessions"
 description: "Deterministic bot swarms, stress workloads, coordinated plans, and persistent player sessions"
 published: true
-date: 2026-09-21T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "servermultiplexor, testing"
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -14,9 +14,9 @@ Swarm runs coordinate a bounded group of ordinary-player bots; persistent sessio
 
 ## Wizard actions
 
-An isolated Local instance's **RUNTIME → Run bot swarm** action selects idle, wander, redstone, workshop, mixed, stress, or a custom JSON recipe. Choose the bot count, duration, seed, activity radius, placement, origin, and scripted chat. Stress also offers a JSON workload, coordinate bounds, activity goals, and duration or goal completion. The wizard shows persistent arena changes before starting. A stopped target is prepared for offline loopback access, started for the run, and stopped afterward; an already running target stays running.
+An isolated Local instance's **Runtime → Run bot swarm** action selects idle, wander, redstone, workshop, mixed, stress, or a custom JSON recipe. Choose the bot count, duration, seed, activity radius, placement, origin, and scripted chat. Stress also offers a JSON workload, coordinate bounds, activity goals, and duration or goal completion. The wizard shows persistent arena changes before starting. A stopped target is prepared for offline loopback access, started for the run, and stopped afterward; an already running target stays running.
 
-**RUNTIME → Persistent player sessions** offers the five bundled profiles or a custom JSON path and lists previous runs. Before starting, review identities, concurrency, session lengths, goals, world bounds, and required fixture setup. Select a run to view player activity, stop and save, resume, or read its report. Offline Velocity networks expose the same action in their network menu. Session runs continue when the wizard closes. The wizard starts stopped targets and stops only those targets when the run ends.
+**Runtime → Persistent player sessions** offers the five bundled profiles or a custom JSON path and lists previous runs. Before starting, review identities, concurrency, session lengths, goals, world bounds, and required fixture setup. Select a run to view player activity, stop and save, resume, or read its report. Offline Velocity networks expose the same action in their network menu. Session runs continue when the wizard closes. The wizard starts stopped targets and stops only those targets when the run ends.
 
 ## Swarm commands
 

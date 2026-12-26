@@ -2,7 +2,7 @@
 title: "Multiplexor: Project builds"
 description: "Discover Gradle targets, build isolated source snapshots, and deliver verified artifacts"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: servermultiplexor, development, builds
 editor: markdown
 dateCreated: 2026-10-21T00:00:00.000Z
@@ -71,7 +71,7 @@ Builds expose installed JDKs as `JAVA_HOME_<major>` for dependency tools such as
 
 ## Build isolation and limits
 
-Each run captures current source files, including uncommitted changes and untracked source files. Git-ignored files, build output, Gradle caches, Git metadata, environment files, and local tooling output are excluded. A source symlink must resolve inside the registered source root. Keep sources stable while capture is in progress.
+Each run captures current source files, including uncommitted changes and untracked source files. Git-ignored files, build output, Gradle caches, Git metadata, environment files, and local tooling output are excluded. A source symlink must resolve inside the registered source root. A file edited while the run is still capturing makes it capture that project again. Edits made after that do not reach the run.
 
 Each target receives a writable copy of its project and the full set of declared local source dependencies. Local VolmLib, Iris, and HiddenOre composite paths point into that copy. Each target writes to its own build directories. All targets share one Gradle user home, and Gradle's own locking coordinates targets that run at the same time. These are source working copies on the host, not containers or a security boundary.
 
@@ -81,25 +81,28 @@ A target that needs a produced API jar waits for its declared dependency. For ex
 
 | Build option | Meaning | Built-in default |
 |---|---|---|
-| `--jobs <count>` | Maximum concurrent targets | Up to four, capped at logical CPU count |
-| `--memory <MiB>` | Total memory reservations available to running targets | Half physical memory, bounded to 4096–65536 MiB; 8192 MiB if unavailable |
-| `--workers <count>` | Total Gradle workers shared across running targets | Logical CPU count |
+| `--jobs <count>` | Maximum concurrent targets | Automatic |
+| `--memory <MiB>` | Total memory that running targets may reserve | Automatic |
+| `--workers <count>` | Total Gradle workers shared across running targets | Automatic |
 | `--wait` | Keep the command open until the run finishes and return its result | Return after queuing the run |
 | `--changed` | Reuse matching successful artifacts; build other selected targets | Build each selected target |
 | `--packaging <local\|compact>` | Select local or maximum-compression jar packaging | `compact` |
 
-Save workspace defaults or inspect the current limits:
+Builds need no limits. Save manual ceilings, clear them again, or inspect the current ones:
 
 ```sh
 ./start.sh projects limits --jobs 4 --memory 16384 --workers 8
+./start.sh projects limits --auto
 ./start.sh projects limits
 ```
 
 Each supplied setting replaces its saved value; omitted settings remain unchanged. New builds use the saved limits, with command-line build flags taking precedence. Retry retains the original run's limits.
 
-Ready targets start in order of their longest remaining dependency chain. Each target's duration is the median of its five most recent successful builds; a target without history counts as the longest known build. A target starts when a job slot, its declared memory reservation, and its worker allocation fit. When the first ready target in that order does not fit, its capacity is reserved: other targets start only if they are expected to finish before that capacity frees or if they fit beside it. The worker allocation is capped by the run's total and passed to Gradle through `--max-workers`. Iris mod targets divide that allocation among concurrent nested builds and use each share for the nested JVM's processor count. Test-fork limits preserve lower project settings and are capped by the allocated Gradle workers. Memory reservations govern scheduling; they are not an operating-system memory limit.
+Multiplexor sizes every build itself. A target that was built before gets the cores and memory it needed in its last builds, with some room to grow. A new target gets a share of the free cores. Open builds reserve what they were given, and together they never reserve more than other programs leave free, so targets finish before new ones open. When the machine is crowded anyway, the newest builds pause at their next task until there is room. A build that runs out of memory is tried once more with larger heaps.
 
-Iris Forge targets declare 8 Gradle workers and a 16384 MiB scheduling reservation. They use up to 4 test JVMs, capped by the allocated workers.
+Projects cannot change any of this. Multiplexor replaces their Gradle worker counts, heap sizes, test forks and compiler memory for the builds it runs. Builds outside Multiplexor keep the project's own settings.
+
+Ready targets start in order of their longest remaining dependency chain. Each target's duration is the median of its five most recent successful builds; a target without history counts as the longest known build. A target that has waited ten seconds for memory gets the next memory that frees up.
 
 `--changed` compares captured project and local dependency sources, additional source inputs, the target declaration, packaging mode, toolchain and host details, and dependency artifact hashes. Reuse also requires the saved artifact files to pass their recorded size and SHA-256 checks. A changed or missing input causes a build.
 
@@ -200,7 +203,7 @@ Initialization recognizes these resource descriptors within a root or module:
 
 Modules with Java, Kotlin, Scala, or Groovy sources and no runtime descriptor become library targets. Nested projects with their own wrapper are set up separately. Target declarations retain candidate directories; scanning keeps only directories belonging to configured Gradle projects and resolves their actual project paths, including renamed paths. Unincluded example and source folders are omitted from the registered targets.
 
-Multiplexor gives each target its own workspace. Targets can start together once their dependencies have succeeded and the shared job, memory, and worker budgets have room. During scanning, Gradle supplies the configured Java toolchain or source compatibility, the enabled archive task, and its exact output path. `--java <major>` supplies an explicit Java requirement. Each target includes its available `check` task and archive task: `remapJar` for Fabric, or `shadowJar`/`jar` for other modules, with the matching Forge reobfuscation task when present. Targets reserve 4096 MiB and two workers; edit their declarations to change those requirements.
+Multiplexor gives each target its own workspace. Targets can start together once their dependencies have succeeded and the machine has room. During scanning, Gradle supplies the configured Java toolchain or source compatibility, the enabled archive task, and its exact output path. `--java <major>` supplies an explicit Java requirement. Each target includes its available `check` task and archive task: `remapJar` for Fabric, or `shadowJar`/`jar` for other modules, with the matching Forge reobfuscation task when present.
 
 Literal exact Minecraft versions from Fabric descriptors are retained. Other compatibility values require review in `minecraftVersions`; an empty list permits any version during delivery. Projects with custom packaging, version matrices, multiple runtime platforms in one module, local composite dependencies, or additional source inputs require explicit declarations for those settings. Use pure build/check tasks and keep delivery separate from Gradle tasks.
 
@@ -226,8 +229,6 @@ ext.multiplexor = [
         tasks: ['build'],
         arguments: [],
         java: 25,
-        memoryMiB: 6144,
-        workers: 2,
         dependsOn: [],
         artifacts: [[
             path: "build/libs/Example-${project.version}.jar",
@@ -249,7 +250,7 @@ Set the map during configuration, `afterEvaluate`, or `gradle.projectsEvaluated`
 | `sourceDependencies` | Registered project IDs whose sources must be captured and copied with this project, including their transitive dependencies |
 | `sourceInputs` | Optional unique file or directory paths relative to the registered source root; paths must stay below that root and cannot overlap project directories or other inputs |
 | `tasks`, `arguments` | Explicit Gradle tasks and optional arguments; use pure build/check tasks |
-| `java`, `memoryMiB`, `workers` | Required Java major and target resource requirements; defaults are 25, 4096 MiB, and 2 workers |
+| `java` | Required Java major; the default is 25 |
 | `dependsOn` | Complete `project:target` keys that must succeed before this target runs |
 | `artifactProperties` | Map from a Gradle property name to a dependency target that produces exactly one `api` artifact |
 | Artifact `path`, `role` | Relative file path and `runtime`, `api`, or `library` role |
@@ -260,21 +261,13 @@ For example, a consumer can pair `dependsOn: ['wormholes:api']` with `artifactPr
 
 ## Dashboard and storage
 
-Open **PROJECTS** from the workspace card, choose **Projects dashboard** in Build & tuning, or run `./start.sh projects dashboard`. A project with one target appears as one direct checkbox row. Projects with multiple targets start collapsed in a tree with indentation and connectors. Two or more Fabric, Forge, or NeoForge targets for the same loader share a collapsible platform row with versions underneath; single loader targets stay directly under the project.
+Open the **Projects** tab, or run `./start.sh projects dashboard`. [Dashboard controls](/servermultiplexor/02-dashboard#project-builds) lists its keys.
+
+![Projects tab during a build, with running targets at the top and the targets of Iris expanded in the list](/servermultiplexor-assets/projects.png)
 
 The dashboard omits a project from build choices when every target declares at least one artifact and every artifact has `role: 'library'`. Mixed projects retain all their targets. Required source dependencies, including VolmLib, are still captured and compiled automatically with their consumers. Standalone library builds remain available through the CLI; saved library jobs appear as inspectable history-only rows.
 
-Use Right to expand a branch and Left to collapse it; Left on a leaf or collapsed branch focuses its parent. Enter or a disclosure click toggles a project or platform, while Enter on a target opens its actions. Press `m` or **MORE** to open actions at any tree level. Press `e` to expand all branches or `z` to collapse them all. The live output pane starts visible and follows the focused target. Press `t` to hide or show the pane. Tree width follows its labels when the panes sit side by side; in stacked layouts, a small tree leaves more rows for output. Log lines wrap within the pane.
-
-Press Space or click a left checkbox to select one target or every buildable descendant of a project or platform, including collapsed rows. Checkboxes show `[ ]` for none, `[-]` for some, and `[X]` for all checked. Press `a` or click the all checkbox to check every listed buildable target, including collapsed branches and offscreen rows. Press `x`, or click the checked all checkbox, to clear the checks. The header shows the checked count, configured build limits, and whole-run elapsed time.
-
-Elapsed time starts at submission, falling back to the start time if the submission time is unavailable, and includes queuing and preparation. Parallel jobs share one run timer. The total freezes on success, failure, or cancellation; interrupted runs use the last recorded heartbeat. The history menu shows the same duration when opened.
-
-Press `b` or **BUILD**, then choose **Build N checked targets** to build the checked targets and their required dependencies. This is the default build choice when targets are checked. With no checks, the menu offers the focused target, its entire project, or **Every listed project and target**. The last choice selects only the dashboard's build catalog, excluding library-only projects. **Reuse verified artifacts** starts enabled; turn it off to run Gradle for every selected target. **Packaging** toggles between **Local** and **Compact**, starting at **Compact**. Choose these options before the build scope. Collapsing any branch preserves its checks. Checks survive refreshes, row reordering, and run-history changes. Targets removed from the dashboard build catalog lose their checks, and targets shown only in run history cannot be checked.
-
-Press `p` or **LIMITS**, or choose **Build limits** from actions, to edit **Parallel builds**, **Total memory budget (MiB)**, and **Total Gradle workers**. Choose **Save limits** to save workspace defaults, or **Back** to discard the edits. Target requirements and the [run budget](/servermultiplexor/13-project-builds#build-isolation-and-limits) determine which targets can run together.
-
-Checkboxes control build scope only. Each successful target automatically delivers compatible runtime artifacts to saved directory and drop-ins locations configured through **LOCATIONS** (`o`). Instance delivery and delivery of existing runs use the manual delivery action. **BACK**, `q`, or `Esc` returns to the previous view while builds continue. Build, limits, and location controls provide a Back action. Press `s` to scan a source folder or `i` / **CONVERT** to convert a Gradle project. The dashboard also offers run history, retry, cancellation, and delivery preview. See [Dashboard controls](/servermultiplexor/02-dashboard#project-builds).
+Each successful target automatically delivers compatible runtime artifacts to the saved directory and drop-ins destinations (`o`). Delivery to an instance, and delivery of an earlier run, is manual (`d`). Closing the dashboard leaves builds running.
 
 Catalogs, build defaults, destinations, and run records live under `.manager-state/project-builds/` in the Multiplexor workspace. Source snapshots, target copies during a run, artifacts, logs, the shared Gradle user home (`gradle-home`), and the task-output cache (`task-cache`) live under `~/.multiplexor/project-builds/<workspace-id>/`. Set `MULTIPLEXOR_BUILD_HOME` to choose the parent directory; the workspace-specific subdirectory is retained.
 

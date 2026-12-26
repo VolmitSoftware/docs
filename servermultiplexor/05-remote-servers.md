@@ -2,7 +2,7 @@
 title: "Remote Servers"
 description: "Pterodactyl accounts, fleet operations, creation, file transfers, and Multiplexor Drive"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "servermultiplexor, pterodactyl"
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -14,7 +14,7 @@ Multiplexor manages Pterodactyl servers through saved panel accounts. Use the Re
 
 In the dashboard, press **Tab** for Remote, then **c** for the connection manager. Select **Add connection** to begin.
 
-![Remote account manager before the first connection is added](/servermultiplexor-assets/remote-accounts.png)
+![Remote tab with the servers of an example panel, and the readings and console of the selected one](/servermultiplexor-assets/remote.png)
 
 The Remote connection card adds, selects, renames, repairs, rotates, and removes accounts. Enter the HTTPS panel origin and API key through masked input; keys are verified before selecting the account. Standard `ptlc_` and `ptla_` prefixes select the Client or Application role automatically.
 

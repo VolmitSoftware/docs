@@ -2,13 +2,15 @@
 title: Multiplexor
 description: Local and Pterodactyl Minecraft servers, remote profiling, and gameplay tools
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: servermultiplexor, tools
 editor: markdown
 dateCreated: 2026-09-10T02:40:32.975Z
 ---
 
 Multiplexor manages local Minecraft servers and Pterodactyl fleets from one terminal dashboard or command line. It provides server builds, isolated project builds, artifact delivery, backups, content management, Velocity networks, remote JProfiler captures, and automated gameplay tools.
+
+![Local tab with seven servers, and the readings, CPU graph, and console of the selected one](/servermultiplexor-assets/dashboard.png)
 
 | | |
 |---|---|

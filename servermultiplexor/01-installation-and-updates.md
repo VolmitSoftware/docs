@@ -2,7 +2,7 @@
 title: "Multiplexor: Installation and updates"
 description: "Requirements, launchers, command syntax, and executable updates"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: servermultiplexor, installation
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
@@ -29,7 +29,7 @@ For a screenshot walkthrough, start with the [visual guide](/servermultiplexor/0
 
 Open [GitHub Releases](https://github.com/VolmitSoftware/ServerMultiplexor/releases/latest), expand **Assets**, and choose the archive for your computer. `<version>` below is the release version shown on that page; **Source code** archives require a source build.
 
-![GitHub release page with platform-specific executable archives under Assets](/servermultiplexor-assets/downloads.png)
+![Release page with the macOS, Linux, and Windows archives under Assets](/servermultiplexor-assets/downloads.png)
 
 The pictured release is an example; use the latest release's matching archive.
 
@@ -111,9 +111,9 @@ Use `./start.sh <namespace> <action> [args]`, or pass the same arguments directl
 
 **Automatic updates are on by default for downloaded releases.** Opening the dashboard checks for a newer stable release when due, verifies and installs it, then continues into the dashboard. Keep the executable in a writable folder; no administrator prompt is used.
 
-Press **u** or select **CHECK FOR UPDATE** at the dashboard's bottom right to check immediately. If an update is available, select **UPDATE** to confirm installation. This updates Multiplexor; **UPDATE** inside a server card updates that Minecraft server instead.
+Press **u** in the dashboard to check immediately. If an update is available, select **UPDATE** to confirm installation. This updates Multiplexor; **UPDATE** inside a server card updates that Minecraft server instead.
 
-![Multiplexor dashboard footer with an available application update](/servermultiplexor-assets/update-check.png)
+![Bottom of the dashboard with the button UPDATE v1.0.80](/servermultiplexor-assets/update-check.png)
 
 | Command | Behavior |
 |---|---|

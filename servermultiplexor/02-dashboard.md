@@ -2,40 +2,25 @@
 title: "Multiplexor: Dashboard and wizard"
 description: "Monitor local and remote fleets, select servers, and use guided actions"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: servermultiplexor, dashboard
 editor: markdown
 dateCreated: 2026-09-21T00:00:00.000Z
 ---
 
-Run `./start.sh` or `./start.sh runtime watch` to open the dashboard. `Tab` switches between Local servers and the saved Pterodactyl Remote fleet.
+Run `./start.sh` or `./start.sh runtime watch` to open the dashboard. The tabs at the top are **Local**, **Remote** (the saved Pterodactyl fleet), and **Projects**. Switch with `1`, `2`, `3`, `Tab`, or a click.
 
 Downloaded builds use `./multiplexor` or `.\multiplexor.exe` with the same arguments. See the [visual guide](/servermultiplexor/00-visual-guide) for the first-server walkthrough.
 
-```none
-+-- Plugins ---------------------------------- [+ New] --+
-| Server                    State       Port    Primary  |
-| paper-dev                 running     25565     [x]    |
-| folia-test                stopped     25566     [ ]    |
-+-------------------------------------------------------+
-+-- Fabric ----------------------------------- [+ New] --+
-| fabric-dev                stopped     25567     [x]    |
-+-------------------------------------------------------+
-+-- Forge ---------------------- [+ Create first server] +
-+-- NeoForge ------------------- [+ Create first server] +
-```
+![Local tab with seven servers, and the readings, CPU graph, and console of the selected one](/servermultiplexor-assets/dashboard.png)
 
 ## Read the dashboard
 
-The header shows fleet availability, players, fleet TPS, and host CPU/memory.
+The header holds the tabs, the state of the current build, and the **View**, **Workspace**, and **New server** buttons.
 
-Local servers appear in four vertically stacked groups: **Plugins**, **Fabric**, **Forge**, and **NeoForge**. Empty groups shrink to a clickable **Create first server** strip. Populated groups stretch to share the remaining list space, keeping spare rows inside their borders.
+Plugin, Fabric, Forge, and NeoForge servers share one list. Each row shows its type, state, port, and version, with players, CPU, and other readings when space permits. Each type keeps its own **Primary** server, marked in the right-hand column. Click a column title to sort by it and again to reverse the order.
 
-Each row has its configured port and a **Primary** checkbox on the right; each group keeps its own primary server. Additional columns show players, TPS, trend, memory, CPU, and uptime when space permits. All four groups remain visible at 80×24.
-
-Use the Up/Down arrows or the mouse wheel to move through the server list. Overflowing groups scroll to keep the focused row visible. Their headers show the visible range. The wheel moves the current selection, including when the pointer is over blank space inside an expanded group. Remote uses a fleet table.
-
-The selected running server adds CPU/memory charts, facts, and RX/TX charts. A stopped server uses a compact single line. Server and workspace action bars sit below it.
+Up/Down and the mouse wheel over the list move the selection. The panel below shows the selected server's readings and its console. The controls under the console act on that server, or on the checked servers when any are checked. A control that cannot act right now is dimmed.
 
 Local metrics refresh every two seconds. macOS uses `nettop` for actual per-Java-process packets and bytes; other platforms leave network metrics unavailable when reliable per-process counters are absent. Remote uses Pterodactyl resource counters at intervals of at least twenty seconds, slowing for larger fleets. Local packet rates use `PPS`; Remote throughput uses `B/s` rather than estimated packets.
 
@@ -43,44 +28,52 @@ The first rate sample is `n/a`. Later samples use measured counter and time diff
 
 Servers on [other machines](/servermultiplexor/14-machines) share this list, under a heading for each computer.
 
-A failed Local group refresh retains that group’s previous servers and readings while other groups continue refreshing; the header identifies the affected group as **METRICS STALE**. With no successful sample, the label is **METRICS UNAVAILABLE**. A successful empty result clears the fleet. `runtime watch --once` exits nonzero on capture failure.
+A failed Local group refresh retains that group’s previous servers and readings while other groups continue refreshing; the line above the key list names the affected group after **METRICS STALE**. With no successful sample, the label is **METRICS UNAVAILABLE**. A successful empty result clears the fleet. `runtime watch --once` exits nonzero on capture failure.
 
 ## Navigation
 
-![Selected server's action card with lifecycle, backup, runtime, and addon controls](/servermultiplexor-assets/server-actions.png)
+Click a server row to select it, and click it again or press Enter to open its card. Right-click a row for its menu, or press `m`. Right-click a column title or the console for theirs.
 
-Click a Local server row to open its card, or use arrows to focus it and press Enter. Remote rows select on the first click and open on the second. **MORE** also opens the focused server card. Clicking the right-hand **Primary** checkbox makes that server the primary for its group without opening the card.
+Menus and cards take arrows, Enter, the letter printed beside an action, and the mouse. Esc or a click outside closes them. An action that cannot run now is dimmed, and its menu row shows why. Buttons activate on mouse release only if the pointer is still on the pressed button.
 
-Cards are modal: arrows and the wheel move button focus, Enter activates, and printed button letters act as shortcuts. Clicking outside a card or pressing Esc closes it. Clicking empty space inside does nothing. Disabled actions cannot receive focus or run, and the underlying dashboard stays inactive.
-
-Buttons activate on mouse release only if the pointer remains on the pressed button. Unavailable actions are dimmed. **START** runs in the background, leaving the dashboard open; use **CONSOLE** after startup. The selected panel's range badge cycles chart history.
+`Ctrl+K` searches every command, setting, and server by name. `?` lists the keys of the current screen.
 
 | Key | Action |
 |---|---|
-| `Tab` | Switch Local/Remote |
-| `↑`, `↓`, wheel | Focus a group’s creation control or a server; move button focus inside a card |
-| `←`, `→` | Move horizontally between card buttons |
-| `Enter`, **MORE** | Open the focused server card; Enter on a group header creates a server in that group |
-| `Space`, right checkbox | Set the focused Local server as its group’s primary; Space toggles batch selection on Remote |
-| `v`, left checkbox | Toggle a server in the batch selection |
-| `a`, **ALL** | Select the whole fleet, including offscreen rows; repeat to clear |
-| `x`, **CLEAR** | Clear the batch selection |
-| Printed button letter | Activate an enabled action in the open card |
-| `d` | Open the selected server's detail view |
-| `S`, `X`, `O` | Stop, force-kill, or open console for the selected server |
-| `Shift+R` | Repaint without changing selection, chart range, or open card |
-| `g`, `G` | Open running consoles in the focused Local group: native terminal grid on Windows, tmux grid on macOS/Linux |
-| `n`, group **+ New** | Create an instance in the focused Local group; Remote opens remote creation |
-| `b` | Open checked-server actions; without checks, Remote bulk actions or Local Build & tuning |
-| `w`, **WORKSPACES**, workspace **MORE** | Open the workspace card from the landing view |
+| `1`, `2`, `3`, `Tab`, `Shift+Tab` | Switch tabs |
+| `↑`, `↓`, `Home`, `End`, wheel | Move through the list |
+| `Enter` | Open the server card |
+| `m`, right-click | Open the server menu |
+| `s`, `S`, `R`, `X`, `Del` | Start, stop, restart, force-stop, delete |
+| `d` | Open the charts |
+| `Space` | Make the Local server the primary of its type; check a Remote server |
+| `v`, `Shift+↑`, `Shift+↓` | Check servers while moving |
+| `a`, `i`, `x` | Check or clear all, invert the checks, clear the checks |
+| `b` | Open the menu of the checked servers; without checks, Build & tuning |
+| `f`, `o`, `h` | Filter, sort, or hide the list |
+| `n` | Create a server |
+| `w` | Open the workspace menu |
+| `V` | Show server software versions |
+| `!`, `z` | Show build issues; resume builds |
+| `g` | Open all consoles: native terminal grid on Windows, tmux grid on macOS/Linux |
 | `c` | Manage the Remote connection |
-| `r` | Cycle `15m`, `1h`, `6h`, `24h`, `7d` |
-| `u` | Check for an executable update from the landing view |
-| `q`, `Ctrl-C` | Quit |
+| `r` | Cycle the chart range: `15m`, `1h`, `6h`, `24h`, `7d` |
+| `e` | Show recent activity |
+| `u` | Check for a Multiplexor update |
+| `Ctrl+L` | Redraw the screen |
+| `Esc`, `q` | Go back one level, quit |
 
-The detail view fills the frame with TPS, CPU %, memory MiB, player count, RX/TX, and a runtime-log tail. On wide terminals, network charts span the row above the log. Esc returns to the landing view; Esc there quits. Terminals below 80×24 show a resize prompt.
+**View** holds the list, console, sort, chart range, and background settings. **Workspace** holds the actions on all servers.
 
-Mouse input requires SGR events, supported by Terminal.app, iTerm2, kitty, WezTerm, tmux, and VS Code terminals. Click-only reporting uses `?1000` and `?1006`; pointer motion alone does not repaint. Exit disables reporting. Both dashboards repaint fully every thirty seconds, including open cards/details, restoring mouse tracking while preserving selection and range. Normal refreshes redraw changed rows only. `Shift+R` also works in wizard menus.
+The **Space** button picks the background scene. **Animated** off keeps the scene as a still picture. **Transparent** shows the terminal's own background behind the pages; menus and dialogs stay solid. Local, Remote, and Projects share these settings, and Multiplexor remembers them.
+
+![Black hole scene behind the panel of a stopped server](/servermultiplexor-assets/space.png)
+
+The charts view fills the screen with TPS, CPU, memory, players, and RX/TX above the log. Esc returns to the list. Terminals below 56×18 show a compact list with a log preview.
+
+![Charts of one server for TPS, CPU, memory, players, and network, above its console](/servermultiplexor-assets/charts.png)
+
+Mouse input requires SGR events, supported by Terminal.app, iTerm2, kitty, WezTerm, tmux, and VS Code terminals.
 
 For a colorless frame with no terminal escape bytes or TTY requirement:
 
@@ -88,13 +81,33 @@ For a colorless frame with no terminal escape bytes or TTY requirement:
 ./start.sh runtime watch --once >> monitor.log
 ```
 
+## Console
+
+Press `→` or click the console to type into it. Enter sends the line to the selected server, or to every checked server that is running. **Log**, **Warnings**, and **Errors** show the log file and its filtered lines.
+
+| Key | Action |
+|---|---|
+| `Page Up`, `Page Down`, wheel | Scroll |
+| `End` | Return to the newest line |
+| `Tab` | Switch between Console, Log, Warnings, and Errors |
+| `Alt+↑`, `Alt+↓` | Switch servers without leaving the console |
+| `Ctrl+F` | Find; `↑` and `↓` step through the matches |
+| `Ctrl+O` | Full size |
+| Drag | Copy lines |
+| `O` | Open the server's own terminal |
+| `Esc` | Return to the list |
+
+Type `/` for dashboard commands such as `/start running`, `/stop paper*`, `/send say hello`, or `/sort cpu`. A command that takes servers accepts names, patterns with `*`, server types, `all`, `running`, `stopped`, and `checked`. Without any it uses the checked servers, or the selected one.
+
 ## Batch actions
 
-Check rows to show **N SELECTED**, **START**, **STOP**, **RESTART**, **DELETE**, and **CLEAR**. Server-card actions still apply only to that server. Selections follow server identities across refreshes and scrolling; removed servers are dropped, new servers stay unchecked, and changing Local/Remote view clears selection. Local checks can span multiple groups, including servers with the same name.
+Check servers with `v`, the left checkbox, or `a`. The buttons, `s`, `S`, `R`, `X`, `Del`, and the `b` menu then act on all of them. The menu shows how many of the checked servers can take each action.
 
-Start applies to stopped servers, stop to active servers, and restart to running servers. Local deletion skips locked instances. Commands recheck exact targets, report skips/failures, and never expand an empty selection to the whole fleet. Delete lists targets and requires confirmation; Remote also checks permissions and its typed token.
+Start applies to stopped servers, restart to running servers, and stop to any server that is not stopped. A Local backup needs a stopped server, and deletion skips locked instances. Delete, and force-stop on more than one server, list the servers first and ask for confirmation. Remote also checks permissions, and deleting or reinstalling there needs a typed token.
 
-Batch starts stay headless. Local uses `instance bulk`; Remote uses the same fleet engine as its CLI with the checked IDs. Both default to four concurrent servers; CLI commands accept `--concurrency 1-8`. Each restart stops its server before starting it. Workspace Start all and Stop all apply to the focused Local group; Start all opens that group’s consoles after the batch finishes.
+Checks follow server identities across refreshes and sorting. Removed servers are dropped and new servers stay unchecked.
+
+Batch starts stay headless. Local uses `instance bulk`; Remote uses the same fleet engine as its CLI with the checked IDs. Both default to four concurrent servers; CLI commands accept `--concurrency 1-8`. Each restart stops its server before starting it.
 
 ## Guided actions
 
@@ -102,21 +115,21 @@ Wizard forms suspend the monitor and return when complete or cancelled. Esc work
 
 | Location | Actions |
 |---|---|
-| Local server card | Lifecycle, console, **BACKUPS**, **RUNTIME**, **UPDATE**, **Addons**, port, isolation, and locks |
-| Group **+ New** / **Create first server** | Platform and Minecraft version selection within that group; Fabric and NeoForge already have their platform selected |
-| Workspace card | Projects, Build & tuning, Pull latest builds, Create many, Start all stopped, Stop all running, Wipe everything, Diagnostics |
+| Local server card | Start and stop, console, **Backups**, **Runtime**, **Update**, **Addons**, port, isolation, and locks |
+| **New server** (`n`) | Type, Minecraft version, name, and port |
+| **Workspace** menu (`w`) | Build & tuning, Pull builds, Add to catalog, Review updates, Create many, Start all, Stop all, Networks, Diagnostics, Wipe |
 | **Workspace** menu, **Add machine** | [Manage the servers of another computer](/servermultiplexor/14-machines) |
 | Local server card, **Copy to machine** | [Copy a stopped server to another computer](/servermultiplexor/14-machines#copy-a-server-to-another-machine) |
-| Plugin workspace **NETWORKS** (`v` in the card) | [Velocity networks](/servermultiplexor/09-proxy-networks) |
+| **Workspace** menu, **Networks** | [Velocity networks](/servermultiplexor/09-proxy-networks) |
 | Isolated server **Copy drop-ins** | One-time per-artifact copy without subscribing to future syncs |
-| Isolated server **RUNTIME** | [Bot swarms and persistent player sessions](/servermultiplexor/08-swarms-and-sessions) |
-| Remote server **PROFILE** (`j`) | [SSH setup, readiness, startup/attach capture, status, downloads, recovery, and live tunnels](/servermultiplexor/06-remote-profiling) |
+| Isolated server **Runtime** | [Bot swarms and persistent player sessions](/servermultiplexor/08-swarms-and-sessions) |
+| Remote server **Profile** (`j`) | [SSH setup, readiness, startup/attach capture, status, downloads, recovery, and live tunnels](/servermultiplexor/06-remote-profiling) |
 | Remote server **Open folder** | Start or repair Multiplexor Drive, then open the exact folder in Finder |
 | Remote **Pull to Local** / Local **Push to Remote** | [Linked copies, file previews, and transfers](/servermultiplexor/05-remote-servers) |
 
-The workspace card keeps the selected Local/Remote view. Local build, tuning, and start/stop actions use the focused group. **Create many** and **Wipe everything** explicitly cover multiple groups; **NETWORKS** manages plugin servers. **BACKUPS** creates, verifies, and restores snapshots; **RUNTIME** selects per-instance Java, heap, presets, and compatibility checks. Build & tuning also sets console line wrap and log format. Port selection accepts 1 through 65535, offers an available port, and identifies ports configured across consumers.
+**Networks** manages plugin servers. **Backups** creates, verifies, and restores snapshots; **Runtime** selects per-instance Java, heap, presets, and compatibility checks. Build & tuning also sets console line wrap and log format. Port selection accepts 1 through 65535, offers an available port, and identifies ports configured across consumers.
 
-**UPDATE** prepares a jar or Forge/NeoForge installer candidate, backs up the server, starts an isolated loopback staging copy, and promotes the exact artifact after a Minecraft status response. Custom jars need an explicit Minecraft version. Promotion checks the original server, restores its prior running/stopped state, and rolls back on startup failure. A status response does not verify plugin loading or gameplay.
+**Update** prepares a jar or Forge/NeoForge installer candidate, backs up the server, starts an isolated loopback staging copy, and promotes the exact artifact after a Minecraft status response. Custom jars need an explicit Minecraft version. Promotion checks the original server, restores its prior running/stopped state, and rolls back on startup failure. A status response does not verify plugin loading or gameplay.
 
 **Create many** accepts an optional common Minecraft version. Local batches run up to four builds/installers and reserve distinct ports before dispatch. Remote batches reserve distinct allocations, default to four requests, and expose `--concurrency 1-8` in the CLI.
 
@@ -134,54 +147,54 @@ Mohist creation offers persistent Mods/Plugins source subscriptions. Other isola
 
 ## Project builds
 
-Open **PROJECTS** from the workspace card, choose **Projects dashboard** from Build & tuning, or run `./start.sh projects dashboard`. A project with one target appears as one direct checkbox row. Projects with multiple targets start collapsed. Expand one to see its targets; two or more targets for the same Fabric, Forge, or NeoForge loader share a collapsible platform row with versions underneath. Single loader targets remain directly under the project. Indentation and connectors show the hierarchy.
+Open the **Projects** tab with `3` or `p`, or run `./start.sh projects dashboard`. A project with one target is one row. Projects with several targets start collapsed; expand one to see its targets, with Fabric, Forge, and NeoForge versions grouped under their loader.
 
-Library-only projects such as VolmLib are omitted from dashboard build choices; mixed projects retain all their targets. Required source dependencies are included automatically, and standalone library builds remain available through the CLI. Saved library jobs remain inspectable in run history.
+Library-only projects such as VolmLib are omitted from the list; mixed projects keep all their targets. Required source dependencies are included automatically, and standalone library builds remain available through the CLI.
 
-Check a project or platform to include all its buildable descendants, or check individual targets across projects. Checkboxes show `[ ]` for none, `[-]` for some, and `[X]` for all checked. Collapsed descendants count toward selection. The header shows the checked count, configured build limits, and whole-run elapsed time. The live output pane starts visible; press `t` to hide or show the focused target's output.
+Checkboxes show `[ ]` for none, `[-]` for some, and `[X]` for all checked. Checking a project or loader checks everything below it, including collapsed rows. Checks affect only what the next build includes.
 
-The project tree uses the space its visible rows need, leaving the remaining area for output. At 120 columns or wider, the tree and output sit beside each other, with the tree width following its labels. Narrower terminals stack them; collapsing a small tree gives more rows to output. Log lines wrap within the output pane.
+While a run is active, the top of the screen shows its progress, each running target with its current task, and one line of scheduler state: how many targets are open, how many cores they hold, and what the others wait for. The log of the selected target is below the list.
 
-The run timer measures elapsed time since submission, including queuing and preparation across parallel targets. It freezes when the run succeeds, fails, or is cancelled; an interrupted run stops at its last recorded heartbeat. Run history shows each run's duration when the menu opens.
+![Projects tab during a build, with running targets at the top and the targets of Iris expanded in the list](/servermultiplexor-assets/projects.png)
+
+The run timer counts from submission, including queuing and preparation. It freezes when the run succeeds, fails, or is cancelled; an interrupted run stops at its last recorded heartbeat.
 
 | Key | Action |
 |---|---|
-| `↑`, `↓`, wheel, `Home`, `End` | Focus a project, platform, or target |
-| `←`, `→` | Collapse or expand a branch; Left on a leaf or collapsed branch focuses its parent |
-| `Enter`, disclosure click | Expand or collapse a project or platform; Enter on a target opens actions |
-| `Space`, left checkbox | Toggle a target or all buildable descendants of a project or platform, including collapsed rows |
-| `a` | Check every listed buildable target, including collapsed projects and offscreen rows |
-| All checkbox | Check every listed buildable target; click again to clear |
-| `x` | Clear all checked targets |
-| `e`, `z` | Expand all branches or collapse all branches |
-| `t` | Show or hide the live output pane |
-| `Page Up`, `Page Down` | Scroll the selected log when the output pane is visible |
-| `m`, **MORE** | Open actions at any tree level, including destinations and build limits |
-| `s` | Scan a source directory |
-| `i`, **CONVERT** | Convert an existing Gradle project, review the file changes, then confirm to write and scan |
-| `b`, **BUILD** | Choose a build scope; defaults to checked targets when any are checked |
-| `p`, **LIMITS** | Configure concurrent jobs, total memory in MiB, and total Gradle workers |
-| `o`, **LOCATIONS** | List, add, edit, or remove destination configurations; preview delivery |
-| `h` | Select a run from history |
-| `l` | Open logs |
-| `r`, `c` | Retry or cancel the selected run |
-| `d` | Preview delivery to a named destination, then confirm to apply it |
-| `Shift+R` | Repaint |
-| `q`, **BACK**, `Esc`, `Ctrl-C` | Return to the previous view; active builds continue |
+| `↑`, `↓`, wheel, `Home`, `End` | Move through the list |
+| `←`, `→` | Collapse or expand; Left on a target moves to its parent |
+| `Enter` | Expand or collapse a project or loader; open the menu of a target |
+| `m`, **More**, right-click | Open the build menu |
+| `Space`, `v`, left checkbox | Check a target, or everything under a project or loader |
+| `a`, `x` | Check or uncheck every target |
+| `e`, `z` | Expand or collapse all |
+| `b`, **Build** | Build the checked targets, or the selected row when none are checked |
+| `B` | Open the build options |
+| `r` | Rebuild failed or cancelled targets |
+| `c` | Cancel the build |
+| `k` | Kill the build and trash its files |
+| `d`, **Deliver** | Deliver built jars |
+| `u`, `T` | Turn reuse of unchanged builds, or tests, on and off |
+| `p` | Set build limits |
+| `t` | Show or hide the build log |
+| `l`, `Page Up`, `Page Down` | Open the full log; scroll the log |
+| `h` | Choose an earlier run |
+| `o` | Edit destinations |
+| `g`, `s`, `i` | Open the project's source settings, scan a source folder, convert a Gradle project |
+| `Ctrl+K`, `?` | Search commands and targets; list the keys |
+| `q`, `Esc` | Go back; active builds continue |
 
-The bottom action bar keeps **BACK**, **BUILD**, **LIMITS**, and **LOCATIONS** visible at 48 columns. **CONVERT** and **MORE** appear when space permits; `i` opens conversion and `m` opens actions at any tree level. Enter toggles a branch or opens a target's actions. Buttons activate on matching left-button release, and dragging away cancels the click. Projects menus include **Back** (`q`); Back or Esc returns to the parent menu.
+`B` chooses between the checked targets, one target, a project, or everything, and sets reuse, tests, and compression for that run. **Reuse unchanged builds** rebuilds only targets whose inputs or saved artifacts differ.
 
-With checks, the build menu defaults to **Build N checked targets**; required dependency targets are included automatically. Without checks, choose one target, every target in its project, or **Every listed project and target**. The last choice includes only dashboard build choices. **Reuse verified artifacts** starts enabled and rebuilds targets whose inputs or saved artifacts differ. **Packaging** starts at **Local**; choose **Compact** for maximum compression. Both retain the declared checks. Collapsing any branch preserves its checks. Checks follow target identities across refreshes, row reordering, and run-history changes. Targets removed from the dashboard build catalog lose their checks; targets shown only in run history cannot be checked. Checks affect build scope only.
+Multiplexor decides how many targets run at once and how much memory and how many cores each one gets. `p` sets a fixed limit when you want one; empty limits stay `automatic`. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits).
 
-Press `p`, or choose **Build limits** from actions, to edit **Parallel builds**, **Total memory budget (MiB)**, and **Total Gradle workers**. Choose **Save limits** to save workspace defaults, or **Back** to discard the edits. Memory controls scheduling reservations, not an operating-system limit. See [Build isolation and limits](/servermultiplexor/13-project-builds#build-isolation-and-limits) for how target requirements use the budget.
-
-**LOCATIONS** shows the saved location selector and destination fields together. At 96 columns or wider, saved locations also appear in a list on the left; at 48 columns, use the compact selector above the fields. Up/Down or Tab moves focus. Left/Right cycles the selected location, kind, or platform. Enter or a field click edits text inline; Enter accepts the text, and Esc cancels that field edit. Existing location names remain fixed. For an export directory, click **[...]** beside **Path**, or press `f` outside a text edit, to open the desktop folder picker. It starts at the current path or its nearest existing parent. Selecting a folder updates the draft; **Save** applies it. Cancel keeps the current path. SSH and desktop sessions without a picker support manual path entry.
+**Destinations** (`o`) shows the saved location selector and destination fields together. At 96 columns or wider, saved locations also appear in a list on the left; at 48 columns, use the compact selector above the fields. Up/Down or Tab moves focus. Left/Right cycles the selected location, kind, or platform. Enter or a field click edits text inline; Enter accepts the text, and Esc cancels that field edit. Existing location names remain fixed. For an export directory, click **Browse** beside **Path**, or press `f` outside a text edit, to open the desktop folder picker. It starts at the current path or its nearest existing parent. Selecting a folder updates the draft; **Save** applies it. Cancel keeps the current path. SSH and desktop sessions without a picker support manual path entry.
 
 **Minecraft version** filters which compatible artifacts are delivered. Export directories allow **Any version (optional)**. A blank instance value uses its server metadata; an entered version must match the instance. Shared drop-ins require an exact version, such as `26.3`. Focus the field for its kind-specific guidance.
 
-Use `a` **New**, `s` **Save**, `r` **Remove**, `p` **Preview**, or `q` **Back**. Leaving or switching locations with unsaved changes asks whether to discard them. Removal asks for confirmation and deletes configuration only, leaving destination files unchanged. Preview requires a saved location without unsaved edits and a selected build run. While editing text, shortcut letters remain ordinary text. A saved location can name an export directory, a managed instance, or shared drop-ins.
+Use `a` **New**, `s` **Save**, `r` **Remove**, `p` **Preview**, or `q` **Back**. Leaving or switching locations with unsaved changes asks whether to discard them. Removal asks for confirmation and deletes configuration only, leaving destination files unchanged. Preview requires a saved location without unsaved edits and a selected build run. While editing text, shortcut letters remain ordinary text. A saved location can name an export directory, a managed instance, or shared drop-ins. **Machine** selects the computer of an instance or drop-ins.
 
-Press `i` or **CONVERT**, or choose **Convert Gradle project** from actions. Enter the project root containing `gradlew` and `build.gradle` or `build.gradle.kts`. Conversion displays detected targets and exact file changes before asking to write the declaration and scan the project. See [Declare a Gradle project](/servermultiplexor/13-project-builds#declare-a-gradle-project) for supported source layouts and custom declarations.
+Press `i`, or choose **Sources**, **Convert Gradle project** from the menu. Enter the project root containing `gradlew` and `build.gradle` or `build.gradle.kts`. Conversion displays detected targets and exact file changes before asking to write the declaration and scan the project. See [Declare a Gradle project](/servermultiplexor/13-project-builds#declare-a-gradle-project) for supported source layouts and custom declarations.
 
 Each successful target automatically delivers compatible runtime artifacts to every saved directory and drop-ins location, including when it reuses verified artifacts. Saving a location enables delivery after subsequent successful targets; it does not deliver existing runs. APIs and libraries stay in the run. Delivery failures appear in the target output and dashboard, and the run fails while other builds and destinations continue.
 
@@ -199,12 +212,12 @@ Remote console has a persistent resource header, severity colors, Minecraft `§`
 
 ## Network display
 
-Velocity networks appear as a `Velocity / <network>` parent and `├─`/`└─` backends with their own ports, state, and metrics. ASCII terminals use `|-` and `` `- ``. Select any row for instance actions; the selected panel shows network and route, and the right-hand Primary checkbox identifies the group’s primary server. Standalone rows remain separate. Focus and checks follow identities as the tree changes.
+Velocity networks appear as a `Velocity / <network>` parent and `├─`/`└─` backends with their own ports, state, and metrics. ASCII terminals use `|-` and `` `- ``. Select any row for instance actions; the selected panel shows network and route, and the **Primary** column marks the primary server of each type. Standalone rows remain separate. Focus and checks follow identities as the tree changes.
 
-The **NETWORKS** creator selects compatible stopped backends, an entry server, proxy port, and local or LAN access, then downloads Velocity or uses a local jar. Each network menu shows its join address, state, and proxy player count, distinguishing unavailable counts from zero. It offers lifecycle controls, proxy console, status, and configuration checks. See [Proxy networks](/servermultiplexor/09-proxy-networks) for membership and configuration rules.
+The **Networks** creator selects compatible stopped backends, an entry server, proxy port, and local or LAN access, then downloads Velocity or uses a local jar. Each network menu shows its join address, state, and proxy player count, distinguishing unavailable counts from zero. It offers lifecycle controls, proxy console, status, and configuration checks. See [Proxy networks](/servermultiplexor/09-proxy-networks) for membership and configuration rules.
 
 ## Update Multiplexor
 
-**CHECK FOR UPDATE** (`u`) runs while the dashboard remains usable. It shows checking, current, available-version, or retry status; failures expose the error. **UPDATE** asks to install, then reopens the same workspace and consumer. Development builds show **DEVELOPMENT BUILD** with rebuild guidance. The shortcut is inactive inside cards and details. See [Executable updates](/servermultiplexor/01-installation-and-updates#executable-updates).
+**Check for updates** (`u`) runs while the dashboard remains usable. It shows checking, current, available-version, or retry status; failures expose the error. **UPDATE** asks to install, then reopens the same workspace and consumer. Development builds show **DEVELOPMENT BUILD** with rebuild guidance. The shortcut is inactive inside cards and details. See [Executable updates](/servermultiplexor/01-installation-and-updates#executable-updates).
 
 [All Multiplexor documentation](/servermultiplexor)

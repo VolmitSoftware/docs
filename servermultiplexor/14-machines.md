@@ -2,7 +2,7 @@
 title: "Multiplexor: Machines"
 description: "Manage the Multiplexor servers of other computers over SSH"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: servermultiplexor, machines, ssh
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -82,16 +82,7 @@ The firewall rule covers TCP ports 35565 to 36564, which belong to game ports 25
 
 With at least one machine, the list has a heading for each computer. Sorting works inside each group, and the filter also matches machine names.
 
-```none
-|   [ ] Server          Type      State     Port    Version        Players  |
-| This Mac                        1/2 up                                    |
-| > [ ] paper-dev       PLUGIN    running   25565   Paper 26.3     2/20     |
-|   [ ] fabric-dev      FABRIC    stopped   25567   26.3                    |
-| droplet                         1/1 up                                    |
-|   [ ] lobby           PLUGIN    running   25565   Paper 26.3     4/50     |
-| pc                              offline   Connection refused              |
-|   [ ] survival        PLUGIN    offline   25565   Paper 26.3              |
-```
+![Server list with headings for This Mac, Desktop PC, and an offline Home server](/servermultiplexor-assets/machines.png)
 
 Server cards, consoles, charts, backups, and addons work as they do for local servers. You can check servers on several machines and start, stop, or delete them together. **New server** has a **Machine** field, and the **Workspace** menu acts on the machine of the selected server.
 
