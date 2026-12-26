@@ -51,7 +51,7 @@ Personal controls: Eligible targets (All permitted/Hostile mobs/Non-player targe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.a5d6dce38368-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.686506296a43-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tempest Flow" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow.311eab9c8bd3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tempest Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow-pack.07c1be4d75e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tempest Flow, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow-pack.50b2c09ccd4a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tempest Flow, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/upgrade-tempest_flow-plain.822ea1bbd18e-pov.webm" muted loop playsinline controls preload="none"></video>

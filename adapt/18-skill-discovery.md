@@ -206,7 +206,7 @@ Sneak-right-click with a compass in the main hand to point it at the nearest sel
 **Side view**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side.4955a0a634ba-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side.b32f917415a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side-pack.076d88a5e43e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/discovery/insight-side-plain.8394f582fae4-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

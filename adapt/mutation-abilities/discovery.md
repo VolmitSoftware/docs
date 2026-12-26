@@ -22,7 +22,7 @@ Discovery leading Agility makes the **Fleet Seeker**. [Swap lead to Agility](/ad
 ### Handhold
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.cc87f337528c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.40ec5b616b82-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Handhold" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold.afd156cf169f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.df6ceb8cec5b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Handhold, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-agility/1-handhold-pack.1c66a02aff26-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -286,7 +286,7 @@ Discovery leading Blocking makes the **Shielded Seeker**. [Swap lead to Blocking
 ### Read the Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Read the Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike.d7a954f0599c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Read the Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike.12f8b457c133-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Read the Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike-pack.2f3257451fcb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Read the Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-blocking/1-read-the-strike-plain.42681d7f6cb5-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -680,7 +680,7 @@ Discovery leading Excavation makes the **Earthen Seeker**. [Swap lead to Excavat
 ### Unearth
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.39ca69e0450d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.64a17603f9e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unearth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth.2d48bdca4a87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.65380def8988-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unearth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-excavation/1-unearth-pack.180435d37568-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -780,7 +780,7 @@ Discovery leading Golemancy makes the **Clockwork Seeker**. [Swap lead to Golema
 ### Shared Field Notes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.ac5cd22883ee-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.4b87a81d3356-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shared Field Notes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes.b1d19759ae0f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.62ef882ae0c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Field Notes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-golemancy/1-shared-field-notes-pack.d2e2c79ec6e1-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1083,7 +1083,7 @@ Sneak and right-click with a compass to send a Cartographer Pulse: when it finds
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.f55df31ebf87-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.fe5e3353603f-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Summit Survey" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey.537564624e2a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Summit Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-pack.948717d98fdb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Summit Survey, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-pack.61fa73dcc145-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Summit Survey, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/2-summit-survey-plain.305f218d3d7e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1105,7 +1105,7 @@ Passive: at the top of each jump while Featherweight is active (your higher, flo
 ### First Footfall
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.999eca6b9e19-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.3c2236aa325f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of First Footfall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall.a96bc730e406-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.2f856ba0509b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of First Footfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-kinetics/3-first-footfall-pack.12eb6a6a36a0-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1137,9 +1137,9 @@ Discovery leading Nether makes the **Infernal Seeker**. [Swap lead to Nether](/a
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ember Eye with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye.df265e66632a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ember Eye" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye.41051a542b9c-observer.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="pack" aria-label="First-person demonstration of Ember Eye with the Adapt client, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-pack.e8e1a53cf243-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Ember Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-pack.e8e1a53cf243-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ember Eye, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-pack.59478d66adbf-observer.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="vanilla" aria-label="First-person demonstration of Ember Eye with the Adapt client, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.4591f43f2304-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Ember Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.4591f43f2304-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Ember Eye, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/1-ember-eye-plain.1ee1ae63fa8f-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
@@ -1181,8 +1181,8 @@ Passive: basalt, blackstone and nether bricks around you count as extra hard roc
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lava Reading with the Adapt client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading.1e8bef5cc4e6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="pack" aria-label="First-person demonstration of Lava Reading with the Adapt client, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-pack.797b411cc32f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video data-client="vanilla" aria-label="First-person demonstration of Lava Reading with the Adapt client, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-plain.70fb54a5d420-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Lava Reading, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-pack.797b411cc32f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Lava Reading, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-nether/3-lava-reading-plain.70fb54a5d420-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 Third slot. No cooldown.
@@ -1505,7 +1505,7 @@ Discovery leading Stealth makes the **Silent Seeker**. [Swap lead to Stealth](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.37350ce5a636-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.36a132d205c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unseen Study" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study.d9df88e1dcd8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unseen Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-pack.3a293bc99808-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unseen Study, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-pack.cabdac73fcb4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unseen Study, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-stealth/1-unseen-study-plain.406f458bde93-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1574,7 +1574,7 @@ Discovery leading Swords makes the **Bladed Seeker**. [Swap lead to Swords](/ada
 ### Studied Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike.6dea479e0fb4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike.c344720f50b1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike-pack.82c3a217c966-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Studied Strike, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-swords/1-studied-strike-plain.1bbf79813387-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1645,7 +1645,7 @@ Discovery leading Taming makes the **Wild Seeker**. [Swap lead to Taming](/adapt
 ### Pack Scouts
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.416848839522-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.806ff384fc22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pack Scouts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts.e5cef0f73406-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.70769a72b280-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pack Scouts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/discovery-taming/1-pack-scouts-pack.cf6f84e288de-observer.webm" muted loop playsinline controls preload="none"></video>

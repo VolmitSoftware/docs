@@ -22,8 +22,8 @@ TragOul leading Agility makes the **Fleet Bloodbinder**. [Swap lead to Agility](
 ### Run Them Dry
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Run Them Dry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry.dd8d984e0483-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Run Them Dry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry.5a413a68079e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Run Them Dry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry.81b16e89c1e5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Run Them Dry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry.f6d68d501443-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Run Them Dry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry-pack.18c5e371c9f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Run Them Dry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry-pack.95631682c0ba-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Run Them Dry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/1-run-them-dry-plain.4899025f4bbc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -73,7 +73,7 @@ Passive: while Slipstream's speed is up you leave a trail of blood. Creatures th
 ### Bone Rebuke
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bone Rebuke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-bone-rebuke.01dc1f02a3eb-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bone Rebuke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-bone-rebuke.a19f09875d24-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bone Rebuke" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-bone-rebuke.08837ad4632a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bone Rebuke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-bone-rebuke-pack.3f89c93303f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bone Rebuke, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-agility/3-bone-rebuke-pack.db056a9d6231-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -226,7 +226,7 @@ Passive: a mob that dies carrying Sundering Cleave's shred bursts in a stronger 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Red Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return.6b1e0f97fe3f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Red Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return.9d27d85ddc30-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Red Return" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return.b1bce509f557-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Red Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return-pack.4190a0e3a730-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Red Return, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return-pack.6306a03e717c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Red Return, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-axes/2-red-return-plain.153bf9ca2b14-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -304,7 +304,7 @@ Passive: when your shield blocks a hit, the attacker or shooter takes Crimson Ti
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Charnel Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall.740f8a5360d7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Charnel Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall.af2c3149cea6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Charnel Wall" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall.2521e6a01e11-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Charnel Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall-pack.5ae94ef5e05e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Charnel Wall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall-pack.679e7c9b8a62-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Charnel Wall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-blocking/2-charnel-wall-plain.942f589ab870-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -412,7 +412,7 @@ Passive: after you throw a harmful splash or lingering potion, your blood carrie
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Bloodwine" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine.83cd662e6d79-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bloodwine" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine.114026e9348e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bloodwine" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine.309059bbcb1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bloodwine, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine-pack.2dcf7e920d24-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bloodwine, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine-pack.ceb91a8b649b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bloodwine, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-brewing/3-bloodwine-plain.81ed79ed40e2-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -614,7 +614,7 @@ Passive: Death Sense shows you every hostile and neutral mob around you through 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Studied Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance.7efc2cc2e5c4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Studied Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance.6230e362daec-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Studied Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance.1597164b5593-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance-pack.6f0c8cf09599-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Studied Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance-pack.2924ac664060-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Studied Lance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-discovery/2-studied-lance-plain.c1bc706e1277-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -668,7 +668,7 @@ TragOul leading Enchanting makes the **Runic Bloodbinder**. [Swap lead to Enchan
 ### Cursed Communion
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.74f3aec528e2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.17f245d13557-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Cursed Communion" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion.5a17e3cfb7db-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Cursed Communion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion-pack.7801df9f0718-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Cursed Communion, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-enchanting/1-cursed-communion-pack.dae35fc69276-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -870,7 +870,7 @@ TragOul leading Herbalism makes the **Verdant Bloodbinder**. [Swap lead to Herba
 ### Fertile Death
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fertile Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/1-fertile-death.2fe8ed4591ce-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fertile Death" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/1-fertile-death.5f4043d2cb81-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fertile Death, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/1-fertile-death-pack.aebf99a60d37-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fertile Death, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-herbalism/1-fertile-death-plain.9f6f08a36e4c-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -940,7 +940,7 @@ TragOul leading Hunter makes the **Feral Bloodbinder**. [Swap lead to Hunter](/a
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tracking Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance.26c4b3a517fb-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tracking Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance.b319e8e9712e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tracking Lance" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance.adbb73ee121b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tracking Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance-pack.fe84a731d44f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tracking Lance, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance-pack.ce87e112810d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tracking Lance, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-hunter/1-tracking-lance-plain.14211607a30f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1011,8 +1011,8 @@ TragOul leading Kinetics makes the **Kinetic Bloodbinder**. [Swap lead to Kineti
 ### Pain Ballast
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.6e42446a8410-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.cbeaeb39c206-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.71e9b9460a84-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pain Ballast" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast.559ccafd9d87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pain Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-pack.1bcdc435a49d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pain Ballast, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-pack.ff839d6d643e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pain Ballast, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-kinetics/1-pain-ballast-plain.5d29272b2297-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1229,7 +1229,7 @@ TragOul leading Ranged makes the **Far-Sighted Bloodbinder**. [Swap lead to Rang
 ### Corpse Archer
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Corpse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/1-corpse-archer.3052b357362c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Corpse Archer" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/1-corpse-archer.107081aa6bd0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Corpse Archer, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/1-corpse-archer-pack.be95b89f07f7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Corpse Archer, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-ranged/1-corpse-archer-plain.9ef617a91a20-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1340,7 +1340,7 @@ Passive: when your ender pearl carries you away, a skeletal servant you left beh
 ### Rift Drained
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rift Drained" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained.a717dd562578-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rift Drained" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained.7519a26edd89-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rift Drained" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained.e919e7c8194a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Drained, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained-pack.8f7210de0f30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Drained, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-rift/3-rift-drained-pack.14f52ae9379b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1369,7 +1369,7 @@ TragOul leading Seaborne makes the **Tidal Bloodbinder**. [Swap lead to Seaborne
 ### Drowned Rites
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Drowned Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/1-drowned-rites.4137a285f8c5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Drowned Rites" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/1-drowned-rites.1a6fa4d1d9a0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Drowned Rites, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/1-drowned-rites-pack.6d61ae8ce495-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Drowned Rites, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/1-drowned-rites-plain.d8dcbb87cbec-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1390,7 +1390,7 @@ Sneak and right-click with bones to raise a skeletal servant while you stand in 
 ### Fish Bones
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fish Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones.082336ea1a33-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fish Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones.42276d7ecb74-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fish Bones" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones.9810f8b3ad3e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fish Bones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-pack.62c0f48a1dbc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fish Bones, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-seaborne/2-fish-bones-pack.851bed262641-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1567,7 +1567,7 @@ TragOul leading Taming makes the **Wild Bloodbinder**. [Swap lead to Taming](/ad
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shared Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon.67330d90764c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shared Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon.07935df39ee7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shared Siphon" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon.b7af2d523cdc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shared Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon-pack.5a10454e688d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shared Siphon, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon-pack.6fb688a4e1d9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shared Siphon, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-taming/1-shared-siphon-plain.71af5e938c71-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1663,7 +1663,7 @@ Passive: each hit you land without a melee weapon on a hostile mob or player add
 ### Fist Lances
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fist Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances.ed5692b1bde5-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fist Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances.4b5badd1f434-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fist Lances" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances.a63f755b1676-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fist Lances, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances-pack.8d37d8eeef14-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fist Lances, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/tragoul-unarmed/2-fist-lances-pack.97309236e0fa-observer.webm" muted loop playsinline controls preload="none"></video>

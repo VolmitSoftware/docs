@@ -57,7 +57,7 @@ Seismic Ping outlines the whole ore vein for 20 seconds.
 ### Earthshaper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.600ce0057104-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.fa310b5f2358-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Earthshaper" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper.0bf3bfd001d3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.d10be782ffe9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthshaper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/excavation/earthshaper-pack.1c128374245f-observer.webm" muted loop playsinline controls preload="none"></video>

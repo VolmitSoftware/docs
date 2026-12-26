@@ -58,7 +58,7 @@ How to use: Dash in the air with an axe in your main hand and land with creature
 ### Hatchet Tether
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.fa721628253e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.c274cf9cef22-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hatchet Tether" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether.bb897b57112c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hatchet Tether, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether-pack.811e15f8417d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hatchet Tether, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-agility/2-hatchet-tether-pack.c4e395b1d911-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -299,7 +299,7 @@ Axes leading Brewing makes the **Distilled Reaver**. [Swap lead to Brewing](/ada
 ### Steeped Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.e4fcff80a38b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.7ff08a528b7b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Steeped Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge.9a361f436b94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steeped Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge-pack.ab0ad5060fbf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steeped Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-brewing/1-steeped-edge-pack.28d3e594daa4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -382,7 +382,7 @@ Axes leading Chronos makes the **Timeless Reaver**. [Swap lead to Chronos](/adap
 ### Hanging Moment
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.a88127c61311-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.c972a71dae98-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hanging Moment" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment.028623306d83-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hanging Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment-pack.05300f20fc6d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hanging Moment, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/1-hanging-moment-pack.aadc2bb8709e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -411,7 +411,7 @@ How to use: Throw your axe so it lands on a block or a creature.
 ### Slowing Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.ac5bc375e885-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.c778afad4e1d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Slowing Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet.de4d5219fc18-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Slowing Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet-pack.749ca47c61c2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Slowing Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-chronos/2-slowing-hatchet-pack.b1db39a3fec1-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -801,7 +801,7 @@ How to use: Land the hit that fills Sunder on a creature standing on dirt, grass
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Riven Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth.a067a9c0d39b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Riven Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth.bff741cdb9ff-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Riven Earth" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth.65ffdb1cc840-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Riven Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth-pack.4c078148269d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Riven Earth, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth-pack.3a81c2fce44f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Riven Earth, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-excavation/3-riven-earth-plain.b5752387329b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -896,7 +896,7 @@ Your golems wear your bark: while one stands near you, blows that reach you are 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Carpenter&#x27;s Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend.05ee86bcc2b7-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Carpenter&#x27;s Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend.0a11906b0704-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Carpenter&#x27;s Mend" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend.7aab171f118b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Carpenter&#x27;s Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend-pack.261a58679eb0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Carpenter&#x27;s Mend, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend-pack.40d08499f0c2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Carpenter&#x27;s Mend, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-golemancy/3-carpenters-mend-plain.3aa7ac7d1ae9-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -929,7 +929,7 @@ Axes leading Herbalism makes the **Verdant Reaver**. [Swap lead to Herbalism](/a
 ### Forest Keeper
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.2d12521662de-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.f7e2a4a2436c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Forest Keeper" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper.07e2d6de3ddb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Forest Keeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper-pack.69ec9232cfd9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Forest Keeper, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-herbalism/1-forest-keeper-pack.5096dbc6a1fc-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1823,7 +1823,7 @@ Every extra creature in the axe arc restores health. A cleaved kill sends a lanc
 ### Grave Hatchet
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Grave Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet.033038047377-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Grave Hatchet" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet.bd51589ac0aa-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Grave Hatchet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet-pack.22a2593ae078-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Grave Hatchet, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/axes-tragoul/2-grave-hatchet-plain.2949ae2d2743-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

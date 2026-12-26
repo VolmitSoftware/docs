@@ -326,7 +326,7 @@ Arrows point from each prerequisite to the adaptations it unlocks; unlabelled ar
 ### Animus Binding (`golem-animus-binding`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding.d8cec950d375-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding.d177cc5c4a4b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Animus Binding" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding.d91d7a4704fc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Animus Binding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding-pack.671e7c655be3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Animus Binding, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/animus_binding-pack.820d56757322-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -493,7 +493,7 @@ Nodes are stored with their chunk and appear again with their settings when the 
 ### Frost Frame (`golem-frost-frame`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.532007f53d5a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.ab5803c27109-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Frost Frame" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame.65cb6424cb54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frost Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-pack.33fba74bce52-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frost Frame, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/frost_frame-pack.e0780ae71703-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -684,7 +684,7 @@ A bone golem works like your other bound golems, with these differences:
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.3eef9d6-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.6c053894f6a7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Guardian Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core.4f5de16d26c8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Guardian Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core-pack.8e70f2f4d368-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Guardian Core, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/guardian_core-plain.7818a707e0ce-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1152,7 +1152,7 @@ Each stack a Sorter puts away, restocks, or brings you pays `workXpPerStack` wor
 ### Angler Core (`golem-angler-core`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.b3c7a98faa43-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.895b0d877dbd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Angler Core" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core.029093415e33-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Angler Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core-pack.1fc5ab551669-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Angler Core, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/angler_core-pack.13b79b002591-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1412,7 +1412,7 @@ A signal reaches your awake golems within your level's `radiusByLevel` blocks of
 ### Golem Mending (`golem-mending`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.f9d2966ceaa1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.2dbec08f315d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Golem Mending" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Mending, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending-pack.eb2ea9f89a48-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Mending, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/golemancy/mending-plain.e02c39487953-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1620,7 +1620,7 @@ What each command does: [04 - Commands & Permissions](/adapt/04-commands-permiss
 **Reaching level 15**
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.e259047b77f3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.60b082aa4a4c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reaching level 15" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up.1a2c3299f6a7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up-pack.8c681fbf3cbb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaching level 15, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/progression/golemancy/level_up-pack.503e52643839-observer.webm" muted loop playsinline controls preload="none"></video>

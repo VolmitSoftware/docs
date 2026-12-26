@@ -319,7 +319,7 @@ Personal controls: Death-save priority (First/Normal/Last); Plain pearl reserve 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.1f32f677a6de-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.75e8ff8a8f9a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pearl Rebound" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound.bd157cb1cda2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.b86a2eb87fe9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pearl Rebound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-pack.576f6ed3effb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pearl Rebound, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/rift/pearl_rebound-plain.1950643ab00c-pov.webm" muted loop playsinline controls preload="none"></video>

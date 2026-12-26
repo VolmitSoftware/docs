@@ -62,7 +62,7 @@ The effects are yours alone; other players in the water get nothing from your sh
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.055aa5aa5283-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.ee86a80ff9bb-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Maelstrom" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom.77d46b459411-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.61338e7c5569-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Maelstrom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-pack.7b582383d792-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Maelstrom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/upgrade-maelstrom-plain.b4249732d039-pov.webm" muted loop playsinline controls preload="none"></video>

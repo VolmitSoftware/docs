@@ -379,7 +379,7 @@ Nether leading Brewing makes the **Distilled Ashwalker**. [Swap lead to Brewing]
 ### Sulphur Pool
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.42d5058beeb2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.f3ac2f8b74a9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Sulphur Pool" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool.7cbc43c6cc3e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Sulphur Pool, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool-pack.b2d3be487140-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Sulphur Pool, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/nether-brewing/1-sulphur-pool-pack.603986acee30-observer.webm" muted loop playsinline controls preload="none"></video>

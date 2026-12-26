@@ -380,7 +380,7 @@ How to use: Craft a food and a potion together at a table.
 ### Laced Steel
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.24d330153b71-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.327c46cbce5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Laced Steel" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel.cb21a3d5f2b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Laced Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel-pack.394f2944486c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Laced Steel, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-brewing/2-laced-steel-pack.0297df76009c-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -487,7 +487,7 @@ How to use: Sneak and left-click air holding a clock.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.502f74c51a9c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.0c9dcbf66dcf-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Practiced Hands" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands.30733812e9e3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Practiced Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands-pack.6a0ae9f9a9ff-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Practiced Hands, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands-pack.84f4f8ff6ff0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Practiced Hands, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/2-practiced-hands-plain.04e160f76420-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -520,7 +520,7 @@ Food, crossbows and shields you crafted are quicker in your hands: you eat faste
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.4f8cdb4f9df1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.528ba969f1a8-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Unexploded" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded.7d43a9e7a6dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unexploded, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded-pack.d114fcebaf84-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unexploded, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded-pack.07c777a61d94-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Unexploded, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-chronos/3-unexploded-plain.f2e6d742f6df-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -581,7 +581,7 @@ Armor you crafted takes less damage from every species you have banked damage ag
 ### Seam Finder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.128ebaf83190-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.9621c00cd428-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Seam Finder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder.5e8ccc928031-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Seam Finder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder-pack.aa656bcecd96-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Seam Finder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-discovery/2-seam-finder-pack.2d4982f22179-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -743,7 +743,7 @@ A shovel you crafted digs stone like a pickaxe of its tier, and Landshaper carve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.9c69f11fb13b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.07c5edf6e812-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earthwork" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork.c017db7d3438-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earthwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork-pack.ed8a58fc6dfe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earthwork, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork-pack.275c0c5558d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earthwork, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-excavation/2-earthwork-plain.a328b1109e19-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -831,7 +831,7 @@ How to use: Sneak and right-click your golem holding a weapon or armor piece you
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.7d58f3e29060-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.ec47f777138d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Assembly" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly.d129cd4532cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Assembly, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly-pack.d4ec9dcb1f77-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Assembly, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly-pack.7c816e0a95ca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Assembly, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/2-field-assembly-plain.236cec194c57-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -859,7 +859,7 @@ How to use: Sneak and right-click the ground with the Artificer's Crook.
 ### Fuel Surge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.b65bbc0cb235-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.6a8eac91db0a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fuel Surge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge.e3833fa5d720-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fuel Surge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge-pack.95610e793932-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Fuel Surge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/crafting-golemancy/3-fuel-surge-pack.30c4a2536c2a-observer.webm" muted loop playsinline controls preload="none"></video>

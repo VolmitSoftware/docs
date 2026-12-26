@@ -45,7 +45,7 @@ Field Notes kills of a species Insight is reading bank 2x progress.
 ### Long Road
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Road" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road.aba83df9e34f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Road" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road.1ac72db57331-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Road, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road-pack.78d022ddeb0b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Road, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/discovery/long_road-plain.d3e62f086b76-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

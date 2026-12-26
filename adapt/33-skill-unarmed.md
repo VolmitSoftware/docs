@@ -224,7 +224,7 @@ Bare-hand hits apply Slowness, and Weakness once it is unlocked, raising the cur
 ### Shockwave Clap (`unarmed-shockwave-clap`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.48d36bb3003b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.542126f01bb6-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Shockwave Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap.19be0e249e5d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shockwave Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap-pack.76035cb72735-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shockwave Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/shockwave_clap-pack.a47bba28ec7f-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>

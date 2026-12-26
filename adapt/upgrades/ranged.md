@@ -69,7 +69,7 @@ Hunter's Web lets you craft four Snare Arrows from four arrows and a cobweb. A S
 ### Trueflight (`upgraded-ranged-trueflight`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.5e1086f14407-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.c251ffc2787b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Trueflight" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight.e33dbcd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trueflight, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-pack.c97b5fcc47ea-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trueflight, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/upgrade-trueflight-plain.6fddc5141cdf-pov.webm" muted loop playsinline controls preload="none"></video>

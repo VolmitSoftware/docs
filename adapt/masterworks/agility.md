@@ -65,7 +65,7 @@ Wall Jump gives you two more wall grabs before you have to land.
 ### Momentum Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.9bd5c7894ba0-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.57225d1877e8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Momentum Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line.2adba0b561c2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Momentum Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-pack.c2836d155434-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Momentum Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/agility/momentum_line-pack.566deb351a91-observer.webm" muted loop playsinline controls preload="none"></video>

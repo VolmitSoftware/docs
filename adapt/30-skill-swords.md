@@ -172,7 +172,7 @@ Blocking a hit with a raised shield in either hand arms a riposte; the window st
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.a729beb15bab-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.8b4ec230127a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Crimson Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone.d6d846ea9ce8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.9d7607a5dd5f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Crimson Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-pack.0441b56a0613-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Crimson Cyclone, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/crimson_cyclone-plain.e0b10af52f6d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -336,7 +336,7 @@ A kill with a sword in the main hand grants Absorption, and a later kill never r
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.19cc3c1f9e8f-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.df88b8b1add5-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Hamstring" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring.3ef9d0d70fbb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.ad8171a5ee30-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hamstring, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-pack.12f76a327bda-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Hamstring, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/swords/hamstring-plain.33eff2c4e75a-pov.webm" muted loop playsinline controls preload="none"></video>

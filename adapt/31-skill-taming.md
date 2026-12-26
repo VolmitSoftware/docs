@@ -76,7 +76,7 @@ While you are online, every animal you own gets the max-health scalar.
 ### Tame Damage (`tame-damage`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.ae96cbb3e6f2-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.779c48f8bc66-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Tame Damage" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage.7847cca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tame Damage, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage-pack.1154bda440cc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tame Damage, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/damage-plain.988c82cd654a-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -237,7 +237,7 @@ While you ride a horse-type mount (horses, donkeys, mules, and llamas), a stride
 ### Fetch (`tame-fetch`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3d8b72366080-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.fcb981687848-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Fetch" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Fetch, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch-pack.1c2f7e63789f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Fetch, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/fetch-plain.272815e72729-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -267,7 +267,7 @@ Idle tamed wolves path to a drop, pick it up within 1.5 blocks, return to within
 ### Alpha's Command (`tame-alphas-command`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.a03e2d331a83-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.d07a907aed64-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Alpha&#x27;s Command" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command.9a92d5964109-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Alpha&#x27;s Command, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command-pack.b914a8fb360e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Alpha&#x27;s Command, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/alphas_command-pack.619ded211afb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -323,7 +323,7 @@ A nearby pet can intercept an incoming projectile, lunge toward you, take the sh
 ### Stable Hand (`tame-stable-hand`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.92074c80443e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.f3512cd671e5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stable Hand" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand.b50caa9e3f9e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stable Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand-pack.95806880e96a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stable Hand, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/taming/stable_hand-pack.979c2ce78579-observer.webm" muted loop playsinline controls preload="none"></video>

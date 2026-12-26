@@ -157,7 +157,7 @@ Personal controls: Block families (All eligible orientations/Facing blocks/Signs
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.54419a1dce96-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.2afad2a8f158-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Scaffolder" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder.bb87723adb86-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Scaffolder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder-pack.20a69cd7bc78-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Scaffolder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder-pack.d0c5548c50bb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Scaffolder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/architect/scaffolder-plain.935b5d523216-pov.webm" muted loop playsinline controls preload="none"></video>

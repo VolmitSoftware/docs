@@ -14,7 +14,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Axes, 
 ### Timberfall (`upgraded-axes-timberfall`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.8167f8a2ae06-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.a08514adfc31-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Timberfall" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall.3eef9d6-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Timberfall, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall-pack.b4ecadcf9fbd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Timberfall, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/upgrade-timberfall-plain.0ae58b795114-pov.webm" muted loop playsinline controls preload="none"></video>

@@ -14,7 +14,7 @@ These upgrades are available only after you [mutate](/adapt/35-mutations) Unarme
 ### Titan Fists (`upgraded-unarmed-titan-fists`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.39245ef86e35-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.338e5def48e4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Titan Fists" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists.e72ea8df94df-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Titan Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-pack.e7cc0f04311b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Titan Fists, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/unarmed/upgrade-titan_fists-pack.69c80ed35bdd-observer.webm" muted loop playsinline controls preload="none"></video>

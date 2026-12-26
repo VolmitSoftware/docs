@@ -63,7 +63,7 @@ A sprinting first punch starts your combo at 3 stacks.
 ### Wrestler
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.85cbc9fb9c85-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.5553360a178e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wrestler" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler.7e3d52a4bc1c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.90467bdda3c4-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wrestler, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/unarmed/wrestler-pack.6f39316283cb-observer.webm" muted loop playsinline controls preload="none"></video>

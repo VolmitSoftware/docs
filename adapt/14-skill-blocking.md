@@ -200,7 +200,7 @@ While blocking with a shield, an incoming projectile can be sent back at its sho
 ### Bulwark Bash (`blocking-bulwark-bash`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.09160e9c2803-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.7ed8632f778d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Bulwark Bash" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash.7dddb49c5a98-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bulwark Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-pack.1c6bcc4274f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bulwark Bash, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/bulwark_bash-pack.970be9ddd9f8-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -379,7 +379,7 @@ Recipe keys are `blocking-phalanx-field-shield` (`WHITE_WOOL` x3 on top, `OAK_PL
 ### Interpose (`blocking-interpose`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.4b4fb0375f70-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.99ffb652d1f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Interpose" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose.53482727acca-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Interpose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose-pack.816f65388eb8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Interpose, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/blocking/interpose-pack.6de2d4ddddf7-observer.webm" muted loop playsinline controls preload="none"></video>

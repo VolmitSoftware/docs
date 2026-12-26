@@ -22,7 +22,7 @@ Architect leading Agility makes the **Fleet Mason**. [Swap lead to Agility](/ada
 ### Free Climb
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.5640d4e96549-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.699b0df02021-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Free Climb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb.31aaa21de1d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Free Climb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb-pack.47e170f21417-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Free Climb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-agility/1-free-climb-pack.1ad4d2982aa2-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -118,7 +118,7 @@ Architect leading Axes makes the **Cleaving Mason**. [Swap lead to Axes](/adapt/
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.33dda2e55392-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.f85629ee50d7-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Felling Line" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line.5635f1caef8d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Felling Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-pack.50fec2f21912-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Felling Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-pack.a0cdbcd0ad3f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Felling Line, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-axes/1-felling-line-plain.6b8afb1555fc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -435,7 +435,7 @@ Blocks you placed that are blown up, burned or torn out by mobs grow back where 
 ### Echo Mason
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.fe19277d6cc1-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.0ca6b2aafe57-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo Mason" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason.43a4dbd818f3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason-pack.445c7f6663f9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Mason, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-chronos/2-echo-mason-pack.a32f06815609-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -697,7 +697,7 @@ How to use: Enchant at a table inside your library.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Enchanted Paving" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving.05bbe3be3931-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Enchanted Paving" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving.b05d9f6a6f48-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Enchanted Paving" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving.c5e74c9abd0e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Enchanted Paving, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving-pack.6f58fdf8c83b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Enchanted Paving, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving-pack.7081c9fb9ec7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Enchanted Paving, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-enchanting/2-enchanted-paving-plain.75c631d2294f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -878,7 +878,7 @@ Build a golem from any four solid blocks of one type and a carved pumpkin. It bi
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Journeyman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem.2c0aba4d9a9c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Journeyman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem.b1aa2c0193c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Journeyman Golem" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem.e9e63bfb02cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Journeyman Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem-pack.d263cca0da2a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Journeyman Golem, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem-pack.dfe72e0e8d63-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Journeyman Golem, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-golemancy/2-journeyman-golem-plain.b07d08ee9384-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -942,8 +942,8 @@ Architect leading Herbalism makes the **Verdant Mason**. [Swap lead to Herbalism
 ### Field Plan
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.f424080d122b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.849db70361ac-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.56a4d9209f30-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Field Plan" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan.29f54f18897c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Field Plan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan-pack.1b310189011b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Field Plan, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan-pack.00761914b827-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Field Plan, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-herbalism/1-field-plan-plain.42ad86b131b4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1245,7 +1245,7 @@ Passive: a magma block you throw with Brickbat (punch a mob with a block in hand
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Ghast Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark.622adca598ff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Ghast Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark.3c3696e3fb65-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Ghast Bulwark" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark.8b7775d22dc7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ghast Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark-pack.2b1b4582bc80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ghast Bulwark, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark-pack.259bf7ddf48a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ghast Bulwark, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-nether/3-ghast-bulwark-plain.42eac5c0ed0f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1439,7 +1439,7 @@ Passive: when you start a Master Builder face fill (sneak while placing a block 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rift Placement" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement.f32e7498155d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Rift Placement" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement.ee9ac77ecd35-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Rift Placement" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement.de54c25a29d1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rift Placement, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement-pack.401136999c58-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rift Placement, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement-pack.d19b44194582-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rift Placement, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-rift/3-rift-placement-plain.6e1ee620f469-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1558,7 +1558,7 @@ Sneak and place a block right between you and a mob that is after you, blocking 
 ### Mortar Dust
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.be7b86593106-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.89db96c26d0c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mortar Dust" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust.58305319ab1a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mortar Dust, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust-pack.742413d015f6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mortar Dust, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-stealth/2-mortar-dust-pack.642509e0796b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1826,7 +1826,7 @@ Architect leading Unarmed makes the **Iron-Fisted Mason**. [Swap lead to Unarmed
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Knuckle Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser.e3909b0e114a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Knuckle Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser.dbe66a3a7815-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Knuckle Eraser" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser.57906c1b89fb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Knuckle Eraser, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser-pack.d3408f26410d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Knuckle Eraser, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser-pack.4be17c5ee611-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Knuckle Eraser, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/architect-unarmed/1-knuckle-eraser-plain.3cebb2495770-pov.webm" muted loop playsinline controls preload="none"></video>

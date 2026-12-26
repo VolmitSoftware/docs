@@ -372,7 +372,7 @@ Swords leading Brewing makes the **Distilled Duelist**. [Swap lead to Brewing](/
 ### Coated Edge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.9c7327758761-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.230e0fded2bc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Coated Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge.151fc09e0648-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-pack.eb7a7a099617-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Coated Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/1-coated-edge-pack.c4d4c79ad780-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -402,7 +402,7 @@ How to use: Sneak and right-click with your sword while a harmful potion is in y
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.5cb86ce9acff-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.9edca9dcc9b0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tonic Edge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge.3b34f4c35f83-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tonic Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-pack.0ee85ddc7733-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tonic Edge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-pack.fee616bd34ce-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tonic Edge, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-brewing/2-tonic-edge-plain.a1c95c79e6cc-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -599,7 +599,7 @@ Swords leading Discovery makes the **Wayfaring Duelist**. [Swap lead to Discover
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.d8036e71d77c-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.0b79c781eb95-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Learned Weakness" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness.a613ab6ad67f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Learned Weakness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-pack.83d594fffe25-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Learned Weakness, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-pack.13aa058e47a5-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Learned Weakness, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/1-learned-weakness-plain.f8a375bf7c02-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -622,7 +622,7 @@ Once you have killed enough of a species, every sword hit on it is a critical hi
 ### Delver
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Delver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver.e16830e1922a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Delver" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver.9ac07b701a59-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Delver, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver-pack.95adf8aac5c9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Delver, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-discovery/2-delver-plain.83ca58d909ff-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -844,7 +844,7 @@ Passive: when your sword hit kills a mob or player, your nearest golem gets Abso
 ### Paired Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.931c21d83352-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.603e72b5043b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Paired Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge.aa1a36cc4633-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Paired Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-pack.404bc8916a3c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Paired Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-golemancy/3-paired-lunge-pack.a2b312ca104b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -983,7 +983,7 @@ Passive: a sword kill on a mob you hit several times in a row (big mobs count fo
 ### Riposte Focus
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.90d74857e77f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.c76993f9d3cd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Riposte Focus" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus.17426a7e55a2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Riposte Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-pack.16bf5294cc72-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Riposte Focus, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-hunter/3-riposte-focus-pack.b716e6640894-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1058,7 +1058,7 @@ Turn aside a close duel strike, shove your opponent away and land a stronger cou
 ### Wind Cutter
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.31eae320014f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.2a22c631f814-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Wind Cutter" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter.e518ddd3925a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Wind Cutter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-pack.fdfea3844d04-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Wind Cutter, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-kinetics/3-wind-cutter-pack.582e741be64e-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1134,7 +1134,7 @@ Passive: an Heirloom Edge sword (a sword you renamed at an anvil, which banks da
 ### Lava Lunge
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.9eb3d7c5b7dc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.91a58cfd4ed5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Lava Lunge" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge.c4bd473a5a87-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lava Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-pack.4210c81a5382-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lava Lunge, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-nether/3-lava-lunge-pack.a464ce7d6dcb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1437,7 +1437,7 @@ Passive: while you are in water, each Machete swing (left-click with a sword, wh
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.ed8210fd3e71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.e3e5ced71146-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Brine Riposte" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte.d2bb7981ec14-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brine Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-pack.42a535cab07b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Brine Riposte, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-pack.f6122a256bea-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brine Riposte, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-seaborne/3-brine-riposte-plain.16c9f8bac9d4-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1463,7 +1463,7 @@ Swords leading Stealth makes the **Silent Duelist**. [Swap lead to Stealth](/ada
 ### Unseen Blade
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Unseen Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade.dc19f3cd9e3f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Unseen Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade.909ccb92f2bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Unseen Blade" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade.9fc856e132cd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Unseen Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-pack.66b7249a4b7a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Unseen Blade, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-stealth/1-unseen-blade-pack.e6e03c038611-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1607,7 +1607,7 @@ Swords leading TragOul makes the **Sanguine Duelist**. [Swap lead to TragOul](/a
 ### Reaping Cyclone
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.3afc460a1b1f-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.10e51426cfbf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Reaping Cyclone" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone.b7acf120ec06-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Reaping Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-pack.5bda2bb44f61-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Reaping Cyclone, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-tragoul/1-reaping-cyclone-pack.c473e02ff5b3-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1703,7 +1703,7 @@ Passive: with your off hand empty, every few sword hits while you hold Tempest F
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.74a9dedd0d6d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.092d2ad9ae50-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Honed Knuckles" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles.3ca7513282bc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Honed Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-pack.a5c9ee72cd8d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Honed Knuckles, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-pack.09b10a94bf3c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Honed Knuckles, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/swords-unarmed/2-honed-knuckles-plain.2070536b0d98-pov.webm" muted loop playsinline controls preload="none"></video>

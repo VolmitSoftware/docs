@@ -88,7 +88,7 @@ Arrows gain pierce levels equal to the adaptation level, applied once at launch.
 ### Arrow Recovery (`ranged-recovery`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.c0c290021e2a-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.bc9191127e12-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Arrow Recovery" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Arrow Recovery, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery-pack.665e2a7fd2a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Arrow Recovery, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/recovery-plain.19a9339e0019-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -197,7 +197,7 @@ Drawing a bow, or sneaking with a bow, crossbow, trident, snowball, egg, ender p
 ### Floaters (`ranged-floaters`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.b007950fa154-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.45361789d713-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Floaters" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Floaters, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters-pack.86fa2b0a8a0f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Floaters, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/floaters-plain.f2099461552b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -252,7 +252,7 @@ A hit can apply a hardcoded movement-speed modifier of `-min(1.0, 0.15 * (amplif
 ### Ricochet Bolt (`ranged-ricochet-bolt`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.72ac8762054b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.a646ee176ce0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ricochet Bolt" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ricochet Bolt, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt-pack.d8fc8e8ffb56-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Ricochet Bolt, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/ricochet_bolt-plain.b09a2b292759-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -317,7 +317,7 @@ A projectile impact moves nearby dropped items into the inventory. Fish hooks an
 ### Heavy Draw (`ranged-heavy-draw`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.45a003110c92-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.aa52478540f0-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Heavy Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Heavy Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw-pack.f09a0e215eb5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Heavy Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/ranged/heavy_draw-plain.65fcdeb68b51-pov.webm" muted loop playsinline controls preload="none"></video>

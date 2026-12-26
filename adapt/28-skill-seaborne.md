@@ -166,7 +166,7 @@ Personal controls: Sneak trigger (on/off); Attack trigger (on/off); Sneak requir
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.4ddfa645f5b1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.902ea65f0cf3-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Tidal Ward" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver.b68d359c1ada-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Tidal Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver-pack.c82b29f8de5c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Tidal Ward, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver-pack.b83fe3a92635-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Tidal Ward, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/pressure_diver-plain.a2c994d55f7f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -351,7 +351,7 @@ Personal controls: Jet gesture (Single sneak/Double sneak); Food reserve (No res
 ### Brine Skin (`seaborne-brine-skin`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.1dff95d5bd24-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.7b1900f91c67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Brine Skin" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Brine Skin, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin-pack.b65be7532b36-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Brine Skin, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/brine_skin-plain.c0d9e4824c9c-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -405,7 +405,7 @@ Each strike is a real lightning bolt on the target, seen and heard like weather 
 ### Rain-Fed (`seaborne-rain-fed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.c0bb2f36e907-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.a97da1ee4ce2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Rain-Fed" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rain-Fed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed-pack.14954dfde717-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rain-Fed, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/seaborne/rain_fed-plain.0538ee6749ac-pov.webm" muted loop playsinline controls preload="none"></video>

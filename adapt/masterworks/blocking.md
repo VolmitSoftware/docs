@@ -49,7 +49,7 @@ While you ride with your shield raised, your mount takes 45% less damage.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.c7d38abd98bf-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.6752fd752463-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turnabout" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout.550026418cb9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.8265a6cf024d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Turnabout, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-pack.b90f0a07b8d2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Turnabout, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/turnabout-plain.d41e1cd72833-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -63,7 +63,7 @@ Perfect Guard timing is 0.1 seconds easier and sends arrows back at the shooter.
 ### Shield Line
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.fb39f1543405-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.bc1a80223418-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shield Line" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line.d6eee1d637b2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.f0b858306473-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shield Line, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/blocking/shield_line-pack.204a34691e6c-observer.webm" muted loop playsinline controls preload="none"></video>

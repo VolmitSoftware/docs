@@ -48,7 +48,7 @@ A mace smash during the bounce keeps your fall height. Chains up to 3 times.
 ### Pikeman
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.0c87757a6656-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.6473b3ced2a6-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Pikeman" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman.b13d500743da-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.637425798a87-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pikeman, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/kinetics/pikeman-pack.aae9a4aa46df-observer.webm" muted loop playsinline controls preload="none"></video>

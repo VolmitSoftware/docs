@@ -14,7 +14,7 @@ These upgrades are available only after you merge Kinetics into a mutated skill 
 ### Comet (`upgraded-kinetics-comet`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.4b0031e65c28-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.ea06708651d8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Comet" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet.2a6f3fe48ac1-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Comet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet-pack.b9acc5d58718-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Comet, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/upgrade-comet-pack.58f6fe3c477f-observer.webm" muted loop playsinline controls preload="none"></video>

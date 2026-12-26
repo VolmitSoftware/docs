@@ -134,7 +134,7 @@ How to use: Sneak and press swap hands with a clock: once to mark, again inside 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Lent Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry.d95bf9c45b71-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Lent Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry.5c6a66bb81c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Lent Masonry" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry.ecf855b04c1e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Lent Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry-pack.e8fda43924e2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Lent Masonry, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry-pack.d8ce9d9eeae0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Lent Masonry, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-architect/2-lent-masonry-plain.1863cb8ae8ea-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -229,7 +229,7 @@ When your thrown axe flies home, it drags the creatures it struck back to your f
 ### Echo Throw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.44d37be7ebb8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.1c3333d31598-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echo Throw" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw.7d659ed9103a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echo Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw-pack.3e1aa8b75095-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echo Throw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-axes/2-echo-throw-pack.9a8495805ef8-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -342,7 +342,7 @@ How to use: Land a melee hit, then raise your shield facing an enemy.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.b55e0b44be01-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.92dd77691ddc-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Shield Bubble" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble.9650a9ed0892-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shield Bubble, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble-pack.1902b76d2b67-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shield Bubble, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble-pack.a419846e1c8e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Shield Bubble, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-blocking/3-shield-bubble-plain.246e24eedd15-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -373,7 +373,7 @@ Chronos leading Brewing makes the **Distilled Timekeeper**. [Swap lead to Brewin
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Aged Proof" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof.6cd0d9bfba15-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Aged Proof" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof.446e594d3156-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Aged Proof" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof.fec2339f789a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Aged Proof, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof-pack.bfc1ebae1404-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Aged Proof, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof-pack.b606bc25624b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Aged Proof, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/1-aged-proof-plain.f6e5321f961f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -403,7 +403,7 @@ How to use: Use a Time in a Bottle with a potion in your off hand.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.eb253145ffb1-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.e77beefe0402-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Steeped Bomb" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb.1be843a02004-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Steeped Bomb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb-pack.d58a1ba30c43-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Steeped Bomb, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb-pack.c487819dc80e-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Steeped Bomb, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/2-steeped-bomb-plain.82ccff452926-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -428,7 +428,7 @@ How to use: Throw a splash or lingering potion into your own Frozen Moment field
 ### Ripened Venom
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ripened Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom.014d84cd1828-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ripened Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom.08e88912f2a5-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ripened Venom" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom.8b61fc3e18ee-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ripened Venom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom-pack.eb10e8b1807b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ripened Venom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-brewing/3-ripened-venom-pack.cf9d4d2b2de4-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -581,7 +581,7 @@ Species you have studied show their attacks a moment early. Step out of reach an
 ### Retrace
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Retrace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace.466782fa226e-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Retrace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace.baf544c1d1c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Retrace" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace.9181b6708a22-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Retrace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace-pack.85f4b4686bec-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Retrace, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-discovery/2-retrace-pack.c908db298e18-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -644,7 +644,7 @@ Chronos leading Enchanting makes the **Runic Timekeeper**. [Swap lead to Enchant
 ### Borrowed Runes
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Borrowed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes.82cf220b7ec8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Borrowed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes.4cef09854203-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Borrowed Runes" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes.3aed3f446ed3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Borrowed Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes-pack.bc2604af7cb3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Borrowed Runes, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-enchanting/1-borrowed-runes-pack.73efcb8616fb-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -854,7 +854,7 @@ How to use: Sneak and press swap hands with a clock near your golems.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Clockwork Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard.3c97d52b515b-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Clockwork Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard.277c93c00cee-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Clockwork Guard" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard.16858f931b0c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Clockwork Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard-pack.f68ea68b6538-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Clockwork Guard, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard-pack.a4611ac266d0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Clockwork Guard, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/2-clockwork-guard-plain.288bca0adca3-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -881,7 +881,7 @@ Mobs your golems hit are stopped in time for a moment and take more damage from 
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.b6e3dbf6c0bc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.ebf47cc3025d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Golem Hourglass" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass.ee34c44e3bb4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Golem Hourglass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass-pack.93c889a8c95b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Golem Hourglass, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass-pack.7097b8512132-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Golem Hourglass, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-golemancy/3-golem-hourglass-plain.17cf8c438f63-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -914,7 +914,7 @@ Chronos leading Herbalism makes the **Verdant Timekeeper**. [Swap lead to Herbal
 ### Season Turn
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Season Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn.605f65062983-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Season Turn" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn.3ba9829997b3-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Season Turn, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn-pack.810916c97da2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Season Turn, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-herbalism/1-season-turn-plain.9f51e18bc5b6-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -1499,7 +1499,7 @@ Chronos leading Stealth makes the **Silent Timekeeper**. [Swap lead to Stealth](
 ### Recall Decoy
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.fe4ff0b1dbf4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.507b05448758-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Recall Decoy" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy.8730070981b9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Recall Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy-pack.6f67b5419638-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Recall Decoy, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-stealth/1-recall-decoy-pack.468a0cb0198d-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1702,7 +1702,7 @@ Chronos leading TragOul makes the **Sanguine Timekeeper**. [Swap lead to TragOul
 ### Echoed Deaths
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.98d21d22def7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.0f1f3b542822-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Echoed Deaths" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths.b6ed1bef3ffd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Echoed Deaths, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths-pack.80102e02e817-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Echoed Deaths, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/1-echoed-deaths-pack.7e9d0e4020cd-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1724,7 +1724,7 @@ Passive: when Second Chance rewinds you to where you stood a few seconds ago, ea
 ### Frozen Tithe
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.1bccc9f5d5c4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.4479da2cd382-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Frozen Tithe" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe.636d8e058aa3-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Frozen Tithe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe-pack.cce420ea048c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Frozen Tithe, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/chronos-tragoul/2-frozen-tithe-pack.80ef37b0c4af-observer.webm" muted loop playsinline controls preload="none"></video>

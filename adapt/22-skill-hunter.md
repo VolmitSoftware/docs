@@ -86,7 +86,7 @@ Taking a hit applies Regeneration.
 ### Vanishing Step (`hunter-invis`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.b5222a945830-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.8d4554719bc1-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Vanishing Step" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis.3ce9a6829cfe-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.4396c90cdfc9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Vanishing Step, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/invis-pack.9731ec59aba2-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -142,7 +142,7 @@ Taking a hit adds jump strength `+0.1 * (level + 1)` and safe fall distance `+(l
 ### Hunter's Luck (`hunter-luck`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.00109099051d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.29a2ae51fedc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck.1282bdbe164c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.19c7e1032159-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/luck-pack.8471f936ad0c-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -170,7 +170,7 @@ Taking a hit adds Luck `+(level + 1)`, which affects fishing and chest loot roll
 ### Hunter's Speed (`hunter-speed`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.ec7898a1388b-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.e25c7c970362-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Hunter&#x27;s Speed" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed.062950b634ce-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.48a50e74e0a7-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hunter&#x27;s Speed, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/speed-pack.34bc45f6b471-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -275,7 +275,7 @@ Drops from any mob kill go to the inventory regardless of the held item; block d
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.48cfefa373e9-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.55e9f1b38a6d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Trophy Skinner" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner.920b5580475b-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.9110f2006141-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Trophy Skinner, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-pack.e6c03578e3be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Trophy Skinner, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/hunter/trophy_skinner-plain.bcfd4ba7c3bc-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>

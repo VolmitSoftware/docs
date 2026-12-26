@@ -137,6 +137,10 @@ Sneak-break a leaf with a main-hand axe to break connected leaves of the same ty
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Iris Feller" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller.ad680e1bf4fe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Iris Feller" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller.68e03e85e99b-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="First-person demonstration of Iris Feller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller-pack.4e52cbae640d-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="pack" aria-label="Third-person demonstration of Iris Feller, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller-pack.d20d667cebf1-observer.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="First-person demonstration of Iris Feller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller-plain.b39713397be4-pov.webm" muted loop playsinline controls preload="none"></video>
+<video data-client="vanilla" aria-label="Third-person demonstration of Iris Feller, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/axes/iris_feller-plain.a49dc3a7fbd3-observer.webm" muted loop playsinline controls preload="none"></video>
 </div>
 
 3 levels · 4 knowledge, then 3 per level

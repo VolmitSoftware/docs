@@ -48,7 +48,7 @@ After you attack, invisibility returns twice as fast.
 ### Second Self
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Second Self" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self.d8fcf509a9c8-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Second Self" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self.0f20a1f64794-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Second Self, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self-pack.ffdc98fc4528-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Second Self, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/stealth/second_self-plain.65bb9976dc80-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -33,7 +33,7 @@ Each mastery costs **20 Ranged knowledge**. Its learned members share one power 
 ### Long Draw
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Long Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw.9c774ec67d77-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Long Draw" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw.1eb8e66551fb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Long Draw, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw-pack.2d5ad5acf7c1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Long Draw, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/long_draw-plain.2a9c3b4dda24-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>
@@ -57,7 +57,7 @@ Each bounce or pierce adds Pinning Shot's slow to the next creature hit.
 ### Hobbling Shots
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.e23c52398721-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.412c1a7a753a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Hobbling Shots" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots.0b7aa65997a7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.14f3602d2c9c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Hobbling Shots, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/hobbling_shots-pack.24af64c3a911-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -73,7 +73,7 @@ Shoot while sneaking to pin a target or in midair to make it levitate. Each effe
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.b5e59d138fbc-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.0ea009bb3788-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Skirmisher" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher.21e6bc466dbe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.b1717724b108-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Skirmisher, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-pack.addfa2f29b3b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Skirmisher, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/ranged/skirmisher-plain.cf9f7531346b-pov.webm" muted loop playsinline controls preload="none"></video>

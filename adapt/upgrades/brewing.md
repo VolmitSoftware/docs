@@ -47,7 +47,7 @@ Personal controls: Extended potion lore (on/off).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.4d9b20b56593-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.16468e4ef467-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Witch&#x27;s Shelf" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf.d9cfba7db402-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Witch&#x27;s Shelf, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-pack.495297f7c101-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Witch&#x27;s Shelf, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-pack.c24b30afdaef-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Witch&#x27;s Shelf, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/brewing/upgrade-witchs_shelf-plain.561376501ac6-pov.webm" muted loop playsinline controls preload="none"></video>

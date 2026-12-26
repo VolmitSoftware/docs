@@ -99,7 +99,7 @@ Personal controls: Ignore passive mobs (on/off); Eligible target types (All perm
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.efd7b35041ee-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.306ed4a9d42d-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Deathless" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless.bf2f67e910dc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.93acd09b9cb2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Deathless, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-pack.55176df9742d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Deathless, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/upgrade-deathless-plain.e32d47c2cf65-pov.webm" muted loop playsinline controls preload="none"></video>

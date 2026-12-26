@@ -142,7 +142,7 @@ How to use: Right-click the air with empty hands at a creature; sneak to ring yo
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.488e63b53872-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.60603c1f397a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Backstop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop.0c64a9813cbc-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Backstop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-pack.cf26d29f0145-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Backstop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-pack.fe16c2f1c933-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Backstop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-architect/2-backstop-plain.abfbf66edb4d-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -236,8 +236,8 @@ How to use: Punch a creature with empty hands.
 ### Bark Plunder
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.b6ac40d785c4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.8b5899eb2963-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.34d598cc9efc-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Bark Plunder" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder.4c20c0f334a8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Bark Plunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-pack.4ea5411b2ec2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Bark Plunder, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-pack.9e9334b8117d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Bark Plunder, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-axes/2-bark-plunder-plain.5f7c9b352557-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -330,8 +330,8 @@ Right-click with both hands empty just before a hit lands, facing the attacker, 
 ### Turning Palm
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.eb096132a07d-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.76acd6149a1e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.3cf72d189301-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Turning Palm" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm.bd41d6b30971-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Turning Palm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-pack.ba1b58d61874-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Turning Palm, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-pack.51c0d67c704b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Turning Palm, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-blocking/2-turning-palm-plain.67244d5768cb-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -394,7 +394,7 @@ Unarmed leading Brewing makes the **Distilled Brawler**. [Swap lead to Brewing](
 ### Stolen Tonic
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.959728e0e2fe-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.826325d71d6f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Stolen Tonic" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic.c73541de9491-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stolen Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-pack.a7707481fb32-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stolen Tonic, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-brewing/1-stolen-tonic-pack.2b6422325119-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -569,7 +569,7 @@ How to use: Sneak and press swap-hands twice with the item in hand.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.3d4c45a5ff58-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.f47783e6b811-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Stripped for Parts" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts.2617bd78a942-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Stripped for Parts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-pack.d8022cd5d4ef-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Stripped for Parts, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-pack.89d0a4a9ab5d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Stripped for Parts, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-crafting/2-stripped-for-parts-plain.1edbaeaecb9b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -756,7 +756,7 @@ Unarmed leading Excavation makes the **Earthen Brawler**. [Swap lead to Excavati
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.01efaf5995b4-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.33cb802c933a-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Earth Clap" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap.f34adbbf2cd4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Earth Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-pack.cc33d473d96e-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Earth Clap, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-pack.fc154783d440-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Earth Clap, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-excavation/1-earth-clap-plain.52c94d4dea9e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -975,7 +975,7 @@ Passive: when you kill a mob with no tool in either hand while you are not full,
 ### Snaring Finish
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.1fe8fe0c1787-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.5df1e206a955-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Snaring Finish" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish.bba400a94105-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Snaring Finish, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-pack.be1bbcd17874-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Snaring Finish, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-herbalism/3-snaring-finish-pack.21a629454bc2-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1001,7 +1001,7 @@ Unarmed leading Hunter makes the **Feral Brawler**. [Swap lead to Hunter](/adapt
 ### Ground and Pound
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.14603b2ee8b7-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.11a7e17b057f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Ground and Pound" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound.e77c851c0e54-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Ground and Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-pack.2aad99ef88f2-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Ground and Pound, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-hunter/1-ground-and-pound-pack.d03a2d863f72-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1368,7 +1368,7 @@ Unarmed leading Rift makes the **Rifted Brawler**. [Swap lead to Rift](/adapt/mu
 ### Punt Through
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.0d2900c390be-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.52cc7b77becc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Punt Through" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through.60a4639ccf5b-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Punt Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-pack.cd798d3d324f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Punt Through, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/unarmed-rift/1-punt-through-pack.87d5f2a27b9b-observer.webm" muted loop playsinline controls preload="none"></video>

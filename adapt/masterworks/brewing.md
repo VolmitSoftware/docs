@@ -33,7 +33,7 @@ Each mastery costs **20 Brewing knowledge**. Its learned members share one power
 ### Poisoner's Rack
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Poisoner&#x27;s Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack.ebe594bd5de3-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Poisoner&#x27;s Rack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack.6d1e4eb5d809-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Poisoner&#x27;s Rack, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack-pack.17daa73e54d7-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Poisoner&#x27;s Rack, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/masteries/brewing/poisoners_rack-plain.4d43ab315042-pov.webm" muted loop playsinline controls preload="none"></video>
 </div>

@@ -436,7 +436,7 @@ Each level of a helpful effect on you adds damage to your mace smashes and spear
 ### Shattered Flask
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Shattered Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-shattered-flask.0109b9fe1033-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Shattered Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-shattered-flask.51593f4f315c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Shattered Flask" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-shattered-flask.51ef98029da0-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Shattered Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-shattered-flask-pack.0c7bb9699fbe-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Shattered Flask, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-brewing/2-shattered-flask-pack.80bf564375a8-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -517,7 +517,7 @@ A landed mace smash freezes the creatures around it mid-air and holds shots in t
 ### Aftershock
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Aftershock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-aftershock.7364716f06dd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Aftershock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-aftershock.d807f60c5551-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Aftershock" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-aftershock.05c5f8537fd7-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Aftershock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-aftershock-pack.93ebfa72ff4b-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Aftershock, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-chronos/2-aftershock-pack.0cda79d1d30b-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -603,7 +603,7 @@ A landed mace smash knocks armor off the mobs around you and breaks it into mate
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Anvil Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop.ee136331f25a-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Anvil Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop.6308c56076e6-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Anvil Drop" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop.b759a2b7f18a-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Anvil Drop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop-pack.113af5c7617a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Anvil Drop, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop-pack.51df3ae8ae75-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Anvil Drop, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-crafting/2-anvil-drop-plain.a2b56cb12e73-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -698,7 +698,7 @@ How to use: Sneak and right-click the ground with a mace.
 ### Studied Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-studied-strike.c97f5255643b-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-studied-strike.3c4b1ce0d0fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Studied Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-studied-strike.9e9de770b224-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Studied Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-studied-strike-pack.a9eb1669c0bb-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Studied Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-discovery/2-studied-strike-pack.591af7a00406-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -881,7 +881,7 @@ How to use: Land a mace smash on natural ground with dirt, sand or gravel in you
 ### Mole Strike
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Mole Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-mole-strike.7d0d92a47040-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Mole Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-mole-strike.65c7137fc2b9-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Mole Strike" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-mole-strike.1a5a203686b9-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Mole Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-mole-strike-pack.f14841f844db-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Mole Strike, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-excavation/2-mole-strike-pack.d42e89e99fde-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1174,7 +1174,7 @@ How to use: Sneak with a mace for half a second looking at a creature, then jump
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Staked Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare.6ed815910377-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Staked Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare.177351645e5e-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Staked Snare" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare.f242cb8c19e2-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Staked Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare-pack.c8b2cbada4ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Staked Snare, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare-pack.6510d07233b4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Staked Snare, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-hunter/3-staked-snare-plain.7b18b1c5139f-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -1395,7 +1395,7 @@ Kinetics leading Ranged makes the **Far-Sighted Meteor**. [Swap lead to Ranged](
 ### Smash Volley
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Smash Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-smash-volley.3b7307fa1270-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Smash Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-smash-volley.1dac32d62bb1-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Smash Volley" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-smash-volley.612f59e3390d-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Smash Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-smash-volley-pack.5d036c95b573-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Smash Volley, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-ranged/1-smash-volley-pack.8a03407b7be1-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1509,7 +1509,7 @@ How to use: Blink toward a creature in sight with a mace in your main hand.
 ### Void Shove
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Void Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove.3f281f140913-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Void Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove.9fd00682d98f-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Void Shove" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove.03ec92ee52d4-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Void Shove, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-pack.bcac9e078e80-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Void Shove, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-rift/2-void-shove-pack.ba13d4cb04c6-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -1683,7 +1683,7 @@ With Phantom Decoy, jab with a spear enchanted with Lunge. A moving double stays
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.f251d5689e98-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.e54e5c11a750-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Pocket Hush" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush.5667429621ff-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Pocket Hush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush-pack.d84cf273d5ee-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Pocket Hush, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush-pack.908ab28f362f-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Pocket Hush, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/mutations/kinetics-stealth/3-pocket-hush-plain.8d5bfecfdd23-pov.webm" muted loop playsinline controls preload="none"></video>

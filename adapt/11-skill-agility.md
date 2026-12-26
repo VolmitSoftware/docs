@@ -87,7 +87,7 @@ Personal controls: Wall jump control (Hold then release sneak/Tap to latch and j
 ### Super Jump (`agility-super-jump`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.342363e6691c-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.7facce4438a8-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Super Jump" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump.df584e8308fe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Super Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump-pack.c5a86eba437d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Super Jump, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/agility/super_jump-pack.58eb3c1ce232-observer.webm" muted loop playsinline controls preload="none"></video>

@@ -57,7 +57,7 @@ Personal controls: Base jump assistance (on/off); Floaty hop (While sneaking/Eve
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.3cfc1f8-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.7f9dffbbe6fa-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rubber Soul" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul.fbc00f50cd32-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rubber Soul, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-pack.15a7746ee654-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="Third-person demonstration of Rubber Soul, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rubber_soul-plain.b0423fe86e74-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
@@ -236,7 +236,7 @@ Personal controls: Dive control (While sneaking/Every eligible fall).
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.1d5632162117-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.77e2a7f1a9d4-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Side view" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side.d63757e4bfdb-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side-pack.5b2e2699b02d-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Side view, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side-pack.405a338b3bfe-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Side view, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/breachwright-side-plain.3e9f0aa90f9b-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -342,7 +342,7 @@ Each landed mace smash grants a short brace of knockback resistance, armor tough
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.c9bc778133df-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.23c865d7f294-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Rebound Anvil" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil.b2ef3736f70d-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Rebound Anvil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil-pack.e2934e9e0581-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Rebound Anvil, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil-pack.c5342e80f9b5-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Rebound Anvil, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/kinetics/rebound_anvil-plain.8d9dbb6a4ba0-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>

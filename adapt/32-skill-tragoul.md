@@ -69,7 +69,7 @@ A hit, including a projectile, reflects `damageMultiplierPerLevel` times the lea
 ### Globe of Pain (`tragoul-globe`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.55465ea7ce45-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.ffa6983061fc-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Globe of Pain" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe.45f618087085-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Globe of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-pack.d2be4d33b6dd-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Globe of Pain, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/globe-pack.97fd355e7901-observer.webm" muted loop playsinline controls preload="none"></video>
@@ -141,7 +141,7 @@ The health cost does not knock the affected player back.
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.11e7e77b9ef2-pov.webm" muted loop playsinline controls preload="none"></video>
-<video aria-label="Third-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.1a596032a8c0-observer.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="Third-person demonstration of Blood Pact" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact.581ee0694dcd-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Blood Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-pack.663acb13456c-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Blood Pact, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-pack.8c05c1cb2b6c-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Blood Pact, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/blood_pact-plain.ca6de7b6834e-pov.webm" muted loop playsinline controls preload="none"></video>
@@ -353,7 +353,7 @@ A hit at or above the trigger consumes one bone from your inventory and removes 
 ### Curse of Frailty (`tragoul-curse-of-frailty`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.d55a4fb513bd-pov.webm" muted loop playsinline controls preload="none"></video>
+<video aria-label="First-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.cccaf9b4567a-pov.webm" muted loop playsinline controls preload="none"></video>
 <video aria-label="Third-person demonstration of Curse of Frailty" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty.3cfc1f8-observer.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="pack" aria-label="First-person demonstration of Curse of Frailty, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-pack.320dd68bbeaf-pov.webm" muted loop playsinline controls preload="none"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Curse of Frailty, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/tragoul/curse_of_frailty-plain.ab8aa233892e-pov.webm" muted loop playsinline controls preload="none"></video>

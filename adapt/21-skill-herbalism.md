@@ -181,7 +181,7 @@ In survival, blocks broken with a hoe in the main hand send their drops to the i
 ### Herbalist's Luck (`herbalism-luck`)
 
 <div class="adapt-demo">
-<video aria-label="First-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.b1d5dbd40f58-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="First-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.eee81974adc4-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video aria-label="Third-person demonstration of Herbalist&#x27;s Luck" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck.da5d0e0-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Herbalist&#x27;s Luck, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck-pack.89b64b0d1658-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Herbalist&#x27;s Luck, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/luck-plain.59c1298ebd4c-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
@@ -390,7 +390,7 @@ Supported flowers include tulip, dandelion, poppy, blue orchid, allium, azure bl
 
 <div class="adapt-demo">
 <video aria-label="First-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.2eb259a73485-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
-<video aria-label="Third-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.7be0b7053939-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
+<video aria-label="Third-person demonstration of Spore Bloom" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom.b4d6ee04b8be-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="First-person demonstration of Spore Bloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom-pack.5e2066ea25df-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="pack" aria-label="Third-person demonstration of Spore Bloom, resource pack" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom-pack.5f8ec06a31ef-observer.webm" autoplay muted loop playsinline controls preload="metadata"></video>
 <video data-client="vanilla" aria-label="First-person demonstration of Spore Bloom, vanilla client" src="https://media.volmitsoftware.com/adapt-assets/demos/herbalism/spore_bloom-plain.2999a522754d-pov.webm" autoplay muted loop playsinline controls preload="metadata"></video>
