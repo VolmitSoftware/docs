@@ -2,7 +2,7 @@
 title: "Generated Structures"
 description: "Write villages, walled towns, forts, crypts and stone circles as rules, or join rooms you built by hand door to door"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -21,7 +21,7 @@ There are five kinds of layout:
 
 Every structure file sets `layout` with one of these in it.
 
-Iris Studio has a form for every setting on this page and a template for each kind. [Generated structures in Studio](/iris/studio/63b-generated-structures) shows the steps.
+The guides build a [village](/iris/procedural/05-villages), a [castle and a camp](/iris/procedural/06-castles-and-sites), a [dungeon](/iris/procedural/07-dungeons) and a dungeon from [your own rooms](/iris/procedural/08-own-rooms) step by step. Iris Studio has a form for every setting on this page and a template for each kind. [Generated structures in Studio](/iris/studio/63b-generated-structures) shows the steps.
 
 ## Make a stone circle
 
@@ -137,7 +137,7 @@ Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-d
 | `center` | none | What it is arranged around. In a `GRID` or an `AXIS` it stands where the path ends |
 | `count` | `8` | How many objects. With several rings, how many the innermost one has |
 | `rings` | `1` | Rings of a `RING` |
-| `radius` | as needed | Radius of the innermost ring, or how far `SCATTER` spreads |
+| `radius` | as needed | Radius of the innermost ring, or how far `SCATTER` spreads. A `SCATTER` that has no room for its `count` is not placed at all |
 | `spacing` | `3` | Free blocks between objects |
 | `facing` | `CENTER` | Where the objects look: `CENTER`, `OUTWARD`, `AXIS` (all toward the entrance) or `RANDOM` |
 | `stray` | `0` | Blocks an object may stand off its spot |
@@ -177,12 +177,13 @@ This hamlet uses the cottage, the watchtower and the oak and spruce themes from 
   "variants": 1,
   "materials": [
     {"role": "stone", "block": "minecraft:cobblestone"},
-    {"role": "floor", "block": "minecraft:water"},
+    {"role": "water", "block": "minecraft:water"},
     {"role": "post", "block": "minecraft:oak_planks"},
     {"role": "roof", "block": "minecraft:spruce_planks"}
   ],
   "parts": [
-    {"role": "stone", "box": {"width": 4, "height": 2, "depth": 4, "walls": 1}},
+    {"role": "stone", "box": {"width": 4, "height": 2, "depth": 4, "walls": 1, "floor": false}},
+    {"role": "water", "box": {"width": 2, "height": 1, "depth": 2}},
     {
       "role": "post",
       "offset": {"y": 2},
@@ -197,6 +198,8 @@ This hamlet uses the cottage, the watchtower and the oak and spruce themes from 
   ]
 }
 ```
+
+The water has a role that no theme uses, so it stays water in every hamlet.
 
 The hamlet, `structures/examples/hamlet.json`:
 
@@ -560,7 +563,7 @@ A dungeon with `NONE` can't be seen from the surface. Set the height of its firs
 | `width`, `length`, `height` | `[7, 11]`, `[7, 13]`, `[4, 6]` | Size in blocks, up to 48 wide and long and 24 high. `length` runs from the way in to the far wall |
 | `ceiling` | what suits the room | `FLAT`, `VAULT`, `DOME`, `BEAMS` (timber across) or `ROCK` (uneven). `VAULT` and `DOME` want a height of 7 or more |
 | `pillars` | what suits the room | Blocks between two pillars, up to 16. 0 builds none. When left out, a `HALL` gets two rows and a large room four pillars |
-| `dais` | 1 in the end room, else 0 | Steps the far end is raised by, up to 3. A piece `at` `FAR_WALL` stands on it. No corridor leads out of a raised end |
+| `dais` | 1 in the end room, else 0 | Steps the far end is raised by, up to 3. A piece `at` `FAR_WALL` stands on it and is left out when it is deeper than the raised part, so set 0 for a large one. No corridor leads out of a raised end |
 | `basin` | none | Sinks the middle of the room for a pool or a pit, see [below](#pools-pits-galleries-and-secret-rooms) |
 | `gallery` | `false` | A walk with a railing halfway up along the walls, with stairs or a ladder to it |
 | `secret` | `0` | The chance that the room is walled up |

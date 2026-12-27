@@ -66,7 +66,7 @@ Halls alone are islands in the rock. Tunnels lead from one to the next.
 
 1. Click **Cave templates** and choose **Winding passages**. Type `Passages` in **Name** and click **Create**. Click **Design** again.
 2. Click **Assign cave**, choose **Pine Coast**, leave **ADD** selected and click **Assign cave**. The dimension has both shapes.
-3. On the tab **Shape**, go to **Tunnel**. Type `160` in **Horizontal gap** and `70` in **Vertical gap**. The cube is only 64 blocks wide and hardly changes. The pictures below show the difference.
+3. On the tab **Shape**, go to **Tunnel**. Type `160` in **Horizontal gap** and `70` in **Vertical gap**. The cube is only 64 blocks wide, so hardly a tunnel is left in it. The pictures below show more of the land.
 
 | Finished land cut open: halls alone | With tunnels, gaps `42` and `34` | With tunnels, gaps `160` and `70` |
 |---|---|---|
@@ -107,13 +107,13 @@ Without a cave biome, a cave takes the blocks of the land above it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/moss-editor.webm" aria-label="Adding a cave biome to the lowlands, naming it Moss Cave, choosing lush caves and adding it to the uplands" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Regions → Lowlands** and click **Design**, then the tab **Geography**. Click the plus beside **Caves** and then **Create biome** at the bottom of the list.
+1. Open **Pack → Regions → Lowlands** and click **Design**, then the tab **Geography**. Click the plus beside **Cave biomes** and then **Create biome** at the bottom of the list.
 2. Type `Moss Cave` in **Name** and click **Create**.
-3. Click **Moss Cave** in the list **Caves**. Its own page opens.
+3. Click **Moss Cave** in the list **Cave biomes**. Its own page opens.
 4. Choose **minecraft:lush_caves** in **Biome** and in **Vanilla biome**. In Minecraft, axolotls and glow squids live there.
-5. Open the region **Uplands**. Click the plus beside **Caves** and choose **Moss Cave**.
+5. Open the region **Uplands**. Click the plus beside **Cave biomes** and choose **Moss Cave**.
 
-> The biome has to stand in the list **Caves** of every region. If you forget the uplands, the caves below the mountains look like the land above them.
+> The biome has to stand in the list **Cave biomes** of every region. If you forget the uplands, the caves below the mountains look like the land above them.
 {.is-warning}
 
 ### Floor and ceiling
@@ -156,7 +156,7 @@ With `0` in **Stream chance** the water stands still in pools. A higher **Densit
 3. Drag the top number of the **Y** ruler down. The upper caves disappear, and you see the halls below.
 4. Click **Section** for a flat cut through rock and caves.
 
-![Region caves: rows of wide halls in mint and long tunnels between them](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
+![Region caves: wide halls in mint with long tunnels between them](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
 
 The page [Caves](/iris/studio/62-cave-explorer) explains every setting and shows the other nine templates.
 
@@ -168,7 +168,7 @@ The page [Caves](/iris/studio/62-cave-explorer) explains every setting and shows
 - **Region caves** shows wide halls and long tunnels between them.
 - **Pack → Caves** lists **Halls** and **Passages**. The tab **Uses** of each names **Pine Coast**.
 - In **Pack → Dimension → Design → Geography**, **Carving enabled** is on.
-- Both regions have **Moss Cave** in **Caves**.
+- Both regions have **Moss Cave** in **Cave biomes**.
 - There is no **Project issues** sign at the top right.
 
 Save a ZIP and rename it to `pine-coast-6.zip`. The land of Pine Coast is complete:

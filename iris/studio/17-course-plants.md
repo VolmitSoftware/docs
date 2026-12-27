@@ -2,7 +2,7 @@
 title: "Course 7: Plants and Trees"
 description: "Fill the bare land with grass, flowers, pines, boulders and sea plants"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, plants, trees, decorators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -146,7 +146,7 @@ The same pine may grow in several biomes. Give it to the highlands too, and the 
 
 ## Add boulders from the library
 
-You do not have to build everything. Studio brings the objects of the big Iris worlds with it.
+You do not have to build everything. Studio brings the recipes of the big Iris worlds with it, and boulders are among them.
 
 <div class="studio-demo">
 <p><strong>Ready-made boulders for the highlands</strong></p>
@@ -154,9 +154,9 @@ You do not have to build everything. Studio brings the objects of the big Iris w
 </div>
 
 1. Click **Overview** in the top bar, then **My templates** and **Browse Iris templates**.
-2. Click **Objects** and type `boulder` in **Find an Iris template**. Click **Boulder 1**.
+2. Click **Recipes** and type `boulder` in **Find an Iris template**. Click **Boulder nest · Frost**, a group of snowy rocks.
 3. Click **Leave unassigned** beside **Place in** and choose **Highlands**.
-4. Click **Add to project**. Studio copies the boulder into your pack, adds a placement with a chance of `0.1` and opens the boulder.
+4. Click **Add to project**. Studio copies the recipe into your pack, adds a placement with a chance of `0.1` and opens the recipe.
 
 A copy belongs to you. Changing it does not change the library, and the pack works on every server without anything else.
 
@@ -205,7 +205,7 @@ The X takes the plant out of the biome and leaves its file in the pack. You can 
 ## Check your work
 
 - **Vegetation and objects** shows two sets of plants in **Meadow**, one in **Pine Forest** and two in **Sea**.
-- The same group lists **Pine** in **Pine Forest**, and **Pine** and **Boulder 1** in **Highlands**.
+- The same group lists **Pine** in **Pine Forest**, and **Pine** and **Boulder nest frost** in **Highlands**.
 - Click **Views** and **3D world**. At the bottom right, click the arrow beside the footprints and then a piece of open ground between the pines. You stand there and see pines, ferns between them and the ground here and there. Escape ends the walk.
 - Click **Overview** in the top bar. Before this lesson it had three **Design observations**, one for each land biome without vegetation. They are gone.
 

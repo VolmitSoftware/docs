@@ -2,7 +2,7 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -128,7 +128,7 @@ The file `dimensions/amber-hills.json`:
 | **Continent zoom**<br>`continentZoom`{#continentZoom} | The size of land masses and seas. A higher number makes them wider. | Number, 0.0001 to 512 | `1` |
 | **Region zoom**<br>`regionZoom`{#regionZoom} | The size of the regions. A higher number makes them wider. | Number, 0.0001 to 512 | `1` |
 | **Use mantle**<br>`useMantle`{#useMantle} | Whether Iris runs the steps that need more than one column of blocks: objects, structures, shaped caves and rivers. Turn it off only for tests. | `true` or `false` | `true` |
-| **Prevent leaf decay**<br>`preventLeafDecay`{#preventLeafDecay} | Keeps the leaves of placed trees from decaying. | `true` or `false` | `false` |
+| **Prevent leaf decay**<br>`preventLeafDecay`{#preventLeafDecay} | Keeps the leaves of saved objects from decaying. Recipes use their own `leafDecay`. | `true` or `false` | `false` |
 | **Deposits**<br>`deposits`{#deposits} | Ores and other pockets of blocks for the whole dimension. | List. Each entry: [deposit](/iris/studio/settings/surface#depositgenerator) | Empty |
 | **Deposit variants**<br>`depositVariants`{#depositVariants} | Swaps ores between two heights in the whole dimension. The rules of the biome and the region come first, and the first rule that fits wins. | List. Each entry: [swapped ores](/iris/studio/settings/surface#depositvariant) | Empty |
 | **Overlay noise**<br>`overlayNoise`{#overlayNoise} | More noise that is added to the height of the finished ground. | List. Each entry: [noise between two heights](/iris/studio/settings/noise#shapedgeneratorstyle) | Empty |

@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -727,7 +727,7 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Build limits** | The lowest and the highest block of the world. Opens the window where you change them, the sea level and the logical height. |
 | **Cave** | Shows the cave biomes of the region on the map. |
 | **Cave growth** | The list where you pick what grows on the floor, walls or ceiling of the cave. |
-| **Caves** | The list where you pick a cave biome for the region. |
+| **Caves** | The list where you pick a cave that only this biome has. |
 | **Ceiling** | The height where the world ends, as a multiple of 16. The highest block lies one below it. |
 | **Child** | The noise that shapes the patches of the child biomes. |
 | **Children** | The list where you pick a biome that grows in patches inside this one. |
@@ -755,7 +755,7 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Ground cover** | The small plants on the ground, such as ferns or wildflowers. |
 | **In region** | Shows your biome in the preview together with the other biomes of the region. |
 | **Into the ground** | How many blocks the legs go on below the surface of the ground. |
-| **Land** | Above the map, this shows the land biomes. As a list, it adds a land biome to the region. Where the ground of the region comes from: from your pack, or from a dimension of Minecraft, a datapack or a mod. See [Datapack Land](/iris/48b-datapack-land). |
+| **Land** | Above the map, this shows the land biomes. Where the ground of the region comes from: from your pack, or from a dimension of Minecraft, a datapack or a mod. See [Datapack Land](/iris/48b-datapack-land). |
 | **Land region** | The region that the biome is added to. |
 | **Linked policy** | Opens the link to a shared water policy in the **Settings** tab. Shown in place of the numbers when the file has such a link. |
 | **Locate …** | Opens that region or biome. The number is its share of the map. |
@@ -782,7 +782,7 @@ Explained on [Geography](/iris/studio/52-geography).
 | **Reset elevation shift** | Sets the elevation shift back to 0. |
 | **Retry** | Asks for the list of dimensions again. Shown after an error. |
 | **Rooms** | The list where you pick a biome that grows in patches inside this cave biome. |
-| **Sea** | Above the map, this shows the sea biomes. As a list, it adds a sea biome to the region. |
+| **Sea** | Above the map, this shows the sea biomes. |
 | **Sea level** | The height of the water surface. |
 | **Sea level Y** | Moves the sea level between the lowest and the highest height that it can have. |
 | **Search models and spawners** | The same list in a region with land from elsewhere. Caves are missing there, because that land brings its own. |

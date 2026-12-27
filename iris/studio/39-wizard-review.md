@@ -2,7 +2,7 @@
 title: "Iris Studio: Review"
 description: "Check a new dimension, create the project and find every design decision again later"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, wizard, review"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,7 +14,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **1230 files ready** | The number of files. **Resource references checked.** means that every file another one asks for is there |
+| 1 | **2169 files ready** | The number of files. **Resource references checked.** means that every file another one asks for is there |
 | 2 | The list | What the pack holds, by kind |
 | 3 | The preview | The region you looked at last, with all steps together |
 
@@ -48,16 +48,16 @@ A pack is a folder of small files. Studio sorts them by what they are, with the 
 |---|---|---|---|
 | **Dimension** | The world itself: height, sea, list of regions, water, caves | [World settings](/iris/studio/31-wizard-world), [Water](/iris/studio/35-wizard-water) | 1 |
 | **Regions** | Large areas and the biomes in them | [Regions](/iris/studio/33-wizard-regions-biomes) | 6 |
-| **Biomes** | Kinds of landscape: blocks, plants, height. Beaches, seas and caves have their own | [Biomes](/iris/studio/33-wizard-regions-biomes), [Water](/iris/studio/35-wizard-water) | 47 |
+| **Biomes** | Kinds of landscape: blocks, plants, height. Beaches, seas and caves have their own | [Biomes](/iris/studio/33-wizard-regions-biomes), [Water](/iris/studio/35-wizard-water) | 46 |
 | **Terrain shapes** | The rules for the shape of the land | [Geography](/iris/studio/32-wizard-geography) | 16 |
 | **Noise designs** | Patterns made from formulas, for example for boards and stripes on buildings | The library regions | 8 |
-| **Caves** | The shape of caves | [Underground](/iris/studio/36-wizard-underground) | 30 |
-| **Trees**, **Plants and rocks**, **Objects**, **Recipes** | Trees, boulders and other models. A recipe builds a new model each time | [Vegetation](/iris/studio/37-wizard-vegetation), [Structures](/iris/studio/38-wizard-structures) | 48, 19, 7 and 7 |
-| **Castles**, **Dungeons**, **Towns**, **Structures** | Places that Iris puts together from many models | [Structures](/iris/studio/38-wizard-structures) | 19, 16, 22 and 17 |
-| **Building parts** | The houses, rooms and walls these places are made of | [Structures](/iris/studio/38-wizard-structures) | 227 |
-| **Creatures**, **Spawns**, **Markers** | Creatures, when and where they appear, and marked spots inside buildings | [Structures](/iris/studio/38-wizard-structures) | 41, 29 and 29 |
-| **Loot** | What chests and creatures give | [Structures](/iris/studio/38-wizard-structures) | 53 |
-| **Shared settings** | Parts that several files use, such as a list of wall blocks | The library regions | 588 |
+| **Caves** | The shape of caves | [Underground](/iris/studio/36-wizard-underground) | 28 |
+| **Trees**, **Plants and rocks**, **Objects**, **Recipes** | Trees, boulders and other models. A recipe builds a new model each time | [Vegetation](/iris/studio/37-wizard-vegetation), [Structures](/iris/studio/38-wizard-structures) | 62 trees and 88 recipes |
+| **Castles**, **Dungeons**, **Towns**, **Structures** | Places that Iris puts together from many models | [Structures](/iris/studio/38-wizard-structures) | 25, 28, 22 and 28 |
+| **Building parts** | The houses, rooms and walls these places are made of | [Structures](/iris/studio/38-wizard-structures) | 351 |
+| **Creatures**, **Spawns**, **Markers** | Creatures, when and where they appear, and marked spots inside buildings | [Structures](/iris/studio/38-wizard-structures) | 61, 50 and 50 |
+| **Loot** | What chests and creatures give | [Structures](/iris/studio/38-wizard-structures) | 76 |
+| **Shared settings** | Parts that several files use, such as a list of wall blocks | The library regions | 1180 |
 
 Most files come with the regions from the library. A design from **Blank** has only a handful. Many files are nothing to worry about: Iris reads the ones it needs.
 

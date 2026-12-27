@@ -216,7 +216,7 @@ A cave can have rooms, tunnels or both. **Add tunnel** starts them.
 
 | Template **Winding passages** | **Horizontal gap** `110` |
 |---|---|
-| ![A dense net of tunnels](https://media.volmitsoftware.com/iris-assets/studio/world/region-passages.webp) | ![Few tunnels far apart](https://media.volmitsoftware.com/iris-assets/studio/world/region-passages-gap.webp) |
+| ![A dense net of tunnels](https://media.volmitsoftware.com/iris-assets/studio/world/region-passages.webp) | ![Fewer tunnels with gaps between them](https://media.volmitsoftware.com/iris-assets/studio/world/region-passages-gap.webp) |
 
 | Setting | What it does | Start | What changes |
 |---|---|---|---|
@@ -252,7 +252,7 @@ The tab **Fluids** fills the lowest part of a cave.
 
 ![The tab Fluids](https://media.volmitsoftware.com/iris-assets/studio/world/cave-fluids.webp)
 
-| **Allow fluid** off | **Allow fluid** on, **Fluid level** `-18`, **Fluid requires floor** off |
+| **Allow fluid** off | **Allow fluid** on, **Fluid level** `0`, **Fluid requires floor** off |
 |---|---|
 | ![A hall with pillars and some small pools of its biome](https://media.volmitsoftware.com/iris-assets/studio/world/halls-start.webp) | ![The same hall with a lake between the pillars](https://media.volmitsoftware.com/iris-assets/studio/world/halls-water.webp) |
 

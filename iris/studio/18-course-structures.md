@@ -2,7 +2,7 @@
 title: "Course 8: Buildings and Structures"
 description: "Bring in a building of your own, put it at an exact spot and spread stone circles and dungeons over the land"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, structures, objects, dungeon"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -13,7 +13,7 @@ Something to find makes people explore. In this lesson Pine Coast gets a wooden 
 
 ## The words you need
 
-- **Object**: a build saved as one piece, in a file ending in `.iob`. The boulder from the last lesson is one.
+- **Object**: a build saved as one piece, in a file ending in `.iob`. The lookout of this lesson is one.
 - **Structure**: a place made of several objects that Iris arranges, such as a stone circle or a dungeon. No two of them look the same.
 - **Placement**: the rule that says where and how often something appears.
 - **Candidate**: a spot where a structure may stand. Iris still looks at the ground there and leaves the spot out if it is too steep or under water.
@@ -90,7 +90,7 @@ The steps below use X `567` and Z `288` with the ground at Y `95`. Type your own
 
 1. Click **Pack**, then **Dimension**, then the tab **Settings**.
 2. Type `static` in **Find a setting**. Click **Add** in the row **staticObjects**, then **Add item**.
-3. Scroll down to the end of **staticObjects**. Studio has filled in the first object of your pack as **object**. Click it and choose **Lookout**.
+3. The new entry opens. Studio has filled in the first recipe of your pack as **object**. Click it and choose **Lookout**.
 4. Open **position**. Click **Add** in the rows **x**, **y** and **z** and type `567`, `102` and `288`.
 
 > The position is the **middle** of the object, not its foot. The lookout is 15 blocks high, so its middle is 7 blocks above its lowest block. Add 7 to the height of the ground: `95` gives **y** `102`.

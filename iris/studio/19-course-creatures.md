@@ -2,7 +2,7 @@
 title: "Course 9: Creatures and Loot"
 description: "Let foxes and sheep live on the coast, decide what they drop and fill the chest in the lookout"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, creatures, spawners, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -111,7 +111,7 @@ Chests in Minecraft's own shipwrecks and ruins keep the loot Minecraft gives the
 
 ## Check your work
 
-- In **Pack**, **Creatures** and **Spawns** each list **Foxes** and **Sheep**. **Loot** lists **Sheep drops** and **Lookout chest**.
+- In **Pack**, **Creatures** and **Spawns** each list **Foxes** and **Sheep**. **Loot** lists **Sheep drops** and **Lookout chest**, next to **Temple Offering**, which came with the stone circle.
 - Open each spawner and its tab **Uses**. **Used by** names the biome it belongs to.
 - There is no **Project issues** sign at the top right.
 

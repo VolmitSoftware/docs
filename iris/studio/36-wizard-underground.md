@@ -41,13 +41,13 @@ Every picture shows a cube of 64 blocks, from the same side.
 
 | **Pillar halls** | **Flooded chambers** | **Dripstone hall** |
 |---|---|---|
-| ![A hall with thick pillars](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-pillar-halls.webp) | ![A small round chamber beside a flooded tunnel](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-flooded-chambers.webp) | ![A wide hall with many thin stone spikes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-dripstone-hall.webp) |
+| ![A hall with thick pillars](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-pillar-halls.webp) | ![A large open chamber with deep water beside a small dry one](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-flooded-chambers.webp) | ![A wide hall with thin stone spikes on the floor and the roof](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-dripstone-hall.webp) |
 | **Terraced lake** | **Basalt gorge** | **Rock arches** |
-| ![A wide hall with steps and water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-terraced-lake.webp) | ![A deep hall with steps, six-sided columns and lava at the bottom](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-basalt-gorge.webp) | ![A wide hall with a stone arch and mushroom-shaped rocks](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-rock-arches.webp) |
+| ![A wide hall with steps and water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-terraced-lake.webp) | ![A deep hall with six-sided columns and lava on the floor](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-basalt-gorge.webp) | ![A sloping hall with a stone arch and rocks with narrow waists](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-rock-arches.webp) |
 | **Winding passages** | **Magma tubes** | **Fungal caverns** |
-| ![A narrow branching tunnel](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-winding-passages.webp) | ![A round tunnel half full of lava](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-magma-tubes.webp) | ![A hall with pillars like mushrooms](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-fungal-caverns.webp) |
+| ![A cube of rock with narrow tunnels on every side](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-winding-passages.webp) | ![A cube of rock with several tunnels, the lower ones full of lava](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-magma-tubes.webp) | ![A tall hall with thin pillars from the floor to the roof](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-fungal-caverns.webp) |
 | **Crystal vaults** | **Noise network** | |
-| ![A tall chamber with pointed pillars](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-crystal-vaults.webp) | ![A cube of rock with holes on every side](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-noise-network.webp) | |
+| ![A tall slanted chamber with thin pillars and groups of crystals on the floor](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-crystal-vaults.webp) | ![A cube of rock with wide hollows that run into each other](https://media.volmitsoftware.com/iris-assets/studio/wizard2/cave-noise-network.webp) | |
 
 Size and height are the usual measures of a room. Share is how much of the rock at that depth is hollow: 0.12 is little, 0.32 is much. Heights are the Y numbers of the world, where 63 is the usual sea level and -64 the floor.
 
@@ -78,7 +78,7 @@ How often you meet a room follows from the share. With **Pillar halls** each hal
 
 | **Region caves** with **Pillar halls** | **Region caves** with **Winding passages** | **Region caves** with **Noise network** |
 |---|---|---|
-| ![Round halls with solid rock between them](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-halls.webp) | ![A dense net of tunnels](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-passages.webp) | ![A layer of rock full of holes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-noise.webp) |
+| ![A few large halls with solid rock between them](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-halls.webp) | ![A dense net of tunnels](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-passages.webp) | ![Wide hollows that run into each other](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-noise.webp) |
 
 ![The land of the Standard Overworld with openings in its cut sides](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-terrain.webp)
 

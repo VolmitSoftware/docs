@@ -176,7 +176,7 @@ The third side has the work that Iris does itself, and the connection to a serve
 
 ![The buttons in the corner of a map, with the scale beside them](https://media.volmitsoftware.com/iris-assets/studio/learn/map-tools.webp)
 
-From left to right: **Zoom in**, **Zoom out**, **Position** and **Legend**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. The app has one more button, [**Exact map**](/iris/studio/73-desktop-app#exact-maps). The text beside them is the scale. A larger number shows more land.
+From left to right: **Zoom in**, **Zoom out**, **Position**, **Legend** and **Objects in view**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. **Objects in view** puts the [objects of the area](/iris/studio/50-maps#objects-of-the-area) in its place. The app has one more button, [**Exact map**](/iris/studio/73-desktop-app#exact-maps). The text beside them is the scale. A larger number shows more land.
 
 ### The bottom bar
 

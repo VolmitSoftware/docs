@@ -2,7 +2,7 @@
 title: "Iris Studio: Recipe editor"
 description: "Design a tree, a rock or a house from parts, and compare two models side by side"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 The recipe editor is the workbench for [recipes](/iris/studio/56-procedural): you put an object together from parts such as stems, clumps and boxes, and see it grow while you type.
 
-It is the tab **Design** of a recipe. You find recipes in **Pack** by what they grow: **Trees**, **Plants and rocks**, **Recipes** and **Building parts**. From the picture of a recipe in **Views → Objects**, **Edit in Pack** or `E` leads there.
+It is the tab **Design** of a recipe. You find recipes in **Pack** by what they grow: **Trees**, **Recipes** and **Building parts**. From the picture of a recipe in **Views → Objects**, **Edit in Pack** or `E` leads there.
 
 You work with parts here, not with single blocks. To build something block by block, build it in Minecraft, save it with WorldEdit or the [Iris wand](/iris/19-objects#2-building-and-selecting-in-game) and [import the file](/iris/studio/54-objects#import-your-own-object).
 
@@ -193,8 +193,8 @@ Every click and every number is one step. `Ctrl` + `Z` takes the last one back, 
 **Compare** in **Views → Objects** shows two models beside each other and counts their blocks. Use it to see what a change did, to pick the better of two trees, or to check how much larger one is.
 
 <div class="studio-demo">
-<p><strong>Two oaks side by side</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/compare-two-editor.webm" aria-label="Two oak models are chosen, the right one is turned, and the sides are swapped" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Two poplars side by side</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/compare-two-editor.webm" aria-label="Two poplars are chosen, the right one is turned, and the sides are swapped" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Press `O` for **Views → Objects**, click a tree in the grid and then **Compare** below its picture. The tree is on the left.

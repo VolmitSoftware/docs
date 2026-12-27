@@ -2,7 +2,7 @@
 title: "Course 10: Check and Save"
 description: "Find mistakes before your players do, save the pack as a ZIP and keep versions you can go back to"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, check, export, history"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -89,12 +89,12 @@ pine-coast/
   biomes/                        pine-forest, meadow, highlands, beach, sea, moss-cave
   generators/                    the shapes of hills, meadow and highlands
   caves/                         the cave halls and passages
-  procedural/                    your pine and the stones of the circle
-  snippet/                       the mix of blocks the stones are made of
-  objects/                       the boulder and the lookout
+  procedural/                    your pine, the boulders and the stones of the circle
+  snippet/                       blocks and parts that several recipes share
+  objects/                       the lookout
   structures/                    the stone circle and the crypt
   spawners/, entities/           foxes and sheep
-  loot/                          what sheep drop and what chests hold
+  loot/                          what sheep drop, what chests hold and the offering on the altar
 ```
 
 Each file is plain text, except for the `.iob` objects. The folder name, the name of the file in `dimensions` and the identifier you chose in the first lesson are the same word, and they have to stay the same. Do not rename one of them by hand.

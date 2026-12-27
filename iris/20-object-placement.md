@@ -2,7 +2,7 @@
 title: "Object Placement"
 description: "Iris documentation: Object Placement"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -115,7 +115,7 @@ Minimal entry:
 
 For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/giant-baobab#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
 
-Named recipes also work in `proceduralObjects.recipes` for biome and region scatter. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
+Named recipes also work in `proceduralObjects.recipes` for biome and region scatter. That list ignores `separation` and `chanceStyle`, and saplings and `/iris goto object` do not look in it. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
 
 ## 2. How often does it spawn?
 

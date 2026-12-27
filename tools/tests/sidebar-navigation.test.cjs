@@ -13,8 +13,8 @@ test('Iris pack navigation retains its five authoring groups and every destinati
     'Pack structure', 'Terrain', 'Image maps', 'Structures and objects', 'Surfaces and loot'
   ]);
   const destinations = section.groups.flatMap((group) => group.links.map((page) => page.href));
-  assert.equal(destinations.length, 35);
-  assert.equal(new Set(destinations).size, 35);
+  assert.equal(destinations.length, 31);
+  assert.equal(new Set(destinations).size, 31);
   assert.equal(section.groups.find((group) => group.title === 'Terrain').links.some((page) => page.href === '/iris/36-rivers'), true);
   for (const project of catalog) {
     for (const section of project.sections) {
@@ -22,6 +22,17 @@ test('Iris pack navigation retains its five authoring groups and every destinati
       assert.ok(section.groups.length > 0);
     }
   }
+});
+
+test('Iris procedural navigation lists the guides before the field references', () => {
+  const section = catalog.find((project) => project.path === 'iris').sections.find((section) => section.title === 'Procedural content');
+  const groups = Object.fromEntries(section.groups.map((group) => [group.title, group.links.map((page) => page.href)]));
+  const guides = groups['Make your own'];
+  assert.equal(guides.length, 9);
+  assert.ok(guides.every((href) => href.startsWith('/iris/procedural/')));
+  assert.deepEqual(groups['Every field'], [
+    '/iris/17-procedural-objects', '/iris/17b-procedural-trees', '/iris/17c-procedural-buildings', '/iris/21c-generated-structures'
+  ]);
 });
 
 async function boot(savedState) {
@@ -83,6 +94,7 @@ test('sidebar renders subgroup context and keeps browsing state within a project
     assert.equal(sidebar.querySelector('[aria-current="page"]').textContent, 'Dimensions');
     assert.deepEqual([...sidebar.querySelectorAll('.reference-subgroup-heading')].map((heading) => heading.textContent), [
       'Start here', 'Build your own dimension', 'The design steps', 'The workspace', 'Views', 'Editors in Pack', 'Iris, server and desktop app', 'Reference',
+      'Make your own', 'Every field',
       'Pack structure', 'Terrain', 'Image maps', 'Structures and objects', 'Surfaces and loot'
     ]);
     const start = [...sidebar.querySelectorAll('.reference-section-toggle')].find((toggle) => toggle.textContent === 'Start here');

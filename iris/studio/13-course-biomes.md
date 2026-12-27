@@ -2,7 +2,7 @@
 title: "Course 3: Biomes"
 description: "Divide the land into pine forest, meadow, highlands, beach and sea, and choose how large they are"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, biomes, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,7 +20,7 @@ This is the longest lesson of the course. The numbered steps are what you do. Th
 
 - **Biome**: one landscape, such as a forest or a beach. It decides how high the ground is, what it is made of and what grows there.
 - **Region**: a large area of the world with a list of biomes. Biomes that belong together share a region, so a snow field does not begin in the middle of a desert.
-- **Role**: what a biome is used for. A region has four lists: **Land**, **Sea**, **Shore** and **Caves**. The list a biome stands in is its role.
+- **Role**: what a biome is used for. A region has four lists: **Land biomes**, **Sea biomes**, **Shore biomes** and **Cave biomes**. The list a biome stands in is its role.
 - **Rarity**: how seldom something is chosen from a list. A biome with rarity 2 gets half as much land as one with rarity 1.
 
 This is the plan:
@@ -105,30 +105,30 @@ A new biome is quickest with **Create biome**. It fills in a whole landscape, an
 
 ## Sea and beach
 
-The forest still stands in the lists **Sea** and **Shore** of the region, because the blank project used one biome for everything.
+The forest still stands in the lists **Sea biomes** and **Shore biomes** of the region, because the blank project used one biome for everything.
 
 <div class="studio-demo">
 <p><strong>A biome for the sea</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/sea-editor.webm" aria-label="Adding a sea biome to the lowlands, removing the forest from the Sea list and setting heights below zero" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/sea-editor.webm" aria-label="Adding a sea biome to the lowlands, removing the forest from the list Sea biomes and setting heights below zero" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Lowlands** again. Click the plus beside **Sea** and then **Create biome** at the bottom of the list.
+1. Open **Lowlands** again. Click the plus beside **Sea biomes** and then **Create biome** at the bottom of the list.
 2. Type `Sea` in **Name** and click **Create**.
-3. The list **Sea** has two entries. Click the X at the end of the line **Pine Forest**, so that only **Sea** is left. Otherwise forest also grows on the bottom of the sea. The small cross before the number is not a button. It means "times".
+3. The list **Sea biomes** has two entries. Click the X at the end of the line **Pine Forest**, so that only **Sea** is left. Otherwise forest also grows on the bottom of the sea. The small cross before the number is not a button. It means "times".
 4. Click **Sea** in the list. Its own page opens, with the tab **Geography** in front.
 5. Choose **minecraft:cold_ocean** in **Biome** and in **Vanilla biome**.
 6. Type `-36` in **Min** and `-6` in **Max**.
 
-Now do the same for the beach. Use the plus beside **Shore**, the name `Beach`, the biome **minecraft:beach**, and the heights `0` and `3`. Take **Pine Forest** out of the list **Shore**.
+Now do the same for the beach. Use the plus beside **Shore biomes**, the name `Beach`, the biome **minecraft:beach**, and the heights `0` and `3`. Take **Pine Forest** out of the list **Shore biomes**.
 
 ![The region Lowlands with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/region-panel.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Create biome** | Makes a land biome and adds it to this region |
-| 2 | **Land** | The biomes on dry ground |
-| 3 | **Sea** | The biomes below the water line |
-| 4 | **Shore** | The strip between the two |
+| 2 | **Land biomes** | The biomes on dry ground |
+| 3 | **Sea biomes** | The biomes below the water line |
+| 4 | **Shore biomes** | The strip between the two |
 | 5 | The X at the end of a line | Takes the biome out of the list. The biome stays in the pack, and `Ctrl` + `Z` puts the entry back |
 
 | Biome | **Min** | **Max** | Why |
@@ -158,7 +158,7 @@ The mountains get a region of their own. That way they stand together in some pa
 2. Type `Highlands` in **Name**.
 3. Choose **Mountain range** in **Terrain**, **Polar** in **Climate** and `minecraft:windswept_hills` in **Minecraft biome**.
 4. Choose **None** in **Object** and **Ground cover**. Click **Create biome**.
-5. Open the region **Uplands** again. Click the plus beside **Sea** and choose **Sea**. Click the plus beside **Shore** and choose **Beach**.
+5. Open the region **Uplands** again. Click the plus beside **Sea biomes** and choose **Sea**. Click the plus beside **Shore biomes** and choose **Beach**.
 
 | **Terrain** | Blocks above the sea | What it looks like |
 |---|---|---|
@@ -199,7 +199,7 @@ Studio gives every biome a color for the maps. The pine forest gets a blue, so i
 
 Click **Views** and then **Map**. All five biomes are there, in small patches: a walk of one minute leads through a forest, a meadow and across a bay. That can be fun. Pine Coast should feel wide, so it gets larger numbers.
 
-A biome that is missing here stands in no list. Open its region in **Pack** and add it with the plus beside **Land**, **Sea** or **Shore**.
+A biome that is missing here stands in no list. Open its region in **Pack** and add it with the plus beside **Land biomes**, **Sea biomes** or **Shore biomes**.
 
 <div class="studio-demo">
 <p><strong>From patches to a coast</strong></p>

@@ -2,7 +2,7 @@
 title: "Structures Overview"
 description: "Iris documentation: Structures Overview"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -66,7 +66,7 @@ An Iris structure is a file in `structures/` with a `layout`. The layout describ
 | `edit` | none | Block replacements for every object of the structure, with the same fields as [`edit` on an object placement](/iris/20-object-placement) |
 | `standsInFor` | none | Vanilla or datapack structures, by key. Eyes of ender, explorer maps and `/locate structure` that look for one of them [lead here](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) |
 
-[21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every layout setting. Iris Studio has a [form for them](/iris/studio/63b-generated-structures).
+The [guides for procedural content](/iris/procedural) build a village, a castle and a dungeon step by step. [21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every layout setting. Iris Studio has a [form for them](/iris/studio/63b-generated-structures).
 
 ## Native structures
 

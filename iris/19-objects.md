@@ -2,7 +2,7 @@
 title: "Objects"
 description: "Iris documentation: Objects"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -153,6 +153,8 @@ The paste lands on the block you are looking at, with the object bottom resting 
 ```
 
 Alias `u`. It reverts pastes and `/iris structure place` placements, not blocks you placed by hand.
+
+`<object>` can also be a [recipe](/iris/17-procedural-objects), such as `procedural/trees/hill-oak`. Then the first of its variants is pasted.
 
 `paste ... edit=true` also gives you a wand fitted to the pasted bounds. The selection follows the pasted rotation and encloses its transformed footprint. To edit an existing object, paste it, change it, then save the same key with `overwrite=true`.
 

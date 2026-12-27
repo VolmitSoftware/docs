@@ -2,7 +2,7 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -45,6 +45,32 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Iris Studio *Design dimensions in your browser or in an app*](/iris/studio)
 - [Your first dimension *From a template to a saved pack*](/iris/studio/10-first-dimension)
 - [Settings *Every setting of every file*](/iris/studio/80-settings)
+{.links-list}
+
+## Procedural content
+
+- [Procedural Content *Trees, houses, villages and dungeons from recipes*](/iris/procedural)
+{.links-list}
+
+### Make your own
+
+- [Your First Recipe](/iris/procedural/01-first-recipe)
+- [Make a Tree](/iris/procedural/02-trees)
+- [Make Rocks, Mushrooms and Logs](/iris/procedural/03-rocks-and-plants)
+- [Make a House](/iris/procedural/04-houses)
+- [Make a Village](/iris/procedural/05-villages)
+- [Make a Castle or a Camp](/iris/procedural/06-castles-and-sites)
+- [Make a Dungeon](/iris/procedural/07-dungeons)
+- [Dungeons from Your Own Rooms](/iris/procedural/08-own-rooms)
+- [Place It in the World](/iris/procedural/09-place-in-the-world)
+{.links-list}
+
+### Every field
+
+- [Procedural Objects](/iris/17-procedural-objects)
+- [Procedural Trees](/iris/17b-procedural-trees)
+- [Procedural Buildings](/iris/17c-procedural-buildings)
+- [Generated Structures](/iris/21c-generated-structures)
 {.links-list}
 
 ## Concepts and worlds
@@ -92,7 +118,6 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 ### Structures and objects
 
 - [Structures Overview](/iris/18-structures-overview)
-- [Generated Structures](/iris/21c-generated-structures)
 - [Built-In Pack Structures](/iris/46-overworld-structures)
 - [Native Structures & Datapacks](/iris/22-native-structures-datapacks)
 - [Objects](/iris/19-objects)
@@ -106,9 +131,6 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 ### Surfaces and loot
 
 - [Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits)
-- [Procedural Objects](/iris/17-procedural-objects)
-- [Procedural Trees](/iris/17b-procedural-trees)
-- [Procedural Buildings](/iris/17c-procedural-buildings)
 - [Loot](/iris/23-loot)
 - [Entities & Spawners](/iris/23b-entities-spawners)
 - [Markers](/iris/23c-markers)

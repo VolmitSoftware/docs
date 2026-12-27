@@ -2,7 +2,7 @@
 title: "Iris Studio: Vegetation"
 description: "Choose the trees, flowers and ground plants of a dimension in the Vegetation step"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, wizard, plants, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -31,7 +31,7 @@ Each region from the library brings its own trees, grass, flowers, rocks and fal
 
 | True | False |
 |---|---|
-| ![Hills with rivers, a forest of tall dark redwoods and a few orange trees](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-on.webp) | ![The same hills with bare green and brown ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-off.webp) |
+| ![Hills with rivers and an orange forest with some tall dark redwoods](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-on.webp) | ![The same hills with bare green and brown ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/plants-off.webp) |
 
 Leave it on for a finished landscape. Turn it off when you like the shape and the colors of the regions and want to plant them yourself. The files of the regions stay as they are, without the lists `objects`, `proceduralObjects` and `decorators` in their biomes.
 
@@ -121,4 +121,4 @@ The wizard makes one tree and one flower. After **Create project** you can chang
 | Roots, curved trunks, fruit, hanging leaves | **Pack → Trees**, then the tree, **Design** and the tab [Parts](/iris/studio/56-procedural) |
 | Grass, ferns, mixed flowers, sugar cane, plants under water | **Add ground cover** in the [Geography](/iris/studio/52-geography) of the biome. [Surfaces and decorators](/iris/16-surfaces-decorators-deposits) explains every setting |
 | Kelp, seagrass and lily pads in rivers and ponds | **Pack → [Water](/iris/studio/60-hydrology)**, button **Add water plant** |
-| Boulders, fallen logs and other saved models | **Pack → Plants and rocks** and **Pack → Objects**, see [Objects](/iris/studio/54-objects) |
+| Boulders, fallen logs and other models | **Pack → Recipes**. Saved models are in **Plants and rocks** and **Objects**, see [Objects](/iris/studio/54-objects) |

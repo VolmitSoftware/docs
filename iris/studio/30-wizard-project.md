@@ -199,15 +199,15 @@ The start values that differ most:
 | **Rolling hills** | 3 to 32 | 0.68 | 1 | grass block, stone | 3 / 13 |
 | **Desert** | 4 to 42 | 0.94 | 1 | sand, sandstone | 3 / 18 |
 | **Frozen** | 10 to 78 | 0.68 | 1 | snow block, stone | 3 / 18 |
-| **Volcanic** | 8 to 116 | 0.68 | 1 | basalt, blackstone | 3 / 21 |
-| **Archipelago** | 1 to 27 | 0.31 | 0.48 | sand, stone | 4 / 29 |
-| **Standard Overworld** | 2 to 36 | 0.68 | 1 | grass block, stone | 6 / 47 |
+| **Volcanic** | 8 to 116 | 0.68 | 1 | basalt, blackstone | 3 / 20 |
+| **Archipelago** | 1 to 27 | 0.31 | 0.48 | sand, stone | 4 / 28 |
+| **Standard Overworld** | 2 to 36 | 0.68 | 1 | grass block, stone | 6 / 46 |
 | **Continental** | 4 to 68 | 0.83 | 2.6 | grass block, stone | 5 / 39 |
 | **Skylands** | 3 to 14 | 1 | 1 | grass block, stone | 3 / 12 |
 | **Cavernous** | 6 to 31 | 1 | 1 | moss block, deepslate | 4 / 30 |
-| **Tropical** | 1 to 49 | 0.57 | 0.81 | grass block, stone | 5 / 38 |
+| **Tropical** | 1 to 49 | 0.57 | 0.81 | grass block, stone | 5 / 36 |
 | **Fantasy** | 18 to 108 | 0.68 | 1.6 | moss block, calcite | 5 / 30 |
-| **Underworld** | 1 to 43 | 0.54 | 1 | crimson nylium, netherrack | 5 / 41 |
+| **Underworld** | 1 to 43 | 0.54 | 1 | crimson nylium, netherrack | 5 / 43 |
 
 The heights are those of the starter biome. The ready-made regions bring mountains, valleys and trees of their own. If you add one to **Blank**, its starter biome changes from the flat field to gentle hills, 3 to 32 blocks above the sea. [Geography](/iris/studio/32-wizard-geography) explains **Land chance** and **Terrain scale**.
 

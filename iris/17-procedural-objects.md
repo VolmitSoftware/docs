@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -11,7 +11,7 @@ A procedural object is a recipe instead of a saved model. The recipe says which 
 
 Each recipe is one file in the pack's `procedural/` folder. Its path is its key: `procedural/rocks/mossy-boulder.json` is placed as `procedural/rocks/mossy-boulder`, anywhere a saved object can be placed. A path can't be used twice, so don't also keep a model at `objects/procedural/rocks/mossy-boulder.iob`.
 
-Two kinds of recipe have pages of their own:
+The [guides](/iris/procedural) build one thing at a time from an empty file, with a picture of every step. This page lists everything a recipe can do. Two kinds of recipe have pages of their own:
 
 - [17b - Procedural Trees](/iris/17b-procedural-trees) for crowns, roots, leaf decay and tree felling.
 - [17c - Procedural Buildings](/iris/17c-procedural-buildings) for houses, towers, rooms and furniture.
@@ -58,7 +58,7 @@ Save this as `procedural/rocks/mossy-boulder.json`.
 - `decorations` puts blocks against the finished object, here ferns on the ground around it.
 - `sink` buries a part of the height, here 15%.
 
-Now place it in a biome, in the `objects` list or under `proceduralObjects.recipes`. Both take the same [object placements](/iris/20-object-placement).
+Now place it in a biome, in the `objects` list or under `proceduralObjects.recipes`. Both take [object placements](/iris/20-object-placement). The fields `separation` and `chanceStyle` only work in `objects`, and `/iris goto object` only finds what is placed there.
 
 ```json
 {
@@ -73,6 +73,8 @@ Now place it in a biome, in the `objects` list or under `proceduralObjects.recip
   }
 }
 ```
+
+To look at one without searching for it, use `/iris object paste procedural/rocks/mossy-boulder`. It builds the first variant on the block you look at, and `/iris object undo` removes it.
 
 Two attempts in 40% of the chunks put down one of the six boulders each. To always get the same one, add its number: `procedural/rocks/mossy-boulder#2` is the third boulder, since counting starts at 0.
 
@@ -228,6 +230,7 @@ A stem with an open blob on its tip is a mushroom. Save it as `procedural/fungi/
 ```json
 {
   "variants": 8,
+  "joined": true,
   "materials": [
     {"role": "stalk", "block": "minecraft:mushroom_stem"},
     {

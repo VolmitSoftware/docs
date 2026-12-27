@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -423,7 +423,7 @@ These fields control decoration, terrain smoothing and object placement. All of 
 | `postProcessingWalls` | boolean | `true` | Lets the post pass paint wall blocks against exposed faces |
 | `requireObjectSurfaceSupport` | boolean | `true` | Refuses to place surface objects and trees that would hang over a carved opening. If you turn it off, floating buildings appear above caves. The per-placement flag can only opt out further. It never overrides this on |
 | `objectSurfaceSupportBuffer` | int | `2` | Minimum solid blocks required beneath a surface placement, 0 to 16. The effective value is the larger of this and the placement own buffer. Raising it hardens every placement in the dimension at once |
-| `preventLeafDecay` | boolean | `false` | Marks generated leaves persistent so they never decay when the supporting log is removed. Turn it on for packs whose custom trees have unusual leaf-to-log distances |
+| `preventLeafDecay` | boolean | `false` | Marks the leaves of saved objects persistent, so they never decay when the supporting log is removed. Turn it on for packs whose saved trees have unusual leaf-to-log distances. Recipes use their own `leafDecay` |
 | `treeSettings` | `IrisTreeSettings` | disabled default | Overrides vanilla sapling growth with pack objects. Off until `enabled` is true. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). Fields in [17b - Procedural Trees](/iris/17b-procedural-trees) |
 
 ## Default object scale

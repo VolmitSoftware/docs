@@ -98,7 +98,7 @@ Clips are WebM files in the Cloudflare R2 bucket `volmit-docs-media`, served fro
 
 The theme finds clips by their `-pov.webm`, `-observer.webm`, `-ingame.webm`, and `-editor.webm` endings, so keep those endings.
 
-The pictures of the Iris Studio guide and of generated structures are in the bucket as well. Git ignores `iris-assets/studio` and `iris-assets/structures`, and pages embed these pictures by full URL. Other pictures stay in Git.
+The pictures of the Iris Studio guide, of generated structures and of the procedural guides are in the bucket as well. Git ignores `iris-assets/studio`, `iris-assets/structures` and `iris-assets/procedural/guide`, and pages embed these pictures by full URL. Other pictures stay in Git.
 
 Copy clips between a checkout and the bucket with [rclone](https://rclone.org) and a remote named `r2` that holds an R2 API token for the bucket:
 
@@ -109,9 +109,11 @@ rclone copy r2:volmit-docs-media . --include "/iris-assets/studio/**.webp" --upd
 rclone copy . r2:volmit-docs-media --include "/iris-assets/studio/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
 rclone copy r2:volmit-docs-media . --include "/iris-assets/structures/**.webp" --update
 rclone copy . r2:volmit-docs-media --include "/iris-assets/structures/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
+rclone copy r2:volmit-docs-media . --include "/iris-assets/procedural/guide/**.webp" --update
+rclone copy . r2:volmit-docs-media --include "/iris-assets/procedural/guide/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
 ```
 
-The first command downloads clips the checkout does not have, and clips the bucket holds a newer copy of. The second uploads clips the bucket does not have, and clips that changed in the checkout since the bucket copy was written, such as a re-recorded clip saved over the old file. The other four do the same for the pictures of the Iris Studio guide and of generated structures. `--update` never replaces a file with an older one, so an old copy of another project's clip cannot overwrite the bucket. Run the download first, so your checkout is current before you upload. Upload a new clip or picture before pushing the page that links it.
+The first command downloads clips the checkout does not have, and clips the bucket holds a newer copy of. The second uploads clips the bucket does not have, and clips that changed in the checkout since the bucket copy was written, such as a re-recorded clip saved over the old file. The other six do the same for the three folders of pictures. `--update` never replaces a file with an older one, so an old copy of another project's clip cannot overwrite the bucket. Run the download first, so your checkout is current before you upload. Upload a new clip or picture before pushing the page that links it.
 
 Cloudflare caches clips for up to a day, so a replaced clip can play its old version until the cache expires. Purge the clip's URL in the Cloudflare dashboard to show the new one at once. Do not upload clips through the Wiki.js editor, which stores uploads in the wiki's database.
 

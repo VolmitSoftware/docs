@@ -2,7 +2,7 @@
 title: "Iris Studio: Objects"
 description: "Find, import and export trees, rocks and buildings, and decide where they stand in the world"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, objects, placement, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -11,6 +11,8 @@ dateCreated: 2026-12-24T00:00:00.000Z
 An object is a saved model made of blocks: a tree, a rock, a camp, a whole house. It is one file that ends in `.iob`. Iris stamps it into the world as often as you like.
 
 If you want many different trees instead of copies of one, use a [recipe](/iris/studio/56-procedural). Recipes are placed the same way, so this page counts for them too.
+
+A project made in Studio grows most of its trees, rocks and houses from recipes and holds few saved objects. The library has more of them, such as the watchtowers on this page: open **My templates** in the **Overview**, click **Browse Iris templates** and choose **Objects**. **Add to project** puts a model into your pack. You can also [import your own](#import-your-own-object). **Pack** shows the list **Objects** as soon as there is something in it.
 
 ## The object grid
 
@@ -37,8 +39,8 @@ In a narrow window, the button **All folders** opens the list of folders, and an
 ### Work on several objects
 
 <div class="studio-demo">
-<p><strong>Two obelisks in one placement</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-several-editor.webm" aria-label="Opening a folder in the object grid, selecting two obelisks and placing them together in a biome" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Two watchtowers in one placement</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-several-editor.webm" aria-label="Opening a folder in the object grid, selecting two watchtowers and placing them together in a biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Open the grid in **Pack** and choose a folder.
@@ -58,7 +60,7 @@ In a narrow window, the button **All folders** opens the list of folders, and an
 
 The editor is the tab **Design** of an object in **Pack**. The pack sorts its objects by what they are: **Trees**, **Plants and rocks**, **Objects** and **Building parts**.
 
-![The Design tab of a stone obelisk with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
+![The Design tab of a wooden watchtower with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -84,7 +86,7 @@ An object with leaves also has **Fix leaves**, which [grows branches to leaves w
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-look-editor.webm" aria-label="Choosing a tree, turning it, cutting its top off with the slider and marking one kind of block" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Trees → Antioch 3** and click **Design**.
+1. Open **Pack → Trees → Young orange** and click **Design**. This tree belongs to the **Rolling hills** template.
 2. Hold the right mouse button and drag to turn the tree.
 3. Drag the slider at the right edge down. The layers above it disappear, and you see the branches between the leaves. **Surface** brings them back.
 4. Click a block in the list on the right. The preview marks all places where the object uses it. **Clear highlight** ends that, and **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
@@ -131,7 +133,7 @@ Check trees whose leaves barely touch each other. Every small group needs wood o
 
 [Recipes](/iris/studio/56-procedural) have no such button. They [set the states of their leaves](/iris/17b-procedural-trees#leaf-decay) with every variant.
 
-> The setting `preventLeafDecay` of the [Iris configuration](/iris/03-configuration#generator) is on by default and makes all generated leaves persistent. Turn it off when leaves shall fall after a tree is cut down.
+> The setting `preventLeafDecay` of the [Iris configuration](/iris/03-configuration#generator) is on by default and makes the leaves of saved objects persistent. Turn it off when their leaves shall fall after a tree is cut down. Recipes ignore it and use their own [`leafDecay`](/iris/17b-procedural-trees#leaf-decay).
 {.is-info}
 
 ## Import your own object
@@ -145,15 +147,15 @@ Studio takes three kinds of files:
 | `.iob` | Another Iris pack, or `/iris object save` on [your server](/iris/19-objects) |
 
 <div class="studio-demo">
-<p><strong>Add two camps from files</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Choosing two schematic files, importing them into the folder camps and seeing both in the object grid" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Add two buildings from files</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Choosing two schematic files, importing them into the folder outposts and seeing both in the object grid" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Objects** and click **New object**, the plus at the top of the list. Choose one or more files. You can also drop files anywhere on the window of Studio.
+1. Open **Pack**, click **New**, the plus at the top, and choose **Object**. In the list **Objects**, the plus is called **New object** and does the same. Choose one or more files. You can also drop files anywhere on the window of Studio.
 2. The panel **Import objects** lists every file with its size and its number of blocks. Beside **Folder**, choose a folder of the pack or type a name for another one.
 3. Click **Import 2 objects**. The grid opens at the folder with both selected, so **Place** is one click away. A single object opens in its editor.
 
-The name of the file becomes the name of the object: `hunter-camp.schem` in the folder `camps` turns into `objects/camps/hunter-camp.iob`.
+The name of the file becomes the name of the object: `forest-house.schem` in the folder `outposts` turns into `objects/outposts/forest-house.iob`.
 
 ![The panel Import objects with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-panel.webp)
 
@@ -222,7 +224,7 @@ A biome shows its objects on **Design → Geography**, below **Vegetation and ob
 |---|---|---|---|
 | **Chance per chunk** | The chance that a chunk gets this object at all | `0.1`, from 0 to 1 | `0.1` is about every tenth chunk, `0.01` every hundredth. Use small values for landmarks and values near 1 for forests |
 | **Density per chunk** | How many times Iris tries in such a chunk | `1` | Chance times density is the average number per chunk. Every try lands on a spot of its own, and a try that finds no room is lost |
-| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart |
+| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart. It does not count for entries under **proceduralObjects**, where new projects keep their trees |
 
 | Chance 0.1 | Chance 1 | Chance 1, density 4 |
 |---|---|---|
@@ -284,9 +286,9 @@ An object has a flat underside and the land does not. **Placement mode** decides
 | **In caves** | Stands in the caves of this place | Adds **Stands on**, **Lowest headroom** and **Highest headroom** |
 | **Waterlog supported blocks** | Fills stairs, slabs, fences and leaves that end up in water, so they have no dry gaps | `False` at first |
 
-With **On water**, these obelisks stand on the open sea:
+With **On water**, these watchtowers stand on the open sea:
 
-![Obelisks standing on the surface of the sea](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-water-on.webp)
+![Watchtowers standing on the surface of the sea](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-water-on.webp)
 
 | In caves | What it does | Starts with |
 |---|---|---|
@@ -334,7 +336,7 @@ The tables below name all of them. The trial and the 3D views of the browser sho
 
 ### Turn, scale and shift
 
-![The same camp turned by 0, 90, 180 and 270 degrees](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-turned.webp)
+![The same house turned by 0, 90, 180 and 270 degrees](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-turned.webp)
 
 *One object in the four directions that a placement gives it.*
 
@@ -411,13 +413,13 @@ A spawn house or a monument needs one exact position. That is a setting of the d
 
 <div class="studio-demo">
 <p><strong>A tree at X 120, Z -40</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-fixed-editor.webm" aria-label="Adding staticObjects to the dimension, choosing an oak and typing its x, y and z position" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-fixed-editor.webm" aria-label="Adding staticObjects to the dimension, choosing a tree and typing its x, y and z position" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Open **Pack → Dimension** and click the tab **Settings**.
 2. Type `staticObjects` in **Find a setting** and click **Add**.
-3. Click **Add item** at the top. Scroll down to **Item 1**.
-4. Click the name beside **object** and choose yours, for example **Antioch 3**.
+3. Click **Add item** at the top. The new entry **Item 1** opens.
+4. Click the name beside **object** and choose yours, for example **Young orange**.
 5. Click **position**. Click **Add** beside **x** and type `120`. Do the same with `96` for **y** and `-40` for **z**. These are the coordinates you see in the game when you press `F3`. The spot is the middle of the object.
 
 | Setting | What it does | Default |

@@ -354,6 +354,82 @@
         ]
       },
       {
+        "title": "Procedural content",
+        "groups": [
+          {
+            "title": "",
+            "links": [
+              {
+                "title": "Procedural Content",
+                "href": "/iris/procedural"
+              }
+            ]
+          },
+          {
+            "title": "Make your own",
+            "links": [
+              {
+                "title": "Your First Recipe",
+                "href": "/iris/procedural/01-first-recipe"
+              },
+              {
+                "title": "Make a Tree",
+                "href": "/iris/procedural/02-trees"
+              },
+              {
+                "title": "Make Rocks, Mushrooms and Logs",
+                "href": "/iris/procedural/03-rocks-and-plants"
+              },
+              {
+                "title": "Make a House",
+                "href": "/iris/procedural/04-houses"
+              },
+              {
+                "title": "Make a Village",
+                "href": "/iris/procedural/05-villages"
+              },
+              {
+                "title": "Make a Castle or a Camp",
+                "href": "/iris/procedural/06-castles-and-sites"
+              },
+              {
+                "title": "Make a Dungeon",
+                "href": "/iris/procedural/07-dungeons"
+              },
+              {
+                "title": "Dungeons from Your Own Rooms",
+                "href": "/iris/procedural/08-own-rooms"
+              },
+              {
+                "title": "Place It in the World",
+                "href": "/iris/procedural/09-place-in-the-world"
+              }
+            ]
+          },
+          {
+            "title": "Every field",
+            "links": [
+              {
+                "title": "Procedural Objects",
+                "href": "/iris/17-procedural-objects"
+              },
+              {
+                "title": "Procedural Trees",
+                "href": "/iris/17b-procedural-trees"
+              },
+              {
+                "title": "Procedural Buildings",
+                "href": "/iris/17c-procedural-buildings"
+              },
+              {
+                "title": "Generated Structures",
+                "href": "/iris/21c-generated-structures"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Concepts and worlds",
         "groups": [
           {
@@ -485,10 +561,6 @@
                 "href": "/iris/18-structures-overview"
               },
               {
-                "title": "Generated Structures",
-                "href": "/iris/21c-generated-structures"
-              },
-              {
                 "title": "Built-In Pack Structures",
                 "href": "/iris/46-overworld-structures"
               },
@@ -528,18 +600,6 @@
               {
                 "title": "Surfaces, Decorators & Deposits",
                 "href": "/iris/16-surfaces-decorators-deposits"
-              },
-              {
-                "title": "Procedural Objects",
-                "href": "/iris/17-procedural-objects"
-              },
-              {
-                "title": "Procedural Trees",
-                "href": "/iris/17b-procedural-trees"
-              },
-              {
-                "title": "Procedural Buildings",
-                "href": "/iris/17c-procedural-buildings"
               },
               {
                 "title": "Loot",
