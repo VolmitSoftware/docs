@@ -27,7 +27,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
-| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 40 | [Settings](/iris/studio/41-edit-settings) |
+| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
 | [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
 | [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Settings](/iris/studio/41-edit-settings) |

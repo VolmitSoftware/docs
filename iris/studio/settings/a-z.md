@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1114 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1115 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -884,6 +884,7 @@ All 1114 names that settings have in the files of a pack. Look a name up with yo
 | `requireAllContent`{#key-requireAllContent} | [Dimensions](/iris/studio/settings/dimensions#requireAllContent) |
 | `requireObjectSurfaceSupport`{#key-requireObjectSurfaceSupport} | [Dimensions](/iris/studio/settings/dimensions#requireObjectSurfaceSupport) |
 | `requireSurfaceSupport`{#key-requireSurfaceSupport} | [Object placement](/iris/studio/settings/object-placement#objectplacement-requireSurfaceSupport) |
+| `rerollable`{#key-rerollable} | [Loot](/iris/studio/settings/loot#rerollable) |
 | `respawnAnchorWorks`{#key-respawnAnchorWorks} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-respawnAnchorWorks) |
 | `retaining`{#key-retaining} | [Site](/iris/studio/settings/structure-layouts#sitelayout-retaining), [Town](/iris/studio/settings/structure-layouts#townlayout-retaining) |
 | `ribs`{#key-ribs} | [Roof](/iris/studio/settings/procedural-buildings#partroof-ribs) |

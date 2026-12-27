@@ -90,35 +90,35 @@ An object placement selects at most one table. Matching `exact` block-state filt
 
 With `overrideGlobalLoot: true`, a selected placement table excludes the other sources. Otherwise, dimension, region, surface biome, and cave biome tables contribute in that order. `ADD` appends, `REPLACE` replaces, `CLEAR` removes, and `FALLBACK` contributes only when no table is selected.
 
-Scope multipliers combine and scale the number of tables rolled, not item stack sizes. A factor of `0.5` drops half the tables on average, while `2` doubles them, up to 256 sources.
+Scope multipliers combine and scale the number of tables that apply, not item stack sizes. A factor of `0.5` drops half the tables on average, while `2` doubles them, up to 256 sources.
 
 Each table makes up to `maxTries` attempts to reach a count between `minPicked` and `maxPicked`. Each entry has a 1-in-(`table rarity` × `entry rarity`) chance. Iris rolls it once per container, so an entry that fails cannot appear in that container, however many tries are left. Set `maxTries` above `maxPicked` to allow for unsuccessful attempts.
 
-## Keep loot tables on containers
+## Rerollable tables
 
-Iris puts the items into a container when its chunk is loaded for the first time. On mod loaders it waits until a player first comes near. Containers in Minecraft's own structures work differently: they carry the name of a loot table, and Minecraft rolls the items when a player first opens or breaks them. Plugins that give every player their own loot recognize containers by that name.
+Iris gives a container the name of its loot table. Minecraft rolls the items when a player first opens or breaks the container, as it does in its own structures. Plugins that refill containers or give every player their own loot recognize them by that name.
 
-For the same behavior in Iris worlds, set `generator.keepLootTables` to `true` in [`iris.json`](/iris/03-configuration#generator):
+For loot that Iris rolls only once, set `rerollable` to `false` in the table:
 
 ```json
 {
-  "generator": {
-    "keepLootTables": true
-  }
+  "name": "Founder's Chest",
+  "rerollable": false,
+  "loot": [
+    { "type": "minecraft:diamond", "minAmount": 2, "maxAmount": 4 }
+  ]
 }
 ```
 
-You can switch it at any time, without a restart. It applies to every container that Iris has not filled yet, including those in pregenerated chunks that nobody has visited.
+Iris puts the items of such a table into the container when its chunk is loaded for the first time. On mod loaders it waits until a player first comes near. Containers that already have their loot do not change when you edit `rerollable`.
 
-Iris adds the loot tables of all installed packs to Minecraft as `iris:<dimension>/<table>`, whether the setting is on or off. `/loot give @s loot iris:overworld/buildings/home` rolls one of them for you.
+Iris adds the loot tables of all installed packs to Minecraft as `iris:<dimension>/<table>`. `/loot give @s loot iris:overworld/buildings/home` rolls one of them for you.
 
-With the setting on:
-
-- Every container has one table. Iris uses the table of the object that placed it, and without one it picks one of the dimension, region, or biome tables.
+- A container can name one table. When several apply and at least one of them is rerollable, Iris uses the table of the object, or picks one if the object has none. It rolls all of them only when each has `rerollable` set to `false`.
 - A container that already has a Minecraft loot table keeps it.
 - An edited table reaches Minecraft when the server starts, and then counts for every container that nobody has opened.
-- Minecraft cannot roll items of other plugins or entries with `itemFlags`, `attributes`, `dyeColor`, `leatherColor`, or `customNbt`. A container with such a table gets the items directly, and so does one whose table is newer than the last start. The console names each of these tables once.
-- On Bukkit, `LootGenerateEvent` arrives when the container is opened.
+- Minecraft cannot roll items of other plugins or entries with `itemFlags`, `attributes`, `dyeColor`, `leatherColor`, or `customNbt`. A container with such a table gets the items once, and so does one whose table is newer than the last start. The console names each of these tables once.
+- On Bukkit, `LootGenerateEvent` arrives when the container is opened, or when Iris puts the items in.
 
 ## Loot tables (`IrisLootTable`)
 
@@ -131,6 +131,7 @@ Folder: `loot/`.
 | `minPicked` | int 0..64 | `1` | Floor of the random target count. Set to 0 when a chest is allowed to come out empty |
 | `maxPicked` | int 1..64 | `5` | Ceiling of the random target count. This is the most items one table can contribute |
 | `maxTries` | int 1..256 | `10` | How many entry draws are allowed before the table gives up. Raise it when entries have high rarity, or the table will routinely undershoot `minPicked` |
+| `rerollable` | boolean | `true` | Containers name the table, and Minecraft rolls the items when a player opens them. `false` makes Iris put the items in once. See [Rerollable tables](#rerollable-tables) |
 | `loot` | `IrisLoot[]` | `[]` | The entries. An empty table contributes nothing and is not an error |
 
 ### Loot entry (`IrisLoot`, snippet type `loot`)

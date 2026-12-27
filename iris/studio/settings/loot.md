@@ -2,7 +2,7 @@
 title: "Settings: Loot"
 description: "What chests and mobs hold"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -49,6 +49,7 @@ The file `loot/camp.json`:
 | **Max picked**<br>`maxPicked`{#maxPicked} | The most items that one container gets from this table. | Whole number, 1 to 64 | `5` |
 | **Min picked**<br>`minPicked`{#minPicked} | The fewest items that one container gets from this table. | Whole number, 0 to 64 | `1` |
 | **Max tries**<br>`maxTries`{#maxTries} | How often Iris tries to draw an item before it stops. | Whole number, 1 to 256 | `10` |
+| **Rerollable**<br>`rerollable`{#rerollable} | Chests keep the name of the table, and Minecraft rolls the items when a player first opens them. Plugins can roll it again, or for each player. When off, Iris puts the items in once. | `true` or `false` | `true` |
 | **Loot**<br>`loot`{#loot} | The items in this table. | List. Each entry: [item](#loot-entry) | Empty |
 
 ## Item {#loot-entry}

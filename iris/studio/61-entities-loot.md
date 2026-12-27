@@ -220,7 +220,7 @@ A loot table is a list of items and the rules for drawing from it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-chest-editor.webm" aria-label="Rolling the chest of a loot table four times and raising its picks, which puts more into the same chest" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-A chest with 27 slots stands above the list. Iris fills it as it fills the chests of a world. **Roll** shows the next chest.
+A chest with 27 slots stands above the list and shows what the table gives. **Roll** shows the next chest.
 
 The chest follows every edit of the table. It stays the same chest, so you see what the edit changes in it. A chest that gets nothing is marked **Empty**.
 
@@ -230,7 +230,7 @@ Every item has its picture. Leather armor and shields have the color from their 
 
 The tab **Preview** and the small preview next to **Settings** have the same chest. The bar under each item there is as long as its share of chests.
 
-The chest holds only this table. In a world, a chest can get several tables, see [Where the loot goes](#where-the-loot-goes).
+The chest holds only this table. In a world, several tables can apply to a chest, see [Where the loot goes](#where-the-loot-goes).
 
 ### How a draw works
 
@@ -247,6 +247,7 @@ So a table full of rare items often gives less than the minimum. Add an item wit
 | **Minimum picks** | The fewest items Iris aims for | 1, from 0 to 64 | 0 allows an empty chest |
 | **Maximum picks** | The most items | 5, from 1 to 64 | The most one table can add to a chest |
 | **Attempts** | How often Iris draws | 10, from 1 to 256 | More attempts reach the number of picks more often |
+| **Rerollable** | Chests keep the name of the table, and Minecraft rolls the items when a player opens them. Plugins can then roll the table again or for each player | on | Off puts the items in once, when the land is loaded for the first time. See [Rerollable tables](/iris/23-loot#rerollable-tables) |
 | **Min**, **Max** of an item | The size of the stack | 1 and 1, from 1 to 64 | |
 | **1 in** of an item | The chance that a chest can have this item | 1, at least 1 | 1 is every chest, 8 is one chest in eight |
 | **Roll** | Shows the next chest | | It changes nothing in the table |
@@ -289,7 +290,7 @@ If several places give loot for the same chest, the `mode` of each decides:
 | `CLEAR` | Throws the others out and adds nothing |
 | `FALLBACK` | Counts only when no other table is there |
 
-`multiplier` (1, from 0 to 16) sets how many of the tables are used: 0.5 leaves out about half of them, 2 uses each twice. The same place always gives the same items, because the world seed decides. [Loot on the Iris page](/iris/23-loot) has more examples.
+`multiplier` (1, from 0 to 16) sets how many of the tables are used: 0.5 leaves out about half of them, 2 uses each twice. A chest gets all of them only when each has **Rerollable** off, and one of them otherwise. The same place always gives the same items, because the world seed decides. [Loot on the Iris page](/iris/23-loot) has more examples.
 
 ## Put a creature on a certain block
 
