@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Denmyre"
 description: "Iris biome atlas entry for temperate/pale-denmyre in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -74,7 +74,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/temperate/hollow-pale-oak`, `procedural/trees/temperate/pale-stump-tower` |
 | Rocks | `procedural/rocks/pale/split-boulder`, `procedural/rocks/pale/boulder-nest` |
 | Ground | `procedural/ground/pale-moss-bed` |
-| Remains | `procedural/remains/pallid-grave` |
 
 ## Children
 

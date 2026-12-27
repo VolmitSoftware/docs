@@ -2,7 +2,7 @@
 title: "Shorelines"
 description: "Paired atlas reference for 18 direct shoreline roots"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, shore"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -27,14 +27,14 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`. Eac
 | `mesa/shore/beach` | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` / `1` | `minecraft:red_sand`, `minecraft:red_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `mushroom/shore/beach` | `mushroom` (1/1 slots; region rarity 15, weight `1/15`) | `mushroom` (1/1 slots; region rarity 15, weight `1/15`) | `1` / `1` | `minecraft:stone`, `minecraft:andesite`, `minecraft:dirt` / `minecraft:blackstone`, `minecraft:basalt` |
 | `ocean/shore/beach` | `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `1` / `1` | `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, `minecraft:andesite` / `minecraft:basalt`, `minecraft:blackstone` |
-| `prismatics/shore` | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `1` / `1` | `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, and 42 more / `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, and 34 more |
+| `prismatics/shore` | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `prismatics` (1/1 slots; region rarity 20, weight `1/20`) | `1` / `1` | `minecraft:calcite`, `minecraft:diorite`, `minecraft:red_sand`, `minecraft:red_sandstone`, `minecraft:magenta_terracotta`, and 27 more / `minecraft:calcite`, `minecraft:diorite`, `minecraft:orange_terracotta`, `minecraft:red_sandstone`, `minecraft:magenta_terracotta`, and 24 more |
 | `savanna/shore/beach` | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `hot` (1/4 slots; region rarity 3, weight `1/3`) | `1` / `1` | `minecraft:sand`, `minecraft:grass_block`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, and 1 more / `minecraft:basalt`, `minecraft:blackstone` |
 | `swamp/shore/beach` | `swamp` (1/1 slots; region rarity 2, weight `1/2`) | `swamp` (1/1 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:coarse_dirt`, `minecraft:mud` / `minecraft:blackstone` |
 | `temperate/shore/beach` | `estranged` (1/2 slots; region rarity 1, weight `1/1`); `forests` (1/2 slots; region rarity 1, weight `1/1`); `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `estranged` (1/2 slots; region rarity 1, weight `1/1`); `forests` (1/2 slots; region rarity 1, weight `1/1`); `magnetics` (1/2 slots; region rarity 15, weight `1/15`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `1` / `1` | `minecraft:sand`, `minecraft:sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `temperate/shore/oak-beach` | `estranged` (1/2 slots; region rarity 1, weight `1/1`); `forests` (1/2 slots; region rarity 1, weight `1/1`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `estranged` (1/2 slots; region rarity 1, weight `1/1`); `forests` (1/2 slots; region rarity 1, weight `1/1`); `temperate` (1/3 slots; region rarity 1, weight `1/1`) | `1` / `1` | `minecraft:grass_block`, `minecraft:sand`, `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:stone`, and 1 more / `minecraft:blackstone`, `minecraft:basalt` |
 | `tropical/beach` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `tropical/beach-bamboo` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
-| `tropical/beach-charred` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:black_concrete_powder`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
+| `tropical/beach-charred` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:smooth_basalt`, `minecraft:blackstone`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `tropical/island-beach` | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `tropical` (1/4 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` / `minecraft:blackstone`, `minecraft:smooth_basalt` |
 | `tundra/shore/beach` | `terralost` (1/1 slots; region rarity 5, weight `1/5`); `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `terralost` (1/1 slots; region rarity 5, weight `1/5`); `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:sand`, `minecraft:dirt` / `minecraft:blackstone` |
 | `tundra/shore/beach-stone` | `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `tundra` (1/2 slots; region rarity 2, weight `1/2`) | `1` / `1` | `minecraft:stone`, `minecraft:andesite`, `minecraft:dirt` / `minecraft:blackstone`, `minecraft:basalt` |
@@ -47,7 +47,7 @@ Both packs use the same shoreline load keys, generator bands and recipes. Only t
 
 ### Fallen shore
 
-The shore of The Fallen Lands lies along its seas and also follows its rivers, ponds and lakes, because the region sets a shore biome width. Fingertips and single hands stand in the mud and gravel.
+The shore of The Fallen Lands lies along its seas and also follows its rivers, ponds and lakes, because the region sets a shore biome width. Rows of fingertips come out of the mud and gravel, and single bones lie between them.
 
 **`fallen/shore/fingertip-beach`: Fingertip Beach.** `plain` maps to `-4..2` relative to the dimension fluid height. Overworld uses `minecraft:gravel`, `minecraft:mud`, `minecraft:andesite`, `minecraft:moss_block`, `minecraft:coarse_dirt`, `minecraft:stone` and decorates with `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:leaf_litter`. Underworld uses `minecraft:blackstone`, `minecraft:gravel`, `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:basalt` without decorators.
 
@@ -89,7 +89,7 @@ This shoreline extends the rare Mushroom region's fungal identity instead of usi
 
 This one-slot shore belongs only to the Prismatic region and uses its own color-driven material treatment.
 
-**`prismatics/shore`: Prismatics Shore.** `plain` maps to `-3..4` relative to the dimension fluid height. Overworld uses `minecraft:white_concrete_powder`, `minecraft:orange_concrete_powder`, `minecraft:magenta_concrete_powder`, `minecraft:light_blue_concrete_powder`, `minecraft:yellow_concrete_powder`, `minecraft:lime_concrete_powder`, `minecraft:pink_concrete_powder`, `minecraft:gray_concrete_powder`, and 39 more and decorates with `minecraft:white_candle`, `minecraft:orange_candle`, `minecraft:magenta_candle`, `minecraft:light_blue_candle`, `minecraft:yellow_candle`, `minecraft:lime_candle`, `minecraft:pink_candle`, `minecraft:gray_candle`, and 8 more. Underworld uses `minecraft:quartz_block`, `minecraft:magma_block`, `minecraft:nether_wart_block`, `minecraft:warped_wart_block`, `minecraft:glowstone`, `minecraft:warped_nylium`, `minecraft:crimson_nylium`, `minecraft:polished_blackstone`, and 31 more and decorates with `minecraft:white_candle`, `minecraft:orange_candle`, `minecraft:magenta_candle`, `minecraft:light_blue_candle`, `minecraft:yellow_candle`, `minecraft:lime_candle`, `minecraft:pink_candle`, `minecraft:gray_candle`, and 8 more.
+**`prismatics/shore`: Prismatics Shore.** `plain` maps to `-3..4` relative to the dimension fluid height. Overworld uses `minecraft:calcite`, `minecraft:diorite`, `minecraft:red_sand`, `minecraft:red_sandstone`, `minecraft:magenta_terracotta`, `minecraft:amethyst_block`, `minecraft:clay`, `minecraft:packed_ice`, and 24 more. Underworld uses `minecraft:calcite`, `minecraft:diorite`, `minecraft:orange_terracotta`, `minecraft:red_sandstone`, `minecraft:magenta_terracotta`, `minecraft:amethyst_block`, `minecraft:clay`, `minecraft:packed_ice`, and 21 more.
 
 ### Swamp shore
 
@@ -105,7 +105,7 @@ All four are direct Tropical slots. Bamboo vegetation, charred black surfaces an
 
 **`tropical/beach-bamboo`: Tropical Beach Bamboo.** `plain` maps to `-5..1` relative to the dimension fluid height. Overworld uses `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` and decorates with `minecraft:bamboo`, `minecraft:bamboo_sapling`, `minecraft:leaf_litter`, `minecraft:sugar_cane`. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt` and decorates with `minecraft:basalt`, `minecraft:crimson_button`, `minecraft:polished_blackstone_button`.
 
-**`tropical/beach-charred`: Tropical Beach Charred.** `plain` maps to `-3..3` relative to the dimension fluid height. Overworld uses `minecraft:black_concrete_powder`, `minecraft:dirt`, `minecraft:smooth_sandstone` and decorates with `minecraft:dark_oak_button`, `minecraft:basalt`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral_fan`, `minecraft:dead_tube_coral_fan`, `minecraft:magma_block`. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt` and decorates with `minecraft:crimson_button`, `minecraft:basalt`, `minecraft:fire`, `minecraft:magma_block`.
+**`tropical/beach-charred`: Tropical Beach Charred.** `plain` maps to `-3..3` relative to the dimension fluid height. Overworld uses `minecraft:smooth_basalt`, `minecraft:blackstone`, `minecraft:dirt`, `minecraft:smooth_sandstone` and decorates with `minecraft:dark_oak_button`, `minecraft:basalt`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral_fan`, `minecraft:dead_tube_coral_fan`, `minecraft:magma_block`. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt` and decorates with `minecraft:crimson_button`, `minecraft:basalt`, `minecraft:fire`, `minecraft:magma_block`.
 
 **`tropical/island-beach`: Tropical Island Beach.** `plain` maps to `3..7` relative to the dimension fluid height. Overworld uses `minecraft:sand`, `minecraft:dirt`, `minecraft:smooth_sandstone` and decorates with `minecraft:sugar_cane`, `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral_fan`, `minecraft:dead_tube_coral_fan`, `minecraft:jungle_button`. Underworld uses `minecraft:blackstone`, `minecraft:smooth_basalt` and decorates with `minecraft:basalt`, `minecraft:fire`, `minecraft:polished_blackstone_button`, `minecraft:crimson_button`.
 
@@ -166,7 +166,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Biome | Kind | Recipes |
 |---|---|---|
-| `fallen/shore/fingertip-beach` | Hands and bones | `procedural/fallen/coast/`: `fingertips`, `small-hands`, `maimed-hand`, `limp-hand` |
+| `fallen/shore/fingertip-beach` | Hands and bones | `procedural/fallen/shore/fingertips`; `procedural/fallen/bones/finger-bones`, `procedural/fallen/bones/lone-rib` |
 | `frozen/shore/beach` | Rocks | `procedural/rocks/frost/pressure-ridge` |
 |  | Formations | `procedural/formations/ice/`: `iceberg`, `ice-fissure`, `ice-spiral`, `ice-overhang`, `ice-arch`, `crooked-ice-spire`, `snow-drift`, `ice-shard-fan` |
 |  | Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |

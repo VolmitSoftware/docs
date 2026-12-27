@@ -2,7 +2,7 @@
 title: "Carving Biomes"
 description: "Navigation for the built-in carving biomes across Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, carving"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -120,7 +120,7 @@ Overworld has 35 bounded features and Underworld has 36. The first seven use ord
 
 `drowned-windows` in Underworld holds the deepest fluid, nine blocks of lava. `last-oasis`, `stillwater-shelf` and `travertine-gardens` have shallow basins. Overworld fills these three with water and Underworld with lava. The fluid stands still within the gallery bounds and has no connection to the surface river network.
 
-Small decorators use `STATIC` scatter or `SIMPLEX` noise thresholds; a noise threshold is not a surface coverage percentage. Procedural objects use a per-chunk chance followed by `density` placement attempts. Surface support, free space and fluid requirements can prevent individual placements. Each room page lists its formation, fungus and crystal settings.
+Small decorators use `STATIC` scatter or `SIMPLEX` patches. With `SIMPLEX`, `chance` is a share of the noise and not a percentage of the surface. Procedural objects use a per-chunk chance followed by `density` placement attempts. Surface support, free space and fluid requirements can prevent individual placements. Each room page lists its formation, fungus and crystal settings.
 
 For a distant region, use `/iris goto cave last-oasis`. Use `/iris goto cave <feature-id> radius=8192 teleport=false` or `/iris goto cave <load-key> radius=8192 teleport=false` to locate an occupied point. See [Authored Subterrain Features](/iris/15b-subterrain-features).
 

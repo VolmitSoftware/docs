@@ -2,7 +2,7 @@
 title: "Biome Atlas — Calm Plains"
 description: "Iris biome atlas entry for temperate/calmplains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -72,7 +72,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Rocks | `procedural/rocks/meadow/boulder-nest`; `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/dolmen` |
+| Rocks | `procedural/rocks/meadow/boulder-nest`; `procedural/rocks/woodland/bare-rock` |
 | Saved models, Overworld | `trees/mixed/`: `pollup1` to `pollup13` |
 | Saved models, Underworld | `underworld/wastes/trees/mixed/`: `pollup1` to `pollup13` |
 

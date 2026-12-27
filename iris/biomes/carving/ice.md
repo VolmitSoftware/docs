@@ -2,7 +2,7 @@
 title: "Ice Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ice: seven child caves with frozen lakes, crevasses, icefalls and a buried hall"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -104,7 +104,7 @@ The children use `noise/ice/shallow`, which has the same density settings from Y
 
 Derivative `minecraft:ice_caves`; vanilla derivative `minecraft:ice_caves`. Primary cave palette: `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:calcite`, `minecraft:blue_ice`. Decorator blocks: `minecraft:snow`, `minecraft:icicle`, `minecraft:ice_crystal`. Registered biome: `overworld:ice_galleries`.
 
-Icicles, ice crystals, brittle ice, ice bricks and snow bricks are Minecraft 26.4 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table removes icicles and ice crystals and uses ice, packed ice, snow and quartz for the others.
+Icicles, ice crystals, brittle ice, ice bricks and snow bricks are Minecraft 26.4 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table removes icicles and ice crystals and uses ice, packed ice, snow and quartz for the others. The cave biome itself is `minecraft:dripstone_caves` there.
 
 Ten ore passes for coal, iron, copper, gold, redstone, lapis and diamond are limited to this family in Overworld. Underworld has no ore passes of its own for it.
 
@@ -114,7 +114,7 @@ Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand
 
 ## Ecology
 
-Overworld inherits the native `minecraft:ice_caves` spawn table and Underworld inherits `minecraft:soul_sand_valley`. In Underworld, `carving/ice/buried-hall` also uses the `carving/buried-hall` spawner for skeletons and endermen. It caps each chunk at three entities and allows one attempt per chunk every 40 seconds at light levels `0..7`. Minecraft controls population limits, light, placement and spawning conditions.
+Overworld inherits the native `minecraft:ice_caves` spawn table (`minecraft:dripstone_caves` before Minecraft 26.4) and Underworld inherits `minecraft:soul_sand_valley`. In Underworld, `carving/ice/buried-hall` also uses the `carving/buried-hall` spawner for skeletons and endermen. It caps each chunk at three entities and allows one attempt per chunk every 40 seconds at light levels `0..7`. Minecraft controls population limits, light, placement and spawning conditions.
 
 ## Colors
 

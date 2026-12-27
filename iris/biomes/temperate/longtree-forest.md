@@ -2,7 +2,7 @@
 title: "Biome Atlas — Long tree forest"
 description: "Iris biome atlas entry for temperate/longtree-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,11 +76,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `temperate/longtree-forest` | Trees | `procedural/trees/temperate/long-tree`, `procedural/trees/temperate/young-long-tree` |
 |  | Undergrowth | `procedural/undergrowth/temperate/mossy-log`, `procedural/undergrowth/temperate/bramble-thicket` |
 |  | Rocks | `procedural/rocks/woodland/boulder-nest`, `procedural/rocks/woodland/fieldstones` |
-|  | Remains | `procedural/remains/woodland-lean-to` |
 | `temperate/longtree-forest-extended` | Trees | `procedural/trees/temperate/long-tree`, `procedural/trees/temperate/young-long-tree` |
 |  | Undergrowth | `procedural/undergrowth/temperate/coppice-stool`, `procedural/undergrowth/temperate/windthrown-oak` |
 |  | Rocks | `procedural/rocks/woodland/split-boulder`, `procedural/rocks/woodland/outcrop` |
-|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 

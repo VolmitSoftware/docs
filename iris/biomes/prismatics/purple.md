@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Purple"
 description: "Iris biome atlas entry for prismatics/purple in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_purple`.
-- **Surface:** 2-4 blocks: `minecraft:purple_concrete_powder`; 1 block: `minecraft:purple_stained_glass`; 2-4 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_glazed_terracotta`; 1-3 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_stained_glass`. Wall palette: `minecraft:amethyst_block`, `minecraft:purple_stained_glass`.
-- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:purple_candle`.
+- **Surface:** 1 block: `minecraft:amethyst_block`, `minecraft:purple_terracotta`, `minecraft:grass_block`, `minecraft:mycelium`; 1-3 blocks: `minecraft:amethyst_block`, `minecraft:purple_terracotta`; 2-4 blocks: `minecraft:purple_terracotta`, `minecraft:smooth_basalt`; 2-4 blocks: `minecraft:amethyst_block`, `minecraft:purple_terracotta`. Wall palette: `minecraft:smooth_basalt`, `minecraft:purple_terracotta`, `minecraft:amethyst_block`, `minecraft:calcite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:allium`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:small_amethyst_bud`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_purple_8469ffce`.
-- **Surface:** 2-4 blocks: `minecraft:crying_obsidian`; 1 block: `minecraft:purple_stained_glass`; 2-4 blocks: `minecraft:amethyst_block`, `minecraft:crying_obsidian`; 1-2 blocks: `minecraft:purple_glazed_terracotta`; 1-3 blocks: `minecraft:amethyst_block`; 1-2 blocks: `minecraft:purple_stained_glass`. Wall palette: `minecraft:amethyst_block`, `minecraft:crying_obsidian`, `minecraft:purple_stained_glass`.
-- **Ground cover:** `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:small_amethyst_bud`, `minecraft:purple_candle`.
+- **Surface:** 1 block: `minecraft:amethyst_block`, `minecraft:purple_terracotta`, `minecraft:grass_block`, `minecraft:obsidian`; 1-3 blocks: `minecraft:amethyst_block`, `minecraft:purple_terracotta`; 2-4 blocks: `minecraft:purple_terracotta`, `minecraft:obsidian`; 2-4 blocks: `minecraft:amethyst_block`, `minecraft:purple_terracotta`. Wall palette: `minecraft:obsidian`, `minecraft:purple_terracotta`, `minecraft:amethyst_block`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:small_amethyst_bud`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B99CDB` | `#D0B7E3` | `#7D54AD` | `#362050` | `#A67EC8` | `#8C63BB` |
-| Underworld | `#171313` | `#4C3667` | `#AB2F0C` | `#552110` | `#635651` | `#6A605D` |
+| Overworld | `#B99CDB` | `#D0B7E3` | `#7D54AD` | `#362050` | `#A03CFF` | `#9A5CE0` |
+| Underworld | `#171313` | `#4C3667` | `#AB2F0C` | `#552110` | `#A03CFF` | `#9A5CE0` |
 
 ## Procedural objects
 

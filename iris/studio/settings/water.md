@@ -2,7 +2,7 @@
 title: "Settings: Rivers, ponds and lakes"
 description: "Rivers, ponds and lakes of a dimension"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -103,7 +103,7 @@ Used by [Water of the dimension: Tiers](#hydrology-tiers).
 | **Inset**<br>`inset`{#hydrologytier-inset} | Blocks the water surface sits below the ground it flows through. | Whole number, 0 to 16 | `1` |
 | **Cascades**<br>`cascades`{#hydrologytier-cascades} | Groups the drops of a run into step-pools: the drops within 2.5 to 5 channel widths, from 6 to 32 blocks, join into one step. A step that starts with a cascade is at most [`waterfallMinDrop`](#hydrologytier-waterfallMinDrop) plus 2 blocks, and that limit ends the group early on steep ground. A step that starts with a waterfall is that waterfall plus the small drops it gathers below it. When false, drops are spread into a gentler slope where the terrain allows, including the step where a channel joins lower water; drops that cannot be spread, such as a junction right below a pond outlet, stay as small cascades below the waterfall minimum. | `true` or `false` | `true` |
 | **Waterfall min drop**<br>`waterfallMinDrop`{#hydrologytier-waterfallMinDrop} | Smallest drop in blocks that becomes a waterfall. | Whole number, 2 to 64 | `6` |
-| **Step height**<br>`stepHeight`{#hydrologytier-stepHeight} | Smallest step in blocks between this tier's water surfaces. 2 keeps channel surfaces on every second height above the sea. 1 lets a channel fall one block at a time and works best with cascades false, which spreads drops into a gentle slope. Where a one-block step runs diagonally, a dry sill of bed blocks holds the upper water, since Minecraft would otherwise turn the water at its inner corners into sources and lift the pool below. Falls and plunge pools are unchanged. Ponds and lakes always use 2. A tier cannot use a larger step than the next larger tier. | Whole number, 1 to 2 | `2` |
+| **Step height**<br>`stepHeight`{#hydrologytier-stepHeight} | Smallest step in blocks between this tier's water surfaces. 2 keeps channel surfaces on every second height above the sea. 1 lets a channel fall one block at a time and works best with cascades false, which spreads drops into a gentle slope. Minecraft fills the inner corners of a one-block step with sources, so such a step runs straight along the block grid or in long stairs. Falls and plunge pools are unchanged. Ponds and lakes always use 2. A tier cannot use a larger step than the next larger tier. | Whole number, 1 to 2 | `2` |
 | **Bank band**<br>`bankBand`{#hydrologytier-bankBand} | Width in blocks of the band beside the water where the ground is reshaped into banks. 0 leaves the ground beside the channel as it is. | Whole number, 0 to 64 | `0` |
 | **Bank style**<br>`bankStyle`{#hydrologytier-bankStyle} | Shape of the banks inside the bank band. | `SMOOTH`, `LINEAR`, `CONCAVE`, `TERRACED` or `CLIFF`, see [what they do](#values-bankstyle) | `SMOOTH` |
 | **Width variation**<br>`widthVariation`{#hydrologytier-widthVariation} | How much the half-width swings along the channel, as a share of it: narrow runs and wide pools every 50 to 150 blocks. 0 keeps the width the catchment gives. | Number, 0 to 0.6 | `0` |
@@ -113,7 +113,7 @@ Used by [Water of the dimension: Tiers](#hydrology-tiers).
 | **Contour**<br>`contour`{#hydrologytier-contour} | How far the water spreads and the ground is lowered beside a channel with edge `CONTOUR`. | [Water that follows the ground](#hydrologycontour) | The defaults of [Water that follows the ground](#hydrologycontour) |
 | **Bed**<br>`bed`{#hydrologytier-bed} | The shape of the bed under the water. | [Bed of a channel](#hydrologybed) | The defaults of [Bed of a channel](#hydrologybed) |
 | **Cover cuts**<br>`coverCuts`{#hydrologytier-coverCuts} | Paints the ground this tier's channels cut away with the layers the uncut slope would have had, so a lowered bank keeps its grass instead of turning to the steep-slope layers the cut exposes. | `true` or `false` | `false` |
-| **Clean shores**<br>`cleanShores`{#hydrologytier-cleanShores} | Floods ground one block wide that stands between two sides of the same water beside this tier's channels, so a ragged shore leaves no lone pillars. | `true` or `false` | `false` |
+| **Clean shores**<br>`cleanShores`{#hydrologytier-cleanShores} | Floods ground one block wide that stands between two sides of the water beside this tier's channels, so a ragged shore leaves no thin strips. Single blocks in the water are flooded without it too. | `true` or `false` | `false` |
 | **Bars**<br>`bars`{#hydrologytier-bars} | Gravel bars on the inner bank of bends. Needs edge `CONTOUR`. | [Gravel bars](#hydrologybars) | The defaults of [Gravel bars](#hydrologybars) |
 | **Riverbed**<br>`riverbed`{#hydrologytier-riverbed} | A wide dry bed with narrower water and side arms winding through it. Needs edge `CONTOUR`. | [Dry riverbed](#hydrologyriverbed) | The defaults of [Dry riverbed](#hydrologyriverbed) |
 | **Rocks**<br>`rocks`{#hydrologytier-rocks} | Rock groups at the water's edge. Needs edge `CONTOUR`. | [Rocks in the water](#hydrologyrocks) | The defaults of [Rocks in the water](#hydrologyrocks) |
@@ -323,7 +323,7 @@ Used by [Ponds: Natural](#hydrologyponds-natural).
 
 ## Ponds that are dug {#pondseeded}
 
-Ponds cut into the terrain as bowls. On a slope the bowl spills downhill, so the pond sits perched above the ground below it.
+Ponds cut into the terrain as bowls. The shore follows the ground, and the water stands no higher than the lowest ground around it.
 
 Used by [Ponds: Seeded](#hydrologyponds-seeded).
 

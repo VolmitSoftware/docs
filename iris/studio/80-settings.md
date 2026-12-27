@@ -2,7 +2,7 @@
 title: "Iris Studio: All settings"
 description: "Every setting of every file in a pack, and how to read the lists"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -32,7 +32,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
 | [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Settings](/iris/studio/41-edit-settings) |
 | [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
-| [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 5 | [Structures](/iris/studio/63-structures) |
+| [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 6 | [Structures](/iris/studio/63-structures) |
 
 ## Parts that many files share {#shared}
 
@@ -42,14 +42,14 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 |---|---|---|
 | [Numbers, ranges and positions](/iris/studio/settings/values) | Small values that many files share | 19 |
 | [Noise and blending](/iris/studio/settings/noise) | Noise styles, ranges with noise, and how heights are blended | 20 |
-| [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 59 |
+| [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 60 |
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 115 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 72 |
-| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 207 |
-| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 183 |
+| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 208 |
+| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 255 |
 | [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 155 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
-| [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, sea inlets and sea caves | 43 |
+| [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, lava caves, sea inlets and sea caves | 56 |
 | [Water of a biome or region](/iris/studio/settings/water-policy) | How wet an area is, and which water it may have | 42 |
 | [Underground features](/iris/studio/settings/subterrain) | Galleries, geodes, lava tubes and sinkholes | 24 |
 | [Effects and commands](/iris/studio/settings/effects) | Sounds, particles, potion effects and commands | 40 |

@@ -1,8 +1,8 @@
 ---
 title: "Settings: Water below ground and at the coast"
-description: "Cave pools, springs, sea inlets and sea caves"
+description: "Cave pools, springs, lava caves, sea inlets and sea caves"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, water-underground"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,7 +14,7 @@ How it works in the world is on [Hydrology](/iris/36-rivers).
 
 ## Water at the coast and below ground {#hydrologyunderground}
 
-Sea inlets and grottos on the coast, pools on cave floors and springs in cave walls.
+Sea inlets and grottos on the coast, pools on cave floors, springs in cave walls and lava in deep caves.
 
 Used by [Water of the dimension: Underground](/iris/studio/settings/water#hydrology-underground).
 
@@ -25,6 +25,7 @@ Used by [Water of the dimension: Underground](/iris/studio/settings/water#hydrol
 | **Passages**<br>`passages`{#hydrologyunderground-passages} | Cave shape whose passages the dry tunnels of grottos lead into. Name a shape that the dimension lists as a cave, otherwise the tunnels end in rock. Empty leaves grottos without a way on. | Name of a file in [`caves`](/iris/studio/settings/caves) | Empty |
 | **Cave pools**<br>`cavePools`{#hydrologyunderground-cavePools} | Standing water on the floors of carved caves. | [Cave pools](#cavepools) | `{"fluid": "water"}` |
 | **Cave springs**<br>`caveSprings`{#hydrologyunderground-caveSprings} | Seep points in cave walls with one source block that the game's fluid physics spreads. | [Cave springs](#cavesprings) | `{"fluid": "lava"}` |
+| **Lava caves**<br>`lavaCaves`{#hydrologyunderground-lavaCaves} | Lava deep under the ground: lakes in carved caves, streams that run down the cave floor into them and falls out of cracks in the walls. | [Lava caves](#lavacaves) | `{"fluid": "lava"}` |
 
 ## Sea inlets {#seainlets}
 
@@ -99,3 +100,57 @@ Used by [Water at the coast and below ground: Cave springs](#hydrologyundergroun
 | **Enabled**<br>`enabled`{#cavesprings-enabled} | Places springs in cave walls. | `true` or `false` | `false` |
 | **Density**<br>`density`{#cavesprings-density} | How many places per chunk are tried for a spring. | Number, 0 to 2 | `0.05` |
 | **Min depth below surface**<br>`minDepthBelowSurface`{#cavesprings-minDepthBelowSurface} | Fewest blocks of ground kept between the surface and a spring, its opening and the cave it runs into. | Whole number, 0 to 256 | `16` |
+
+## Lava caves {#lavacaves}
+
+Lava in deep caves: lakes, streams that run down the cave floor into them, and falls out of the walls.
+
+Used by [Water at the coast and below ground: Lava caves](#hydrologyunderground-lavaCaves).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Fluid**<br>`fluid`{#lavacaves-fluid} | Name of the fluid profile of the lakes, streams and falls. | A name from `hydrology.fluids.name` | **Required.** Starts as `lava` |
+| **Enabled**<br>`enabled`{#lavacaves-enabled} | Fills hollows of deep caves with lava. | `true` or `false` | `false` |
+| **Spacing**<br>`spacing`{#lavacaves-spacing} | Size in blocks of the square cells of the site grid, in steps of 16. Each cell holds at most one place with lava. | Whole number, 128 to 4096 | `288` |
+| **Height**<br>`height`{#lavacaves-height} | World Y of the lake surfaces, written as \[min, max\]. Streams and falls start up to 30 blocks higher. Keep it well below the caves that hold water. | List of whole numbers, at least 2 | `[-244, -204]` |
+| **Area**<br>`area`{#lavacaves-area} | Surface of a lake in square blocks, written as \[min, max\]. | List of whole numbers, at least 2 | `[140, 1500]` |
+| **Flood chance**<br>`floodChance`{#lavacaves-floodChance} | Chance that a place floods the largest cave it finds, up to [`floodArea`](#lavacaves-floodArea). | Number, 0 to 1 | `0.2` |
+| **Flood area**<br>`floodArea`{#lavacaves-floodArea} | Largest surface of a flooded cave in square blocks. | Whole number, 24 to 12000 | `5000` |
+| **Streams**<br>`streams`{#lavacaves-streams} | Streams that run into a lake, written as \[min, max\]. A cave without a slope that leads down to the lake gets fewer. | List of whole numbers, at least 2 | `[1, 3]` |
+| **Falls**<br>`falls`{#lavacaves-falls} | Falls from the walls onto a lake, written as \[min, max\]. A cave without steep walls beside the lake gets fewer. | List of whole numbers, at least 2 | `[1, 3]` |
+| **Shore**<br>`shore`{#lavacaves-shore} | Solid blocks in patches on the floor and walls around the lava, on its banks and islands. They thin out into the rock of the cave. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | [Filled in](#lavacaves-shore-default) |
+| **Crust**<br>`crust`{#lavacaves-crust} | Solid blocks of the crust that drifts on a lake, and of the rock right beside the lava. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | [Filled in](#lavacaves-crust-default) |
+| **Crust cover**<br>`crustCover`{#lavacaves-crustCover} | Share of a lake under crust. It is thickest along the shore. | Number, 0 to 1 | `0.16` |
+
+**Shore** starts as:{#lavacaves-shore-default}
+
+```json
+"shore": {
+  "palette": [
+    {"block": "minecraft:tuff"},
+    {"block": "minecraft:basalt"},
+    {"block": "minecraft:blackstone"},
+    {"block": "minecraft:smooth_basalt"},
+    {"block": "minecraft:basalt"},
+    {"block": "minecraft:tuff"}
+  ],
+  "style": {"style": "SIMPLEX"},
+  "zoom": 0.09
+}
+```
+
+**Crust** starts as:{#lavacaves-crust-default}
+
+```json
+"crust": {
+  "palette": [
+    {"block": "minecraft:smooth_basalt"},
+    {"block": "minecraft:basalt"},
+    {"block": "minecraft:magma_block"},
+    {"block": "minecraft:blackstone"},
+    {"block": "minecraft:magma_block"}
+  ],
+  "style": {"style": "SIMPLEX"},
+  "zoom": 0.07
+}
+```

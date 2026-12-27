@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Plains"
 description: "Iris biome atlas entry for frozen/plains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,10 +73,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Kind | Recipes |
 |---|---|
 | Trees | `procedural/trees/frozen/spruce-island`, `procedural/trees/frozen/skirted-spruce` |
-| Rocks | `procedural/rocks/frost/boulder-nest`; `procedural/rocks/megalith/stone-man` |
+| Rocks | `procedural/rocks/frost/boulder-nest` |
 | Formations | `procedural/formations/ice/`: `iceberg`, `ice-fissure`, `ice-spiral`, `ice-overhang`, `ice-arch`, `crooked-ice-spire`, `snow-drift`, `ice-shard-fan` |
 | Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
-| Remains | `procedural/remains/snowed-grave`, `procedural/remains/snowbound-camp` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Settings: Placing objects"
 description: "Where trees, rocks and houses stand, and how they meet the ground"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, object-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -41,7 +41,7 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio
 | **Rotate towards slope**<br>`rotateTowardsSlope`{#objectplacement-rotateTowardsSlope} | Turns the front of the object downhill, to the nearest quarter. The lowest angle of the y axis is added, its highest angle and interval are not used. | `true` or `false` | `false` |
 | **Chance**<br>`chance`{#objectplacement-chance} | The chance for each chunk, from 0 to 1. For more than one object in a chunk set it to 1 and use density. | Number, 0 to 1 | `1` |
 | **Chance style**<br>`chanceStyle`{#objectplacement-chanceStyle} | Noise that the chance is multiplied by, so that objects gather in some places and get rare in others. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
-| **Separation**<br>`separation`{#objectplacement-separation} | The fewest blocks between two of these objects. When it is above 0, there is one try for each chunk, and density and [`densityStyle`](#objectplacement-densityStyle) do not count. | Whole number, 0 to 128 | `0` |
+| **Separation**<br>`separation`{#objectplacement-separation} | The fewest blocks between two of these objects, counted apart on the surface and in caves. When it is above 0, there is one try for each chunk, and density and [`densityStyle`](#objectplacement-densityStyle) do not count. | Whole number, 0 to 128 | `0` |
 | **Density**<br>`density`{#objectplacement-density} | How many to place in a chunk that passes the chance. It does not count when separation is set. | Whole number, 1 or more | `1` |
 | **Density style**<br>`densityStyle`{#objectplacement-densityStyle} | A range and a noise that decide how many to place in a chunk, instead of density. | [Range with noise](/iris/studio/settings/noise#styledrange) | Not set |
 | **Stilt settings**<br>`stiltSettings`{#objectplacement-stiltSettings} | How stilts look when mode is one of the stilt modes. | [Stilts](#stiltsettings) | Not set |
@@ -49,7 +49,7 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio
 | **Bore extend max Y**<br>`boreExtendMaxY`{#objectplacement-boreExtendMaxY} | How many blocks above the object bore clears as well. | Whole number, 0 to 64 | `0` |
 | **Markers**<br>`markers`{#objectplacement-markers} | Markers for blocks of this object, where mobs can spawn. | List. Each entry: [markers in an object](#objectmarker) | Empty |
 | **Bore extend min Y**<br>`boreExtendMinY`{#objectplacement-boreExtendMinY} | How many blocks below the object bore clears as well. | Whole number, -1 to 64 | `0` |
-| **Underwater**<br>`underwater`{#objectplacement-underwater} | Places the object on the bottom of the water instead of on its surface. | `true` or `false` | `false` |
+| **Underwater**<br>`underwater`{#objectplacement-underwater} | Places the object on the bottom of the water instead of on its surface. Parts that would reach out of the water, lie buried in a slope or hang over an edge are left out, and nothing is placed where that would be most of the object. `forcePlace` allows what stands out of the water on purpose. | `true` or `false` | `false` |
 | **Carving support**<br>`carvingSupport`{#objectplacement-carvingSupport} | Whether the object stands on the ground, in caves or both. | `SURFACE_ONLY`, `CARVING_ONLY` or `ANYWHERE`, see [what they do](#values-carvingmode) | `SURFACE_ONLY` |
 | **Surface support buffer**<br>`surfaceSupportBuffer`{#objectplacement-surfaceSupportBuffer} | How many blocks around the foot of the object have to be solid ground. 0 only checks the foot itself. | Whole number, 0 to 16 | `2` |
 | **Surface support depth**<br>`surfaceSupportDepth`{#objectplacement-surfaceSupportDepth} | How many blocks thick the ground below the foot of the object has to be. | Whole number, 1 to 16 | `2` |
@@ -61,7 +61,7 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio
 | **Headroom**<br>`headroom`{#objectplacement-headroom} | How high a cave has to be at the spot. It only counts in caves. | [Room above the floor](/iris/studio/settings/surface#headroom) | The defaults of [Room above the floor](/iris/studio/settings/surface#headroom) |
 | **Heightmap**<br>`heightmap`{#objectplacement-heightmap} | Noise that takes the place of the height of the ground for this object. | [Noise layer](/iris/studio/settings/generators#noisegenerator) | Not set |
 | **Smart bore**<br>`smartBore`{#objectplacement-smartBore} | Finds the rooms and pockets inside the object and fills them with air, so that no tree or rock ends up inside a house. | `true` or `false` | `false` |
-| **Waterloggable**<br>`waterloggable`{#objectplacement-waterloggable} | Fills blocks that can hold water, such as fences and slabs, when they are placed under water. | `true` or `false` | `false` |
+| **Waterloggable**<br>`waterloggable`{#objectplacement-waterloggable} | Fills what the object empties in water with that water instead of air. Blocks that can hold water, such as fences and slabs, always hold the water they stand in. | `true` or `false` | `false` |
 | **Onwater**<br>`onwater`{#objectplacement-onwater} | Places the object on the surface of the water, such as a boat. | `true` or `false` | `false` |
 | **Meld**<br>`meld`{#objectplacement-meld} | Places only the blocks of the object that fall into solid ground. This takes a lot of work. | `true` or `false` | `false` |
 | **From bottom**<br>`fromBottom`{#objectplacement-fromBottom} | Counts the place of the object from the bottom of the world up. | `true` or `false` | `false` |

@@ -2,7 +2,7 @@
 title: "Biomes"
 description: "Iris documentation: Biomes"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -211,7 +211,7 @@ Raise the child `rarity` to shrink its share. Raise `childShrinkFactor` to break
 
 On Fabric, Forge, and NeoForge, any of these fields can name a mod biome, such as `examplemod:amber_forest`. See [48 - Mod Worldgen](/iris/48-mod-worldgen) for finding mod biome keys and adopting them.
 
-A `derivative`, `vanillaDerivative`, or scatter entry naming a biome the running Minecraft does not have is handled by the version content gate: a missing `derivative` excludes the biome, while a missing `vanillaDerivative` or scatter entry is dropped and the biome keeps generating. See [When a biome uses content this version does not have](#when-a-biome-uses-content-this-version-does-not-have).
+A `derivative`, `vanillaDerivative`, or scatter entry can name a biome that the running Minecraft does not have. For a `derivative` or `vanillaDerivative` of a later version Iris uses an older biome, see [When a biome uses content this version does not have](#when-a-biome-uses-content-this-version-does-not-have). Any other missing `derivative` excludes the biome. A missing scatter entry, and any other missing `vanillaDerivative`, is dropped and the biome keeps generating.
 
 **Setting only `biomeSkyScatter` changes what players see; setting only `biomeScatter` may not.** Where a 3D biome source is supplied, positions below the terrain surface resolve through the cave biome and `biomeScatter` and positions above through `biomeSkyScatter`. Where Iris writes biomes into the chunk itself, one biome is written for the whole column using the sky resolution.
 
@@ -386,8 +386,9 @@ A pack authored on a newer Minecraft can name blocks, entities, and vanilla biom
 |-----------------|---------------------|
 | A block of Minecraft in `layers`, `slab`/`wall` palettes, a decorator palette, a deposit, or any other block field on the biome | The biome is excluded. It does not generate on that version and is removed from every region land, sea, shore, and cave pool that listed it, and from `children`, `floatingChildBiomes`, carving entries, and `hydrologyPolicy.shoreBiomes`. A dimension `subterrainFeatures` entry that names it as `biome` is dropped; one that names it as `childBiome` uses its `biome` instead |
 | A block of a mod or plugin in one of those fields | The block leaves its palette and the other blocks stay. A layer, decorator or deposit without a block left is dropped, and the biome keeps generating. A biome that loses all of its layers shows the `rockPalette` of the dimension |
-| `derivative` | The biome is excluded, exactly as for a missing block of Minecraft. `derivative` has no fallback of its own |
-| `vanillaDerivative` | The entry is dropped. Structure eligibility falls back to `derivative` and the biome keeps generating |
+| `derivative` or `vanillaDerivative`, a biome of a later Minecraft version | The biome keeps generating with an older biome in its place: `dark_forest` for `pale_garden`, `dripstone_caves` for `sulfur_caves` and `ice_caves`, `birch_forest` for `dappled_forest`. Its mobs and sounds are those of the older biome. `/iris pack compat` lists it as substituted |
+| `derivative`, any other biome | The biome is excluded, exactly as for a missing block of Minecraft |
+| `vanillaDerivative`, any other biome | The entry is dropped. Structure eligibility falls back to `derivative` and the biome keeps generating |
 | A `biomeScatter` or `biomeSkyScatter` entry | That entry is dropped from the list. Remaining entries still disperse; an emptied list falls through to `biomeScatter`, then to `derivative` |
 | An entity in a `customDerivitives` spawn | The spawn is dropped before the custom-biome datapack JSON is written, so the datapack stays loadable and the custom biome keeps generating |
 | The `ambientParticle` of a `customDerivitives` entry | The custom biome has no ambient particle and keeps generating |
@@ -457,15 +458,19 @@ A floating target does not need to be listed in a region. Iris registers every b
 | Field | Default | What it does |
 |-------|---------|--------------|
 | `inheritDecorators` | `true` | Apply the target biome decorators to the island top only where an actual solid supporting block remains. |
-| `inheritObjects` | `true` | Allow the target biome surface objects on the island top. |
+| `inheritObjects` | `true` | Place on the island top what the target biome places on its surface, from `objects` and from `proceduralObjects.recipes`. |
 | `objectShrinkFactor` | `1` (0.01-1) | Uniform scale for inherited, extra and free-floating objects. Drop it to about `0.5` so full-size trees do not dwarf a small island. |
-| `extraObjects` | `[]` | Extra placements anchored to the island top. |
-| `floatingObjects` | `[]` | Placements generated independently in mid-air, forced to floating placement mode. |
-| `topObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` ignores `topObjectOverrides`. `MERGE` appends them after the inherited set. `REPLACE` uses only the overrides. |
+| `extraObjects` | `[]` | Extra placements on the island top, whatever `topObjectMode` says. |
+| `floatingObjects` | `[]` | Placements that float in the air above or below the island. `translate.y` sets their height, see [the example](#objects-in-the-air). |
+| `topObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` ignores `topObjectOverrides`. `MERGE` places them after the inherited objects and recipes. `REPLACE` places only the overrides. |
 | `topObjectOverrides` | `[]` | Consumed according to `topObjectMode`. |
 | `bottomObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` behave identically because there is no inherited bottom set. |
-| `bottomObjectOverrides` | `[]` | Placements flipped 180 degrees around X and set flush against the lowest solid face. Directional blocks (stairs, doors, slabs) will not survive the flip. Use logs, leaves, stone, ice or glass. |
+| `bottomObjectOverrides` | `[]` | Placements flipped 180 degrees around X, turned to a random side and set flush against the lowest solid face. Directional blocks (stairs, doors, slabs) will not survive the flip. Use logs, leaves, stone, ice or glass. |
 | `color` | `null` | Color on the maps of Iris Studio. |
+
+The fields for chance, density, `separation`, `scale` and `mirror` work on an island as they do on the ground. `chance` is rolled once per chunk. `separation` holds between all islands of the dimension, apart for the top, the underside and `floatingObjects`, but not between an island and the ground below it.
+
+An object on the top stands upright on its lowest layer and is not turned. Every solid column of it, the crown included, needs island below it, and the height of the island may differ there by at most 4 blocks from the spot it stands on. Otherwise Iris leaves the object out. Lower `objectShrinkFactor` when a small island stays bare. On the top and on the underside, `rotation`, `translate`, `slopeCondition`, `clamp` and the collision lists do not count.
 
 A [ground filter](/iris/20-object-placement#ground-filter) on an island object checks the island's own blocks: the top block for top objects, including `extraObjects`, and the underside block for `bottomObjectOverrides`. `floatingObjects` have no ground and ignore it.
 
@@ -484,6 +489,22 @@ A [ground filter](/iris/20-object-placement#ground-filter) on an island object c
     "objectShrinkFactor": 0.6,
     "inheritDecorators": true,
     "inheritObjects": true
+  }]
+}
+```
+
+#### Objects in the air
+
+`floatingObjects` always use the [mode `FLOATING`](/iris/20-object-placement#mode-values), whatever `mode` the placement names. `translate.y` is the height of the lowest block, counted from the bottom of the world and not from the island. Without it, the object lies at the bottom of the world.
+
+In a dimension that starts at Y -64, this field of the island puts a small rock between Y 266 and Y 286, in about a third of the chunks the island covers:
+
+```json
+{
+  "floatingObjects": [{
+    "place": ["islands/small-rock"],
+    "chance": 0.3,
+    "translate": { "y": 330, "yRandom": 20 }
   }]
 }
 ```

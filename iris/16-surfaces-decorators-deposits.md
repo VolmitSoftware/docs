@@ -2,7 +2,7 @@
 title: "Surfaces, Decorators & Deposits"
 description: "Iris documentation: Surfaces, Decorators & Deposits"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -201,10 +201,12 @@ For the same world seed, pack, and Iris build, `style`, `variance`, and `heightV
 
 Decorators are bucketed by `partOf`. Each bucket is evaluated independently per column. Within a bucket:
 
-1. Every decorator noise field is sampled at that column. It passes when `noise(x/zoom, z/zoom)` fitted to 0..1 is at or below `chance`.
-2. Among all decorators that passed, **exactly one** is chosen, uniformly, seeded per column.
+1. Every decorator reads its noise at that column and decides whether it wants to grow there. `STATIC` decides each block on its own. Any other style makes patches: plants stand closest where the noise is lowest, thin out toward the edge of the patch, and a few grow on their own between the patches. `patchFill` sets how close they stand in the middle. An expression or an image map is followed exactly, and the column passes when its value is at or below `chance`.
+2. Among all decorators that want the column, **exactly one** is chosen, uniformly, seeded per column.
 
-So `chance` is a share of the noise field, not an independent probability. Two decorators in the same bucket compete rather than stacking. Ten flower decorators at `chance: 0.1` do not carpet the ground. They subdivide roughly the same 10% of columns between them. Give distinct plants distinct `style` fields when you want them in visibly different patches.
+`chance` is the share of the ground a decorator takes. With `STATIC` it is the chance of every block. With any other style it is the share of that style's noise at or below the value, so it depends on the style: `SIMPLEX` at `0.3` takes about 14% of the ground, at `0.24` about 5%, and at `0.18` or below almost none. `patchFill` and `zoom` do not change how much ground is taken.
+
+Two decorators in the same bucket compete rather than stacking. Decorators with the same style, zoom and number of palette entries (weights counted) also read the same noise, so their patches lie in the same places and they share the columns there. Give plants a `zoom` or `style` of their own when they should stand in different places.
 
 ### Where the block lands
 
@@ -222,21 +224,24 @@ Stacked weeping and twisting vines use the matching `_plant` state for their bod
 
 | Field | Type | Default | What it does |
 |-------|------|---------|--------------|
-| `chance` | double 0..1 | `0.1` | Fraction of the noise field that qualifies |
+| `chance` | double 0..1 | `0.1` | Share of the ground this decorator takes: the chance of every block with `STATIC`, otherwise the share of the noise at or below this value |
 | `palette` | block-entry array | grass | Blocks to place. Pack validation requires the field and at least one entry. An empty snippet places nothing |
 | `topPalette` | block-entry array | `[]` | Used for the upper part of a stack, such as bamboo tips or cactus flowers. Multiple entries use `variance` even when `palette` contains one block. Empty falls back to `palette` |
 | `topThreshold` | double 0.01..1 | `1` | Normalized stack position where `topPalette` takes over. `0.8` gives a tip roughly a fifth of the stack tall |
-| `style` | generator style | `STATIC` | The field that gates `chance`. `STATIC` gives even scatter. Wispy or cellular styles give meadows and bare patches |
+| `style` | generator style | `STATIC` | Where the decorator grows. `STATIC` scatters it evenly. Every other style gathers it in loose patches, and its `zoom` sets their size |
+| `patchFill` | double 0.01..1 | `0.3` | How much of the ground is covered in the middle of a patch. Lower values spread the same plants over wider, thinner patches. `1` fills the middle completely, as for snow. A chance too high for the patches spreads the rest over all ground, and `patchFill` is then the difference between the thickest and the thinnest places. No effect with `STATIC`, an expression or an image map |
 | `variance` | generator style | `STATIC` | Chooses between palette entries once a column has passed. Scattered variance mixes flowers per block. Wispy variance gives single-species drifts |
 | `heightVariance` | generator style | `STATIC` | Shapes stack height across the terrain when `stackMin` and `stackMax` differ |
 | `stackMin` / `stackMax` | int 1..2032 | `1` / `1` | Inclusive stack-height range in blocks. `1..4` produces stacks from 1 to 4 blocks tall |
 | `scaleStack` | boolean | `false` | Reinterprets `stackMin`/`stackMax` as a percentage of the available vertical space instead of a block count. Meant for cave stalagmites that should scale with cavern height |
 | `absoluteMaxStack` | int | `30` | Hard cap when `scaleStack` is on, including shoreline stacks |
 | `partOf` | decoration part | `NONE` | Which pass places this decorator. See the table below |
-| `forcePlace` | boolean | `false` | Ignores the sturdy-surface test, the slope clip, the whitelist, and the blacklist |
-| `forceBlock` | block entry | `null` | Replaces the surface block before placing. Implies `forcePlace` |
+| `forcePlace` | boolean | `false` | Ignores the sturdy-surface test, the slope clip, the whitelist, and the blacklist. A `WALL` decorator still needs a full wall block |
+| `forceBlock` | block entry | `null` | Replaces the surface block before placing. Implies `forcePlace`. No effect on `WALL` decorators |
 | `whitelist` / `blacklist` | block-entry array | `null` | Allow/deny lists matched against the surface block. Omit rather than empty |
-| `slopeCondition` | slope condition | 0..10 | Rejects columns outside the slope range. Not applied on the sea-surface or ceiling passes |
+| `slopeCondition` | slope condition | 0..10 | Rejects columns outside the slope range. Not applied on the sea-surface, ceiling or wall passes |
+| `headroom` | `min` and `max`, 1..256 | `1` / `256` | How high a cave must be at that spot, in open blocks from floor to ceiling. Water and lava count as open, so a pool is measured from its bed. `256` as `max` means no upper limit. Counts for floors, ceilings and walls of caves only |
+| `wallBand` | wall band | whole wall | The part of the wall a `WALL` decorator grows on. See [Cave walls](#cave-walls) |
 
 ### Decoration parts
 
@@ -247,24 +252,53 @@ Stacked weeping and twisting vines use the matching `_plant` state for their bod
 | `SEA_SURFACE` | The floor must be inside the world, below the local fluid level and connected to the water directly above it. Places at local head `+ 1`, so lily pads sit on oceans, at river mouths and on sea inlets. Biome decorators skip river, pond, cascade and waterfall columns; plants there come from the hydrology decorator lists ([36 - Hydrology](/iris/36-rivers#water-plants)) |
 | `SEA_FLOOR` | Requires a continuous water column from the seafloor to the local fluid level. Replaces the first water block above the seafloor. Use it for kelp, seagrass, and coral fans |
 | `CEILING` | Applied by the carve modifier at cave and overhang ceilings, stacking downward |
+| `WALL` | Applied by the carve modifier on the side faces of caves, after floors and ceilings. Pillars and the walls of authored rooms count too. See [Cave walls](#cave-walls) |
 
-### Examples
+### Cave walls
 
-Flower scatter with patchy dispersion:
+A decorator with `partOf` `WALL` belongs in a cave biome. Every open block beside a full wall block is one spot. `chance` counts for each spot, so a high wall gets more plants than a low one. The noise of `style` is read with the height, so patches also have an upper and a lower edge.
+
+- Vines, glow lichen and other multi-face blocks cling to every wall beside them.
+- Blocks with a `facing`, such as wall fans, buttons and ladders, turn their back to the wall. Stairs lean against it.
+- Chains and other thin blocks with an `axis` point out of the wall.
+- Full blocks, leaves and slabs go in as written.
+- Two-block plants, spikes, carpets, falling blocks and others that no wall can hold do not grow there. Iris names such a block once in the log.
+
+`whitelist` and `blacklist` are matched against the wall block. Under water only water plants, living corals and blocks written with `waterlogged=true` grow, and those grow nowhere else.
+
+With a `stackMax` above 1, the stack starts at its spot and runs down as long as there is wall beside it. `topPalette` then gives the lower end.
+
+`wallBand` limits the height on the wall. A spot has to meet all four fields:
+
+| Field | Type | Default | What it does |
+|-------|------|---------|--------------|
+| `from` / `to` | double 0..1 | `0` / `1` | Where the band starts and ends, from 0 at the cave floor to 1 at the ceiling |
+| `floorGap` | int 0..256 | `0` | Blocks above the cave floor that stay clear |
+| `ceilingGap` | int 0..256 | `0` | Blocks below the cave ceiling that stay clear |
+
+Vines on the upper two thirds of the walls, only where the cave is at least 7 blocks high:
 
 ```json
 {
-  "chance": 0.2,
-  "variance": {
-    "style": "CELLULAR",
-    "zoom": 0.25,
-    "fracture": { "style": "SIMPLEX", "zoom": 0.2, "multiplier": 10 }
-  },
-  "style": {
-    "style": "SIMPLEX",
-    "zoom": 0.2,
-    "fracture": { "style": "STATIC", "multiplier": 8 }
-  },
+  "partOf": "WALL",
+  "chance": 0.05,
+  "stackMin": 2,
+  "stackMax": 6,
+  "headroom": { "min": 7 },
+  "wallBand": { "from": 0.33, "ceilingGap": 1 },
+  "palette": [{ "block": "minecraft:vine" }]
+}
+```
+
+### Examples
+
+Loose groups of flowers on about 5% of the ground, with a quarter of the blocks covered in the middle of a group:
+
+```json
+{
+  "chance": 0.24,
+  "style": { "style": "SIMPLEX", "zoom": 0.75 },
+  "patchFill": 0.25,
   "palette": [
     { "block": "minecraft:dandelion" },
     { "block": "minecraft:poppy" }
@@ -272,38 +306,42 @@ Flower scatter with patchy dispersion:
 }
 ```
 
-Shore cane, 2 to 5 blocks tall:
+Grass on about 40% of the ground, thicker in some places than in others:
+
+```json
+{
+  "chance": 0.45,
+  "style": { "style": "SIMPLEX", "zoom": 1.1 },
+  "patchFill": 0.4,
+  "palette": [{ "block": "minecraft:short_grass" }]
+}
+```
+
+Groups of shore cane, 1 to 4 blocks tall:
 
 ```json
 {
   "partOf": "SHORE_LINE",
-  "chance": 0.18,
+  "chance": 0.25,
   "stackMin": 1,
   "stackMax": 4,
   "palette": [{ "block": "minecraft:sugar_cane" }],
-  "style": { "style": "NOWHERE", "zoom": 0.65 }
+  "style": { "style": "SIMPLEX", "zoom": 0.6 }
 }
 ```
 
-A reusable snippet at `snippet/decorator/bush.json`, using an air-weighted palette to thin the result without lowering `chance`:
+A reusable snippet at `snippet/decorator/bush.json`, for a few bushes on about 1% of the ground:
 
 ```json
 {
-  "chance": 0.03,
-  "style": {
-    "style": "SIMPLEX",
-    "zoom": 1.25,
-    "exponent": 2.5
-  },
+  "chance": 0.185,
+  "style": { "style": "SIMPLEX", "zoom": 0.95 },
   "slopeCondition": { "maximumSlope": 5 },
-  "palette": [
-    { "block": "minecraft:bush", "weight": 1 },
-    { "block": "minecraft:air", "weight": 4 }
-  ]
+  "palette": [{ "block": "minecraft:bush" }]
 }
 ```
 
-An air entry leaves the selected column empty. Use its weight to make a decorator sparse within its patches.
+To make a decorator sparse, lower `chance` or `patchFill`. An air entry in the palette leaves the selected column empty, and no other decorator takes it.
 
 ### Decoration inside authored rooms
 

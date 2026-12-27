@@ -62,9 +62,10 @@ An Iris structure is a file in `structures/` with a `layout`. The layout describ
 |---|---|---|
 | `layout` | required | The rules the structure is built from. It holds one of `town`, `compound`, `site`, `dungeon` or `assembly` |
 | `maxSizeChunks` | `8` | How far the structure may reach from its start, in chunks, from 1 to 32 |
+| `family` | the name of its folder | What the structure looks like at a glance. Iris keeps structures of one family [apart](#structures-that-look-alike) |
 | `loot` | none | Loot tables for the containers in the structure |
 | `edit` | none | Block replacements for every object of the structure, with the same fields as [`edit` on an object placement](/iris/20-object-placement) |
-| `standsInFor` | none | Vanilla or datapack structures, by key. Eyes of ender, explorer maps and `/locate structure` that look for one of them [lead here](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) |
+| `standsInFor` | none | Vanilla or datapack structures, by key. Eyes of ender, explorer maps and `/locate structure` that look for one of them [lead here](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures), and the game [spawns the mobs of the original](/iris/22-native-structures-datapacks#what-the-game-does-there) there |
 
 The [guides for procedural content](/iris/procedural) build a village, a castle and a dungeon step by step. [21c - Generated Structures](/iris/21c-generated-structures) has complete examples and every layout setting. Iris Studio has a [form for them](/iris/studio/63b-generated-structures).
 
@@ -161,7 +162,7 @@ The `structures[]` list on a dimension, a region or a biome says where structure
 
 | Field | Default | What it does |
 |---|---|---|
-| `structures` | none | Iris structures to choose from. Iris picks one at random, each equally often |
+| `structures` | none | Iris structures to choose from. Each start takes a random one that has no look-alike near it, see [below](#structures-that-look-alike) |
 | `nativeStructures` | none | Registered structures to choose from, see [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#place-a-native-structure-yourself). A placement has either `structures` or `nativeStructures` |
 | `placementId` | none | A name for the placement, see [below](#one-grid-for-several-biomes) |
 | `distribution` | `RANDOM_SPREAD` | How starts are spread, see the next table |
@@ -182,17 +183,37 @@ Iris looks up the biome and region at the center of the start chunk.
 
 | `distribution` | Fields and defaults | Result |
 |---|---|---|
-| `RANDOM_SPREAD` | `spacing` 32, `separation` 8, `salt` 165745296 | One try per grid cell of `spacing` chunks. Starts keep at least `separation` chunks between them. `separation` must be smaller than `spacing`, and `spacing` goes up to 4096 |
+| `RANDOM_SPREAD` | `spacing` 32, `separation` 8, `salt` 165745296 | One start per grid cell of `spacing` chunks. Where the land has no place for an Iris structure, Iris [tries other spots](#when-the-land-has-no-place) of the cell. Starts keep at least `separation` chunks between them. `separation` must be smaller than `spacing`, and `spacing` goes up to 4096 |
 | `DENSITY` | `density` 0.02 | A chance from 0 to 1 for every chunk |
 | `CONCENTRIC_RINGS` | `ringCount` 128, `ringDistance` 32, `ringSpread` 3 | Rings around the world center, like vanilla strongholds: `ringCount` starts in all, `ringSpread` on each ring, `ringDistance` chunks from ring to ring |
 
 Give placements with the same `spacing` a different `salt`. Otherwise their structures land in the same chunks.
+
+### When the land has no place
+
+A slope, a river, a lake or a larger structure can be in the way. Iris then tries up to 17 other spots of the same cell, level ones first. None is farther away than 10 chunks or a quarter of the `spacing`, whichever is more. The first spot that suits is taken, and a cell never gets a second structure. The last eight spots try two other structures of the list, one of the same family first if there is one.
+
+A cell stays empty when no spot suits, or when its first spot lies in the sea or in land without a placement on this grid. At a border the structure may stand on the other side if the list there has it too. So `spacing` tells you quite exactly how many structures a player will meet. Native structures, `DENSITY` and `CONCENTRIC_RINGS` have a single spot.
 
 ### One grid for several biomes
 
 Without a `placementId`, Iris derives the identity of a placement from its settings. Two placements with the same settings and structures then collide, and the pack does not load. Give each its own `placementId`.
 
 Placements of Iris structures in different biomes and regions may share one `placementId`. They then share one grid, so their starts keep their distance across borders. A biome's placement replaces the one of its region, and the region's replaces the one of the dimension. In a cave, the placement of the cave biome comes before that of the biome on the surface. Shared placements need the same distribution, `spacing`, `separation`, `density`, ring settings and `salt`. One file cannot use an id twice.
+
+### Structures that look alike
+
+Iris spreads structures that look alike, so that you don't walk from one ruin to the next. Every structure belongs to a family: the folder its file lies in. `structures/hamlet/fishing-hamlet.json` and `structures/hamlet/hill-hamlet.json` are both a `hamlet`.
+
+A start looks around it, two cells of its own grid in every direction. With a `spacing` of 12 that is 24 chunks. It takes a random structure of its list whose family has no start there, on whatever grid and in whatever region or biome. When every family of the list is near already, it takes the one that is farthest away. A start is never left out because of this.
+
+There is nothing to switch on. What helps is the list:
+
+- Give it structures of several families. With a single one, the start has nothing to choose from. Eight to twelve are enough for a small `spacing`, where many starts lie close together.
+- Set `family` on a structure that looks like those of another folder. A palisade with a few houses inside can have `"family": "fort"`.
+- Placements with a wider `spacing` choose first, so rare structures get the place they want and common ones go around them.
+
+Native structures have no family. For a distance in blocks between large structures, set `apart` in their [layout](/iris/21c-generated-structures#settings-for-every-layout).
 
 ### Terrain around a structure
 

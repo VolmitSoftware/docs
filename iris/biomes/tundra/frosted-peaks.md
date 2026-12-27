@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frosted Peaks"
 description: "Iris biome atlas entry for tundra/frosted-peaks in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:old_growth_spruce_taiga`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tundra_frosted_peaks`.
-- **Surface:** 1 block at slope 0.1-1.65: `minecraft:snow_block`; 2-4 blocks at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 blocks at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:gray_concrete_powder`, `minecraft:gravel`; 2-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:basalt`.
+- **Surface:** 1 block at slope 0.1-1.65: `minecraft:snow_block`; 2-4 blocks at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 blocks at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:tuff`, `minecraft:gravel`; 2-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`, `minecraft:basalt`.
 - **Ground cover:** `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:fern`, `minecraft:dead_bush`, `minecraft:icicle`.
 
 ## Underworld treatment
@@ -74,7 +74,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Biome | Kind | Recipes |
 |---|---|---|
 | `tundra/frosted-peaks` | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/outcrop` |
-|  | Remains | `procedural/remains/snowed-cairn` |
 | `tundra/frosted-peaks-extended` | Rocks | `procedural/rocks/frost/erratic`, `procedural/rocks/frost/pressure-ridge` |
 |  | Ground | `procedural/ground/scree` |
 
@@ -87,7 +86,7 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `alpine` (33..350); combined authored contribution `33..350` blocks relative to fluid height.
 
-- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block at slope 0.1-1.65: `minecraft:snow_block`; 2-4 blocks at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 blocks at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:gray_concrete_powder`, `minecraft:gravel`; 2-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:ice_crystal`, `minecraft:dead_bush`, `minecraft:icicle`.
+- **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block at slope 0.1-1.65: `minecraft:snow_block`; 2-4 blocks at slope 3.95-6: `minecraft:diorite`, `minecraft:stone`; 2-4 blocks at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:stone`, `minecraft:tuff`, `minecraft:gravel`; 2-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:short_dry_grass`, `minecraft:ice_crystal`, `minecraft:dead_bush`, `minecraft:icicle`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block at slope 0.1-1.65: `minecraft:soul_soil`; 2-4 blocks at slope 3.95-6: `minecraft:quartz_block`, `minecraft:basalt`; 2-4 blocks at slope >= 2.5: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:polished_blackstone`, `minecraft:soul_sand`; 2-18 blocks: `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:bone_block`, `minecraft:soul_fire`.
 
 ## Floating variants

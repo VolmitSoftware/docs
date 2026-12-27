@@ -115,7 +115,7 @@ Minimal entry:
 
 For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/giant-baobab#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
 
-Named recipes also work in `proceduralObjects.recipes` for biome and region scatter. That list ignores `separation` and `chanceStyle`, and saplings and `/iris goto object` do not look in it. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
+Named recipes also work in `proceduralObjects.recipes` of a biome or region. That list is placed after `objects` and takes the same fields. `/iris goto object` and saplings look in both. The command also finds objects on floating islands and in the upper dimension, and the `loot` of such a placement fills its chests. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
 
 ## 2. How often does it spawn?
 
@@ -135,7 +135,7 @@ Each of the `density` attempts independently picks a random object out of `place
 
 `place` is an unweighted, uniform pick. To bias one object, list its key more than once or split the entry in two. A key that does not resolve costs the attempt and logs `Couldn't find Object: <key>` once per lookup.
 
-Surface entries without `chanceStyle` or positive `separation` add uniform `+/- 0.005` jitter to `chance` before rolling. Cave entries roll the raw value. Two consequences, each worth about one chunk in eight hundred: `chance: 1` occasionally fails, and `chance: 0` occasionally succeeds. Omit an entry to disable it. Do not set it to zero.
+`chance: 1` runs in every chunk and `chance: 0` in none.
 
 `densityStyle` replaces `density` with a noise-driven count, so density varies across the world instead of being flat:
 
@@ -149,7 +149,7 @@ Always set `min` and `max`. The class defaults are 16 and 32. A bare `"densitySt
 
 ### Clusters and spacing
 
-To group a surface object into patches, add `chanceStyle` to its biome or region entry. To keep nearby chunks from choosing origins too close together, set `separation` in blocks. Either field works independently.
+To group an object into patches, add `chanceStyle` to its biome or region entry. To keep nearby chunks from choosing origins too close together, set `separation` in blocks. Both work in `objects` and in `proceduralObjects.recipes`, on the surface and in caves, and each works without the other.
 
 ```json
 {
@@ -164,9 +164,11 @@ To group a surface object into patches, add `chanceStyle` to its biome or region
 }
 ```
 
-With `objects/trees/oak.iob` installed, each chunk gets one possible origin. Noise from 0 to 1 multiplies the chance at that origin. Without spacing, Iris samples the chunk center and keeps the ordinary density settings. Both options use the configured chance without jitter. Cave attempts retain their ordinary rules.
+With `objects/trees/oak.iob` installed, each chunk gets one possible origin. Noise from 0 to 1 multiplies the chance at that origin. Without spacing, Iris samples the noise at the chunk center and keeps the density settings.
 
-Set `separation` from 1 to 128 to replace both density settings with one possible origin per chunk. Zero disables spacing. Surface rules with positive spacing and the same ordered `place` list share a candidate within each chunk. Of the rules that pass, the largest spacing applies. Across a border between 40 and 8, the origins must be at least 40 blocks apart. The smaller-spacing side has priority at conflicts.
+Set `separation` from 1 to 128 to replace both density settings with one possible origin per chunk. Zero disables spacing. Rules with positive spacing and the same ordered `place` list share a candidate within each chunk, also when one is in `objects` and the other under `proceduralObjects.recipes`. Of the rules that pass, the largest spacing applies. Across a border between 40 and 8, the origins must be at least 40 blocks apart. The smaller-spacing side has priority at conflicts. The surface and the caves keep their distances apart from each other, so a tree does not keep a cave object of the same list away.
+
+A larger separation also makes the object rarer, because one origin per chunk is all there is and close ones drop out. With `chance: 1`, about 35 objects remain on 100 chunks at 16 blocks, and 15 at 24. [The table](/iris/procedural/09-place-in-the-world) has more values. For a dense forest, use a separation a little above the width of the trunk and a high chance.
 
 Spacing applies to origins. Wide canopies and translated objects can overlap. Location predictions can still be rejected by terrain, water, support or collision checks.
 
@@ -206,7 +208,7 @@ The default (`0` to `10`) is treated as "no condition" and skips the check entir
 
 Overlapping surface and cave objects on the main terrain use a repeatable placement order for the same pack and seed, including parallel chunk generation. Empty collision lists permit overlaps without making their result depend on which chunk generates first.
 
-**Overrides.** `forcePlace: true` skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, underwater rejection, fluid-height and cave-height checks, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto or the ground filter. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
+**Overrides.** `forcePlace: true` skips the usual placement gates. Those gates are the slope check, the carving-anchor check, surface support, the water exclusion, the depth check of `underwater` objects, the cave-height check, `clamp`, the bedrock guard, and the collision lists. A forced placement also ignores river, pond and lake water: it places at any coordinate, even in the middle of a river, and its blocks write through the water, except in the cells of cave pools and grottos ([4. Surface support](#4-surface-support)). It does **not** skip the native-structure veto or the ground filter. An object whose blocks would land inside a vanilla or datapack structure piece is always rejected, forced or not.
 
 ### Ground filter
 
@@ -365,7 +367,7 @@ They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a
 
 **One case where Iris overrides your `mode`.** A cave placement left at the default `CENTER_HEIGHT` takes the active cave profile `defaultObjectPlaceMode` instead, if the profile sets one. Write any other mode and it is honored as-is.
 
-**Special.** `FLOATING` ignores terrain entirely. `translate.y` is the height of the lowest block above the bottom of the world, and `translate.yRandom` adds a random part to it: in a dimension that starts at Y -64, `"y": 100` puts the object at Y 36. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and for shapes inside the rock, such as geodes. `STRUCTURE_PIECE` is reserved for structures; do not use it in `objects[]`.
+**Special.** `FLOATING` ignores terrain entirely. `translate.y` is the height of the lowest block above the bottom of the world, and `translate.yRandom` adds a random part to it: in a dimension that starts at Y -64, `"y": 100` puts the object at Y 36. The terrain, water, cave-anchor, and surface-support checks are all skipped. Use it for sky islands and for shapes inside the rock, such as geodes. The [`floatingObjects`](/iris/13-biomes#objects-in-the-air) of a floating island always use it. `STRUCTURE_PIECE` is reserved for structures; do not use it in `objects[]`.
 
 **Fine positioning.** `translate` shifts the object after rotation, so the offsets rotate with it.
 
@@ -411,7 +413,15 @@ At fractional sizes, each output block takes the material of the source block wi
 { "underwater": true, "waterloggable": true, "isDolphinTarget": true }
 ```
 
-`underwater: true` places on the terrain floor and ignores the fluid surface. It additionally rejects the placement if the resolved Y is at or above the solved head at that X/Z, so it really is an underwater-only switch. Ordinary columns use the dimension fluid height; river, pond and lake columns use their own water surface. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement). `onwater: true` places on the fluid surface instead, for boats and docks, and only where the anchor column holds fluid; a dry anchor column is skipped. `waterloggable: true` waterlogs any placed block that can be waterlogged and lands in actual water. Authored `waterlogged=true` states are cleared in dry space or lava, including ceiling-hung placements. `underwater` implies the same behavior. `isDolphinTarget: true` combined with `underwater` marks placed storage chests as buried-treasure points of interest so dolphins swim players to them.
+`underwater: true` places on the floor of the sea, a river, a pond or a lake. The object has to fit into the depth there. A saved object is skipped where its top would reach the surface. A [recipe](/iris/17-procedural-objects) with the mode `CENTER_HEIGHT` is looked at part by part, and at least one block of water stays over its highest block, up to three over a tall part. A house of a sunken town or the stern of a broken ship that would reach out of the water, lie buried in a slope or hang over an edge is left out, and nothing is placed where that would be more than half of the object. A placement with `separation` then draws again, up to eight times, so a shallow spot gets one of the lower variants. Turn on `forcePlace` for what stands out of the water on purpose. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement).
+
+`onwater: true` places on the fluid surface instead, for boats and docks, and only where the anchor column holds fluid; a dry anchor column is skipped.
+
+`isDolphinTarget: true` combined with `underwater` marks placed storage chests as buried-treasure points of interest so dolphins swim players to them.
+
+**Blocks that hold water.** Objects and structures take on the water they stand in. Below the surface, stairs, slabs, fences, trapdoors, chests, leaves and everything else that can be waterlogged is, except beside the air of a room that the object keeps dry. Above the surface the same blocks are dry, and seagrass, kelp, sea pickles and coral are left out. This holds for the sea, rivers, ponds and lakes at any height, and needs no setting. Water that belongs to the object, such as a basin on a tower, wets what is beside and below it. A block that is drawn with `waterlogged=true` and touches no water is dry. What water washes away, such as torches, flowers, rails and redstone dust, is left out below the surface, except in a room that the object keeps dry.
+
+`waterloggable: true` decides what an object empties, for example with `bore`: below the surface the emptied space fills with water instead of air. `underwater` does the same.
 
 **Snow.** `snow` caps the snow layer depth dripped over the top of every column the object writes.
 
@@ -445,7 +455,7 @@ The value scales to vanilla eight layers. Each column gets a random count from 0
 
 A `chance: 1` rule whose `find` matches a block that does not exist on this Minecraft version also rescues the object from the version content gate, because the block is rewritten before it is ever written to the world. See [10. Content unavailable on this Minecraft version](#10-content-unavailable-on-this-minecraft-version).
 
-`exact: false` matches on material alone. `exact: true` requires a full block-data match. When the replacement resolves to the *same* material as the matched block, Iris merges the two block states. It does not overwrite. Facing and other properties survive. A different material replaces outright and clears saved block-entity data unless the replacement supplies its own. `chance` is rolled once per rule per block.
+`exact: false` matches on material alone. `exact: true` also compares the properties that the `find` entry names. The others may have any value, so `minecraft:vault[ominous=true]` finds an ominous vault whichever way it faces. When the replacement is the *same* material as the matched block, the block takes the properties the palette entry names and keeps the others, such as its facing. A different material replaces outright and clears saved block-entity data unless the replacement supplies its own. `chance` is rolled once per rule per block.
 
 `warp` displaces each block X and Z through a noise field, so a rigid object ripples like a flag. The displacement range is `+/- multiplier / 2` and is truncated to whole blocks. The default `multiplier: 1` gives at most a one-block jitter. Raise `multiplier` for a warp you can actually see.
 
@@ -486,7 +496,7 @@ Iris fills storage chests after generation. Separately, a chest saved into the `
 
 Candidate blocks are shuffled, so which ones get marked varies per placement. `maximumMarkers` (default 8, hard max 16) caps the count. `markers/camp-spawns.json` lists the spawner resources. Its `emptyAbove` (default true) requires two air blocks above the marked block inside the object.
 
-**Saplings.** When a sapling grows, Iris scans the biome `objects[]` for placements whose `trees[]` matches the grown tree type and the sapling square size. It falls back to the region list if the biome had no match. It picks one and stamps it. When the picked object cannot be placed there, the sapling stays and the growth is cancelled. A single placement can serve both natural generation and sapling override. Placements in `proceduralObjects.recipes` are not considered. See [17b - Procedural Trees](/iris/17b-procedural-trees#replace-grown-saplings).
+**Saplings.** When a sapling grows, Iris looks at the placements of the biome, in `objects` and in `proceduralObjects.recipes`, for one whose `trees[]` matches the grown tree type and the sapling square size. It falls back to those of the region if the biome had no match. It picks one and stamps it. When the picked object cannot be placed there, the sapling stays and the growth is cancelled. A single placement can serve both natural generation and sapling override. See [17b - Procedural Trees](/iris/17b-procedural-trees#replace-grown-saplings).
 
 ## 8. Reference
 
@@ -495,9 +505,9 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | Field | Default | Effect |
 |---|---|---|
 | `place` | required | Object keys to stamp. One is picked at random per attempt, with no weighting |
-| `chance` | `1` | Probability that the entry runs in a given chunk. Surface entries jitter by `+/- 0.005` unless chance noise or spacing is active. Cave entries use the raw chance |
-| `chanceStyle` | unset | Noise multiplier for the surface chance |
-| `separation` | `0` | Minimum surface origin distance in blocks, up to 128. Positive values override both density fields |
+| `chance` | `1` | Probability that the entry runs in a given chunk |
+| `chanceStyle` | unset | Noise multiplier for the chance |
+| `separation` | `0` | Minimum distance in blocks between origins, up to 128, counted apart on the surface and in caves. Positive values override both density fields |
 | `density` | `1` | Stamp attempts once the entry runs, each at its own random column with its own random object |
 | `densityStyle` | unset | Noise-driven attempt count that supersedes `density`. Class defaults are 16 to 32 |
 
@@ -507,6 +517,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 |---|---|---|
 | `carvingSupport` | `SURFACE_ONLY` | Whether the entry runs on the terrain surface, inside carved space, or in both passes |
 | `caveAnchorMode` | `PROFILE_DEFAULT` | Which carved cells qualify: floor, ceiling, open middle, anything, or whatever the cave profile says |
+| `headroom` | `min` 1, `max` 256 | How high the cave must be at the anchor, in open blocks from floor to ceiling. Water and lava count as open. `256` as `max` means no upper limit. Surface placements ignore it |
 | `clamp` | `-2048` / `2048` | Height band the resolved object must fit inside, in engine-internal Y |
 | `slopeCondition` | `0` / `10` | Terrain steepness window. The default pair disables the check outright |
 | `forbiddenCollisions` | `[]` | Object keys already in the world that veto this placement when they fall inside its bounding box |
@@ -545,9 +556,9 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 | `meld` | `false` | Writes only where solid terrain already exists, carving the object in rather than adding it |
 | `edit` | `[]` | Material find-and-replace applied as the object is written |
 | `snow` | `0` | Depth cap for a snow dusting laid over the object top blocks |
-| `underwater` | `false` | Ignores the water surface and seats on the sea, river, pond or lake floor. Also refuses to place above fluid height |
+| `underwater` | `false` | Ignores the water surface and seats on the sea, river, pond or lake floor. Skips spots where the object does not fit under the water |
 | `onwater` | `false` | Seats on the fluid surface instead of the floor |
-| `waterloggable` | `false` | Waterlogs placed blocks that end up in water |
+| `waterloggable` | `false` | Fills what the object empties below the surface with water instead of air |
 | `isDolphinTarget` | `false` | With `underwater`, registers placed chests as buried treasure for dolphins |
 
 ### `stiltSettings`

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Bonsai Forest"
 description: "Iris biome atlas entry for tundra/bonsai-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -65,27 +65,31 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 |---|---|---|---|---|---|---|---|
 | `tundra/bonsai-forest` | Overworld | `#D7B4B2` | `#EFD4CB` | `#588B8A` | `#204443` | `#C48647` | `#6E8B4C` |
 | `tundra/bonsai-extended` | Overworld | `#D2B3A8` | `#EAD2C3` | `#63908C` | `#284744` | `#C19151` | `#7D8F50` |
-| `tundra/redwood-extended-cliffs` | Overworld | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#A19353` | `#73864C` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_red` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#E43420` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_scarlet` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#F84620` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_vermilion` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF6022` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_orange` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF8624` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_gold` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FFAA2A` |
 | `tundra/bonsai-forest` | Underworld | `#10161B` | `#29534D` | `#639F9F` | `#23383F` | `#6A7D7F` | `#748D8F` |
 | `tundra/bonsai-extended` | Underworld | `#0F161A` | `#2A5249` | `#619394` | `#223B3F` | `#66787B` | `#7C9096` |
 | `tundra/redwood-extended-cliffs` | Underworld | `#141D20` | `#234E4A` | `#649099` | `#243A41` | `#6F8288` | `#6F8789` |
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
 | Biome | Kind | Recipes |
 |---|---|---|
 | `tundra/bonsai-forest` | Trees | `procedural/trees/tundra/cloud-pine`, `procedural/trees/tundra/cascade-pine`, `procedural/trees/tundra/rock-pine` |
 |  | Rocks | `procedural/rocks/highland/slate-shelves`; `procedural/rocks/taiga/river-stones` |
 |  | Ground | `procedural/ground/moss-bed` |
-|  | Remains | `procedural/remains/woodland-lean-to` |
 | `tundra/bonsai-extended` | Trees | `procedural/trees/tundra/cloud-pine`, `procedural/trees/tundra/cascade-pine`, `procedural/trees/tundra/rock-pine` |
 |  | Undergrowth | `procedural/undergrowth/tundra/sword-fern` |
 |  | Rocks | `procedural/rocks/highland/slate-fins`; `procedural/rocks/taiga/boulder-nest` |
 |  | Ground | `procedural/ground/moss-bed` |
 | `tundra/redwood-extended-cliffs` | Trees | `procedural/trees/tundra/coast-redwood`, `procedural/trees/tundra/young-redwood`, `procedural/trees/tundra/redwood-ring` |
-|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Overworld | `procedural/undergrowth/tundra/bracken`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Underworld | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
 |  | Rocks | `procedural/rocks/taiga/split-boulder` |
 
 ## Children
@@ -111,7 +115,7 @@ In that immediate child choice it contributes `1` of `7` slots (14.29%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:leaf_litter`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:sweet_berry_bush`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ## Floating variants

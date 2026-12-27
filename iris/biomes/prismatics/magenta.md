@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Magenta"
 description: "Iris biome atlas entry for prismatics/magenta in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_magenta`.
-- **Surface:** 2-4 blocks: `minecraft:magenta_concrete_powder`; 1 block: `minecraft:magenta_stained_glass`; 2-4 blocks: `minecraft:purpur_block`, `minecraft:magenta_terracotta`; 1-2 blocks: `minecraft:magenta_glazed_terracotta`; 1-3 blocks: `minecraft:purpur_block`; 1-2 blocks: `minecraft:magenta_stained_glass`. Wall palette: `minecraft:purpur_block`, `minecraft:magenta_terracotta`, `minecraft:magenta_stained_glass`.
-- **Ground cover:** `minecraft:magenta_carpet`, `minecraft:medium_amethyst_bud`, `minecraft:magenta_candle`.
+- **Surface:** 1 block: `minecraft:purple_terracotta`, `minecraft:magenta_terracotta`, `minecraft:grass_block`, `minecraft:mycelium`; 2-4 blocks: `minecraft:magenta_terracotta`, `minecraft:purple_terracotta`; 1-2 blocks: `minecraft:purple_terracotta`, `minecraft:amethyst_block`; 2-4 blocks: `minecraft:magenta_terracotta`, `minecraft:pink_terracotta`. Wall palette: `minecraft:amethyst_block`, `minecraft:magenta_terracotta`, `minecraft:purple_terracotta`, `minecraft:pink_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:allium`, `minecraft:pink_tulip`, `minecraft:pink_petals`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_magenta_009af8c0`.
-- **Surface:** 2-4 blocks: `minecraft:nether_wart_block`; 1 block: `minecraft:magenta_stained_glass`; 2-4 blocks: `minecraft:nether_wart_block`, `minecraft:stripped_crimson_hyphae`; 1-2 blocks: `minecraft:magenta_glazed_terracotta`; 1-3 blocks: `minecraft:magenta_terracotta`; 1-2 blocks: `minecraft:magenta_stained_glass`. Wall palette: `minecraft:nether_wart_block`, `minecraft:stripped_crimson_hyphae`, `minecraft:magenta_terracotta`, `minecraft:magenta_stained_glass`.
-- **Ground cover:** `minecraft:magenta_carpet`, `minecraft:red_mushroom`, `minecraft:magenta_candle`.
+- **Surface:** 1 block: `minecraft:nether_wart_block`, `minecraft:magenta_terracotta`, `minecraft:grass_block`, `minecraft:purple_terracotta`; 2-4 blocks: `minecraft:magenta_terracotta`, `minecraft:purple_terracotta`; 1-2 blocks: `minecraft:purple_terracotta`, `minecraft:nether_wart_block`; 2-4 blocks: `minecraft:magenta_terracotta`, `minecraft:pink_terracotta`. Wall palette: `minecraft:amethyst_block`, `minecraft:magenta_terracotta`, `minecraft:purple_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:red_mushroom`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#DDA5D4` | `#EFC3E2` | `#B360A8` | `#51254C` | `#D084BE` | `#EC84DE` |
-| Underworld | `#161312` | `#663660` | `#B93F0D` | `#501C13` | `#635550` | `#655B58` |
+| Overworld | `#DDA5D4` | `#EFC3E2` | `#B360A8` | `#51254C` | `#FF44DE` | `#EC84DE` |
+| Underworld | `#161312` | `#663660` | `#B93F0D` | `#501C13` | `#FF44DE` | `#EC84DE` |
 
 ## Procedural objects
 

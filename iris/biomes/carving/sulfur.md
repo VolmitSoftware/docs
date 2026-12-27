@@ -2,7 +2,7 @@
 title: "Sulfur Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sulfur: five child caves with spring terraces, chimneys, spikes and cinnabar veins"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -109,7 +109,7 @@ Sulfur spikes need sulfur or cinnabar under or above them. The table lists chanc
 | `sulfur/spike-thicket` | `0.26`, 1–2; `0.09`, 3–6 | `0.3`, 1–3; `0.12`, 4–7 |
 | `sulfur/cinnabar-veins` | `0.04`, 1–2 | `0.08`, 1–3 |
 
-Sulfur, cinnabar, potent sulfur and sulfur spikes are Minecraft 26.2 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table uses yellow terracotta and granite for the rock.
+Sulfur, cinnabar, potent sulfur and sulfur spikes are Minecraft 26.2 blocks. On earlier versions the dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table uses yellow terracotta and granite for the rock. The cave biome itself is `minecraft:dripstone_caves` there.
 
 ## Underworld treatment
 
@@ -119,7 +119,7 @@ Blackstone walls replace the sulfur spikes and keep their chances and heights.
 
 ## Ecology
 
-Overworld inherits the native `minecraft:sulfur_caves` spawn table, including sulfur cubes and cave spiders. Feeding, block absorption, shearing, buckets, splitting and physics are the native Minecraft behaviors. Underworld inherits `minecraft:basalt_deltas`, including magma cubes. Minecraft controls population limits, light, placement and spawning conditions.
+Overworld inherits the native `minecraft:sulfur_caves` spawn table, including sulfur cubes and cave spiders. On versions before 26.2 it is the table of `minecraft:dripstone_caves`. Feeding, block absorption, shearing, buckets, splitting and physics are the native Minecraft behaviors. Underworld inherits `minecraft:basalt_deltas`, including magma cubes. Minecraft controls population limits, light, placement and spawning conditions.
 
 ## Colors
 

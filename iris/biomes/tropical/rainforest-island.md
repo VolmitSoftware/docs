@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Rainforest Island"
 description: "Iris biome atlas entry for tropical/rainforest-island in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -74,7 +74,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Undergrowth | `procedural/undergrowth/tropical/melon-patch` |
 | Rocks | `procedural/rocks/jungle/jungle-stones`, `procedural/rocks/jungle/root-gripped-boulder` |
 | Ground | `procedural/ground/moss-bed` |
-| Remains | `procedural/remains/jungle-cache`, `procedural/remains/jungle-lean-to` |
 
 ## Children
 

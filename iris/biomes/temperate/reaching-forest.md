@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -72,7 +72,8 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|
 | Trees | `procedural/trees/magic/reaching-tree`, `procedural/trees/magic/young-rope-tree` |
 | Undergrowth | `procedural/undergrowth/magic/fallen-rope-tree` |
-| Rocks | `procedural/rocks/megalith/magic-obelisk`; `procedural/rocks/magic/leaning-shards` |
+| Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/menhir`; `procedural/rocks/magic/leaning-shards` |
+| Ruins | `procedural/ruins/ruined-arch`; `procedural/sites/circle/trilithon` |
 | Ground | `procedural/ground/gravel-patch` |
 
 ## Children

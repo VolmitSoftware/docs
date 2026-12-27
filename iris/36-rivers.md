@@ -2,7 +2,7 @@
 title: "Hydrology"
 description: "Rivers, streams, ponds, lakes, sea inlets, grottos and cave pools that follow the terrain: the dimension's hydrology settings, wet and dry climate zones, terrain shaping, bank styles and materials"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-22T00:00:00.000Z
@@ -20,7 +20,7 @@ Turn the system on with `hydrology.enabled: true` in the dimension file. The def
 3. **Gather water into wet zones.** Set `hydrology.climate.enabled: true`. A noise field splits the land into wet and dry zones: wet zones keep the configured streams and ponds, dry zones start none of their own, and rivers from the wet zones still run on through the dry land. Raise `climate.dryness` to dry out more of the land and `climate.style.zoom` for larger zones. Give a swamp biome a policy `"wetness": {"min": 0.7}` to keep it wet inside dry zones.
 4. **Switch a biome to lava.** Add a fluid profile named `lava` to `hydrology.fluids`, then give the biome `"hydrologyPolicy": { "fluid": "lava" }`. Ponds and lakes whose floor lies in that biome fill with lava, and every stretch of stream or river that starts in the biome runs as lava all the way to the next confluence, pond or estuary, even where it leaves the biome; streams that start elsewhere keep their tier's fluid while they cross it. The rest of the dimension keeps water. A cave biome with the same policy gets lava cave pools. Give the `lava` profile a `seam` such as obsidian to line its edges where it meets water or the sea.
 5. **Shape and plant the banks.** Set `bankBand` and `bankStyle` per tier, and `deformation.bankSlope` for the base slope. Paint the water's surroundings with `tiers[].materials` and `ponds.materials`, and grow seagrass, lily pads and reeds with `tiers[].decorators` and `ponds.decorators`.
-6. **Tune the underground water.** Sea inlets, grottos and cave pools are on by default. `underground.seaInlets.spacing` and `maximumBankHeight` decide how many coasts get an inlet, `underground.cavePools.density` how many pool sites each chunk tries, and `enabled: false` turns a feature off. Set `underground.passages` to a cave shape of the pack so that grottos lead on into its caves. `underground.cavePools.deepFluid` fills the deep pools with another fluid, such as lava, and `underground.caveSprings` adds seep points in cave walls that really flow.
+6. **Tune the underground water.** Sea inlets, grottos and cave pools are on by default. `underground.seaInlets.spacing` and `maximumBankHeight` decide how many coasts get an inlet, `underground.cavePools.density` how many pool sites each chunk tries, and `enabled: false` turns a feature off. Set `underground.passages` to a cave shape of the pack so that grottos lead on into its caves. `underground.cavePools.deepFluid` fills the deep pools with another fluid, such as lava, and `underground.caveSprings` adds seep points in cave walls that really flow. Set `underground.lavaCaves.enabled` to flood deep caves with lava.
 7. Run `/iris pack validate`, look at the layer [**Rivers**](/iris/studio/50-maps#rivers) in Iris Studio, then walk the water with `/iris find river` ([36c - Water Inspection](/iris/36c-river-inspection)).
 
 A complete dimension block is at the [end of this page](#complete-example).
@@ -39,7 +39,7 @@ Set `hydrology.density` to control how many eligible water features are placed a
 | `ponds` | defaults below | Standing water at or above sea level: natural hollows, seeded cups, dams and inland hollows below sea level |
 | `lakes` | defaults below | Large lakes that fill the biggest hollows in the terrain |
 | `deformation` | defaults below | How the ground around water is reshaped |
-| `underground` | defaults below | Sea inlets and grottos on the coast, and cave pools and cave springs below the surface |
+| `underground` | defaults below | Sea inlets and grottos on the coast, cave pools and cave springs below the surface, and lava caves deep down |
 | `fluids` | one profile, `water` | Named fluids that tiers, ponds, cave pools and hydrology policies fill their water with; at least one |
 | `prefetchRings` | `1` | Rings of 512-block planning windows prepared ahead around each window that chunk generation asks for, `0..4`; during pregeneration, only windows the pregeneration area still needs are prepared ahead |
 | `persist` | `true` | Saves finished water plans with the world, so they are not planned again after a restart |
@@ -95,7 +95,7 @@ Each tier is one size class of flowing water. The tiers are ranked by `minCatchm
 | `inset` | `1` | Blocks the water surface sits below the ground it flows through, `0..16` |
 | `cascades` | `true` | Groups the drops of a run into step-pools: the drops within 2.5 to 5 channel widths, from 6 to 32 blocks, join into one step. A step that starts with a cascade is at most `waterfallMinDrop` plus 2 blocks, and that limit ends the group early on steep ground. A step that starts with a waterfall is that waterfall plus the small drops it gathers below it. See [cascades and waterfalls](#what-appears-in-the-world). When false, drops are spread into a gentler slope where the terrain allows, including the step where a channel joins lower water; drops that cannot be spread, such as a junction right below a pond outlet, stay as small cascades below the waterfall minimum |
 | `waterfallMinDrop` | `6` | Smallest drop in blocks that becomes a waterfall, `2..64` |
-| `stepHeight` | `2` | Smallest step in blocks between this tier's water surfaces, `1..2`. `2` keeps channel surfaces on every second height above the sea. `1` lets a channel fall one block at a time, and works best with `cascades` false. Where a one-block step runs diagonally, a dry sill of bed blocks holds the upper water. Falls and plunge pools are the same at both heights. Ponds and lakes always use `2`. A tier cannot use a larger step than the next larger tier |
+| `stepHeight` | `2` | Smallest step in blocks between this tier's water surfaces, `1..2`. `2` keeps channel surfaces on every second height above the sea. `1` lets a channel fall one block at a time, and works best with `cascades` false. A one-block step runs straight along the block grid or in long stairs, because Minecraft fills the inner corners of such a step with water. Falls and plunge pools are the same at both heights. Ponds and lakes always use `2`. A tier cannot use a larger step than the next larger tier |
 | `bankBand` | `0` | Width in blocks of the band beside the water where the ground is reshaped into banks, `0..64`; `0` leaves the ground beside the channel as it is |
 | `bankStyle` | `SMOOTH` | Shape of the banks inside the bank band; see [bank styles](#bank-styles) |
 | `widthVariation` | `0` | How much the half-width swings along the channel, as a share of it, `0..0.6`: narrow runs and wide pools every 50 to 150 blocks. `0` keeps the width the catchment gives |
@@ -103,7 +103,7 @@ Each tier is one size class of flowing water. The tiers are ranked by `minCatchm
 | `floodplain` | `0` | Width in blocks of the flat ground one block above the water between the channel and its bank band, `0..32`. `bankBand x (1 + 0.5 x bendAsymmetry)` plus `floodplain x (1 + bendAsymmetry) x 1.5` must not exceed 64 |
 | `edge` | `LINE` | How the channel finds the edge of its water, `LINE` or `CONTOUR`; see [river shapes](#river-shapes) |
 | `coverCuts` | `false` | Paints the ground the channel cuts away with the layers the uncut slope would have had, so a lowered bank keeps its grass |
-| `cleanShores` | `false` | Floods ground one block wide that stands between two sides of the same water |
+| `cleanShores` | `false` | Floods ground one block wide that stands between two sides of the water beside this tier's channels, so a ragged shore leaves no thin strips. Single blocks in the water are flooded at either setting |
 | `contour`, `riverbed`, `valley`, `bars`, `rocks`, `falls` | see below | Parts of a river with edge `CONTOUR`; see [river shapes](#river-shapes) |
 | `meander`, `bed`, `source` | see below | Bends, bed and source of any channel; see [river shapes](#river-shapes) |
 | `estuary.length` | `48` | Most blocks upstream of the mouth that the channel runs as an estuary, `0..256`; the estuary stops where the lower bank rises more than `deformation.maxFill` blocks above sea level, and `0` ends the channel in a plain mouth. See [mouths and estuaries](#what-appears-in-the-world) |
@@ -288,7 +288,7 @@ Set each decorator's `chance` to control its density. Use `stackMin` and `stackM
 
 ### `hydrology.ponds`
 
-Incoming streams extend into the pond and keep their upstream flow at the join. Connected ponds spill into outlets at the same or a lower elevation. A pond that touches a lower channel settles to that channel's water level, including contact along the sides of a wide river. Its shoreline follows the surrounding terrain at the resulting level, and natural ponds retain only water enclosed by the terrain. Regional lakes retain their own water level.
+Incoming streams extend into the pond and keep their upstream flow at the join. Connected ponds spill into outlets at the same or a lower elevation. A pond that touches a lower channel settles to that channel's water level, including contact along the sides of a wide river. A pond also settles to the ground around it. Where a river cuts its valley past a pond, the water sinks to the land that is left there, and a pond that would shrink to a puddle is dropped. Its shoreline follows the surrounding terrain at the resulting level, and natural ponds retain only water enclosed by the terrain. Regional lakes retain their own water level.
 
 | Field | Default | Purpose |
 |-------|---------|---------|
@@ -314,7 +314,7 @@ Incoming streams extend into the pond and keep their upstream flow at the join. 
 
 #### `ponds.seeded`
 
-On a slope the bowl spills downhill, so the pond sits perched above the ground below it.
+The shore follows the ground: it draws in where the land rises and stops where it falls away. On a slope the water stands no higher than the lowest ground around it.
 
 | Field | Default | Purpose |
 |-------|---------|---------|
@@ -337,7 +337,7 @@ On a slope the bowl spills downhill, so the pond sits perched above the ground b
 
 | Field | Default | Purpose |
 |-------|---------|---------|
-| `roundness` | `0.5` | Strength of shoreline variation, `0..4`. Seeded ponds have an uneven rim within their configured radius. At `0` the seeded bowl is circular and natural shores follow the terrain. |
+| `roundness` | `0.5` | Strength of shoreline variation, `0..4`. Seeded ponds have bays and coves that reach from about half to one and a quarter times their radius at `0.5` and above. At `0` the seeded bowl is circular and natural shores follow the terrain. |
 | `shelf` | `6` | Width in blocks of the shallow shelf along the shore before the floor reaches full depth, `0..64` |
 | `taper` | `14` | Width in blocks of the ground outside the shore that slopes down to the water, `0..64` |
 | `maxDepth` | `8` | Deepest pond floor below the water surface, in blocks, `1..64` |
@@ -371,6 +371,7 @@ A hollow becomes a lake only when it is also at least `ponds.natural.minDepth` d
 | `passages` | `""` | Cave shape whose passages the [dry tunnels](#dry-tunnels) of grottos lead into |
 | `cavePools` | defaults below | Standing water on the floors of carved caves |
 | `caveSprings` | defaults below | Seep points in cave walls that the game's fluid physics spreads |
+| `lavaCaves` | defaults below | Lava lakes, streams and falls in deep caves |
 
 #### `underground.seaInlets`
 
@@ -444,17 +445,34 @@ A grotto is a sea cave: a water passage at sea level that runs from the sea into
 | `fluid` | `"lava"` | Name of the fluid profile a spring runs with; the `hydrologyPolicy.fluid` of the cave biome at the seep, else of its region, else of the dimension, replaces it |
 | `minDepthBelowSurface` | `16` | Fewest blocks of ground between the surface and a spring, its opening and the cave it runs into, `0..256` |
 
-### `hydrology.fluids[]`
-
-Tiers, ponds, cave pools and hydrology policies pick a fluid by its name. Every name must be unique, every palette needs at least one block, and every `fluid` reference in the dimension must name a profile in this list.
+#### `underground.lavaCaves`
 
 | Field | Default | Purpose |
 |-------|---------|---------|
-| `name` | `"water"` | Name that tiers, ponds, cave pools and hydrology policies use to pick this fluid |
+| `enabled` | `false` | Fills hollows of deep caves with lava |
+| `spacing` | `288` | Size in blocks of the square cells of the site grid, `128..4096`, in steps of 16. Each cell holds at most one place with lava. `hydrology.density` does not change it |
+| `fluid` | `"lava"` | Name of the fluid profile of the lakes, streams and falls |
+| `height` | `[-244, -204]` | World Y of the lake surfaces, written as `[min, max]`. Streams and falls start up to 30 blocks above the max |
+| `area` | `[140, 1500]` | Surface of a lake in square blocks, written as `[min, max]`, with `min` above `0` and `max` in `24..12000` |
+| `floodChance` | `0.2` | Chance from 0 to 1 that a place looks further and floods the largest cave it finds, up to `floodArea` |
+| `floodArea` | `5000` | Largest surface of a flooded cave in square blocks, `24..12000` |
+| `streams` | `[1, 3]` | Streams that run into a lake, written as `[min, max]`, `0..8`. A cave without a slope that leads down to the lake gets fewer |
+| `falls` | `[1, 3]` | Falls from the walls onto a lake, written as `[min, max]`, `0..8`. A cave without steep walls beside the lake gets fewer |
+| `shore` | tuff, basalt, blackstone, smooth basalt | Solid blocks in patches on the floor and walls around the lava, on its banks and islands |
+| `crust` | smooth basalt, basalt, magma, blackstone | Solid blocks of the crust that drifts on a lake, and of some of the rock right beside the lava |
+| `crustCover` | `0.16` | Share of a lake under crust, from 0 to 1. It is thickest along the shore |
+
+### `hydrology.fluids[]`
+
+Tiers, ponds, cave pools, cave springs, lava caves and hydrology policies pick a fluid by its name. Every name must be unique, every palette needs at least one block, and every `fluid` reference in the dimension must name a profile in this list.
+
+| Field | Default | Purpose |
+|-------|---------|---------|
+| `name` | `"water"` | Name that tiers, ponds, cave pools, cave springs, lava caves and hydrology policies use to pick this fluid |
 | `palette` | `minecraft:water` | Blocks that fill the water feature; only fluid blocks, except on a seam profile |
 | `seam` | none | Name of another profile that lines this fluid's edge where it touches a different fluid or the sea |
 
-World generation places fluids without block updates, so lava that meets water or the sea stays lava beside water. A `seam` replaces the edge of the fluid instead: every column of the fluid that touches a column of a different fluid, or a dry column whose ground lies below the dimension's `fluidHeight`, diagonals included, is filled with the seam profile from its bed to its surface, and so are about 60% of the columns next to those, which makes the seam a ragged band rather than a straight line. A profile named as a seam may hold solid blocks, such as obsidian, magma and basalt for a cooled crust, and is used only as a seam: it cannot be the `fluid` of a tier, of `ponds`, of `cavePools`, of enabled `caveSprings` or of a `hydrologyPolicy`, nor `cavePools.deepFluid`, and it cannot name a seam of its own. Falling water keeps the fluid of the water above it, except that a fluid with a seam falls as its seam where it lands on a different fluid, such as lava stepping down into the sea water of its estuary or into a water river. `/iris pack validate` warns about a river fluid that can meet a different fluid without a seam ([36c - Water Inspection](/iris/36c-river-inspection#validation)). Cave pools of two fluids share only sealed rock, never a face of fluid, so a seam never applies to them. A cave spring is the one fluid that moves after generation, so where its flow reaches a different fluid the game's own rules decide, and lava that flows onto water turns to stone.
+World generation places fluids without block updates, so lava that meets water or the sea stays lava beside water. A `seam` replaces the edge of the fluid instead: every column of the fluid that touches a column of a different fluid, or a dry column whose ground lies below the dimension's `fluidHeight`, diagonals included, is filled with the seam profile from its bed to its surface, and so are about 60% of the columns next to those, which makes the seam a ragged band rather than a straight line. A profile named as a seam may hold solid blocks, such as obsidian, magma and basalt for a cooled crust, and is used only as a seam: it cannot be the `fluid` of a tier, of `ponds`, of `cavePools`, of enabled `caveSprings`, of enabled `lavaCaves` or of a `hydrologyPolicy`, nor `cavePools.deepFluid`, and it cannot name a seam of its own. Falling water keeps the fluid of the water above it, except that a fluid with a seam falls as its seam where it lands on a different fluid, such as lava stepping down into the sea water of its estuary or into a water river. `/iris pack validate` warns about a river fluid that can meet a different fluid without a seam ([36c - Water Inspection](/iris/36c-river-inspection#validation)). Cave pools of two fluids share only sealed rock, never a face of fluid, so a seam never applies to them. A cave spring is the one fluid that moves after generation, so where its flow reaches a different fluid the game's own rules decide, and lava that flows onto water turns to stone.
 
 ```json
 {
@@ -468,16 +486,17 @@ World generation places fluids without block updates, so lava that meets water o
 
 ## How water is placed
 
-Hydrology works in 512-block planning windows on the natural terrain, before caves, objects and decoration; cave pools alone are placed after the caves are carved.
+Hydrology works in 512-block planning windows on the natural terrain, before caves, objects and decoration. Lava caves, cave pools and cave springs come after it, from the carved caves.
 
 1. **Drainage.** Hollows fill until they spill (`drainage.fillEpsilon` keeps a downhill path across the filled flats). Hollows deeper than `drainage.breachDepth`, and hollows wider than `ponds.natural.maxArea` that no lake holds, are drained by a cut through their lowest rim instead of filling. A hollow on land that dips below the dimension's `fluidHeight` keeps its rim instead, and its ground below `fluidHeight` holds water at that level (step 3). A hollow whose ground below `fluidHeight` covers more than about 1,000,000 square blocks, or stretches so far that its bounding box widened by 512 blocks on every side passes 8,192 by 8,192 blocks in area, drains like any other hollow. Every column then drains downhill to the sea along the steepest drop to a neighbouring column, and where two drops are equal the seed and the column's position choose between them. The flow accumulates with the rainfall of the area it crosses, multiplied by the wetness of the climate zone when `climate` is on. The sea is ground below `fluidHeight` where the dimension places sea biomes. Low land beside the sea that lies below `fluidHeight` drains across to the sea, while an inland hollow below `fluidHeight`, ringed by higher land, is not the sea.
-2. **Channels.** A stream starts where the accumulated catchment reaches the lowest tier's `minCatchment`, the ground falls by `drainage.headRelief` within 64 blocks downhill and the area's policy allows streams. `drainage.wetnessThinning` removes some heads in dry areas, and a dry climate zone at the default `dryRainfall` of `0` adds no flow of its own, so no stream starts there. Each channel takes the highest tier whose `minCatchment` it reaches, so a stream becomes a river and then a major river as tributaries join it. Catchment stops growing at `drainage.saturationCatchment`. Channels curve to a scale set by their half-width: bends swing to each side by up to 2.5 × (half-width + 1) blocks, kept between 2 and 16, and repeat about every 12 channel widths, kept between 24 and 192 blocks. On slopes of 1 block in 5 and steeper the swing drops to 40 percent, easing down over about 32 blocks on either side, so steep channels still bend and a cliff does not jerk the channel sideways. A channel holds its line beside a pond or lake, and it settles into the low ground of a valley floor. A river that meets ground it may not cross ends in a small pool, as long as `ponds.natural.enabled` is `true` and the area allows ponds.
-3. **Ponds and lakes.** A hollow whose surface is within `ponds.natural.minArea` to `maxArea` and at least `minDepth` deep becomes a pond. A hollow within `lakes.minArea` to `maxArea`, at least `minDepth` deep and no more than 2,048 blocks across becomes a lake with one level across its whole surface; larger hollows are drained. Where the land has few hollows, `ponds.seeded` cuts bowls into the terrain, and `alongChannels` places chains of them down a stream. A pond's surface sits `ponds.freeboard` blocks below its spill point, lower still in dry areas (`dryDrawdown`), and never below `fluidHeight`. `ponds.dams` raises the downhill rim to hold more water. An inland hollow whose floor lies below `fluidHeight` and that is too deep or too wide to fill to its rim holds a pond at exactly `fluidHeight` over the ground below that level, whatever its size and depth, wherever the area's policy allows ponds; the pond has no outlet, so the water that reaches it stays there. Where the policy at the hollow's floor blocks ponds, streams end at the hollow's edge.
+2. **Channels.** A stream starts where the accumulated catchment reaches the lowest tier's `minCatchment`, the ground falls by `drainage.headRelief` within 64 blocks downhill and the area's policy allows streams. `drainage.wetnessThinning` removes some heads in dry areas, and a dry climate zone at the default `dryRainfall` of `0` adds no flow of its own, so no stream starts there. Each channel takes the highest tier whose `minCatchment` it reaches, so a stream becomes a river and then a major river as tributaries join it. Catchment stops growing at `drainage.saturationCatchment`. Channels curve to a scale set by their half-width: bends swing to each side by up to 2.5 × (half-width + 1) blocks, kept between 2 and 16, and repeat about every 12 channel widths, kept between 24 and 192 blocks. On slopes of 1 block in 5 and steeper the swing drops to 40 percent, easing down over about 32 blocks on either side, so steep channels still bend and a cliff does not jerk the channel sideways. A channel holds its line beside a pond or lake, and it settles into the low ground of a valley floor. A river that stops on dry land, such as before ground it may not cross, ends in a pool, as long as `ponds.natural.enabled` is `true` and the area allows ponds. The pool takes the highest level that the ground around the river's end holds, up to `deformation.maxFill` blocks below the river. Where the ground holds no water, the river ends without a pool.
+3. **Ponds and lakes.** A hollow whose surface is within `ponds.natural.minArea` to `maxArea` and at least `minDepth` deep becomes a pond. A hollow within `lakes.minArea` to `maxArea`, at least `minDepth` deep and no more than 2,048 blocks across becomes a lake with one level across its whole surface; larger hollows are drained. Where the land has few hollows, `ponds.seeded` cuts bowls into the terrain, and `alongChannels` places chains of them down a stream. A pond's surface sits `ponds.freeboard` blocks below its spill point, lower still in dry areas (`dryDrawdown`), and never below `fluidHeight`. Once the rivers have cut their valleys, every pond is checked against the ground that is left around it and sinks until that ground holds it. `ponds.dams` raises the downhill rim to hold more water. An inland hollow whose floor lies below `fluidHeight` and that is too deep or too wide to fill to its rim holds a pond at exactly `fluidHeight` over the ground below that level, whatever its size and depth, wherever the area's policy allows ponds; the pond has no outlet, so the water that reaches it stays there. Where the policy at the hollow's floor blocks ponds, streams end at the hollow's edge.
 4. **Terrain shaping.** Channel beds and pond floors are cut, banks are sloped across the tier's `bankBand` in its `bankStyle`, low edges are raised by up to `deformation.maxFill` to hold the water (where a pond's outlet leaves at the pond's level over ground that falls away, the outlet's edge is raised to the water's surface), and `deformation.caveMask` keeps caves out from under the water.
 5. **Sea inlets.** Each `spacing` cell of a low coast tries one inlet. The arm walks inland from the sea, away from the coast and along the lowest ground, around rivers, ponds and lakes, and stops at its length, at ground above `maximumBankHeight` or where the coast no longer falls behind it. The water stands at sea level the whole way.
 6. **Grottos.** Each `spacing` cell with tall rock on its coast tries one grotto. The passage starts in the sea and walks into the rock, away from the coast and uphill, swinging from side to side, around rivers, ponds, lakes and sea inlets, and stops at its length or where the rock above it runs out. Side passages leave it where there is room for them.
-7. **Cave pools.** After the caves are carved, each chunk tries `cavePools.density` sites. Inside a square box of `radius` blocks around the site, the site settles downhill to the lowest floor that water poured on it would reach, and the pool rises from there, level by level up to `maxDepth`, as long as the surrounding rock holds it and it stays inside the box.
-8. **Cave springs.** After the pools, each chunk tries `caveSprings.density` sites. A site picks one seep in a rock wall of its column, with rock above and below and an opening over a drop to the side. The block holds one fluid source and is marked for a block update. The game's fluid physics moves it once that update runs, when a player comes within one chunk of it.
+7. **Lava caves.** Every `spacing` cell of the map tries up to three squares of 6 by 6 chunks, or 8 by 8 chunks for a flooded cave. The caves of a square are carved ahead and the hollows that would hold lava are measured. The widest one with room above it and banks to stand on fills up to the level that suits it. Streams then run down the cave floor into the lake, fill the dips on their way and drop from its ledges. Falls come out of cracks in the walls. The result depends on the seed alone, never on the order in which chunks generate, and pools and springs keep seven blocks away from it.
+8. **Cave pools.** After the caves are carved, each chunk tries `cavePools.density` sites. Inside a square box of `radius` blocks around the site, the site settles downhill to the lowest floor that water poured on it would reach, and the pool rises from there, level by level up to `maxDepth`, as long as the surrounding rock holds it and it stays inside the box.
+9. **Cave springs.** After the pools, each chunk tries `caveSprings.density` sites. A site picks one seep in a rock wall of its column, with rock above and below and an opening over a drop to the side. The block holds one fluid source and is marked for a block update. The game's fluid physics moves it once that update runs, when a player comes within one chunk of it.
 
 ## What appears in the world
 
@@ -510,6 +529,8 @@ The fluid comes from the `hydrologyPolicy.fluid` of the cave biome at the site, 
 With `deepFluid` set, a pool with no policy fluid takes `deepFluid` when its cells lie at or below world Y `deepFluidMaxY`. The height counts as a change of fluid, so a pool rising from below stops at `deepFluidMaxY`, and a pool with `cavePools.fluid` above it never reaches below the line.
 
 **Cave springs.** A spring is a single source block in a rock wall, with `caveSprings.fluid` or the policy fluid of the cave biome at the seep. Generation places only the source, and it stays still until its block update runs: a player must be within one chunk of its chunk at any height, or the chunk must be force-loaded, with `world.postLoadBlockUpdates` on (the default) and no pregeneration running in that world. The stream down the wall and across the floor then appears as fluid ticks run, about 7 blocks per level for water and 3 for overworld lava. Water runs further, and both keep falling as long as the cave drops. A spring is left out when the air beside it has no rock above it up to the surface; when its flow, followed down and sideways for 15 blocks, meets ground closer than `minDepthBelowSurface` to the surface, cave lava, an aquifer, a room, sea inlet space or a chunk generated earlier; when a placement in the dimension, a region or a biome can start a structure within 8 chunks; when a piece of a vanilla, datapack or mod structure lies within 32 blocks to the side, anywhere from the bottom of the world to one block above the seep; or when its block is part of a pool wall. The 15-block check stops after 4,096 open blocks, so in a very large room it can end early. Flow past those 15 blocks is not checked, and flow past those 32 blocks can still reach such a structure. Lava springs set fire to flammable blocks they reach.
+
+**Lava caves.** A lava cave is an ordinary deep cave with lava in it. The lake takes the shape of the hollow it fills. Large lakes get islands of rock, and crust drifts on the surface along the shore. The rock around the lava turns to the blocks of `shore` in patches that thin out into the cave. The lava stands still: rock walls in every source and lava leaves it only over a fall, so it does not spread when a player comes near. Caves whose `hydrologyPolicy.fluid` names another fluid than `lavaCaves.fluid` stay free of it, such as ice and moss caves with water. Caves with a structure within 16 blocks above the lake, at its height or below it stay free of it as well, and so do caves with less than 24 blocks of ground over the highest streams and falls. Dimensions with a `terrainTransform` place no lava caves.
 
 **Decoration and objects.** Biome decorators skip channel, pond, cascade and waterfall columns; the plants in and beside the water come from the hydrology decorator lists ([water plants](#water-plants)), which run on every water column before the biome's own decorators. Mouth columns and the open mouths of sea inlets are decorated like the sea they join. Shore columns also run the biome's `SHORE_LINE` decorators ([16 - Surfaces](/iris/16-surfaces-decorators-deposits)). Automatically placed surface objects stay off water, shore, dam and inlet-mouth columns unless they set `underwater`, `onwater` or `forcePlace`; banks are open to them. An `underwater` object seats on the bed below the water and an `onwater` object on its surface, as in the sea, as long as its footprint stays on flat water clear of dams, cascades and waterfalls ([20 - Object Placement](/iris/20-object-placement#4-surface-support)). A `forcePlace` object places at any coordinate, even in the middle of a river, seats on the water surface and writes its blocks through the water, except in the cells of cave pools and grottos: a surface object has holes there and still counts as placed, and a cave object that touches one is rejected. Generated objects never fill that water: a solid block that would land above the floor of river, stream, pond, lake or sea inlet water is left out unless the object sets `underwater` or `onwater`, so the canopy of a tree on the bank stops at the water while the rest of the tree stands. This holds for objects scattered on the surface and in caves and for objects on floating islands. Open blocks such as plants, and the air of a bore, never replace the water or the bank below its surface unless the object sets `forcePlace`. Static objects at fixed positions (`staticObjects[]`) write every block whatever water is planned there, and explicit placements such as `/iris object paste` build in the water without these flags.
 
@@ -558,7 +579,7 @@ Invalid hydrology settings are rejected by `/iris pack validate` and again when 
 
 `/iris pack validate` first checks the settings it can read without compiling them, and reports every failure of this kind at once:
 
-- a range (`halfWidth`, `freeboard`, `radius`, `depth`, `channelSpacing`, `length`, `headroom`) that is not written as `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, a `freeboard` below `0`, or another range, `headroom` included, that starts at `0` or below;
+- a range (`halfWidth`, `freeboard`, `radius`, `depth`, `channelSpacing`, `length`, `headroom`, or `area`, `streams` and `falls` of `lavaCaves`) that is not written as `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, a `freeboard`, `streams` or `falls` below `0`, or another range, `headroom` included, that starts at `0` or below;
 - a tier `halfWidth` above `64`;
 - a `fluid` on a tier, on `ponds`, on `cavePools` or on the `hydrologyPolicy` of the dimension, a region or a reachable biome that `fluids` does not define, or a `cavePools.deepFluid` or the `caveSprings.fluid` of enabled springs that it does not define;
 - a `hydrologyPolicy.fluid` that names a seam profile;
@@ -579,9 +600,10 @@ When those pass, the validator compiles the settings exactly as a starting world
 - a `ponds.seeded.density` outside `0..64`, or a `deformation.maxFill` below `0`;
 - a `materials` palette (`bed`, `shore`, `bank` or `rock`, on a tier or on `ponds`) whose `palette` list is missing, misspelled or empty, or a `materials.shoreDepth` below `1`; a palette written as a single block, such as `{ "palette": [{ "block": "minecraft:stone" }] }`, loads;
 - a fluid profile name that is duplicated, or a profile with an empty palette;
-- a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds` or of `cavePools`, as `cavePools.deepFluid` or as the `fluid` of enabled springs;
+- a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds` or of `cavePools`, as `cavePools.deepFluid` or as the `fluid` of enabled springs or lava caves;
 - `seaInlets.spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, an inlet floor below the world bottom, or an inlet reach above 512 blocks;
 - `cavePools.radius` outside `1..22`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `2025`, or a set `deepFluid` with `deepFluidMaxY` outside the dimension's height, while cave pools are enabled, and `caveSprings.density` outside `0..2` or `minDepthBelowSurface` outside `0..256` while springs are enabled;
+- `lavaCaves.spacing` outside `128..4096`, an `area` max or a `floodArea` outside `24..12000`, `streams` or `falls` above `8`, `floodChance` or `crustCover` outside `0..1`, or a `fluid` that names no profile while lava caves are enabled;
 - a `decorators` entry, on a tier, on `ponds` or on a policy, with a `partOf` other than `SEA_FLOOR`, `SEA_SURFACE` or `SHORE_LINE`, a missing, misspelled or empty `palette`, an unknown block name, a `forceBlock`, a `chance` outside `0..1`, or `stackMin` and `stackMax` out of order.
 
 A starting world runs the same compile, and also checks the `fluid` of every tier, of `ponds` and of `cavePools`. A fluid profile that holds a solid block stops the engine unless it is a seam profile. It also resolves every plant block in the tier, pond and policy decorator lists, so an unknown block, a fluid, a `SEA_FLOOR` block that cannot stand in water, or a `SEA_SURFACE` or `SHORE_LINE` block that holds water stops the engine; `/iris pack validate` resolves the same blocks. A `hydrologyPolicy.fluid` on the dimension, a region or any biome the dimension reaches that `fluids` does not define, or that names a seam profile, stops the engine at start. A known field with the wrong type fails the pack load even when `enabled` is `false`. See [36c - Water Inspection](/iris/36c-river-inspection#validation).
@@ -611,8 +633,9 @@ Both packs use the same surface drainage settings. Underworld names a single `la
 | `ponds.seeded` | density `10`, radius `[6, 22]`, max slope `0.7`, chain spacing `[80, 192]` |
 | `ponds.freeboard` / `dryDrawdown` | `[1, 2]` / `3` |
 | `underground.seaInlets` | every field at its default |
-| `underground.cavePools` | density `0.3`, radius `15`, fluid `water` (Overworld) or `lava` (Underworld). Overworld sets `deepFluid` to `lava`, `deepFluidMaxY` to `-114`, `streamChance` to `0.38` and `inletChance` to `0.18` |
-| `underground.caveSprings` | Overworld tries lava springs at density `0.075` with at least 28 blocks of cover. Underworld leaves wall springs disabled. |
+| `underground.cavePools` | density `0.3`, radius `15`, `streamChance` `0.38`, `inletChance` `0.18`, fluid `water` (Overworld) or `lava` (Underworld). Overworld sets `deepFluid` to `lava` and `deepFluidMaxY` to `-114` |
+| `underground.caveSprings` | lava springs at density `0.075` with at least 28 blocks of cover |
+| `underground.lavaCaves` | Overworld enables them with `height` `[-244, -204]`. Underworld leaves them off |
 | `lakes`, `deformation`, `prefetchRings`, `persist` | defaults |
 
 The dimension policies set rainfall `1.2` and pond density `1.5` and no shore biomes. The per-region and per-biome policies are listed on [36b - Hydrology Policy](/iris/36b-river-policy#managed-pack-policies).
@@ -806,6 +829,7 @@ The managed Overworld settings, written explicitly:
         "inletChance": 0.18
       },
       "caveSprings": { "enabled": true, "density": 0.075, "fluid": "lava", "minDepthBelowSurface": 28 },
+      "lavaCaves": { "enabled": true, "height": [-244, -204] },
       "passages": "shapes/passages/crossings"
     },
     "fluids": [

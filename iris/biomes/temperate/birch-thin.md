@@ -2,7 +2,7 @@
 title: "Biome Atlas — Birch Thin Forest"
 description: "Iris biome atlas entry for temperate/birch-thin in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/temperate/whip-birch`, `procedural/trees/temperate/bent-whip-birch` |
 | Rocks | `procedural/rocks/woodland/bare-rock`, `procedural/rocks/woodland/fieldstones` |
 | Ground | `procedural/ground/gravel-patch` |
-| Remains | `procedural/remains/broken-cart` |
 
 ## Children
 

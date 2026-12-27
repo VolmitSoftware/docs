@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for tundra/magic-forest in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,12 +76,14 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `tundra/magic-forest` | Trees | `procedural/trees/magic/elder-tree`, `procedural/trees/magic/rope-tree`, `procedural/trees/magic/serpent-tree`, `procedural/trees/magic/rose-tree`, `procedural/trees/magic/young-rope-tree` |
 |  | Undergrowth | `procedural/undergrowth/magic/bowed-bush`, `procedural/undergrowth/magic/fallen-rope-tree` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
-|  | Rocks | `procedural/rocks/megalith/magic-obelisk` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/menhir` |
+|  | Ruins | `procedural/ruins/ruined-arch`; `procedural/sites/circle/trilithon` |
 |  | Ground | `procedural/ground/gravel-patch` |
 |  | Crystals | `procedural/crystals/surface/amethyst-cluster` |
 | `tundra/magic-forest-extended` | Trees | `procedural/trees/magic/elder-tree`, `procedural/trees/magic/parted-tree`, `procedural/trees/magic/serpent-tree`, `procedural/trees/magic/young-rope-tree` |
 |  | Undergrowth | `procedural/undergrowth/magic/bowed-bush` |
-|  | Rocks | `procedural/rocks/megalith/magic-obelisk`; `procedural/rocks/magic/leaning-shards` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/menhir`; `procedural/rocks/magic/leaning-shards` |
+|  | Ruins | `procedural/ruins/ruined-arch`; `procedural/sites/circle/trilithon` |
 |  | Ground | `procedural/ground/scree` |
 |  | Crystals | `procedural/crystals/surface/amethyst-cluster` |
 

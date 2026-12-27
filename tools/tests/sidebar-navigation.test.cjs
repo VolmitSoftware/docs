@@ -28,7 +28,7 @@ test('Iris procedural navigation lists the guides before the field references', 
   const section = catalog.find((project) => project.path === 'iris').sections.find((section) => section.title === 'Procedural content');
   const groups = Object.fromEntries(section.groups.map((group) => [group.title, group.links.map((page) => page.href)]));
   const guides = groups['Make your own'];
-  assert.equal(guides.length, 9);
+  assert.equal(guides.length, 10);
   assert.ok(guides.every((href) => href.startsWith('/iris/procedural/')));
   assert.deepEqual(groups['Every field'], [
     '/iris/17-procedural-objects', '/iris/17b-procedural-trees', '/iris/17c-procedural-buildings', '/iris/21c-generated-structures'

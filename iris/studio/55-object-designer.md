@@ -2,7 +2,7 @@
 title: "Iris Studio: Recipe editor"
 description: "Design a tree, a rock or a house from parts, and compare two models side by side"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -71,13 +71,14 @@ Studio saves the recipe in your project after every step. It has no **Save** but
 
 [How a recipe is built](/iris/studio/56-procedural#how-a-recipe-is-built) says what each shape makes. A part arrives with values that already look like something, and the preview shows it at once. A **Group** arrives empty. The preview then says **add a shape or a child.** and draws nothing until you give the group a child or remove it.
 
-**Add child** adds the part to the selected one. For three shapes the panel asks where, at the top:
+**Add child** adds the part to the selected one. For four shapes the panel asks where, at the top:
 
 | Choice | Appears for | What it means |
 |---|---|---|
 | **Child** | Every part | It grows from the end or the top of the selected part |
 | **Option** | **Alternatives** | It is one more thing the variants choose from |
 | **Limb tips** | **Colony** | It grows at the end of every branch |
+| **Fingertips** | **Hand** | It grows at the tip of every finger |
 
 These are the tools below the hierarchy. They change the selected part together with everything that grows from it.
 

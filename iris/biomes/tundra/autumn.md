@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Autumn"
 description: "Iris biome atlas entry for tundra/autumn in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,7 +28,7 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 Both packs use the same generator links: `woodland` (19..41), `old-hills` (0..80); combined authored contribution `19..121` blocks relative to fluid height.
 
-Biome identity scatter uses `STATIC` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
+Biome identity scatter uses `CELLULAR` noise at zoom `0.4` in the Overworld configuration, so every color fills its own patch of the wood. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
 ## 3D terrain
 
@@ -47,7 +47,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `tundra_autumn_red`, `tundra_autumn_orange`, `tundra_autumn_yellow`.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `tundra_autumn_red`, `tundra_autumn_scarlet`, `tundra_autumn_vermilion`, `tundra_autumn_orange`, `tundra_autumn_yellow`.
 - **Surface:** 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:stone`.
 - **Ground cover:** `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:brown_mushroom`, `minecraft:orange_tulip`, `minecraft:sweet_berry_bush`.
 
@@ -60,19 +60,36 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
 
+### Autumn leaves
+
+The crowns are red, orange and golden yellow. Two things set the color of a tree:
+
+- **Its place.** Five colors are spread over the wood in patches of about 40 blocks. Jungle and mangrove leaves take the color of the patch they stand in, so a crown on the edge of two patches shows both.
+- **Its theme.** Every larch gets one of four themes from `snippet/procedural-theme/autumn/`: `ember` (tinted leaves with some orange poplar), `amber` (orange poplar with some tinted leaves), `gold` (yellow poplar with some orange) or `sun` (yellow poplar).
+
+Before Minecraft 26.3 there are no poplar leaves. The [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table then uses acacia and jungle leaves, which take the color of the patch.
+
 ## Colors
 
 The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `tundra/autumn` | Overworld, `tundra_autumn_red` | `#A1B6D1` | `#E2CBCA` | `#598190` | `#233F48` | `#B36B47` | `#AE3F2C` |
-| `tundra/autumn` | Overworld, `tundra_autumn_orange` | `#9EBCD2` | `#E5D0C2` | `#5A8590` | `#234148` | `#BC8B46` | `#D37121` |
-| `tundra/autumn` | Overworld, `tundra_autumn_yellow` | `#9DC1D2` | `#E3D6BF` | `#5C8991` | `#244348` | `#C08757` | `#DAB33A` |
-| `tundra/redwood-extended-cliffs` | Overworld | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#A19353` | `#73864C` |
-| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_red` | `#ABB8D2` | `#E4CFCC` | `#638695` | `#29414B` | `#B3764E` | `#B24F35` |
-| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_orange` | `#A7BDD4` | `#E6D4C5` | `#658A96` | `#2A434B` | `#BB9454` | `#D17F31` |
-| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_yellow` | `#A6C3D4` | `#E3DAC3` | `#678E97` | `#2B454B` | `#BF9161` | `#D4B953` |
+| `tundra/autumn` | Overworld, `tundra_autumn_red` | `#A1B6D1` | `#E2CBCA` | `#598190` | `#233F48` | `#B36B47` | `#E82A1A` |
+| `tundra/autumn` | Overworld, `tundra_autumn_scarlet` | `#9EBCD2` | `#E5D0C2` | `#5A8590` | `#234148` | `#B57346` | `#F83A18` |
+| `tundra/autumn` | Overworld, `tundra_autumn_vermilion` | `#9EBCD2` | `#E5D0C2` | `#5A8590` | `#234148` | `#B87B46` | `#FF4A18` |
+| `tundra/autumn` | Overworld, `tundra_autumn_orange` | `#9EBCD2` | `#E5D0C2` | `#5A8590` | `#234148` | `#BC8B46` | `#FF6C1C` |
+| `tundra/autumn` | Overworld, `tundra_autumn_yellow` | `#9DC1D2` | `#E3D6BF` | `#5C8991` | `#244348` | `#C08757` | `#FF9E20` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_red` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#E43420` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_scarlet` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#F84620` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_vermilion` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF6022` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_orange` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF8624` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_gold` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FFAA2A` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_red` | `#ABB8D2` | `#E4CFCC` | `#638695` | `#29414B` | `#B3764E` | `#E63424` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_scarlet` | `#A7BDD4` | `#E6D4C5` | `#658A96` | `#2A434B` | `#B57D50` | `#F84020` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_vermilion` | `#A7BDD4` | `#E6D4C5` | `#658A96` | `#2A434B` | `#B78551` | `#FF5220` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_orange` | `#A7BDD4` | `#E6D4C5` | `#658A96` | `#2A434B` | `#BB9454` | `#FF7424` |
+| `tundra/autumn-extended` | Overworld, `tundra_autumn_extended_yellow` | `#A6C3D4` | `#E3DAC3` | `#678E97` | `#2B454B` | `#BF9161` | `#FFA62A` |
 | `tundra/amber-poplar-forest` | Overworld | `#83ADF0` | `#BCC9C4` | `#668B94` | `#294650` | `#A18F43` | `#D17C29` |
 | `tundra/autumn` | Underworld | `#141D20` | `#244E56` | `#5E8890` | `#263A41` | `#5C6D72` | `#65767A` |
 | `tundra/redwood-extended-cliffs` | Underworld | `#141D20` | `#234E4A` | `#649099` | `#243A41` | `#6F8288` | `#6F8789` |
@@ -81,7 +98,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
 | Biome | Kind | Recipes |
 |---|---|---|
@@ -89,7 +106,8 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/tundra/burning-bush`, `procedural/undergrowth/tundra/autumn-bramble`, `procedural/undergrowth/tundra/jagged-stump`; `procedural/undergrowth/temperate/pumpkin-patch` |
 |  | Rocks | `procedural/rocks/taiga/erratic`, `procedural/rocks/taiga/river-stones` |
 | `tundra/redwood-extended-cliffs` | Trees | `procedural/trees/tundra/coast-redwood`, `procedural/trees/tundra/young-redwood`, `procedural/trees/tundra/redwood-ring` |
-|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Overworld | `procedural/undergrowth/tundra/bracken`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Underworld | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
 |  | Rocks | `procedural/rocks/taiga/split-boulder` |
 | `tundra/autumn-extended` | Trees | `procedural/trees/tundra/`: `golden-larch`, `young-larch`, `rowan`, `broken-larch` |
 |  | Undergrowth | `procedural/undergrowth/tundra/burning-bush`, `procedural/undergrowth/tundra/windthrown-spruce`, `procedural/undergrowth/tundra/root-arches` |
@@ -109,7 +127,7 @@ In that immediate child choice it contributes `1` of `8` slots (12.50%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:leaf_litter`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:sweet_berry_bush`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ### Tundra Autumn (`tundra/autumn-extended`)

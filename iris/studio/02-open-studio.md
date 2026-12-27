@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -116,7 +116,7 @@ You can also use both together. The browser shows the finished land while the ap
 
 Studio does not contain the pictures of Minecraft's blocks. It loads them from Mojang the first time and keeps them on your computer. Until then blocks have plain colors.
 
-If the bottom bar shows **Textures offline**, Studio could not load them. Click it and choose **Retry**. In the app you can also click **Choose resource pack** and pick a resource pack ZIP from your computer.
+If the bottom bar shows **Textures offline**, Studio could not load them. Studio tries again by itself, first after five seconds and later every five minutes. To try at once, click it and choose **Retry**. In the app you can also click **Choose resource pack** and pick a resource pack ZIP from your computer.
 
 ## Move a project to another computer
 

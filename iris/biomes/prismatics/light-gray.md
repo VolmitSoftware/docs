@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Light Gray"
 description: "Iris biome atlas entry for prismatics/light-gray in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_light_gray`.
-- **Surface:** 2-4 blocks: `minecraft:light_gray_concrete_powder`; 1 block: `minecraft:light_gray_stained_glass`; 2-4 blocks: `minecraft:andesite`, `minecraft:clay`; 1-2 blocks: `minecraft:clay`; 1-3 blocks: `minecraft:stone`; 1-2 blocks: `minecraft:light_gray_stained_glass`. Wall palette: `minecraft:andesite`, `minecraft:clay`, `minecraft:stone`, `minecraft:light_gray_stained_glass`.
-- **Ground cover:** `minecraft:stone_button`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral`, `minecraft:light_gray_candle`.
+- **Surface:** 1 block: `minecraft:clay`, `minecraft:diorite`, `minecraft:grass_block`, `minecraft:andesite`, `minecraft:stone`; 1-3 blocks: `minecraft:andesite`, `minecraft:diorite`; 1-3 blocks: `minecraft:clay`, `minecraft:light_gray_terracotta`, `minecraft:diorite`; 2-4 blocks: `minecraft:diorite`, `minecraft:andesite`, `minecraft:stone`; 1-3 blocks: `minecraft:andesite`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:andesite`, `minecraft:clay`, `minecraft:stone`.
+- **Ground cover:** `minecraft:stone_button`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_light_gray_936666b3`.
-- **Surface:** 2-4 blocks: `minecraft:quartz_bricks`; 1 block: `minecraft:light_gray_stained_glass`; 2-4 blocks: `minecraft:smooth_basalt`, `minecraft:quartz_bricks`; 1-2 blocks: `minecraft:clay`; 1-3 blocks: `minecraft:andesite`; 1-2 blocks: `minecraft:light_gray_stained_glass`. Wall palette: `minecraft:smooth_basalt`, `minecraft:quartz_bricks`, `minecraft:andesite`, `minecraft:light_gray_stained_glass`.
-- **Ground cover:** `minecraft:stone_button`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral`, `minecraft:light_gray_candle`.
+- **Surface:** 2-4 blocks: `minecraft:clay`, `minecraft:diorite`, `minecraft:andesite`, `minecraft:stone`; 1-2 blocks: `minecraft:andesite`, `minecraft:clay`; 2-4 blocks: `minecraft:diorite`, `minecraft:andesite`; 1-2 blocks: `minecraft:clay`, `minecraft:diorite`; 1-3 blocks: `minecraft:andesite`, `minecraft:stone`. Wall palette: `minecraft:diorite`, `minecraft:andesite`, `minecraft:clay`, `minecraft:stone`.
+- **Ground cover:** `minecraft:stone_button`, `minecraft:dead_brain_coral_fan`, `minecraft:dead_horn_coral`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B3B8BB` | `#CBCED0` | `#8B9498` | `#3C4043` | `#A6B0AF` | `#D2DCDC` |
-| Underworld | `#141111` | `#687075` | `#B04418` | `#5C2118` | `#A6B0AF` | `#D2DCDC` |
+| Overworld | `#B3B8BB` | `#CBCED0` | `#8B9498` | `#3C4043` | `#FFFFFF` | `#DCE6E6` |
+| Underworld | `#141111` | `#687075` | `#B04418` | `#5C2118` | `#FFFFFF` | `#D2DCDC` |
 
 ## Procedural objects
 

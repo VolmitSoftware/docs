@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Add villages, dungeons, landmarks, loot and night creatures in the Structures step"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, wizard, structures, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -64,13 +64,13 @@ You can have one template in this step. Add more of them later with **New** in *
 
 ### How far apart
 
-Iris divides the world into squares as wide as the spacing and tries one structure in each. Two of them are always at least 8 chunks apart.
+Iris divides the world into squares as wide as the spacing and builds one structure in each. Two of them are always at least 8 chunks apart.
 
 | 9 chunks | 32 chunks | 64 chunks |
 |---|---|---|
 | ![A map full of dots in rows](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-9.webp) | ![A map with some dots](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-32.webp) | ![A map with a few dots](https://media.volmitsoftware.com/iris-assets/studio/wizard2/spacing-64.webp) |
 
-The dots are candidates. The line below the map says so: **Pick a start or drag to count. Terrain, water and layout checks can reject candidates.** Iris looks for level, dry ground near each dot. Where it finds none it builds nothing, so there are fewer villages in the world than on the map. Drag over a part of the map to count the dots in it. Click a dot, then **Review region**, to look at the land around it in the last step.
+The dots are candidates. The line below the map says so: **Pick a start or drag to count. Terrain, water and layout checks can reject candidates.** Iris looks for level, dry ground near each dot, and for another spot up to 10 chunks away where it finds none. Nearly every dot becomes a village, but not always right where the dot is. Drag over a part of the map to count the dots in it. Click a dot, then **Review region**, to look at the land around it in the last step.
 
 A spacing between 32 and 48 suits villages in a normal world. A smaller number helps while you test, because you find one sooner. Stay above 10 with **Hamlet**, because it reaches up to 5 chunks from its middle.
 
@@ -88,18 +88,34 @@ The switch **Generated buildings, ruins and dungeons** keeps them all or removes
 
 | Kinds that share their places | Spacing |
 |---|---|
-| **Ruin** | 18 chunks |
-| **Stone circle**, **Henge**, **Graveyard**, **Temple**, **Camp**, **Manor** | 26 chunks |
-| **Hamlet** | 56 chunks |
-| **Crypt**, **Chapel crypt** | 64 chunks |
-| **Fort**, **Ruined fort**, **Stockade** | 66 chunks |
-| **Walled town** | 68 chunks |
-| **Castle**, **Worn castle**, **Great castle**, **Monastery** | 78 chunks |
-| **Dungeon** | 80 chunks |
-| **Ruined town**, **Ruined walled town** | 90 chunks |
-| **Town** | 96 chunks |
+| **Ruin**, **Pillars**, **Watchtower**, **Lost farm**, **Well**, **Mill**, **Cache**, **Cart**, **Cairn**, **Menhir**, **Gibbet**, **Bones** and other old things | 16 or 22 chunks, 51 in the estranged regions |
+| **Stone circle**, **Henge**, **Graveyard**, **Temple**, **Camp**, **Manor**, **Farmstead**, **Broch**, **Lodge**, **Wayside** | 42 chunks |
+| **Lost mine**, **Silent city** | 47 chunks |
+| **Bog hut** | 52 chunks |
+| **Well** in the hot regions | 64 chunks |
+| **Proving halls** | 69 chunks |
+| **Jungle pyramid** | 73 chunks |
+| **Fossil** | 76 chunks |
+| **Fortress** in the Nether regions | 77 chunks |
+| **Snow house** | 80 chunks |
+| **Shattered gate** | 81 or 98 chunks |
+| **Black tower** | 84 chunks |
+| **Hamlet** | 87 chunks |
+| Fairs, webbed hamlets and other [odd places](/iris/46-overworld-structures#oddities), listed as **Town** and **Hamlet** | 96 chunks |
+| **Bastion** in the Nether regions | 104 chunks |
+| **Outpost** | 107 chunks |
+| **Crypt**, **Chapel crypt** | 108 chunks |
+| **Mansion** | 119 chunks |
+| **Castle**, **Worn castle**, **Great castle**, **Monastery** | 135 chunks |
+| **Fort**, **Ruined fort**, **Stockade** | 140 chunks |
+| **Dungeon** | 141 chunks |
+| **Buried street** | 158 or 160 chunks |
+| **Walled town** | 168 chunks |
+| **Ruined town**, **Ruined walled town** | 175 chunks |
+| **Buried keep** | 192 chunks |
+| **Town** | 240 chunks |
 
-Kinds in one row take turns: in every square of 26 by 26 chunks Iris picks a stone circle, a henge, a graveyard, a temple, a camp or a manor. No region has all of them. Magnetic badlands has only a dungeon.
+Kinds in one row take turns: in every square of 42 by 42 chunks Iris picks a stone circle, a henge, a graveyard, a temple, a camp or another kind of that row. Structures that look alike [keep apart](/iris/18-structures-overview#structures-that-look-alike). No region has all of them. Magnetic badlands has only a shattered gate and the places below the ground.
 
 These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it under **Views → [Structures](/iris/studio/63-structures)** after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
 

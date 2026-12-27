@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -122,7 +122,7 @@ You can also start with the snippet. Click **New** and **Shared setting**, then 
 
 ### Draw a building block by block
 
-Some shapes are easier to draw than to describe, such as a keep that bends to one side, or a statue. The part **Drawing** is made of layers, from the ground up, and you see each layer from above.
+Some shapes are easier to draw than to describe, such as a keep that bends to one side, or a tower that has fallen over. The part **Drawing** is made of layers, from the ground up, and you see each layer from above.
 
 1. In the **Design** tab of a recipe, click **Add root**, the plus beside **Hierarchy**, and choose **Drawing**.
 2. Click a symbol below the grid, then click a spot on the grid. Drag to draw a line.
@@ -198,10 +198,10 @@ The row at the top of the **Structure** tab shows the kind: **Town**, **Compound
 |---|---|---|
 | **Place** | The recipes and objects to choose from. Several in one entry share its weight and limits | |
 | **Weight** | How often this entry is chosen compared to the others. 5 beside 1 gives five cottages to one tower | 1 |
-| **Min**, **Max** | How many there are at least, if they fit, and at most. 0 under **Max** sets no limit | 0 |
+| **Min**, **Max** | How many there are at least and at most. Iris finds a place for the least number before anything else. 0 under **Max** sets no limit | 0 |
 | **Zone** | Where it may stand, from the middle (0) to the edge (1). `0` and `0.3` keeps shops at the square, `0.5` and `1` puts a watchtower outside. In a dungeon and an assembly it runs from the way in to the last room | 0 and 1 |
 | **Sink** | How many of its lowest layers go into the ground. Imported houses often need 1 | 0 |
-| **Follow ground** | Only in an assembly. **True** lets every column of the piece go up and down with the land, like a street over a hill | **False** |
+| **Follow ground** | Lets every column of the piece go up and down with the land, like a street over a hill. Only the pieces of an assembly and the buildings of a town have it | **False** |
 
 The fronts of all objects face south. The template buildings already do.
 
@@ -248,7 +248,24 @@ A walled town is larger. Raise **Radius in chunks** by two or three when you add
 | **Count**, **Rings**, **Radius**, **Spacing** | How many, in how many rings, how wide, how far apart |
 | **Facing** | Where the objects look |
 | **Stray**, **Gaps** | How far an object may stand off its spot, and the share of the spots that stay empty. Both make a site look old |
+| **Ground** | What the site does to the land: `FOLLOW` leaves it as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, and `KEEP` changes no block of it |
+| **Max slope** | The steepest land it accepts, in blocks up per block along |
+| **Shore** | How many dry blocks a site without **Objects** keeps between its **Center** and the water. Below 0 the object may reach that far into the water, like a stranded ship. It does nothing where the placement allows water |
 | **Fence**, **Path**, **Floor** | What surrounds it, and what it is paved with |
+
+#### Land that stays as it is
+
+`KEEP` under **Ground** is for one huge thing that sticks in the land, such as a stone hand. Iris levels, digs and fills nothing, and the plants grow right up to the object.
+
+![The choices of Ground: FOLLOW, SMOOTH, LEVEL and KEEP](https://media.volmitsoftware.com/iris-assets/studio/structures/ground-choices.webp)
+
+The form then leaves out the settings that would change nothing: **Floor**, **Path**, **Path width**, **Steps**, **Fence**, **Retaining**, **Max cut**, **Terraces**, **Clearance** and **Shore**. **Path width** stays with the pattern `AXIS`, where it is the width of the avenue. A setting that the file already has stays in the form, so that you can remove it.
+
+| `FOLLOW` | `KEEP` |
+|---|---|
+| ![The form of a site with one object in the middle and Ground FOLLOW, down to Fence](https://media.volmitsoftware.com/iris-assets/studio/structures/ground-follow.webp) | ![The same form with Ground KEEP, which ends after Max slope](https://media.volmitsoftware.com/iris-assets/studio/structures/ground-keep.webp) |
+
+The buildings of a fort stand on ground of their own, so `KEEP` is not among the choices of a compound. [Land that stays as it is](/iris/21c-generated-structures#land-that-stays-as-it-is) in the Iris manual has an example as text.
 
 ### Dungeons
 
@@ -303,8 +320,9 @@ These stand at the end of the **Structure** tab:
 | **Decay** | How ruined it is, from 0 to 1. A range such as 0 to 0.7 gives every village its own, from lived in to fallen in |
 | **Blocks to next site** | How far its middle keeps from the middle of other structures that have this setting |
 | **Radius in chunks** | How far it may reach from its start. 5 is enough for a hamlet, a walled town needs 8 or more |
+| **Family** | What it looks like at a glance, for example `fort`. Iris keeps structures of one family apart. Empty means the name of its folder |
 | **Loot** | Loot tables for the containers of all its objects |
-| **Stands in for** | Structures of Minecraft or of a datapack, such as `minecraft:stronghold`. [Eyes of ender, maps and `/locate`](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) that look for one of them lead to this structure |
+| **Stands in for** | Structures of Minecraft or of a datapack, such as `minecraft:stronghold`. [Eyes of ender, maps and `/locate`](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) that look for one of them lead to this structure, and the game [spawns the mobs of the original](/iris/22-native-structures-datapacks#what-the-game-does-there) there |
 | **Block replacements** | Swaps blocks in all its objects |
 
 The [settings of generated structures](/iris/studio/settings/structure-layouts) list every value with its default and limits. [Generated structures](/iris/21c-generated-structures) shows finished examples as text.
@@ -328,12 +346,12 @@ The [desktop app](/iris/studio/73-desktop-app) shows the plan itself in the same
 
 1. Open the structure and click **Placement** in its **Design** tab.
 2. Click **Add placement** and choose where it belongs: the whole dimension, a region or a biome.
-3. Type `16` under **Spacing in chunks**. The dots on the map are the places Iris tries.
+3. Type `16` under **Spacing in chunks**. The dots on the map are the places Iris tries first.
 4. Click **View in 3D** to look at the land around a dot.
 
 **Spacing in chunks** must be more than twice the **Radius in chunks**, or two of them want the same ground. [Settings of a placement](/iris/studio/63-structures#settings-of-a-placement) explains the others.
 
-Not every dot becomes a village. Iris looks for dry and fairly level ground near the dot, and skips the place if it finds none. In mountains, use a smaller spacing.
+A village does not always stand right at its dot. Iris looks for dry and fairly level ground near it, and at other spots of the square if there is none. Only a square without any such ground stays empty.
 
 To see one in the game, [export the project](/iris/studio/45-check-export#export) to your server and type:
 
@@ -365,6 +383,10 @@ The Standard Overworld has finished towns, castles, dungeons and more. They are 
 | **needs a start under the ground** at **Open corners** | The start stands on the surface | Set **Buried** to **True** and the **Sink** of the start to 0 |
 | **needs a sink of at least 1 in a buried assembly** at **Follow ground** | The piece lies under the ground and has none to follow | Give it a **Sink** |
 | **has a door in its top or bottom and cannot follow the ground** | Its columns would come apart at that door | Switch **Follow ground** off, or take the door away |
+| **does not go with ground KEEP** at **Path**, **Steps**, **Floor**, **Retaining** or **Fence** | It would be laid on the land, which `KEEP` leaves alone | Remove the setting, or choose another **Ground** |
+| **… has doors, which do not go with ground KEEP** | Iris brings the ground to a door, and `KEEP` forbids that | Choose an object without [doors](/iris/studio/54b-doors), or another **Ground** |
+| **KEEP only goes with a site** at **Ground** | A compound shapes the land its buildings stand on | Choose another **Ground** |
+| **works only in an assembly and for the buildings of a town** at **Follow ground** | Everything else stands on level ground | Switch **Follow ground** off |
 | **is SURFACE, and the biome lies only in caves** | The placement never starts | Set **Anchor** to `HEIGHT_BAND`, or move the placement to a biome on the surface |
 | No dots on the map | The region or biome is not in this part of the world | Scroll on the map to see more of the world, or make **Spacing in chunks** smaller |
 | `/iris goto structure` finds none | No spot nearby had level, dry ground and enough room | Smaller spacing, a smaller **Count**, or a flatter biome |

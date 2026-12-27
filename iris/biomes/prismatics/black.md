@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Black"
 description: "Iris biome atlas entry for prismatics/black in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_black`.
-- **Surface:** 2-4 blocks: `minecraft:black_concrete_powder`; 1 block: `minecraft:black_stained_glass`; 2-4 blocks: `minecraft:blackstone`, `minecraft:black_wool`; 1-2 blocks: `minecraft:black_glazed_terracotta`; 1-3 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 1-2 blocks: `minecraft:black_stained_glass`. Wall palette: `minecraft:blackstone`, `minecraft:black_wool`, `minecraft:obsidian`, `minecraft:black_stained_glass`.
-- **Ground cover:** `minecraft:sculk_vein`, `minecraft:cobweb`, `minecraft:black_candle`.
+- **Surface:** 1 block: `minecraft:obsidian`, `minecraft:blackstone`, `minecraft:grass_block`, `minecraft:sculk`; 2-4 blocks: `minecraft:blackstone`, `minecraft:smooth_basalt`; 1-2 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 2-4 blocks: `minecraft:blackstone`, `minecraft:black_terracotta`. Wall palette: `minecraft:obsidian`, `minecraft:blackstone`, `minecraft:black_terracotta`, `minecraft:smooth_basalt`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:sculk_vein`, `minecraft:cobweb`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_black_a66fa9fb`.
-- **Surface:** 2-4 blocks: `minecraft:blackstone`; 1 block: `minecraft:black_stained_glass`; 2-4 blocks: `minecraft:blackstone`, `minecraft:polished_blackstone`; 1-2 blocks: `minecraft:black_glazed_terracotta`; 1-3 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 1-2 blocks: `minecraft:black_stained_glass`. Wall palette: `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:obsidian`, `minecraft:black_stained_glass`.
-- **Ground cover:** `minecraft:sculk_vein`, `minecraft:cobweb`, `minecraft:black_candle`.
+- **Surface:** 2-4 blocks: `minecraft:obsidian`, `minecraft:blackstone`, `minecraft:black_terracotta`, `minecraft:sculk`; 1-2 blocks: `minecraft:obsidian`, `minecraft:blackstone`; 2-4 blocks: `minecraft:blackstone`, `minecraft:smooth_basalt`; 1-2 blocks: `minecraft:black_terracotta`, `minecraft:blackstone`; 1-3 blocks: `minecraft:obsidian`, `minecraft:blackstone`. Wall palette: `minecraft:obsidian`, `minecraft:blackstone`, `minecraft:black_terracotta`.
+- **Ground cover:** `minecraft:sculk_vein`, `minecraft:cobweb`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#47474F` | `#5A5A60` | `#2A2A33` | `#0D0D12` | `#414248` | `#3C434A` |
+| Overworld | `#47474F` | `#5A5A60` | `#2A2A33` | `#0D0D12` | `#2C2C36` | `#32343C` |
 | Underworld | `#191515` | `#1A1A20` | `#B24114` | `#5D281D` | `#414248` | `#3C434A` |
 
 ## Procedural objects

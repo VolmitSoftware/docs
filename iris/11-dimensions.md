@@ -25,7 +25,7 @@ Choose the dimension key, height, environment, dimension options or borrowed dim
 | `logicalHeight` | Written into the same dimension type |
 | `environment` | Selects the vanilla dimension template and the Bukkit world environment. `NORMAL` and `CUSTOM` share an Overworld type template but remain distinct world environments |
 | `dimensionOptions` | Overrides the generated type's portal scale, light, time, clouds, spawning limits, and gameplay flags |
-| `fullbright` | Forces the generated type's effective ambient light to `1.0` |
+| `fullbright` | Lights every block of the dimension evenly |
 | `borrowedDimensionType` | Modded only. Uses an already registered dimension type instead of a generated one |
 
 Everything else reloads in an open studio world and applies to newly generated chunks: regions, zooms, noise styles, image-map resources and bindings, palettes, ores, deposits, caves, structures, decoration, loot, and `worldBoundary`. Iterate on those freely. Already generated chunks keep the content they were built with. A boundary reload updates the native border without regenerating terrain.
@@ -171,7 +171,7 @@ World pack snapshots retain these values. Editing the authoring pack does not ch
 | `THE_END` | End |
 | `CUSTOM` | Overworld |
 
-`fullbright` is a shortcut. When true, it sets `ambientLight` to `1.0`. On both supported Minecraft versions, an ambient light of `1` also sets the ambient light color to white. A fullbright world reads as flat white, not merely bright.
+`fullbright` is a shortcut for an `ambientLight` of `1.0`. It lights the world evenly with a white ambient light, so nothing is darker in one place than in another. On Minecraft 26.1.2 and newer, monsters that need darkness spawn there as they do in the base template. On 1.21.1 light and darkness are one number, so those monsters only come out of the spawners in structures.
 
 Tri-state options are `DEFAULT`, `TRUE`, or `FALSE`. `DEFAULT` inherits from the base template. Numeric options use `-1` as "unset".
 
@@ -186,7 +186,7 @@ Tri-state options are `DEFAULT`, `TRUE`, or `FALSE`. `DEFAULT` inherits from the
 | `skylight` | `DEFAULT` | Whether the dimension receives sky light at all. `FALSE` makes a permanently dark world regardless of the terrain ceiling |
 | `ceiling` | `DEFAULT` | Declares a logical bedrock ceiling to the client and to gameplay rules. Independent of whether terrain actually has a roof |
 | `coordinateScale` | `-1` (unset) | Portal coordinate multiplier when travelling out of this dimension. `8` reproduces nether-style compression |
-| `ambientLight` | `-1` (unset) | 0 to 1. Raises the light floor so caves are never fully black. A resolved `1` also forces white ambient light color |
+| `ambientLight` | `-1` (unset) | 0 to 1. Raises the light floor so caves are never fully black. A resolved `1` works like `fullbright` |
 | `fixedTime` | `-1` (unset) | Locks the time of day to this tick value. Leave unset for a normal day cycle |
 | `cloudHeight` | `-1` (unset) | Y of the cloud layer, between -2032 and 2031. `null` disables clouds |
 | `monsterSpawnBlockLightLimit` | `-1` (unset) | 0 to 15. Maximum block light at which hostile mobs may spawn |
@@ -514,7 +514,7 @@ If the referenced key cannot be loaded, Iris warns and skips upper terrain. It d
 | `upperDimension` | string | `"none"` | Load key of the dimension whose terrain becomes the ceiling. Self-reference is allowed and produces a mirrored world |
 | `upperDimensionGap` | int | `32` | Minimum vertical distance between the lower and upper solid surfaces, 0 to 256. A distance of 32 leaves 31 air blocks. Clipping into a `terrain3D` opening can move the upper face farther away |
 | `upperDimensionCarving` | boolean | `false` | Lets cave carving cut through the ceiling terrain. When false, the cave carver leaves upper terrain unchanged; intrinsic biome `terrain3D` openings remain |
-| `upperDimensionObjects` | boolean | `false` | Lets mantle objects place in the upper zone. False protects the ceiling from trees and structures |
+| `upperDimensionObjects` | boolean | `false` | Lets the surface objects and recipes of the biomes and regions of the upper dimension place in the upper zone. False protects the ceiling from trees and structures |
 | `upperObjectsForcePlace` | boolean | `false` | Upper objects ignore slope, underwater, clamp, collision, and carving restrictions. Lower-dimension objects always place first. If you enable this, upper objects can clip through them |
 
 Biome `terrain3D` also shapes the referenced upper terrain: Iris mirrors the solid spans, openings included, into the ceiling space, and each span uses its source height and slope to select surface layers and locked layer patterns.
@@ -600,7 +600,7 @@ The border does not crop, clamp, or repeat an image map. Set the map's `outOfBou
 
 ## Version content fallbacks (`blockFallbacks`)
 
-`blockFallbacks` names what to generate when a block key does not exist on the running Minecraft version. It is a map on the dimension and it applies to the whole pack: every palette, decorator, deposit, replace rule, and object loaded through this dimension.
+`blockFallbacks` names what to generate when a block key does not exist on the running Minecraft version. It is a map on the dimension and it applies to the whole pack: every palette, decorator, deposit and its host blocks, the rock and accents of `subterrainFeatures`, floating island pools, image map blocks, replace rules, and every object loaded through this dimension.
 
 ```json
 {
@@ -620,7 +620,7 @@ The border does not crop, clamp, or repeat an image map. Set the map's `outOfBou
 |-------|------|---------|------------------------------------|
 | `blockFallbacks` | `Map<String, String>` | empty | Substitute for a block key the running server does not have. Add an entry for every newer-version block the pack relies on that has a sensible older stand-in |
 
-Resolution order for any block key in the pack is: the live registry, then the blocks that Minecraft has renamed (`minecraft:grass` becomes `minecraft:short_grass`, without a message), then `blockFallbacks`, then the per-entry `backup` on the block definition itself. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback whose own value is missing on this server counts as missing.
+Resolution order for any block key in the pack is: the live registry, then the blocks that Minecraft has renamed (`minecraft:grass` becomes `minecraft:short_grass`, without a message), then `blockFallbacks`, then the per-entry `backup` on the block definition itself. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback can lead to a block that has a fallback itself: with `red_shrub` to `bush` and `bush` to `fern`, Minecraft 26.2 places a bush and 1.21.1 a fern. A block counts as missing when no block of the chain exists on this server.
 
 Without a fallback, the biome, decorator, deposit, object, or placement that composes the missing block does not generate on that version. See [25 - Pack Management](/iris/25-pack-management) for the gate, the startup listing, and `/iris pack compat`.
 
@@ -672,7 +672,7 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
 | `carving` | one Deep Dark band from Y −250 to −175 with three nested child areas, and up to 26 blocks of variation at the ceiling | Cave biomes for one depth |
 | `ores` / `deposits` / `depositVariants` | 11 / 33 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 29 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
-| `importedStructures` | `disabled` with 21 families, from `minecraft:ancient_city` to `minecraft:village` | [Only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep) of Minecraft generate. The regions and biomes place the structures of the pack |
+| `importedStructures` | `disabled` with 21 families, from `minecraft:ancient_city` to `minecraft:village`, and `frequencyOverrides` with `minecraft:abandoned_camp` at `1.75` | [Only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep) of Minecraft generate, set closer together because none starts on steep land. The regions and biomes place the structures of the pack |
 | `importedFeatures` | `enabled`, `steps` with `LOCAL_MODIFICATIONS`, `disabled` with four families | Of the features of Minecraft, only amethyst geodes generate |
 
 ## Build a dimension, step by step

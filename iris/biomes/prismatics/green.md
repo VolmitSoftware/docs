@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Green"
 description: "Iris biome atlas entry for prismatics/green in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_green`.
-- **Surface:** 2-4 blocks: `minecraft:green_concrete_powder`; 1 block: `minecraft:green_stained_glass`; 2-4 blocks: `minecraft:moss_block`, `minecraft:green_terracotta`; 1-2 blocks: `minecraft:green_glazed_terracotta`; 1-3 blocks: `minecraft:moss_block`; 1-2 blocks: `minecraft:green_stained_glass`. Wall palette: `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:green_stained_glass`.
-- **Ground cover:** `minecraft:moss_carpet`, `minecraft:glow_lichen`, `minecraft:green_candle`.
+- **Surface:** 1 block: `minecraft:green_terracotta`, `minecraft:moss_block`, `minecraft:grass_block`; 1-3 blocks: `minecraft:moss_block`, `minecraft:green_terracotta`; 2-4 blocks: `minecraft:green_terracotta`, `minecraft:rooted_dirt`; 2-4 blocks: `minecraft:green_terracotta`, `minecraft:moss_block`. Wall palette: `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:tuff`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:large_fern`, `minecraft:moss_carpet`, `minecraft:lily_of_the_valley`, `minecraft:oxeye_daisy`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_green_70cd70fa`.
-- **Surface:** 2-4 blocks: `minecraft:warped_nylium`; 1 block: `minecraft:green_stained_glass`; 2-4 blocks: `minecraft:green_terracotta`, `minecraft:warped_nylium`; 1-2 blocks: `minecraft:green_glazed_terracotta`; 1-3 blocks: `minecraft:warped_hyphae`; 1-2 blocks: `minecraft:green_stained_glass`. Wall palette: `minecraft:green_terracotta`, `minecraft:warped_nylium`, `minecraft:warped_hyphae`, `minecraft:green_stained_glass`.
-- **Ground cover:** `minecraft:warped_roots`, `minecraft:twisting_vines_plant`, `minecraft:green_candle`.
+- **Surface:** 1 block: `minecraft:green_terracotta`, `minecraft:moss_block`, `minecraft:grass_block`; 1-3 blocks: `minecraft:green_terracotta`, `minecraft:moss_block`; 2-4 blocks: `minecraft:green_terracotta`, `minecraft:soul_soil`; 1-3 blocks: `minecraft:green_terracotta`, `minecraft:moss_block`. Wall palette: `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:soul_soil`.
+- **Ground cover:** `minecraft:fern`, `minecraft:short_grass`, `minecraft:warped_roots`, `minecraft:twisting_vines_plant`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#97B591` | `#B2CAB2` | `#4C804E` | `#1B381C` | `#6B9B60` | `#6FC462` |
-| Underworld | `#151111` | `#325033` | `#CB4211` | `#5C291C` | `#584B48` | `#675E5B` |
+| Overworld | `#97B591` | `#B2CAB2` | `#4C804E` | `#1B381C` | `#1FB43C` | `#4FC24A` |
+| Underworld | `#151111` | `#325033` | `#CB4211` | `#5C291C` | `#1FB43C` | `#4FC24A` |
 
 ## Procedural objects
 

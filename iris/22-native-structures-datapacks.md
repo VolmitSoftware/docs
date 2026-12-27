@@ -2,7 +2,7 @@
 title: "Native Structures & Datapacks"
 description: "Use vanilla structures and structure datapacks in an Iris world"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -53,6 +53,10 @@ Some datapacks and mods build only in biomes of their own. Then point the `vanil
 
 `/iris structure verify <dimension>` marks a structure that no biome of the dimension allows as `[unreachable]` and names the biomes it needs.
 
+### Steep land
+
+A structure of the game, of a mod or of a datapack starts on the surface only where the land within 12 blocks of its start lies at most 6 blocks higher or lower. That is as far as `SOURCE` fits the ground to it. On steeper land Iris answers with `minecraft:the_void`, so Minecraft skips the place, as it does in a wrong biome. Structures on the sea and under the ground are not affected, and neither are the ones you [place yourself](#place-a-native-structure-yourself).
+
 ## What the built-in packs keep
 
 Overworld and Underworld have [structures of their own](/iris/46-overworld-structures), and turn most of Minecraft's off:
@@ -62,7 +66,7 @@ Overworld and Underworld have [structures of their own](/iris/46-overworld-struc
 | Overworld | Abandoned camps | Amethyst geodes |
 | Underworld | None | None |
 
-Abandoned camps stand only in biomes of Minecraft's Overworld. The biomes of Underworld answer with biomes of the Nether, so it has no camps.
+Abandoned camps stand only in biomes of Minecraft's Overworld. The biomes of Underworld answer with biomes of the Nether, so it has no camps. On [steep land](#steep-land) no camp starts, and Overworld sets a `frequencyOverrides` multiplier of `1.75` for `minecraft:abandoned_camp` to make up for those.
 
 To turn a structure on again:
 
@@ -377,7 +381,22 @@ The search leads to the nearest one, whether your pack or Minecraft builds it. I
 
 `standsInFor` doesn't turn the original off. Add its family to [`importedStructures.disabled`](#turn-structures-off), or place your structure with [`REPLACE_SOURCE`](#replace-a-vanilla-structure).
 
-Advancements for entering a structure, such as Eye Spy, need the original.
+### What the game does there
+
+Minecraft treats the ground of the structure like that of the original:
+
+| In the original | At your structure |
+|---|---|
+| Pillagers keep coming to an outpost, witches to a swamp hut, blazes and wither skeletons to a fortress | The same mobs come, as often as at the original |
+| Nothing spawns in an ancient city or in trial chambers | Nothing spawns there either |
+| A black cat lives at a swamp hut | It does here too |
+| Entering a stronghold, a fortress, a bastion or trial chambers completes an advancement | So does entering yours |
+
+A structure on the surface counts from its lowest to its highest block, with the ground between its buildings. An underground one counts only where it has rooms and passages, so the caves around it keep their monsters.
+
+Plugins that ask the server which structure is at a place get the same answer. The game reads all of this from the chunk, so chunks that already exist stay as they are.
+
+Inhabitants that the original brings along when it generates, such as villagers, are not part of this. Give your structure its own with [markers](/iris/23c-markers).
 
 ## Add a structure datapack
 

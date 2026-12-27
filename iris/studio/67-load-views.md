@@ -2,7 +2,7 @@
 title: "Iris Studio: Load layers"
 description: "Read the map layers Object load, Decorator load and Layer load and find the biome that asks for the most work"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, load, objects, decorators, layers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,7 +12,7 @@ Three layers of the [map](/iris/studio/50-maps) color your world by the amount o
 
 | Layer | Key | What it looks at |
 |---|---|---|
-| **Object load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins |
+| **Object load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins, and [recipes](/iris/studio/56-procedural) that build them |
 | **Decorator load** | `F7` | [Decorators](/iris/studio/01-concepts#decorator): grass, flowers, mushrooms, single blocks on the ground |
 | **Layer load** | `F8` | [Layers](/iris/studio/01-concepts#layer): grass, dirt, stone and whatever lies below |
 
@@ -28,7 +28,7 @@ They read your settings. They do not measure time, so the same color can cost mo
 1. Press `M`, then click **Object load** at the end of the tabs above the map.
 2. Click a red place. The panel on the right names the biome.
 3. Click **Edit in Pack**, or press `E`. The biome opens.
-4. Go to **Vegetation and objects** on the part [Geography](/iris/studio/52-geography#the-other-settings-of-a-biome) of the tab **Design**. The tab **Settings** has the same entries under `objects` and `decorators`.
+4. Go to **Vegetation and objects** on the part [Geography](/iris/studio/52-geography#the-other-settings-of-a-biome) of the tab **Design**. The tab **Settings** has the same entries under `objects`, `proceduralObjects` and `decorators`.
 
 ![The layer Decorator load with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/load.webp)
 
@@ -44,7 +44,7 @@ Studio adds up one number for each biome:
 
 | Layer | The number behind the color |
 |---|---|
-| **Object load** | `density` × `chance` of every object entry. This is about the number of tries per chunk |
+| **Object load** | `density` × `chance` of every object entry and every recipe. This is about the number of tries per chunk |
 | **Decorator load** | `chance` of every decorator. A plant that grows several blocks tall counts with its `stackMax` |
 | **Layer load** | The number of layers |
 
@@ -65,13 +65,13 @@ The same piece of land in all three layers:
 
 | **Object load** | **Decorator load** | **Layer load** |
 |---|---|---|
-| ![A gray sea between green land, with two small red forests](https://media.volmitsoftware.com/iris-assets/studio/generators/load-object.webp) | ![The same place with olive and green land and several red and orange areas](https://media.volmitsoftware.com/iris-assets/studio/generators/load-decorator.webp) | ![The same place with orange, red and light green land and a green sea](https://media.volmitsoftware.com/iris-assets/studio/generators/load-layer.webp) |
+| ![A large gray area in the middle, mostly yellow and green land around it, and two small red forests at its right edge](https://media.volmitsoftware.com/iris-assets/studio/generators/load-object.webp) | ![The same place with the gray area in the middle, dark green land around it and several red areas near the edges](https://media.volmitsoftware.com/iris-assets/studio/generators/load-decorator.webp) | ![The same place with a large green area in the middle and orange, red and light green land around it](https://media.volmitsoftware.com/iris-assets/studio/generators/load-layer.webp) |
 
 The number does not know how large an object is. A meadow with ten bushes per chunk is redder than a forest with two giant trees. So read the red color as *look here*, and then look at the entries of the biome.
 
 ### Colors with the desktop app
 
-When Iris itself draws the map, after a click on **Exact map** in the [desktop app](/iris/studio/73-desktop-app), each layer has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome. A plant that grows several blocks tall counts once.
+When Iris itself draws the map, after a click on **Exact map** in the [desktop app](/iris/studio/73-desktop-app), each layer has one hue: yellow-green for objects, green for decorators and blue for layers. White stands for nothing, a pale color for a small share and the full color for the heaviest biome.
 
 ## What the numbers do to a server
 

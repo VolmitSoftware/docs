@@ -2,7 +2,7 @@
 title: "Image Maps"
 description: "Drive Iris generation from PNG data: the resource model, accepted source images, and where to edit them"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -147,10 +147,22 @@ JPEG, WebP, TIFF, BMP, and other formats are not image-map inputs. Convert them 
 |---|---|
 | Width | 1 through 16,384 pixels |
 | Height | 1 through 16,384 pixels |
-| Total pixels | At most 16,777,216 |
+| Total pixels | At most 67,108,864 |
 | Shape | Square or rectangular |
 
-Both the per-axis and total-pixel limits apply. A `4096 x 4096` or `16384 x 1024` image has exactly 16,777,216 pixels and is valid; `4097 x 4096` exceeds the total even though each axis is individually legal. Keep the image only as detailed as the world requires, and raise `blocksPerPixel` when one source pixel should cover several blocks.
+Both the per-axis and total-pixel limits apply. An `8192 x 8192` or `16384 x 4096` image has exactly 67,108,864 pixels and is valid; `8193 x 8192` exceeds the total even though each axis is individually legal. Keep the image only as detailed as the world requires, and raise `blocksPerPixel` when one source pixel should cover several blocks.
+
+### Memory
+
+Each world holds its image maps in memory while it generates. A map is held once, no matter how many generator styles and bindings use it.
+
+| Map | Bytes per pixel | At 4096 x 4096 | At 8192 x 8192 |
+|---|---|---|---|
+| Grayscale 8-bit, `ALPHA_MASK`, `COLOR_MAP` with up to 255 targets | 1 | 16 MB | 64 MB |
+| Grayscale 16-bit, `COLOR_MAP` with more targets | 2 | 32 MB | 128 MB |
+| `RGB_HEIGHT`, any map with `smoothingRadius` above 0 | 4 | 64 MB | 256 MB |
+
+While a map loads, its decoded PNG takes another 1 to 4 bytes per pixel.
 
 ### Channel and bit-depth matrix
 

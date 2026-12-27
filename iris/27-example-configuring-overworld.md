@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -177,7 +177,7 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `generators` is `[{ "generator": "plain", "min": 7, "max": 23 }]`: 7 to 23 blocks above sea level
 - `layers` is one block of grass over two blocks of dirt, then mixed bands of coarse dirt and stone. The dimension rock palette fills below
 - `proceduralObjects.recipes` places [recipes](/iris/17-procedural-objects) such as `procedural/trees/temperate/field-oak` and `procedural/rocks/meadow/boulder-nest`, and rarely a tent camp or a broken cart
-- `decorators` scatter grass and meadow flowers and add the shared snippets `snippet/decorator/plants/leaf-litter-veins-c0-25` and `snippet/decorator/shrubs/bush`. The flowers use a `SIMPLEX` style and a `CELLULAR` variance, so they grow in patches of one kind
+- `decorators` scatter grass and meadow flowers and add the shared snippets `snippet/decorator/plants/leaf-litter-veins-c0-25` and `snippet/decorator/shrubs/bush`. Grass and flowers use a `SIMPLEX` style, so they stand thicker in some places than in others. The `patchFill` of the grass is `0.45` and that of the flowers `0.25`, which makes the groups of flowers looser
 
 `generators/plain.json` is the height source both that biome and your meadow use: a `PLATEAU` layer at zoom 3 with a trace of `SIMPLEX` on top, behind a `ROUND` interpolator at horizontal scale 52.
 

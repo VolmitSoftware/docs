@@ -391,7 +391,7 @@ Every entry of `roofs` and `wingRoofs` takes these settings. The last column nam
 | `crest` | `false` | Runs a railing along the ridge or around the flat top | roofs with a ridge, `MANSARD` |
 | `turrets` | `0` | Small turrets with pointed caps on the brim, up to 4. Needs walls 7 blocks wide or more, best with an overhang of 2 | `WITCH_HAT`, `CONE` |
 
-The side to which a roof bends, and the higher end of a tilted ridge, are drawn per variant. Everything a roof reaches past the walls counts into `width` and `depth` of the building. For a mushroom that is `overhang` plus `bulge` on every side.
+The side to which a roof bends, and the higher end of a tilted ridge, are drawn per variant. Everything a roof reaches past the walls counts into `width` and `depth` of the building. For a mushroom that is `overhang` plus `bulge` on every side. The eaves of a roof stop where they meet the walls or the roof of another wing.
 
 Round and octagonal buildings have no dormers and no `balcony`. Give them `galleries` instead.
 
@@ -619,7 +619,7 @@ The layers go from the bottom to the top, and the last row of each is the front.
 | `turn` | none | Degrees it is turned clockwise from facing the front. A log stands upright, and lies down once it has a `turn` |
 | `upper` | `false` | Puts a slab, stair or trapdoor in the upper half of its spot |
 | `fixture` | none | A block of its own instead, with [what it holds](/iris/17-procedural-objects#loot-spawners-signs-and-markers). A bed brings its other half |
-| `clear` | `false` | Takes away what earlier parts placed there, such as the inside of a box |
+| `clear` | `false` | Takes away what earlier parts placed there, such as the inside of a box. Below the ground the object stands on, the position is dug out |
 
 | `layers` entry | Default | What it does |
 |----------------|---------|--------------|

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain"
 description: "Iris biome atlas entry for mountain/mountain in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -78,7 +78,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `mountain/mountain` | Undergrowth | `procedural/undergrowth/mountain/creeping-pine` |
 |  | Rocks | `procedural/rocks/highland/crag` |
 |  | Ground | `procedural/ground/scree` |
-|  | Remains | `procedural/remains/cairn` |
 | `mountain/mountain-extended` | Undergrowth | `procedural/undergrowth/mountain/heath-cushions` |
 |  | Rocks | `procedural/rocks/highland/needles`, `procedural/rocks/highland/slate-shelves` |
 |  | Ground | `procedural/ground/scree` |

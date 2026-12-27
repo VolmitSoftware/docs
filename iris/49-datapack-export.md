@@ -2,7 +2,7 @@
 title: "Datapack Export"
 description: "Compile an Iris pack into a vanilla worldgen datapack for Minecraft 26.3 and later"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-28T00:00:00.000Z
@@ -78,6 +78,7 @@ The table lists every difference from an Iris world with the same pack. Studio s
 | Water | `SEA_INLET` | Hydrology [sea inlets](/iris/36-rivers#undergroundseainlets) are not exported, so low coasts have no tidal arms |
 | Water | `GROTTO` | Hydrology [grottos](/iris/36-rivers#undergroundgrottos) are not exported, so tall coasts have no sea caves |
 | Water | `CAVE_POOL` | Hydrology [cave pools](/iris/36-rivers#undergroundcavepools) are not exported, so cave floors hold no standing water of their own |
+| Water | `CAVE_POOL` | Hydrology [lava caves](/iris/36-rivers#undergroundlavacaves) are not exported, so deep caves hold no lava lakes, streams or falls |
 | Water | | Water below `fluidHeight` is placed in cells of 16 × 12 × 16 blocks, so some low ground beside shores and cliffs stays dry. Caves within 8 blocks of the terrain surface in ground less than 8 blocks above `fluidHeight`, and caves near coasts, fill with the dimension fluid up to `fluidHeight`. In a dimension whose fluid is lava, the sea does not enter any cave, and at least 4 blocks of rock stay between a cave and the sea floor above it |
 | Caves | `CAVE_SHAPES` | [Tunnels and caverns](/iris/15-caves-carving), such as the `shapes/…` entries in `caves` of the built-in packs, are not exported. The warning names each dimension, region and biome that lists some. The noise caves of the dimension and of cave biomes stay |
 | Caves | `CAVE_NOISE` | Noise caves that a surface biome sets, or a region without cave biomes, are not exported. The land there has the noise caves of the dimension |
@@ -97,9 +98,10 @@ The table lists every difference from an Iris world with the same pack. Studio s
 | Surface | `SLOPE` | Slope-dependent layers, decorators, and object placements measure slope over 3 blocks in the four cardinal directions. Objects wider than 32 blocks ignore `slopeCondition` |
 | Surface | `SEA_LAYER` | `seaLayers` are not exported |
 | Surface | | Post-processing terrain smoothing, which removes one-block bumps and fills one-block pits, is not exported |
-| Decoration | `DECORATOR_STYLE` | A decorator whose `style` is not `STATIC` covers the same share of columns as in the Iris world. Where the style forms patches, a Minecraft noise with the same patch size and coverage replaces it, so patches keep their size and spacing but not their exact shapes. Stacked decorators, decorators with a `forceBlock` or `topPalette`, underwater decorators, and cave ceiling decorators keep the coverage without the patches. A `variance` style that is not `STATIC` is not exported, so palette blocks are picked at random by weight |
+| Decoration | `DECORATOR_STYLE` | A decorator whose `style` is not `STATIC` covers the same share of columns as in the Iris world. Where the style forms patches, a Minecraft noise with the same patch size and coverage replaces it, so patches keep their size and spacing but not their exact shapes. Plants stand equally thick over a whole patch instead of thinning out toward its edge. Stacked decorators, decorators with a `forceBlock` or `topPalette`, underwater decorators, and cave ceiling decorators keep the coverage without the patches. A `variance` style that is not `STATIC` is not exported, so palette blocks are picked at random by weight |
 | Decoration | | Two-block plants such as `tall_seagrass` place both halves, including on the sea floor, where Iris places only the palette half |
-| Decoration | `CAVE_DECORATOR` | Cave ceiling decorators place at an estimated density instead of on every cave ceiling |
+| Decoration | `CAVE_DECORATOR` | Cave ceiling decorators place at an estimated density instead of on every cave ceiling. [`WALL` decorators](/iris/16-surfaces-decorators-deposits#cave-walls) are left out, because a Minecraft feature cannot find the walls of a cave |
+| Decoration | | The `headroom` of decorators and of cave objects is not exported, so they also appear in caves that are too low or too high for them |
 | Decoration | `SCALE_STACK` | Decorators with `scaleStack` use their fixed stack range instead of scaling to the space available |
 | Decoration | `DEPOSIT_SCOPE` | Deposits with `placementScope: ABOVE_TERRAIN` also generate inside overhangs and floating terrain within their height band |
 | Decoration | `DEPOSIT_SIZE` | Deposit clumps export at their average size. A clump holds at most 64 blocks, and a deposit places at most 256 clumps per chunk |
@@ -110,7 +112,7 @@ The table lists every difference from an Iris world with the same pack. Studio s
 | Objects | | Procedural tree roots do not check for caves or Minecraft structures below them. Trees wider than 32 blocks keep their built roots |
 | Objects | `OBJECT_VACUUM` | Vacuum terrain shaping is not exported. Objects in a vacuum mode place at their center height |
 | Objects | | Surface objects place at the terrain height under their center. `MIN_HEIGHT`, `MAX_HEIGHT`, their `FAST_` forms, and the stilt modes built on them take the lowest or highest terrain across every rotation the placement allows, not only the rotation that is placed. The object moves at most 32 blocks from the terrain height under its center, and placements that need more are skipped. Objects wider than 32 blocks place at the terrain height under their center. `requireSurfaceSupport` checks the corners of the object's lowest row, widened by `surfaceSupportBuffer`, instead of every column under it. Each corner needs `surfaceSupportDepth` blocks of solid ground within 16 blocks below the object's anchor height, so objects are skipped where the ground falls more than 16 blocks across their footprint. Stilted placements skip this check and stilt down to the ground |
-| Objects | | Leaves and other waterloggable object blocks fill with water where they replace water or touch it from the side or above, and the water spreads through connected leaves. Iris keeps them dry unless the placement sets `waterloggable` or `underwater` |
+| Objects | | Leaves and other waterloggable object blocks fill with water where they replace water or touch it from the side or above, and the water spreads through connected leaves. Iris fills every block that can hold water where it stands in water, and dries the ones above it |
 | Objects | | Sea pickles, coral plants, and coral fans with nothing under them in the object, and coral wall fans with nothing behind them, are left out |
 | Objects | `STRUCTURE_AVOIDANCE` | Objects do not avoid Minecraft structures |
 | Objects | `CUSTOM_BLOCK` | Object blocks that are not Minecraft blocks, such as blocks from plugins or mods, are replaced by their fallback in the pack or left out |

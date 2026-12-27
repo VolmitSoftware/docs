@@ -2,7 +2,7 @@
 title: "Biome Atlas — Birch Forest"
 description: "Iris biome atlas entry for temperate/birch-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -80,14 +80,12 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/woodland/boulder-nest`, `procedural/rocks/woodland/fieldstones` |
 |  | Ground | `procedural/ground/forest-floor` |
-|  | Remains | `procedural/remains/broken-cart` |
 |  | Saved models, Overworld | `trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
 |  | Saved models, Underworld | `underworld/wastes/trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
 | `temperate/birch-forest-extended` | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/woodland/outcrop` |
 |  | Ground | `procedural/ground/forest-floor` |
-|  | Remains | `procedural/remains/tent-camp` |
 |  | Saved models, Overworld | `trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
 |  | Saved models, Underworld | `underworld/wastes/trees/birch/`: `antioch3` to `antioch6b`, `forest1` to `forest4` |
 | `temperate/golden-poplar-grove` | Trees | `procedural/trees/temperate/`: `young-golden-poplar`, `golden-poplar`, `leaning-golden-poplar`, `forked-golden-poplar` |

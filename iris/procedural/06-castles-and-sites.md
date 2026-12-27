@@ -763,7 +763,7 @@ Add this to a region or a biome of your pack.
 }
 ```
 
-`spacing` is the size of a grid in chunks with one try in each cell. Keep it well above twice the `maxSizeChunks`. `/iris goto structure hill-castle` takes you to the nearest castle in new land. [Place It in the World](/iris/procedural/09-place-in-the-world) explains the rest.
+`spacing` is the size of a grid in chunks with one structure in each cell. Keep it well above twice the `maxSizeChunks`. `/iris goto structure hill-castle` takes you to the nearest castle in new land. [Place It in the World](/iris/procedural/09-place-in-the-world) explains the rest.
 
 ## Next
 

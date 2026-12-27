@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Yellow"
 description: "Iris biome atlas entry for prismatics/yellow in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_yellow`.
-- **Surface:** 2-4 blocks: `minecraft:yellow_concrete_powder`; 1 block: `minecraft:yellow_stained_glass`; 2-4 blocks: `minecraft:sulfur`, `minecraft:honeycomb_block`; 1-2 blocks: `minecraft:yellow_glazed_terracotta`; 1-3 blocks: `minecraft:sulfur`; 1-2 blocks: `minecraft:yellow_stained_glass`. Wall palette: `minecraft:sulfur`, `minecraft:honeycomb_block`, `minecraft:yellow_stained_glass`.
-- **Ground cover:** `minecraft:sulfur_spike`, `minecraft:yellow_candle`.
+- **Surface:** 2-4 blocks: `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:yellow_terracotta`; 1-2 blocks: `minecraft:yellow_terracotta`, `minecraft:sulfur`; 2-4 blocks: `minecraft:potent_sulfur`, `minecraft:sulfur`; 1-2 blocks: `minecraft:yellow_terracotta`, `minecraft:sandstone`; 1-3 blocks: `minecraft:potent_sulfur`, `minecraft:sulfur`. Wall palette: `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:yellow_terracotta`.
+- **Ground cover:** `minecraft:dead_bush`, `minecraft:short_dry_grass`, `minecraft:sulfur_spike`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_yellow_d4efe528`.
-- **Surface:** 2-4 blocks: `minecraft:glowstone`; 1 block: `minecraft:yellow_stained_glass`; 2-4 blocks: `minecraft:sulfur`, `minecraft:yellow_terracotta`; 1-2 blocks: `minecraft:yellow_glazed_terracotta`; 1-3 blocks: `minecraft:honeycomb_block`; 1-2 blocks: `minecraft:yellow_stained_glass`. Wall palette: `minecraft:sulfur`, `minecraft:yellow_terracotta`, `minecraft:honeycomb_block`, `minecraft:yellow_stained_glass`.
-- **Ground cover:** `minecraft:sulfur_spike`, `minecraft:yellow_candle`.
+- **Surface:** 2-4 blocks: `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:yellow_terracotta`; 1-2 blocks: `minecraft:yellow_terracotta`, `minecraft:sulfur`; 2-4 blocks: `minecraft:potent_sulfur`, `minecraft:sulfur`; 1-2 blocks: `minecraft:yellow_terracotta`; 1-3 blocks: `minecraft:potent_sulfur`, `minecraft:sulfur`. Wall palette: `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:yellow_terracotta`.
+- **Ground cover:** `minecraft:sulfur_spike`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#E1D5A4` | `#F3EECC` | `#D7BC5C` | `#62541E` | `#D9C968` | `#FFE24A` |
+| Overworld | `#E1D5A4` | `#F3EECC` | `#D7BC5C` | `#62541E` | `#FFE628` | `#FFE24A` |
 | Underworld | `#161313` | `#746534` | `#AB5320` | `#511812` | `#D9C968` | `#FFE24A` |
 
 ## Procedural objects

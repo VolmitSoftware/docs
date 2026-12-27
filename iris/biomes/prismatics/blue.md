@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Blue"
 description: "Iris biome atlas entry for prismatics/blue in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_blue`.
-- **Surface:** 2-4 blocks: `minecraft:blue_concrete_powder`; 1 block: `minecraft:blue_stained_glass`; 2-4 blocks: `minecraft:blue_wool`, `minecraft:blue_terracotta`; 1-2 blocks: `minecraft:blue_glazed_terracotta`; 1-3 blocks: `minecraft:blue_wool`; 1-2 blocks: `minecraft:blue_stained_glass`. Wall palette: `minecraft:blue_wool`, `minecraft:blue_terracotta`, `minecraft:blue_stained_glass`.
-- **Ground cover:** `minecraft:blue_carpet`, `minecraft:sculk_vein`, `minecraft:blue_candle`.
+- **Surface:** 1 block: `minecraft:sculk`, `minecraft:blue_terracotta`, `minecraft:grass_block`, `minecraft:light_blue_terracotta`; 1-3 blocks: `minecraft:blue_terracotta`, `minecraft:sculk`; 2-4 blocks: `minecraft:blue_terracotta`, `minecraft:light_blue_terracotta`; 2-4 blocks: `minecraft:deepslate`, `minecraft:blue_terracotta`. Wall palette: `minecraft:sculk`, `minecraft:blue_terracotta`, `minecraft:light_blue_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:cornflower`, `minecraft:blue_orchid`, `minecraft:sculk_vein`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_blue_30d00b90`.
-- **Surface:** 2-4 blocks: `minecraft:warped_wart_block`; 1 block: `minecraft:blue_stained_glass`; 2-4 blocks: `minecraft:blue_terracotta`, `minecraft:warped_wart_block`; 1-2 blocks: `minecraft:blue_glazed_terracotta`; 1-3 blocks: `minecraft:blue_wool`; 1-2 blocks: `minecraft:blue_stained_glass`. Wall palette: `minecraft:blue_terracotta`, `minecraft:warped_wart_block`, `minecraft:blue_wool`, `minecraft:blue_stained_glass`.
-- **Ground cover:** `minecraft:sculk_vein`, `minecraft:blue_carpet`, `minecraft:blue_candle`.
+- **Surface:** 1 block: `minecraft:sculk`, `minecraft:blue_terracotta`, `minecraft:grass_block`, `minecraft:light_blue_terracotta`; 1-3 blocks: `minecraft:blue_terracotta`, `minecraft:sculk`; 2-4 blocks: `minecraft:blue_terracotta`, `minecraft:light_blue_terracotta`; 2-4 blocks: `minecraft:deepslate`, `minecraft:blue_terracotta`. Wall palette: `minecraft:sculk`, `minecraft:blue_terracotta`, `minecraft:light_blue_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:sculk_vein`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#8AA4DE` | `#ADBBE6` | `#405EAD` | `#162650` | `#5E8BC8` | `#6B97F0` |
-| Underworld | `#161212` | `#2A3D6C` | `#AB481F` | `#561F10` | `#524744` | `#5E5452` |
+| Overworld | `#8AA4DE` | `#ADBBE6` | `#405EAD` | `#162650` | `#2A5CFF` | `#4F7DFF` |
+| Underworld | `#161212` | `#2A3D6C` | `#AB481F` | `#561F10` | `#2A5CFF` | `#4F7DFF` |
 
 ## Procedural objects
 

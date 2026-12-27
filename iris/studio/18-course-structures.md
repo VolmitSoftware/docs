@@ -2,7 +2,7 @@
 title: "Course 8: Buildings and Structures"
 description: "Bring in a building of your own, put it at an exact spot and spread stone circles and dungeons over the land"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, course, structures, objects, dungeon"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,7 +16,7 @@ Something to find makes people explore. In this lesson Pine Coast gets a wooden 
 - **Object**: a build saved as one piece, in a file ending in `.iob`. The lookout of this lesson is one.
 - **Structure**: a place made of several objects that Iris arranges, such as a stone circle or a dungeon. No two of them look the same.
 - **Placement**: the rule that says where and how often something appears.
-- **Candidate**: a spot where a structure may stand. Iris still looks at the ground there and leaves the spot out if it is too steep or under water.
+- **Candidate**: a spot where a structure may stand. Iris still looks at the ground there and moves on to another spot close by if it is too steep or under water.
 
 | You want | Use |
 |---|---|
@@ -128,7 +128,7 @@ Structures come with many parts, and Studio brings finished ones.
 </div>
 
 1. Click **Design** and then **Placement** on the right. If you left the henge, it is under **Pack → Structures**.
-2. The map shows your biomes from above, without rivers and lakes. Every orange dot is a candidate, and the line below the map counts them: there are two. Iris tries only one spot in every 32 by 32 chunks, and most of these spots do not lie in a meadow.
+2. The map shows your biomes from above, without rivers and lakes. Every orange dot is a candidate, and the line below the map counts them: there are two. Every 32 by 32 chunks hold one candidate at most, and most of them do not lie in a meadow.
 3. Type `12` in **Spacing in chunks** and press Enter. Now there are 24 dots, all of them in meadows. Your map may show another piece of land than the picture, and another number of dots.
 4. Click a dot, then **View in 3D**. Studio opens the piece of land the dot lies in, 512 by 512 blocks. The dot itself is not marked there.
 
@@ -140,7 +140,7 @@ Use the map to judge how many there are and how far apart they lie. The meadows 
 |---|---|---|---|---|
 | 1 | The map | The candidates in your world | | |
 | 2 | **Add placement** | Uses the same structure in one more biome, region or the whole dimension | | |
-| 3 | **Spacing in chunks** | Iris divides the world into squares of this size and tries one spot in each | `32`, which is 512 blocks | Smaller gives more structures. Half the number gives about four times as many. When the spacing is larger than the biome, there may be none |
+| 3 | **Spacing in chunks** | Iris divides the world into squares of this size and builds one structure in each | `32`, which is 512 blocks | Smaller gives more structures. Half the number gives about four times as many. When the spacing is larger than the biome, there may be none |
 | 4 | **Separation** | The smallest distance between two of them, in chunks. It has to be smaller than the spacing | `8` | Close to the spacing gives an even grid. `0` lets two of them stand side by side |
 | 5 | **Anchor** | `SURFACE` starts on the ground, `HEIGHT_BAND` below it, somewhere between **Min height** and **Max height** | `SURFACE` | |
 | 6 | **Remove from Meadow** | Takes the structure out of this biome. Its files stay in the pack | | |
@@ -149,9 +149,9 @@ Use the map to judge how many there are and how far apart they lie. The meadows 
 |---|---|
 | ![The map with two candidates](https://media.volmitsoftware.com/iris-assets/studio/course2/henge-32.webp) | ![24 candidates in the meadows of the map](https://media.volmitsoftware.com/iris-assets/studio/course2/henge-12.webp) |
 
-A stone circle needs fairly level ground. It looks for some near its candidate and stays away if there is none. That is why you will find fewer circles than dots. For the same reason **3D world** in the browser shows the land and not the structure. The [desktop app](/iris/studio/73-desktop-app) shows the finished place with everything on it.
+A stone circle needs fairly level ground. It looks for some near its candidate, and where there is none Iris tries other spots of the square. So a circle can stand up to 10 chunks away from its dot, and a dot without a circle is rare. For the same reason **3D world** in the browser shows the land and not the structure. The [desktop app](/iris/studio/73-desktop-app) shows the finished place with everything on it.
 
-![Finished land: the stone circle at eye level, with tall stones in the grass and a gate behind them](https://media.volmitsoftware.com/iris-assets/studio/course2/henge-done.webp)
+![Finished land: the stone circle at eye level, with broken stones covered in vines between grass and flowers](https://media.volmitsoftware.com/iris-assets/studio/course2/henge-done.webp)
 
 Other structures for a northern coast: **Northern hamlet** (a small village), **Lost outposts** (ruins), **Northern castle** and **Stone gates**. Give big ones a spacing of `40` or more. People stop looking at something they see every minute.
 

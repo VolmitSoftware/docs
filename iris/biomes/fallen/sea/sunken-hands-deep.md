@@ -2,7 +2,7 @@
 title: "Deep Sea of Sunken Hands: Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/sea/sunken-hands-deep"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -10,7 +10,11 @@ dateCreated: 2026-12-25T00:00:00.000Z
 
 `fallen/sea/sunken-hands-deep` is a direct sea root in the Overworld and Underworld packs. Both packs keep its shape and use their own materials, colors and creatures.
 
-The deep part of the same sea. Tall arms and claws stand closer together here, and rib cages lie on the bottom.
+The deep part of the same sea. Rib cages, spines and single bones stand on the bottom. Here and there a forearm rises from the bottom, and its hand stands above the water.
+
+![An open hand of stone that stands above a deep sea, its forearm below the surface](https://media.volmitsoftware.com/iris-assets/structures/fallen/drowning-hand.webp)
+
+The hand is the structure `generated/fallen/drowning-hand`. See [Great hands](/iris/46-overworld-structures#great-hands).
 
 ## Selection role and weight
 
@@ -25,7 +29,7 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 `underwater` makes soft hills and hollows on the bottom. See [Generators and noise](/iris/14-generators-noise).
 
-`underwater` maps to `-62..-34` relative to the dimension fluid height.
+`underwater` maps to `-60..-42` relative to the dimension fluid height.
 
 ## Overworld treatment
 
@@ -50,7 +54,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Hands and bones | `procedural/fallen/coast/`: `raised-claw`, `towering-arm`, `overhanging-claw`, `sweeping-arm`, `closing-claws`, `limp-hand`, `small-hands`, `rib-cage`, `beast-skull` |
+| Hands and bones | `procedural/fallen/sea/`: `rib-hall`, `spine-ridge`, `pelvis`, `long-bone`, `shoulder-blade`, `finger-bones` |
 
 ## Child and floating variants
 

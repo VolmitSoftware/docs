@@ -2,7 +2,7 @@
 title: "Water Inspection"
 description: "Find rivers, ponds, lakes, sea inlets, grottos and cave pools with /iris find river, see them on the map of Iris Studio, and validate hydrology settings"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -38,7 +38,7 @@ A tier's `name` sets the type of its channels: `stream`, `river`, or `major` (al
 
 The search covers 7,168 blocks around the player. For every type except `cave_pool` it combines the water recorded in generated chunks with the water planned for chunks that are not generated, so it can send a player to terrain that generates on arrival; a sea inlet is found at any point along its planned arm. In chunks that hold terrain from a different pack version or hydrology plan, only the water those chunks recorded when they generated is found.
 
-`cave_pool` searches generated chunks only, because pools follow the carved caves of each chunk and are not planned ahead. When no pool is recorded within range, the command says so: "No cave pool found in generated chunks within 7168 blocks. Cave pools form in carved caves, so only chunks that have already generated can hold one."
+`cave_pool` searches generated chunks only, because pools follow the carved caves of each chunk and are not planned ahead. Lava caves count as cave pools. When no pool is recorded within range, the command says so: "No cave pool found in generated chunks within 7168 blocks. Cave pools form in carved caves, so only chunks that have already generated can hold one."
 
 | Platform | Command | Arguments |
 |----------|---------|-----------|
@@ -98,7 +98,7 @@ For every dimension with `hydrology.enabled: true`, the validator works in two s
 
 First it checks the settings it can read without compiling them, and reports every failure of this kind at once as a blocking error:
 
-- a range (`tiers[].halfWidth`, `ponds.freeboard`, `ponds.seeded.radius`, `ponds.seeded.depth`, `ponds.seeded.channelSpacing`, `underground.seaInlets.length`, `mouthHalfWidth`, `headHalfWidth`, `depth`, `underground.grottos.radius`, `headroom`, `mouthWidth`, `length`, `underground.cavePools.freeboard`) that is not `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, or that goes below its floor (`freeboard` not below `0`, the others above `0`);
+- a range (`tiers[].halfWidth`, `ponds.freeboard`, `ponds.seeded.radius`, `ponds.seeded.depth`, `ponds.seeded.channelSpacing`, `underground.seaInlets.length`, `mouthHalfWidth`, `headHalfWidth`, `depth`, `underground.grottos.radius`, `headroom`, `mouthWidth`, `length`, `underground.cavePools.freeboard`, `underground.lavaCaves.area`, `streams`, `falls`) that is not `[min, max]` of two finite numbers with `min` at or below `max`, that holds fractions where whole numbers are required, or that goes below its floor (`freeboard`, `streams` and `falls` not below `0`, the others above `0`);
 - a tier `halfWidth` above `64`;
 - a `fluid` on a tier, on `ponds`, on `cavePools`, or on the `hydrologyPolicy` of the dimension, a region or a reachable biome that `hydrology.fluids` does not define;
 - a `hydrologyPolicy.fluid` that names a seam profile;
@@ -118,7 +118,7 @@ When those pass, it compiles the settings exactly as a starting world does. The 
 - a `ponds.seeded.density` outside `0..64`, or a `deformation.maxFill` below `0`;
 - a `materials` palette on a tier or on `ponds` whose `palette` list is missing, misspelled or empty, or a `shoreDepth` below `1`;
 - a duplicated fluid profile name, or a profile with an empty palette;
-- a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds`, of `cavePools` or of enabled `caveSprings`, or as `cavePools.deepFluid`;
+- a `seam` that names no profile, a seam profile that names a seam of its own, or a seam profile used as the `fluid` of a tier, of `ponds`, of `cavePools` or of enabled `caveSprings` or `lavaCaves`, or as `cavePools.deepFluid`;
 - sea inlet bounds (`spacing` below `1`, `mouthHalfWidth` outside `2..32` or below `headHalfWidth` max, `headHalfWidth` outside `1..8`, `depth` outside `2..16`, `maximumBankHeight` outside `2..128`, `taper` outside `0.5..4`, `widthVariation` outside `0..0.5`, `meanderWidth` outside `1..16`, `bankBand` outside `4..64`, a floor below the world bottom, a reach above 512 blocks), grotto bounds (`spacing` below `64`, `radius` outside `2..16`, `headroom` outside `3..32`, `mouthWidth` outside `3..24`, `length` max above `384`, `roughness` outside `0..1`, `arms` outside `0..4`, `linkChance` outside `0..1`) and, while cave pools are enabled, cave pool bounds (`radius` outside `1..22`, `maxDepth` below `1`, a `freeboard` max at or above `maxDepth`, a `maxArea` above `2025`);
 - an `underground.passages` that names no tunnel or cavern shape under `caves/`, or a `biome` of `grottos` that does not exist;
 - a water `decorators` entry with a `partOf` other than `SEA_FLOOR`, `SEA_SURFACE` or `SHORE_LINE`, a missing, misspelled or empty `palette`, an unknown block, a `forceBlock`, a `chance` outside `0..1`, or `stackMin` and `stackMax` out of order; the validator also resolves every plant block and rejects fluids, floor plants that cannot stand in water, and surface or shore plants that hold water.

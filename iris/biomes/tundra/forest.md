@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Forest"
 description: "Iris biome atlas entry for tundra/forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -79,7 +79,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/tundra/spruce-thicket` |
 |  | Rocks | `procedural/rocks/taiga/outcrop` |
 |  | Ground | `procedural/ground/scree` |
-|  | Remains | `procedural/remains/supply-cache` |
 | `tundra/forest-extended-cliffs` | Trees | `procedural/trees/tundra/`: `black-spruce`, `leaning-black-spruce`, `black-spruce-clump`, `pistolbutt-spruce` |
 |  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump` |
 |  | Rocks | `procedural/rocks/highland/slate-fins`, `procedural/rocks/highland/crag` |

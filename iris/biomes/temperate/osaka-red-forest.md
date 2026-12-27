@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Osaka Red Forest"
 description: "Iris biome atlas entry for temperate/osaka-red-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,7 +76,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/temperate/red-maple`, `procedural/trees/temperate/tall-red-maple`, `procedural/trees/temperate/young-red-maple` |
 | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
 | Rocks | `procedural/rocks/woodland/outcrop`, `procedural/rocks/woodland/river-stones` |
-| Remains | `procedural/remains/blossom-rest` |
 
 ## Children
 

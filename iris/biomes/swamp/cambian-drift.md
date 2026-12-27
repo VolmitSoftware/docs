@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Cambian Drift"
 description: "Iris biome atlas entry for swamp/cambian-drift in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -78,11 +78,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `swamp/cambian-drift` | Trees | `procedural/trees/swamp/drift-mast`, `procedural/trees/swamp/snapped-drift-mast`, `procedural/trees/swamp/plated-fungus` |
 |  | Undergrowth | `procedural/undergrowth/swamp/bog-log`, `procedural/undergrowth/swamp/thorn-tangle` |
 |  | Rocks | `procedural/rocks/swamp/root-gripped-boulder` |
-|  | Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
 | `swamp/cambian-drift-extended` | Trees | `procedural/trees/swamp/drift-mast`, `procedural/trees/swamp/snapped-drift-mast`, `procedural/trees/swamp/plated-fungus` |
 |  | Undergrowth | `procedural/undergrowth/swamp/rotten-stump`, `procedural/undergrowth/swamp/bog-log` |
 |  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
-|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 

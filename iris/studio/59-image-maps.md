@@ -2,7 +2,7 @@
 title: "Iris Studio: Image maps"
 description: "Put your own drawing into the world as height, biomes, regions, surface blocks or a mask"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, image map, heightmap, png"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -27,7 +27,7 @@ A picture alone changes nothing. The map gives it a meaning, and the binding swi
 - Save it as PNG. Other formats have to be converted first. Renaming a JPEG to `.png` does not work.
 - For height and masks use grayscale. For a color map use flat colors and switch *antialiasing* off in the drawing program. It softens edges with mixed colors, and each of them would count as a color of its own.
 - 16-bit grayscale has 65,536 steps between black and white, 8-bit has 256. On a map that spans 384 blocks, one 8-bit step is 1.5 blocks tall and can leave visible terraces.
-- A side can have up to 16,384 pixels, and the whole picture up to 16,777,216 pixels. That is 4096 by 4096.
+- A side can have up to 16,384 pixels, and the whole picture up to 67,108,864 pixels. That is 8192 by 8192.
 
 One pixel covers one block unless you change it. A picture of 1000 by 1000 pixels covers 1000 by 1000 blocks.
 
@@ -248,7 +248,7 @@ Without a mask, a map covers the whole world. With one, white means *use the map
 | **Falloff** | A soft edge above the threshold | 0, from 0 to 1 |
 | **Move mask up**, **Move mask down** | The order. It matters when you mix operations | |
 
-> The browser alone cannot draw a dimension that uses a map for `TERRAIN_HEIGHT`, `BIOME` or `REGION`. **Map** and **3D world** show a message there. The same is true for [landmarks](/iris/37-image-maps#place-a-coastal-landmark), which are maps that Iris puts in several places. The [desktop app](/iris/studio/73-desktop-app) draws them all. `SURFACE_BLOCK` works in the browser too, and shows only in the 3D world.
+> The browser alone cannot draw a dimension that uses a map for `TERRAIN_HEIGHT`, `BIOME` or `REGION`. **Map** and **3D world** say **No preview** there and name the setting. The pack is fine all the same. The same is true for [landmarks](/iris/37-image-maps#place-a-coastal-landmark), which are maps that Iris puts in several places. The [desktop app](/iris/studio/73-desktop-app) draws them all. `SURFACE_BLOCK` works in the browser too, and shows only in the 3D world.
 {.is-info}
 
 In **Views → Image maps** a click on a picture shows the color and what it stands for. To give a color a target, open the editor.

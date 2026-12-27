@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Wilds"
 description: "Iris biome atlas entry for tropical/wilds in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,7 +76,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `tropical/wilds` | Trees | `procedural/trees/tropical/jackfruit-tree`, `procedural/trees/tropical/banana-plant`, `procedural/trees/tropical/mango-tree` |
 |  | Undergrowth | `procedural/undergrowth/tropical/tree-fern` |
 |  | Rocks | `procedural/rocks/jungle/split-boulder`, `procedural/rocks/jungle/jungle-stones` |
-|  | Remains | `procedural/remains/jungle-cache`, `procedural/remains/jungle-lean-to` |
 | `tropical/highlands` | Trees | `procedural/trees/tropical/candelabra-pine` |
 |  | Undergrowth | `procedural/undergrowth/tropical/tree-fern` |
 |  | Rocks | `procedural/rocks/jungle/karst-tower`, `procedural/rocks/jungle/root-gripped-boulder` |

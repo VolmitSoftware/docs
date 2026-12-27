@@ -144,13 +144,15 @@ Villages, castles, camps and dungeons go in the `structures` list of a region, a
 
 ![Three maps of 64 by 64 chunks with a dot for every sheepfold: at most one in each square of 16 chunks and well apart, at most one in each square but some of them near each other, and four times as many squares of 8 chunks](https://media.volmitsoftware.com/iris-assets/procedural/guide/09-spacing.webp)
 
-Iris divides the land into squares and tries to put one structure at a random spot in each.
+Iris divides the land into squares and puts one structure at a random spot in each. Where the ground is too steep or too wet, it tries other spots of the square.
 
 - `spacing` is the side of a square in chunks. 16 chunks are 256 blocks. With half the spacing you get four times as many.
 - `separation` is the least number of chunks between two of them, and has to be smaller than `spacing`. A small number lets some stand close together.
 - `salt` is any number. Give each placement its own, or structures with the same `spacing` land in the same chunks.
 
-A square stays empty when its spot lies in another region, or when Iris finds no level and dry ground nearby. In mountains, use a smaller `spacing`.
+A square stays empty when its spot lies in the sea or in another region, or when none of its spots has level and dry ground. [When the land has no place](/iris/18-structures-overview#when-the-land-has-no-place) has the exact rules.
+
+With several structures in one list, those that [look alike](/iris/18-structures-overview#structures-that-look-alike) keep apart, so a camp is seldom followed by the next camp.
 
 Leave `spacing` well above twice the `maxSizeChunks` of the structure. For a walk of a few minutes from camp to camp, start with 12 to 16. For villages start with 24 to 32, and for castles and dungeons with 40 or more.
 
@@ -430,6 +432,7 @@ For a structure, open it, click **Design**, then **Placement**.
 
 ## Next
 
+- [Make Hands and Arms *Poses, giants, water in the palm and two hands that almost touch*](/iris/procedural/10-hands-and-arms)
 - [Object Placement *Every rule for scattered objects, with pictures*](/iris/20-object-placement)
 - [Structures Overview *Every field of a structure placement*](/iris/18-structures-overview#natural-placement)
 - [Loot *Tables, rarity and enchanted items*](/iris/23-loot)

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Taiga"
 description: "Iris biome atlas entry for tundra/taiga in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,7 +76,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `tundra/taiga` | Trees | `procedural/trees/tundra/skirted-fir`, `procedural/trees/tundra/weeping-birch`, `procedural/trees/tundra/taiga-snag` |
 |  | Undergrowth | `procedural/undergrowth/tundra/windthrown-spruce` |
 |  | Rocks | `procedural/rocks/taiga/erratic`, `procedural/rocks/taiga/boulder-nest` |
-|  | Remains | `procedural/remains/old-grave` |
 | `tundra/russet-poplar-woods` | Trees | `procedural/trees/tundra/`: `young-russet-poplar`, `russet-poplar`, `leaning-russet-poplar`, `forked-russet-poplar` |
 |  | Undergrowth | `procedural/undergrowth/tundra/autumn-bramble` |
 |  | Rocks | `procedural/rocks/taiga/outcrop` |

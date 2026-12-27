@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics White"
 description: "Iris biome atlas entry for prismatics/white in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_white`.
-- **Surface:** 2-4 blocks: `minecraft:white_concrete_powder`; 1 block: `minecraft:white_stained_glass`; 2-4 blocks: `minecraft:calcite`, `minecraft:snow_block`; 1-2 blocks: `minecraft:bone_block`; 1-3 blocks: `minecraft:calcite`; 1-2 blocks: `minecraft:white_stained_glass`. Wall palette: `minecraft:calcite`, `minecraft:snow_block`, `minecraft:white_stained_glass`.
-- **Ground cover:** `minecraft:snow`, `minecraft:icicle`, `minecraft:white_candle`.
+- **Surface:** 2-4 blocks: `minecraft:calcite`, `minecraft:snow_block`, `minecraft:diorite`; 1-2 blocks: `minecraft:diorite`, `minecraft:calcite`; 2-4 blocks: `minecraft:snow_block`, `minecraft:calcite`; 1-2 blocks: `minecraft:diorite`, `minecraft:calcite`; 1-3 blocks: `minecraft:calcite`, `minecraft:snow_block`. Wall palette: `minecraft:snow_block`, `minecraft:calcite`, `minecraft:diorite`.
+- **Ground cover:** `minecraft:snow`, `minecraft:icicle`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_white_83c7a04c`.
-- **Surface:** 2-4 blocks: `minecraft:quartz_block`; 1 block: `minecraft:white_stained_glass`; 2-4 blocks: `minecraft:bone_block`, `minecraft:quartz_block`; 1-2 blocks: `minecraft:bone_block`; 1-3 blocks: `minecraft:calcite`; 1-2 blocks: `minecraft:white_stained_glass`. Wall palette: `minecraft:bone_block`, `minecraft:quartz_block`, `minecraft:calcite`, `minecraft:white_stained_glass`.
-- **Ground cover:** `minecraft:dead_brain_coral`, `minecraft:dead_tube_coral`, `minecraft:white_candle`.
+- **Surface:** 2-4 blocks: `minecraft:diorite`, `minecraft:calcite`, `minecraft:white_terracotta`; 1-2 blocks: `minecraft:diorite`, `minecraft:calcite`; 2-4 blocks: `minecraft:calcite`, `minecraft:diorite`; 1-2 blocks: `minecraft:white_terracotta`, `minecraft:calcite`; 1-3 blocks: `minecraft:calcite`, `minecraft:diorite`. Wall palette: `minecraft:diorite`, `minecraft:calcite`, `minecraft:white_terracotta`.
+- **Ground cover:** `minecraft:dead_brain_coral`, `minecraft:dead_tube_coral`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#D8DFE3` | `#EEF2F4` | `#C1D5DC` | `#556064` | `#CDDBDB` | `#F2FAFB` |
-| Underworld | `#171313` | `#858E92` | `#BB4E15` | `#4F1A0F` | `#CDDBDB` | `#F2FAFB` |
+| Overworld | `#D8DFE3` | `#EEF2F4` | `#C1D5DC` | `#556064` | `#F4FAFA` | `#F2FAFB` |
+| Underworld | `#171313` | `#858E92` | `#BB4E15` | `#4F1A0F` | `#F4FAFA` | `#F2FAFB` |
 
 ## Procedural objects
 

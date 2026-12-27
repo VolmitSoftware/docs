@@ -2,7 +2,7 @@
 title: "Iris Studio: Regions and Biomes"
 description: "Mix ready-made regions and biomes into your world, add your own, and set the rain"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, regions, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -77,7 +77,7 @@ Each picture shows 512 by 512 blocks as the browser draws them, with the same se
 | **Magnetic badlands** | ![Magnetic badlands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-magnetic-badlands.webp =260x) | Magnetics Glass, Magnetics Dunes, Magnetics Plains, Magnetics Mycelium | Ocean Deep, Ocean Beach | Polarity Grotto, Magnetic Hollows |
 | **Giant mushroom beds** | ![Giant mushroom beds](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-giant-mushroom-beds.webp =260x) | Mushroom Forest, Crimson Mushroom Swamp, Mushroom Warped Forest, Mushroom Plains | Mushroom Lake, Mushroom Beach | Mushroom Tunnels, Moss Galleries |
 | **Amethyst terraces** | ![Amethyst terraces](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-amethyst-terraces.webp =260x) | Amethyst Rainforest, Amethyst Canyon, Weeping Mire, Mistveil Swamp | Ocean Deep, Tundra Beach | Amethyst Cavern, Travertine Gardens |
-| **The Fallen Lands** | ![The Fallen Lands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-the-fallen-lands.webp =260x) | Fields of Sweeping Arms, Finger Forest, Terraces of Pouring Hands, Valley of Skulls | Sea of Sunken Hands, Fingertip Beach | Ossuary, Reaching Dark |
+| **The Fallen Lands** | ![The Fallen Lands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-the-fallen-lands.webp =260x) | Clutching Ridges, Finger Karst, Unmet Hills, Rib Glades | Sea of Sunken Hands, Fingertip Beach | Ossuary, Reaching Dark |
 
 The foundation **Underworld** has a list of its own, with four regions for a world with lava and a roof:
 

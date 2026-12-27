@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Plains"
 description: "Iris biome atlas entry for mountain/plains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -82,13 +82,13 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|---|
 | `mountain/plains` | Trees | `procedural/trees/mountain/pollard-ash`, `procedural/trees/mountain/cut-pollard-ash` |
 |  | Undergrowth | `procedural/undergrowth/mountain/gorse`, `procedural/undergrowth/mountain/heath-cushions` |
-|  | Rocks | `procedural/rocks/highland/balanced-rock`; `procedural/rocks/megalith/stone-circle` |
+|  | Rocks | `procedural/rocks/highland/balanced-rock` |
 | `mountain/plain-extended` | Trees | `procedural/trees/mountain/bristlecone-pine` |
 |  | Undergrowth | `procedural/undergrowth/mountain/heath-cushions` |
-|  | Rocks | `procedural/rocks/woodland/fieldstones`; `procedural/rocks/highland/tor`; `procedural/rocks/megalith/menhir` |
+|  | Rocks | `procedural/rocks/woodland/fieldstones`; `procedural/rocks/highland/tor` |
 | `mountain/mplain-extended` | Trees | `procedural/trees/mountain/ponderosa-pine`, `procedural/trees/mountain/young-ponderosa-pine` |
 |  | Undergrowth | `procedural/undergrowth/mountain/gorse` |
-|  | Rocks | `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/dolmen` |
+|  | Rocks | `procedural/rocks/woodland/bare-rock` |
 
 ## Children
 

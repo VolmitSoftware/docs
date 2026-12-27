@@ -2,7 +2,7 @@
 title: "Sea of Sunken Hands: Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/sea/sunken-hands"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -10,7 +10,11 @@ dateCreated: 2026-12-25T00:00:00.000Z
 
 `fallen/sea/sunken-hands` is a direct sea root in the Overworld and Underworld packs. Both packs keep its shape and use their own materials, colors and creatures.
 
-Claws, arms and single fingers stand on the sea floor, with rib cages and the skulls of beasts between them.
+Rib cages, spines and single bones lie on the sea floor and stay below the surface. Here and there a whole hand reaches out of the water.
+
+![An arm of mossy stone that reaches out of a shallow sea](https://media.volmitsoftware.com/iris-assets/structures/fallen/raised-hand.webp)
+
+The hand is the structure `generated/fallen/raised-hand`. See [Great hands](/iris/46-overworld-structures#great-hands).
 
 ## Selection role and weight
 
@@ -25,7 +29,7 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 `underwater` makes soft hills and hollows on the bottom. See [Generators and noise](/iris/14-generators-noise).
 
-`underwater` maps to `-30..-9` relative to the dimension fluid height.
+`underwater` maps to `-29..-11` relative to the dimension fluid height.
 
 ## Overworld treatment
 
@@ -50,7 +54,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Hands and bones | `procedural/fallen/coast/`: `raised-claw`, `towering-arm`, `overhanging-claw`, `sweeping-arm`, `closing-claws`, `limp-hand`, `crooked-arm`, `maimed-hand`, `fingertips`, `small-hands`, `rib-cage`, `beast-skull` |
+| Hands and bones | `procedural/fallen/sea/`: `rib-hall`, `spine-ridge`, `pelvis`, `finger-bones`, `long-bone`, `lone-rib`, `shoulder-blade` |
 
 ## Child and floating variants
 

@@ -2,7 +2,7 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -297,7 +297,7 @@ This is unrelated to the tree feller (`iris.json` `treeFeller.enabled`, permissi
 | `skylight` | `DEFAULT` | False: permanently dark, regardless of terrain |
 | `ceiling` | `DEFAULT` | Logical bedrock ceiling for the client and gameplay. Independent of actual terrain |
 | `coordinateScale` | `-1` (unset) | Portal coordinate multiplier leaving this dimension. `8` is nether compression |
-| `ambientLight` | `-1` (unset) | 0 to 1 light floor. A resolved `1` also forces white ambient light color |
+| `ambientLight` | `-1` (unset) | 0 to 1 light floor. A resolved `1` works like `fullbright` |
 | `fixedTime` | `-1` (unset) | Locks the day cycle to this tick |
 | `cloudHeight` | `-1` (unset) | Cloud Y. `null` disables clouds |
 | `monsterSpawnBlockLightLimit` | `-1` (unset) | Maximum block light at which hostile mobs may spawn |

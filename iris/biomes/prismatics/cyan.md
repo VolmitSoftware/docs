@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Cyan"
 description: "Iris biome atlas entry for prismatics/cyan in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_cyan`.
-- **Surface:** 2-4 blocks: `minecraft:cyan_concrete_powder`; 1 block: `minecraft:cyan_stained_glass`; 2-4 blocks: `minecraft:prismarine`, `minecraft:warped_wart_block`; 1-2 blocks: `minecraft:cyan_glazed_terracotta`; 1-3 blocks: `minecraft:warped_wart_block`; 1-2 blocks: `minecraft:cyan_stained_glass`. Wall palette: `minecraft:prismarine`, `minecraft:warped_wart_block`, `minecraft:cyan_stained_glass`.
-- **Ground cover:** `minecraft:cyan_carpet`, `minecraft:glow_lichen`, `minecraft:cyan_candle`.
+- **Surface:** 1 block: `minecraft:prismarine`, `minecraft:warped_wart_block`, `minecraft:grass_block`, `minecraft:warped_nylium`; 1-3 blocks: `minecraft:warped_wart_block`, `minecraft:prismarine`; 2-4 blocks: `minecraft:prismarine`, `minecraft:warped_wart_block`; 1-3 blocks: `minecraft:cyan_terracotta`, `minecraft:warped_wart_block`. Wall palette: `minecraft:prismarine`, `minecraft:warped_wart_block`, `minecraft:cyan_terracotta`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_cyan_5dc9b2ab`.
-- **Surface:** 2-4 blocks: `minecraft:warped_nylium`; 1 block: `minecraft:cyan_stained_glass`; 2-4 blocks: `minecraft:warped_wart_block`, `minecraft:prismarine`; 1-2 blocks: `minecraft:cyan_glazed_terracotta`; 1-3 blocks: `minecraft:prismarine`; 1-2 blocks: `minecraft:cyan_stained_glass`. Wall palette: `minecraft:warped_wart_block`, `minecraft:prismarine`, `minecraft:cyan_stained_glass`.
-- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:cyan_candle`.
+- **Surface:** 1 block: `minecraft:prismarine`, `minecraft:warped_wart_block`, `minecraft:warped_nylium`; 1-3 blocks: `minecraft:warped_wart_block`, `minecraft:prismarine`; 2-4 blocks: `minecraft:prismarine`, `minecraft:warped_wart_block`; 1-3 blocks: `minecraft:warped_wart_block`. Wall palette: `minecraft:prismarine`, `minecraft:warped_wart_block`.
+- **Ground cover:** `minecraft:warped_roots`, `minecraft:warped_fungus`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#8BCBCB` | `#B4DFE2` | `#329E9F` | `#054647` | `#5EBAB0` | `#54D8D0` |
+| Overworld | `#8BCBCB` | `#B4DFE2` | `#329E9F` | `#054647` | `#18E6DC` | `#54D8D0` |
 | Underworld | `#151212` | `#1F5A5B` | `#B85828` | `#4D1A11` | `#594D4A` | `#6E6660` |
 
 ## Procedural objects

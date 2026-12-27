@@ -2,7 +2,7 @@
 title: "Ossuary: Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/carving/ossuary"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-25T00:00:00.000Z
 
 `fallen/carving/ossuary` is a direct cave root in the Overworld and Underworld packs. Only The Fallen Lands select it.
 
-A quieter cave of grey stone and pale moss. Stone skulls lie on the floor, alone or in heaps, between rib cages, jaws and arches made of a spine. A few candles stand beside them. They are not lit.
+A quieter cave of grey stone and pale moss. It holds the bones of the region at about a third of their size: rib cages, a row of vertebrae, a pelvis, shoulder blades and the bones of single fingers. The cave has no lamps. In Underworld a few candles stand on the floor. They are not lit.
 
 ## Named caves
 
@@ -39,11 +39,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:gravel`, `minecraft:stone`, `minecraft:pale_moss_block`, `minecraft:andesite`, `minecraft:tuff`. Decorator blocks: `minecraft:pale_moss_carpet`, `minecraft:pale_hanging_moss`, `minecraft:candle`. Registered biome: `overworld:fallen_ossuary`.
+Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_caves`. Primary cave palette: `minecraft:gravel`, `minecraft:tuff`, `minecraft:pale_moss_block`, `minecraft:deepslate`, `minecraft:cobbled_deepslate`. Decorator blocks: `minecraft:pale_moss_carpet`, `minecraft:pale_hanging_moss`. Registered biome: `overworld:fallen_ossuary`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:gravel`, `minecraft:tuff`, `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:candle`. Entity spawners: `nether/cave`. Registered biome: `underworld:underworld_fallen_ossuary`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:blackstone`, `minecraft:gravel`, `minecraft:basalt`, `minecraft:deepslate`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:candle`. Entity spawners: `nether/cave`. Registered biome: `underworld:underworld_fallen_ossuary`.
 
 ## Colors
 
@@ -60,7 +60,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Hands and bones | `procedural/fallen/ossuary/`: `round-skull`, `fallen-skull`, `skull-heap`, `rib-cage`, `spine-arch`, `lone-jaw`, `small-hands` |
+| Hands and bones | `procedural/fallen/ossuary/`: `rib-hall`, `rib-gate`, `spine-ridge`, `pelvis`, `shoulder-blade`, `long-bone`, `finger-bones`, `lone-rib`; `procedural/fallen/dark/hand-roots` |
 
 ## Child and floating variants
 

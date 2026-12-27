@@ -2,7 +2,7 @@
 title: "Generators, Noise & Expressions"
 description: "Iris documentation: Generators, Noise & Expressions"
 published: true
-date: 2026-12-25T03:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -188,7 +188,7 @@ Available methods: `NONE`, `ROUND`, `BILINEAR`, `STARCAST_3/6/9/12`, `BILINEAR_S
 
 `ROUND` averages the ground within a circle around each column, with less weight toward the edge. The slopes between two biomes come out soft and look the same in every direction. The other methods work on a square grid, which shows as straight creases along x and z on long, gentle slopes. `ROUND` is as wide as `BILINEAR_STARCAST_9` at the same `horizontalScale`, so you can change the name and keep the number.
 
-The bundled packs use `ROUND` everywhere, at scale `52` for land and `24` for the sea floor. `NONE` with scale `1` gives hard borders.
+The bundled packs use `ROUND` everywhere, at scale `52` for land and `24` for the sea floor. `fallen-karst` uses `38`, so its towers rise more steeply. `NONE` with scale `1` gives hard borders.
 
 ### Noise layer
 

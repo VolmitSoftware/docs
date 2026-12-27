@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Brown"
 description: "Iris biome atlas entry for prismatics/brown in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_brown`.
-- **Surface:** 2-4 blocks: `minecraft:brown_concrete_powder`; 1 block: `minecraft:brown_stained_glass`; 2-4 blocks: `minecraft:packed_mud`, `minecraft:brown_mushroom_block`; 1-2 blocks: `minecraft:brown_mushroom_block`; 1-3 blocks: `minecraft:brown_terracotta`; 1-2 blocks: `minecraft:brown_stained_glass`. Wall palette: `minecraft:packed_mud`, `minecraft:brown_mushroom_block`, `minecraft:brown_terracotta`, `minecraft:brown_stained_glass`.
-- **Ground cover:** `minecraft:brown_mushroom`, `minecraft:pointed_dripstone`, `minecraft:brown_candle`.
+- **Surface:** 2-4 blocks: `minecraft:coarse_dirt`, `minecraft:packed_mud`, `minecraft:rooted_dirt`; 1-2 blocks: `minecraft:brown_terracotta`, `minecraft:mud`; 2-4 blocks: `minecraft:packed_mud`, `minecraft:dripstone_block`, `minecraft:terracotta`; 1-2 blocks: `minecraft:rooted_dirt`, `minecraft:granite`; 1-3 blocks: `minecraft:brown_terracotta`, `minecraft:packed_mud`. Wall palette: `minecraft:brown_terracotta`, `minecraft:packed_mud`, `minecraft:dripstone_block`, `minecraft:granite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:dead_bush`, `minecraft:brown_mushroom`, `minecraft:pointed_dripstone`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_brown_23fa6592`.
-- **Surface:** 2-4 blocks: `minecraft:soul_soil`; 1 block: `minecraft:brown_stained_glass`; 2-4 blocks: `minecraft:soul_soil`, `minecraft:brown_terracotta`; 1-2 blocks: `minecraft:brown_mushroom_block`; 1-3 blocks: `minecraft:packed_mud`; 1-2 blocks: `minecraft:brown_stained_glass`. Wall palette: `minecraft:soul_soil`, `minecraft:brown_terracotta`, `minecraft:packed_mud`, `minecraft:brown_stained_glass`.
-- **Ground cover:** `minecraft:brown_mushroom`, `minecraft:wither_rose`, `minecraft:brown_candle`.
+- **Surface:** 2-4 blocks: `minecraft:soul_soil`, `minecraft:packed_mud`, `minecraft:dripstone_block`; 1-2 blocks: `minecraft:brown_terracotta`, `minecraft:soul_soil`; 2-4 blocks: `minecraft:packed_mud`, `minecraft:brown_terracotta`; 1-2 blocks: `minecraft:soul_soil`; 1-3 blocks: `minecraft:packed_mud`, `minecraft:dripstone_block`. Wall palette: `minecraft:soul_soil`, `minecraft:packed_mud`, `minecraft:brown_terracotta`, `minecraft:dripstone_block`.
+- **Ground cover:** `minecraft:brown_mushroom`, `minecraft:wither_rose`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B89B86` | `#C8B5A5` | `#81593F` | `#382315` | `#A37E58` | `#A87A52` |
+| Overworld | `#B89B86` | `#C8B5A5` | `#81593F` | `#382315` | `#B07A44` | `#A87A52` |
 | Underworld | `#161212` | `#553C2A` | `#AC4527` | `#4E1910` | `#A37E58` | `#A87A52` |
 
 ## Procedural objects

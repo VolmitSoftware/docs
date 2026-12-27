@@ -2,7 +2,7 @@
 title: "Settings: Parts of a recipe"
 description: "Stems, branches, blobs, materials and the other parts of a recipe"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-parts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,12 +16,12 @@ How it works in the world is on [Procedural Objects](/iris/17-procedural-objects
 
 One piece of a procedural object. Set at most one shape, or choose between alternatives; children grow from this part.
 
-Used by [Procedural objects: Parts](/iris/studio/settings/procedural#parts), [Branches: Part](#partbranches-part), [Cluster: Part](#partcluster-part), [Colony: Part](#partcolony-part), [Alternative: Part](#proceduralchoice-part), [Part: Children](#proceduralpart-children).
+Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts of a recipe](/iris/studio/settings/procedural-parts).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Role**<br>`role`{#proceduralpart-role} | The role of the blocks this part places, matching a material's role, such as wood or leaves. Unset, it takes its parent's role. | A name from `materials.role` | As the part it belongs to |
-| **At**<br>`at`{#proceduralpart-at} | Where on its parent this part sits, from the base (0) to the tip (1). Unset, it sits at the tip of a stem or the top of a blob. A copy slides there from its place in the layout, and one on a colony slides back along its branch. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **At**<br>`at`{#proceduralpart-at} | Where on its parent this part sits, from the base (0) to the tip (1). Unset, it sits at the tip of a stem, the top of a blob or in the palm of a hand. A copy slides there from its place in the layout, and one on a colony or a hand slides back along its branch or finger. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
 | **Offset**<br>`offset`{#proceduralpart-offset} | Moves this part from where it sits, in blocks. | [Shift](#partoffset) | Not set |
 | **Mode**<br>`mode`{#proceduralpart-mode} | How this part's blocks combine with the blocks earlier parts placed. | `ADD`, `FILL` or `CARVE`, see [what they do](#values-partmode) | `ADD` |
 | **Density**<br>`density`{#proceduralpart-density} | The fraction of this part's blocks that are placed, for sparse leaves or eroded carving. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `1` |
@@ -34,6 +34,7 @@ Used by [Procedural objects: Parts](/iris/studio/settings/procedural#parts), [Br
 | **Branches**<br>`branches`{#proceduralpart-branches} | Copies of a part grown out of this part's parent along its length. | [Branches](#partbranches) | Not set |
 | **Cluster**<br>`cluster`{#proceduralpart-cluster} | Copies of a part placed around this spot. | [Cluster](#partcluster) | Not set |
 | **Colony**<br>`colony`{#proceduralpart-colony} | Branches that grow toward free space inside a crown. | [Colony](#partcolony) | Not set |
+| **Hand**<br>`hand`{#proceduralpart-hand} | A hand on an arm, or two that meet, held in a pose. | [Hand](#parthand) | Not set |
 | **Field**<br>`field`{#proceduralpart-field} | A solid cut from noise. | [Rock from noise](#partfield) | Not set |
 | **Object**<br>`object`{#proceduralpart-object} | Another object placed here. | [Object as a part](#partobject) | Not set |
 | **Box**<br>`box`{#proceduralpart-box} | A square block of material, solid or hollow. | [Box](/iris/studio/settings/procedural-buildings#partbox) | Not set |
@@ -189,6 +190,122 @@ Used by [Part: Colony](#proceduralpart-colony).
 | **Azimuth**<br>`azimuth`{#partcolony-azimuth} | The compass direction in degrees the colony grows toward when pitch is set. Unset, its facing. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`facing`](#partcolony-facing) |
 | **Facing**<br>`facing`{#partcolony-facing} | The compass direction in degrees the sweep goes and a fan lies along. Unset, away from the center of its cluster or branch, or a random way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
 | **Part**<br>`part`{#partcolony-part} | The part that grows at the tip of every branch, such as a clump of leaves. Values given as a curve run from the near end of the crown (0) to its far end (1). | [Part](#proceduralpart) | Not set |
+
+## Hand {#parthand}
+
+A hand on an arm that grows from here, held in a pose. Its own settings change what the pose sets. Values given as a curve run over where the hand sits on its parent, except those of the fingers, which run from the finger beside the thumb (0) to the last one (1), and elbow, which runs from the first elbow to the last.
+
+Used by [Part: Hand](#proceduralpart-hand).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Pose**<br>`pose`{#parthand-pose} | How the hand is held. | One of [18 values](#values-handpose) | `OPEN` |
+| **Into**<br>`into`{#parthand-into} | A second pose, for a hand somewhere between the two. | One of [18 values](#values-handpose) | Not set |
+| **Blend**<br>`blend`{#parthand-blend} | How far the hand is from its pose toward the second one, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Side**<br>`side`{#parthand-side} | Whether it is a left or a right hand. In a pair it is the first hand, and the other one mirrors it. | `EITHER`, `LEFT` or `RIGHT`, see [what they do](#values-handside) | `EITHER` |
+| **Pair**<br>`pair`{#parthand-pair} | Whether two hands grow here, and how they meet. Unset, two for poses that need them, such as `PRAYING`. | `NONE`, `PALMS`, `EDGES`, `TIPS` or `CROSSED`, see [what they do](#values-handpair) | As [`pose`](#parthand-pose) |
+| **Other pose**<br>`otherPose`{#parthand-otherPose} | How the second hand of a pair is held. | One of [18 values](#values-handpose) | As [`pose`](#parthand-pose) |
+| **Gap**<br>`gap`{#parthand-gap} | How many empty blocks lie between the two hands of a pair. Unset, none, and a few between two fingertips. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | As [`pair`](#parthand-pair) |
+| **Apart**<br>`apart`{#parthand-apart} | How far apart the arms of a pair start, as a multiple of the size of a hand. Unset, as far as suits the pose. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 8 | Fitted |
+| **Size**<br>`size`{#parthand-size} | How long the hand is from the wrist to the tip of the longest finger when it is stretched, in blocks. The arm, the palm and the fingers are measured by it. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 128 | `12` |
+| **Size scale**<br>`sizeScale`{#parthand-sizeScale} | If above 0, the hand is this fraction of its parent's length instead, for hands that grow from arms. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Fingers**<br>`fingers`{#parthand-fingers} | How many fingers the hand has beside the thumb. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 8 | `4` |
+| **Length**<br>`length`{#parthand-length} | How long the fingers are, as a multiple of what they usually are. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Thickness**<br>`thickness`{#parthand-thickness} | How thick the fingers and the arm are, as a multiple of what they usually are. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Bend**<br>`bend`{#parthand-bend} | How far the fingers bend at the knuckles, in degrees: 90 points them out of the palm, below 0 bends them back. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Curl**<br>`curl`{#parthand-curl} | How far the fingers roll in, from 0 (straight) to 1 (as in a fist). | [Number, range or curve](/iris/studio/settings/values#numbers), -1 to 1.5 | As [`pose`](#parthand-pose) |
+| **Spread**<br>`spread`{#parthand-spread} | The angle between one finger and the next, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -90 to 90 | As [`pose`](#parthand-pose) |
+| **Thumb**<br>`thumb`{#parthand-thumb} | The thumb. | [Thumb of a hand](#handthumb) | The defaults of [Thumb of a hand](#handthumb) |
+| **Each**<br>`each`{#parthand-each} | Single fingers that differ from the others. | List. Each entry: [finger of a hand](#handfinger) | Empty |
+| **Missing**<br>`missing`{#parthand-missing} | The chance that a finger is not there. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Broken**<br>`broken`{#parthand-broken} | The chance that a finger is broken off, with a stump of bone left. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Claws**<br>`claws`{#parthand-claws} | How long the nails are: 0 is none, 0.2 short nails, 1 long claws. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | As [`pose`](#parthand-pose) |
+| **Palm**<br>`palm`{#parthand-palm} | The palm. | [Palm of a hand](#handpalm) | The defaults of [Palm of a hand](#handpalm) |
+| **Cup**<br>`cup`{#parthand-cup} | How hollow the palm is, from 0 (flat) to 1 (a bowl). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | As [`pose`](#parthand-pose) |
+| **Wrist**<br>`wrist`{#parthand-wrist} | How far the hand bends at the wrist, in degrees: 90 lets it hang toward the palm, -90 bends it back. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Tilt**<br>`tilt`{#parthand-tilt} | How far the hand bends sideways at the wrist, in degrees toward the thumb. Below 0 it bends the other way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Twist**<br>`twist`{#parthand-twist} | How far the forearm turns the hand about itself, in degrees: 180 shows the back of the hand where the palm was. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Arm**<br>`arm`{#parthand-arm} | The arm. | [Arm of a hand](#handarm) | The defaults of [Arm of a hand](#handarm) |
+| **Elbow**<br>`elbow`{#parthand-elbow} | How far the arm bends at its elbow, in degrees, toward the side the palm looks to. Below 0 it bends the other way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Lean**<br>`lean`{#parthand-lean} | How far the arm leans from the start, in degrees, toward the side the palm looks to. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Buried**<br>`buried`{#parthand-buried} | How much of the arm lies before the spot it grows from, such as under the ground: 0 is none, 1 all of it up to the wrist, 2 the hand up to the knuckles. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2.8 | As [`pose`](#parthand-pose) |
+| **Flesh**<br>`flesh`{#parthand-flesh} | How much there is around the bones, from 0 (bare bones) to 1 (a full arm and a thick palm). | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.5` |
+| **Joints**<br>`joints`{#parthand-joints} | How far the joints stand out, from 0 to 2. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2 | `1` |
+| **Sinews**<br>`sinews`{#parthand-sinews} | How thick the sinews are that wind up the arm and run over the back of the hand to the fingers, from 0 (none) to 2. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2 | `0.5` |
+| **Gnarl**<br>`gnarl`{#parthand-gnarl} | How crooked the hand is, from 0 to 1: how far each joint strays from its pose and how much the fingers differ. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.3` |
+| **Roughness**<br>`roughness`{#parthand-roughness} | How furrowed the surface is, from 0 (smooth) to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.4` |
+| **Pitch**<br>`pitch`{#parthand-pitch} | The angle in degrees above the horizon the arm grows toward: 90 is straight up, -90 straight down. Unset, it carries on its parent's direction (up for a root part). | [Number, range or curve](/iris/studio/settings/values#numbers), -90 to 90 | As the part it belongs to |
+| **Azimuth**<br>`azimuth`{#parthand-azimuth} | The compass direction in degrees the arm grows toward when pitch is set. Unset, its facing. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`facing`](#parthand-facing) |
+| **Facing**<br>`facing`{#parthand-facing} | The compass direction in degrees the palm looks to and the arm bends toward. Unset, away from the center of its cluster or branch, or a random way. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
+| **Arm role**<br>`armRole`{#parthand-armRole} | The role of the arm. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Palm role**<br>`palmRole`{#parthand-palmRole} | The role of the inside of the hand. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Finger role**<br>`fingerRole`{#parthand-fingerRole} | The role of the fingers. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Joint role**<br>`jointRole`{#parthand-jointRole} | The role of the knuckles, the elbows and the bone in broken fingers. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Sinew role**<br>`sinewRole`{#parthand-sinewRole} | The role of the sinews. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Nail role**<br>`nailRole`{#parthand-nailRole} | The role of the nails. Unset, the part's own. | A name from `materials.role` | As the part it belongs to |
+| **Pool role**<br>`poolRole`{#parthand-poolRole} | The role of what fills the hollow of the hand as far up as it holds, such as water. Unset, it stays empty. | A name from `materials.role` | Not set |
+| **Fall role**<br>`fallRole`{#parthand-fallRole} | The role of what runs over the edge of a filled hand and falls to the ground, such as falling water. Unset, nothing runs over. | A name from `materials.role` | Not set |
+| **Part**<br>`part`{#parthand-part} | The part that grows at the tip of every finger. Its at slides it back along the finger, and values given as a curve run from the thumb (0) to the last finger (1). | [Part](#proceduralpart) | Not set |
+
+## Thumb of a hand {#handthumb}
+
+The thumb of a hand.
+
+Used by [Hand: Thumb](#parthand-thumb).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Length**<br>`length`{#handthumb-length} | How long it is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Thickness**<br>`thickness`{#handthumb-thickness} | How thick it is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Spread**<br>`spread`{#handthumb-spread} | How far it stands off the hand, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Bend**<br>`bend`{#handthumb-bend} | How far it reaches across the palm, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`pose`](#parthand-pose) |
+| **Curl**<br>`curl`{#handthumb-curl} | How far it rolls in, from 0 (straight) to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), -1 to 1.5 | As [`pose`](#parthand-pose) |
+| **Missing**<br>`missing`{#handthumb-missing} | The chance that it is not there. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Broken**<br>`broken`{#handthumb-broken} | The chance that it is broken off, with a stump of bone left. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+
+## Finger of a hand {#handfinger}
+
+One finger. What is not set is as for the other fingers.
+
+Used by [Hand: Each](#parthand-each).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Finger**<br>`finger`{#handfinger-finger} | Which finger it is: 1 is the one beside the thumb. | Whole number, 1 to 8 | `1` |
+| **Length**<br>`length`{#handfinger-length} | How long it is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | As [`hand`](#proceduralpart-hand) |
+| **Thickness**<br>`thickness`{#handfinger-thickness} | How thick it is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | As [`hand`](#proceduralpart-hand) |
+| **Spread**<br>`spread`{#handfinger-spread} | How far it stands off the middle of the hand toward the thumb, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`hand`](#proceduralpart-hand) |
+| **Bend**<br>`bend`{#handfinger-bend} | How far it bends at the knuckle, in degrees. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | As [`hand`](#proceduralpart-hand) |
+| **Curl**<br>`curl`{#handfinger-curl} | How far it rolls in, from 0 (straight) to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), -1 to 1.5 | As [`hand`](#proceduralpart-hand) |
+| **Missing**<br>`missing`{#handfinger-missing} | The chance that it is not there. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | As [`hand`](#proceduralpart-hand) |
+| **Broken**<br>`broken`{#handfinger-broken} | The chance that it is broken off, with a stump of bone left. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | As [`hand`](#proceduralpart-hand) |
+
+## Palm of a hand {#handpalm}
+
+The palm of a hand.
+
+Used by [Hand: Palm](#parthand-palm).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Width**<br>`width`{#handpalm-width} | How wide the palm is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Length**<br>`length`{#handpalm-length} | How long the palm is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Thickness**<br>`thickness`{#handpalm-thickness} | How thick the palm is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Web**<br>`web`{#handpalm-web} | How far up the fingers are joined by skin, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.1` |
+
+## Arm of a hand {#handarm}
+
+The arm of a hand.
+
+Used by [Hand: Arm](#parthand-arm).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Length**<br>`length`{#handarm-length} | How long the arm is, as a multiple of the size of the hand. 0 leaves only the hand. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 8 | `1.5` |
+| **Thickness**<br>`thickness`{#handarm-thickness} | How thick the arm is, as a multiple of what it usually is. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 4 | `1` |
+| **Elbows**<br>`elbows`{#handarm-elbows} | How many elbows it has. More than one bend to and fro. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 6 | `1` |
+| **Winding**<br>`winding`{#handarm-winding} | How many times the sinews, or the two bones of a bare arm, wind around it. | [Number, range or curve](/iris/studio/settings/values#numbers), -8 to 8 | `0.4` |
+| **Sway**<br>`sway`{#handarm-sway} | How crooked it grows, from 0 to 1. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.3` |
 
 ## Rock from noise {#partfield}
 
@@ -421,6 +538,53 @@ Used by [Decoration: At](#proceduraldecoration-at).
 | `BOTTOM` | Under the lowest block of each column; set length for hanging strands. |
 | `TIPS` | Just past the end of every stem. |
 | `GROUND` | On the ground around where the object stands, out to the radius. |
+
+### Hand, Pair {#values-handpair}
+
+Used by [Hand: Pair](#parthand-pair).
+
+| Value | What it does |
+|---|---|
+| `NONE` | One hand only. |
+| `PALMS` | Palm against palm. |
+| `EDGES` | Side by side, the edges of the hands together. |
+| `TIPS` | Two arms facing each other, the first fingertips at the same height. |
+| `CROSSED` | The arms crossed below the wrists. |
+
+### Hand, Pose {#values-handpose}
+
+Used by [Hand: Pose](#parthand-pose), [Hand: Into](#parthand-into), [Hand: Other pose](#parthand-otherPose).
+
+| Value | What it does |
+|---|---|
+| `OPEN` | Raised with the fingers stretched and spread. |
+| `REACHING` | Stretched out toward something, the fingers a little bent. |
+| `GRASPING` | Closing around something. |
+| `FIST` | Closed, the thumb beside the fingers. |
+| `POINTING` | The first finger stretched, the others closed. |
+| `CLAW` | Spread, with the fingertips hooked and long claws. |
+| `BECKONING` | The palm turned back, the first finger hooked to call somebody over. |
+| `LIMP` | Hanging over from the wrist. |
+| `CRAWLING` | The arm bent over, gripping the ground with the fingertips. |
+| `DIGGING` | Only the hand out of the ground, pulling itself up by its fingertips. |
+| `BURIED` | Only the fingers out of the ground. |
+| `WAVING` | Open and tilted to one side. |
+| `WARDING` | The wrist bent back and the palm held out flat to stop somebody. |
+| `CUPPED` | The palm up and the fingers closed to a bowl. |
+| `PRAYING` | Two flat hands, palm against palm. |
+| `HOLDING` | The palm up on a straight arm, the fingers around what lies in it. |
+| `CREATING` | Two arms that almost touch: this one points firmly at the other, which is held as in `AWAKENING`. |
+| `AWAKENING` | The wrist hanging and the first finger half raised, as if just waking. |
+
+### Hand, Side {#values-handside}
+
+Used by [Hand: Side](#parthand-side).
+
+| Value | What it does |
+|---|---|
+| `EITHER` | One of the two at random. |
+| `LEFT` | A left hand. |
+| `RIGHT` | A right hand. |
 
 ### Part, Mode {#values-partmode}
 

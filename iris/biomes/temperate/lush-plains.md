@@ -2,7 +2,7 @@
 title: "Biome Atlas — Lush Plains"
 description: "Iris biome atlas entry for temperate/lush-plains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -85,19 +85,15 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `temperate/lush-plains` | Trees | `procedural/trees/temperate/horse-chestnut` |
 |  | Undergrowth | `procedural/undergrowth/tropical/melon-patch` |
 |  | Rocks | `procedural/rocks/meadow/boulder-nest` |
-|  | Remains | `procedural/remains/toppled-statue`, `procedural/remains/tent-camp` |
 | `temperate/lush-plains-yellow` | Trees | `procedural/trees/temperate/golden-chain-tree` |
 |  | Undergrowth | `procedural/undergrowth/savanna/hay-stooks` |
-|  | Rocks | `procedural/rocks/meadow/outcrop`; `procedural/rocks/megalith/stone-circle` |
-|  | Remains | `procedural/remains/broken-cart` |
+|  | Rocks | `procedural/rocks/meadow/outcrop` |
 | `temperate/lush-plains-red` | Trees | `procedural/trees/temperate/flame-tree` |
 |  | Undergrowth | `procedural/undergrowth/temperate/pumpkin-patch` |
-|  | Rocks | `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/menhir` |
-|  | Remains | `procedural/remains/tent-camp` |
+|  | Rocks | `procedural/rocks/woodland/bare-rock` |
 | `temperate/overflowed` | Trees | `procedural/trees/temperate/pollard-willow` |
 |  | Undergrowth | `procedural/undergrowth/swamp/reed-bed`, `procedural/undergrowth/swamp/sallow` |
 |  | Rocks | `procedural/rocks/swamp/bog-stones` |
-|  | Remains | `procedural/remains/broken-cart` |
 
 ## Children
 

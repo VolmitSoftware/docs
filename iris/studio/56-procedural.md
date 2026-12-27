@@ -2,7 +2,7 @@
 title: "Iris Studio: Trees, rocks and buildings from recipes"
 description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -39,7 +39,8 @@ A new recipe can start from one of these. The list is in **Start with** when you
 | ![Palm](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-palm.webp) **Palm** | ![Mangrove](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-mangrove.webp) **Mangrove** | ![Jungle giant](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-jungle-giant.webp) **Jungle giant** |
 | ![Bush](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-bush.webp) **Bush** | ![Boulder](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-boulder.webp) **Boulder** | ![Crystal fan](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-crystal-fan.webp) **Crystal fan** |
 | ![Stalactite](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stalactite.webp) **Stalactite** | ![Stone arch](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stone-arch.webp) **Stone arch** | ![Basalt spires](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-basalt-spires.webp) **Basalt spires** |
-| ![Giant mushroom](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-mushroom.webp) **Giant mushroom** | | |
+| ![Giant mushroom](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-mushroom.webp) **Giant mushroom** | ![Giant hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-hand.webp) **Giant hand** | ![Cupped hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-cupped-hand.webp) **Cupped hand** |
+| ![Almost touching hands](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-almost-touching-hands.webp) **Almost touching hands** | | |
 
 Six more make buildings: **Cottage**, **Crooked house**, **Mushroom house**, **Pagoda**, **Stone tower** and **Ruined house**. [Generated structures](/iris/studio/63b-generated-structures) shows how to work with them. The Overworld and Rolling hills templates of a project bring many finished houses, too: look in **Pack → Building parts**. Open one, and use **Manage resource** to make a copy you can change.
 
@@ -103,7 +104,7 @@ A recipe can also go into a region, into the lists of a [structure](/iris/studio
 
 ## How a recipe is built
 
-A recipe is a tree of parts. The first parts stand on the ground. A part you add to another one as a child grows from it: from the tip of a stem, or from the top of anything else. That is all there is to a tree: a stem, branches on the stem, and a clump of leaves on each branch.
+A recipe is a tree of parts. The first parts stand on the ground. A part you add to another one as a child grows from it: from the tip of a stem, from the palm of a hand, or from the top of anything else. That is all there is to a tree: a stem, branches on the stem, and a clump of leaves on each branch.
 
 A part has one shape. These are the shapes in the **Add part** panel.
 
@@ -114,6 +115,7 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | [**Branches**](#branches) | Copies of a part along its parent | Branches, twigs, thorns |
 | [**Cluster**](#cluster) | Copies of a part around a spot, in rows or over a surface | Crystals, columns, fence posts, shelf mushrooms |
 | [**Colony**](#colony) | A trunk whose branches look for free space | Whole trees, roots, coral |
+| [**Hand**](#hand) | A hand on an arm, in any pose | Giants in the hills, claws out of the ground, a hand that holds a tree |
 | [**Field**](#field) | A body cut from noise | Boulders, cliffs, layered and hollow rock |
 | [**Object**](#object) | Another recipe, or a saved object | A camp on a boulder, a group of rocks |
 | [**Box**](#box) | A square or round block, solid or hollow | Plinths, pyramids, rooms |
@@ -122,7 +124,7 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | [**Steps**](#steps) | Stairs, straight or winding | The way up to anything |
 | [**Building**](#building) | A whole house or tower | Villages |
 | [**Blocks**](#blocks) | Single blocks where you want them | Signposts, benches, lamps |
-| [**Drawing**](/iris/studio/63b-generated-structures#draw-a-building-block-by-block) | Layers that you draw from above | Statues, a keep that bends to one side |
+| [**Drawing**](/iris/studio/63b-generated-structures#draw-a-building-block-by-block) | Layers that you draw from above | A keep that bends to one side, a tower that has fallen over |
 | [**Alternatives**](#alternatives) | One of several parts, drawn for each variant | Objects that differ in more than size |
 | **Group** | Nothing of its own. It holds other parts | Moving several parts together |
 | **Snippet** | A part that is saved as a file of its own | One part shared by many recipes, see [Snippets](/iris/24-pack-mods-snippets) |
@@ -383,6 +385,107 @@ A trunk that splits into branches, which search for free space inside a crown. N
 **Gnarl** 0, 0.3 and 1.
 
 Roots, leaf decay, and trees that grow from the player's saplings are on [Procedural trees](/iris/17b-procedural-trees).
+
+## Hand
+
+A hand on an arm. The pose sets all of its angles, and every setting you change replaces one of them. [Make Hands and Arms](/iris/procedural/10-hands-and-arms) builds four of them step by step.
+
+The picture at the top opens the list of poses. Each is drawn with the settings of your hand, so you see what it will look like before you pick it.
+
+| `OPEN`, `REACHING`, `GRASPING`, `FIST` | `POINTING`, `CLAW`, `BECKONING`, `LIMP` |
+|---|---|
+| ![A raised hand, one that reaches out, one that closes and a fist](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pose.webp) | ![A pointing hand, a claw, a beckoning hand and one that hangs from its wrist](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pose-2.webp) |
+
+| `CRAWLING`, `DIGGING`, `BURIED`, `WAVING` | `WARDING`, `CUPPED`, `HOLDING`, `AWAKENING` |
+|---|---|
+| ![A hand on its fingertips, one that pulls itself up, fingers in the ground and a tilted hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pose-3.webp) | ![A palm held out, a hollow palm, a hand with raised fingers and a limp hand with one finger half raised](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pose-4.webp) |
+
+![Two flat hands against each other, and two arms whose first fingers almost touch](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pose-5.webp)
+
+`PRAYING` and `CREATING` are pairs.
+
+| Name | What it does | Default | What changes |
+|------|--------------|---------|--------------|
+| **Into** and **Blend** | A second pose, and how far the hand is on the way to it | none | `0` to `0.7` in one recipe gives a row of hands that close more and more |
+| **Side** | `LEFT`, `RIGHT` or `EITHER` | `EITHER` | |
+| **Size** | Blocks from the wrist to the longest fingertip | 12, from 2 to 128 | The arm and the fingers grow with it |
+| **Facing** | The direction the palm looks to | away from the middle, or random | |
+| **Fingers** | Fingers beside the thumb | 4, up to 8 | |
+| **Length**, **Thickness** | Length of the fingers, and thickness of fingers and arm | 1 | 2 is twice the usual |
+| **Bend** | How far the fingers tip forward at the knuckles, in degrees | from the pose | 90 points them straight out of the palm |
+| **Curl** | How far the fingers roll in | from the pose | 0 is straight, 1 is a fist |
+| **Spread** | Degrees between one finger and the next | from the pose | |
+| **Claws** | Length of the nails | from the pose | 0 leaves them out, 1 makes long claws |
+| **Missing**, **Broken** | The chance that a finger is not there, or ends in a stump | 0 | |
+| **Palm** | **Width**, **Length** and **Thickness** of the palm, and **Web**, how far up skin joins the fingers | 1, and 0.1 for **Web** | |
+| **Cup** | How hollow the palm is | from the pose | Above 0.25 its edge rises, so that it can hold water |
+| **Wrist** | Degrees the hand bends at the wrist | from the pose | 90 lets it hang, below 0 bends it back |
+| **Tilt**, **Twist** | Degrees the hand bends sideways, and turns around the arm | from the pose | 180 of **Twist** shows its back |
+| **Arm** | **Length** in hands, **Thickness**, how many **Elbows**, and how far the sinews wind around it | 1.5 long, 1 elbow | |
+| **Elbow**, **Lean** | Degrees the arm bends at the elbow, and leans from its foot | from the pose | |
+| **Buried** | How much of the arm is under the ground | from the pose | 1 leaves the hand, 2 only the fingers |
+| **Flesh** | From bare bones to a full arm | 0.5, from 0 to 1 | |
+| **Joints** | How far knuckles and elbows stand out | 1, from 0 to 2 | |
+| **Sinews** | How thick the sinews on the arm and the back of the hand are | 0.5, from 0 to 2 | |
+| **Gnarl** | How crooked it is | 0.3, from 0 to 1 | 0 keeps every joint as the pose has it |
+| **Roughness** | Furrows in the surface | 0.4, from 0 to 1 | |
+| **Pair** and **Other pose** | A second hand: `PALMS`, `EDGES`, `TIPS` or `CROSSED`, and its own pose | from the pose | |
+| **Gap** | Empty blocks between the two hands | 0, more for `TIPS` | |
+| **Apart** | How far apart the two arms stand, in hands | what fits | The elbows bend until the hands meet |
+| **Arm role**, **Palm role**, **Finger role**, **Joint role**, **Sinew role**, **Nail role** | Another material for one piece of the hand | the material of the part | Decorations and clusters can ask for these pieces, too |
+| **Pool role**, **Fall role** | What fills a hollow palm, and what runs over its edge down to the ground | none | For water, `water` and `water[level=8]` |
+
+The buttons **Thumb**, **Finger 1**, **Finger 2** and so on stand below the settings of the fingers. Each opens settings for that finger alone, and the bin beside them takes them away again. Finger 1 is the one beside the thumb.
+
+The panel of **Add child** has two places on a hand: **Child** grows out of the palm, and **Fingertips** puts the new part on the tip of every finger.
+
+| **Blend** 0, 0.35, 0.7, 1 from `OPEN` into `FIST` | **Size** 8, 16, 30 |
+|---|---|
+| ![A hand that closes in four steps](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-blend.webp) | ![A small, a middle and a large hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-size.webp) |
+
+| **Fingers** 2, 4, 6 | **Length** 0.6, 1, 1.6 |
+|---|---|
+| ![Hands with two, four and six fingers beside the thumb](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-fingers.webp) | ![Hands with short, usual and long fingers](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-length.webp) |
+
+| **Thickness** 0.7, 1, 1.5 | **Spread** 0, 10, 22 |
+|---|---|
+| ![A thin, a usual and a thick arm](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-thickness.webp) | ![Fingers side by side, apart and wide apart](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-spread.webp) |
+
+| **Bend** 0, 40, 85, from the side | **Curl** 0, 0.4, 1 |
+|---|---|
+| ![Fingers that tip forward more and more](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-bend.webp) | ![Fingers that roll in more and more](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-curl.webp) |
+
+| **Claws** 0, 0.5, 1.5 | A whole hand, **Broken** 0.6, **Missing** 0.6 |
+|---|---|
+| ![A claw without nails, with short and with long ones](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-claws.webp) | ![A whole hand, one with stumps and one with few fingers](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-broken.webp) |
+
+| **Wrist** -60, 0, 80 | **Twist** 0, 90, 180 |
+|---|---|
+| ![A hand bent back, a straight one and one that hangs](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-wrist.webp) | ![A palm, the edge of a hand and its back](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-twist.webp) |
+
+| **Elbow** 0, 45, 100 | **Elbows** 1 and 3 on a long arm |
+|---|---|
+| ![A straight arm, a bent one and one bent over](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-elbow.webp) | ![An arm with one bend and one that curves](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-elbows.webp) |
+
+| **Buried** 0, 0.6, 1.5 | **Flesh** 0, 0.5, 1 |
+|---|---|
+| ![A claw on an arm, on half an arm and only its fingers](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-buried.webp) | ![A bony arm, a usual one and a full one](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-flesh.webp) |
+
+| **Joints** 0, 1, 2 | **Sinews** 0, 0.5, 1.6, from behind |
+|---|---|
+| ![Straight fingers, usual ones and ones with thick knuckles](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-joints.webp) | ![The back of a hand without sinews, with thin and with thick ones](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-sinews.webp) |
+
+| **Gnarl** 0, 0.3, 1 | **Roughness** 0, 0.4, 1 |
+|---|---|
+| ![A straight hand, a natural one and a crooked one](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-gnarl.webp) | ![A smooth arm, a furrowed one and a very furrowed one](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-roughness.webp) |
+
+| **Web** 0, 0.5, 1 | **Cup** 0, 0.6, 1 with a **Pool role** and a **Fall role** |
+|---|---|
+| ![Hands with no, half and full webs between the fingers](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-web.webp) | ![A flat palm and two hollow ones with water that runs over](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-cup.webp) |
+
+![Two palms against each other, two cupped hands side by side and two crossed arms](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-hand-pair.webp)
+
+**Pair** `PALMS`, `EDGES` and `CROSSED`.
 
 ## Field
 

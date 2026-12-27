@@ -2,7 +2,7 @@
 title: "Course 7: Plants and Trees"
 description: "Fill the bare land with grass, flowers, pines, boulders and sea plants"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, course, plants, trees, decorators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -38,7 +38,7 @@ Plants and objects belong to a biome. A fern you add to the pine forest does not
 | | Name | What it does | Starts with | Another value |
 |---|---|---|---|---|
 | 1 | **Add ground cover** | Adds one more set of plants to this biome | | |
-| 2 | **Place** | Where the plants stand. `NONE` is the normal ground | `NONE` | `SEA_FLOOR` puts them under water, `SHORE_LINE` along the water's edge, `SEA_SURFACE` on top of the water, `CEILING` on cave roofs |
+| 2 | **Place** | Where the plants stand. `NONE` is the normal ground | `NONE` | `SEA_FLOOR` puts them under water, `SHORE_LINE` along the water's edge, `SEA_SURFACE` on top of the water, `CEILING` on cave roofs, `WALL` on cave walls |
 | 3 | **Chance** | How much of the ground gets a plant | `0.24` for ferns | Higher gives a thicker carpet. Above `0.6` you hardly see the ground. `0.01` is one block in a hundred, and you hardly see the plants |
 | 4 | **Blocks** | The plants in the set. The number behind **×** is the share of each one | Each `1` | Fern `3` and grass `1` gives three ferns for every tuft of grass |
 | 5 | **Stack** | How many blocks high a plant grows, from **Min** to **Max** | `1` and `1` | Only for plants that grow upwards, such as kelp or sugar cane |
@@ -57,7 +57,7 @@ Each biome can have as many sets as you like, and they share the ground. Where t
 
 <div class="studio-demo">
 <p><strong>A meadow with patches of flowers</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/flowers-editor.webm" aria-label="Adding Meadow grass and Wildflowers to the meadow and changing the style, the chance and the spread zoom of the flowers" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/flowers-editor.webm" aria-label="Adding Meadow grass and Wildflowers to the meadow and changing the style, the chance, the spread zoom and the patch fill of the flowers" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Click **Meadow** in the list on the left, then **Design** and **Geography**. Turn the mouse wheel over the picture until the meadow fills it.
@@ -65,6 +65,7 @@ Each biome can have as many sets as you like, and they share the ground. Where t
 3. The flowers are spread evenly, like sprinkles on a cake. Click the picture named **STATIC**, type `SIMPLEX` and click the entry **SIMPLEX**. The flowers disappear, because the chance is too low for this pattern.
 4. Type `0.3` in **Chance** and press Enter. The flowers are back, and they grow in patches.
 5. Type `0.7` in **Spread zoom**, the field that appeared below **SIMPLEX**, and press Enter. The patches get smaller, and there are more of them.
+6. **Patch fill** starts at `0.3`, so there is grass between the flowers of a patch. With `0.9` the middle of a patch is almost full of flowers.
 
 One piece of meadow in the finished land, with both styles:
 
@@ -72,7 +73,7 @@ One piece of meadow in the finished land, with both styles:
 |---|---|
 | ![Finished land: single flowers all over the meadow](https://media.volmitsoftware.com/iris-assets/studio/course2/flowers-even.webp) | ![Finished land: patches of flowers with plain grass between them](https://media.volmitsoftware.com/iris-assets/studio/course2/flowers-patches.webp) |
 
-Why does the chance have to change? The style gives every block a number from `0` to `1`, and a plant grows where that number is not above the chance. `STATIC` hands out all numbers equally often, so `0.15` means 15 of 100 blocks. In `SIMPLEX` low numbers are rare, and they lie together. With `0.15` not one flower grows. With `0.3` you get about as many flowers as before, but in patches. For another pattern, start at `0.25` and raise the chance in steps of `0.05` until the picture shows enough.
+Why does the chance have to change? The style gives every block a number from `0` to `1`, and the plants take as much ground as there are numbers up to the chance. `STATIC` hands out all numbers equally often, so `0.15` means 15 of 100 blocks. In `SIMPLEX` low numbers are rare, and they lie together. With `0.15` not one flower grows. With `0.3` you get about as many flowers as before, but in patches: they stand closest in the middle, thin out toward the edge, and a few grow on their own between the patches. For another pattern, start at `0.25` and raise the chance in steps of `0.05` until the picture shows enough.
 
 | **Spread zoom** | What you get with `SIMPLEX` |
 |---|---|
@@ -80,6 +81,14 @@ Why does the chance have to change? The style gives every block a number from `0
 | `0.7` | Patches of about 10 blocks |
 | `1` | Patches of about 25 blocks |
 | `3` | Areas larger than most meadows. Some meadows are full of flowers and others have none, so the piece in the picture may be empty |
+
+**Patch fill** changes how the same number of plants is spread, from `0.01` to `1`. Low values scatter them, and high values pull them together in the middle of the patches:
+
+| **Patch fill** `0.05` | **Patch fill** `1` |
+|---|---|
+| ![Hills with flowers scattered over all of the grass](https://media.volmitsoftware.com/iris-assets/studio/course2/patch-fill-low.webp) | ![The same hills with flowers in clumps and bare grass between them](https://media.volmitsoftware.com/iris-assets/studio/course2/patch-fill-high.webp) |
+
+`STATIC`, a formula and an image map have no such setting. `STATIC` makes no patches, and the other two say for every block whether a plant grows there.
 
 > The picture shows the size and the number of the patches. In Minecraft they lie in other places.
 {.is-info}

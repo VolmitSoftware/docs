@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mountain Forest"
 description: "Iris biome atlas entry for frozen/fields/mountain-spruce-winter in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -85,15 +85,12 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `frozen/fields/mountain-spruce-winter` | Trees | `procedural/trees/frozen/snow-ghost`, `procedural/trees/frozen/bowing-snow-ghost`, `procedural/trees/frozen/small-snow-ghost` |
 |  | Undergrowth | `procedural/undergrowth/frozen/rime-brush` |
 |  | Rocks | `procedural/rocks/frost/boulder-nest` |
-|  | Remains | `procedural/remains/snowbound-camp` |
 | `frozen/fields/mountain-spruce-frosty` | Trees | `procedural/trees/frozen/rime-spruce`, `procedural/trees/frozen/rime-shrub` |
 |  | Undergrowth | `procedural/undergrowth/frozen/creeping-pine` |
 |  | Rocks | `procedural/rocks/frost/outcrop` |
-|  | Remains | `procedural/remains/snowbound-camp` |
 | `frozen/fields/mountain-spruce-frosty-extended` | Trees | `procedural/trees/frozen/rime-spruce`, `procedural/trees/frozen/rime-shrub` |
 |  | Undergrowth | `procedural/undergrowth/frozen/creeping-pine` |
 |  | Rocks | `procedural/rocks/frost/crag`, `procedural/rocks/frost/boulder-nest` |
-|  | Remains | `procedural/remains/snowed-cairn` |
 
 ## Children
 

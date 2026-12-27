@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Desert Dunes Red"
 description: "Iris biome atlas entry for hot/desert-dunes-red in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -77,9 +77,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|---|
 | `hot/desert-dunes-red` | Undergrowth | `procedural/undergrowth/hot/tumbleweed` |
 |  | Rocks | `procedural/rocks/red-desert/mushroom-rock`, `procedural/rocks/red-desert/window-arch` |
-|  | Remains | `procedural/remains/red-sphinx` |
 | `hot/mountain-cliffs` | Rocks | `procedural/rocks/red-desert/hoodoos`, `procedural/rocks/red-desert/yardang` |
-|  | Remains | `procedural/remains/overgrown-bones` |
 
 ## Children
 

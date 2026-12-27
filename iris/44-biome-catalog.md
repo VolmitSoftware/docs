@@ -2,7 +2,7 @@
 title: "Biome Catalog"
 description: "Paired atlas of the built-in Iris Overworld and Underworld biomes"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -23,17 +23,17 @@ On Minecraft 26.4, compare the brittle ice and hanging icicles of the [Frozen Fa
 
 ## Catalog scope
 
-Both packs have the same 388 reachable biome identities.
+Both packs have the same 386 reachable biome identities.
 
 | Kind | Count | Documentation treatment |
 |---|---:|---|
-| Direct land roots | 170 | One paired page per root |
+| Direct land roots | 169 | One paired page per root |
 | Direct sea roots | 23 | One paired page per root |
 | Direct shore roots | 18 | Consolidated in [Shorelines](/iris/biomes/shorelines), with distinct variants called out |
 | Region-selected cave roots | 40 | The 16 Prismatic colors share a page. Underworld also selects `carving/mixed-sandstone`, a child of Sandstone |
 | Dimension-carving roots | 1 | The global Deep Dark page includes its descendants |
 | Authored subterrain roots | 2 | One paired page per dimension-selected room biome. Rooms that use a child of a cave root are on the page of that root |
-| Child-only and floating-only variants | 134 | Included with a parent root rather than given an orphan page |
+| Child-only and floating-only variants | 133 | Included with a parent root rather than given an orphan page |
 
 ## Family navigation
 
@@ -41,7 +41,7 @@ Both packs have the same 388 reachable biome identities.
 |---|---:|---:|---|
 | [Carving](/iris/biomes/carving) | 41 | 69 | Region cave selectors, two authored room roots and the dimension-level Deep Dark band |
 | [Estranged](/iris/biomes/estranged) | 15 | 1 | Surreal woodlands, wetlands, and sculptural terrain |
-| [Fallen Lands](/iris/biomes/fallen) | 12 | 1 | Mossy land with hands, arms, skulls and ribs of stone and wood, with its own seas, shore and caves |
+| [Fallen Lands](/iris/biomes/fallen) | 11 | 0 | Green, quiet land with a few colossal hands of stone and wood, with its own seas, shore and caves |
 | [Frozen](/iris/biomes/frozen) | 19 | 7 | Snow, ice, spruce, mountains, cold water, and shores |
 | [Hot](/iris/biomes/hot) | 9 | 2 | Dunes, desert mountains, oases, warm water, and shores |
 | [Magnetics](/iris/biomes/magnetics) | 6 | 1 | Metallic, glassy, frozen, fungal, and noise-driven terrain |
@@ -64,15 +64,17 @@ The [Ice](/iris/biomes/carving/ice), [Moss](/iris/biomes/carving/moss) and [Sulf
 
 The [Carving family](/iris/biomes/carving#authored-room-selection) includes 35 bounded features in Overworld and 36 in Underworld. The galleries, 28 in Overworld and 29 in Underworld, use existing cave biomes for their rooms and child passages. The other seven features are six cenotes and a fault. Select a gallery by ID with `/iris goto cave stillwater-shelf`. The regional cave and the gallery can share a biome while having different shapes.
 
-Red shrubs grow in the autumn-colored woods of Overworld, such as [Tundra Autumn](/iris/biomes/tundra/autumn), the taigas and the four poplar biomes. These plants require Minecraft 26.3 or newer.
+[Tundra Autumn](/iris/biomes/tundra/autumn), the [redwoods](/iris/biomes/tundra/redwood-forest) and the [sequoias](/iris/biomes/tundra/sequia-redwoods) of Overworld have red, orange and golden crowns. The colors change from patch to patch and from tree to tree.
 
-Overworld adds Minecraft 26.4 content. The [Ice Galleries](/iris/biomes/carving/ice) and their children use `minecraft:ice_caves` as their vanilla derivative, so frostbite mobs spawn there, and are decorated with icicles, ice crystals, brittle ice, calcite and packed ice. Frozen surface biomes gain brittle ice and icicles, golden dandelions are added, polished and chiseled sulfur and cinnabar serve as accents, and loot can include the ice ball and the Flurry music disc. The dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table keeps the pack generating on 26.1.2 through 26.3: icicles and ice crystals become air, and brick and chiseled variants become their base block.
+Red shrubs grow in the autumn-colored woods of Overworld, such as [Tundra Autumn](/iris/biomes/tundra/autumn), the taigas and the four poplar biomes. They need Minecraft 26.3. Older versions show a bush or a fern instead.
 
-The Underworld Ice Galleries share the Overworld cave geometry in the Frozen and Tundra regions. Soul soil, soul sand, smooth basalt and quartz replace the ice, snow and calcite, and diorite walls replace the icicles. The `blockFallbacks` table covers the sulfur and cinnabar blocks for 26.1.2 through 26.3.
+Overworld adds Minecraft 26.4 content. The [Ice Galleries](/iris/biomes/carving/ice) and their children use `minecraft:ice_caves` as their vanilla derivative, so frostbite mobs spawn there, and are decorated with icicles, ice crystals, brittle ice, calcite and packed ice. Frozen surface biomes gain brittle ice and icicles, golden dandelions are added, polished and chiseled sulfur and cinnabar serve as accents, and loot can include the ice ball and the Flurry music disc. The dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table keeps every biome, tree and building of the pack on 1.21.1 through 26.3: icicles, ice crystals and leaf litter become air, brick and chiseled variants become their base block, copper furnishings become iron or plain copper, and pale oak becomes acacia bark with dark oak leaves.
+
+The Underworld Ice Galleries share the Overworld cave geometry in the Frozen and Tundra regions. Soul soil, soul sand, smooth basalt and quartz replace the ice, snow and calcite, and diorite walls replace the icicles. The `blockFallbacks` table of Underworld covers 1.21.1 through 26.3 in the same way.
 
 Overworld wildlife and hostile mobs follow each biome's native derivative spawn table and Minecraft's spawning rules. Biomes with their own `spawns` add to that table. The [Fallen Lands](/iris/biomes/fallen#ecology), [Swamp](/iris/biomes/swamp#ecology), [Temperate](/iris/biomes/temperate#ecology), [Tropical](/iris/biomes/tropical#ecology), and [Mushroom](/iris/biomes/mushroom#ecology) entries describe these native biome identities.
 
-[The Fallen Lands](/iris/biomes/fallen) are mossy hills, valleys and cliffs in which hands, arms, skulls and ribs of stone and wood grow among ordinary trees.
+[The Fallen Lands](/iris/biomes/fallen) are green ridges, karst, hills, woods and a mire, in which a few hands up to 125 blocks high stand. Single fingers and the bones of something as large lie between them.
 
 Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) range from giant baobabs on [buttress roots](/iris/17b-procedural-trees#roots) to stiltroots standing in shallow water. Their recipes are in `procedural/trees/estranged/` of each pack. Both packs use the same shapes in different blocks.
 

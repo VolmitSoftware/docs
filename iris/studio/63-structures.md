@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Look at a town, a castle or a dungeon, go through its plan step by step, and choose where in the world it may stand"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, structures, villages, dungeons, placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -132,7 +132,7 @@ A structure appears in the world when a dimension, a region or a biome places it
 | 5 | **Spacing in chunks** | How far apart the places lie |
 | 6 | **Remove from …** | Takes this placement away. The structure stays in the pack |
 
-Click a dot to read its chunk. Drag over a part of the map to count the dots in it. Not every dot becomes a building: Iris looks for level, dry ground near it and leaves the place empty when there is none.
+Click a dot to read its chunk. Drag over a part of the map to count the dots in it. Not every dot becomes a building right there: Iris looks for level, dry ground near it, then at other spots of its square, up to 10 chunks or a quarter of the spacing away.
 
 In the browser Studio works out the dots itself. They show how many there are and how far apart they lie, and Iris picks other spots. In the desktop app, or in a browser linked to it, **Sample placements** asks Iris for the real ones, and **Use sketch** goes back.
 
@@ -143,7 +143,7 @@ The pencil beside the name of the dimension, region or biome opens the placement
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
 | **Placement ID** | A name for this placement | The name of the structure | Biomes and regions that use the same name, spacing and salt share one grid, so their structures keep their distance across the border |
-| **Distribution** | How the places are spread | `RANDOM_SPREAD` | `RANDOM_SPREAD` divides the world into squares with one try in each. `DENSITY` rolls the dice for every chunk. `CONCENTRIC_RINGS` puts them in rings around the middle of the world, like strongholds |
+| **Distribution** | How the places are spread | `RANDOM_SPREAD` | `RANDOM_SPREAD` divides the world into squares with one structure in each. `DENSITY` rolls the dice for every chunk. `CONCENTRIC_RINGS` puts them in rings around the middle of the world, like strongholds |
 | **Spacing in chunks** | The width of a square | 32, from 1 to 4096 | Half the number gives four times as many. 32 chunks are 512 blocks |
 | **Separation** | The smallest distance between two of them, in chunks | 8 | It has to be smaller than the spacing. A number close to the spacing gives an even grid |
 | **Density** | With `DENSITY`: the chance for each chunk | 0.02, from 0 to 1 | 0.02 is one in 50 chunks. Two can stand side by side |
@@ -155,7 +155,7 @@ The pencil beside the name of the dimension, region or biome opens the placement
 | **Allow submerged starts** | It may start under water | off | |
 | **Allow river crossings** | Its buildings may stand in rivers, ponds and lakes | off | Off keeps them out of the water. Switch it on for a bridge or a mill |
 
-Keep the spacing well above twice the **Radius in chunks** of the structure. When two structures want the same ground, the one with the larger radius stands and the other place stays empty.
+Keep the spacing well above twice the **Radius in chunks** of the structure. When two structures want the same ground, the one with the larger radius stands and the other one moves to another spot of its square.
 
 A change applies to land that does not exist yet. [Natural placement](/iris/18-structures-overview#natural-placement) has the rules behind these settings, and [Placing structures](/iris/studio/settings/structure-placement) lists the ones without a field here, such as supports below a structure.
 

@@ -339,6 +339,7 @@ The preview in the browser mixes the blocks of a palette without the layers. The
 ## Next
 
 - [Make a House *Walls, windows, roof and furniture*](/iris/procedural/04-houses)
+- [Make Hands and Arms *Poses, giants, water in the palm and two hands that almost touch*](/iris/procedural/10-hands-and-arms)
 - [Place It in the World *Slopes, water, caves and distance*](/iris/procedural/09-place-in-the-world)
 - [Procedural Objects *Every part and every setting*](/iris/17-procedural-objects#parts)
 {.links-list}

@@ -58,7 +58,7 @@ Save this as `procedural/rocks/mossy-boulder.json`.
 - `decorations` puts blocks against the finished object, here ferns on the ground around it.
 - `sink` buries a part of the height, here 15%.
 
-Now place it in a biome, in the `objects` list or under `proceduralObjects.recipes`. Both take [object placements](/iris/20-object-placement). The fields `separation` and `chanceStyle` only work in `objects`, and `/iris goto object` only finds what is placed there.
+Now place it in a biome, in the `objects` list or under `proceduralObjects.recipes`. Both take the same [object placements](/iris/20-object-placement), and every field works the same in both.
 
 ```json
 {
@@ -74,7 +74,7 @@ Now place it in a biome, in the `objects` list or under `proceduralObjects.recip
 }
 ```
 
-To look at one without searching for it, use `/iris object paste procedural/rocks/mossy-boulder`. It builds the first variant on the block you look at, and `/iris object undo` removes it.
+To look at one without searching for it, use `/iris object paste procedural/rocks/mossy-boulder`. It builds the first variant on the block you look at, and `/iris object undo` removes it. Add `#1` to the name for the second variant, `#2` for the third.
 
 Two attempts in 40% of the chunks put down one of the six boulders each. To always get the same one, add its number: `procedural/rocks/mossy-boulder#2` is the third boulder, since counting starts at 0.
 
@@ -82,14 +82,14 @@ A placement can mix recipes and saved models in one `place` list. Regions, struc
 
 ## How a recipe grows
 
-A recipe is a tree of parts. Root parts stand on the ground at the middle of the object. A part in the `children` of another part grows from that part: from the tip of a stem, or from the top of anything else.
+A recipe is a tree of parts. Root parts stand on the ground at the middle of the object. A part in the `children` of another part grows from that part: from the tip of a stem, from the palm of a hand, or from the top of anything else.
 
 Parts are placed in the order you write them, and a later part replaces the blocks of an earlier one. Every part may set these fields next to its shape.
 
 | Field | Default | What it does |
 |-------|---------|--------------|
 | `role` | the parent's role | The material the part is made of. A root part without a role uses the first material |
-| `at` | the tip or the top | Where on its parent the part sits, from the base (0) to the tip (1) |
+| `at` | the tip, the palm or the top | Where on its parent the part sits, from the base (0) to the tip (1) |
 | `offset` | none | Moves the part by `x` (east), `y` (up) and `z` (south) blocks |
 | `mode` | `ADD` | `ADD` replaces earlier blocks, `FILL` only uses empty space, `CARVE` removes earlier blocks inside the shape |
 | `density` | `1` | The share of the part's blocks that are placed |
@@ -177,6 +177,7 @@ A part has one shape. This is what most of them look like, with recipes below.
 | `blob` | Leaf clumps, mushroom caps, coral heads, domes |
 | `field` | Boulders, cliffs, arches, sea stacks, hollow rocks |
 | `colony` | Crowns, roots, corals and vines that grow toward free space |
+| `hand` | Hands on arms in any pose, from a few blocks to giants of more than 100 |
 | `branches` | Copies of a part along its parent |
 | `cluster` | Copies of a part around a spot, in rows, or over a surface |
 | `object` | Another recipe or a saved model inside this one |
@@ -445,6 +446,146 @@ A flattened colony is a sea fan. `waterlogged` keeps the coral alive. Save it as
 }
 ```
 
+### Hand
+
+A hand on an arm that grows from the part's spot. The pose sets every angle, and each field you write replaces one of them.
+
+```json
+{"hand": {"pose": "CLAW", "size": [40, 52]}}
+```
+
+| Field | Default | What it does |
+|-------|---------|--------------|
+| `pose` | `OPEN` | How the hand is held, see the table of poses |
+| `into`, `blend` | none, `0` | A second pose, and how far the hand is on the way to it, from 0 to 1 |
+| `side` | `EITHER` | `LEFT`, `RIGHT`, or `EITHER` for a random one |
+| `size` | `12` | Blocks from the wrist to the longest fingertip, 2 to 128. Arm and fingers are measured by it. Hand and arm together may be 256 blocks long, so with the usual arm `size` ends at 102 |
+| `sizeScale` | `0` | Above 0, the size as a fraction of the parent's length instead |
+| `facing` | away from the center, or random | The direction the palm looks to and the elbow bends toward |
+| `pitch`, `azimuth` | the parent's direction | Which way the arm grows, as on a stem |
+| `fingers` | `4` | Fingers beside the thumb, 0 to 8 |
+| `length`, `thickness` | `1` | Length of the fingers, and thickness of fingers and arm, as multiples of the usual one |
+| `bend` | from the pose | Degrees the fingers bend at the knuckles. 90 points them out of the palm |
+| `curl` | from the pose | How far they roll in, from -1 to 1.5: 0 is straight, 1 a fist, below 0 bent back |
+| `spread` | from the pose | Degrees between one finger and the next |
+| `thumb` | from the pose | `length`, `thickness`, `spread`, `bend`, `curl`, `missing` and `broken` of the thumb. Its `bend` moves it across the palm |
+| `each` | none | Fingers that differ: `finger` is the number, 1 beside the thumb, with the same fields as `thumb`. Its `spread` is measured from the middle of the hand toward the thumb |
+| `missing`, `broken` | `0` | Chance that a finger is not there, or is broken off with a stump of bone. The thumb has its own |
+| `claws` | from the pose | Length of the nails, up to 4: 0 is none, 0.2 short, 1 long claws |
+| `palm` | see right | `width`, `length` and `thickness` as multiples (1), and `web` (0.1), how far up skin joins the fingers, from 0 to 1 |
+| `cup` | from the pose | How hollow the palm is, from 0 to 1. Above 0.25 its edge rises all around, higher and higher up to 1, so that it can hold water. The fingers stay as you set them |
+| `wrist` | from the pose | Degrees the hand bends at the wrist. 90 lets it hang, -90 bends it back |
+| `tilt` | from the pose | Degrees it bends sideways, toward the thumb |
+| `twist` | from the pose | Degrees the forearm turns the hand. 180 shows its back where the palm was |
+| `arm` | see right | `length` 1.5 (times `size`, 0 to 8), `thickness` 1, `elbows` 1 (0 to 6), `winding` 0.4 for the turns of the sinews around it, `sway` 0.3 for how crooked it grows |
+| `elbow` | from the pose | Degrees the arm bends at its elbow. With several, a curve runs over them |
+| `lean` | from the pose | Degrees the arm leans from its foot |
+| `buried` | from the pose | How much of the arm is under the ground: 1 is all of it, 2 leaves the fingers |
+| `flesh` | `0.5` | From bare bones (0) to a full arm and a thick palm (1). Below 0.15 the arm is two thin bones, without sinews, and the palm holds no water |
+| `joints` | `1` | How far knuckles and elbows stand out, 0 to 2 |
+| `sinews` | `0.5` | Thickness of the sinews on the arm and the back of the hand, 0 to 2 |
+| `gnarl` | `0.3` | How crooked it is: every joint strays from the pose, and no two fingers are alike |
+| `roughness` | `0.4` | Furrows in the surface, from 0 to 1 |
+| `armRole`, `palmRole`, `fingerRole`, `jointRole`, `sinewRole`, `nailRole` | the part's `role` | Materials of single pieces, also for decorations and scattered parts |
+| `poolRole` | none | Fills the hollow of a cupped palm up to the lowest place of its edge, for example with water |
+| `fallRole` | none | Lets the pool run over its edge, where the least is in the way, and straight down to the ground. For water, use `minecraft:water[level=8]` |
+| `part` | none | Grows at the tip of every finger. Its `at` slides it back along the finger |
+| `pair` | from the pose | Two hands: `PALMS`, `EDGES`, `TIPS`, `CROSSED`, or `NONE` for one |
+| `otherPose` | the same pose | The pose of the second hand |
+| `gap` | `0`, or 6% of `size` and at least 1 for `TIPS` | Empty blocks between the two hands |
+| `apart` | what fits | How far apart the two arms start, as a multiple of `size`, up to 8. Each arm then stands half of that from the spot, and bends until the hands meet |
+
+A child grows out of the palm, or between the two hands of a pair. With an `at` below 1 it sits on the arm: 0 is where the arm leaves the ground, just under 1 the wrist. `branches` start along the arm in the same way. For the fingers, use `part`.
+
+The numbers of the fingers can be curves from the finger beside the thumb (0) to the last one (1). `{"curl": [[0, 0.1], [1, 0.9]]}` rolls in the last finger the most.
+
+How tall it gets: a raised hand is about `size` times 1 plus the length of the arm, less what the elbow takes. `"size": 52` with the usual arm stands about 130 blocks high, with an arm 13 thick and fingers 5 thick.
+
+#### Poses
+
+| Pose | What it looks like |
+|------|--------------------|
+| `OPEN` | Raised, fingers stretched and spread |
+| `REACHING` | Stretched out toward something |
+| `GRASPING` | Closing around something |
+| `FIST` | Closed, the thumb beside the fingers |
+| `POINTING` | First finger out, the others closed |
+| `CLAW` | Spread, fingertips hooked, long claws |
+| `BECKONING` | Palm turned back, first finger hooked |
+| `LIMP` | Hanging over from the wrist |
+| `CRAWLING` | Arm bent over, every fingertip on the ground |
+| `DIGGING` | Only the hand out of the ground, pulling itself up |
+| `BURIED` | Only the fingers out of the ground |
+| `WAVING` | Open and tilted to one side |
+| `WARDING` | Palm held out flat |
+| `CUPPED` | Palm up, hollow, with a raised edge |
+| `PRAYING` | Two flat hands, palm against palm |
+| `HOLDING` | Palm up on a straight arm, fingers around what lies in it |
+| `CREATING` | Two arms whose first fingers almost touch |
+| `AWAKENING` | The limp one of those two: wrist hanging, first finger half raised |
+
+#### One example for each pose
+
+Each line is a part for `parts`. The numbers in brackets are ranges, so every variant differs.
+
+```json
+[
+  {"role": "wood", "hand": {"pose": "OPEN", "size": [40, 52], "spread": [9, 16], "elbow": [8, 30]}},
+  {"role": "wood", "hand": {"pose": "REACHING", "size": [40, 52], "elbow": [25, 60], "wrist": [-40, -10]}},
+  {"role": "wood", "hand": {"pose": "GRASPING", "into": "FIST", "blend": [0, 0.5], "size": 30}},
+  {"role": "wood", "hand": {"pose": "FIST", "size": [24, 36], "arm": {"length": 1.1}}},
+  {"role": "wood", "hand": {"pose": "POINTING", "size": 40, "pitch": 35}},
+  {"role": "wood", "hand": {"pose": "CLAW", "size": [34, 48], "claws": [0.6, 1.4], "missing": 0.12, "broken": 0.12}},
+  {"role": "wood", "hand": {"pose": "BECKONING", "size": 26}},
+  {"role": "wood", "hand": {"pose": "LIMP", "size": [36, 48], "wrist": [60, 95]}},
+  {"role": "wood", "hand": {"pose": "CRAWLING", "size": 28}},
+  {"role": "wood", "hand": {"pose": "DIGGING", "size": 26}},
+  {"role": "wood", "hand": {"pose": "BURIED", "size": 34, "buried": [1.5, 1.9]}},
+  {"role": "wood", "hand": {"pose": "WAVING", "size": 20, "tilt": [-30, 30]}},
+  {"role": "wood", "hand": {"pose": "WARDING", "size": 30}},
+  {"role": "wood", "hand": {"pose": "CUPPED", "size": 44, "spread": [5, 14], "poolRole": "water", "fallRole": "fall"}},
+  {"role": "wood", "hand": {"pose": "PRAYING", "size": 36}},
+  {"role": "wood", "hand": {"pose": "HOLDING", "size": 30}, "children": [{"at": 1, "role": "rock", "blob": {"radius": 5}}]},
+  {"role": "wood", "hand": {"pose": "CREATING", "size": 40, "gap": 2, "apart": 3.5}},
+  {"role": "wood", "hand": {"pose": "AWAKENING", "size": 40, "side": "LEFT"}}
+]
+```
+
+#### Things that grow on a hand
+
+Give the pieces roles of their own, and say on which of them something may grow. Here moss lies on the stone, vines hang from the fingers, small trees stand on them, and the palm holds water that falls over its edge:
+
+```json
+{
+  "variants": 6,
+  "materials": [
+    {"role": "stone", "block": "minecraft:stone"},
+    {"role": "finger", "block": "minecraft:stone"},
+    {"role": "sinew", "block": "minecraft:dark_oak_wood"},
+    {"role": "water", "block": "minecraft:water"},
+    {"role": "fall", "block": "minecraft:water[level=8]"},
+    {"role": "leaves", "block": "minecraft:oak_leaves"}
+  ],
+  "parts": [
+    {
+      "role": "stone",
+      "hand": {"pose": "CUPPED", "size": [36, 44], "fingerRole": "finger", "sinewRole": "sinew", "poolRole": "water", "fallRole": "fall"}
+    },
+    {
+      "role": "sinew",
+      "cluster": {
+        "layout": "SURFACE", "on": "finger", "face": "UP", "count": [3, 6],
+        "part": {"stem": {"length": [2, 4], "pitch": 90}, "children": [{"role": "leaves", "blob": {"radius": 1.6}}]}
+      }
+    }
+  ],
+  "decorations": [
+    {"block": "minecraft:moss_carpet", "on": ["finger", "stone"], "at": "ABOVE", "chance": 0.5, "pattern": "PATCHES"},
+    {"block": "minecraft:vine", "on": ["finger"], "at": "SIDE", "length": [2, 9], "chance": 0.1, "pattern": "PATCHES"}
+  ]
+}
+```
+
 ### Field
 
 A solid cut from noise. It is the part for natural rock, and nothing it leaves floats.
@@ -528,6 +669,8 @@ These build with stairs, slabs and fences of their material. What you grow from 
 | `finial`, `crest`, `lanterns`, `turrets` | one block of `trim` on domes and steep roofs, `false`, `false`, `0` | Posts, railings, lights and small turrets on it |
 
 The last three rows work as they do for the [roofs of a building](/iris/17c-procedural-buildings#roofs), which also says which shape uses what.
+
+A `roof` closes its own gables. With a `bend`, walls that end right under the roof go on up to it, so the roof can lean without leaving a gap over them.
 
 | `steps` | Default | What it does |
 |---------|---------|--------------|
@@ -657,7 +800,7 @@ A material gives a role its blocks. Logs turn along the stem they belong to, and
 | `palette` | none | A [palette](/iris/16-surfaces-decorators-deposits#material-palette) of several blocks, used instead of `block` |
 | `bands` | `0` | Above 0, the palette moves on every so many blocks of height, for layers of rock. Give the palette a wide `style` such as `SIMPLEX`, so each layer is one block |
 | `smooth` | `false` | Rounds stepped edges off with stairs and slabs of the same material |
-| `forms` | by name | Other blocks for `stairs`, `slab`, `wall`, `fence`, `gate`, `pane`, `door`, `trapdoor`, `button` and `pressurePlate`, when the block has none of its own |
+| `forms` | by name | The blocks for `stairs`, `slab`, `wall`, `fence`, `gate`, `pane`, `door`, `trapdoor`, `button` and `pressurePlate`, when the block has none of its own or you want others. The broken edges and the rubble of a ruin use them too. White wool with the `slab` `minecraft:white_carpet` ends in carpet |
 | `rules` | none | Swaps for some of the blocks. The first rule that fits a block wins |
 | `takes` | its own role | The role of a theme's material it takes instead, see [Themes](/iris/17c-procedural-buildings#themes) |
 
@@ -745,7 +888,7 @@ Sizes, themes and choices are spread over the variants instead of drawn separate
 
 ## Wear
 
-`wear` turns an object into a ruin. Walls crumble from the top and corners stand longest. Roofs and floors fall through in patches. Glass, doors and furniture go first, whatever is left hanging comes down, and some of it lies around as rubble.
+`wear` turns an object into a ruin. Walls crumble from the top and corners stand longest. Roofs and floors fall through in patches. Glass, doors and furniture go first, whatever is left hanging comes down, and some of it lies around as rubble. Traps and hidden doors keep working: tripwires stay, and so does a pressure plate, a lever or a button with the dispensers, droppers, TNT, pistons, iron doors and redstone dust up to 2 blocks from it.
 
 ![The same shrine four times: intact, overgrown with vines, without its roof, and as low remains](/iris-assets/procedural/wear.png)
 
@@ -899,6 +1042,7 @@ Every shape is a recipe of its own, and biomes and regions only list where it go
 | Hoodoo | `field` with `ledges`, and a wider `profile` at the top |
 | Basalt columns | `cluster` of `HEX` stems |
 | Rock arch | `field` with a `stem` in `CARVE` mode through it, or a `stem` with a `bend` of 180 |
+| Hand, claw or giant arm | `hand` |
 | Broken column or wall | `stem` or `wall` with `wear` |
 
 Its frequency, terrain rules and rotation belong in the placement: `chance`, `density`, `mode`, `carvingSupport`, `underwater`, `rotation`, `translate` and the ground filter are all on [20 - Object Placement](/iris/20-object-placement).

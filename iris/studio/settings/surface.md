@@ -2,7 +2,7 @@
 title: "Settings: Ground, plants and ores"
 description: "Palettes, plants, slopes and ores"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, surface"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,7 +16,7 @@ How it works in the world is on [Surfaces, decorators and deposits](/iris/16-sur
 
 One or more blocks and the noise that mixes them. A list of blocks or a single block works too.
 
-Used on the pages [Dimensions](/iris/studio/settings/dimensions), [Ground, plants and ores](/iris/studio/settings/surface), [Placing objects](/iris/studio/settings/object-placement), [Water of a biome or region](/iris/studio/settings/water-policy), [Rivers, ponds and lakes](/iris/studio/settings/water), [Parts of a recipe](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing structures](/iris/studio/settings/structure-placement).
+Used on the pages [Dimensions](/iris/studio/settings/dimensions), [Ground, plants and ores](/iris/studio/settings/surface), [Placing objects](/iris/studio/settings/object-placement), [Water of a biome or region](/iris/studio/settings/water-policy), [Rivers, ponds and lakes](/iris/studio/settings/water), [Water below ground and at the coast](/iris/studio/settings/water-underground), [Parts of a recipe](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing structures](/iris/studio/settings/structure-placement).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Used by [Biomes: Decorators](/iris/studio/settings/biomes#decorators), [Cave poo
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Chance**<br>`chance`{#decorator-chance} | The chance for each block of the ground, from 0 to 1. A chunk has 256 of them. | Number, 0 to 1 | **Required.** Starts as `0.1` |
+| **Chance**<br>`chance`{#decorator-chance} | How much of the ground the decorator takes, from 0 to 1. With a static style it is the chance of each block, and a chunk has 256 of them. With any other style it is the part of the noise at or below this value. `SIMPLEX` has almost no noise below 0.18, and 0.3 there takes about a seventh of the ground. | Number, 0 to 1 | **Required.** Starts as `0.1` |
 | **Palette**<br>`palette`{#decorator-palette} | The blocks to pick from. | List. Each entry: [block](/iris/studio/settings/blocks) | **Required.** Starts as `[{"block": "grass"}]` |
 | **Variance**<br>`variance`{#decorator-variance} | How the blocks of a palette with several entries are mixed. A static style mixes them at random, a smooth one makes streaks. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "STATIC"}` |
 | **Force place**<br>`forcePlace`{#decorator-forcePlace} | Places the decorator on any block, also on one where it could not stand, such as grass on stone. | `true` or `false` | `false` |
@@ -54,7 +54,8 @@ Used by [Biomes: Decorators](/iris/studio/settings/biomes#decorators), [Cave poo
 | **Headroom**<br>`headroom`{#decorator-headroom} | How high a cave has to be at the spot. It only counts in caves. | [Room above the floor](#headroom) | The defaults of [Room above the floor](#headroom) |
 | **Wall band**<br>`wallBand`{#decorator-wallBand} | Which part of a cave wall the decorator grows on. It only counts when [`partOf`](#decorator-partOf) is `WALL`. | [Band on a cave wall](#wallband) | The defaults of [Band on a cave wall](#wallband) |
 | **Absolute max stack**<br>`absoluteMaxStack`{#decorator-absoluteMaxStack} | The highest stack when [`scaleStack`](#decorator-scaleStack) is on, for very high caves. | Whole number | `30` |
-| **Style**<br>`style`{#decorator-style} | The noise that decides where the decorator stands. A static style spreads it evenly, a smooth one makes patches. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "STATIC"}` |
+| **Style**<br>`style`{#decorator-style} | The noise that decides where the decorator stands. A static style spreads it evenly. Every other style makes patches where its noise is lowest: many plants in the middle, fewer towards the edge and a few between the patches. An expression or an image map is followed block by block instead. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "STATIC"}` |
+| **Patch fill**<br>`patchFill`{#decorator-patchFill} | How much of the ground is covered in the middle of a patch, where 1 is every block. A lower value spreads the same number of plants over wider and thinner patches. A chance too high for the patches spreads the rest over all ground, and this is then the difference between the thickest and the thinnest places. Only for a style that makes patches, so not for `STATIC`, an expression or an image map. | Number, 0.01 to 1 | `0.3` |
 | **Height variance**<br>`heightVariance`{#decorator-heightVariance} | How the height of a stack is picked between [`stackMin`](#decorator-stackMin) and [`stackMax`](#decorator-stackMax). A static style picks at random, a smooth one makes waves. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "STATIC"}` |
 | **Part of**<br>`partOf`{#decorator-partOf} | Where the decorator belongs, such as the shore line, the sea floor or a cave wall. | `NONE`, `SHORE_LINE`, `SEA_SURFACE`, `SEA_FLOOR`, `CEILING` or `WALL`, see [what they do](#values-decorationpart) | `NONE` |
 | **Stack min**<br>`stackMin`{#decorator-stackMin} | The fewest blocks on top of each other. 3 stacks at least three. | Whole number, 1 to 2032 | `1` |

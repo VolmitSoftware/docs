@@ -2,7 +2,7 @@
 title: "Estranged Biomes"
 description: "Navigation for the built-in estranged biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, estranged"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -23,7 +23,8 @@ The `estranged` region adds these [recipes](/iris/17-procedural-objects) in all 
 |---|---|
 | Formations | `procedural/formations/surface/obelisk`, `procedural/formations/surface/boulder` |
 | Crystals | `procedural/crystals/surface/amethyst-cluster`, `procedural/crystals/surface/frostspar` |
-| Ruins | `procedural/ruins/ruined-pillar`, `procedural/ruins/ruined-wall` |
+| Rocks | `procedural/rocks/megalith/menhir`, `procedural/rocks/megalith/dolmen` |
+| Ruins | `procedural/ruins/ruined-pillar`, `procedural/ruins/ruined-pillar-row`, `procedural/ruins/ruined-colonnade`, `procedural/ruins/ruined-arch`, `procedural/ruins/ruined-wall`, `procedural/ruins/ruined-corner`, `procedural/ruins/ruined-house-wall`, `procedural/ruins/ruined-well`; `procedural/sites/circle/great-stone`, `procedural/sites/circle/trilithon` |
 
 ## Direct roots
 

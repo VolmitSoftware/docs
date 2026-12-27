@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Red"
 description: "Iris biome atlas entry for prismatics/red in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_red`.
-- **Surface:** 2-4 blocks: `minecraft:red_concrete_powder`; 1 block: `minecraft:red_stained_glass`; 2-4 blocks: `minecraft:cinnabar`, `minecraft:red_terracotta`; 1-2 blocks: `minecraft:red_glazed_terracotta`; 1-3 blocks: `minecraft:cinnabar`; 1-2 blocks: `minecraft:red_stained_glass`. Wall palette: `minecraft:cinnabar`, `minecraft:red_terracotta`, `minecraft:red_stained_glass`.
-- **Ground cover:** `minecraft:red_carpet`, `minecraft:red_mushroom`, `minecraft:red_candle`.
+- **Surface:** 1 block: `minecraft:cinnabar`, `minecraft:red_terracotta`, `minecraft:grass_block`, `minecraft:netherrack`; 2-4 blocks: `minecraft:red_terracotta`, `minecraft:cinnabar`; 1-2 blocks: `minecraft:netherrack`, `minecraft:red_terracotta`; 2-4 blocks: `minecraft:cinnabar`, `minecraft:red_terracotta`. Wall palette: `minecraft:cinnabar`, `minecraft:red_terracotta`, `minecraft:netherrack`, `minecraft:granite`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:poppy`, `minecraft:red_tulip`, `minecraft:red_mushroom`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_red_8444e193`.
-- **Surface:** 2-4 blocks: `minecraft:nether_bricks`; 1 block: `minecraft:red_stained_glass`; 2-4 blocks: `minecraft:red_nether_bricks`, `minecraft:cinnabar`; 1-2 blocks: `minecraft:red_glazed_terracotta`; 1-3 blocks: `minecraft:nether_wart_block`; 1-2 blocks: `minecraft:red_stained_glass`. Wall palette: `minecraft:red_nether_bricks`, `minecraft:cinnabar`, `minecraft:nether_wart_block`, `minecraft:red_stained_glass`.
-- **Ground cover:** `minecraft:red_carpet`, `minecraft:red_mushroom`, `minecraft:red_candle`.
+- **Surface:** 1 block: `minecraft:cinnabar`, `minecraft:red_terracotta`, `minecraft:crimson_nylium`, `minecraft:nether_wart_block`; 2-4 blocks: `minecraft:red_terracotta`, `minecraft:cinnabar`; 1-2 blocks: `minecraft:nether_wart_block`, `minecraft:netherrack`; 2-4 blocks: `minecraft:cinnabar`, `minecraft:red_terracotta`. Wall palette: `minecraft:cinnabar`, `minecraft:red_terracotta`, `minecraft:nether_wart_block`, `minecraft:netherrack`.
+- **Ground cover:** `minecraft:red_mushroom`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#D99794` | `#E5B5AF` | `#B4514C` | `#531D1B` | `#C67164` | `#F0625A` |
+| Overworld | `#D99794` | `#E5B5AF` | `#B4514C` | `#531D1B` | `#FF2E22` | `#FF4438` |
 | Underworld | `#151212` | `#672929` | `#AB4F23` | `#511E14` | `#5A4E4A` | `#615854` |
 
 ## Procedural objects

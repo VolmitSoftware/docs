@@ -2,7 +2,7 @@
 title: "Iris Studio: Creatures and loot"
 description: "Add creatures to your dimension, decide when and where they appear, and choose what they drop and what chests hold"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, entities, spawners, loot, markers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -226,7 +226,7 @@ The chest follows every edit of the table. It stays the same chest, so you see w
 
 Each item of the list says in how many chests it is, for example `37.3% of chests`. Studio counts that in 1,000 chests. An item with `0% of chests` was in none of them, so it is very rare or never drawn.
 
-Blocks have a picture, and other items show their name. Point at a slot to read the full name and the amount.
+Every item has its picture. Leather armor and shields have the color from their [details](#item-details). An item that Studio does not know, such as one of a server plugin, has a small white or black box instead. Point at a slot to read the name and the amount.
 
 The tab **Preview** and the small preview next to **Settings** have the same chest. The bar under each item there is as long as its share of chests.
 

@@ -23,10 +23,10 @@ Folder: `markers/`. The key is the pack-relative path without `.json`.
 |-------|------|---------|--------------|
 | `spawners` | string[] | `[]` | Spawner keys. One is selected for each firing; the initial selection uses the world seed and marker position |
 | `removeOnChange` | boolean | `true` | Delete the marker when a player breaks the block it sits on. Leave on unless you want a spawn point that survives being mined out |
-| `emptyAbove` | boolean | `true` | Require two non-solid blocks above. Checked twice — see below |
+| `emptyAbove` | boolean | `true` | Keep room for the mob. It needs two free blocks to stand in, see below |
 | `exhaustionChance` | double | `0` | Odds the marker deletes itself when it fires. `0.25` averages four uses. Anything at or below 0 never exhausts. 1 or higher exhausts on the first use |
 
-`emptyAbove` requires two clear blocks above the marker in the object and in the live world. A marker that becomes obstructed is removed.
+A mob stands on the block of its marker. Where a shelf, a slab or a low ceiling leaves no room above it, the mob stands beside the block, up to three blocks away in the same room. Under a block that hangs, such as a cage on a chain, it stands on the ground below. A carpet marks the place itself, so a mob also fits into a cage two blocks high. Blocks you can walk through, such as banners, torches and signs, are never in the way. A marker without any room around it is removed. With `emptyAbove` off, the mob stands on the block of its marker in any case.
 
 ## Placing markers from objects (`IrisObjectMarker`, snippet type `object-marker`)
 
@@ -73,6 +73,8 @@ A marker needs a block of the object at its position, and a block holds one mark
 ## Marker spawning
 
 When marker spawning is enabled, an unobstructed marker uses one of its configured spawners at random. The names `cave_floor` and `cave_ceiling` are reserved and cannot be used for marker spawning.
+
+The first inhabitants of a chunk arrive once, when a player comes within loading distance, nearest chunks first. They also arrive in land that was pregenerated long ago, and again after `/iris regen`. Later spawns stop when the chunk holds as many mobs of their kind as [`maxEntitiesPerChunk`](/iris/23b-entities-spawners) of the spawner allows.
 
 Land marker spawns bypass the entity’s surface and body-clearance checks because the marker defines the placement. Fluid entities still require suitable fluid throughout their body. Ongoing marker spawns honor `allowedLightLevels` and the spawner's time, weather, and rate gates. Initial marker populations ignore those live conditions and use the world seed and marker position for selection, count, authored customization, and exhaustion. `exhaustionChance` is rolled once per firing, before the mobs are placed.
 

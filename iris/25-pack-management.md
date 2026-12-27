@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -117,7 +117,7 @@ These settings are in `iris.json` under `studio`:
 - `/iris studio hotload` (or `refresh`) reloads the open pack without a file edit and reads every file again. Wait for `Studio hotloaded.` before you inspect new terrain. On Bukkit the command works from the console too. On modded servers it reloads the studio world of the player who runs it.
 - Iris checks a copy of the edit and starts a generator with it before switching. If that fails, the current generator keeps running. Correct the file and save again. A newer valid save replaces an edit that is still waiting.
 - Height, environment, dimension key, generated dimension type and coordinate scale cannot hotload. Close and reopen the studio world after changing them. Changed registry definitions can also need a server restart. See [11 - Dimensions](/iris/11-dimensions).
-- Existing chunks keep their terrain, biome names, spawns and effects. On Bukkit, changes blend across `generator.generationTransitionWidthBlocks`, so inspect new chunks beyond that band. Fabric, Forge and NeoForge show a sharp border.
+- Existing chunks keep their terrain, biome names, spawns and effects. On Bukkit, changes blend across `generator.generationTransitionWidthBlocks`, so inspect new chunks beyond that band. Fabric, Forge and NeoForge show a sharp border. Edits in `loot`, `entities`, `spawners` and `markers` leave the land as it is, so new chunks continue it without a band.
 - Edits to `allObjectScaleFactor` on the dimension hotload. New object placements use the new factor. Objects that already stand keep their size, and an explicit scale on a placement overrides the factor. Structures ignore it.
 
 > On Paper-family servers, `/tp` into new studio terrain waits for the destination chunks to load.
@@ -371,12 +371,13 @@ It reads the published validation report and does not reload the pack, so it is 
 |--------|--------|
 | Install or update the mod, datapack or plugin that the content comes from | It joins the pack at the next start. See [when a mod comes or goes later](#when-a-mod-comes-or-goes-later) for worlds that exist |
 | Update the server to a Minecraft version that has the content | Everything generates and the report goes empty |
+| Nothing, for a derivative of a later version | Iris gives the biome the older biome that comes closest. See [13 - Biomes](/iris/13-biomes#when-a-biome-uses-content-this-version-does-not-have) |
 | `blockFallbacks` on the dimension | Pack-wide map from a base block key to the full block state to generate instead. Substitutes rather than excludes. See [11 - Dimensions](/iris/11-dimensions) |
 | `backup` on a block entry | Per-entry replacement for one block definition, resolved through the same chain, so a backup can itself be covered by a dimension fallback. See [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) |
 | A type-replace in an object placement | An `edit` rule with `chance: 1` that matches the missing block rewrites it before placement, keeping the object in the pool. See [20 - Object Placement](/iris/20-object-placement) |
 | Accept the loss | The gate is not an error state. A pack that loses a cave biome on an older version still generates everything else |
 
-A fallback that is itself missing on the running server counts as missing and is reported.
+A fallback that is itself missing on the running server hands on to its own `blockFallbacks` entry. Without one the block counts as missing and is reported.
 
 ## Check a resource before changing it
 

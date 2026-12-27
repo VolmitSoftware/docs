@@ -21,6 +21,7 @@ Every guide builds one thing from an empty file, with a picture of each step, an
 | To see how a recipe works | [Your first recipe](/iris/procedural/01-first-recipe) |
 | Oaks, firs, willows, dead trees | [Make a tree](/iris/procedural/02-trees) |
 | Boulders, giant mushrooms, fallen logs | [Make rocks, mushrooms and logs](/iris/procedural/03-rocks-and-plants) |
+| Giant hands, claws out of the ground, arms that carry something | [Make hands and arms](/iris/procedural/10-hands-and-arms) |
 | A house with rooms and furniture, or its ruin | [Make a house](/iris/procedural/04-houses) |
 | Roads, houses, fields and a wall around them | [Make a village](/iris/procedural/05-villages) |
 | A camp, a graveyard, a castle | [Make a castle or a camp](/iris/procedural/06-castles-and-sites) |

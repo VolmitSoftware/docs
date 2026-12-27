@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -196,7 +196,7 @@ More buttons appear here when they are needed:
 | Button | When |
 |---|---|
 | **Unsaved** | Your browser or disk refused to store the project. Click it to try again or to save a ZIP |
-| **Textures offline** | The block pictures could not be loaded. Click it to try again |
+| **Textures offline** | The pictures of blocks and items could not be loaded. Studio tries again by itself. Click it to try at once |
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
 | **Overworld 7a4c9b4** and similar | The project is an [official pack](/iris/studio/44-projects-templates#official-packs). The button names the state it has from GitHub, and reads **Update Overworld to c8aa75e** when there is a later one |
 | **Agent access (MCP)** | Only in the app. Lets [other programs](/iris/studio/74-mcp) edit the project |

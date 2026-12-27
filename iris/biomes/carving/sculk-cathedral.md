@@ -2,7 +2,7 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -46,7 +46,7 @@ Blackstone and basalt carry warped-wart and amethyst patches. Glow lichen, fungi
 
 ## Decoration settings
 
-Decorator `chance` controls the scatter rate with `STATIC` and acts as a noise threshold with `SIMPLEX`. A noise threshold is not a percentage of surfaces. Eligible decorators share each surface, and support, clearance and fluid requirements affect placement.
+Decorator `chance` is the chance of every block with `STATIC` and the share of the noise at or below it with `SIMPLEX`, so with `SIMPLEX` it is not a percentage of surfaces. `patchFill` sets how thick the middle of a patch is. Eligible decorators share each surface, and support, clearance and fluid requirements affect placement.
 
 Procedural `chance` is a per-chunk placement roll; `density` is the number of attempts after that roll succeeds. Attempts can fail, so these settings do not guarantee an object count. Rubble is embedded one block into its support. Objects keep their sizes in larger rooms.
 

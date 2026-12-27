@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Light Blue"
 description: "Iris biome atlas entry for prismatics/light-blue in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_light_blue`.
-- **Surface:** 2-4 blocks: `minecraft:light_blue_concrete_powder`; 1 block: `minecraft:light_blue_stained_glass`; 2-4 blocks: `minecraft:packed_ice`, `minecraft:blue_ice`; 1-2 blocks: `minecraft:light_blue_glazed_terracotta`; 1-3 blocks: `minecraft:blue_ice`; 1-2 blocks: `minecraft:light_blue_stained_glass`. Wall palette: `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:light_blue_stained_glass`.
-- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`, `minecraft:light_blue_candle`.
+- **Surface:** 2-4 blocks: `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:blue_ice`; 1-2 blocks: `minecraft:blue_ice`, `minecraft:packed_ice`; 2-4 blocks: `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:clay`; 1-2 blocks: `minecraft:packed_ice`, `minecraft:snow_block`; 1-3 blocks: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:blue_ice`.
+- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_light_blue_d88fc221`.
-- **Surface:** 2-4 blocks: `minecraft:warped_wart_block`; 1 block: `minecraft:light_blue_stained_glass`; 2-4 blocks: `minecraft:packed_ice`, `minecraft:warped_wart_block`; 1-2 blocks: `minecraft:light_blue_glazed_terracotta`; 1-3 blocks: `minecraft:blue_ice`; 1-2 blocks: `minecraft:light_blue_stained_glass`. Wall palette: `minecraft:packed_ice`, `minecraft:warped_wart_block`, `minecraft:blue_ice`, `minecraft:light_blue_stained_glass`.
-- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`, `minecraft:light_blue_candle`.
+- **Surface:** 2-4 blocks: `minecraft:packed_ice`, `minecraft:blue_ice`; 1-2 blocks: `minecraft:blue_ice`, `minecraft:packed_ice`; 2-4 blocks: `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:light_blue_terracotta`; 1-2 blocks: `minecraft:packed_ice`, `minecraft:clay`; 1-3 blocks: `minecraft:blue_ice`, `minecraft:packed_ice`. Wall palette: `minecraft:light_blue_terracotta`, `minecraft:packed_ice`, `minecraft:blue_ice`.
+- **Ground cover:** `minecraft:icicle`, `minecraft:ice_crystal`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,7 +61,7 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#96D2EA` | `#BFE7FA` | `#5AB5D8` | `#1E5164` | `#7BC9D8` | `#5CB2CB` |
+| Overworld | `#96D2EA` | `#BFE7FA` | `#5AB5D8` | `#1E5164` | `#6AD4FF` | `#5CB2CB` |
 | Underworld | `#171313` | `#2C5F75` | `#BF5A1F` | `#4B140E` | `#5A4C49` | `#5F5552` |
 
 ## Procedural objects

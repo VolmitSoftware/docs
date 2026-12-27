@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Roofed Forest"
 description: "Iris biome atlas entry for swamp/roofed-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -80,13 +80,11 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/swamp/rotten-stump`, `procedural/undergrowth/swamp/bog-log` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
-|  | Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
 | `swamp/roofed-forest-extended` | Trees | `procedural/trees/swamp/thatch-oak`, `procedural/trees/swamp/young-thatch-oak`, `procedural/trees/swamp/penny-bun` |
 |  | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/swamp/root-gripped-boulder` |
 |  | Ground | `procedural/ground/moss-bed` |
-|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 

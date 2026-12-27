@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Set the streams, rivers, waterfalls, ponds, lakes, sea inlets and cave water of your world, and see what each value does"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, hydrology, rivers, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -164,7 +164,7 @@ A channel is any flowing water. Each size of channel is a **tier** with its own 
 | **Inset** | How far the water lies below the land, 0 to 16 | 1, 2, 3 | Higher cuts deeper into the land |
 | **Cascades** | Joins small drops into steps with pools | on | Off spreads small drops into a slope |
 | **Waterfall drop** | Smallest drop that becomes a waterfall, 2 to 64 | 6 | Lower gives more and smaller waterfalls |
-| **Step height** | Smallest step between two water levels, 1 or 2 | 2 | 1 lets the river fall one block at a time. A tier cannot have a larger step than the next larger one |
+| **Step height** | Smallest step between two water levels, 1 or 2 | 2 | 1 lets the river fall one block at a time, in steps that run straight across. A tier cannot have a larger step than the next larger one |
 | **Width variation** | How much the width swings along the river, 0 to 0.6 | 0 | Higher gives narrow runs and wide pools |
 | **Edge** | **LINE** keeps the shore parallel to the river. **CONTOUR** lets it follow the land | LINE | [More below](#rivers-that-follow-the-land) |
 | **Bank band** | How many blocks beside the water are shaped into a bank, 0 to 64 | 0, 32, 48 | Higher gives wide, soft banks. 0 leaves the land as it is |
@@ -172,7 +172,7 @@ A channel is any flowing water. Each size of channel is a **tier** with its own 
 | **Bend asymmetry** | How different the two sides of a bend are, 0 to 1 | 0 | Higher gives a steep outer bank and a shallow inner one |
 | **Floodplain** | Flat ground beside the water, 0 to 32 blocks | 0 | Higher gives meadows along the river |
 | **Cover cuts** | Puts the grass and soil of the biome on cut banks | off | On hides bare rock |
-| **Clean shores** | Floods thin strips of land between water | off | On removes one-block walls in the water |
+| **Clean shores** | Floods ground one block wide between two sides of the water | off | On removes thin strips along a ragged shore. Single blocks in the water are flooded either way |
 | **Fluid** | What flows here | water | See [Fluids](#fluids) |
 
 ### Banks
@@ -242,7 +242,7 @@ The land in these pictures is almost flat and has no dry areas. Hills get far fe
 | **Cut new ponds** | Digs ponds into the land | on | |
 | **Density** | How many per region, 0 to 64 | 4 | Higher gives more ponds. **Water density** and the **Pond density** of the area multiply it |
 | **Radius**, **Depth** | Size of those ponds in blocks | 6 to 24, 3 to 8 | Each pond takes a value between the two numbers |
-| **Max slope** | Steepest ground that gets a pond, 0 to 4 | 0.6 | Higher allows ponds on hillsides |
+| **Max slope** | Steepest ground that gets a pond, 0 to 4 | 0.6 | Higher allows ponds on hillsides, where the water stands no higher than the lowest ground around it |
 | **Along channels** | Places ponds along streams, each one flowing into the next | on | |
 | **Channel spacing** | Distance between those ponds | 96 to 256 | Lower gives chains of ponds |
 | **Fill lakes** | Allows lakes | on | |
@@ -300,7 +300,7 @@ The tab **Coasts** has two kinds of water that belong to the sea. Both need a co
 
 The tab **Caves** has the water below the ground.
 
-**Cave pools** and **Wall springs** need carving, the switch that lets Iris dig caves.
+**Cave pools**, **Wall springs** and **Lava caves** need carving, the switch that lets Iris dig caves.
 
 | Setting | What it does | Start |
 |---|---|---|
@@ -313,6 +313,18 @@ The tab **Caves** has the water below the ground.
 | **Fluid**, **Deep fluid**, **Deep fluid Y** | What fills them, and what fills those below a height. A common choice is lava for the deep ones | water, none |
 | **Generate springs** | Lets water or lava run out of cave walls | off |
 | **Density**, **Fluid**, **Min cover** | How many springs per chunk, 0 to 2, what flows, and how much rock lies above | 0.05, lava, 16 |
+| **Generate lava caves** | Fills deep caves with lava: lakes, streams that run into them and falls out of the walls. Switching it on adds the fluid `lava` with its crust if the dimension has none, and moves the lakes up in a world with a higher floor | off |
+| **Spacing** | Size of the squares in blocks that hold at most one place with lava each, 128 to 4096 | 288 |
+| **Fluid** | What fills them | lava |
+| **Lake Y** | Between which heights the lakes lie. Streams and falls start up to 30 blocks higher | -244 to -204. In a world with its floor at -64 it is -52 to -12 |
+| **Lake area** | How large a lake is, in square blocks | 140 to 1500 |
+| **Flood chance**, **Flood area** | How often a place floods the largest cave it finds, and how large that one may be | 0.2, 5000 |
+| **Streams**, **Falls** | How many run into a lake, 0 to 8 | 1 to 3 |
+| **Shore**, **Crust**, **Crust cover** | The blocks beside the lava, those that float on it, and how much of it they cover | Dark stone, 0.16 |
+
+![The settings of lava caves in a world with its floor at -64](https://media.volmitsoftware.com/iris-assets/studio/world/lava-caves.webp)
+
+**Cave room** shows pools and crevasses, not springs or lava caves. To see [lava caves](/iris/36-rivers#undergroundlavacaves), look at the finished land in the [desktop app](/iris/studio/73-desktop-app).
 
 ## Cave pools and crevasses of one biome
 
@@ -421,6 +433,7 @@ A swamp should be wetter than a desert. The tab **Water** of a region or a biome
 | **Channels** | The groups **Bars** and **Falls**, and in **Riverbed** everything except **Water**. **Bend asymmetry**, **Cover cuts** and **Clean shores** |
 | **Ponds** | **Max slope** above 0.16, **Raise dams** and **Max raise**. **Roundness** and **Shelf** show in the preview **Pond** |
 | **Coasts** | **Link chance**, **Passages** and **Biome** of grottos |
+| **Caves** | **Wall springs** and **Lava caves** |
 
 ## Everything in the game
 

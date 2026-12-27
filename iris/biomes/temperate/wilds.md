@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Wilds"
 description: "Iris biome atlas entry for temperate/wilds in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -78,12 +78,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|---|
 | `temperate/wilds` | Undergrowth | `procedural/undergrowth/temperate/bramble-thicket`, `procedural/undergrowth/temperate/hedgerow` |
 |  | Rocks | `procedural/rocks/meadow/outcrop` |
-|  | Remains | `procedural/remains/broken-cart` |
 | `temperate/highlands` | Undergrowth | `procedural/undergrowth/temperate/coppice-stool`, `procedural/undergrowth/temperate/bramble-thicket`, `procedural/undergrowth/temperate/windthrown-oak` |
 |  | Rocks | `procedural/rocks/highland/tor`; `procedural/rocks/woodland/outcrop` |
 | `temperate/wilds-extended` | Undergrowth | `procedural/undergrowth/mountain/gorse` |
 |  | Rocks | `procedural/rocks/highland/balanced-rock`; `procedural/rocks/meadow/crag` |
-|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 

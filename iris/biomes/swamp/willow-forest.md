@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Willow Forest"
 description: "Iris biome atlas entry for swamp/willow-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -84,15 +84,12 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/swamp/reed-bed`, `procedural/undergrowth/swamp/bog-log` |
 |  | Rocks | `procedural/rocks/swamp/bog-stones` |
 |  | Ground | `procedural/ground/moss-bed` |
-|  | Remains | `procedural/remains/old-grave` |
 | `swamp/denmyre` | Trees | `procedural/trees/swamp/den-oak` |
 |  | Undergrowth | `procedural/undergrowth/swamp/thorn-tangle` |
-|  | Rocks | `procedural/rocks/swamp/root-gripped-boulder`, `procedural/rocks/swamp/bog-stones`; `procedural/rocks/megalith/menhir` |
-|  | Remains | `procedural/remains/supply-cache` |
+|  | Rocks | `procedural/rocks/swamp/root-gripped-boulder`, `procedural/rocks/swamp/bog-stones` |
 | `swamp/willow-forest-extended` | Trees | `procedural/trees/swamp/curtain-willow`, `procedural/trees/swamp/young-curtain-willow`, `procedural/trees/swamp/sunken-willow` |
 |  | Undergrowth | `procedural/undergrowth/swamp/sallow`, `procedural/undergrowth/swamp/rotten-stump` |
 |  | Rocks | `procedural/rocks/swamp/root-gripped-boulder` |
-|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 

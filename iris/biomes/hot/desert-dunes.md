@@ -2,7 +2,7 @@
 title: "Biome Atlas — Hot Desert Dunes"
 description: "Iris biome atlas entry for hot/desert-dunes in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Kind | Recipes |
 |---|---|
 | Rocks | `procedural/rocks/desert/yardang`, `procedural/rocks/desert/desert-stones`, `procedural/rocks/desert/window-arch` |
-| Remains | `procedural/remains/sphinx` |
 
 ## Children
 

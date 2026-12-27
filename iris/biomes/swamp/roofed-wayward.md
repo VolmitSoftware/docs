@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Roofed Wayward"
 description: "Iris biome atlas entry for swamp/roofed-wayward in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -79,12 +79,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `swamp/roofed-wayward` | Trees | `procedural/trees/swamp/wayward-oak`, `procedural/trees/swamp/young-wayward-oak`, `procedural/trees/swamp/leaning-toadstools` |
 |  | Undergrowth | `procedural/undergrowth/swamp/thorn-tangle` |
 |  | Rocks | `procedural/rocks/swamp/bog-stones`, `procedural/rocks/swamp/root-gripped-boulder` |
-|  | Remains | `procedural/remains/gibbet`, `procedural/remains/old-grave` |
 | `swamp/roofed-wayward-extended` | Trees | `procedural/trees/swamp/wayward-oak`, `procedural/trees/swamp/young-wayward-oak`, `procedural/trees/swamp/leaning-toadstools` |
 |  | Undergrowth | `procedural/undergrowth/swamp/thorn-tangle`, `procedural/undergrowth/swamp/bog-log` |
 |  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
 |  | Ground | `procedural/ground/moss-bed` |
-|  | Remains | `procedural/remains/old-grave` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Bloomspire Orchard"
 description: "Iris biome atlas entry for estranged/bloomspire-orchard in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -77,7 +77,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/estranged/bloomspire` |
 | Undergrowth | `procedural/undergrowth/temperate/cloud-azalea` |
 | Rocks | `procedural/rocks/woodland/boulder-nest` |
-| Remains | `procedural/remains/blossom-rest` |
 
 ## Children
 

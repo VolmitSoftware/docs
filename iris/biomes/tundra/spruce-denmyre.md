@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Spruce Denmyre"
 description: "Iris biome atlas entry for tundra/spruce-denmyre in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/tundra/den-spruce`, `procedural/trees/tundra/bog-spruce` |
 | Undergrowth | `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/root-arches` |
 | Rocks | `procedural/rocks/taiga/river-stones` |
-| Remains | `procedural/remains/supply-cache` |
 
 ## Children
 

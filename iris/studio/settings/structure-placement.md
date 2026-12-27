@@ -2,7 +2,7 @@
 title: "Settings: Placing structures"
 description: "Where structures stand, and which ones Minecraft builds itself"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,12 +20,12 @@ Used by [Biomes: Structures](/iris/studio/settings/biomes#structures), [Dimensio
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Structures**<br>`structures`{#structureplacement-structures} | The structures of this pack that can be placed here. Leave it empty when [`nativeStructures`](#structureplacement-nativeStructures) names the ones to place. | List. Each entry: name of a file in [`structures`](/iris/studio/settings/structures) | Empty |
+| **Structures**<br>`structures`{#structureplacement-structures} | The structures of this pack that can be placed here. Each start takes one whose family stands nowhere near, or else the one whose family is farthest away. Leave it empty when [`nativeStructures`](#structureplacement-nativeStructures) names the ones to place. | List. Each entry: name of a file in [`structures`](/iris/studio/settings/structures) | Empty |
 | **Native structures**<br>`nativeStructures`{#structureplacement-nativeStructures} | Structures of Minecraft, datapacks and mods that can be placed here. Minecraft builds them itself, whatever biome or dimension they belong to. | List. Each entry: [structure of Minecraft at a place of yours](#nativestructure) | Empty |
 | **Placement id**<br>`placementId`{#structureplacement-placementId} | A name for this placement. You need it when several placements have the same structure and settings. Regions and biomes can use the same name with the same spacing and salt: they then share one grid across their borders, and a biome wins over its region and a region over the dimension. When it is empty, Iris makes a name from the settings, so changing the order of the list moves nothing. | Text | Empty |
 | **Native suppression**<br>`nativeSuppression`{#structureplacement-nativeSuppression} | Whether Minecraft's original of the structure is left out. `REPLACE_SOURCE` only works in a dimension. | `NONE` or `REPLACE_SOURCE`, see [what they do](#values-nativestructuresuppression) | `NONE` |
 | **Distribution**<br>`distribution`{#structureplacement-distribution} | How the places are spread over the world. | `RANDOM_SPREAD`, `DENSITY` or `CONCENTRIC_RINGS`, see [what they do](#values-structuredistribution) | `RANDOM_SPREAD` |
-| **Spacing**<br>`spacing`{#structureplacement-spacing} | For `RANDOM_SPREAD`: how large the squares of the grid are, in chunks. Each square gets one try, so a larger number makes the structure rarer. | Whole number, 1 to 4096 | `32` |
+| **Spacing**<br>`spacing`{#structureplacement-spacing} | For `RANDOM_SPREAD`: how large the squares of the grid are, in chunks. Each square gets one structure, so a larger number makes the structure rarer. Where the land or another structure is in the way, Iris tries other spots of the square. | Whole number, 1 to 4096 | `32` |
 | **Separation**<br>`separation`{#structureplacement-separation} | For `RANDOM_SPREAD`: how many chunks have to lie between two of them at least. It has to be smaller than spacing. | Whole number, 0 or more | `8` |
 | **Salt**<br>`salt`{#structureplacement-salt} | For `RANDOM_SPREAD`: a number that moves the places. Give two structures with the same spacing different numbers, so that they do not stand in the same places. | Whole number | `165745296` |
 | **Density**<br>`density`{#structureplacement-density} | For `DENSITY`: how likely each chunk is to get the structure. 1 is every chunk. | Number, 0 to 1 | `0.02` |

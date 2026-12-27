@@ -91,11 +91,12 @@ Layouts use the same placements as other Iris structures, described under [Natur
 
 - The layout must fit within `maxSizeChunks` of its start in every direction, 8 chunks unless you set it. Give a large town room, and keep the number small for small sites.
 - `spacing` counts chunks from start to start. Leave it well above twice the `maxSizeChunks`.
-- A layout looks for level, dry ground near its start and moves there. If it finds none, it isn't placed at that spot, so use a smaller `spacing` in mountains.
+- A layout looks for level, dry ground near its start and moves there. If it finds none, Iris tries [other spots of the cell](/iris/18-structures-overview#when-the-land-has-no-place), so mountains don't need a smaller `spacing`.
 - Set `allowWater` to `true` to let a layout reach into water, and `underwater` to `true` to let it start there.
 - The biome's plants grow in the yards and up to 10 blocks around a layout, except those that hurt: fire, cacti, sweet berries, wither roses, magma blocks and campfires.
-- When two layouts want the same ground, the one with the larger `maxSizeChunks` stands. Native structures keep their ground, except those that lie at least 8 blocks below it. The land a native structure levels around itself stops at the layout.
+- When two layouts want the same ground, the one with the larger `maxSizeChunks` stands and the other moves to another spot of its cell. A `dungeon` only takes its rooms, its passages and the ground around its way in, so there can be a farm above a mine. Native structures keep their ground, except those that lie at least 8 blocks below it. The land a native structure levels around itself stops at the layout.
 - To keep towns, castles and other large structures from standing side by side, give them all an `apart`. The smaller number of the two counts, and the one with the larger `maxSizeChunks` stands. This also works across placements with different spacing.
+- Give a placement several structures that look different. Iris keeps [those that look alike](/iris/18-structures-overview#structures-that-look-alike) away from each other.
 
 Trees and scattered objects in the way of a layout are removed whole, even where their crowns reach past it. `/iris structure place` does the same with the trees, boulders and giant mushrooms Iris generated, and takes cacti and bamboo out whole. A tree you planted only loses the blocks the layout needs.
 
@@ -106,7 +107,7 @@ These go in `layout`, next to `site`, `town`, `compound`, `dungeon` or `assembly
 | Field | Default | What it does |
 |-------|---------|--------------|
 | `themes` | each object's own | [Themes](/iris/17c-procedural-buildings#themes), one of which is drawn for the whole structure and given to every recipe in it |
-| `decay` | each object's own | How ruined it is, from 0 to 1. `[0, 0.7]` gives every structure its own. Roads, fences, walls and corridors fall apart along with the buildings |
+| `decay` | each object's own | How ruined it is, from 0 to 1. A wide range such as `[0.1, 0.8]` makes every site a different age. Keep it near 0 where people live. Roads, fences, walls and corridors fall apart along with the buildings |
 | `apart` | `0` | How many blocks the middle of this structure keeps from the middle of any other one that sets `apart`, up to 512 |
 
 `loot` and `edit` on the structure apply to all its objects, as described under [Iris structures](/iris/18-structures-overview#iris-structures).
@@ -117,10 +118,10 @@ Lists such as `buildings`, `objects` and `center` hold entries of this form:
 |-------|---------|--------------|
 | `place` | required | The recipes and saved objects to choose from. Their front faces south |
 | `weight` | `1` | How often this entry is chosen compared to the others |
-| `min`, `max` | `0`, no limit | How many the structure has at least, if they fit, and at most. An assembly isn't placed without its `min` |
+| `min`, `max` | `0`, no limit | How many the structure has at least and at most. Iris finds a place for the `min` before anything else. A compound and an assembly aren't placed without it. A town, a site and a dungeon do without a piece that fits nowhere. Towns and sites try the smaller objects of the entry before they leave it out |
 | `zone` | `[0, 1]` | Where it may stand, from the middle (0) to the edge (1). `[0, 0.3]` keeps shops near the square. In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1) |
 | `sink` | `0` | How many of its lowest layers go into the ground, up to 16. Saved houses with their floor in the lowest layer need 1 |
-| `followGround` | `false` | Only for the pieces of an assembly. `true` moves each column of the piece up or down with the ground, like a road over a hill. The `sink` layers go into the ground in every column, and over water the piece lies on the surface |
+| `followGround` | `false` | For the pieces of an assembly and the `buildings` of a town. `true` moves each column of the piece up or down with the ground, like a road over a hill. Use it for pens, sheds and fences, not for houses. The `sink` layers go into the ground in every column, and over water the piece lies on the surface |
 
 A recipe with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a recipe leads to its door, and a path to a saved object to the middle of its front or to the door you [list](#object-doors) there.
 
@@ -135,22 +136,23 @@ Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-d
 | `pattern` | `RING` | `RING`, `GRID`, `AXIS` (two rows along an avenue that leads to the center object) or `SCATTER` |
 | `objects` | none | What is arranged. Leave it out to stand the center on its own |
 | `center` | none | What it is arranged around. In a `GRID` or an `AXIS` it stands where the path ends |
-| `count` | `8` | How many objects. With several rings, how many the innermost one has |
+| `count` | `8` | How many objects. With several rings, how many the innermost one has. The site has more if the `min` of its `objects` add up to more |
 | `rings` | `1` | Rings of a `RING` |
-| `radius` | as needed | Radius of the innermost ring, or how far `SCATTER` spreads. A `SCATTER` that has no room for its `count` is not placed at all |
+| `radius` | as needed | Radius of the innermost ring, or how far `SCATTER` spreads. `SCATTER` spreads farther when its largest object finds no room otherwise. Objects that find no room among the others are left out |
 | `spacing` | `3` | Free blocks between objects |
 | `facing` | `CENTER` | Where the objects look: `CENTER`, `OUTWARD`, `AXIS` (all toward the entrance) or `RANDOM` |
 | `stray` | `0` | Blocks an object may stand off its spot |
 | `gaps` | `0` | The share of the spots that stay empty |
-| `ground` | `FOLLOW` | `FOLLOW` leaves the land as it is, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site |
+| `ground` | `FOLLOW` | `FOLLOW` leaves the land as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, `KEEP` [changes no block of the land](#land-that-stays-as-it-is) |
 | `maxCut` | `5` | How many blocks a `LEVEL` site may dig into the land or stand over it, up to 32. Where it takes more, the site moves aside |
 | `terraces` | `1` | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance, up to 6 |
-| `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along |
-| `clearance` | `6` | Trees whose branches are lower than this above the site are removed |
+| `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along. With `KEEP`, only the columns the object stands in count |
+| `shore` | `13` | How many dry blocks a site without `objects` keeps between its object and the water, from -32 to 32. Below 0 the sides of the object may reach that far into the water, as those of a stranded ship. With `allowWater` it does nothing |
+| `clearance` | `6` | Trees whose branches are lower than this above the site are removed. With `0` or `KEEP`, only trees that an object touches are |
 | `floor` | none | Paves the whole site |
 | `path`, `pathWidth` | none, `3` | Paths from the entrance to the middle, down a `GRID`, along an `AXIS` or to every `SCATTER` object |
 | `steps` | the path | What the paths are made of where they climb. Stairs are turned uphill |
-| `retaining` | a slope | What holds the edges of ground that was cut or filled |
+| `retaining` | bare ground | What holds a step of two blocks or more where there is no room for a slope, like between two terraces. Everywhere else the ground slopes into the land |
 | `fence` | none | Surrounds the site |
 
 A `fence` has these settings. It also fits the fields of a town.
@@ -164,7 +166,36 @@ A `fence` has these settings. It also fits the fields of a town.
 
 With `FOLLOW` and `SMOOTH`, the ground is level only where an object touches it, with two blocks around, and before its entrance. It follows the outline of the object, so a tent or a fallen trunk doesn't stand on a square. Under a part that is higher up, such as a branch or an awning, the land stays as it is.
 
+In every kind of layout, the edge of ground that was raised or cut runs out as a slope of one block down for every one to three blocks out, in the blocks of the biome and with an uneven edge.
+
 The center object looks toward the entrance. On a slope, the entrance is on the low side.
+
+### Land that stays as it is
+
+`"ground": "KEEP"` is for one huge thing that sticks in the land, such as a stone hand or a colossus 100 blocks high:
+
+```json
+{
+  "maxSizeChunks": 8,
+  "layout": {
+    "site": {
+      "ground": "KEEP",
+      "maxSlope": 0.8,
+      "center": [{"place": ["procedural/ridge/great-hand"]}]
+    }
+  }
+}
+```
+
+Iris levels, digs and fills nothing. The object goes into the ground and into water, and what is empty in it stays land. The plants of the biome grow right up to it.
+
+Only the columns in which the object stands in the ground count, with two blocks around. The object gets the middle one of their heights, under water that of the bed. The biome at their edges has to fit, `maxSlope` applies to them, no more than a tenth of them may be water, and no cave may lie right under them. The rest of the object may reach over a cliff, a river or another biome.
+
+Let the foot go deep into the ground, with parts of the recipe below its origin or with `sink`: 15 to 25 blocks for a foot 50 blocks wide. Where more than a fifth of the foot would end above the ground, the site moves aside. That also keeps a thing with two feet from standing on one.
+
+Pack validation refuses a `path`, `steps`, `floor`, `retaining` or `fence` and saved objects with [doors](#object-doors) in a site with `KEEP`. Only a site can have it, not a compound.
+
+For the bottom of the sea, the placement needs `"underwater": true`. A structure like this is better than a large object in `proceduralObjects`, which makes Iris plan every chunk of the dimension that much further ahead.
 
 ## Towns
 
@@ -241,12 +272,12 @@ The hamlet, `structures/examples/hamlet.json`:
 }
 ```
 
-Main roads leave the square and fade out beyond the last house. Lanes branch off where more buildings fit. Roads go around hills, climb with steps and cross water on bridges. No road, building, garden or field lies in a gorge or a deep hollow, and a wall goes around them too. A town needs a square on level ground and room for at least half of its buildings.
+Main roads leave the square and fade out beyond the last house. Lanes branch off where more buildings fit. Roads go around hills, climb with steps and cross water on bridges. A house gets level ground only under its own walls and before its door. Gardens, fields and pens follow the land. Where no slope leads from a house to the land within 7 blocks of it, the house is left out or built somewhere else. No road, building, garden or field lies in a gorge or a deep hollow, and a wall goes around them too. A town needs a square on level ground and room for at least half of its buildings.
 
 | Field | Default | What it does |
 |-------|---------|--------------|
 | `buildings` | required | The buildings. Each looks at a road |
-| `count` | `[12, 18]` | How many. About 5 make a hamlet and 35 a town |
+| `count` | `[12, 18]` | How many. About 5 make a hamlet and 35 a town. The town has more if the `min` of its `buildings` add up to more |
 | `center` | none | What stands in the middle of the square |
 | `square` | `[13, 19]` | Width of the square |
 | `squareSurface` | like the roads | What the square is paved with |
@@ -259,7 +290,7 @@ Main roads leave the square and fade out beyond the last house. Lanes branch off
 | `gardens`, `gardenChance` | none, `0.7` | Gardens behind the houses, and how many houses have one |
 | `furniture`, `furnitureSpacing` | none, `10` | What stands along the roads and around the square, and the blocks between two of them |
 | `clearance` | `64` | Trees whose branches are lower than this above the roads are removed |
-| `retaining` | a slope | What holds the edges of plots on a slope |
+| `retaining` | bare ground | What holds a step of two blocks or more where there is no room for a slope, like beside a road. Everywhere else the ground slopes into the land |
 
 `spacing`, `setback` and `furnitureSpacing` can be curves from the square to the edge of the town. `[[0, 1], [1, 8]]` builds it dense in the middle and loose outside.
 
@@ -964,7 +995,7 @@ The structure, `structures/cloister.json`:
 
 The way in is a `SOUTH` door of the start at ground level. It stays open, and the 4 blocks in front of it stay free.
 
-An assembly on the surface is rigid. The doors set the height of every piece, so the building can't follow the land as a town does. The ground under a piece may lie up to 5 blocks higher or lower. Iris levels it there and slopes it off over 8 blocks around the pieces. On steep land fewer sites are placed for this reason. A lower `count`, smaller pieces and steps with doors at different heights help.
+An assembly on the surface is rigid. The doors set the height of every piece, so the building can't follow the land as a town does. The ground under a piece may lie up to 5 blocks higher or lower. Iris levels it there and slopes the land around the pieces up or down to it. On steep land fewer sites are placed for this reason. A lower `count`, smaller pieces and steps with doors at different heights help.
 
 Streets and fences that should run over the land get `"followGround": true` with a `sink` of at least 1 in a buried assembly. Between two neighboring columns the ground may rise by up to 5 blocks. An object with an `UP` or `DOWN` door cannot follow the ground.
 
@@ -1082,7 +1113,7 @@ Pack validation reports assemblies that can never stand, and settings that contr
 - a `min` whose doors fit nothing, or a `count` the pieces can't reach
 - a door that leads to a kind and size no piece or cap has
 - `openCorners` without a start under the ground
-- `followGround` without a `sink` in a buried assembly, or on an object with a door in its top or bottom
+- `followGround` outside an assembly and the `buildings` of a town, without a `sink` in a buried assembly, or on an object with a door in its top or bottom
 - doors that overlap or lie outside their object, and two markers on one block
 
 See [Validate a pack](/iris/25-pack-management#validate).

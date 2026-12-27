@@ -186,7 +186,7 @@ The block a player breaks has to be a log or wood. Trees that are part of a stru
 
 ## Replace grown saplings
 
-A sapling can grow into one of your trees. Add `trees` to the object placement in the `objects` list of a biome or region:
+A sapling can grow into one of your trees. Add `trees` to its object placement in a biome or region, in the `objects` list or under `proceduralObjects.recipes`:
 
 | Field of a `trees` entry | What it does |
 |--------------------------|--------------|
@@ -272,14 +272,18 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 
 | Biome | Trees |
 |---|---|
-| `fallen/bare-hands` | `trees/vanilla/wind-bent-oak`, `trees/temperate/wind-shorn-hawthorn`, `trees/mountain/boulder-spruce`, `trees/mountain/young-hemlock`, `trees/tundra/rock-pine`, `fallen/trees/crooked-sapling` |
-| `fallen/drowned-hands` | `trees/swamp/curtain-willow`, `trees/swamp/young-curtain-willow`, `trees/swamp/shore-alder`, `fallen/trees/handed-willow`, `fallen/trees/crooked-sapling` |
-| `fallen/finger-forest` | `trees/temperate/forest-oak`, `trees/swamp/wayward-oak`, `trees/swamp/young-wayward-oak`, `trees/mountain/young-hemlock`, `trees/swamp/young-curtain-willow`, `trees/temperate/old-oak`, `trees/temperate/young-clump-birch`, `fallen/trees/handed-beech`, `fallen/trees/finger-poplar`, `fallen/trees/mourner`, `fallen/trees/hair-willow` |
-| `fallen/grasping-mire` | `trees/swamp/shore-alder`, `trees/swamp/young-curtain-willow`, `trees/swamp/curtain-willow`, `trees/swamp/young-wayward-oak`, `fallen/trees/mourner`, `fallen/trees/handed-willow` |
-| `fallen/pouring-hands` | `trees/temperate/forest-oak`, `trees/temperate/honey-linden`, `trees/temperate/young-beech`, `trees/temperate/grey-beech`, `trees/swamp/curtain-willow`, `fallen/trees/combed-oak`, `fallen/trees/handed-willow`, `fallen/trees/crooked-sapling` |
-| `fallen/rib-hollow` | `trees/temperate/forest-oak`, `trees/temperate/field-oak`, `trees/swamp/young-wayward-oak`, `trees/temperate/young-clump-birch`, `fallen/trees/crooked-sapling` |
-| `fallen/sweeping-arms` | `trees/temperate/field-oak`, `trees/temperate/forest-oak`, `trees/temperate/young-clump-birch`, `trees/mountain/young-hemlock`, `trees/swamp/young-wayward-oak`, `trees/swamp/young-curtain-willow`, `fallen/trees/combed-oak`, `fallen/trees/handed-oak`, `fallen/trees/crooked-sapling` |
-| `fallen/valley-of-skulls` | `trees/swamp/wayward-oak`, `trees/swamp/young-wayward-oak`, `trees/mountain/nodding-hemlock`, `trees/mountain/young-hemlock`, `trees/tundra/black-spruce`, `trees/mountain/boulder-spruce`, `fallen/trees/mourner`, `fallen/trees/hair-willow` |
+| `fallen/clutching-ridge`, Overworld | `fallen/trees/knuckle-pine`, `trees/tundra/rock-pine`, `trees/mountain/young-hemlock`, `trees/mountain/nodding-hemlock`, `trees/vanilla/wind-bent-oak`, `trees/mountain/boulder-spruce`, `fallen/trees/crooked-sapling` |
+| `fallen/clutching-ridge`, Underworld | `fallen/trees/knuckle-pine`, `trees/mountain/young-hemlock`, `trees/mountain/nodding-hemlock`, `trees/vanilla/wind-bent-oak`, `trees/mountain/boulder-spruce`, `fallen/trees/crooked-sapling` |
+| `fallen/drowning-mire`, Overworld | `trees/swamp/shore-alder`, `trees/swamp/curtain-willow`, `trees/swamp/young-curtain-willow`, `trees/swamp/young-wayward-oak` |
+| `fallen/drowning-mire`, Underworld | `trees/swamp/shore-alder` |
+| `fallen/finger-karst`, Overworld | `trees/temperate/forest-oak`, `fallen/trees/ledge-fig`, `trees/temperate/honey-linden`, `trees/temperate/young-beech`, `trees/swamp/curtain-willow`, `trees/swamp/young-curtain-willow` |
+| `fallen/finger-karst`, Underworld | `trees/temperate/forest-oak`, `fallen/trees/ledge-fig`, `trees/temperate/honey-linden` |
+| `fallen/knuckle-wood`, Overworld | `trees/temperate/forest-oak`, `trees/swamp/wayward-oak`, `trees/temperate/old-oak`, `trees/temperate/grey-beech`, `trees/temperate/young-beech`, `trees/mountain/young-hemlock`, `trees/swamp/young-curtain-willow`, `fallen/trees/combed-oak`, `fallen/trees/crooked-sapling` |
+| `fallen/knuckle-wood`, Underworld | `trees/swamp/wayward-oak`, `trees/swamp/young-wayward-oak`, `trees/temperate/young-clump-birch`, `trees/swamp/young-curtain-willow` |
+| `fallen/rib-glades`, Overworld | `trees/temperate/forest-oak`, `trees/temperate/field-oak`, `trees/temperate/young-clump-birch`, `trees/swamp/young-wayward-oak`, `fallen/trees/crooked-sapling` |
+| `fallen/rib-glades`, Underworld | `trees/temperate/young-clump-birch`, `trees/swamp/young-wayward-oak` |
+| `fallen/unmet-hills`, Overworld | `trees/temperate/field-oak`, `trees/temperate/forest-oak`, `trees/temperate/young-clump-birch`, `trees/temperate/wind-shorn-hawthorn`, `trees/swamp/young-wayward-oak`, `fallen/trees/combed-oak`, `fallen/trees/crooked-sapling` |
+| `fallen/unmet-hills`, Underworld | `trees/temperate/field-oak`, `trees/temperate/forest-oak`, `trees/temperate/wind-shorn-hawthorn`, `fallen/trees/combed-oak`, `fallen/trees/crooked-sapling` |
 
 ### Frozen
 

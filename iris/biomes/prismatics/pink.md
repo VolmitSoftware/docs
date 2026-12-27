@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Pink"
 description: "Iris biome atlas entry for prismatics/pink in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -43,14 +43,14 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:plains`; native-structure derivative `minecraft:plains`; custom identities `prismatics_pink`.
-- **Surface:** 2-4 blocks: `minecraft:pink_concrete_powder`; 1 block: `minecraft:pink_stained_glass`; 2-4 blocks: `minecraft:pink_wool`, `minecraft:pink_terracotta`; 1-2 blocks: `minecraft:pink_glazed_terracotta`; 1-3 blocks: `minecraft:pink_wool`; 1-2 blocks: `minecraft:pink_stained_glass`. Wall palette: `minecraft:pink_wool`, `minecraft:pink_terracotta`, `minecraft:pink_stained_glass`.
-- **Ground cover:** `minecraft:pink_carpet`, `minecraft:pink_candle`.
+- **Surface:** 1 block: `minecraft:white_terracotta`, `minecraft:pink_terracotta`, `minecraft:grass_block`; 1-3 blocks: `minecraft:pink_terracotta`, `minecraft:white_terracotta`; 2-4 blocks: `minecraft:white_terracotta`, `minecraft:pink_terracotta`; 1-3 blocks: `minecraft:pink_terracotta`, `minecraft:granite`. Wall palette: `minecraft:white_terracotta`, `minecraft:pink_terracotta`, `minecraft:granite`.
+- **Ground cover:** `minecraft:pink_petals`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:pink_tulip`, `minecraft:peony`.
 
 ## Underworld treatment
 
 - **Minecraft identity:** derivative `minecraft:basalt_deltas`; native-structure derivative `minecraft:basalt_deltas`; custom identities `underworld_prismatics_pink_15fb4c21`.
-- **Surface:** 2-4 blocks: `minecraft:crimson_nylium`; 1 block: `minecraft:pink_stained_glass`; 2-4 blocks: `minecraft:crimson_nylium`, `minecraft:pink_terracotta`; 1-2 blocks: `minecraft:pink_glazed_terracotta`; 1-3 blocks: `minecraft:pink_wool`; 1-2 blocks: `minecraft:pink_stained_glass`. Wall palette: `minecraft:crimson_nylium`, `minecraft:pink_terracotta`, `minecraft:pink_wool`, `minecraft:pink_stained_glass`.
-- **Ground cover:** `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:pink_candle`.
+- **Surface:** 1 block: `minecraft:white_terracotta`, `minecraft:pink_terracotta`, `minecraft:grass_block`; 1-3 blocks: `minecraft:pink_terracotta`, `minecraft:white_terracotta`; 2-4 blocks: `minecraft:white_terracotta`, `minecraft:pink_terracotta`; 1-3 blocks: `minecraft:pink_terracotta`, `minecraft:granite`. Wall palette: `minecraft:white_terracotta`, `minecraft:pink_terracotta`, `minecraft:granite`.
+- **Ground cover:** `minecraft:pink_petals`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`.
 - **Entity spawners:** `nether/surface/basalt-deltas`, `nether/cave`.
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#EFBED0` | `#FEDCE5` | `#E293AE` | `#683E4D` | `#F0A6B6` | `#F7A2BC` |
-| Underworld | `#181414` | `#834E60` | `#CC5915` | `#5B1812` | `#625552` | `#685E5A` |
+| Overworld | `#EFBED0` | `#FEDCE5` | `#E293AE` | `#683E4D` | `#FFB0DA` | `#F7A2BC` |
+| Underworld | `#181414` | `#834E60` | `#CC5915` | `#5B1812` | `#FFB0DA` | `#F7A2BC` |
 
 ## Procedural objects
 

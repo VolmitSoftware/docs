@@ -2,7 +2,7 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -17,7 +17,7 @@ A background loop ticks each Iris world roughly twice a second. If there is room
 
 Vanilla natural spawning is a separate pipeline. It stays on via the biome `vanillaDerivative` unless you replace that table. Iris spawners do not turn it off, and nothing deduplicates between the two — a zombie spawner in your pack adds to whatever the server would have spawned anyway. Custom biome `spawns` merge with vanilla. See [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
 
-Vanilla event spawners also run in every Iris world whose dimension `environment` is `NORMAL`. This includes worlds the server loads at startup, worlds created during play, Studio worlds, and worlds on Folia. These are wandering traders, phantoms, pillager patrols, village and swamp-hut cats, and zombie sieges. Each follows the world's own gamerules and Paper world settings, such as `entities.spawning.wandering-trader`, in the same way as the default overworld. A wandering trader never spawns where the biome carries the `minecraft:without_wandering_trader_spawns` tag. Custom biomes inherit their tags from `derivative`, so a biome derived from `minecraft:the_void` (the default) blocks traders.
+Vanilla event spawners also run in every Iris world whose dimension `environment` is `NORMAL`. This includes worlds the server loads at startup, worlds created during play, Studio worlds, worlds on Folia, and dimensions on Fabric, Forge and NeoForge. These are wandering traders, phantoms, pillager patrols, village and swamp-hut cats, and zombie sieges. Each follows the world's own gamerules and Paper world settings, such as `entities.spawning.wandering-trader`, in the same way as the default overworld. A wandering trader never spawns where the biome carries the `minecraft:without_wandering_trader_spawns` tag. Custom biomes inherit their tags from `derivative`, so a biome derived from `minecraft:the_void` (the default) blocks traders.
 
 | Path | Class | Role |
 |------|-------|------|
@@ -230,7 +230,7 @@ Folder: `spawners/`.
 |-------|------|---------|--------------|
 | `spawns` | `IrisEntitySpawn[]` | `[]` | The ongoing spawn pool. Every entry competes with entries from every other eligible spawner in the same chunk |
 | `initialSpawns` | `IrisEntitySpawn[]` | `[]` | A separate pool used once when the chunk is ready for its initial population. Choices, positions, and authored equipment use the world seed and spawn location |
-| `maxEntitiesPerChunk` | int | `1` | Ambient population limit for the selected entity’s native spawn category in the target chunk. Monsters, creatures, ambient mobs, and aquatic categories have separate counts; players are excluded. A batch is limited to the remaining capacity. Entries without a known native mob category use the combined count. An initial ambient batch uses this limit independently of existing mobs |
+| `maxEntitiesPerChunk` | int | `1` | The most living mobs of the selected entity’s native spawn category in one chunk. Monsters, creatures, ambient mobs, and aquatic categories have separate counts; players are excluded. Ongoing spawns fill up what is left of it, at markers too. Entries without a known native mob category use the combined count. An initial ambient batch uses the whole number no matter what already stands there, and the first inhabitants of a marker ignore it |
 | `timeBlock` | `IrisTimeBlock` | any time | World-time window for ongoing spawns. Clock hours, 6 = sunrise, 18 = sunset |
 | `weather` | `IrisWeather` | `ANY` | Weather required for ongoing spawns: `NONE`, `DOWNFALL`, `DOWNFALL_WITH_THUNDER`, or `ANY` |
 | `maximumRate` | `IrisRate` | infinite | World-wide throttle for ongoing spawns. Stamped only when an ongoing spawn succeeds |
@@ -315,7 +315,7 @@ Attach it on a dimension, region, or biome:
 
 Enable `world.ambientEntitySpawningSystem` for ambient spawns. Studio also requires `studio.entitySpawning`. Pregeneration and world maintenance pause spawning in that world.
 
-Initial ambient populations require `world.ambientEntitySpawningSystem`; initial marker populations require `world.markerEntitySpawningSystem`. Both respect the mob-spawning gamerule and Studio’s entity-spawning setting. A skipped pass can run when the chunk is ready and spawning is enabled.
+Initial ambient populations require `world.ambientEntitySpawningSystem`; initial marker populations require `world.markerEntitySpawningSystem`. Both respect the mob-spawning gamerule and Studio’s entity-spawning setting. A chunk that was skipped, because spawning was off or because no player was near, gets its inhabitants the next time a player is close and spawning is on.
 
 Use `initialSpawns` for generated inhabitants. Initial populations ignore time, weather, light, existing mobs, and ongoing-spawn cooldowns; they still require suitable placement and obey the initial ambient batch limit. Initial spawning does not consume an ongoing cooldown. Later `spawns` use the current world conditions.
 

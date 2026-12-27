@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Sequoia Redwoods"
 description: "Iris biome atlas entry for tundra/sequia-redwoods in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -26,7 +26,7 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 Both packs use the same generator links: `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
-Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
+Biome identity scatter uses `CELLULAR` noise at zoom `0.5` in the Overworld configuration, so every color fills its own patch of the wood. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
 ## 3D terrain
 
@@ -43,7 +43,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_sequia_redwoods`.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:windswept_hills`; custom identities `tundra_sequia_redwoods_red`, `tundra_sequia_redwoods_scarlet`, `tundra_sequia_redwoods_vermilion`, `tundra_sequia_redwoods_orange`, `tundra_sequia_redwoods_gold`.
 - **Surface:** 1 block: `minecraft:podzol`, `minecraft:coarse_dirt`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:coarse_dirt`.
 - **Ground cover:** `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:wildflowers`, `minecraft:short_dry_grass`, `minecraft:spruce_button`, `minecraft:red_tulip`.
 
@@ -56,33 +56,49 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
 
+### Autumn leaves
+
+The crowns are red, orange and golden yellow. Two things set the color of a tree:
+
+- **Its place.** Five colors are spread over the wood in patches of about 50 blocks. Jungle and mangrove leaves take the color of the patch they stand in, so a crown on the edge of two patches shows both.
+- **Its theme.** Every sequoia gets one of three themes from `snippet/procedural-theme/autumn/`: `ember` (tinted leaves with some orange poplar), `amber` (orange poplar with some tinted leaves) or `gold` (yellow poplar with some orange).
+
+Before Minecraft 26.3 there are no poplar leaves. The [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table then uses acacia and jungle leaves, which take the color of the patch.
+
 ## Colors
 
 The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `tundra/sequia-redwoods` | Overworld | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#999F53` | `#778941` |
-| `tundra/sequia-redwoods-extended` | Overworld | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#A8A159` | `#868C45` |
+| `tundra/sequia-redwoods` | Overworld, `tundra_sequia_redwoods_red` | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#AC9C50` | `#EA361A` |
+| `tundra/sequia-redwoods` | Overworld, `tundra_sequia_redwoods_scarlet` | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#AC9C50` | `#FA481A` |
+| `tundra/sequia-redwoods` | Overworld, `tundra_sequia_redwoods_vermilion` | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#AC9C50` | `#FF641C` |
+| `tundra/sequia-redwoods` | Overworld, `tundra_sequia_redwoods_orange` | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#AC9C50` | `#FF8C1E` |
+| `tundra/sequia-redwoods` | Overworld, `tundra_sequia_redwoods_gold` | `#CEBB9E` | `#EEDCB9` | `#538580` | `#1E413E` | `#AC9C50` | `#FFAE24` |
+| `tundra/sequia-redwoods-extended` | Overworld, `tundra_sequia_redwoods_extended_red` | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#B3A055` | `#EA3E20` |
+| `tundra/sequia-redwoods-extended` | Overworld, `tundra_sequia_redwoods_extended_scarlet` | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#B3A055` | `#FA5020` |
+| `tundra/sequia-redwoods-extended` | Overworld, `tundra_sequia_redwoods_extended_vermilion` | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#B3A055` | `#FF6C22` |
+| `tundra/sequia-redwoods-extended` | Overworld, `tundra_sequia_redwoods_extended_orange` | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#B3A055` | `#FF9426` |
+| `tundra/sequia-redwoods-extended` | Overworld, `tundra_sequia_redwoods_extended_gold` | `#C6BA9A` | `#E5DBB8` | `#5E8A82` | `#25443F` | `#B3A055` | `#FFB22E` |
 | `tundra/sequia-redwoods` | Underworld | `#11191D` | `#2C5449` | `#639497` | `#293F45` | `#5C6D73` | `#6B7F84` |
 | `tundra/sequia-redwoods-extended` | Underworld | `#0F161A` | `#2C5145` | `#64909C` | `#233A3E` | `#71868A` | `#71858A` |
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
 | Biome | Kind | Recipes |
 |---|---|---|
 | `tundra/sequia-redwoods` | Trees | `procedural/trees/tundra/giant-sequoia`, `procedural/trees/tundra/young-sequoia`, `procedural/trees/tundra/broken-sequoia` |
-|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/hollow-redwood` |
+|  | Undergrowth, Overworld | `procedural/undergrowth/tundra/bracken`, `procedural/undergrowth/tundra/hollow-redwood` |
+|  | Undergrowth, Underworld | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/hollow-redwood` |
 |  | Rocks | `procedural/rocks/taiga/erratic` |
 |  | Ground | `procedural/ground/gravel-patch` |
-|  | Remains | `procedural/remains/supply-cache` |
 | `tundra/sequia-redwoods-extended` | Trees | `procedural/trees/tundra/giant-sequoia`, `procedural/trees/tundra/young-sequoia`, `procedural/trees/tundra/broken-sequoia` |
 |  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump`, `procedural/undergrowth/tundra/windthrown-spruce` |
 |  | Rocks | `procedural/rocks/taiga/split-boulder` |
 |  | Ground | `procedural/ground/gravel-patch` |
-|  | Remains | `procedural/remains/woodland-lean-to` |
 
 ## Children
 

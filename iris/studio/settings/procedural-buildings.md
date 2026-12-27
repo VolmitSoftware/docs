@@ -2,7 +2,7 @@
 title: "Settings: Buildings in a recipe"
 description: "Walls, roofs, rooms and furniture of a recipe"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -244,7 +244,7 @@ Used by [Drawing: Legend](#partdrawing-legend).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Symbol**<br>`symbol`{#drawingsymbol-symbol} | The character in the rows, anything but a space. Four characters, such as ^>v<, stand for the block turned by 0, 90, 180 and 270 degrees. | Text | **Required** |
-| **Clear**<br>`clear`{#drawingsymbol-clear} | If true it takes away what earlier parts placed there, such as the inside of a room. | `true` or `false` | `false` |
+| **Clear**<br>`clear`{#drawingsymbol-clear} | If true it takes away what earlier parts placed there, such as the inside of a room. Below the ground the object stands on, the position is dug out. | `true` or `false` | `false` |
 | **Fixture**<br>`fixture`{#drawingsymbol-fixture} | The block, with what it holds. A bed brings its other half. A direction written on the block counts with its front to the south and turns with the drawing. | [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture) | Not set |
 | **Role**<br>`role`{#drawingsymbol-role} | The material role the block is cut from when it has no fixture. Unset, it is the part's own role. | Text | Empty |
 | **Form**<br>`form`{#drawingsymbol-form} | What it is cut to when it has no fixture. | One of [12 values](#values-blockform) | `FULL` |

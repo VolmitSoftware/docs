@@ -67,6 +67,19 @@ def check_geometry(errors, label, overworld, underworld)
   errors << "Paired geometry differs at #{label}" unless overworld == underworld
 end
 
+# A region may list another cave biome in one pack than in the other when the cave page says so.
+def check_cave_biomes(errors, region, overworld, underworld, listing)
+  return errors << "Paired cave biome counts differ at regions/#{region}" unless overworld.size == underworld.size
+
+  overworld.zip(underworld).reject { |left, right| left == right }.each do |pair|
+    pair.zip(%w[Overworld Underworld]).each do |entry, pack|
+      key = entry.is_a?(Hash) ? entry.fetch("biome") : entry
+      row = listing.lines.find { |line| line.include?("| `#{key}` |") }
+      errors << "The cave page does not say that #{region} has #{key} in #{pack} only" unless row&.match?(/#{Regexp.escape(region)} \(#{pack}\)/i)
+    end
+  end
+end
+
 def build_graph(root, dimension_key)
   dimension = load_json(root.join("dimensions", "#{dimension_key}.json"))
   biomes = root.join("biomes").glob("**/*.json").to_h do |path|
@@ -169,21 +182,23 @@ end
   ignored = case field
             when "caveProfile" then %w[allowFluid]
             when "riverPolicy" then %w[profiles]
-            else %w[fluids fluid deepFluid deepFluidMaxY materials decorators id]
+            else %w[fluids fluid deepFluid deepFluidMaxY lavaCaves materials decorators id]
             end
   check_geometry(errors, "dimension/#{field}", geometry_without(overworld_dimension[field], ignored), geometry_without(underworld_dimension[field], ignored))
 end
 
-region_fields = %w[rarity biomeStyle landBiomeZoom seaBiomeZoom shoreBiomeZoom caveBiomeZoom landBiomes seaBiomes shoreBiomes caveBiomes shoreHeightMin shoreHeightMax shoreHeightZoom]
+region_fields = %w[rarity biomeStyle landBiomeZoom seaBiomeZoom shoreBiomeZoom caveBiomeZoom landBiomes seaBiomes shoreBiomes shoreHeightMin shoreHeightMax shoreHeightZoom]
+cave_listing = options[:docs].join("iris", "biomes", "carving.md").read
 Array(overworld_dimension["regions"]).each do |key|
   left = load_json(options[:overworld].join("regions", "#{key}.json"))
   right = load_json(options[:underworld].join("regions", "#{key}.json"))
   region_fields.each { |field| check_geometry(errors, "regions/#{key}/#{field}", left[field], right[field]) }
+  check_cave_biomes(errors, key.tr("-", " "), Array(left["caveBiomes"]), Array(right["caveBiomes"]), cave_listing)
   check_geometry(errors, "regions/#{key}/caveProfile", geometry_without(left["caveProfile"], %w[allowFluid]), geometry_without(right["caveProfile"], %w[allowFluid]))
   check_geometry(errors, "regions/#{key}/riverPolicy", geometry_without(left["riverPolicy"], %w[profiles]), geometry_without(right["riverPolicy"], %w[profiles]))
 end
 
-biome_fields = %w[generators children childShrinkFactor childStyle biomeStyle rarity caveMinDepthBelowSurface mergeFloatingChildBiomes terrain3D]
+biome_fields = %w[generators children childShrinkFactor childStyle rarity caveMinDepthBelowSurface mergeFloatingChildBiomes terrain3D]
 floating_material_fields = %w[bottomPalette bottomPaletteMode topObjectOverrides bottomObjectOverrides inheritObjects inheritDecorators objectShrinkFactor topObjectMode bottomObjectMode]
 (overworld.reachable & underworld.reachable).each do |key|
   left = overworld.biomes.fetch(key)

@@ -2,7 +2,7 @@
 title: "Reaching Dark: Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/carving/reaching-dark"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-25T00:00:00.000Z
 
 `fallen/carving/reaching-dark` is a direct cave root in the Overworld and Underworld packs. Only The Fallen Lands select it.
 
-The main cave of the region. Moss covers the floor, and hands reach for you from both sides: claws and limp hands hang from the ceiling, open hands and long fingertips grow from the ground.
+The main cave of the region. Moss covers the floor. Thick roots and long arms hang from the ceiling, and here and there a hand rises from the ground. A few small bones lie between them. The cave has no lamps.
 
 ## Named caves
 
@@ -60,7 +60,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Hands and bones | `procedural/fallen/dark/`: `raised-claw`, `limp-hand`, `raised-open-hand`, `digging-hand`, `closing-claws`, `long-fingertips`, `small-hands` |
+| Hands and bones | `procedural/fallen/dark/hand-roots`, `procedural/fallen/dark/rising-hand`, `procedural/fallen/dark/groping-hand`; `procedural/fallen/ossuary/finger-bones`, `procedural/fallen/ossuary/lone-rib` |
 
 ## Child and floating variants
 

@@ -2,12 +2,12 @@
 title: "Tundra Biomes"
 description: "Navigation for the built-in tundra biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, tundra"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
-Taiga, redwood, alpine, magical forest, mountain, cold-water, and rocky-shore biomes selected by the Tundra and forest selectors.
+Taiga, autumn woods with red, orange and golden crowns, redwoods in the same colors, alpine, magical forest, mountain, cold-water, and rocky-shore biomes selected by the Tundra and forest selectors.
 
 This family has **10 child-only reachable variants**. Those variants are documented with the parent pages that reach them.
 

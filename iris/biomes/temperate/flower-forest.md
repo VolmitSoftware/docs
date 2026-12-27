@@ -2,7 +2,7 @@
 title: "Biome Atlas — Temperate Flower Forest"
 description: "Iris biome atlas entry for temperate/flower-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -77,11 +77,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/temperate/bee-tree` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/meadow/boulder-nest`; `procedural/rocks/woodland/river-stones` |
-|  | Remains | `procedural/remains/tent-camp` |
 | `temperate/flower-forest-extended` | Trees | `procedural/trees/temperate/flowering-dogwood`, `procedural/trees/temperate/honey-linden` |
 |  | Undergrowth | `procedural/undergrowth/temperate/bee-tree` |
-|  | Rocks | `procedural/rocks/meadow/outcrop`, `procedural/rocks/meadow/crag`; `procedural/rocks/megalith/stone-circle` |
-|  | Remains | `procedural/remains/tent-camp` |
+|  | Rocks | `procedural/rocks/meadow/outcrop`, `procedural/rocks/meadow/crag` |
 
 ## Children
 

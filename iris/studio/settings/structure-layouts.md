@@ -2,7 +2,7 @@
 title: "Settings: Generated structures"
 description: "Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -55,7 +55,7 @@ Used by [Layout: Town](#structurelayout-town).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Buildings**<br>`buildings`{#townlayout-buildings} | The buildings. Each faces a road. A recipe with the params width and depth gets a plot of its own size within their ranges. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
-| **Count**<br>`count`{#townlayout-count} | How many buildings the town has, if the land has room for them. About 5 make a hamlet and 35 a town. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 200 | `[12, 18]` |
+| **Count**<br>`count`{#townlayout-count} | How many buildings the town has, if the land has room for them. It has more where the least numbers of the entries add up to more. About 5 make a hamlet and 35 a town. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 200 | `[12, 18]` |
 | **Center**<br>`center`{#townlayout-center} | One of these stands in the middle of the square: a well, a market cross, a statue. Empty leaves the square open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Square**<br>`square`{#townlayout-square} | How wide the square is, in blocks. It is always wide enough for what stands in its middle. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 48 | `[13, 19]` |
 | **Square surface**<br>`squareSurface`{#townlayout-squareSurface} | What the square is paved with. Unset paves it like the main roads. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
@@ -72,7 +72,7 @@ Used by [Layout: Town](#structurelayout-town).
 | **Furniture spacing**<br>`furnitureSpacing`{#townlayout-furnitureSpacing} | How many blocks along the road lie between two pieces of furniture, as a curve from the square (0) to the edge of the town (1). | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 64 | `10` |
 | **Wall**<br>`wall`{#townlayout-wall} | A wall around the town. The main roads leave through its gates, and the fields lie outside. Where a river runs through the town the wall ends in a tower at each bank. A walled town needs two or three more chunks than an open one. Unset builds none. | [Defensive wall](#layoutwall) | Not set |
 | **Clearance**<br>`clearance`{#townlayout-clearance} | Trees that reach lower than this many blocks above the town are cleared. Lower values leave ruins overgrown. | Whole number, 0 to 64 | `64` |
-| **Retaining**<br>`retaining`{#townlayout-retaining} | What holds the edges of terraces on a slope. Unset slopes them into the land. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Retaining**<br>`retaining`{#townlayout-retaining} | What holds steps of two blocks and more where there is no room for a slope, like beside a road. Everywhere else the ground slopes into the land. Unset leaves such steps bare. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 
 ## Objects to choose from {#layoutpiece}
 
@@ -85,7 +85,7 @@ Used on the page [Generated structures](/iris/studio/settings/structure-layouts)
 | **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
 | **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
-| **Follow ground**<br>`followGround`{#layoutpiece-followGround} | Whether each column of the piece goes up and down with the ground, like a road over a hill, so that Iris does not level the ground for it. Its sink layers go into the ground in every column. Only pieces of an assembly can do so, and none with a door in its top or bottom. | `true` or `false` | `false` |
+| **Follow ground**<br>`followGround`{#layoutpiece-followGround} | Whether each column of the piece goes up and down with the ground, like a road over a hill, so that Iris does not level the ground for it. Its sink layers go into the ground in every column. This suits pens and sheds, not houses. Only the buildings of a town and the pieces of an assembly can do so, and none with a door in its top or bottom. | `true` or `false` | `false` |
 | **Min**<br>`min`{#layoutpiece-min} | How many the site has at least, if they fit. An assembly is not placed without them. | Whole number, 0 to 256 | `0` |
 | **Max**<br>`max`{#layoutpiece-max} | How many the site has at most. 0 sets no limit. | Whole number, 0 to 256 | `0` |
 | **Zone**<br>`zone`{#layoutpiece-zone} | Where in the site it may stand, as \[from, to\] from the middle (0) to the edge (1). In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1). | List of numbers, at least 2 | `[0, 1]` |
@@ -234,7 +234,7 @@ Used by [Layout: Compound](#structurelayout-compound).
 | **Center**<br>`center`{#compoundlayout-center} | One of these stands in the middle of the courtyard, like a well or a tree. Empty leaves it open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Cloister**<br>`cloister`{#compoundlayout-cloister} | A garden with a covered walk that the buildings gather around. Unset sets them along the wall. | [Cloister](#compoundcloister) | Not set |
 | **Ward**<br>`ward`{#compoundlayout-ward} | A second wall around the main building, for large castles. Unset has none. | [Inner wall](#compoundward) | Not set |
-| **Ground**<br>`ground`{#compoundlayout-ground} | What it does to the land inside the wall. | `FOLLOW`, `SMOOTH` or `LEVEL`, see [what they do](#values-siteground) | `SMOOTH` |
+| **Ground**<br>`ground`{#compoundlayout-ground} | What it does to the land inside the wall. | `FOLLOW`, `SMOOTH`, `LEVEL` or `KEEP`, see [what they do](#values-siteground) | `SMOOTH` |
 | **Max slope**<br>`maxSlope`{#compoundlayout-maxSlope} | How steep the land may be, in blocks up per block along. Where it is steeper, or a cliff cuts through it, the compound moves aside, or is not placed. | Number, 0 to 2 | `0.5` |
 | **Clearance**<br>`clearance`{#compoundlayout-clearance} | Trees that reach lower than this many blocks above the yard are cleared. Lower values leave ruins overgrown. | Whole number, 0 to 64 | `64` |
 | **Floor**<br>`floor`{#compoundlayout-floor} | Paves the courtyard. The paving thins out toward the wall, and more so where the site is decayed. Unset keeps the biome's surface. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
@@ -281,18 +281,19 @@ Used by [Layout: Site](#structurelayout-site).
 | **Center**<br>`center`{#sitelayout-center} | One of these is what the others are arranged around: it stands in the middle, or at the far end of an `AXIS` or a `GRID`. Empty leaves the middle open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Count**<br>`count`{#sitelayout-count} | How many objects are arranged. With several rings it is the number in the innermost one, and the outer ones take more. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `8` |
 | **Rings**<br>`rings`{#sitelayout-rings} | How many rings a `RING` site has. | Whole number, 1 to 8 | `1` |
-| **Radius**<br>`radius`{#sitelayout-radius} | The radius of the innermost ring, or how far `SCATTER` spreads, in blocks. Unset makes it as large as the objects need. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 256 | Fitted |
+| **Radius**<br>`radius`{#sitelayout-radius} | The radius of the innermost ring, or how far `SCATTER` spreads, in blocks; it spreads farther when its largest object finds no room otherwise. Unset makes it as large as the objects need. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 256 | Fitted |
 | **Spacing**<br>`spacing`{#sitelayout-spacing} | How many free blocks are kept between objects. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 64 | `3` |
 | **Facing**<br>`facing`{#sitelayout-facing} | Which way the objects face. The center object always faces the entrance. | `CENTER`, `OUTWARD`, `AXIS` or `RANDOM`, see [what they do](#values-sitefacing) | `CENTER` |
 | **Stray**<br>`stray`{#sitelayout-stray} | How far an object may stand off its spot, in blocks. | Whole number, 0 to 16 | `0` |
 | **Gaps**<br>`gaps`{#sitelayout-gaps} | How many of the spots are left empty, from 0 (none) to 1 (all). | Number, 0 to 0.95 | `0` |
-| **Ground**<br>`ground`{#sitelayout-ground} | What the site does to the land it stands on. | `FOLLOW`, `SMOOTH` or `LEVEL`, see [what they do](#values-siteground) | `FOLLOW` |
-| **Max slope**<br>`maxSlope`{#sitelayout-maxSlope} | How steep the land may be under a site that is not `LEVEL`, in blocks up per block along. Where it is steeper the site moves aside, or is not placed. | Number, 0 to 4 | `0.5` |
+| **Ground**<br>`ground`{#sitelayout-ground} | What the site does to the land it stands on. | `FOLLOW`, `SMOOTH`, `LEVEL` or `KEEP`, see [what they do](#values-siteground) | `FOLLOW` |
+| **Max slope**<br>`maxSlope`{#sitelayout-maxSlope} | How steep the land may be under a site that is not `LEVEL`, in blocks up per block along. With `KEEP` only the columns its objects stand in count. Where it is steeper the site moves aside, or is not placed. | Number, 0 to 4 | `0.5` |
 | **Max cut**<br>`maxCut`{#sitelayout-maxCut} | How far a `LEVEL` site may dig into the land or stand over it, in blocks. Where it takes more the site moves aside, or is not placed. | Whole number, 1 to 32 | `5` |
+| **Shore**<br>`shore`{#sitelayout-shore} | How many dry blocks a site without objects around its center keeps between that center and the water. Below 0 the sides of the center may reach that far into the water, as those of a stranded ship. Does nothing where the placement allows water. | Whole number, -32 to 32 | `13` |
 | **Terraces**<br>`terraces`{#sitelayout-terraces} | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance. | Whole number, 1 to 6 | `1` |
-| **Clearance**<br>`clearance`{#sitelayout-clearance} | Trees that reach lower than this many blocks above the site are cleared. 0 only clears them where objects stand. | Whole number, 0 to 64 | `6` |
+| **Clearance**<br>`clearance`{#sitelayout-clearance} | Trees that reach lower than this many blocks above the site are cleared. 0 only clears them where objects stand, and so does ground `KEEP`. | Whole number, 0 to 64 | `6` |
 | **Floor**<br>`floor`{#sitelayout-floor} | Paves the whole site. Unset keeps the biome's surface. The paving breaks up where the site is decayed. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
-| **Retaining**<br>`retaining`{#sitelayout-retaining} | What holds the edges of ground that was cut or filled. Unset slopes them into the land. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
+| **Retaining**<br>`retaining`{#sitelayout-retaining} | What holds steps of two blocks and more where there is no room for a slope, like between two terraces. Everywhere else the ground slopes into the land. Unset leaves such steps bare. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Path**<br>`path`{#sitelayout-path} | What the paths are made of: from the entrance to the middle, down the middle of a `GRID`, along the avenue of an `AXIS` and from every `SCATTER` object to the middle. Unset lays none. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Steps**<br>`steps`{#sitelayout-steps} | What the paths are made of where they climb. Stairs are turned up the slope. Unset keeps the path. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Path width**<br>`pathWidth`{#sitelayout-pathWidth} | How wide the paths and the avenue of an `AXIS` site are. | Whole number, 1 to 15 | `3` |
@@ -554,6 +555,7 @@ Used by [Compound: Ground](#compoundlayout-ground), [Site: Ground](#sitelayout-g
 | `FOLLOW` | Leaves the land as it is and gives every object its own small level patch. |
 | `SMOOTH` | Evens out bumps and dips, and still follows the slope. |
 | `LEVEL` | Cuts and fills the whole site to one height. |
+| `KEEP` | Leaves the land and its plants as they are and sets the objects into it, into water too. What is empty in an object stays land. Height, `maxSlope`, biome and caves are judged only where an object stands in the ground, so the rest of it may reach over cliffs, rivers and other biomes. Use it for single huge things, such as a colossus of rock, whose foot goes deep enough into the ground for the slope. It takes no path, floor, fence or doors, and only a site can have it. |
 
 ### Site, Pattern {#values-sitepattern}
 

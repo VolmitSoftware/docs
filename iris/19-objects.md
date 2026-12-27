@@ -154,7 +154,7 @@ The paste lands on the block you are looking at, with the object bottom resting 
 
 Alias `u`. It reverts pastes and `/iris structure place` placements, not blocks you placed by hand.
 
-`<object>` can also be a [recipe](/iris/17-procedural-objects), such as `procedural/trees/hill-oak`. Then the first of its variants is pasted.
+`<object>` can also be a [recipe](/iris/17-procedural-objects), such as `procedural/trees/hill-oak`. Then the first of its variants is pasted. Add `#` and a number for another one: `procedural/trees/hill-oak#2` is the third.
 
 `paste ... edit=true` also gives you a wand fitted to the pasted bounds. The selection follows the pasted rotation and encloses its transformed footprint. To edit an existing object, paste it, change it, then save the same key with `overwrite=true`.
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: The workspace"
 description: "How Views, Pack, Iris, the tabs and the panels of a project fit together"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, workspace, pack, tabs"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -334,6 +334,6 @@ More buttons can appear in this line:
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
 | **Overworld 7a4c9b4** and similar | The project is an official pack. Click the button to ask GitHub for a [later state](/iris/studio/44-projects-templates#update-an-official-pack) |
 | **Agent access (MCP)** | Always, in the desktop app. It lets [other programs](/iris/studio/74-mcp) work on your project |
-| **Textures offline** | Studio could not load the pictures of the blocks. Click it, then **Retry** |
+| **Textures offline** | Studio could not load the pictures of blocks and items, and tries again by itself. To try at once, click it, then **Retry** |
 
 What a connection to a server or to the desktop app does right now stands on the side **Iris**, not in this line.

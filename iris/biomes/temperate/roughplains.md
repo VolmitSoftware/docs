@@ -2,7 +2,7 @@
 title: "Biome Atlas — Rough Plains"
 description: "Iris biome atlas entry for temperate/roughplains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `temperate/roughplains` | Trees | `procedural/trees/temperate/wind-shorn-hawthorn` |
 |  | Undergrowth | `procedural/undergrowth/mountain/gorse` |
 |  | Rocks | `procedural/rocks/highland/bare-rock`, `procedural/rocks/highland/tor` |
-|  | Remains | `procedural/remains/cairn` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Savanna Plateau"
 description: "Iris biome atlas entry for savanna/plateau in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/savanna/quiver-tree`, `procedural/trees/savanna/young-quiver-tree` |
 | Undergrowth | `procedural/undergrowth/hot/agave` |
 | Rocks | `procedural/rocks/savanna/balanced-rock`, `procedural/rocks/savanna/boulder-nest` |
-| Remains | `procedural/remains/prospector-camp` |
 
 ## Children
 

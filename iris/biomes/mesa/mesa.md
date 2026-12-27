@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa"
 description: "Iris biome atlas entry for mesa/mesa in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -47,7 +47,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 ## Overworld treatment
 
 - **Minecraft identity:** derivative `minecraft:badlands`; native-structure derivative `minecraft:badlands`; custom identities `mesa_mesa`; underground scatter `minecraft:badlands`, `minecraft:eroded_badlands`.
-- **Surface:** 2-3 blocks: `minecraft:clay`, `minecraft:light_gray_concrete_powder`, `minecraft:andesite`, `minecraft:stone`, `minecraft:orange_terracotta`, `minecraft:terracotta`, and 1 more; 2-3 blocks: `minecraft:light_gray_terracotta`; 2-3 blocks: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:orange_terracotta`; 3-4 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block: `minecraft:light_gray_terracotta`; 1 block: `minecraft:terracotta`. Wall palette: none.
+- **Surface:** 2-3 blocks: `minecraft:clay`, `minecraft:diorite`, `minecraft:andesite`, `minecraft:stone`, `minecraft:orange_terracotta`, `minecraft:terracotta`, and 1 more; 2-3 blocks: `minecraft:light_gray_terracotta`; 2-3 blocks: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:orange_terracotta`; 3-4 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:terracotta`, `minecraft:light_gray_terracotta`; 1 block: `minecraft:light_gray_terracotta`; 1 block: `minecraft:terracotta`. Wall palette: none.
 - **Ground cover:** `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:dead_bush`, `minecraft:stone_button`.
 
 ## Underworld treatment
@@ -85,7 +85,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `mesa/mesa` | Undergrowth | `procedural/undergrowth/hot/tumbleweed` |
 |  | Rocks | `procedural/rocks/mesa/hoodoos`, `procedural/rocks/mesa/window-arch` |
 |  | Ground | `procedural/ground/cracked-clay` |
-|  | Remains | `procedural/remains/overgrown-bones` |
 | `mesa/red` | Rocks | `procedural/rocks/mesa/red-fin`, `procedural/rocks/mesa/red-hoodoos`, `procedural/rocks/mesa/red-balanced-rock` |
 | `mesa/blue` | Rocks | `procedural/rocks/mesa/blue-hoodoos`, `procedural/rocks/mesa/blue-fin`, `procedural/rocks/mesa/blue-balanced-rock` |
 | `mesa/green` | Rocks | `procedural/rocks/mesa/green-balanced-rock`, `procedural/rocks/mesa/green-hoodoos`, `procedural/rocks/mesa/green-fin` |

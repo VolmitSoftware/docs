@@ -57,6 +57,7 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Your First Recipe](/iris/procedural/01-first-recipe)
 - [Make a Tree](/iris/procedural/02-trees)
 - [Make Rocks, Mushrooms and Logs](/iris/procedural/03-rocks-and-plants)
+- [Make Hands and Arms](/iris/procedural/10-hands-and-arms)
 - [Make a House](/iris/procedural/04-houses)
 - [Make a Village](/iris/procedural/05-villages)
 - [Make a Castle or a Camp](/iris/procedural/06-castles-and-sites)

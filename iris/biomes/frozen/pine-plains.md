@@ -2,7 +2,7 @@
 title: "Biome Atlas — Frozen Pine Plains"
 description: "Iris biome atlas entry for frozen/pine-plains in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,10 +76,8 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `frozen/pine-plains` | Trees | `procedural/trees/frozen/plate-pine` |
 |  | Rocks | `procedural/rocks/frost/erratic` |
 |  | Ground | `procedural/ground/stone-rings` |
-|  | Remains | `procedural/remains/snowed-grave` |
 | `frozen/pine-hills` | Trees | `procedural/trees/frozen/lodgepole-pine`, `procedural/trees/frozen/leaning-lodgepole-pine`, `procedural/trees/frozen/fallen-lodgepoles` |
 |  | Rocks | `procedural/rocks/frost/boulder-nest`, `procedural/rocks/frost/crag` |
-|  | Remains | `procedural/remains/snowbound-camp` |
 
 ## Children
 

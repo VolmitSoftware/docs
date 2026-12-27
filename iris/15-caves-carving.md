@@ -2,7 +2,7 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -114,7 +114,7 @@ Biome [`terrain3D`](/iris/47-volumetric-terrain) creates solid spans and open ga
 
 ## Cave shape and content
 
-A cave profile controls the shape, depth, surface openings and liquids of caves. Cave biomes supply `layers` and floor decorators, `caveCeilingLayers` and `CEILING` decorators, and the `wall` palette. Floors, ceilings and walls can use different cave biomes where a cave crosses a biome boundary.
+A cave profile controls the shape, depth, surface openings and liquids of caves. Cave biomes supply `layers` and floor decorators, `caveCeilingLayers` and `CEILING` decorators, and the `wall` palette and [`WALL` decorators](/iris/16-surfaces-decorators-deposits#cave-walls). Floors, ceilings and walls can use different cave biomes where a cave crosses a biome boundary.
 
 Deposits do not fill carved openings, and surface decorators require ground beneath them.
 
@@ -290,6 +290,10 @@ Every solid block touching the pool at or below its level is sealed and keeps th
 With `hydrology.underground.caveSprings.enabled` on (off by default), cave walls hold seep points: one fluid source in a rock wall above a drop. The source stays still until a player comes within one chunk of it; a block update then starts the game's fluid physics. The fluid is `caveSprings.fluid`, `lava` by default, unless a hydrology policy names another one for the cave biome at the seep. Water runs about 7 blocks per level and lava 3 in the overworld, and both keep falling as long as the cave drops.
 
 Dimensions with a `terrainTransform` place no springs. Springs keep `minDepthBelowSurface` blocks of ground above them and the flow next to them, and stay away from unroofed openings, cave lava, aquifers, rooms, chunks generated earlier, placements that can start a structure within 8 chunks and pieces of native structures within 32 blocks to the side, at or below one block above the seep. Pool walls replace a spring in their block. Probes show the source block only, and `/iris find` does not list springs. See [36 - Hydrology](/iris/36-rivers#undergroundcavesprings).
+
+## Lava caves
+
+With `hydrology.underground.lavaCaves.enabled` on (off by default), some deep caves hold a lava lake with streams and falls. `lavaCaves.height` sets the height of the lakes and `lavaCaves.spacing` how far apart they lie. Keep `height` above `caveLavaHeight`, which fills the lowest caves of every chunk, and below the caves that hold water. See [36 - Hydrology](/iris/36-rivers#undergroundlavacaves).
 
 ## Surface openings
 

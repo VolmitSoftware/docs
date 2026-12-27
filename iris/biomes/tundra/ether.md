@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Ether"
 description: "Iris biome atlas entry for tundra/ether in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -74,13 +74,13 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Biome | Kind | Recipes |
 |---|---|---|
 | `tundra/ether` | Trees | `procedural/trees/magic/mist-mast`, `procedural/trees/magic/drop-tree`, `procedural/trees/magic/young-mist-mast` |
-|  | Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/cairn`, `procedural/rocks/megalith/stone-circle`; `procedural/rocks/magic/pale-shards` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/menhir`; `procedural/rocks/magic/pale-shards` |
+|  | Ruins | `procedural/ruins/ruined-arch`; `procedural/sites/circle/trilithon` |
 |  | Ground | `procedural/ground/gravel-patch` |
 | `tundra/taiga-extended` | Trees | `procedural/trees/tundra/skirted-fir`, `procedural/trees/tundra/weeping-birch`, `procedural/trees/tundra/taiga-snag` |
 |  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump` |
 |  | Rocks | `procedural/rocks/taiga/outcrop` |
 |  | Ground | `procedural/ground/gravel-bar` |
-|  | Remains | `procedural/remains/cairn` |
 
 ## Children
 

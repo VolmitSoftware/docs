@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Redwood Forest"
 description: "Iris biome atlas entry for tundra/redwood-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -28,7 +28,7 @@ Each repeated entry contributes another `1 / rarity` weight.
 
 Both packs use the same generator links: `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 
-Biome identity scatter uses `SIMPLEX` noise in the Overworld configuration. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
+Biome identity scatter uses `CELLULAR` noise at zoom `0.45` in the Overworld configuration, so every color fills its own patch of the wood. Generator minima and maxima are contributions relative to each dimension fluid height; stacked links add together.
 
 ## 3D terrain
 
@@ -45,9 +45,9 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 ## Overworld treatment
 
-- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `tundra_redwood_forest`.
+- **Minecraft identity:** derivative `minecraft:taiga`; native-structure derivative `minecraft:dark_forest`; custom identities `tundra_redwood_forest_red`, `tundra_redwood_forest_scarlet`, `tundra_redwood_forest_vermilion`, `tundra_redwood_forest_orange`, `tundra_redwood_forest_gold`.
 - **Surface:** 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`. Wall palette: `minecraft:coarse_dirt`, `minecraft:dirt`, `minecraft:stone`.
-- **Ground cover:** `minecraft:large_fern`, `minecraft:fern`, `minecraft:moss_carpet`, `minecraft:lily_of_the_valley`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:leaf_litter`.
+- **Ground cover:** `minecraft:large_fern`, `minecraft:fern`, `minecraft:leaf_litter`, `minecraft:lily_of_the_valley`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
 
 ## Underworld treatment
 
@@ -58,28 +58,47 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 Underworld keeps the terrain links but uses its Nether derivative, materials, objects, and surface/cave spawners.
 
+### Autumn leaves
+
+The crowns are red, orange and golden yellow. Two things set the color of a tree:
+
+- **Its place.** Five colors are spread over the wood in patches of about 45 blocks. Jungle and mangrove leaves take the color of the patch they stand in, so a crown on the edge of two patches shows both.
+- **Its theme.** Every redwood gets one of three themes from `snippet/procedural-theme/autumn/`: `ember` (tinted leaves with some orange poplar), `amber` (orange poplar with some tinted leaves) or `gold` (yellow poplar with some orange).
+
+Before Minecraft 26.3 there are no poplar leaves. The [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table then uses acacia and jungle leaves, which take the color of the patch.
+
 ## Colors
 
 The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `tundra/redwood-forest` | Overworld | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#A38943` | `#727F3F` |
-| `tundra/redwood-extended-cliffs` | Overworld | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#A19353` | `#73864C` |
+| `tundra/redwood-forest` | Overworld, `tundra_redwood_forest_red` | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#C8923F` | `#E42C18` |
+| `tundra/redwood-forest` | Overworld, `tundra_redwood_forest_scarlet` | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#C8923F` | `#F83E18` |
+| `tundra/redwood-forest` | Overworld, `tundra_redwood_forest_vermilion` | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#C8923F` | `#FF581A` |
+| `tundra/redwood-forest` | Overworld, `tundra_redwood_forest_orange` | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#C8923F` | `#FF7E1C` |
+| `tundra/redwood-forest` | Overworld, `tundra_redwood_forest_gold` | `#89B2C3` | `#B3CBD1` | `#467977` | `#173B39` | `#C8923F` | `#FFA41E` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_red` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#E43420` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_scarlet` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#F84620` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_vermilion` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF6022` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_orange` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FF8624` |
+| `tundra/redwood-extended-cliffs` | Overworld, `tundra_redwood_extended_cliffs_gold` | `#92B4C6` | `#B8CDD4` | `#507E7F` | `#1D3D3E` | `#C4944A` | `#FFAA2A` |
 | `tundra/redwood-forest` | Underworld | `#10161A` | `#214B43` | `#609799` | `#264046` | `#6C8184` | `#65757A` |
 | `tundra/redwood-extended-cliffs` | Underworld | `#141D20` | `#234E4A` | `#649099` | `#243A41` | `#6F8288` | `#6F8789` |
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
 | Biome | Kind | Recipes |
 |---|---|---|
 | `tundra/redwood-forest` | Trees | `procedural/trees/tundra/`: `coast-redwood`, `young-redwood`, `hollow-redwood`, `redwood-ring`, `fallen-redwood` |
-|  | Undergrowth | `procedural/undergrowth/tundra/`: `sword-fern`, `root-arches`, `hollow-redwood`, `windthrown-spruce` |
+|  | Undergrowth, Overworld | `procedural/undergrowth/tundra/`: `bracken`, `root-arches`, `hollow-redwood`, `windthrown-spruce` |
+|  | Undergrowth, Underworld | `procedural/undergrowth/tundra/`: `sword-fern`, `root-arches`, `hollow-redwood`, `windthrown-spruce` |
 |  | Rocks | `procedural/rocks/taiga/boulder-nest` |
 | `tundra/redwood-extended-cliffs` | Trees | `procedural/trees/tundra/coast-redwood`, `procedural/trees/tundra/young-redwood`, `procedural/trees/tundra/redwood-ring` |
-|  | Undergrowth | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Overworld | `procedural/undergrowth/tundra/bracken`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
+|  | Undergrowth, Underworld | `procedural/undergrowth/tundra/sword-fern`, `procedural/undergrowth/tundra/spruce-thicket`, `procedural/undergrowth/tundra/jagged-stump` |
 |  | Rocks | `procedural/rocks/taiga/split-boulder` |
 
 ## Children
@@ -91,7 +110,7 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:sweet_berry_bush`, `minecraft:leaf_litter`.
+- **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:sweet_berry_bush`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`; 2 blocks: `minecraft:soul_soil`; 1 block: `minecraft:soul_soil`, `minecraft:basalt`; ground cover `minecraft:nether_sprouts`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:soul_fire`.
 
 ## Floating variants

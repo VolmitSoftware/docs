@@ -2,7 +2,7 @@
 title: "Biome Atlas — Savanna"
 description: "Iris biome atlas entry for savanna/savanna in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -79,11 +79,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `savanna/savanna` | Trees | `procedural/trees/savanna/umbrella-thorn`, `procedural/trees/savanna/young-umbrella-thorn` |
 |  | Undergrowth | `procedural/undergrowth/savanna/thorn-parasol` |
 |  | Rocks | `procedural/rocks/savanna/kopje`, `procedural/rocks/savanna/termite-mound` |
-|  | Remains | `procedural/remains/overgrown-bones`, `procedural/remains/desert-cache` |
 | `savanna/cliff` | Trees | `procedural/trees/savanna/cliff-fig`, `procedural/trees/savanna/leaning-cliff-fig` |
 |  | Undergrowth | `procedural/undergrowth/hot/agave` |
 |  | Rocks | `procedural/rocks/desert/hoodoos`, `procedural/rocks/desert/desert-stones` |
-|  | Remains | `procedural/remains/desert-cache` |
 | `savanna/cliff-extended` | Trees | `procedural/trees/savanna/cliff-fig`, `procedural/trees/savanna/leaning-cliff-fig` |
 |  | Undergrowth | `procedural/undergrowth/hot/tumbleweed` |
 |  | Rocks | `procedural/rocks/desert/window-arch`, `procedural/rocks/desert/mushroom-rock` |

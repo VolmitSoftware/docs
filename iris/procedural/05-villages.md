@@ -692,7 +692,7 @@ Open the file of a region in the `regions/` folder and add this. If the region h
 }
 ```
 
-Iris tries one spot in every square of 48 by 48 chunks. A village needs level ground for its square and room for at least half of its houses, so steep mountains stay empty. Only chunks that don't exist yet get one. `/iris goto structure villages/willowbrook` takes you to the nearest. [Place It in the World](/iris/procedural/09-place-in-the-world) explains spacing, water and single biomes.
+Iris builds one village in every square of 48 by 48 chunks. It needs level ground for its square and room for at least half of its houses. Where the first spot is too steep, Iris tries others close by. Only chunks that don't exist yet get one. `/iris goto structure villages/willowbrook` takes you to the nearest. [Place It in the World](/iris/procedural/09-place-in-the-world) explains spacing, water and single biomes.
 
 ## Next
 

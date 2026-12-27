@@ -2,7 +2,7 @@
 title: "Hydrology Policy"
 description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, the biomes along the water, and the pools and crevasses of its caves"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -180,13 +180,12 @@ The Overworld and Underworld packs use the same rainfall and pond policies. The 
 
 | Biome | Policy |
 |-------|--------|
-| `fallen/bare-hands` | `rainfall` `2.4`, `pondDensity` `2`, `wetness.min` `0.6` |
-| `fallen/drowned-hands` | `streams` `BLOCK`, `ponds` `BLOCK` |
-| `fallen/finger-forest` | `rainfall` `1.6`, `pondDensity` `2`, `wetness.min` `0.5` |
-| `fallen/grasping-mire` | `rainfall` `2`, `pondDensity` `5`, `climateZones` `false` |
-| `fallen/pouring-hands` | `rainfall` `5`, `ponds` `BLOCK`, `climateZones` `false` |
-| `fallen/sweeping-arms` | `rainfall` `1.8`, `pondDensity` `2`, `wetness.min` `0.6` |
-| `fallen/valley-of-skulls` | `rainfall` `2.2`, `pondDensity` `2`, `wetness.min` `0.6` |
+| `fallen/clutching-ridge` | `rainfall` `2.2`, `pondDensity` `2`, `wetness.min` `0.6` |
+| `fallen/drowning-mire` | `rainfall` `2`, `pondDensity` `5`, `climateZones` `false` |
+| `fallen/finger-karst` | `rainfall` `5`, `ponds` `BLOCK`, `climateZones` `false` |
+| `fallen/knuckle-wood` | `rainfall` `1.6`, `pondDensity` `2`, `wetness.min` `0.5` |
+| `fallen/rib-glades` | `rainfall` `1.8`, `pondDensity` `2`, `wetness.min` `0.6` |
+| `fallen/unmet-hills` | `rainfall` `1.8`, `pondDensity` `2`, `wetness.min` `0.6` |
 | `frozen/mountains/large-mountain`, `tundra/frosted-peaks` | `rainfall` `1.53`, `pondDensity` `2` |
 | `hot/desert-dunes` | `rainfall` `0.9` |
 | `hot/mountain-middle` | `rainfall` `1.44` |
@@ -196,7 +195,7 @@ The Overworld and Underworld packs use the same rainfall and pond policies. The 
 | `tropical/volcanic-plains`, `tropical/volcanoes` | `rainfall` `1.8`, `pondDensity` `3`, `fluid` `lava`, `climateZones` `false` |
 | `carving/ice`, `carving/moss`, `carving/sulfur` and most of their children | fluid `water` in Overworld and `lava` in Underworld, own `cavePools`; `carving/ice` and `carving/ice/crevasse-field` add `crevasses` |
 
-Children of these biomes that leave a value unset take it from the biome they grow inside. Pond surfaces inside the climate zones follow the zone wetness, not rainfall, so the regions at rainfall `0.9` and `0.92` keep their ponds full inside the wet zones; their rainfall still thins stream heads and shrinks the catchment that drains off them. The volcanic biomes fill the streams, rivers, ponds and lakes inside them with lava and keep them in every climate zone. `fallen/grasping-mire` and `fallen/pouring-hands` also ignore the climate zones, and the `wetness.min` values of The Fallen Lands keep the rest of the region damp inside dry zones. `fallen-lands` is the only region that sets a `shoreBiomeWidth`: `fallen/shore/fingertip-beach` lines its rivers, ponds and lakes. Everywhere else the shore biome band is off and the water runs through each biome's own ground. A fork that wants beaches along all rivers, ponds and lakes sets a width on the dimension and lists shore biomes on its regions.
+Children of these biomes that leave a value unset take it from the biome they grow inside. Pond surfaces inside the climate zones follow the zone wetness, not rainfall, so the regions at rainfall `0.9` and `0.92` keep their ponds full inside the wet zones; their rainfall still thins stream heads and shrinks the catchment that drains off them. The volcanic biomes fill the streams, rivers, ponds and lakes inside them with lava and keep them in every climate zone. `fallen/drowning-mire` and `fallen/finger-karst` also ignore the climate zones, and the `wetness.min` values of The Fallen Lands keep the rest of the region damp inside dry zones. `fallen-lands` is the only region that sets a `shoreBiomeWidth`: `fallen/shore/fingertip-beach` lines its rivers, ponds and lakes. Everywhere else the shore biome band is off and the water runs through each biome's own ground. A fork that wants beaches along all rivers, ponds and lakes sets a width on the dimension and lists shore biomes on its regions.
 
 Related:
 

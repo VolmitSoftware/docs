@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Valley"
 description: "Iris biome atlas entry for mesa/valleys in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,7 +76,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/mesa/joshua-tree`, `procedural/trees/mesa/young-joshua-tree` |
 | Undergrowth | `procedural/undergrowth/hot/cactus-garden` |
 | Rocks | `procedural/rocks/mesa/hoodoos`, `procedural/rocks/mesa/balanced-rock` |
-| Remains | `procedural/remains/desert-cache`, `procedural/remains/prospector-camp` |
 
 ## Children
 

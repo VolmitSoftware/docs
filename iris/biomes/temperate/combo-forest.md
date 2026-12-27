@@ -2,7 +2,7 @@
 title: "Biome Atlas — Combo Forest"
 description: "Iris biome atlas entry for temperate/combo-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -82,17 +82,14 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/temperate/windthrown-oak`, `procedural/undergrowth/temperate/mossy-log` |
 |  | Rocks | `procedural/rocks/woodland/boulder-nest` |
 |  | Ground | `procedural/ground/forest-floor` |
-|  | Remains | `procedural/remains/woodland-lean-to` |
 | `temperate/oak-denmyre` | Trees | `procedural/trees/temperate/kneeling-oak` |
 |  | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
 |  | Rocks | `procedural/rocks/jungle/root-gripped-boulder`; `procedural/rocks/woodland/split-boulder` |
-|  | Remains | `procedural/remains/woodland-lean-to` |
 | `temperate/combo-forest-extended` | Trees | `procedural/trees/temperate/entwined-oak-and-birch`, `procedural/trees/temperate/grey-beech`, `procedural/trees/temperate/young-beech` |
 |  | Undergrowth | `procedural/undergrowth/temperate/windthrown-oak` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
 |  | Rocks | `procedural/rocks/woodland/outcrop` |
 |  | Ground | `procedural/ground/forest-floor` |
-|  | Remains | `procedural/remains/tent-camp` |
 
 ## Children
 

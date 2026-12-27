@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -195,7 +195,7 @@ The app and the browser do not see each other's projects. [Move a project](/iris
 
 ## Block pictures and updates
 
-- **Without the internet:** the app loads the pictures of Minecraft's blocks from Mojang and keeps them. If that fails, the bottom bar shows **Textures offline**. Click it, then **Choose resource pack**, and pick a resource pack as a ZIP under 256 MiB. Studio uses it whenever Mojang cannot be reached.
+- **Without the internet:** the app loads the pictures of Minecraft's blocks and items from Mojang and keeps them. If that fails, the bottom bar shows **Textures offline**. Studio tries again by itself, first after five seconds and later every five minutes. If you have a resource pack, click it, then **Choose resource pack**, and pick a resource pack as a ZIP under 256 MiB. Studio uses it whenever Mojang cannot be reached.
 - **Updates:** the app does not update itself. [Download the newer version](/iris/studio/02-open-studio#updates) and replace the old one. Your projects stay, because they are in the folder above.
 - **Version:** the start page shows it at the bottom left. Use the same version of Iris on your server, so that the app and the server make the same land.
 

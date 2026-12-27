@@ -2,7 +2,7 @@
 title: "Settings: Biomes"
 description: "One kind of landscape: ground, height, plants, objects"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -225,12 +225,12 @@ Used by [Floating child biomes](#floatingChildBiomes).
 | **Local fluid height**<br>`localFluidHeight`{#floatingchildbiomes-localFluidHeight} | How high water stands above the base of the island. It fills every dip up to that height. Left out, there is no water. | Whole number | Not set |
 | **Fluid block**<br>`fluidBlock`{#floatingchildbiomes-fluidBlock} | The block that fills those dips. | [Block](/iris/studio/80-settings#block) | `minecraft:water` |
 | **Inherit decorators**<br>`inheritDecorators`{#floatingchildbiomes-inheritDecorators} | Uses the decorators of its biome on the top of the island. | `true` or `false` | `true` |
-| **Inherit objects**<br>`inheritObjects`{#floatingchildbiomes-inheritObjects} | Uses the objects of its biome on the top of the island. | `true` or `false` | `true` |
+| **Inherit objects**<br>`inheritObjects`{#floatingchildbiomes-inheritObjects} | Uses the objects and recipes of its biome on the top of the island. | `true` or `false` | `true` |
 | **Object shrink factor**<br>`objectShrinkFactor`{#floatingchildbiomes-objectShrinkFactor} | The size of all objects on the island. 1 leaves them as they are and 0.5 makes them half as large, so that a small island looks right. | Number, 0.01 to 1 | `1` |
 | **Extra objects**<br>`extraObjects`{#floatingchildbiomes-extraObjects} | More objects for the top of the island. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Floating objects**<br>`floatingObjects`{#floatingchildbiomes-floatingObjects} | Objects that float in the air by themselves. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Color**<br>`color`{#floatingchildbiomes-color} | The color of this island on maps. | Color, such as `#d08c3a` | Not set |
-| **Top object mode**<br>`topObjectMode`{#floatingchildbiomes-topObjectMode} | How [`topObjectOverrides`](#floatingchildbiomes-topObjectOverrides) works with the objects of the biome. `INHERIT_ONLY` uses only those of the biome, `MERGE` adds yours, and `REPLACE` uses only yours. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
+| **Top object mode**<br>`topObjectMode`{#floatingchildbiomes-topObjectMode} | How [`topObjectOverrides`](#floatingchildbiomes-topObjectOverrides) works with the objects and recipes of the biome. `INHERIT_ONLY` uses only those of the biome, `MERGE` adds yours, and `REPLACE` uses only yours. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
 | **Bottom object mode**<br>`bottomObjectMode`{#floatingchildbiomes-bottomObjectMode} | Whether [`bottomObjectOverrides`](#floatingchildbiomes-bottomObjectOverrides) is used. `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` both place your list. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
 | **Top object overrides**<br>`topObjectOverrides`{#floatingchildbiomes-topObjectOverrides} | Objects for the top of the island, used the way [`topObjectMode`](#floatingchildbiomes-topObjectMode) says. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Bottom object overrides**<br>`bottomObjectOverrides`{#floatingchildbiomes-bottomObjectOverrides} | Objects that hang from the underside of the island. Iris turns them upside down. Stairs, doors and slabs look wrong that way, so use blocks without a direction, such as logs, leaves, stone or ice. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |

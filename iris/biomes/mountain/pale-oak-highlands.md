@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pale Oak Highlands"
 description: "Iris biome atlas entry for mountain/pale-oak-highlands in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -74,7 +74,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/mountain/antler-oak`, `procedural/trees/mountain/combed-pale-oak` |
 | Rocks | `procedural/rocks/pale/split-boulder`, `procedural/rocks/pale/outcrop` |
 | Ground | `procedural/ground/pale-moss-bed` |
-| Remains | `procedural/remains/pallid-grave` |
 | Saved models, Overworld | `vanilla/trees/`: `pale_oak_creaking` to `pale_oak_creaking_3` |
 | Saved models, Underworld | `underworld/wastes/vanilla/trees/`: `pale_oak_creaking` to `pale_oak_creaking_3` |
 

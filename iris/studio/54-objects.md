@@ -224,7 +224,7 @@ A biome shows its objects on **Design → Geography**, below **Vegetation and ob
 |---|---|---|---|
 | **Chance per chunk** | The chance that a chunk gets this object at all | `0.1`, from 0 to 1 | `0.1` is about every tenth chunk, `0.01` every hundredth. Use small values for landmarks and values near 1 for forests |
 | **Density per chunk** | How many times Iris tries in such a chunk | `1` | Chance times density is the average number per chunk. Every try lands on a spot of its own, and a try that finds no room is lost |
-| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart. It does not count for entries under **proceduralObjects**, where new projects keep their trees |
+| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart. It counts for the `objects` list and for the recipes under **proceduralObjects** |
 
 | Chance 0.1 | Chance 1 | Chance 1, density 4 |
 |---|---|---|
@@ -282,9 +282,11 @@ An object has a flat underside and the land does not. **Placement mode** decides
 |---|---|---|
 | **Ground** | Stands on land | It never lands in water. This is the preset |
 | **On water** | Floats on the surface of seas, rivers and lakes | For boats, lily pads and icebergs |
-| **Underwater** | Stands on the bottom, below the water | For wrecks, corals and kelp. Blocks that can hold water are filled with it |
+| **Underwater** | Stands on the bottom, below the water | For wrecks, corals and kelp. It has to fit under the water there |
 | **In caves** | Stands in the caves of this place | Adds **Stands on**, **Lowest headroom** and **Highest headroom** |
-| **Waterlog supported blocks** | Fills stairs, slabs, fences and leaves that end up in water, so they have no dry gaps | `False` at first |
+| **Fill emptied space with water** | Below the surface, what the object empties fills with water instead of air. **Underwater** always does so | `False` at first |
+
+Stairs, slabs, fences, leaves and other blocks that can hold water do so wherever they stand in water. This needs no setting.
 
 With **On water**, these watchtowers stand on the open sea:
 
