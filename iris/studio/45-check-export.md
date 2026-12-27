@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -80,7 +80,7 @@ If you deleted the entry by mistake, **Undo** is quicker.
 | **Min picked exceeds max picked** and similar | The smallest number is above the largest | Swap them or change one |
 | **Must be between 0 and … blocks**, **Needs a range …**, **Choose a floor …**, **Choose a height …** | The height of the world, its logical height and the sea level do not fit together | Click the message. The panel **Build limits** opens |
 | **Is not an object that Iris can load** | The `.iob` file of a placed object has an old format or holds something else | Click the message, then replace the object with a schematic or with a build you save with [`/iris object save`](/iris/19-objects) |
-| **… is not a tunnel or cavern.** | An underground river needs a cave that is a tunnel or a cavern | Choose another cave |
+| **… is not a tunnel or cavern.** | The tunnels behind a grotto can only lead into a cave that has a tunnel or a cavern | Choose another cave |
 | A message about `hydrology` or `hydrologyPolicy` | Rivers, lakes or cave water have a value that cannot work. The message says what to set, for example **Choose at least one block for …** | Click it. [Water](/iris/studio/60-hydrology) explains the settings |
 | A message about `imageMaps` | A picture that shapes the land is missing or has the wrong type | Click it. See [Image maps](/iris/studio/59-image-maps) |
 

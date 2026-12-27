@@ -2,7 +2,7 @@
 title: "Jungle Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/jungle"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,8 +13,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Cavern figs and taro with broad leaves fill the main cavern and its child, with moss pillows and mossy rubble between them. The recipes ask for enough headroom, so low passages stay open.
-
-Use `/iris goto cave root-arches` to visit the [gallery](/iris/15b-subterrain-features) at world Y `-66..2`. Its `ARCHES` layout holds a two-block-deep channel of water in Overworld and lava in Underworld. The dry bank follows bends and changes in channel width. Side passages use `carving/jungle-child`.
 
 ## Named caves
 
@@ -54,11 +52,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:jungle_wood`, `minecraft:stripped_jungle_wood`. Decorator blocks: `minecraft:big_dripleaf`, `minecraft:cave_vines`, `minecraft:jungle_sapling`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:twisting_vines`, `minecraft:jungle_wood`, and 1 more. Registered biome: `overworld:carving_jungle`.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:grass_block`, `minecraft:rooted_dirt`, `minecraft:coarse_dirt`, `minecraft:jungle_wood`, `minecraft:stripped_jungle_wood`. Decorator blocks: `minecraft:big_dripleaf`, `minecraft:cave_vines`, `minecraft:jungle_sapling`, `minecraft:tall_grass`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:azalea`, `minecraft:flowering_azalea`, `minecraft:twisting_vines`, `minecraft:jungle_wood`. Registered biome: `overworld:carving_jungle`.
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`, `minecraft:stripped_warped_hyphae`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:weeping_vines_plant`, `minecraft:warped_fungus`, `minecraft:soul_fire`, `minecraft:twisting_vines`, `minecraft:warped_hyphae`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_carving_jungle_4c175ea7`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`, `minecraft:stripped_warped_hyphae`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:weeping_vines_plant`, `minecraft:warped_fungus`, `minecraft:twisting_vines`, `minecraft:warped_hyphae`. Registered biome: `underworld:underworld_carving_jungle_4c175ea7`.
 
 ## Colors
 

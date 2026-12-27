@@ -2,7 +2,7 @@
 title: "Iris Studio: Maps"
 description: "Read the map of Iris Studio, switch its layers, measure land and get from a place to the settings that made it"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, maps, biomes, regions, height, rivers, objects"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -301,7 +301,7 @@ The layer **Biomes** leaves out water that would be too small to see:
 | Water | Shows up to |
 |---|---|
 | Rivers, ponds, lakes and mouths | `16` blocks per pixel |
-| Sea inlets, deltas, grottos and sinking rivers | `4` blocks per pixel |
+| Sea inlets, deltas and grottos | `4` blocks per pixel |
 | Cascades and waterfalls | `2` blocks per pixel |
 
 ### Get exact maps

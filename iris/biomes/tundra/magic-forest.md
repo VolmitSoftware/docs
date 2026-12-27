@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for tundra/magic-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -45,7 +45,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tundra_magic_forest`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
 - **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Ground cover:** `minecraft:short_grass`, `minecraft:firefly_bush`, `minecraft:blue_orchid`, `minecraft:cornflower`, `minecraft:fern`, `minecraft:allium`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:firefly_bush`, `minecraft:blue_orchid`, `minecraft:cornflower`, `minecraft:poppy`, `minecraft:pink_tulip`, `minecraft:red_tulip`, `minecraft:fern`, `minecraft:sweet_berry_bush`.
 
 ## Underworld treatment
 
@@ -62,10 +62,10 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `tundra/magic-forest` | Overworld | `#8D9CD1` | `#AEB0D9` | `#616AB4` | `#2B2F61` | `#5693BD` | `#47A0CB` |
-| `tundra/magic-forest-extended` | Overworld | `#9CA4D4` | `#BCB9DD` | `#7574BA` | `#363563` | `#5E9FBD` | `#52ACC9` |
-| `tundra/magic-forest` | Underworld | `#121B1E` | `#1E4551` | `#548385` | `#23363D` | `#6A7C81` | `#65777C` |
-| `tundra/magic-forest-extended` | Underworld | `#0F181B` | `#214654` | `#54888D` | `#273C42` | `#6C7C82` | `#708589` |
+| `tundra/magic-forest` | Overworld | `#6E82DE` | `#7C7DBC` | `#5038E4` | `#1C1A62` | `#4C86CF` | `#2F9FE6` |
+| `tundra/magic-forest-extended` | Overworld | `#8584DC` | `#938CC6` | `#6A48E6` | `#2A1E6A` | `#5494D6` | `#3AB6E2` |
+| `tundra/magic-forest` | Underworld | `#0F1A24` | `#11485C` | `#3E8C98` | `#16333E` | `#4E8490` | `#3F8C96` |
+| `tundra/magic-forest-extended` | Underworld | `#0F1824` | `#1A4470` | `#4A84A4` | `#1C3448` | `#567E98` | `#4C8AA8` |
 
 ## Procedural objects
 
@@ -73,13 +73,15 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Biome | Kind | Recipes |
 |---|---|---|
-| `tundra/magic-forest` | Trees | `procedural/trees/tundra/spiral-tree`, `procedural/trees/tundra/young-spiral-tree`, `procedural/trees/tundra/moongate-tree` |
+| `tundra/magic-forest` | Trees | `procedural/trees/magic/elder-tree`, `procedural/trees/magic/rope-tree`, `procedural/trees/magic/serpent-tree`, `procedural/trees/magic/rose-tree`, `procedural/trees/magic/young-rope-tree` |
+|  | Undergrowth | `procedural/undergrowth/magic/bowed-bush`, `procedural/undergrowth/magic/fallen-rope-tree` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
-|  | Rocks | `procedural/rocks/megalith/menhir` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk` |
 |  | Ground | `procedural/ground/gravel-patch` |
 |  | Crystals | `procedural/crystals/surface/amethyst-cluster` |
-| `tundra/magic-forest-extended` | Trees | `procedural/trees/tundra/spiral-tree`, `procedural/trees/tundra/young-spiral-tree`, `procedural/trees/tundra/moongate-tree` |
-|  | Rocks | `procedural/rocks/highland/slate-shelves`; `procedural/rocks/megalith/stone-circle` |
+| `tundra/magic-forest-extended` | Trees | `procedural/trees/magic/elder-tree`, `procedural/trees/magic/parted-tree`, `procedural/trees/magic/serpent-tree`, `procedural/trees/magic/young-rope-tree` |
+|  | Undergrowth | `procedural/undergrowth/magic/bowed-bush` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk`; `procedural/rocks/magic/leaning-shards` |
 |  | Ground | `procedural/ground/scree` |
 |  | Crystals | `procedural/crystals/surface/amethyst-cluster` |
 
@@ -92,7 +94,7 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 **Shared terrain:** `faults` (27..190); combined authored contribution `27..190` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
-- **Overworld:** `minecraft:windswept_hills` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:allium`, `minecraft:cornflower`, `minecraft:large_fern`, `minecraft:firefly_bush`, `minecraft:fern`.
+- **Overworld:** `minecraft:windswept_hills` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:allium`, `minecraft:cornflower`, `minecraft:poppy`, `minecraft:orange_tulip`, `minecraft:large_fern`, `minecraft:firefly_bush`, `minecraft:fern`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:basalt`, `minecraft:soul_sand`; 3-5 blocks at slope >= 5.3: `minecraft:soul_soil`, `minecraft:soul_sand`; 1 block: `minecraft:soul_soil`; 6-18 blocks: `minecraft:basalt`; ground cover `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 
 ## Floating variants

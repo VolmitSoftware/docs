@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Plateau High"
 description: "Iris biome atlas entry for mesa/plateau-high in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -74,7 +74,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Biome | Kind | Recipes |
 |---|---|---|
 | `mesa/plateau-high` | Rocks | `procedural/rocks/mesa/window-arch`, `procedural/rocks/mesa/hoodoos` |
-|  | Remains | `procedural/remains/horned-skull` |
 | `mesa/plateau-dirt-high` | Trees | `procedural/trees/mesa/boojum-tree` |
 |  | Undergrowth | `procedural/undergrowth/hot/agave`, `procedural/undergrowth/hot/tumbleweed` |
 |  | Rocks | `procedural/rocks/mesa/balanced-rock` |

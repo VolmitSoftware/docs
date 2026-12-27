@@ -2,7 +2,7 @@
 title: "Biome Atlas — Pallid Necropolis"
 description: "Iris biome atlas entry for estranged/pallid-necropolis in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -76,7 +76,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|
 | Trees | `procedural/trees/estranged/pallid-willow`, `procedural/trees/estranged/pallid-spindle` |
 | Rocks | `procedural/rocks/pale/outcrop` |
-| Formations | `procedural/formations/surface/ossuary-spire` |
 | Ground | `procedural/ground/pale-moss-bed` |
 | Remains | `procedural/remains/pallid-grave`, `procedural/remains/pallid-gibbet` |
 | Ruins | `procedural/ruins/pallid-marker` |

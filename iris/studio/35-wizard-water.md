@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Design the rivers, ponds, lakes, sea and beaches of a dimension in the Water step"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, wizard, water, rivers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -45,9 +45,8 @@ The preview on the right follows every change after a moment. It opens at the pl
 | Blue-green, or a dull blue | **Pond**, **Lake** | Standing water |
 | Teal | **Sea inlet** | A narrow arm of the sea |
 | Purple | **Grotto** | A sea cave. You see it through the ground |
-| Pink | **Sinking river** | A river that runs into the ground and ends in a hall far below |
 
-When you zoom far out, the map leaves out small things. **Cascade** and **Waterfall** go first, then **Sea inlet**, **Grotto** and **Sinking river**. Zoom in and they come back.
+When you zoom far out, the map leaves out small things. **Cascade** and **Waterfall** go first, then **Sea inlet** and **Grotto**. Zoom in and they come back.
 
 The browser knows the land, but it calculates the water with a quick sketch of its own, which is why the line says **sketched rivers**. These rivers run downhill through valleys and join each other, and it shows how much water of each kind there is. In the finished world Iris works out the exact course of every river and the shape of its bed and shores. The [desktop app](/iris/studio/73-desktop-app) shows those.
 
@@ -110,7 +109,6 @@ A template is a set of values for one kind of water. Turn on as many as you like
 | **Oases** | More dry land, with small round ponds of 14 to 36 blocks across and sand around them | **Climate zones** on |
 | **Underground river** | Four times as many pools in caves. Some of them run as small streams, and some are fed by a river above | Caves. See [Underground](/iris/studio/36-wizard-underground) |
 | **Tidal caves** | Sea caves with side passages in tall coasts, and narrow arms of the sea between cliffs | A sea |
-| **Sinking rivers** | Side rivers that run into the ground and fall 80 to 180 blocks to a lake in a large hall | Rivers with side rivers, and at least 100 blocks of rock below them |
 
 ### What each template does to the map
 
@@ -142,7 +140,7 @@ The water in a large hollow counts as **Lake** instead of **Pond**. In the finis
 
 | Without a template | With **Oases** |
 |---|---|
-| ![Land with rivers, a few streams and a tunnel below the ground](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-off.webp) | ![The same land with smaller rivers, fewer streams and a new pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-on.webp) |
+| ![Land with rivers and a few streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-off.webp) | ![The same land with smaller rivers, fewer streams and a new pond](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-oases-on.webp) |
 
 The land gets drier, so the rivers are smaller and there are fewer streams. Small ponds appear in the dry land.
 
@@ -151,12 +149,6 @@ The land gets drier, so the rivers are smaller and there are fewer streams. Smal
 | ![A coast with a river mouth and three arms of the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-off.webp) | ![The same coast with a branching sea cave between two arms of the sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-tidal-caves-on.webp) |
 
 A sea cave with side passages appears behind the coast, in purple. The arms of the sea, in teal, lie in other places.
-
-| Without a template | With **Sinking rivers** |
-|---|---|
-| ![A river with a few streams](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-off.webp) | ![The same river with pink tunnels below the ground that end in a round hall](https://media.volmitsoftware.com/iris-assets/studio/wizard2/template-sinking-rivers-on.webp) |
-
-Pink is a river below the ground. The round end is the hall with its lake. You see both through the hills.
 
 **Underground river** changes nothing on this map, because its pools lie in caves. Choose a cave layout in [Underground](/iris/studio/36-wizard-underground) and open **Region caves** there. The pools are the small blue spots on the floors of the caves. The picture **Cave room** in [Water](/iris/studio/60-hydrology) shows one of them up close.
 
@@ -174,15 +166,15 @@ Pink is a river below the ground. The round end is the hall with its lake. You s
 
 And this is land that Iris made with them. You find these samples on the start page and in the **Foundation** step:
 
-| Rolling hills, with **Winding river** | Continental, with **River delta** and **Sinking rivers** |
+| Rolling hills, with **Winding river** | Continental, with **River delta** |
 |---|---|
 | ![A river that winds through green hills, with cherry trees, golden poplars and a walled town behind it](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-rolling-hills.webp) | ![A river that runs past a walled town into a wide sea](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-continental.webp) |
 
-| Archipelago, with **Tidal caves** | Frozen, with **Mountain stream** and **Sinking rivers** |
+| Archipelago, with **Tidal caves** | Frozen, with **Mountain stream** |
 |---|---|
 | ![Sandy islands in a deep blue sea, one of them with a forest and a walled town](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-archipelago.webp) | ![A snowy forest below a white mountain, between a frozen sea and a frozen lake](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-frozen.webp) |
 
-A switched-off template does not remove a kind of water. Iris then uses its own values. Land with rivers still gets some that sink into the ground, and a coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off under **Pack → [Water](/iris/studio/60-hydrology)** after creating the project.
+A switched-off template does not remove a kind of water. Iris then uses its own values. A coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off under **Pack → [Water](/iris/studio/60-hydrology)** after creating the project.
 
 All values of a template go into the `hydrology` part of `dimensions/<identifier>.json`. [Hydrology](/iris/36-rivers) lists every field.
 

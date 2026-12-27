@@ -2,7 +2,7 @@
 title: "Procedural Trees"
 description: "Write recipes for living and dead trees, with crowns, roots, leaf decay and tree felling"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -394,7 +394,7 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 | `swamp/roofed-wayward`, `swamp/roofed-wayward-extended` | `trees/swamp/wayward-oak`, `trees/swamp/young-wayward-oak`, `trees/swamp/leaning-toadstools` |
 | `swamp/sea/ocean-tree` | `trees/swamp/water-tupelo` |
 | `swamp/shore/beach` | `trees/swamp/shore-alder` |
-| `swamp/swamp-forest` | `trees/swamp/bearded-cypress`, `trees/swamp/water-tupelo` |
+| `swamp/swamp-forest` | `trees/magic/mire-tree`, `trees/magic/bowing-tree` |
 | `swamp/swamp-mangrove-lake` | `trees/swamp/striding-mangrove`, `trees/swamp/cage-mangrove` |
 | `swamp/swamp-puddle` | `trees/swamp/puddle-willow`, `trees/swamp/young-puddle-willow` |
 | `swamp/willow-forest`, `swamp/willow-forest-extended` | `trees/swamp/curtain-willow`, `trees/swamp/young-curtain-willow`, `trees/swamp/sunken-willow` |
@@ -424,8 +424,8 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 | `temperate/overflowed` | `trees/temperate/pollard-willow` |
 | `temperate/pale-denmyre` | `trees/temperate/hollow-pale-oak`, `trees/temperate/pale-stump-tower` |
 | `temperate/plains` | `trees/temperate/field-oak` |
-| `temperate/reaching-forest` | `trees/temperate/reaching-hand-tree` |
-| `temperate/reaching-forest-violet` | `trees/temperate/chandelier-tree` |
+| `temperate/reaching-forest` | `trees/magic/reaching-tree`, `trees/magic/young-rope-tree` |
+| `temperate/reaching-forest-violet` | `trees/magic/bell-tree`, `trees/magic/young-bell-tree` |
 | `temperate/roughplains` | `trees/temperate/wind-shorn-hawthorn` |
 | `temperate/sakura-forest` | `trees/temperate/weeping-cherry`, `trees/temperate/young-weeping-cherry` |
 | `temperate/shattered-plains` | `trees/temperate/split-oak` |
@@ -472,10 +472,12 @@ The tables list the tree recipes each biome of the Overworld and Underworld pack
 | `tundra/amber-poplar-forest` | `trees/tundra/young-amber-poplar`, `trees/tundra/amber-poplar`, `trees/tundra/leaning-amber-poplar`, `trees/tundra/forked-amber-poplar` |
 | `tundra/autumn`, `tundra/autumn-extended` | `trees/tundra/golden-larch`, `trees/tundra/young-larch`, `trees/tundra/rowan`, `trees/tundra/broken-larch` |
 | `tundra/bonsai-extended`, `tundra/bonsai-forest` | `trees/tundra/cloud-pine`, `trees/tundra/cascade-pine`, `trees/tundra/rock-pine` |
-| `tundra/ether`, `tundra/ether-extended` | `trees/tundra/halo-tree`, `trees/tundra/young-halo-tree`, `trees/tundra/crook-tree` |
+| `tundra/ether` | `trees/magic/mist-mast`, `trees/magic/drop-tree`, `trees/magic/young-mist-mast` |
+| `tundra/ether-extended` | `trees/magic/drop-tree`, `trees/magic/mist-mast`, `trees/magic/young-mist-mast` |
 | `tundra/forest` | `trees/tundra/black-spruce`, `trees/tundra/leaning-black-spruce`, `trees/tundra/black-spruce-clump` |
 | `tundra/forest-extended-cliffs` | `trees/tundra/black-spruce`, `trees/tundra/leaning-black-spruce`, `trees/tundra/black-spruce-clump`, `trees/tundra/pistolbutt-spruce` |
-| `tundra/magic-forest`, `tundra/magic-forest-extended` | `trees/tundra/spiral-tree`, `trees/tundra/young-spiral-tree`, `trees/tundra/moongate-tree` |
+| `tundra/magic-forest` | `trees/magic/elder-tree`, `trees/magic/rope-tree`, `trees/magic/serpent-tree`, `trees/magic/rose-tree`, `trees/magic/young-rope-tree` |
+| `tundra/magic-forest-extended` | `trees/magic/elder-tree`, `trees/magic/parted-tree`, `trees/magic/serpent-tree`, `trees/magic/young-rope-tree` |
 | `tundra/mountains` | `trees/tundra/curtain-spruce`, `trees/tundra/lightning-spruce` |
 | `tundra/mountains-extended-cliffs` | `trees/tundra/curtain-spruce`, `trees/tundra/lightning-spruce`, `trees/tundra/pistolbutt-spruce` |
 | `tundra/redwood-extended-cliffs` | `trees/tundra/coast-redwood`, `trees/tundra/young-redwood`, `trees/tundra/redwood-ring` |

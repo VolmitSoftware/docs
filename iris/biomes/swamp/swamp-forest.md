@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Forest"
 description: "Iris biome atlas entry for swamp/swamp-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -65,9 +65,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `swamp/swamp-forest` | Overworld | `#739184` | `#5B7856` | `#515632` | `#262A0F` | `#55643C` | `#485D38` |
+| `swamp/swamp-forest` | Overworld | `#5E8C74` | `#426E48` | `#4C5A20` | `#1E260A` | `#5A6C36` | `#587C3C` |
 | `swamp/swamp-puddle` | Overworld | `#77978C` | `#5F7E60` | `#55603D` | `#282F15` | `#5E6D3F` | `#4F623B` |
-| `swamp/swamp-forest` | Underworld | `#081E1F` | `#150821` | `#2AAE9B` | `#0E5253` | `#2E8988` | `#258881` |
+| `swamp/swamp-forest` | Underworld | `#081E1F` | `#0C2E30` | `#2AAE9B` | `#0E5253` | `#2E8988` | `#258881` |
 | `swamp/swamp-puddle` | Underworld | `#0B2026` | `#180821` | `#379C8E` | `#105A56` | `#268480` | `#257468` |
 
 ## Procedural objects
@@ -76,13 +76,12 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Biome | Kind | Recipes |
 |---|---|---|
-| `swamp/swamp-forest` | Trees | `procedural/trees/swamp/bearded-cypress`, `procedural/trees/swamp/water-tupelo` |
-|  | Undergrowth | `procedural/undergrowth/swamp/cypress-knees`, `procedural/undergrowth/swamp/rotten-stump` |
+| `swamp/swamp-forest` | Trees | `procedural/trees/magic/mire-tree`, `procedural/trees/magic/bowing-tree` |
+|  | Undergrowth | `procedural/undergrowth/swamp/cypress-knees`, `procedural/undergrowth/swamp/rotten-stump`; `procedural/undergrowth/magic/fallen-rope-tree` |
 |  | Rocks | `procedural/rocks/swamp/bog-stones` |
 | `swamp/swamp-puddle` | Trees | `procedural/trees/swamp/puddle-willow`, `procedural/trees/swamp/young-puddle-willow` |
 |  | Undergrowth | `procedural/undergrowth/swamp/reed-bed` |
 |  | Rocks | `procedural/rocks/swamp/bog-stones` |
-|  | Remains | `procedural/remains/mossy-ribs` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Rocky Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/rocky-cavebiome"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,8 +11,6 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/rocky-cavebiome` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
-
-Use `/iris goto cave stone-river` to visit the [gallery](/iris/15b-subterrain-features) at world Y `-100..-32`. Its `GORGE` layout holds a two-block-deep channel of water in Overworld and lava in Underworld. The dry bank follows bends and changes in channel width. Side passages use `carving/rocky-cavebiome-child`.
 
 The `shapes/stone/scree` shape has 51 × 23 block chambers. Its columns are roughly 18–30 blocks apart and 8–12 blocks thick at the waist. Changes with height let the pillars lean or split.
 

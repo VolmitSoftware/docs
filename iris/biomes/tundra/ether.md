@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Ether"
 description: "Iris biome atlas entry for tundra/ether in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -62,9 +62,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Biome | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|---|
-| `tundra/ether` | Overworld | `#AAA5CF` | `#C6BBD8` | `#817DBD` | `#3D3A64` | `#CBE4E0` | `#DBCEEA` |
+| `tundra/ether` | Overworld | `#B6A2EA` | `#C6B2E6` | `#7A5AEE` | `#38287C` | `#CFF0EC` | `#CDAEFF` |
 | `tundra/taiga-extended` | Overworld | `#95B9D5` | `#BCD3E0` | `#5D8893` | `#25424A` | `#9FA869` | `#7B8F55` |
-| `tundra/ether` | Underworld | `#121A20` | `#254857` | `#5A838B` | `#253B3F` | `#65767A` | `#799095` |
+| `tundra/ether` | Underworld | `#161A2A` | `#3A4678` | `#6C80B0` | `#262E50` | `#7884A0` | `#8E9CC0` |
 | `tundra/taiga-extended` | Underworld | `#121A20` | `#224E52` | `#567F89` | `#2A4148` | `#697C83` | `#799295` |
 
 ## Procedural objects
@@ -73,8 +73,8 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Biome | Kind | Recipes |
 |---|---|---|
-| `tundra/ether` | Trees | `procedural/trees/tundra/halo-tree`, `procedural/trees/tundra/young-halo-tree`, `procedural/trees/tundra/crook-tree` |
-|  | Rocks | `procedural/rocks/highland/needles`; `procedural/rocks/megalith/cairn`, `procedural/rocks/megalith/stone-circle` |
+| `tundra/ether` | Trees | `procedural/trees/magic/mist-mast`, `procedural/trees/magic/drop-tree`, `procedural/trees/magic/young-mist-mast` |
+|  | Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/cairn`, `procedural/rocks/megalith/stone-circle`; `procedural/rocks/magic/pale-shards` |
 |  | Ground | `procedural/ground/gravel-patch` |
 | `tundra/taiga-extended` | Trees | `procedural/trees/tundra/skirted-fir`, `procedural/trees/tundra/weeping-birch`, `procedural/trees/tundra/taiga-snag` |
 |  | Undergrowth | `procedural/undergrowth/tundra/jagged-stump` |

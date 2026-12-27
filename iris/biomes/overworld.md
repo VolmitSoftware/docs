@@ -2,7 +2,7 @@
 title: "Overworld"
 description: "Dimension-wide context for the Iris Overworld biome atlas"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biomes, overworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -21,7 +21,8 @@ Overworld is the normal-environment half of the paired biome atlas. It supplies 
 | Regions | Frozen, Hot, Terralost, Mushroom, Forests, Tundra, The Magnetics, Temperate, Estranged, Tropical, Swamp, Prismatics, The Fallen Lands |
 | Dimension carving | `carving/standard-deepdark` from Y `-250..-175` |
 | Dimension ores / deposits | 11 ore definitions and 33 deposit passes |
-| Dimension structures | One Ancient City placement with source replacement |
+| Structures of Minecraft | Abandoned camps only, see [What the built-in packs keep](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep) |
+| Features of Minecraft | Amethyst geodes only, see [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 | Region and biome structures | Towns, castles, ruins, sites and dungeons, see [46 - Built-In Pack Structures](/iris/46-overworld-structures) |
 | External datapacks | None |
 
@@ -62,7 +63,7 @@ Edit `materials.bed.palette` for block weights and `materials.bed.style` or `mat
 
 ## Regional ecology
 
-Ordinary wildlife and hostile mobs follow the native spawn tables of the selected biome's `vanillaDerivative`, or `derivative` when unset. Minecraft controls population limits, light, placement, and spawning conditions. Native structures supply their configured inhabitants. Biomes with `customDerivitives[].spawns` add those mobs to the native table. The page of a biome lists them under **Added spawns**. [The Fallen Lands](/iris/biomes/fallen#ecology) use this most: every land biome there adds its own monsters.
+Ordinary wildlife and hostile mobs follow the native spawn tables of the selected biome's `vanillaDerivative`, or `derivative` when unset. Minecraft controls population limits, light, placement, and spawning conditions. The [structures of the pack](/iris/46-overworld-structures) bring their own inhabitants. Biomes with `customDerivitives[].spawns` add those mobs to the native table. The page of a biome lists them under **Added spawns**. [The Fallen Lands](/iris/biomes/fallen#ecology) use this most: every land biome there adds its own monsters.
 
 ## Trees, rocks and colors
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Prismatics Black"
 description: "Iris biome atlas entry for prismatics/black in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -73,7 +73,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Trees | `procedural/trees/prismatics/bramble-arch`, `procedural/trees/prismatics/bramble-shoot` |
 | Rocks | `procedural/rocks/prismatic/black-spikes` |
 | Crystals | `procedural/crystals/prismatic/black-shards` |
-| Remains | `procedural/remains/rising-spine` |
 
 ## Children
 

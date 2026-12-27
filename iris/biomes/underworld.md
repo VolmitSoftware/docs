@@ -2,7 +2,7 @@
 title: "Underworld"
 description: "Dimension-wide context for the Iris Underworld biome atlas"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biomes, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,7 +22,7 @@ Underworld reuses the Overworld terrain graph at the same seed and coordinates, 
 | Upper dimension / Nether roof | None; `upperDimension` is empty |
 | Regions | Frozen, Hot, Terralost, Mushroom, Forests, Tundra, The Magnetics, Temperate, Estranged, Tropical, Swamp, Prismatics, The Fallen Lands |
 | Dimension carving | `carving/standard-deepdark` from Y `-250..-175` |
-| Dimension ores / deposits | 11 independent ore definitions and 12 deposit passes |
+| Dimension ores / deposits | 11 independent ore definitions and 10 deposit passes |
 | External datapacks | None |
 
 Both packs set `surfaceDetail` to `0` on the generators of flat and gentle land, so plains and woodland floors have no bumps of one or two blocks. Mountains, cliffs and other rocky land keep the value `1`.
@@ -49,7 +49,7 @@ The thirteen regions and the global Deep Dark band remain recognizable at the sa
 
 ## Structures and terrain parity
 
-Underworld does not copy Overworld ores, deposits, native structures, palettes, or colors. Those systems are intentionally independent. The towns, castles, dungeons and other [generated structures](/iris/46-overworld-structures#in-underworld) share their keys and placements with Overworld and are built of Nether materials. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Recipes have the same keys, shapes, chances, seeds and support settings, with Nether materials.
+Underworld does not copy Overworld ores, deposits, palettes, or colors. Those systems are intentionally independent. It imports no features of Minecraft and generates no Minecraft structures, see [What the built-in packs keep](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep). The towns, castles, dungeons and other [generated structures](/iris/46-overworld-structures#in-underworld) share their keys and placements with Overworld and are built of Nether materials. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Recipes have the same keys, shapes, chances, seeds and support settings, with Nether materials.
 
 Frozen surface decorations use compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Soul forms use soul soil and bone. Blackstone forms use blackstone and crying obsidian.
 

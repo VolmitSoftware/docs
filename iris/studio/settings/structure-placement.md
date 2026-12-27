@@ -2,7 +2,7 @@
 title: "Settings: Placing structures"
 description: "Where structures stand, and which ones Minecraft builds itself"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -217,7 +217,7 @@ Used by [Structure placement: Native suppression](#structureplacement-nativeSupp
 | Value | What it does |
 |---|---|
 | `NONE` | Minecraft's original appears as well. |
-| `REPLACE_SOURCE` | Minecraft's original is left out: the one in `vanillaSource` of the structure, or the one from `nativeStructures`. It only works in a dimension. |
+| `REPLACE_SOURCE` | Minecraft's originals are left out: those in `standsInFor` of the structure, or the ones from `nativeStructures`. It only works in a dimension. |
 
 ### Structure placement, Anchor {#values-structureanchormode}
 

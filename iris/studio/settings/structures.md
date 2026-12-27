@@ -2,7 +2,7 @@
 title: "Settings: Structures"
 description: "A village, a castle, a dungeon or a group of objects, built from rules"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structures"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -36,4 +36,4 @@ The file `structures/hamlet.json`:
 | **Max size chunks**<br>`maxSizeChunks`{#maxSizeChunks} | How far the structure can reach from its middle, in chunks. | Whole number, 1 to 32 | `8` |
 | **Edit**<br>`edit`{#edit} | Blocks that are swapped in everything this structure places, for example stone bricks for obsidian. It works like edit of an object. | List. Each entry: [swapped blocks](/iris/studio/settings/object-placement#objectreplace) | Empty |
 | **Loot**<br>`loot`{#loot} | The loot tables for the chests in this structure. | List. Each entry: name of a file in [`loot`](/iris/studio/settings/loot) | Empty |
-| **Vanilla source**<br>`vanillaSource`{#vanillaSource} | The structure of Minecraft or of a datapack that this one stands in for. A placement in the dimension with `nativeSuppression` `REPLACE_SOURCE` turns that structure off. | [Minecraft structure](/iris/studio/80-settings#worldgen-structure) | Empty |
+| **Stands in for**<br>`standsInFor`{#standsInFor} | The structures of Minecraft or of a datapack that this one stands in for. An eye of ender, an explorer map and `/locate structure` lead here when they look for one of them. A placement in the dimension with `nativeSuppression` `REPLACE_SOURCE` also turns them off. | List. Each entry: [minecraft structure](/iris/studio/80-settings#worldgen-structure) | Empty |

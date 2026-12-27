@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Violet Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest-violet in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `temperate_reaching_forest_violet`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
 - **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:allium`, `minecraft:lilac`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:firefly_bush`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:allium`, `minecraft:lilac`, `minecraft:white_tulip`, `minecraft:amethyst_cluster`, `minecraft:large_amethyst_bud`, `minecraft:medium_amethyst_bud`, `minecraft:firefly_bush`, `minecraft:poppy`.
 
 ## Underworld treatment
 
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B98DD3` | `#CDA8D9` | `#795BB0` | `#3A285A` | `#B889CD` | `#8A4FB4` |
-| Underworld | `#2D090A` | `#2F0F02` | `#D64007` | `#621B07` | `#7A361F` | `#7E432C` |
+| Overworld | `#BC72E6` | `#C684E2` | `#6A3CEA` | `#2E1470` | `#C27EE4` | `#B646F2` |
+| Underworld | `#24082A` | `#3E0C40` | `#B03A8C` | `#4A1248` | `#7E3466` | `#8C3A74` |
 
 ## Procedural objects
 
@@ -70,8 +70,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Trees | `procedural/trees/temperate/chandelier-tree` |
-| Rocks | `procedural/rocks/woodland/outcrop`, `procedural/rocks/woodland/bare-rock`; `procedural/rocks/megalith/cairn` |
+| Trees | `procedural/trees/magic/bell-tree`, `procedural/trees/magic/young-bell-tree` |
+| Undergrowth | `procedural/undergrowth/magic/bowed-bush` |
+| Rocks | `procedural/rocks/megalith/magic-obelisk`, `procedural/rocks/megalith/cairn`; `procedural/rocks/magic/leaning-shards` |
 | Ground | `procedural/ground/gravel-bar` |
 
 ## Children

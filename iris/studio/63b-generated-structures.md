@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -304,6 +304,7 @@ These stand at the end of the **Structure** tab:
 | **Blocks to next site** | How far its middle keeps from the middle of other structures that have this setting |
 | **Radius in chunks** | How far it may reach from its start. 5 is enough for a hamlet, a walled town needs 8 or more |
 | **Loot** | Loot tables for the containers of all its objects |
+| **Stands in for** | Structures of Minecraft or of a datapack, such as `minecraft:stronghold`. [Eyes of ender, maps and `/locate`](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) that look for one of them lead to this structure |
 | **Block replacements** | Swaps blocks in all its objects |
 
 The [settings of generated structures](/iris/studio/settings/structure-layouts) list every value with its default and limits. [Generated structures](/iris/21c-generated-structures) shows finished examples as text.

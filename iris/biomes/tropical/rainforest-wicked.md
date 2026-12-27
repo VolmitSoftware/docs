@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tropical Rainforest Wicked"
 description: "Iris biome atlas entry for tropical/rainforest-wicked in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -80,7 +80,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/tropical/liana-loops` |
 |  | Rocks | `procedural/rocks/jungle/root-gripped-boulder` |
 |  | Ground | `procedural/ground/moss-bed` |
-|  | Remains | `procedural/remains/mossy-ribs`, `procedural/remains/jungle-cache`, `procedural/remains/jungle-lean-to` |
+|  | Remains | `procedural/remains/jungle-cache`, `procedural/remains/jungle-lean-to` |
 | `tropical/jungle-denmyre` | Trees | `procedural/trees/tropical/rain-tree`, `procedural/trees/tropical/young-rain-tree` |
 |  | Undergrowth | `procedural/undergrowth/tropical/taro`, `procedural/undergrowth/tropical/liana-loops` |
 |  | Rocks | `procedural/rocks/jungle/root-gripped-boulder` |
@@ -88,7 +88,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `tropical/rainforest-wicked-child` | Trees | `procedural/trees/tropical/looping-tree`, `procedural/trees/tropical/corkscrew-snag` |
 |  | Undergrowth | `procedural/undergrowth/tropical/liana-loops`, `procedural/undergrowth/tropical/taro` |
 |  | Rocks | `procedural/rocks/jungle/split-boulder` |
-|  | Remains | `procedural/remains/mossy-saurian-skull`, `procedural/remains/jungle-cache` |
+|  | Remains | `procedural/remains/jungle-cache` |
 
 ## Children
 

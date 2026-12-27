@@ -2,7 +2,7 @@
 title: "Swamp Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/swamp"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -60,7 +60,7 @@ Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:soul_fire`, `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_swamp_6594342d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_soil`, `minecraft:warped_hyphae`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_swamp_6594342d`.
 
 ## Colors
 

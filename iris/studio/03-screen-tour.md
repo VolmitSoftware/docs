@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -87,7 +87,7 @@ After **Create project**, and whenever you open a project, you are here.
 | 4 | The side panel, or details | More about what is in the work area. On maps this is the list of biomes with the share of each one |
 | 5 | The bottom bar, or status bar | What the pointer is over, whether your work is saved, and export |
 
-On the map of biomes, water lies over the colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea, purple for caves with water and pink for underground rivers. **Water** in the top bar (`W`) hides it.
+On the map of biomes, water lies over the colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water. **Water** in the top bar (`W`) hides it.
 
 A useful rule for all pages of this guide: **Views** shows, **Pack** changes. Nothing you do in a view alters the dimension, so you can click around there without fear. When you see something you want different, **Edit in Pack** (`E`) opens it.
 

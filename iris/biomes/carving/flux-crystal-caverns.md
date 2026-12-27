@@ -2,7 +2,7 @@
 title: "Flux Crystal Caverns — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/flux-crystal-caverns"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -56,9 +56,9 @@ Sparse hanging amethyst clusters are 7 to 10 blocks high. Their chunk placement 
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:quartz_block`, `minecraft:smooth_basalt`, `minecraft:crying_obsidian`, `minecraft:blackstone`. Registered biome: `underworld:underworld_carving_flux_crystal_caverns`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:quartz_block`, `minecraft:smooth_basalt`, `minecraft:amethyst_block`, `minecraft:blackstone`. Registered biome: `underworld:underworld_carving_flux_crystal_caverns`.
 
-The hanging clusters use crying obsidian on smooth basalt. The fractures use blackstone. Sizes and chances match the Overworld treatment.
+The hanging clusters use amethyst on smooth basalt. The fractures use blackstone. Sizes and chances match the Overworld treatment.
 
 ## Colors
 
@@ -81,7 +81,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 ## Child and floating variants
 
-`carving/flux-crystal-caverns-child` is selected through its parent. Its Overworld walls use `amethyst_block`, `calcite`, `smooth_basalt`, `budding_amethyst`. Underworld walls use `quartz_block`, `blackstone`, `smooth_basalt`, `crying_obsidian`. Both use `procedural/crystals/carving/hanging-flux-crystal`.
+`carving/flux-crystal-caverns-child` is selected through its parent. Its Overworld walls use `amethyst_block`, `calcite`, `smooth_basalt`, `budding_amethyst`. Underworld walls use `quartz_block`, `blackstone`, `smooth_basalt`, `amethyst_block`. Both use `procedural/crystals/carving/hanging-flux-crystal`.
 
 ## Inspect it in game
 

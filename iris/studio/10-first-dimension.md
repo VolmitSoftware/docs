@@ -2,7 +2,7 @@
 title: "Iris Studio: Your first dimension"
 description: "Make a Minecraft dimension from a template, look at it in 3D and save it as a pack"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, tutorial, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -51,7 +51,7 @@ The workspace opens. This is where you change and check your dimension from now 
 | 3 | **Search everywhere** | Finds a biome, a tree or a setting by its name |
 | 4 | **Export dimension** | Checks the pack and saves it |
 
-The map in the middle shows your world from above. Every color in the list on the right is a biome, which is a kind of landscape such as a forest or a meadow. The number beside it says how much of the map it covers. Water lies over these colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea, purple for caves with water and pink for underground rivers.
+The map in the middle shows your world from above. Every color in the list on the right is a biome, which is a kind of landscape such as a forest or a meadow. The number beside it says how much of the map it covers. Water lies over these colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water.
 
 ## Look at the land
 

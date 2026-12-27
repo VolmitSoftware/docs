@@ -2,7 +2,7 @@
 title: "Sandstone Oasis Caverns — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sandstone"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -54,7 +54,7 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_fire`, `minecraft:nether_sprouts`. Registered biome: `underworld:underworld_carving_sandstone_afdadce1`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:nether_sprouts`. Registered biome: `underworld:underworld_carving_sandstone_afdadce1`.
 
 ## Colors
 

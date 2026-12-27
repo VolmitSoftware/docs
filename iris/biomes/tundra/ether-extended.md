@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Ether"
 description: "Iris biome atlas entry for tundra/ether-extended in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `tundra_ether_extended`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
 - **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Ground cover:** `minecraft:short_grass`, `minecraft:pale_moss_carpet`, `minecraft:allium`, `minecraft:white_tulip`, `minecraft:closed_eyeblossom`, `minecraft:tall_grass`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:pale_moss_carpet`, `minecraft:allium`, `minecraft:white_tulip`, `minecraft:closed_eyeblossom`, `minecraft:tall_grass`, `minecraft:cornflower`, `minecraft:oxeye_daisy`.
 
 ## Underworld treatment
 
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#B8AED0` | `#D3C4DD` | `#9389C2` | `#474066` | `#C0DEDF` | `#D1C8EA` |
-| Underworld | `#12191D` | `#2B4C5D` | `#4F7781` | `#284248` | `#627479` | `#708487` |
+| Overworld | `#BCB8F0` | `#CBC6EC` | `#7E7CF0` | `#343484` | `#C2EAF0` | `#B4C4FF` |
+| Underworld | `#141C28` | `#335A78` | `#5E90A8` | `#20384A` | `#6A8898` | `#7CA4B4` |
 
 ## Procedural objects
 
@@ -70,8 +70,8 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Trees | `procedural/trees/tundra/halo-tree`, `procedural/trees/tundra/young-halo-tree`, `procedural/trees/tundra/crook-tree` |
-| Rocks | `procedural/rocks/highland/bare-rock`; `procedural/rocks/megalith/menhir` |
+| Trees | `procedural/trees/magic/drop-tree`, `procedural/trees/magic/mist-mast`, `procedural/trees/magic/young-mist-mast` |
+| Rocks | `procedural/rocks/megalith/magic-obelisk`; `procedural/rocks/magic/pale-shards` |
 | Ground | `procedural/ground/gravel-bar` |
 
 ## Children

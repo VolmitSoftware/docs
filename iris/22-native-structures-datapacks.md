@@ -2,7 +2,7 @@
 title: "Native Structures & Datapacks"
 description: "Use vanilla structures and structure datapacks in an Iris world"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -19,7 +19,9 @@ For structures that Iris builds from your own objects, see [21c - Generated Stru
 | Stop a structure or a whole family | [Turn structures off](#turn-structures-off) |
 | Make structures rarer or more common | [Change how often structures appear](#change-how-often-structures-appear) |
 | Choose the places yourself | [Place a native structure yourself](#place-a-native-structure-yourself) |
+| Let an eye of ender or a map lead to a structure of your pack | [Lead eyes of ender and maps to your own structures](#lead-eyes-of-ender-and-maps-to-your-own-structures) |
 | Add structures from a datapack | [Add a structure datapack](#add-a-structure-datapack) |
+| Turn the structures of Minecraft on in Overworld or Underworld | [What the built-in packs keep](#what-the-built-in-packs-keep) |
 
 Changes apply to chunks generated afterwards. Terrain and structures that already exist stay as they are.
 
@@ -50,6 +52,28 @@ Some datapacks and mods build only in biomes of their own. Then point the `vanil
 ```
 
 `/iris structure verify <dimension>` marks a structure that no biome of the dimension allows as `[unreachable]` and names the biomes it needs.
+
+## What the built-in packs keep
+
+Overworld and Underworld have [structures of their own](/iris/46-overworld-structures), and turn most of Minecraft's off:
+
+| Pack | Structures of Minecraft | Features of Minecraft |
+|---|---|---|
+| Overworld | Abandoned camps | Amethyst geodes |
+| Underworld | None | None |
+
+Abandoned camps stand only in biomes of Minecraft's Overworld. The biomes of Underworld answer with biomes of the Nether, so it has no camps.
+
+To turn a structure on again:
+
+1. [Make a copy of the pack](/iris/27-example-configuring-overworld#1-fork-the-pack) with a name of its own.
+2. Open the file of the dimension, for example `dimensions/my-overworld.json`, and find `importedStructures.disabled`. It has one entry for each [family](#match-keys-and-families).
+3. Delete the entry of the structure, such as `minecraft:village`. Delete the whole list to turn all of them on.
+4. Validate the pack and create a world from it, or [update the pack of a world](/iris/06-worlds-lifecycle#update-a-worlds-pack).
+
+The structures of the pack stay as they are. Villages fit the land better with the `FLATTEN` entry from the next section.
+
+[35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) shows how to turn on features, such as lava lakes and monster rooms.
 
 ## Adjust a structure
 
@@ -263,7 +287,7 @@ A hut starts where the center of the chunk lies in this biome. Part of it can re
 `nativeSuppression: REPLACE_SOURCE` turns the original off, so that a structure exists only where your placement puts it. It works on a dimension only. On a region or biome it blocks the pack.
 
 - With `nativeStructures`, it turns off the vanilla placement of the same keys.
-- With `structures`, it turns off the structure that each Iris structure names in its `vanillaSource`.
+- With `structures`, it turns off the structures that each Iris structure names in its [`standsInFor`](#lead-eyes-of-ender-and-maps-to-your-own-structures).
 
 Where the placement finds no room, for example in a river, nothing stands in its place.
 
@@ -329,6 +353,32 @@ Minecraft assembles villages, bastions, trial chambers and many datapack structu
 
 A field you leave out keeps the value of the structure, and so does `SOURCE`. The start piece and the horizontal distance together must stay within 128 blocks. For structures of another type, `jigsaw` blocks the pack.
 
+## Lead eyes of ender and maps to your own structures
+
+An eye of ender flies to a stronghold, and an explorer map shows a mansion or a monument. `standsInFor` makes them lead to a structure of your pack as well. It goes into `structures/<key>.json`, beside `layout`:
+
+```json
+{
+  "standsInFor": ["minecraft:stronghold"]
+}
+```
+
+| Search | Keys it looks for |
+|---|---|
+| Eye of ender | `minecraft:stronghold` |
+| Buried treasure map | `minecraft:buried_treasure` |
+| Explorer map | The structure on the map, such as `minecraft:mansion`, `minecraft:monument` or `minecraft:trial_chambers` |
+| Dolphin | `minecraft:shipwreck`, `minecraft:shipwreck_beached`, `minecraft:ocean_ruin_cold`, `minecraft:ocean_ruin_warm` |
+| `/locate structure` and `/iris goto structure` | The key in the command. `/locate structure #minecraft:village` looks for all villages |
+
+A structure can stand in for several others, and several structures can stand in for the same one. Write complete keys: `minecraft:village` is a family and finds nothing, `minecraft:village_plains` is a structure.
+
+The search leads to the nearest one, whether your pack or Minecraft builds it. In a dungeon it leads to the end room, in every other structure to the middle. Each new map leads to a structure that no earlier map of the world shows.
+
+`standsInFor` doesn't turn the original off. Add its family to [`importedStructures.disabled`](#turn-structures-off), or place your structure with [`REPLACE_SOURCE`](#replace-a-vanilla-structure).
+
+Advancements for entering a structure, such as Eye Spy, need the original.
+
 ## Add a structure datapack
 
 Iris uses the datapacks that Minecraft loads.
@@ -392,4 +442,4 @@ On mod loaders, run `/iris structure verify` inside the Iris dimension. It print
 
 `/iris goto structure <key>` brings you to one or says why there is none. `/iris goto unregistered` prints the structures that this world leaves out to the console, with the reason for each. The other commands are in [Structure commands](/iris/18-structures-overview#structure-commands).
 
-Treasure maps lead to structures that exist in the Iris world. If a search finds none, the chest holds an empty map instead, along with its other loot.
+Treasure maps lead to structures that exist in the Iris world, or to those that [stand in for them](#lead-eyes-of-ender-and-maps-to-your-own-structures). If a search finds none, the chest holds an empty map instead, along with its other loot.

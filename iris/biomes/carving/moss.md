@@ -2,7 +2,7 @@
 title: "Moss Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/moss: five child caves with dripleaf pools, hanging gardens and mushroom grottos"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-24T16:25:00.000Z
@@ -17,7 +17,7 @@ Overworld builds the family from moss, rooted dirt and stone. Underworld keeps t
 - `carving/moss/dripleaf-pools` fills much of the floor with shallow pools and dripleaves.
 - `carving/moss/pillar-forest` stands pillars 5 to 13 blocks thick in rooms up to 44 blocks high.
 - `carving/moss/hanging-garden` hangs vines and leaves from the ceiling. Its Underworld version follows the crimson forest.
-- `carving/moss/lantern-grotto` is a low room of moss and red fungi with shroomlights in the ceiling.
+- `carving/moss/lantern-grotto` is a low room of moss and red fungi with roots and vines under the ceiling.
 - `carving/moss/fallen-colossus` has the thickest pillars of the small rooms and rubble between them.
 
 `carving/moss/overgrowth` appears only on pillars.
@@ -101,7 +101,7 @@ Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Pr
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines`, `minecraft:glow_lichen`, `minecraft:weeping_vines`, `minecraft:weeping_vines_plant`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_moss_galleries`.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:warped_wart_block`, `minecraft:warped_hyphae`, `minecraft:blackstone`, `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_fungus`, `minecraft:crimson_fungus`, `minecraft:warped_roots`, `minecraft:twisting_vines`, `minecraft:glow_lichen`, `minecraft:weeping_vines`, `minecraft:weeping_vines_plant`. Registered biome: `underworld:underworld_moss_galleries`.
 
 ## Ecology
 

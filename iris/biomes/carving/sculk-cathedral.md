@@ -2,7 +2,7 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -42,7 +42,7 @@ Deepslate and tuff dominate the rock, with sculk patches and occasional amethyst
 
 ## Underworld treatment
 
-Blackstone and basalt carry warped-wart and crying-obsidian patches. Glow lichen, glowstone accents, fungi on nylium and short weeping vines supply the smaller growth. Crying-obsidian clusters and warped fungi retain the matching irregular dimensions and placement rates.
+Blackstone and basalt carry warped-wart and amethyst patches. Glow lichen, fungi on nylium and short weeping vines supply the smaller growth. Amethyst clusters and warped fungi retain the matching irregular dimensions and placement rates.
 
 ## Decoration settings
 

@@ -1,8 +1,8 @@
 ---
 title: "Settings: Water below ground and at the coast"
-description: "Cave pools, springs, sinking rivers, sea inlets and sea caves"
+description: "Cave pools, springs, sea inlets and sea caves"
 published: true
-date: 2026-12-24T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, water-underground"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,7 +14,7 @@ How it works in the world is on [Hydrology](/iris/36-rivers).
 
 ## Water at the coast and below ground {#hydrologyunderground}
 
-Sea inlets and grottos on the coast, and water below the surface: rivers that sink into caves, pools on cave floors and springs in cave walls.
+Sea inlets and grottos on the coast, pools on cave floors and springs in cave walls.
 
 Used by [Water of the dimension: Underground](/iris/studio/settings/water#hydrology-underground).
 
@@ -22,8 +22,7 @@ Used by [Water of the dimension: Underground](/iris/studio/settings/water#hydrol
 |---|---|---|---|
 | **Sea inlets**<br>`seaInlets`{#hydrologyunderground-seaInlets} | Tidal arms of the sea that wind inland from low coasts at sea level. | [Sea inlets](#seainlets) | The defaults of [Sea inlets](#seainlets) |
 | **Grottos**<br>`grottos`{#hydrologyunderground-grottos} | Sea caves: winding water passages at sea level that run from the sea into tall coastal rock. | [Sea caves](#grottos) | The defaults of [Sea caves](#grottos) |
-| **Sinking rivers**<br>`sinkingRivers`{#hydrologyunderground-sinkingRivers} | Side rivers that run into a cave and keep dropping underground. | [Sinking rivers](#sinkingrivers) | The defaults of [Sinking rivers](#sinkingrivers) |
-| **Passages**<br>`passages`{#hydrologyunderground-passages} | Cave shape whose passages the dry tunnels of grottos and sinking rivers lead into. Name a shape that the dimension lists as a cave, otherwise the tunnels end in rock. Empty leaves both without a way on. | Name of a file in [`caves`](/iris/studio/settings/caves) | Empty |
+| **Passages**<br>`passages`{#hydrologyunderground-passages} | Cave shape whose passages the dry tunnels of grottos lead into. Name a shape that the dimension lists as a cave, otherwise the tunnels end in rock. Empty leaves grottos without a way on. | Name of a file in [`caves`](/iris/studio/settings/caves) | Empty |
 | **Cave pools**<br>`cavePools`{#hydrologyunderground-cavePools} | Standing water on the floors of carved caves. | [Cave pools](#cavepools) | `{"fluid": "water"}` |
 | **Cave springs**<br>`caveSprings`{#hydrologyunderground-caveSprings} | Seep points in cave walls with one source block that the game's fluid physics spreads. | [Cave springs](#cavesprings) | `{"fluid": "lava"}` |
 
@@ -66,27 +65,6 @@ Used by [Water at the coast and below ground: Grottos](#hydrologyunderground-gro
 | **Arms**<br>`arms`{#grottos-arms} | Most side passages one grotto may have. Each one leaves the main passage where the rock has room for it. | Whole number, 0 to 4 | `2` |
 | **Link chance**<br>`linkChance`{#grottos-linkChance} | Chance that a dry tunnel leads from the landing of a grotto into the cave passages named by underground.passages. | Number, 0 to 1 | `0.7` |
 | **Biome**<br>`biome`{#grottos-biome} | Cave biome that paints the walls and floors of grottos. Empty keeps the cave biomes around them. | Name of a file in [`biomes`](/iris/studio/settings/biomes) | Empty |
-
-## Sinking rivers {#sinkingrivers}
-
-Side rivers that turn into the ground shortly before they would join a larger river. The water runs into a cave mouth and drops through runs, waterfalls and pools down to a hall with a lake.
-
-Used by [Water at the coast and below ground: Sinking rivers](#hydrologyunderground-sinkingRivers).
-
-| Setting | What it does | Value | When left out |
-|---|---|---|---|
-| **Enabled**<br>`enabled`{#sinkingrivers-enabled} | Sends side rivers underground. | `true` or `false` | `true` |
-| **Chance**<br>`chance`{#sinkingrivers-chance} | Chance that a side river with enough rock around its last stretch goes underground. | Number, 0 to 1 | `0.9` |
-| **Length**<br>`length`{#sinkingrivers-length} | Length of the cave in blocks along its winding center line, written as \[min, max\], each from 64 to 512. A river without room for the min stays on the surface. | List of whole numbers, at least 2 | `[160, 420]` |
-| **Drop**<br>`drop`{#sinkingrivers-drop} | Blocks from the river at the cave mouth down to the lake in the hall, written as \[min, max\], each from 8 to 320. | List of whole numbers, at least 2 | `[60, 140]` |
-| **Lowest Y**<br>`lowestY`{#sinkingrivers-lowestY} | Lowest world Y that any part of the cave may reach. Keep it above the lava level of the caves. | Whole number, -2032 to 2031 | `-100` |
-| **Radius**<br>`radius`{#sinkingrivers-radius} | Half-width of the passage in blocks, written as \[min, max\], each from 2 to 16. The pools below waterfalls open wider than this. | List of numbers, at least 2 | `[4, 7]` |
-| **Headroom**<br>`headroom`{#sinkingrivers-headroom} | Height of the roof above the water in blocks, written as \[min, max\], each from 3 to 32. | List of whole numbers, at least 2 | `[5, 11]` |
-| **Fall height**<br>`fallHeight`{#sinkingrivers-fallHeight} | Height of the waterfalls in blocks, written as \[min, max\], each from 2 to 32. | List of whole numbers, at least 2 | `[3, 20]` |
-| **Hall radius**<br>`hallRadius`{#sinkingrivers-hallRadius} | Half-width in blocks of the hall at the end, written as \[min, max\], each from 6 to 32. | List of numbers, at least 2 | `[12, 20]` |
-| **Link chance**<br>`linkChance`{#sinkingrivers-linkChance} | Chance that a dry tunnel leads from the hall into the cave passages named by underground.passages. | Number, 0 to 1 | `0.9` |
-| **Roughness**<br>`roughness`{#sinkingrivers-roughness} | How irregular the walls, roof and floor are. 0 leaves smooth arched tubes; 1 gives deep overhangs, hanging rock and pockets. | Number, 0 to 1 | `0.6` |
-| **Biome**<br>`biome`{#sinkingrivers-biome} | Cave biome that paints the walls and floors of the cave. Empty keeps the cave biomes around it. | Name of a file in [`biomes`](/iris/studio/settings/biomes) | Empty |
 
 ## Cave pools {#cavepools}
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -44,7 +44,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - **Minecraft identity:** derivative `minecraft:windswept_hills`; native-structure derivative `minecraft:old_growth_spruce_taiga`; custom identities `temperate_reaching_forest`; underground scatter `minecraft:old_growth_pine_taiga`, `minecraft:windswept_hills`.
 - **Surface:** 3-5 blocks at slope >= 6.9: `minecraft:stone`, `minecraft:andesite`, `minecraft:gravel`; 3-5 blocks at slope >= 5.3: `minecraft:dirt`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`. Wall palette: `minecraft:stone`, `minecraft:andesite`.
-- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:pale_moss_carpet`, `minecraft:blue_orchid`, `minecraft:closed_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:sweet_berry_bush`.
+- **Ground cover:** `minecraft:short_grass`, `minecraft:fern`, `minecraft:pale_moss_carpet`, `minecraft:blue_orchid`, `minecraft:closed_eyeblossom`, `minecraft:brown_mushroom`, `minecraft:sweet_berry_bush`, `minecraft:bush`, `minecraft:poppy`, `minecraft:red_tulip`.
 
 ## Underworld treatment
 
@@ -61,8 +61,8 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 | Pack | Sky | Fog | Water | Water fog | Grass | Foliage |
 |---|---|---|---|---|---|---|
-| Overworld | `#8E8FC5` | `#A8A1CB` | `#5E5EAC` | `#2A2A59` | `#5587BA` | `#488CC4` |
-| Underworld | `#29080B` | `#2F0B12` | `#D7541F` | `#69250F` | `#774121` | `#7F3E2E` |
+| Overworld | `#5F64CA` | `#6C68B4` | `#4230D6` | `#16124E` | `#4C7AD2` | `#4672F4` |
+| Underworld | `#29060C` | `#450A14` | `#D7541F` | `#69250F` | `#8A3A24` | `#8F3230` |
 
 ## Procedural objects
 
@@ -70,8 +70,9 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 | Kind | Recipes |
 |---|---|
-| Trees | `procedural/trees/temperate/reaching-hand-tree` |
-| Rocks | `procedural/rocks/woodland/split-boulder`; `procedural/rocks/highland/needles`; `procedural/rocks/megalith/menhir` |
+| Trees | `procedural/trees/magic/reaching-tree`, `procedural/trees/magic/young-rope-tree` |
+| Undergrowth | `procedural/undergrowth/magic/fallen-rope-tree` |
+| Rocks | `procedural/rocks/megalith/magic-obelisk`; `procedural/rocks/magic/leaning-shards` |
 | Ground | `procedural/ground/gravel-patch` |
 
 ## Children

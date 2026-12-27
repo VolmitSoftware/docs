@@ -2,7 +2,7 @@
 title: "Biome Atlas — Mesa Dark"
 description: "Iris biome atlas entry for mesa/dark in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -86,7 +86,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | Biome | Kind | Recipes |
 |---|---|---|
 | `mesa/dark` | Rocks | `procedural/rocks/mesa/dark-hoodoos`, `procedural/rocks/mesa/dark-balanced-rock` |
-|  | Remains | `procedural/remains/horned-skull` |
 | `mesa/cliffs` | Rocks | `procedural/rocks/mesa/dark-fin`, `procedural/rocks/mesa/dark-balanced-rock` |
 | `mesa/red` | Rocks | `procedural/rocks/mesa/red-fin`, `procedural/rocks/mesa/red-hoodoos`, `procedural/rocks/mesa/red-balanced-rock` |
 | `mesa/green` | Rocks | `procedural/rocks/mesa/green-balanced-rock`, `procedural/rocks/mesa/green-hoodoos`, `procedural/rocks/mesa/green-fin` |

@@ -2,7 +2,7 @@
 title: "Biome Atlas — Crimson Mushroom Swamp"
 description: "Iris biome atlas entry for mushroom/crimson-forest in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -78,7 +78,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Rocks | `procedural/rocks/mushroom/crimson-mushroom-rock`, `procedural/rocks/mushroom/crimson-boulder-nest` |
 | `mushroom/crimson-forest-extended` | Trees | `procedural/trees/mushroom/crimson-veilcap`, `procedural/trees/mushroom/bleeding-tooth`, `procedural/trees/mushroom/crimson-stiltcap` |
 |  | Rocks | `procedural/rocks/mushroom/crimson-boulder-nest` |
-|  | Remains | `procedural/remains/rising-spine` |
 
 ## Children
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Look at a town, a castle or a dungeon, go through its plan step by step, and choose where in the world it may stand"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, structures, villages, dungeons, placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -159,4 +159,4 @@ Keep the spacing well above twice the **Radius in chunks** of the structure. Whe
 
 A change applies to land that does not exist yet. [Natural placement](/iris/18-structures-overview#natural-placement) has the rules behind these settings, and [Placing structures](/iris/studio/settings/structure-placement) lists the ones without a field here, such as supports below a structure.
 
-Villages, strongholds and other structures of Minecraft are not in this view. [Native structures](/iris/22-native-structures-datapacks) shows how to place them, move them or leave them out.
+Villages, strongholds and other structures of Minecraft are not in this view. [Native structures](/iris/22-native-structures-datapacks) shows how to place them, move them or leave them out. An eye of ender or a map can lead to a structure of your pack instead: click **Stands in for** at the end of its **Structure** tab.

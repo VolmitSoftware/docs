@@ -169,7 +169,7 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `hydrologyPolicy`: rainfall `1.44`
 - `loot`: mode `FALLBACK`, multiplier `0.5`, tables `temperate/clutter` and `temperate/food`
 - Per-category zooms (`landBiomeZoom` 3.5, `seaBiomeZoom` 6, `shoreBiomeZoom` 0.15) and its own named noise profile and tunnel design in `caves`
-- `structures`: 19 placements that scatter camps, towns, castles, crypts, dungeons and ruins
+- `structures`: 18 placements that scatter camps, towns, castles, crypts, dungeons and ruins
 
 `biomes/temperate/plains.json` is a representative biome:
 
@@ -217,7 +217,7 @@ Reuse `snippet/decorator/**` by string reference as in [24 - Snippets](/iris/24-
 
 ### Entities and spawners
 
-Ordinary mobs follow the native biome spawn tables. Native structures supply their configured inhabitants. To add custom encounters, create `entities/<key>.json` and `spawners/<key>.json`, then attach spawner keys to a dimension, region, biome, or object marker. See [23b - Entities & Spawners](/iris/23b-entities-spawners) and [23c - Markers](/iris/23c-markers).
+Ordinary mobs follow the native biome spawn tables. Structures of the pack bring their own inhabitants. To add custom encounters, create `entities/<key>.json` and `spawners/<key>.json`, then attach spawner keys to a dimension, region, biome, or object marker. See [23b - Entities & Spawners](/iris/23b-entities-spawners) and [23c - Markers](/iris/23c-markers).
 
 ## Pushing changes into an existing world
 

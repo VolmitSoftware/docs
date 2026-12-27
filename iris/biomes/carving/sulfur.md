@@ -2,7 +2,7 @@
 title: "Sulfur Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sulfur: five child caves with spring terraces, chimneys, spikes and cinnabar veins"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -20,7 +20,7 @@ Overworld permits aquifers in the noise profile. The gallery shape allows floor-
 - `carving/sulfur/bubbling-flats` spreads pools of up to 900 blocks over a wide, low room. Potent sulfur vents break the floor in Overworld.
 - `carving/sulfur/chimney-field` stands banded spires around small deep pools.
 - `carving/sulfur/spike-thicket` is a low room with pillars 13 blocks apart and spikes on the floor and ceiling.
-- `carving/sulfur/cinnabar-veins` is a tall, narrow room where red rock and shroomlights replace most of the yellow.
+- `carving/sulfur/cinnabar-veins` is a tall, narrow room where red rock replaces most of the yellow.
 
 Pillars take their own biome: `carving/sulfur/cinnabar` in the veins and `carving/sulfur/crust` elsewhere. These two biomes appear only on pillars.
 
@@ -57,7 +57,7 @@ On Bukkit, use `/iris goto cave shapes/sulfur/galleries` to visit this shape. Ad
 |---|---|---|---|---|---|---|
 | `sulfur-colonnades` | `CENOTE` | `carving/sulfur/chimney-field` | `-156..-52` | 32 × 36 | `minecraft:sulfur` | `minecraft:smooth_basalt` |
 
-`sulfur-colonnades` has no region restriction. It holds a basin three blocks deep, with water in Overworld and lava in Underworld. Its spacing is `1280`, its probability `0.16` and its `shapeWarp` `0.77`. See [Authored Subterrain Features](/iris/15b-subterrain-features).
+`sulfur-colonnades` appears in the regions Estranged, Hot, Temperate and Tropical. It holds a basin three blocks deep, with water in Overworld and lava in Underworld. Its spacing is `1280`, its probability `0.16` and its `shapeWarp` `0.77`. See [Authored Subterrain Features](/iris/15b-subterrain-features).
 
 ## Pools
 
@@ -96,7 +96,7 @@ The children use `noise/sulfur/shallow`, which has the same density settings fro
 
 ## Overworld treatment
 
-Derivative `minecraft:sulfur_caves`; vanilla derivative `minecraft:sulfur_caves`. Primary cave palette: `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:tuff`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:sulfur_spike`, `minecraft:glow_lichen`, `minecraft:ochre_froglight`. Registered biome: `overworld:sulfur_galleries`.
+Derivative `minecraft:sulfur_caves`; vanilla derivative `minecraft:sulfur_caves`. Primary cave palette: `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:tuff`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:sulfur_spike`, `minecraft:glow_lichen`. Registered biome: `overworld:sulfur_galleries`.
 
 Sulfur spikes need sulfur or cinnabar under or above them. The table lists chance and height in blocks.
 
@@ -113,7 +113,7 @@ Sulfur, cinnabar, potent sulfur and sulfur spikes are Minecraft 26.2 blocks. On 
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:gilded_blackstone`. Decorator blocks: `minecraft:blackstone_wall`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_sulfur_galleries`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:gilded_blackstone`. Decorator blocks: `minecraft:blackstone_wall`, `minecraft:glow_lichen`. Registered biome: `underworld:underworld_sulfur_galleries`.
 
 Blackstone walls replace the sulfur spikes and keep their chances and heights.
 
@@ -165,8 +165,8 @@ These variants are reached through the root; they are not additional regional sl
 | `carving/sulfur/spring-terraces` | Child-only | Spring Terraces; `minecraft:sulfur`, `minecraft:polished_sulfur` | Underworld Spring Terraces; `minecraft:blackstone`, `minecraft:polished_blackstone` |
 | `carving/sulfur/bubbling-flats` | Child-only | Bubbling Flats; `minecraft:sulfur`, `minecraft:potent_sulfur`, `minecraft:cinnabar`, `minecraft:tuff` | Underworld Bubbling Flats; `minecraft:blackstone`, `minecraft:gilded_blackstone`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt` |
 | `carving/sulfur/chimney-field` | Child-only | Chimney Field; `minecraft:smooth_basalt`, `minecraft:tuff`, `minecraft:sulfur` | Underworld Chimney Field; `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone` |
-| `carving/sulfur/spike-thicket` | Child-only | Spike Thicket; `minecraft:sulfur`, `minecraft:cinnabar`, `minecraft:ochre_froglight` | Underworld Spike Thicket; `minecraft:blackstone`, `minecraft:netherrack`, `minecraft:shroomlight` |
-| `carving/sulfur/cinnabar-veins` | Child-only | Cinnabar Veins; `minecraft:cinnabar`, `minecraft:smooth_basalt`, `minecraft:sulfur`, `minecraft:shroomlight` | Underworld Cinnabar Veins; `minecraft:netherrack`, `minecraft:blackstone`, `minecraft:smooth_basalt`, `minecraft:shroomlight` |
+| `carving/sulfur/spike-thicket` | Child-only | Spike Thicket; `minecraft:sulfur`, `minecraft:cinnabar` | Underworld Spike Thicket; `minecraft:blackstone`, `minecraft:netherrack` |
+| `carving/sulfur/cinnabar-veins` | Child-only | Cinnabar Veins; `minecraft:cinnabar`, `minecraft:smooth_basalt`, `minecraft:sulfur` | Underworld Cinnabar Veins; `minecraft:netherrack`, `minecraft:blackstone`, `minecraft:smooth_basalt` |
 
 ## Inspect it in game
 

@@ -49,7 +49,7 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 183 |
 | [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 155 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
-| [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, sinking rivers, sea inlets and sea caves | 56 |
+| [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, sea inlets and sea caves | 43 |
 | [Water of a biome or region](/iris/studio/settings/water-policy) | How wet an area is, and which water it may have | 42 |
 | [Underground features](/iris/studio/settings/subterrain) | Galleries, geodes, lava tubes and sinkholes | 24 |
 | [Effects and commands](/iris/studio/settings/effects) | Sounds, particles, potion effects and commands | 40 |

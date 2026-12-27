@@ -2,7 +2,7 @@
 title: "Shorelines"
 description: "Paired atlas reference for 18 direct shoreline roots"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, shore"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -170,7 +170,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `frozen/shore/beach` | Rocks | `procedural/rocks/frost/pressure-ridge` |
 |  | Formations | `procedural/formations/ice/`: `iceberg`, `ice-fissure`, `ice-spiral`, `ice-overhang`, `ice-arch`, `crooked-ice-spire`, `snow-drift`, `ice-shard-fan` |
 |  | Crystals | `procedural/crystals/surface/frost-bloom`, `procedural/crystals/surface/frost-sprigs` |
-|  | Remains | `procedural/remains/whale-bones` |
 | `hot/shore/beach` | Trees | `procedural/trees/hot/skirted-palm` |
 |  | Undergrowth | `procedural/undergrowth/shore/driftwood` |
 |  | Rocks | `procedural/rocks/coast/beach-stones` |
@@ -187,7 +186,7 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Rocks | `procedural/rocks/mushroom/boulder-nest` |
 | `ocean/shore/beach` | Undergrowth | `procedural/undergrowth/shore/driftwood` |
 |  | Rocks | `procedural/rocks/coast/beach-stones`, `procedural/rocks/coast/sea-stack` |
-|  | Remains | `procedural/remains/whale-bones`, `procedural/remains/washed-up-cargo` |
+|  | Remains | `procedural/remains/washed-up-cargo` |
 | `prismatics/shore` | Trees | `procedural/trees/prismatics/young-stacked-pale-oak`, `procedural/trees/prismatics/stacked-pale-oak` |
 |  | Rocks | `procedural/rocks/prismatic/`: `black-rubble`, `blue-rubble`, `brown-rubble`, `cyan-rubble`, `gray-rubble`, `green-rubble`, `light-blue-rubble`, `light-gray-rubble`, `lime-rubble`, `magenta-rubble`, `orange-rubble`, `pink-rubble`, `purple-rubble`, `red-rubble`, `white-rubble`, `yellow-rubble` |
 |  | Crystals | `procedural/crystals/prismatic/`: `black-shards`, `blue-shards`, `brown-shards`, `cyan-shards`, `gray-shards`, `green-shards`, `light-blue-shards`, `light-gray-shards`, `lime-shards`, `magenta-shards`, `orange-shards`, `pink-shards`, `purple-shards`, `red-shards`, `white-shards`, `yellow-shards` |
@@ -222,7 +221,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 | `tundra/shore/beach` | Undergrowth | `procedural/undergrowth/shore/driftwood` |
 |  | Rocks | `procedural/rocks/coast/beach-stones` |
 |  | Ground | `procedural/ground/shell-bar` |
-|  | Remains | `procedural/remains/whale-bones` |
 | `tundra/shore/beach-stone` | Rocks | `procedural/rocks/coast/`: `beach-stones`, `tide-pool`, `sea-stack`, `sea-arch` |
 
 ## Child and floating variants

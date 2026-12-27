@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Set the streams, rivers, waterfalls, ponds, lakes, sea inlets and cave water of your world, and see what each value does"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, hydrology, rivers, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -61,7 +61,6 @@ A template changes the values in this table and leaves everything else alone. It
 | **Oases** | Dry land with a few round ponds on sand |
 | **Underground river** | Many pools and streams on cave floors, and inlets from the surface |
 | **Tidal caves** | More sea inlets between cliffs, and long sea caves |
-| **Sinking rivers** | Side rivers drop into long caves with tall falls |
 
 Compare the layer **Rivers** of the map before and after. **River delta** acts on major rivers that reach the sea, so look for it along a coast. Arms only form where the land is no higher above the sea than **Max fill** on the tab **Climate**, which starts at 6 blocks. **Tidal caves** mostly adds grottos.
 
@@ -84,7 +83,7 @@ The quickest way to judge a setting is a place that has it.
 | Cascade, waterfall | **Rivers**, on slopes. A cascade is a step of 2 blocks or more, a waterfall one of 6 or more. Both are thin lines across the river. Set **Waterfall drop** to 2 in every tier to mark all steps as waterfalls |
 | Pond, lake | **Rivers**, or **Water** on the layer **Biomes** for a larger area. Lakes are rare with the start values. The template **Lake country** makes more of them |
 | Mouth | **Rivers**, where a river meets the sea |
-| Sea inlet, grotto, sinking river | **Rivers**. Inlets lie on low coasts, grottos in tall ones, sinking rivers beside a larger river |
+| Sea inlet, grotto | **Rivers**. Inlets lie on low coasts, grottos in tall ones |
 | Cave pool, crevasse | **Region caves** with **Fluids only**, here or in the view [Caves](/iris/studio/62-cave-explorer) |
 
 In the game, `/iris find river` takes you to each kind. See [Water inspection](/iris/36c-river-inspection).
@@ -301,20 +300,6 @@ The tab **Coasts** has two kinds of water that belong to the sea. Both need a co
 
 The tab **Caves** has the water below the ground.
 
-**Sinking rivers** are side rivers that disappear into a cave just before they would join a larger river. They fall through the rock and end in a hall with a lake.
-
-| Setting | What it does | Start |
-|---|---|---|
-| **Sink side rivers** | Turns them on or off | on |
-| **Chance** | Share of the side rivers with enough rock that sink, 0 to 1 | 0.9 |
-| **Length** | Length of the cave, 64 to 512 | 160 to 420 |
-| **Drop** | How far down it goes, 8 to 320 | 60 to 140 |
-| **Lowest Y** | Deepest height the cave may reach. Keep it above the lava of your caves | -100 |
-| **Radius**, **Headroom** | Half of the width, 2 to 16, and height above the water, 3 to 32 | 4 to 7, 5 to 11 |
-| **Fall height** | Height of each waterfall, 2 to 32 | 3 to 20 |
-| **Hall radius** | Half of the width of the hall, 6 to 32 | 12 to 20 |
-| **Roughness**, **Link chance**, **Passages**, **Biome** | As for grottos | 0.6, 0.9 |
-
 **Cave pools** and **Wall springs** need carving, the switch that lets Iris dig caves.
 
 | Setting | What it does | Start |
@@ -435,7 +420,7 @@ A swamp should be wetter than a desert. The tab **Water** of a region or a biome
 | **Climate** | **Breach depth**, **Wetness thinning**, **Min head keep**, **Fill epsilon**, **Flow limit**, **Steepness** and **Bank noise** |
 | **Channels** | The groups **Bars** and **Falls**, and in **Riverbed** everything except **Water**. **Bend asymmetry**, **Cover cuts** and **Clean shores** |
 | **Ponds** | **Max slope** above 0.16, **Raise dams** and **Max raise**. **Roundness** and **Shelf** show in the preview **Pond** |
-| **Coasts**, **Caves** | **Link chance**, **Passages** and **Biome** of grottos and sinking rivers |
+| **Coasts** | **Link chance**, **Passages** and **Biome** of grottos |
 
 ## Everything in the game
 

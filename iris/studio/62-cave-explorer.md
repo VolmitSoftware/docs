@@ -2,7 +2,7 @@
 title: "Iris Studio: Caves"
 description: "Look at the caves of a whole region, design rooms, tunnels and pillars, fill them with water or lava and decide where they appear"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, caves, carving, pillars"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -45,7 +45,7 @@ Two things make a cave. The **cave** in the pack is the shape: rooms, tunnels, p
 
 **No enclosed air or fluid in the loaded terrain.** means that this region has no caves.
 
-The picture also shows the [water settings](/iris/studio/60-hydrology) at work: [grottos and sinking rivers](/iris/studio/60-hydrology#coasts-and-caves-with-water), which exist without a cave in the pack, and the pools and streams on cave floors. For the pictures on this page **Enable hydrology** is off, so only the caves of the pack show.
+The picture also shows the [water settings](/iris/studio/60-hydrology) at work: [grottos](/iris/studio/60-hydrology#coasts-and-caves-with-water), which exist without a cave in the pack, and the pools and streams on cave floors. For the pictures on this page **Enable hydrology** is off, so only the caves of the pack show.
 
 | Cut from above | **Section** |
 |---|---|

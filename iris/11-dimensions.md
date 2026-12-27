@@ -290,7 +290,7 @@ The feature biome owns only its air, water and lava volume. Solid rims, shelves,
 | `ponds` | Natural ponds in hollows, seeded cups and the chains of cups along streams, dams, freeboard, climate drawdown, shore shape, materials and plants |
 | `lakes` | The area range of hollows that become single-level lakes |
 | `deformation` | How far ground is raised to hold water, the bank slopes and noise, and the cave mask under water |
-| `underground` | Sea inlets that wind inland from low coasts at sea level, grottos that run into tall coasts as sea caves, side rivers that sink into caves, and pools on the floors of carved caves |
+| `underground` | Sea inlets that wind inland from low coasts at sea level, grottos that run into tall coasts as sea caves, and pools on the floors of carved caves |
 | `fluids` | Named fluid profiles that tiers, ponds, cave pools and policies fill with |
 | `prefetchRings`, `persist` | Planning windows prepared ahead of generation, and whether plans are saved with the world |
 
@@ -672,8 +672,8 @@ Path: `packs/overworld/dimensions/overworld.json` under the platform data direct
 | `caves` | `noise/dimension`, `shapes/passages/crossings` | Default noise and connecting passages |
 | `carving` | one Deep Dark band from Y −250 to −175 with three nested child areas, and up to 26 blocks of variation at the ceiling | Cave biomes for one depth |
 | `ores` / `deposits` / `depositVariants` | 11 / 33 / 0 | Bedrock and stone bands plus Minecraft 26.2 ore shapes. Height providers and biome exceptions are normalized from the vanilla 384-block span into this dimension 768-block span. The 29 subterranean ore passes retain 70% of their configured attempts, while exterior terrain-surface ore may replace exact stone only. Cave walls retain their normal host rules. Host-aware automatic deepslate conversion still applies |
-| `importedStructures` | adjustments for strongholds, trial chambers, mineshafts, villages and the other surface structures | Native structures fitted to Iris terrain |
-| `structures` | ancient city with `anchor: HEIGHT_BAND` and `nativeSuppression: REPLACE_SOURCE` | Iris places the city instead of Minecraft |
+| `importedStructures` | `disabled` with 21 families, from `minecraft:ancient_city` to `minecraft:village` | [Only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep) of Minecraft generate. The regions and biomes place the structures of the pack |
+| `importedFeatures` | `enabled`, `steps` with `LOCAL_MODIFICATIONS`, `disabled` with four families | Of the features of Minecraft, only amethyst geodes generate |
 
 ## Build a dimension, step by step
 

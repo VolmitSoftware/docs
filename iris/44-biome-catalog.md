@@ -2,7 +2,7 @@
 title: "Biome Catalog"
 description: "Paired atlas of the built-in Iris Overworld and Underworld biomes"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -23,23 +23,23 @@ On Minecraft 26.4, compare the brittle ice and hanging icicles of the [Frozen Fa
 
 ## Catalog scope
 
-Both packs have the same 394 reachable biome identities.
+Both packs have the same 388 reachable biome identities.
 
 | Kind | Count | Documentation treatment |
 |---|---:|---|
 | Direct land roots | 170 | One paired page per root |
 | Direct sea roots | 23 | One paired page per root |
 | Direct shore roots | 18 | Consolidated in [Shorelines](/iris/biomes/shorelines), with distinct variants called out |
-| Region-selected cave roots | 42 | The 16 Prismatic colors share a page |
+| Region-selected cave roots | 40 | The 16 Prismatic colors share a page. Underworld also selects `carving/mixed-sandstone`, a child of Sandstone |
 | Dimension-carving roots | 1 | The global Deep Dark page includes its descendants |
-| Authored subterrain roots | 4 | One paired page per dimension-selected room biome. Rooms that use a child of a cave root are on the page of that root |
-| Child-only and floating-only variants | 136 | Included with a parent root rather than given an orphan page |
+| Authored subterrain roots | 2 | One paired page per dimension-selected room biome. Rooms that use a child of a cave root are on the page of that root |
+| Child-only and floating-only variants | 134 | Included with a parent root rather than given an orphan page |
 
 ## Family navigation
 
 | Family | Direct roots | Child-only variants | Scope |
 |---|---:|---:|---|
-| [Carving](/iris/biomes/carving) | 45 | 71 | Region cave selectors, four authored room roots and the dimension-level Deep Dark band |
+| [Carving](/iris/biomes/carving) | 41 | 69 | Region cave selectors, two authored room roots and the dimension-level Deep Dark band |
 | [Estranged](/iris/biomes/estranged) | 15 | 1 | Surreal woodlands, wetlands, and sculptural terrain |
 | [Fallen Lands](/iris/biomes/fallen) | 12 | 1 | Mossy land with hands, arms, skulls and ribs of stone and wood, with its own seas, shore and caves |
 | [Frozen](/iris/biomes/frozen) | 19 | 7 | Snow, ice, spruce, mountains, cold water, and shores |
@@ -62,13 +62,13 @@ The [Sulfur Galleries](/iris/biomes/carving/sulfur) use Minecraft 26.2 blocks. T
 
 The [Ice](/iris/biomes/carving/ice), [Moss](/iris/biomes/carving/moss) and [Sulfur](/iris/biomes/carving/sulfur) galleries lead into large halls, and each hall belongs to one of the children of its family.
 
-The [Carving family](/iris/biomes/carving#authored-room-selection) includes 42 bounded features in each pack. The 33 galleries use existing cave biomes for their rooms and child passages. The other nine features include cenotes, a fault and lava tubes. Select a gallery by ID with `/iris goto cave stillwater-shelf`. The regional cave and the gallery can share a biome while having different shapes.
+The [Carving family](/iris/biomes/carving#authored-room-selection) includes 35 bounded features in Overworld and 36 in Underworld. The galleries, 28 in Overworld and 29 in Underworld, use existing cave biomes for their rooms and child passages. The other seven features are six cenotes and a fault. Select a gallery by ID with `/iris goto cave stillwater-shelf`. The regional cave and the gallery can share a biome while having different shapes.
 
 Red shrubs grow in the autumn-colored woods of Overworld, such as [Tundra Autumn](/iris/biomes/tundra/autumn), the taigas and the four poplar biomes. These plants require Minecraft 26.3 or newer.
 
 Overworld adds Minecraft 26.4 content. The [Ice Galleries](/iris/biomes/carving/ice) and their children use `minecraft:ice_caves` as their vanilla derivative, so frostbite mobs spawn there, and are decorated with icicles, ice crystals, brittle ice, calcite and packed ice. Frozen surface biomes gain brittle ice and icicles, golden dandelions are added, polished and chiseled sulfur and cinnabar serve as accents, and loot can include the ice ball and the Flurry music disc. The dimension's [`blockFallbacks`](/iris/11-dimensions#version-content-fallbacks-blockfallbacks) table keeps the pack generating on 26.1.2 through 26.3: icicles and ice crystals become air, and brick and chiseled variants become their base block.
 
-The Underworld Ice Galleries share the Overworld cave geometry in the Frozen and Tundra regions. Soul soil, soul sand, smooth basalt and quartz replace the ice, snow and calcite, diorite walls replace the icicles, and soul fire, glow lichen and shroomlight replace the ice crystals. The `blockFallbacks` table covers the sulfur and cinnabar blocks for 26.1.2 through 26.3.
+The Underworld Ice Galleries share the Overworld cave geometry in the Frozen and Tundra regions. Soul soil, soul sand, smooth basalt and quartz replace the ice, snow and calcite, and diorite walls replace the icicles. The `blockFallbacks` table covers the sulfur and cinnabar blocks for 26.1.2 through 26.3.
 
 Overworld wildlife and hostile mobs follow each biome's native derivative spawn table and Minecraft's spawning rules. Biomes with their own `spawns` add to that table. The [Fallen Lands](/iris/biomes/fallen#ecology), [Swamp](/iris/biomes/swamp#ecology), [Temperate](/iris/biomes/temperate#ecology), [Tropical](/iris/biomes/tropical#ecology), and [Mushroom](/iris/biomes/mushroom#ecology) entries describe these native biome identities.
 

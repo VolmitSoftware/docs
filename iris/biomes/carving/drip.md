@@ -2,7 +2,7 @@
 title: "Dripstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -40,10 +40,11 @@ On Bukkit, use `/iris goto cave shapes/stone/dripstone-cathedral` to visit this 
 
 ## Selection role and weight
 
-Both packs use the same [regional cave weights](/iris/12-regions). Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
+Both packs use the same [regional cave weights](/iris/12-regions), except that only Overworld lists this root in the Hot region. Each weight sets the width of a range in the regional noise selector. Noise values cluster near the middle, so the share of the range differs from the share of caves in a world.
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
+| `hot` (Overworld) | `carving/drip` | 450 | 2750 |
 | `temperate` | `carving/drip` | 450 | 2750 |
 | `estranged` | `carving/drip` | 450 | 2750 |
 | `tropical` | `carving/drip` | 400 | 2750 |
@@ -65,7 +66,7 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:magma_block`. Decorator blocks: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_drip_2597caf8`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:basalt`. Registered biome: `underworld:underworld_carving_drip_2597caf8`.
 
 ## Colors
 
@@ -92,7 +93,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/drip-child` | Child-only | Dripstone Cavern Child; `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`, `minecraft:stone` | Underworld Dripstone Cavern Child; `minecraft:basalt`, `minecraft:magma_block` |
+| `carving/drip-child` | Child-only | Dripstone Cavern Child; `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`, `minecraft:stone` | Underworld Dripstone Cavern Child; `minecraft:basalt`, `minecraft:smooth_basalt` |
 
 ## Inspect it in game
 

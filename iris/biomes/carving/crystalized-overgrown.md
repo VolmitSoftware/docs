@@ -2,7 +2,7 @@
 title: "Crystalized Overgrown — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/crystalized-overgrown"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -54,9 +54,9 @@ The root and child also carry patchy ceiling leaf curtains, bounded berry-vine s
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:warped_wart_block`, `minecraft:weeping_vines_plant`. Registered biome: `underworld:underworld_carving_crystalized_overgrown_faafdba5`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block`. Decorator blocks: `minecraft:warped_wart_block`, `minecraft:weeping_vines_plant`. Registered biome: `underworld:underworld_carving_crystalized_overgrown_faafdba5`.
 
-Matching canopy rosettes use crying obsidian and Nether wart blocks. Warped-wart overhangs with shroomlights replace moss roots, and Nether canopy and vine materials retain the same scale limits.
+Matching canopy rosettes use amethyst and Nether wart blocks. Warped-wart overhangs replace moss roots, and Nether canopy and vine materials retain the same scale limits.
 
 ## Colors
 
@@ -88,7 +88,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/crystalized-overgrown-child` | Child-only | Crystalized Overgrown Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst` | Underworld Crystalized Overgrown Child; `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` |
+| `carving/crystalized-overgrown-child` | Child-only | Crystalized Overgrown Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst` | Underworld Crystalized Overgrown Child; `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block` |
 
 ## Inspect it in game
 

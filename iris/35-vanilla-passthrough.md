@@ -2,7 +2,7 @@
 title: "Vanilla Passthrough"
 description: "Iris documentation: Vanilla Passthrough"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -41,7 +41,9 @@ Vanilla and mod worldgen run only where Iris runs them.
 | Entity drops | Vanilla until an Iris entity `loot` is set | Entity loot **replaces** vanilla drops |
 | Block drops | Vanilla plus any `blockDrops` | `replaceVanillaDrops: true` suppresses vanilla |
 
-The bundled Overworld selects `LAKES`, `LOCAL_MODIFICATIONS` and `UNDERGROUND_DECORATION`. Its feature filters leave ordinary amethyst geodes, rare surface lava lakes and the vanilla ice cave features for large icicles, clusters, crystals and crevasses. Minecraft attempts a surface lava lake in one out of 200 eligible chunks on average. The terrain must also support the lake. Overworld keeps native structures on with terrain `adjustments` and replaces only ancient cities. It reimplements ores as Iris `deposits` and caves as [named noise profiles and shapes](/iris/15-caves-carving).
+The built-in Overworld lets only amethyst geodes through: `steps` holds `LOCAL_MODIFICATIONS`, and `disabled` leaves out the other features of that step. The built-in Underworld has no `importedFeatures`, so no features of Minecraft generate there. Both packs place ores with `deposits` and carve caves with [named noise profiles and shapes](/iris/15-caves-carving). Of the structures of Minecraft they keep [only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep).
+
+To have more features of Minecraft in one of these packs, [make a copy of it](/iris/27-example-configuring-overworld#1-fork-the-pack) and add their steps to `steps`. `LAKES` brings lava lakes, `UNDERGROUND_STRUCTURES` monster rooms. In a copy of Underworld, also set `enabled` to `true`. Task 1 has an example.
 
 ## Task 1: Import selected vanilla features
 

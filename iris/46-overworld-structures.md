@@ -2,7 +2,7 @@
 title: "Built-In Pack Structures"
 description: "The towns, castles, ruins, sites and dungeons that generate in the built-in Overworld and Underworld packs, and where to find them"
 published: true
-date: 2026-12-25T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, overworld, underworld, structures"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -41,13 +41,13 @@ The tables name [regions](/iris/12-regions), single biomes, and these groups of 
 | Dark woods | Forests: `temperate/reaching-forest-violet`, `tundra/redwood-forest`, `vanilla/old_growth_pine_taiga`<br>Temperate: `temperate/croak`, `temperate/pale-denmyre`, `temperate/pale-oak-forest`<br>Tundra: `mountain/pale-oak-highlands`, `tundra/redwood-forest`, `tundra/sequia-redwoods`, `tundra/spruce-denmyre` |
 | Cherry groves | Temperate: `temperate/cherry-blossom-forest`, `temperate/osaka-red-forest`, `temperate/osaka-violet-forest`, `temperate/sakura-forest`, `vanilla/cherry_grove`<br>Forests: `temperate/osaka-red-forest` |
 
-"Hot" alone means the whole region. Magnetics and Prismatics have no towns, castles, camps or graveyards. Shattered gates and giant bones stand there, and the [deep places](#deep-places) and crystal vaults lie under the ground.
+"Hot" alone means the whole region. Magnetics and Prismatics have no towns, castles, camps or graveyards. Shattered gates stand there, and the [deep places](#deep-places) and crystal vaults lie under the ground.
 
 A few biomes differ from the rest of their region:
 
 - `tundra/autumn`, `tundra/forest` and `tundra/redwood-forest` belong to both Forests and Tundra. They have the buildings and sites of both.
 - `tundra/frosted-peaks`, `tundra/frosted-peaks-extended` and `vanilla/jagged_peaks` are snowy and have the buildings and sites of Frozen. Crypts, dungeons and mines are those of their own region.
-- The Fallen Lands have graveyards, haunted manors, abandoned hamlets, worn castles, crypts and two of the dungeons, but no towns and no forts.
+- The Fallen Lands have graveyards, haunted manors, abandoned hamlets, worn castles, crypts and three of the dungeons, but no towns and no forts. The giant bones stand only there.
 - In Estranged, hamlets, towns and castles are [crooked](#crooked-places) or in ruins, and forts are ruins.
 - In `temperate/roughplains`, `vanilla/cherry_grove`, `tropical/volcanic-plains` and `tropical/volcanoes`, hamlets, towns and castles are ruins. Only [pagoda places](#pagoda-places) are lived in there: the town and the castle in `temperate/roughplains`, all of them in `vanilla/cherry_grove`, the castle and the shrine in the two volcanic biomes.
 
@@ -74,7 +74,7 @@ Distances are in chunks. Each row is counted on its own. Where the ground does n
 | Sea fortresses, in Underworld | 44 | 18 |
 | Buried streets | 46 | 20 |
 | Black towers | 52 | 22 |
-| Shattered gates and giant bones in Frozen, Hot and Terralost | 55 | 24 |
+| Shattered gates in Frozen, Hot and Terralost | 55 | 24 |
 | Hamlets, dark mansions | 56 | 24 |
 | Buried streets in Frozen, Hot and Terralost | 58 | 25 |
 | Bastions, in Underworld | 60 | 25 |
@@ -89,7 +89,7 @@ Distances are in chunks. Each row is counted on its own. Where the ground does n
 
 Large structures also keep clear of each other, whatever their kind. Between the centres of two towns, forts, castles or monasteries lie at least 400 blocks. To a hamlet or a haunted manor it is 250 blocks.
 
-Domed towns count as towns, and in the hot deserts also as walled towns. In Estranged and Swamp, `bone-pit` also takes turns with the crypts.
+Domed towns count as towns, and in the hot deserts also as walled towns. In The Fallen Lands, `fallen-bone-pit` also takes turns with the crypts.
 
 ## Camps
 
@@ -236,7 +236,7 @@ A monastery has a chapel, a dining hall, dormitories, a library and a barn aroun
 
 ## Crooked places
 
-Tall, narrow houses that lean and get wider toward the top, with big lit windows and steep dark roofs whose tips bend over. Between them stand spiral trees, skull lamps, pumpkin fields and iron fences. The walls are grey, purple, green or striped in black and white.
+Tall, narrow houses that lean and get wider toward the top, with big lit windows and steep dark roofs whose tips bend over. Between them stand spiral trees, pumpkin lamps, pumpkin fields and iron fences. The walls are grey, purple, green or striped in black and white.
 
 ![A crooked town with a clock tower beside a river, and a crooked castle with a moat](https://media.volmitsoftware.com/iris-assets/structures/crooked.webp)
 
@@ -245,7 +245,7 @@ Tall, narrow houses that lean and get wider toward the top, with big lit windows
 | `generated/castle/crooked-castle` | A castle of crooked towers with bent hats and spiked battlements around a yard, with a moat where the ground is level enough | Estranged, Forests, Swamp, Terralost |
 | `generated/graveyard/crooked-graveyard` | Rings of graves around a hill with a spiral top, inside iron spikes | Estranged, Swamp, Terralost, dark woods, The Fallen Lands |
 | `generated/hamlet/crooked-hamlet` | A few crooked houses with dead gardens and pumpkin fields, some with a witch hut on stilts | Estranged, Swamp, dark woods |
-| `generated/manor/haunted-manor` | A haunted house behind an iron fence, with tombs, a swing, a dry fountain, thorns and giant skulls | Estranged, Swamp, Terralost, dark woods, The Fallen Lands |
+| `generated/manor/haunted-manor` | A haunted house behind an iron fence, with tombs, a swing, a dry fountain, thorns and pumpkin lamps | Estranged, Swamp, Terralost, dark woods, The Fallen Lands |
 | `generated/town/crooked-town` | A crooked town with a clock tower, an inn, a chapel, a coffin maker and churchyards | Estranged, Forests, Swamp |
 
 No villagers live here. Witches and vindicators do, with an evoker as the master of the larger places, and undead in the cellars.
@@ -319,7 +319,7 @@ These stand alone. A snow house and a bog hut have rooms to walk through, and so
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
-| `generated/snow-house/snow-house` | A snow house in the shape of a bear, a drift, a swirl, whale ribs, ice crystals or a group of domes. Its cellar is a laboratory with captives, a larder or a cave | Frozen, `magnetics/frozen`, `terralost/alpine-grove`, `tundra/frosted-peaks`, `tundra/frosted-peaks-extended` |
+| `generated/snow-house/snow-house` | A snow house in the shape of a bear, a drift, a swirl, ice crystals or a group of domes. Its cellar is a laboratory with captives, a larder or a cave | Frozen, `magnetics/frozen`, `terralost/alpine-grove`, `tundra/frosted-peaks`, `tundra/frosted-peaks-extended` |
 | `generated/bog-hut/bog-hut` | A witch's hut on chicken legs or tangled roots, or in a stump, an old boat, a turtle shell or a kettle. It can stand in shallow water | Swamp, The Fallen Lands, `estranged/mistveil-swamp`, `estranged/stiltroot-shallows`, `estranged/taxodium`, `estranged/weeping-mire` |
 | `generated/well/desert-well` | A well of sandstone: a roofed well, a stepwell, a tree well, a wind pump or a giant mouth of stone | Hot, `terralost/ancient-sands` |
 | `generated/well/red-desert-well` | The same of red sandstone and terracotta | `hot/desert-dunes-red`, mesa biomes, `vanilla/wooded_badlands` |
@@ -328,10 +328,7 @@ These stand alone. A snow house and a bog hut have rooms to walk through, and so
 | `generated/shattered-gate/sand-shattered-gate` | The same in sandstone | Hot |
 | `generated/shattered-gate/frozen-shattered-gate` | The same in pale, frosted stone | Frozen, Tundra |
 | `generated/shattered-gate/dark-shattered-gate` | The same in dark stone | Estranged, Magnetics, Mushroom, Prismatics |
-| `generated/fossil/mossy-bones` | The weathered bones of a serpent, a mammoth, a giant, a dragon or a whale, up to 80 blocks long, with ribs to walk through and an old dig beside them | Forests, Swamp, Temperate, Terralost, Tropical, The Fallen Lands |
-| `generated/fossil/dry-bones` | The same in dry ground | Hot |
-| `generated/fossil/frozen-bones` | The same in snow | Frozen, Tundra |
-| `generated/fossil/dark-bones` | The same in dark stone | Estranged, Magnetics, Mushroom, Prismatics |
+| `generated/fossil/mossy-bones` | The weathered bones of a serpent, a mammoth, a giant, a dragon or a whale, up to 80 blocks long, with ribs to walk through and an old dig beside them | The Fallen Lands |
 | `generated/buried-street/clay-street` | The tips of leaning towers above the ground, and 9 to 11 blocks below them a street of clay houses with gravel to brush | Forests, Hot, Temperate, Terralost |
 | `generated/buried-street/mossy-street` | The same in mossy stone | Estranged, Forests, Terralost, Tropical |
 | `generated/buried-street/slate-street` | The same in slate | Estranged, Frozen, Tundra |
@@ -340,7 +337,7 @@ These stand alone. A snow house and a bog hut have rooms to walk through, and so
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
-| `generated/buried-cache/warm-shore-cache` | A mark such as a great skull, tentacles, a giant anchor or a pointing hand, with a chest buried under it | Beaches of Hot, mesa, savanna and Tropical |
+| `generated/buried-cache/warm-shore-cache` | A mark such as tentacles, a giant anchor, an overturned boat or idols, with a chest buried under it | Beaches of Hot, mesa, savanna and Tropical |
 | `generated/buried-cache/mild-shore-cache` | The same on mild shores | Beaches of Mushroom, Swamp and Temperate, `ocean/shore/beach` |
 | `generated/buried-cache/cold-shore-cache` | The same on cold shores | Beaches of Frozen and Tundra |
 | `generated/shipwreck/stranded-cog` | A wrecked merchant ship with a hold, a cabin and torn sails | Every beach except those of Swamp and `ocean/shore/beach` |
@@ -351,15 +348,26 @@ These stand alone. A snow house and a bog hut have rooms to walk through, and so
 
 ## Raider outposts and dark mansions
 
-An outpost is a crooked raider tower with tents, cages and totems around it. Pillagers and their captain hold it, and some of the cages have captives in them. A dark mansion has a cellar, three floors, a loft and tower rooms, with secret rooms behind panels. Hedge beasts, a fountain, family graves and a coach house stand in its park. Vindicators, evokers and an illusioner live there.
+An outpost is a raider tower with a camp around it, held by pillagers and their captain. The tower is about 50 blocks high, with beds, chests and workplaces on its floors and a lookout near the top. There are six kinds of tower:
+
+- Crooked floors that jut out one over the other, under a sagging roof with a chimney
+- Huts around the trunk of a huge dead tree, with a cage hanging from a branch
+- A stone tower and a timber tower that hold up one sagging roof
+- An old round keep with huts on its sides and a striped cloth roof
+- A timber tower under a crane that holds up a basket of fire
+- The hull of a ship that stands on its end
+
+Every camp has war tents, a tent for the captain, stores, one or two cages and one or two totems. Some also have a shooting ground, war engines or a pen with a ravager. The cages hold iron golems, allays or villagers. A totem is striped cloth on a pole, a post hung with lanterns and barrels, or a basket of fire on stakes. The plains, taiga and snow outposts lie inside a palisade with watch posts and a gate. The savanna and desert outposts are a ring inside a fence.
+
+A dark mansion has a cellar, three floors, a loft and tower rooms, with secret rooms behind panels. Hedge beasts, a fountain, family graves and a coach house stand in its park. Vindicators, evokers and an illusioner live there.
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
-| `generated/outpost/plains-outpost` | An outpost of cobblestone and spruce | Estranged, Forests, Temperate |
-| `generated/outpost/taiga-outpost` | An outpost of spruce, dark oak and mossy cobblestone | Estranged, Forests, Terralost, Tundra |
-| `generated/outpost/snow-outpost` | An outpost of deepslate and spruce | Frozen, Tundra |
-| `generated/outpost/savanna-outpost` | An outpost of mud and acacia | Hot, outside the deserts |
-| `generated/outpost/desert-outpost` | An outpost of sandstone | Hot deserts without `hot/mountain-cliffs`, mesa biomes, `terralost/ancient-sands` |
+| `generated/outpost/plains-outpost` | An outpost of cobblestone, dark oak and spruce with red and grey cloth | Estranged, Forests, Temperate |
+| `generated/outpost/taiga-outpost` | An outpost of mossy cobblestone, spruce and dark oak with green and brown cloth | Estranged, Forests, Terralost, Tundra |
+| `generated/outpost/snow-outpost` | An outpost of deepslate, spruce and dark oak with snowy roofs and light blue and white cloth | Frozen, Tundra |
+| `generated/outpost/savanna-outpost` | An outpost of mud bricks and acacia with thatched roofs and yellow and orange cloth | Hot, outside the deserts |
+| `generated/outpost/desert-outpost` | An outpost of sandstone and jungle wood with terracotta roofs and orange and white cloth | Hot deserts without `hot/mountain-cliffs`, mesa biomes, `terralost/ancient-sands` |
 | `generated/mansion/wine-mansion` | A mansion of dark oak with wine red hangings | Estranged, Forests, Swamp, Terralost, `mountain/pale-oak-highlands`, `temperate/pale-denmyre`, `temperate/pale-oak-forest` |
 | `generated/mansion/moss-mansion` | A mansion of spruce, overgrown with moss | Estranged, Forests, Swamp, Terralost, `mountain/pale-oak-highlands`, `temperate/pale-denmyre`, `temperate/pale-oak-forest`, The Fallen Lands |
 | `generated/mansion/ash-mansion` | A mansion of dark oak and ashen stone | Estranged, Forests, Swamp, Terralost, `mountain/pale-oak-highlands`, `temperate/pale-denmyre`, `temperate/pale-oak-forest` |
@@ -423,7 +431,7 @@ The styles with a look of their own keep their shapes:
 | `domed` | Red nether bricks, quartz or blackstone, with domes of the same, copper bulbs and soul lanterns | Piglins, striders, blazes and magma cubes |
 | `pagoda` | Quartz between crimson, nether brick or blackstone posts, under roofs of warped planks, blackstone bricks or crimson planks | Piglins, hoglins and striders, with piglin brutes and wither skeletons as guards |
 
-The small places, outposts, mansions, pyramids and deep places are built of nether bricks, blackstone, basalt, quartz, and crimson or warped wood. The seas are lava, so wrecks, ruins and palaces stand on basalt reefs at its surface.
+The small places, outposts, mansions, pyramids and deep places are built of nether bricks, blackstone, basalt, quartz, and crimson or warped wood. The seas are lava, so wrecks, ruins and palaces stand on basalt reefs at its surface. Piglins and a piglin brute hold the outposts, with a hoglin in the pen and striders in the cages in place of the golems.
 
 In the other dungeons, lava fills the canals and pools. `ice-vault` is white quartz, `dwarven-hall`, `old-prison` and `crystal-vault` are blackstone, and `goblin-den` and `spore-burrow` run through netherrack. Blazes guard the crystal vault, and magma cubes the spider nest and the deep mine. In `goblin-den` the goblins are piglins, and piglin brutes lead them. In the rest, expect skeletons, wither skeletons and zombified piglins.
 
@@ -433,7 +441,7 @@ These stand only in Underworld.
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
-| `generated/fortress/rift-fortress` | A fortress of nether bricks: keeps, bridges, watchtowers, blaze platforms and wart gardens | Every region except Frozen, Magnetics, Prismatics and The Fallen Lands |
+| `generated/fortress/rift-fortress` | A fortress of nether bricks: keeps, bridges, watchtowers, blaze platforms and wart gardens | Every region except Frozen, Magnetics and Prismatics |
 | `generated/fortress/gilded-fortress` | The same with gilded blackstone | Hot, Tropical |
 | `generated/fortress/pale-fortress` | The same with bone and diorite | Frozen, Tundra |
 | `generated/fortress/warped-fortress` | The same with warped wood | Mushroom |
@@ -441,8 +449,8 @@ These stand only in Underworld.
 | `generated/fortress/pale-sea-fortress` | The same with bone and diorite | `frozen/sea/ocean`, `tundra/sea/lake` |
 | `generated/bastion/gold-bastion` | A piglin bastion with a hall, a forge, a hoglin stable and a treasure room over lava | Hot, Temperate, Tropical, Tundra |
 | `generated/bastion/crimson-bastion` | The same with crimson wood | Forests, Hot, Mushroom, Tropical |
-| `generated/bastion/ruined-bastion` | A bastion in ruins | Estranged, Frozen, Swamp, Temperate, Terralost, Tundra |
-| `generated/bastion/war-camp` | A camp of piglins with hoglins | Estranged, Forests, Mushroom, Swamp, Temperate, Tropical |
+| `generated/bastion/ruined-bastion` | A bastion in ruins | Estranged, Frozen, Swamp, Temperate, Terralost, Tundra, The Fallen Lands |
+| `generated/bastion/war-camp` | A camp of piglins with hoglins | Estranged, Forests, Mushroom, Swamp, Temperate, Tropical, The Fallen Lands |
 
 Blazes, wither skeletons and magma cubes hold the fortresses, and piglins, piglin brutes and hoglins the bastions. A land fortress needs about 105 by 105 blocks of dry ground without caves.
 
@@ -475,7 +483,7 @@ Watch for pressure plates and tripwires in `clay-army-tomb`, `desert-dungeon`, `
 
 | Key | Levels | What you find | Mobs | Where |
 |-----|--------|---------------|------|-------|
-| `generated/dungeon/bone-pit` | 1 | A gaping beast skull leads to a hall of ribs, crypts of skulls and a bone chapel | Bogged from spawners | Estranged, Hot, Swamp, The Fallen Lands |
+| `generated/dungeon/fallen-bone-pit` | 1 | A gaping beast skull leads down to a hall of ribs, crypts of skulls and a bone chapel | Bogged from spawners | The Fallen Lands |
 | `generated/dungeon/clay-army-tomb` | 1 | A burial mound over ranks of clay soldiers, a hall of chariots, a map with rivers of quicksilver and the hall of the Clay Emperor | Husks, parched, the Clay Emperor | Tropical |
 | `generated/dungeon/crystal-vault` | 1 | A broken dome or a crystal cleft leads to calcite rooms with amethyst, an observatory, a wizard's workshop and a giant crystal heart | Witches from spawners | Magnetics, Prismatics, Terralost |
 | `generated/dungeon/desert-dungeon` | 3 | Stairs in open ground lead down to sandstone rooms and halls | Skeletons and zombies from spawners | Hot |
@@ -500,7 +508,7 @@ Watch for pressure plates and tripwires in `clay-army-tomb`, `desert-dungeon`, `
 | Key | What you find | Where |
 |-----|---------------|-------|
 | `generated/proving-halls/copper-proving-halls` | Halls of tuff and copper with trial spawners, vaults and breezes behind gates | Estranged, Forests, Magnetics, Prismatics, Temperate, Terralost |
-| `generated/proving-halls/overgrown-proving-halls` | The same of mossy stone bricks | Forests, Mushroom, Prismatics, Swamp, Temperate, Tropical |
+| `generated/proving-halls/overgrown-proving-halls` | The same of mossy stone bricks | Forests, Mushroom, Prismatics, Swamp, Temperate, Tropical, The Fallen Lands |
 | `generated/proving-halls/sunken-proving-halls` | The same of sandstone | Hot |
 | `generated/proving-halls/frosted-proving-halls` | The same of pale stone | Frozen, Tundra |
 | `generated/lost-mine/lost-mine` | An abandoned mine with an old adit as its way in, a crooked camp, a trestle over a chasm, a spider gallery and a geode at the end | Estranged, Forests, Prismatics, Temperate, Terralost, Tropical |
@@ -516,7 +524,7 @@ Watch for pressure plates and tripwires in `clay-army-tomb`, `desert-dungeon`, `
 | `generated/silent-city/silent-city` | A city of deepslate between Y -222 and -200 that opens into caves, with sculk sensors, shriekers and chests | Every region |
 | `generated/silent-city/ashen-silent-city` | The same in tuff and pale oak | Every region except The Fallen Lands |
 
-The end portal of a buried keep lacks most of its eyes. Fill the frames with eyes of ender to open it. An eye that you throw still flies to the nearest vanilla stronghold.
+The end portal of a buried keep lacks most of its eyes. Fill the frames with eyes of ender to open it. An eye that you throw flies to the nearest buried keep.
 
 ## In the sea
 
@@ -529,7 +537,7 @@ Wrecks, ruins and palaces under the sea are [procedural objects](/iris/17-proced
 | `procedural/shipwrecks/sunken-longship` | A sunken longship | Cold seas |
 | `procedural/sunken-ruins/warm-town`, `warm-hamlet` | A drowned town or hamlet of sandstone with a temple, a villa, a lighthouse and sand to brush | Warm seas |
 | `procedural/sunken-ruins/cold-town`, `cold-hamlet` | A drowned town or hamlet of stone with gabled houses, a leaning tower, a hall and gravel to brush | Mild and cold seas |
-| `procedural/sunken-palace/palace` | A palace of prismarine about 78 blocks wide. It has a flooded great hall over a gold vault, a dry throne room, a treasury, a sponge hall and four towers, with guardians and elder guardians | `ocean/dark-depth-ocean`, `ocean/deep`, `ocean/rich-oceans`, `temperate/sea/ocean-deep`, `vanilla/deep_cold_ocean` |
+| `procedural/sunken-palace/palace` | A palace of prismarine about 78 blocks wide. It has a flooded great hall over a gold vault, a dry throne room, a treasury, a sponge hall and four towers, with guardians and elder guardians | `ocean/dark-depth-ocean`, `vanilla/deep_cold_ocean` |
 
 ## Mines
 
@@ -552,7 +560,7 @@ A mine is a mine head over a shaft. A ladder leads down to timbered tunnels with
 
 ## The structures of the game
 
-Both packs also leave the structures of the game itself on. Many of them have a counterpart in the pack:
+Of the structures of the game itself, Overworld keeps only the abandoned camps, and Underworld keeps none. [What the built-in packs keep](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep) shows how to turn the others on. Many of them have a counterpart in the pack:
 
 | Structure of the game | In the packs |
 |-----------------------|--------------|
@@ -574,7 +582,7 @@ Both packs also leave the structures of the game itself on. Many of them have a 
 | Nether fortress, bastion remnant | Fortresses, bastions |
 | End city | Black towers in Underworld |
 
-Some things work only with the structures of the game: eyes of ender, explorer and treasure maps, dolphins, `/locate`, and the advancements for entering them. To turn one off, see [Native structures and datapacks](/iris/22-native-structures-datapacks).
+Eyes of ender, explorer and treasure maps, dolphins and `/locate structure` find a structure of the pack that [stands in for](/iris/22-native-structures-datapacks#lead-eyes-of-ender-and-maps-to-your-own-structures) the one they look for. The advancements for entering a structure work only with the one of the game.
 
 To change what a structure looks like or where it appears, fork the pack first, see [27 - Configuring Overworld](/iris/27-example-configuring-overworld).
 

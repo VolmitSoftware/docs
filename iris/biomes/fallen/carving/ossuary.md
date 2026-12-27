@@ -2,7 +2,7 @@
 title: "Ossuary: Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/carving/ossuary"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-25T00:00:00.000Z
 
 `fallen/carving/ossuary` is a direct cave root in the Overworld and Underworld packs. Only The Fallen Lands select it.
 
-A quieter cave of grey stone and pale moss. Stone skulls lie on the floor, alone or in heaps, between rib cages, jaws and arches made of a spine. A few candles burn beside them.
+A quieter cave of grey stone and pale moss. Stone skulls lie on the floor, alone or in heaps, between rib cages, jaws and arches made of a spine. A few candles stand beside them. They are not lit.
 
 ## Named caves
 

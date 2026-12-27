@@ -2,7 +2,7 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -78,9 +78,7 @@ How often you meet a room follows from the share. With **Pillar halls** each hal
 
 | **Region caves** with **Pillar halls** | **Region caves** with **Winding passages** | **Region caves** with **Noise network** |
 |---|---|---|
-| ![Round halls with solid rock between them, crossed by one winding tunnel with water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-halls.webp) | ![A dense net of tunnels with one wider tunnel that holds water](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-passages.webp) | ![A layer of rock full of holes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-noise.webp) |
-
-All three pictures hold the same winding tunnel with blue water in it. It is a river that runs into the ground and ends in a hall far below. The rivers of the [Water](/iris/studio/35-wizard-water) step make such tunnels, whatever the cave layout is.
+| ![Round halls with solid rock between them](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-halls.webp) | ![A dense net of tunnels](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-passages.webp) | ![A layer of rock full of holes](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-region-noise.webp) |
 
 ![The land of the Standard Overworld with openings in its cut sides](https://media.volmitsoftware.com/iris-assets/studio/wizard2/caves-terrain.webp)
 
@@ -115,17 +113,15 @@ The line below each name shows between which heights the room lies and in which 
 | **Upside down garden** | A clay floor under moss and curtains of glow berries | Redwood foothills, Willow floodplain, Bamboo headwaters, Coral keys, Giant mushroom beds |
 | **Fallen colossus** | A broken column of mossy stone that connects two banks. You can walk under it | Redwood foothills, Willow floodplain, Bamboo headwaters, Coral keys, Giant mushroom beds |
 | **Closing jaws** | A low passage between dripstone teeth that opens into a high room | Redwood foothills |
-| **Last oasis** | A low sandstone channel that opens to a pool with moss, roots and palms | Oasis country |
-| **Under the gills** | Broad mushroom caps on tall stems, with glowing shroomlights at their feet | Giant mushroom beds. In the Underworld, Warped canopy |
+| **Last oasis** | A low sandstone channel that opens to a pool with moss, roots and palms. In the Underworld the pool holds lava | Oasis country. In the Underworld, Emberbark wastes |
+| **Under the gills** | Broad mushroom caps on tall stems | Giant mushroom beds. In the Underworld, Warped canopy |
 | **Hollow geode** | A narrow breach into a large round shell with amethyst clusters | Amethyst terraces, Bloomspire groves |
 | **Compass chamber** | Slanted basalt ridges that all point at a knot of obsidian | Magnetic badlands, Windcut spires |
-| **Root arches** | Slanted mossy arches across a winding channel | Bamboo headwaters |
-| **Basalt run** | A steep basalt gorge with water, or lava in the Underworld, and a dry path beside it | Cinder highlands. In the Underworld, Basalt rift |
-| **Lava lamp tubes** | A long tube of basalt with lava | Warped canopy |
-| **Ember vaults** | A domed room of blackstone | Emberbark wastes |
-| **Ember arches** | Basalt arches with magma | Emberbark wastes |
+| **Sulfur colonnades** | A hall of pillars around a basin of water, or of lava in the Underworld | Cinder highlands. In the Underworld, Basalt rift |
+| **Broken stair** | A deep hall with ledges on both walls, each at another height | Warped canopy |
+| **Split book** | Three low, folded passages above one another, joined by slanting cuts | Basalt rift |
 
-The last three belong to the Underworld.
+The last two belong to the Underworld.
 
 ## Every setting of the step
 

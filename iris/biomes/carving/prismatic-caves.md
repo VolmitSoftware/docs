@@ -2,7 +2,7 @@
 title: "Prismatic Caves"
 description: "Paired atlas entry for the 16 direct prismatic cave roots"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -18,11 +18,11 @@ The `shapes/prismatic/silver-geodes` shape has 27 × 22 block chambers. Its colu
 
 ## Prismatic galleries
 
-Use `/iris goto cave drowned-windows` to visit the blue gallery. Add `type=feature` to select a particular gallery. Substitute the ID from this table for a different color. Each layout uses the corresponding child biome for its secondary areas.
+Use `/iris goto cave prismatic-light-blue` to visit the light blue gallery. Add `type=feature` to select a particular gallery. Substitute the ID from this table for a different color. Each layout uses the corresponding child biome for its secondary areas.
 
 | Feature ID | Layout | Shape |
 |---|---|---|
-| `drowned-windows` | `WINDOWS` | Look through high windows from the dry gallery. In Overworld, swim beneath the second divider into an air pocket. Underworld separates lava pools and lowers part of the dry path. |
+| `drowned-windows` (Underworld) | `WINDOWS` | Look through high windows from the dry gallery. The windows separate lava pools, and part of the dry path lies lower. |
 | `prismatic-black` | `SPIRES` | Broken spires rise from the floor. The child adds descending teeth that interlock with them. |
 | `prismatic-brown` | `SEDIMENT` | Long sediment beds fold over one another. The child divides the lower passages with narrow ribs. |
 | `prismatic-cyan` | `FLUTES` | Vertical tubes open into ring passages at successive heights. |
@@ -32,11 +32,11 @@ Use `/iris goto cave drowned-windows` to visit the blue gallery. Add `type=featu
 | `prismatic-light-gray` | `FOLDS` | Wavy folds line the gallery. Small rounded pockets break up the folds in the child. |
 | `prismatic-lime` | `CHUTES` | Sloping channels descend into a central bowl. Thin fins separate the winding lanes at the bottom. |
 | `prismatic-magenta` | `VAULTS` | Tall rounded vaults open into small raised side pockets. |
-| `prismatic-orange` | `VEINS` | Branching fissures follow a vein of shroomlight. Narrow vents rise above the forks. |
+| `prismatic-orange` | `WAVE` | A curved slab rises from the floor and curls back overhead. You can walk under it and on top of it. |
 | `prismatic-pink` | `PETALS` | Overlapping domes meet at low waists. Side alcoves fan out in the child. |
 | `prismatic-purple` | `ORGAN` | Upright pipes rise on one side of the gallery and uneven pendants hang opposite them. |
-| `prismatic-red` | `GORGE` | A steep gorge bends around exposed cuts. Small bays widen the winding route. |
-| `prismatic-white` | `WELLS` | Pale shafts narrow towards shroomlight ceilings above a chain of low connected rooms. |
+| `prismatic-red` | `BROKEN_STAIR` | Ledges stick out from both walls above a deep floor, with gaps along the walls. |
+| `prismatic-white` | `WELLS` | Pale shafts narrow upward above a chain of low connected rooms. |
 | `prismatic-yellow` | `HONEYCOMB` | Vaulted courts open through low doorways. A honeycomb of small chambers perforates one wall. |
 
 ## Named caves
@@ -152,22 +152,22 @@ No member declares a surface generator band. The selected root paints the cave v
 
 | Direct key | Overworld primary palette | Underworld primary palette | Child-only key |
 |------------|---------------------------|----------------------------|----------------|
-| `carving/prismatic-black` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:black_concrete_powder`, `minecraft:basalt`, `minecraft:black_wool`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:basalt`, `minecraft:obsidian`, `minecraft:crying_obsidian` | `carving/prismatic-black-child` |
-| `carving/prismatic-blue` | `minecraft:blue_terracotta`, `minecraft:blue_concrete_powder`, `minecraft:blue_glazed_terracotta`, `minecraft:packed_ice`, `minecraft:blue_wool`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:crying_obsidian`, `minecraft:soul_soil` | `carving/prismatic-blue-child` |
+| `carving/prismatic-black` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:black_concrete_powder`, `minecraft:basalt`, `minecraft:black_wool`, `minecraft:obsidian` | `minecraft:blackstone`, `minecraft:polished_blackstone`, `minecraft:basalt`, `minecraft:obsidian` | `carving/prismatic-black-child` |
+| `carving/prismatic-blue` | `minecraft:blue_terracotta`, `minecraft:blue_concrete_powder`, `minecraft:blue_glazed_terracotta`, `minecraft:packed_ice`, `minecraft:blue_wool`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:soul_soil` | `carving/prismatic-blue-child` |
 | `carving/prismatic-brown` | `minecraft:packed_mud`, `minecraft:mud_bricks`, `minecraft:rooted_dirt`, `minecraft:brown_concrete_powder`, `minecraft:clay`, `minecraft:brown_wool` | `minecraft:soul_soil`, `minecraft:nether_bricks` | `carving/prismatic-brown-child` |
 | `carving/prismatic-cyan` | `minecraft:prismarine`, `minecraft:dark_prismarine`, `minecraft:cyan_concrete_powder`, `minecraft:prismarine_bricks`, `minecraft:cyan_wool`, `minecraft:cyan_terracotta` | `minecraft:quartz_bricks`, `minecraft:warped_nylium` | `carving/prismatic-cyan-child` |
 | `carving/prismatic-gray` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:gray_concrete_powder`, `minecraft:tuff`, `minecraft:gray_wool`, `minecraft:smooth_basalt` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:polished_blackstone`, `minecraft:smooth_basalt` | `carving/prismatic-gray-child` |
-| `carving/prismatic-green` | `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:green_concrete_powder`, `minecraft:rooted_dirt`, `minecraft:green_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-green-child` |
+| `carving/prismatic-green` | `minecraft:moss_block`, `minecraft:green_terracotta`, `minecraft:green_concrete_powder`, `minecraft:rooted_dirt`, `minecraft:green_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil` | `carving/prismatic-green-child` |
 | `carving/prismatic-light-blue` | `minecraft:light_blue_concrete_powder`, `minecraft:packed_ice`, `minecraft:snow_block`, `minecraft:light_blue_wool`, `minecraft:blue_ice` | `minecraft:warped_wart_block`, `minecraft:soul_soil` | `carving/prismatic-light-blue-child` |
 | `carving/prismatic-light-gray` | `minecraft:calcite`, `minecraft:light_gray_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:bone_block`, `minecraft:light_gray_wool` | `minecraft:basalt`, `minecraft:quartz_bricks`, `minecraft:smooth_basalt`, `minecraft:bone_block` | `carving/prismatic-light-gray-child` |
-| `carving/prismatic-lime` | `minecraft:moss_block`, `minecraft:lime_concrete_powder`, `minecraft:lime_terracotta`, `minecraft:rooted_dirt`, `minecraft:lime_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil`, `minecraft:magma_block` | `carving/prismatic-lime-child` |
-| `carving/prismatic-magenta` | `minecraft:magenta_terracotta`, `minecraft:purpur_pillar`, `minecraft:magenta_concrete_powder`, `minecraft:magenta_wool`, `minecraft:purpur_block`, `minecraft:crying_obsidian` | `minecraft:nether_wart_block`, `minecraft:polished_basalt`, `minecraft:crying_obsidian` | `carving/prismatic-magenta-child` |
-| `carving/prismatic-orange` | `minecraft:orange_terracotta`, `minecraft:orange_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:red_sandstone`, `minecraft:orange_wool`, `minecraft:smooth_red_sandstone`, `minecraft:terracotta` | `minecraft:magma_block`, `minecraft:blackstone` | `carving/prismatic-orange-child` |
+| `carving/prismatic-lime` | `minecraft:moss_block`, `minecraft:lime_concrete_powder`, `minecraft:lime_terracotta`, `minecraft:rooted_dirt`, `minecraft:lime_wool` | `minecraft:warped_wart_block`, `minecraft:warped_nylium`, `minecraft:soul_soil` | `carving/prismatic-lime-child` |
+| `carving/prismatic-magenta` | `minecraft:magenta_terracotta`, `minecraft:purpur_pillar`, `minecraft:magenta_concrete_powder`, `minecraft:magenta_wool`, `minecraft:purpur_block` | `minecraft:nether_wart_block`, `minecraft:polished_basalt`, `minecraft:magenta_terracotta` | `carving/prismatic-magenta-child` |
+| `carving/prismatic-orange` | `minecraft:orange_terracotta`, `minecraft:orange_concrete_powder`, `minecraft:smooth_sandstone`, `minecraft:red_sandstone`, `minecraft:orange_wool`, `minecraft:smooth_red_sandstone`, `minecraft:terracotta` | `minecraft:orange_terracotta`, `minecraft:red_sandstone`, `minecraft:blackstone` | `carving/prismatic-orange-child` |
 | `carving/prismatic-pink` | `minecraft:pink_terracotta`, `minecraft:white_terracotta`, `minecraft:pink_concrete_powder`, `minecraft:pink_wool` | `minecraft:crimson_nylium` | `carving/prismatic-pink-child` |
-| `carving/prismatic-purple` | `minecraft:purple_terracotta`, `minecraft:magenta_terracotta`, `minecraft:purple_concrete_powder`, `minecraft:obsidian`, `minecraft:purple_wool`, `minecraft:crying_obsidian` | `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:obsidian` | `carving/prismatic-purple-child` |
-| `carving/prismatic-red` | `minecraft:red_terracotta`, `minecraft:red_concrete_powder`, `minecraft:magma_block`, `minecraft:red_wool`, `minecraft:nether_bricks`, `minecraft:netherrack` | `minecraft:nether_bricks`, `minecraft:magma_block`, `minecraft:netherrack` | `carving/prismatic-red-child` |
+| `carving/prismatic-purple` | `minecraft:purple_terracotta`, `minecraft:magenta_terracotta`, `minecraft:purple_concrete_powder`, `minecraft:obsidian`, `minecraft:purple_wool` | `minecraft:obsidian`, `minecraft:amethyst_block` | `carving/prismatic-purple-child` |
+| `carving/prismatic-red` | `minecraft:red_terracotta`, `minecraft:red_concrete_powder`, `minecraft:red_wool`, `minecraft:nether_bricks`, `minecraft:netherrack` | `minecraft:nether_bricks`, `minecraft:netherrack` | `carving/prismatic-red-child` |
 | `carving/prismatic-white` | `minecraft:calcite`, `minecraft:white_concrete_powder`, `minecraft:diorite`, `minecraft:snow_block`, `minecraft:white_wool`, `minecraft:smooth_sandstone` | `minecraft:basalt`, `minecraft:polished_basalt`, `minecraft:soul_soil`, `minecraft:smooth_basalt` | `carving/prismatic-white-child` |
-| `carving/prismatic-yellow` | `minecraft:yellow_terracotta`, `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:yellow_concrete_powder`, `minecraft:yellow_wool` | `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` | `carving/prismatic-yellow-child` |
+| `carving/prismatic-yellow` | `minecraft:yellow_terracotta`, `minecraft:sandstone`, `minecraft:smooth_sandstone`, `minecraft:yellow_concrete_powder`, `minecraft:yellow_wool` | `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:yellow_terracotta` | `carving/prismatic-yellow-child` |
 
 ## Colors
 
@@ -248,7 +248,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |---|---|---|
 | `carving/prismatic-black`, `carving/prismatic-black-child` | Rocks | `procedural/rocks/prismatic/black-spikes`, `procedural/rocks/prismatic/black-rubble` |
 |  | Crystals | `procedural/crystals/prismatic/black-shards`, `procedural/crystals/prismatic/black-prisms` |
-|  | Remains | `procedural/remains/charred-spine` |
 | `carving/prismatic-blue`, `carving/prismatic-blue-child` | Rocks | `procedural/rocks/prismatic/blue-rubble` |
 |  | Crystals | `procedural/crystals/prismatic/blue-prisms`, `procedural/crystals/prismatic/blue-shards` |
 | `carving/prismatic-brown`, `carving/prismatic-brown-child` | Undergrowth | `procedural/undergrowth/cave/fungus-stump` |

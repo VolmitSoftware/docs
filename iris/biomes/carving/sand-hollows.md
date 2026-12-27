@@ -2,7 +2,7 @@
 title: "Sunken Oasis Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sand-hollows"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -46,6 +46,7 @@ Both packs use the same [regional cave weights](/iris/12-regions). Each weight s
 
 | Region | Cave key | Weight | Total in region |
 |---|---|---:|---:|
+| `hot` | `carving/sand-hollows` | 550 | 2750 |
 | `tropical` | `carving/sand-hollows` | 300 | 2750 |
 
 ## Terrain and generator
@@ -62,7 +63,7 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_stem`, `minecraft:soul_fire`. Registered biome: `underworld:underworld_carving_sand_hollows_08e8740e`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack`, `minecraft:basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_stem`. Registered biome: `underworld:underworld_carving_sand_hollows_08e8740e`.
 
 ## Colors
 

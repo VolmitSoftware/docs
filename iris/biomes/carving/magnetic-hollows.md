@@ -2,7 +2,7 @@
 title: "Magnetic Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/magnetic-hollows"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,7 +14,7 @@ The noise profiles in this family disable standalone cave aquifers. Overworld ca
 
 ## Compass Chamber
 
-Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and shroomlight in Underworld.
+Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and polished basalt in Underworld.
 
 Use `/iris goto cave compass-chamber` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `COMPASS` within world Y `-154..-30`. Its secondary passages use `carving/magnetic-hollows-child`. The structural block is `minecraft:polished_basalt` in Overworld and `minecraft:obsidian` in Underworld.
 
@@ -58,7 +58,7 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:crying_obsidian`, `minecraft:glowstone`, `minecraft:netherrack`, `minecraft:soul_soil`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Registered biome: `underworld:underworld_carving_magnetic_hollows`.
+Derivative `minecraft:basalt_deltas`; vanilla derivative `minecraft:basalt_deltas`. Primary cave palette: `minecraft:smooth_basalt`, `minecraft:basalt`, `minecraft:blackstone`, `minecraft:obsidian`, `minecraft:amethyst_block`, `minecraft:netherrack`, `minecraft:soul_soil`. Registered biome: `underworld:underworld_carving_magnetic_hollows`.
 
 ## Colors
 

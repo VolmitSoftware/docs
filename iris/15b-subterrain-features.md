@@ -2,7 +2,7 @@
 title: "Authored Subterrain Features"
 description: "Configure bounded faults, cenotes, lava tubes and galleries with underground biomes and retained fluids"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-04T12:39:17.121Z
@@ -67,13 +67,13 @@ The shelf has a narrow approach, an open sightline and a dry bank. Use `length` 
 | `BROKEN_STAIR` | Ledges project from alternating walls at different heights. Gaps at the back lead to narrow bypasses above the deep floor. |
 | `FALLEN_COLUMN` | A sloping broken column connects two banks. Pass underneath or cross on top. |
 | `OASIS` | A low sandstone channel opens into a shaded basin. The Overworld child concentrates moss, roots and palms around the water. |
-| `GILLS` | Flared stems support broad caps. The child adds curved ribs between the stems, with shroomlights near their bases. |
-| `GEODE` | Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and a crying obsidian core. |
+| `GILLS` | Flared stems support broad caps. The child adds curved ribs between the stems. |
+| `GEODE` | Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and an obsidian core. |
 | `RIMSTONE` | Seven separately sealed bowls descend beside a raised bank. Each curved rim divides two fluid levels. |
 | `WAVE` | A curved slab rises from the floor and curls back overhead. Follow the ramp or pass beneath it and look up through the cracks. |
 | `JAWS` | Opposing teeth crowd the sides of a low passage that opens into a high chamber with shorter formations. |
-| `COMPASS` | Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and shroomlight in Underworld. |
-| `WINDOWS` | Look through high windows from the dry gallery. In Overworld, swim beneath the second divider into an air pocket. Underworld separates lava pools and lowers part of the dry path. |
+| `COMPASS` | Slanted mineral ridges point at a suspended knot. The central formation is obsidian in Overworld and polished basalt in Underworld. |
+| `WINDOWS` | A wall with high windows stands between a dry walk and the rest of the room. With fluid, it separates the pools. |
 | `SPIRES` | Broken spires rise from the floor. The child adds descending teeth that interlock with them. |
 | `SEDIMENT` | Long sediment beds fold over one another. The child divides the lower passages with narrow ribs. |
 | `FLUTES` | Vertical tubes open into ring passages at successive heights. |
@@ -83,11 +83,11 @@ The shelf has a narrow approach, an open sightline and a dry bank. Use `length` 
 | `FOLDS` | Wavy folds line the gallery. Small rounded pockets break up the folds in the child. |
 | `CHUTES` | Sloping channels descend into a central bowl. Thin fins separate the winding lanes at the bottom. |
 | `VAULTS` | Tall rounded vaults open into small raised side pockets. |
-| `VEINS` | Branching fissures follow a vein of shroomlight. Narrow vents rise above the forks. |
+| `VEINS` | Narrow fissures branch off a winding passage. Vents rise above the forks. |
 | `PETALS` | Overlapping domes meet at low waists. Side alcoves fan out in the child. |
 | `ORGAN` | Upright pipes rise on one side of the gallery and uneven pendants hang opposite them. |
 | `GORGE` | A steep gorge bends around exposed cuts. Small bays widen the winding route. In wet gorges a continuous dry bank follows the channel. |
-| `WELLS` | Pale shafts narrow towards shroomlight ceilings above a chain of low connected rooms. |
+| `WELLS` | Pale shafts narrow upward above a chain of low connected rooms. |
 | `HONEYCOMB` | Vaulted courts open through low doorways. A honeycomb of small chambers perforates one wall. |
 
 ## Dimension configuration
@@ -359,7 +359,7 @@ The cenote example enables both custom native glow-squid spawning and an Iris gl
 
 ## Find an authored underground room
 
-Use `/iris goto cave stone-river` to visit a winding water channel in Overworld. The tropical `root-arches` gallery spans water with arches. Use `basalt-run` for a lava gorge or `ember-arches` for a crossing above lava. Underworld fills all four with lava. These channels hold standing fluid within the gallery bounds and have no connection to the surface river network.
+Use `/iris goto cave last-oasis` to visit a shaded basin, or `stillwater-shelf` for a low chamber with a dry bank. Overworld fills both with water and Underworld with lava. The fluid stands still within the gallery bounds and has no connection to the surface river network.
 
 On Bukkit-family servers:
 

@@ -2,7 +2,7 @@
 title: "Chalk Gardens — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/chalk-gardens"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -56,7 +56,7 @@ The root uses the [Travertine Gardens formations](/iris/biomes/carving/travertin
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:quartz_block`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:glowstone`. Registered biome: `underworld:underworld_carving_chalk_gardens_d73335c3`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:quartz_block`. Decorator blocks: `minecraft:nether_sprouts`. Registered biome: `underworld:underworld_carving_chalk_gardens_d73335c3`.
 
 The corresponding root formations use quartz and calcite, with warped nylium and warped fungi. Their chances and sizes match the Overworld forms.
 

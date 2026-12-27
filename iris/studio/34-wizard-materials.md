@@ -2,7 +2,7 @@
 title: "Iris Studio: Materials"
 description: "Choose the ground, the rock and the ores of your world, and find your way in the block picker"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, blocks, ores"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -128,7 +128,6 @@ The foundation **Underworld** has **Underworld deposits** instead:
 | **Basalt** | Y -55 to 91 |
 | **Quartz block** | Y -55 to 91 |
 | **Gravel** | Y -55 to 131 |
-| **Glowstone** | Y -62 to -38, Y -62 to 50 |
 | **Nether quartz ore** | Y -59 to 315 |
 | **Nether gold ore** | Y -59 to 315 |
 | **Ancient debris** | Y 68 to 76, Y -60 to 316 |

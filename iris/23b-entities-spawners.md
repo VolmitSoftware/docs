@@ -2,7 +2,7 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -26,7 +26,7 @@ Vanilla event spawners also run in every Iris world whose dimension `environment
 
 Keys are the pack-relative path without `.json`. Dimensions, regions, and biomes list spawner keys in `entitySpawners`; ambient spawning needs `world.ambientEntitySpawningSystem` true.
 
-The bundled Overworld pack uses native biome spawning for ordinary wildlife and hostile mobs. Each biome inherits its `vanillaDerivative` spawn table, or `derivative` when unset. Native structures supply their configured inhabitants. [Sulfur Galleries and Hollows](/iris/biomes/carving/sulfur) inherit the native sulfur-cave spawn table.
+The bundled Overworld pack uses native biome spawning for ordinary wildlife and hostile mobs. Each biome inherits its `vanillaDerivative` spawn table, or `derivative` when unset. Structures of the pack bring their own inhabitants. [Sulfur Galleries and Hollows](/iris/biomes/carving/sulfur) inherit the native sulfur-cave spawn table.
 
 ## Walkthrough: make a custom mob spawn in one biome
 

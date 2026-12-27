@@ -2,7 +2,7 @@
 title: "Generated Structures"
 description: "Write villages, walled towns, forts, crypts and stone circles as rules, or join rooms you built by hand door to door"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -142,7 +142,7 @@ Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-d
 | `facing` | `CENTER` | Where the objects look: `CENTER`, `OUTWARD`, `AXIS` (all toward the entrance) or `RANDOM` |
 | `stray` | `0` | Blocks an object may stand off its spot |
 | `gaps` | `0` | The share of the spots that stay empty |
-| `ground` | `FOLLOW` | `FOLLOW` gives every object its own level patch, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site |
+| `ground` | `FOLLOW` | `FOLLOW` leaves the land as it is, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site |
 | `maxCut` | `5` | How many blocks a `LEVEL` site may dig into the land or stand over it, up to 32. Where it takes more, the site moves aside |
 | `terraces` | `1` | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance, up to 6 |
 | `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along |
@@ -161,6 +161,8 @@ A `fence` has these settings. It also fits the fields of a town.
 | `height` | `1` | Height in blocks |
 | `posts`, `postSpacing` | none, `6` | Taller posts, and the blocks between them |
 | `gate` | `3` | Width of the opening. 0 closes it |
+
+With `FOLLOW` and `SMOOTH`, the ground is level only where an object touches it, with two blocks around, and before its entrance. It follows the outline of the object, so a tent or a fallen trunk doesn't stand on a square. Under a part that is higher up, such as a branch or an awning, the land stays as it is.
 
 The center object looks toward the entrance. On a slope, the entrance is on the low side.
 

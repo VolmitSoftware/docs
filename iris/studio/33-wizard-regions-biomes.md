@@ -2,7 +2,7 @@
 title: "Iris Studio: Regions and Biomes"
 description: "Mix ready-made regions and biomes into your world, add your own, and set the rain"
 published: true
-date: 2026-12-25T23:30:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, regions, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -69,7 +69,7 @@ Each picture shows 512 by 512 blocks as the browser draws them, with the same se
 | **Painted mesas** | ![Painted mesas](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-painted-mesas.webp =260x) | Mesa Red, Mesa Plateau, Mesa Valley, Mesa Yellow | Hot Ocean Cliffs, Hot Beach Grass | Red Sandstone Cavern, Sandstone Cavern |
 | **Blue ice fields** | ![Blue ice fields](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-blue-ice-fields.webp =260x) | Ice Spikes, Frozen Hills, Pale Pines, Winter Forest | Frozen Ocean, Frozen Beach | Ice Galleries |
 | **Winter pines** | ![Winter pines](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-winter-pines.webp =260x) | Frozen Pines, Frozen Pine Hills, Frozen Spruce Plains, Frosted Peaks | Frozen Ocean, Frozen Beach | Ice Galleries, Dripstone Cavern Child |
-| **Cinder highlands** | ![Cinder highlands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-cinder-highlands.webp =260x) | Tropical Volcanoes, Tropical Volcanic Plains, Tropical Beach Charred, Tropical Mountain Middle | Tropical Submerged Volcanic, Tropical Beach Charred | Sulfur Galleries, Volcanic Cavern |
+| **Cinder highlands** | ![Cinder highlands](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-cinder-highlands.webp =260x) | Tropical Volcanoes, Tropical Volcanic Plains, Tropical Beach Charred, Tropical Mountain Middle | Tropical Submerged Volcanic, Tropical Beach Charred | Sulfur Galleries, Chimney Field |
 | **Coral keys** | ![Coral keys](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-coral-keys.webp =260x) | Tropical Rainforest Island, Tropical Island Beach, Tropical Plains, Rainforest Hills | Ocean Warm, Tropical Beach | Travertine Gardens, Moss Galleries |
 | **Bamboo headwaters** | ![Bamboo headwaters](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-bamboo-headwaters.webp =260x) | Tropical Rainforest, Tropical Bamboo Forest, Tropical Wilds, Rainforest Hills | Tropical Coral Ocean, Tropical Beach Bamboo | Jungle Cavern, Moss Galleries |
 | **Bloomspire groves** | ![Bloomspire groves](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-bloomspire-groves.webp =260x) | Bloomspire Orchard, Birchglass Heath, Bonsai Hollow, Candlewood Grove | Rich oceans, Temperate Beach | Amethyst Cavern, Crystalized Overgrown |
@@ -83,10 +83,10 @@ The foundation **Underworld** has a list of its own, with four regions for a wor
 
 | Region | | Land biomes | Sea and shore | Caves |
 |---|---|---|---|---|
-| **Emberbark wastes** | ![Emberbark wastes](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-emberbark-wastes.webp =260x) | Emberbark Woods, Warpedcap Hyphae Grove, Hot Desert Dunes, Tropical Volcanic Plains | Hot Ocean, Hot Beach | Ember Rifts, Ember Vaults |
+| **Emberbark wastes** | ![Emberbark wastes](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-emberbark-wastes.webp =260x) | Emberbark Woods, Warpedcap Hyphae Grove, Hot Desert Dunes, Tropical Volcanic Plains | Hot Ocean, Hot Beach | Sunken Oasis Hollows, Red Sandstone Cavern |
 | **Soul glass barrens** | ![Soul glass barrens](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-soul-glass-barrens.webp =260x) | Ice Spikes, Frozen Plains, Frozen Pines, Pale Pines | Frozen Ocean, Frozen Beach | Frozen Falls, Rime Garden |
-| **Warped canopy** | ![Warped canopy](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-warped-canopy.webp =260x) | Mushroom Warped Forest, Candlewood Grove, Baobab Grove, Crimson Mushroom Swamp | Mushroom Lake, Mushroom Beach | Mushroom Tunnels, Ochre Hollows |
-| **Basalt rift** | ![Basalt rift](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-basalt-rift.webp =260x) | Mesa Red, Mesa Dark, Hot Mountain Plains, Tropical Beach Charred | Hot Ocean Cliffs, Hot Beach | Volcanic Cavern, Sulfur Galleries |
+| **Warped canopy** | ![Warped canopy](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-warped-canopy.webp =260x) | Mushroom Warped Forest, Candlewood Grove, Baobab Grove, Crimson Mushroom Swamp | Mushroom Lake, Mushroom Beach | Mushroom Tunnels, Deepdark Eroded Faults |
+| **Basalt rift** | ![Basalt rift](https://media.volmitsoftware.com/iris-assets/studio/wizard/region-basalt-rift.webp =260x) | Mesa Red, Mesa Dark, Hot Mountain Plains, Tropical Beach Charred | Hot Ocean Cliffs, Hot Beach | Deepslate Cavern, Chimney Field |
 
 The full names of these biomes start with "Underworld". The forests in them look different from the ones in the first list, even where the name is the same.
 
@@ -120,7 +120,7 @@ A region of your own needs biomes. It begins with one biome from your custom bio
 
 The two numbers beside the name of the climate are the rain and the ponds. A climate replaces **Rainfall** in that region.
 
-The maps below come from the step [Water](/iris/studio/35-wizard-water). They show only the water, on dark land. Streams are light blue, large rivers dark blue. Pink is a river that sinks into the ground and flows on in a cave. The design is **Rolling hills** without its ready-made regions.
+The maps below come from the step [Water](/iris/studio/35-wizard-water). They show only the water, on dark land. Streams are light blue, large rivers dark blue. The design is **Rolling hills** without its ready-made regions.
 
 | Rainfall 0 | Rainfall 1 | Rainfall 4 |
 |---|---|---|

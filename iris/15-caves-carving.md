@@ -2,7 +2,7 @@
 title: "Caves & Carving"
 description: "Iris documentation: Caves & Carving"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -94,7 +94,6 @@ On Bukkit, run `/iris goto cave shapes/ice/hall` to visit vaulted rooms. Compare
 | `stone/dripstone-cathedral.json` | Tall rooms with broken columns. Compare with the continuous pillars in `fungal/cap-halls`. |
 | `ice/hall.json` | Vaults up to 90 blocks high with pillars 8 to 20 blocks thick. The narrow passages of `ice/galleries` join them. |
 | `frozen/blue-ice.json` | The Ice Spikes surface biome puts ice chambers below it. The chamber names its underground biome explicitly. |
-| `volcanic/magma-tubes.json` | Low passages with lava up to world Y −144. |
 | `deep/echo-halls.json` | The deep dark family replaces inherited shapes above Y −250 with a rolling ceiling near Y −175. |
 
 The [biome atlas](/iris/44-biome-catalog) lists each family’s noise and shape keys. Use an Iris world for the full shape set. The [datapack export](/iris/49-datapack-export) keeps noise profiles and leaves tunnels and caverns out.
@@ -103,7 +102,7 @@ The built-in packs include [Sulfur Galleries](/iris/biomes/carving/sulfur), a 26
 
 ## Authored rooms and passages
 
-Use dimension `subterrainFeatures` for irregular stepped tectonic faults, domed cenotes with sealed basins and sloping dry banks, tapered lava tubes with elevated walkways and connected hornitos, and curved travertine basins beneath varying vaulted ceilings. Optional `fluid` chooses `WATER` or `LAVA` for any wet geometry; omission uses each family's default, and faults remain dry. Use `shapeWarp` near `1` for irregular chamber outlines, winding passages and uneven floors and ceilings. The built-in rooms vary in radius, height, pillar spacing and formation length. Sulfur Colonnades has closely spaced pillars. Travertine Gardens has seven basins. Their cave biomes supply layered vegetation, mineral growth, fungi and fauna; the Lava Lamp feature is restricted to Hot-region placement. These features own bounded 3D volumes and explicit solid boundaries; an absolute Y band alone does not assign their biome to the rest of the underground.
+Use dimension `subterrainFeatures` for irregular stepped tectonic faults, domed cenotes with sealed basins and sloping dry banks, tapered lava tubes with elevated walkways and connected hornitos, and curved travertine basins beneath varying vaulted ceilings. Optional `fluid` chooses `WATER` or `LAVA` for any wet geometry; omission uses each family's default, and faults remain dry. Use `shapeWarp` near `1` for irregular chamber outlines, winding passages and uneven floors and ceilings. The built-in rooms vary in radius, height, pillar spacing and formation length. Sulfur Colonnades has closely spaced pillars. Travertine Gardens has seven basins. Their cave biomes supply layered vegetation, mineral growth, fungi and fauna. `allowedRegions` limits a feature to the regions you name. Sulfur Colonnades uses it. These features own bounded 3D volumes and explicit solid boundaries; an absolute Y band alone does not assign their biome to the rest of the underground.
 
 Configure tapered, irregularly positioned floor-to-ceiling pillars with `pillarSpacing` and vault-proportional stalactites and stalagmites with `formationFraction`. Retained basin floors, rims, pillars and fluid seals remain solid alongside noise caves. Dry outer skins leave adjoining cave openings intact, with rounded exterior corners and uneven rock undersides beneath wet basins. The selected feature biome's floor, ceiling and wall palettes can texture exposed boundaries using safe full solid blocks, with the feature's `solid` as fallback. Full settings and synthetic pack examples are in [Authored Subterrain Features](/iris/15b-subterrain-features).
 
@@ -267,7 +266,7 @@ Set `allowFluid: false` to disable generated cave aquifers. It does not remove n
 
 With `hydrology.deformation.caveMask` on (the default), caves stay at least two solid blocks below every river bed, pond floor and sea inlet bed, and the same ceiling applies to every column within two blocks of the water, so no cave opens sideways into a stream, pond or lake. The ore pass keeps a bed or floor it would otherwise clear, and the orphan sweep leaves solid pockets above that ceiling alone. Authored subterrain features and the `CENOTE`, `LAVA_TUBE` and other room families keep the same distance from the water. Cave floors and ceilings under a river or pond are decorated as normal.
 
-`caveMask` covers only the surface water: rivers, ponds, lakes and sea inlets. Grottos and sinking rivers keep solid rock beside and below their own water whatever `caveMask` says, and caves above the water can open into them. The [dry tunnels](/iris/36-rivers#dry-tunnels) that lead from them into the cave passages keep two blocks of rock under their floor, so a cave that crosses one leaves a bridge. With `caveMask: false`, or with hydrology disabled, caves carve as if that water were not there. The cave pools below ignore `caveMask`. See [36 - Hydrology](/iris/36-rivers).
+`caveMask` covers only the surface water: rivers, ponds, lakes and sea inlets. Grottos keep solid rock beside and below their own water whatever `caveMask` says, and caves above the water can open into them. The [dry tunnels](/iris/36-rivers#dry-tunnels) that lead from them into the cave passages keep two blocks of rock under their floor, so a cave that crosses one leaves a bridge. With `caveMask: false`, or with hydrology disabled, caves carve as if that water were not there. The cave pools below ignore `caveMask`. See [36 - Hydrology](/iris/36-rivers).
 
 ## Cave pools
 

@@ -2,7 +2,7 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
@@ -66,7 +66,7 @@ Calcite, dripstone and clay form the pale mineral banks. Moss carpet, grass, fer
 
 ## Underworld treatment
 
-Quartz, smooth basalt and soul soil line the coordinate-matched lava basins. Warped roots, sprouts and fungi grow on nylium patches, with warped mushrooms and quartz clusters. Weeping vines and shroomlights accompany the matching dripstone and glow-lichen decoration.
+Quartz, smooth basalt and soul soil line the coordinate-matched lava basins. Warped roots, sprouts and fungi grow on nylium patches, with warped mushrooms and quartz clusters. Weeping vines accompany the matching dripstone and glow-lichen decoration.
 
 ## Decoration settings
 

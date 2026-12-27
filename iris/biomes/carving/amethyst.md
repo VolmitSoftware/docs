@@ -2,7 +2,7 @@
 title: "Amethyst Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/amethyst"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -16,9 +16,9 @@ Ordinary Overworld geodes come from [vanilla placed features](/iris/35-vanilla-p
 
 ## Hollow Geode
 
-Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and a crying obsidian core.
+Follow the narrow breach into a large spherical shell and a smaller side geode. Amethyst clusters point inward in Overworld. Underworld has a quartz lining and an obsidian core.
 
-Use `/iris goto cave hollow-geode` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `GEODE` within world Y `-154..-30`. Its secondary passages use `carving/amethyst-child`. The structural block is `minecraft:calcite` in Overworld and `minecraft:crying_obsidian` in Underworld.
+Use `/iris goto cave hollow-geode` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `GEODE` within world Y `-154..-30`. Its secondary passages use `carving/amethyst-child`. The structural block is `minecraft:calcite` in Overworld and `minecraft:obsidian` in Underworld.
 
 ## Named caves
 
@@ -60,7 +60,7 @@ Derivative `minecraft:dripstone_caves`; vanilla derivative `minecraft:dripstone_
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone`. Decorator blocks: `minecraft:crying_obsidian`, `minecraft:glowstone`. Registered biome: `underworld:underworld_carving_amethyst_c079f51d`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block`. Registered biome: `underworld:underworld_carving_amethyst_c079f51d`.
 
 ## Colors
 
@@ -88,7 +88,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/amethyst-child` | Child-only | Amethyst Cavern Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:calcite`, `minecraft:deepslate`, `minecraft:tuff` | Underworld Amethyst Cavern Child; `minecraft:obsidian`, `minecraft:crying_obsidian`, `minecraft:glowstone` |
+| `carving/amethyst-child` | Child-only | Amethyst Cavern Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:calcite`, `minecraft:deepslate`, `minecraft:tuff` | Underworld Amethyst Cavern Child; `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block` |
 
 ## Inspect it in game
 

@@ -2,7 +2,7 @@
 title: "Course 6: Caves"
 description: "Carve halls and tunnels below Pine Coast, open them to the surface and cover them in moss"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, caves, underground"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -140,11 +140,9 @@ A ceiling needs blocks that hold by themselves. Sand and gravel fall as soon as 
 
 1. Open **Pack → Water**.
 2. Click **Water templates** and choose **Underground river**. The tab **Caves** opens.
-3. Stay on this tab and scroll down to the group **Cave pools**. **Fill cave pools** is on, **Density** is `0.6` and **Stream chance** is `0.65`: most pools become small streams that run over the floor.
+3. Stay on this tab. In the group **Cave pools**, **Fill cave pools** is on, **Density** is `0.6` and **Stream chance** is `0.65`: most pools become small streams that run over the floor.
 
 With `0` in **Stream chance** the water stands still in pools. A higher **Density** gives more of both.
-
-At the top of the same tab **Sink side rivers** is on with a **Chance** of `0.9`. It belongs to every dimension with water: a side river with enough rock around it runs into a cave mouth and falls to a lake below. These are the pink lines on the map layer **Rivers**. Leave them as they are.
 
 ## Look at all of it
 
@@ -158,13 +156,11 @@ At the top of the same tab **Sink side rivers** is on with a **Chance** of `0.9`
 3. Drag the top number of the **Y** ruler down. The upper caves disappear, and you see the halls below.
 4. Click **Section** for a flat cut through rock and caves.
 
-![Region caves: rows of wide halls in mint, long tunnels between them and sinking rivers in blue at the back](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
-
-The blue lines at the back are sinking rivers, on their way down to their lakes.
+![Region caves: rows of wide halls in mint and long tunnels between them](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
 
 The page [Caves](/iris/studio/62-cave-explorer) explains every setting and shows the other nine templates.
 
-> The halls and tunnels have the shape and the place that Iris gives them. Only close to the surface they differ, because this picture leaves out the hills above them. The sinking rivers are a sketch. The [desktop app](/iris/studio/73-desktop-app) shows everything as Iris builds it.
+> The halls and tunnels have the shape and the place that Iris gives them. Only close to the surface they differ, because this picture leaves out the hills above them. The [desktop app](/iris/studio/73-desktop-app) shows everything as Iris builds it.
 {.is-info}
 
 ## Check your work

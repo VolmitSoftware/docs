@@ -2,7 +2,7 @@
 title: "Ice Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ice: seven child caves with frozen lakes, crevasses, icefalls and a buried hall"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,12 +15,12 @@ Overworld builds the family from packed ice, snow, calcite and blue ice. Underwo
 ## Children
 
 - `carving/ice/frozen-lake` holds lakes of up to 1600 blocks under a partial crust. Overworld covers water with ice, Underworld covers lava with basalt.
-- `carving/ice/crevasse-field` cuts cracks 26 to 40 blocks long and 10 to 18 deep into the floor. Thin lids cover part of each crack. Powder snow lies at the bottom in Overworld and magma blocks in Underworld.
+- `carving/ice/crevasse-field` cuts cracks 26 to 40 blocks long and 10 to 18 deep into the floor. Thin lids cover part of each crack. Powder snow lies at the bottom in Overworld and soul sand in Underworld.
 - `carving/ice/ice-forest` stands thin pillars 13 blocks apart, with icicles between them.
 - `carving/ice/frozen-falls` hangs icefalls from a ceiling up to 48 blocks high above stepped pools.
 - `carving/ice/needle-thicket` is a low room with pillars 9 blocks apart and dense ice crystals on the floor, walls and ceiling.
 - `carving/ice/rime-garden` grows `procedural/fungi/carving/rime-caps` among snow layers.
-- `carving/ice/buried-hall` has brick floors and pillars, broken slabs and soul lanterns.
+- `carving/ice/buried-hall` has brick floors, brick pillars and broken slabs.
 
 Pillars take their own biome: `carving/ice/deep-ice` in the halls, `carving/ice/rime` in the garden and `carving/ice/masonry` in the buried hall. These three biomes appear only on pillars.
 
@@ -110,7 +110,7 @@ Ten ore passes for coal, iron, copper, gold, redstone, lapis and diamond are lim
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:diorite_wall`, `minecraft:soul_fire`, `minecraft:glow_lichen`, `minecraft:shroomlight`. Registered biome: `underworld:underworld_ice_galleries`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt`. Decorator blocks: `minecraft:nether_sprouts`, `minecraft:warped_roots`, `minecraft:diorite_wall`. Registered biome: `underworld:underworld_ice_galleries`.
 
 ## Ecology
 
@@ -165,7 +165,7 @@ These variants are reached through the root; they are not additional regional sl
 
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
-| `carving/ice/frozen-lake` | Child-only | Frozen Lake; `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:sea_lantern`, `minecraft:snow_block` | Underworld Frozen Lake; `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:glowstone`, `minecraft:soul_sand` |
+| `carving/ice/frozen-lake` | Child-only | Frozen Lake; `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:snow_block` | Underworld Frozen Lake; `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:soul_sand` |
 | `carving/ice/crevasse-field` | Child-only | Crevasse Field; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:blue_ice` | Underworld Crevasse Field; `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
 | `carving/ice/ice-forest` | Child-only | Ice Forest; `minecraft:snow_block`, `minecraft:packed_ice`, `minecraft:calcite` | Underworld Ice Forest; `minecraft:soul_sand`, `minecraft:soul_soil` |
 | `carving/ice/frozen-falls` | Child-only | Frozen Falls; `minecraft:packed_ice`, `minecraft:blue_ice`, `minecraft:snow_block` | Underworld Frozen Falls; `minecraft:soul_soil`, `minecraft:smooth_basalt`, `minecraft:soul_sand` |

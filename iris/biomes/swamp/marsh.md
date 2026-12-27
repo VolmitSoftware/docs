@@ -2,7 +2,7 @@
 title: "Biome Atlas — Swamp Marsh"
 description: "Iris biome atlas entry for swamp/marsh in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -83,7 +83,6 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 |  | Undergrowth | `procedural/undergrowth/swamp/sallow`, `procedural/undergrowth/swamp/rotten-stump` |
 |  | Rocks | `procedural/rocks/swamp/sunken-boulder` |
 |  | Ground | `procedural/ground/cracked-mud` |
-|  | Remains | `procedural/remains/mossy-ribs`, `procedural/remains/mossy-saurian-skull` |
 
 ## Children
 

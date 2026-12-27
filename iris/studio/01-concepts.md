@@ -2,7 +2,7 @@
 title: "Iris Studio: The words"
 description: "Dimension, region, biome, generator, palette, seed and every other word in Studio, explained with pictures"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, glossary, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -41,7 +41,7 @@ A region is a large area with a character of its own, for example a wet lowland 
 
 ![The same piece of the map with five regions and with the biomes inside them](https://media.volmitsoftware.com/iris-assets/studio/learn/region-biome.webp)
 
-The blue, teal, purple and pink bands in the right picture are water, which Studio draws over the biomes. The map layer **Rivers** (`4`) lists what each of these colors means.
+The blue, teal and purple bands in the right picture are water, which Studio draws over the biomes. The map layer **Rivers** (`4`) lists what each of these colors means.
 
 Regions are why a desert does not start in the middle of a snow field. Biomes that belong together sit in the same region. In Studio: the step **Regions**, later **Pack → Regions**, and **Views → Map** with the layer **Regions** (`2`). In Iris: [Regions](/iris/12-regions).
 

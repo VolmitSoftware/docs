@@ -143,7 +143,11 @@ This setting only affects studio worlds. On Bukkit, `/iris what biome` can show 
 
 Stand in the target chunk and wait for the pack edit to finish loading. Run `/iris studio regen radius=0` on Bukkit or `/iris studio regen 0` on Fabric, Forge and NeoForge to rebuild just that chunk. A radius of 1 includes its eight neighbors. Radius is measured in chunks along each axis, from 0 to 64. Without a radius, the command rebuilds an 11 by 11 square, which is radius 5.
 
-Iris rebuilds existing chunks with the active pack and reports skipped chunks separately. Unexplored ground stays unexplored. In a world with generation history, each rebuilt chunk uses the current pack for inspection, spawns and effects. Chunks outside the selection keep their recorded version.
+Iris rebuilds existing chunks with the active pack, also those that are not loaded. It skips chunks that were never generated and reports how many.
+
+Villages, trial chambers and other Minecraft, datapack or mod structures stay where they are. Iris builds them again on the new terrain with their chests, spawners and mobs, so looted chests are full again. A structure that the pack now turns off is left out. Geodes and other features the pack imports come back in the same places.
+
+In a world with generation history, each rebuilt chunk uses the current pack for inspection, spawns and effects. Chunks outside the selection keep their recorded version.
 
 One job can run in a world at a time. To stop it, run `/iris studio regen-stop` in that world. A write already underway can finish. Completed chunks stay changed and waiting chunks keep their contents. If the studio world accepts a new pack during a run, Iris starts the full selection again with that pack. Stopping cancels this too.
 
@@ -305,7 +309,7 @@ Omitting the pack validates every visible pack and reports how many are broken. 
 | Structures. Every structure file needs a `layout` with exactly one of `town`, `compound`, `site`, `dungeon` and `assembly`. A placement on a dimension, region or biome needs either `structures` or `nativeStructures`, and an `anchor` of `SURFACE` or `HEIGHT_BAND`. A structure in `nativeStructures` must be registered on the server | Blocking. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement) |
 | Object doors. A file in `doors/` needs an object with the same key. Every door lies inside the box of the object, has whole numbers for its position, and doesn't overlap another door | Blocking. See [21c - Generated Structures](/iris/21c-generated-structures#object-doors) |
 | Assemblies, and the `passages` and `caps` of dungeons. Every piece needs a saved object with doors, and a passage needs two. The start and every `min` must fit within `maxSizeChunks`, `count`, their `zone` and the doors that lead to them, and `max` must leave enough pieces for the `count` | Blocking. See [21c - Generated Structures](/iris/21c-generated-structures#assemblies) |
-| `nativeSuppression: REPLACE_SOURCE` outside a dimension, or for an Iris structure without a valid `vanillaSource` | Blocking |
+| `nativeSuppression: REPLACE_SOURCE` outside a dimension, or for an Iris structure without a valid key in `standsInFor` | Blocking |
 | Spawner entries pointing at entities that exist, across `spawns` and `initialSpawns` | Blocking |
 | Custom biome spawn category resolution | Blocking |
 | Entries of `customDerivitives` with the same `id` and different settings or a different derivative | Advisory. See [13 - Biomes](/iris/13-biomes#custom-biomes-customderivitives) |

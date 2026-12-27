@@ -2,7 +2,7 @@
 title: "Mushroom Tunnels — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mushroom"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -14,7 +14,7 @@ The noise profiles in this family disable standalone cave aquifers. Overworld ca
 
 ## Under the Gills
 
-Flared stems support broad caps. The child adds curved ribs between the stems, with shroomlights near their bases.
+Flared stems support broad caps. The child adds curved ribs between the stems.
 
 Use `/iris goto cave under-the-gills` on Bukkit. The [gallery](/iris/15b-subterrain-features#design-a-gallery) uses `GILLS` within world Y `-154..-30`. Its secondary passages use `carving/mushroom-child`. The structural block is `minecraft:mushroom_stem` in Overworld and `minecraft:warped_wart_block` in Underworld.
 
@@ -54,11 +54,11 @@ No surface generator band is declared; this root supplies biome treatment to an 
 
 ## Overworld treatment
 
-Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:red_mushroom_block`, `minecraft:stone`. Decorator blocks: `minecraft:shroomlight`, `minecraft:red_mushroom`, `minecraft:brown_mushroom`. Registered biome: `overworld:carving_mushroom`.
+Derivative `minecraft:lush_caves`; vanilla derivative `minecraft:lush_caves`. Primary cave palette: `minecraft:mycelium`, `minecraft:red_mushroom_block`, `minecraft:stone`. Decorator blocks: `minecraft:red_mushroom`, `minecraft:brown_mushroom`. Registered biome: `overworld:carving_mushroom`.
 
 ## Underworld treatment
 
-Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:warped_wart_block`, `minecraft:netherrack`. Decorator blocks: `minecraft:shroomlight`, `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_mushroom_b5c083e3`.
+Derivative `minecraft:warped_forest`; vanilla derivative `minecraft:warped_forest`. Primary cave palette: `minecraft:warped_nylium`, `minecraft:warped_wart_block`, `minecraft:netherrack`. Decorator blocks: `minecraft:warped_fungus`. Registered biome: `underworld:underworld_carving_mushroom_b5c083e3`.
 
 ## Colors
 

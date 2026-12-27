@@ -2,7 +2,7 @@
 title: "Datapack Export"
 description: "Compile an Iris pack into a vanilla worldgen datapack for Minecraft 26.3 and later"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-28T00:00:00.000Z
@@ -77,7 +77,6 @@ The table lists every difference from an Iris world with the same pack. Studio s
 | Water | `ELEVATED_WATER` | [Hydrology](/iris/36-rivers) ponds, lakes, and waterfalls are not exported, and river valleys above `fluidHeight` are dry. Hydrology bed, shore, and bank materials are not exported |
 | Water | `SEA_INLET` | Hydrology [sea inlets](/iris/36-rivers#undergroundseainlets) are not exported, so low coasts have no tidal arms |
 | Water | `GROTTO` | Hydrology [grottos](/iris/36-rivers#undergroundgrottos) are not exported, so tall coasts have no sea caves |
-| Water | `SINKING_RIVER` | Hydrology [sinking rivers](/iris/36-rivers#undergroundsinkingrivers) are not exported, so side rivers stay on the surface |
 | Water | `CAVE_POOL` | Hydrology [cave pools](/iris/36-rivers#undergroundcavepools) are not exported, so cave floors hold no standing water of their own |
 | Water | | Water below `fluidHeight` is placed in cells of 16 × 12 × 16 blocks, so some low ground beside shores and cliffs stays dry. Caves within 8 blocks of the terrain surface in ground less than 8 blocks above `fluidHeight`, and caves near coasts, fill with the dimension fluid up to `fluidHeight`. In a dimension whose fluid is lava, the sea does not enter any cave, and at least 4 blocks of rock stay between a cave and the sea floor above it |
 | Caves | `CAVE_SHAPES` | [Tunnels and caverns](/iris/15-caves-carving), such as the `shapes/…` entries in `caves` of the built-in packs, are not exported. The warning names each dimension, region and biome that lists some. The noise caves of the dimension and of cave biomes stay |

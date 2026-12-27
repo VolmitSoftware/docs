@@ -228,7 +228,7 @@ Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash
 | `cave` | **Bukkit** `<name> [teleport=true] [type=auto] [radius=32768]` | Find an underground biome, feature, family or named design |
 | `region` | **Bukkit:** `<region> [teleport=true]`. **Modded:** `<key>` | Find an Iris region |
 | `object` | **Bukkit:** `<object> [teleport=true]`. **Modded:** `<key>` | Find a place where the pack puts an object |
-| `river` | **Bukkit:** `type=<type> [teleport=true]`. **Modded:** `<type>` | Find water. `type` is `stream`, `river`, `major_river`, `cascade`, `waterfall`, `mouth`, `pond`, `lake`, `dam`, `sea_inlet`, `grotto`, `sinking_river` or `cave_pool`; `cave_pool` searches generated chunks only. Modded always teleports. See [36c - Water Inspection](/iris/36c-river-inspection) |
+| `river` | **Bukkit:** `type=<type> [teleport=true]`. **Modded:** `<type>` | Find water. `type` is `stream`, `river`, `major_river`, `cascade`, `waterfall`, `mouth`, `pond`, `lake`, `dam`, `sea_inlet`, `grotto` or `cave_pool`; `cave_pool` searches generated chunks only. Modded always teleports. See [36c - Water Inspection](/iris/36c-river-inspection) |
 | `structure` | **Bukkit:** `<structure>`. **Modded:** `<key>` | Find a vanilla/datapack/Iris structure and teleport to it |
 | `poi` | **Bukkit:** `<type> [teleport=true]`. **Modded:** `<type>` | Find a supported point of interest |
 | `unregistered` | — | Print structures excluded from goto completion, and the rejection reasons, to console |
@@ -245,7 +245,7 @@ On Bukkit, use `/iris goto biome ice-spikes` for the surface and `/iris goto cav
 |---|---|
 | `/iris goto cave sulfur` | Sulfur caves and authored chambers using that biome |
 | `/iris goto cave frozen-lake type=biome` | The cave environment identified by the biome key |
-| `/iris goto cave stone-river type=feature` | A particular feature ID. A family such as `gallery` also works |
+| `/iris goto cave stillwater-shelf type=feature` | A particular feature ID. A family such as `gallery` also works |
 | `/iris goto cave ice-forest type=design` | The named design. Use a full path such as `shapes/ice/galleries` if the short name is ambiguous |
 | `/iris goto cave forest-of-ice radius=8192 teleport=false` | Print coordinates within the requested search range |
 
@@ -316,7 +316,7 @@ The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fi
 | `open` | `o` | Both | **Bukkit:** `<dimension> [seed=1337] [force=false]` (`dimension` alias `dim`, `seed` alias `s`, `force` alias `f`). **Modded:** `<pack> [seed]` | Open a temporary studio dimension. Bukkit refuses while a downloaded pack still requires a registry restart. `force=true` deliberately attempts the currently loaded registry state without installing datapacks or restarting, but never bypasses broken-pack validation |
 | `close` | `x` | Both | — | Close the studio and discard the world |
 | `hotload` | `refresh` | Both | — | Read the open Studio pack again and report completion, failure or pending biome registrations. Accepted changes apply to new terrain |
-| `regen` | `rg` | Both | **Bukkit** `[radius=5]`. **Modded** `[radius]` defaults to 5. Range 0–64 chunks | Player only. Rebuild existing chunks in a square in the current Iris world. **Replaces builds and removes non-player entities**, including outside Studio |
+| `regen` | `rg` | Both | **Bukkit** `[radius=5]`. **Modded** `[radius]` defaults to 5. Range 0–64 chunks | Player only. Rebuild existing chunks in a square in the current Iris world. **Replaces builds and removes non-player entities**, including outside Studio. Villages, other Minecraft structures and features the pack imports, such as geodes, are built again |
 | `regen-stop` | | Both | — | Player only. Stop the current world's job after any write in progress. Completed changes remain |
 | `tpstudio` | `stp` | Both | — | Teleport into the open Studio |
 | `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |

@@ -2,7 +2,7 @@
 title: "Course 5: Water"
 description: "Give Pine Coast a river, streams, lakes and ponds, and learn what decides where water runs"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, course, water, rivers, lakes, sea"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -127,9 +127,9 @@ Press **Tropical** for the meadow if you want it wet: more streams, and more tha
 2. Click **River** in the list on the right. Everything else fades.
 3. Click **View in 3D**, the cube below the list. **3D world** opens with the middle of the map as blocks, a square of 512 by 512.
 
-![The Rivers map with a wide river, streams, ponds, purple grottos and pink sinking rivers](https://media.volmitsoftware.com/iris-assets/studio/course/rivers-map.webp)
+![The Rivers map with a wide river, streams, ponds and purple grottos](https://media.volmitsoftware.com/iris-assets/studio/course/rivers-map.webp)
 
-The pink lines are **sinking rivers**: side rivers that run into a cave and end in a lake below the ground. You find them again in the next lesson. The purple ones are **grottos**, sea caves in the tall parts of the coast.
+The purple lines are **grottos**, sea caves in the tall parts of the coast.
 
 ## Check your work
 

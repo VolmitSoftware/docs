@@ -2,7 +2,7 @@
 title: "Global Deep-Dark Band"
 description: "Paired atlas entry for the dimension-level standard-deepdark carving biome"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -67,7 +67,7 @@ Derivative `minecraft:deep_dark`; vanilla derivative `minecraft:deep_dark`. Prim
 
 ## Underworld treatment
 
-Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`, `minecraft:crying_obsidian`. Registered biome: `underworld:underworld_carving_standard_deepdark_20f9224a`.
+Derivative `minecraft:soul_sand_valley`; vanilla derivative `minecraft:soul_sand_valley`. Primary cave palette: `minecraft:warped_wart_block`, `minecraft:basalt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:soul_soil`. Registered biome: `underworld:underworld_carving_standard_deepdark_20f9224a`.
 
 ## Colors
 

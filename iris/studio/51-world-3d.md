@@ -2,7 +2,7 @@
 title: "Iris Studio: 3D world"
 description: "Turn, cut and walk through a piece of your dimension as blocks, and compare it before and after a change"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris, iris-studio, 3d, preview, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -173,7 +173,7 @@ The browser builds the land in a few seconds. The ground comes from the same noi
 
 - Single trees, plants and rocks stand in other places. Their kind and their number follow your settings.
 - Caves have their shape and their place, but in steps of 4 blocks, and as if the ground above them were flat. Near the surface, under hills and valleys, the finished caves differ.
-- Rivers, falls, [sea inlets, grottos and sinking rivers](/iris/studio/60-hydrology#coasts-and-caves-with-water) have the right size and kind, but take another course. Ponds lie in other hollows. [A few water settings](/iris/studio/60-hydrology#what-the-sketch-leaves-out) have no effect.
+- Rivers, falls, [sea inlets and grottos](/iris/studio/60-hydrology#coasts-and-caves-with-water) have the right size and kind, but take another course. Ponds lie in other hollows. [A few water settings](/iris/studio/60-hydrology#what-the-sketch-leaves-out) have no effect.
 - [Structures](/iris/studio/38-wizard-structures), such as villages and dungeons, are missing. So are ores and creatures.
 - [Terrain in three dimensions](/iris/47-volumetric-terrain) and the terrain transform of a dimension are missing. If the pack uses one of them, the bottom line says **no 3D terrain** or **no terrain transform**.
 - When the caves of a region have more objects than the browser can draw, it leaves some out. The bottom line then says **sampled objects**.

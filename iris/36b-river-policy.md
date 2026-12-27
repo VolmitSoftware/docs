@@ -2,7 +2,7 @@
 title: "Hydrology Policy"
 description: "hydrologyPolicy: rainfall, pond density, climate zones and their wetness bounds, where streams and ponds may form, the fluid of an area's streams, rivers, ponds, lakes and cave pools, the biomes along the water, and the pools and crevasses of its caves"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-26T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -191,7 +191,7 @@ The Overworld and Underworld packs use the same rainfall and pond policies. The 
 | `hot/desert-dunes` | `rainfall` `0.9` |
 | `hot/mountain-middle` | `rainfall` `1.44` |
 | `mountain/mountain` | `rainfall` `1.64`, `pondDensity` `2` |
-| `ocean/deep`, `prismatics/white` | `streams` `BLOCK` |
+| `prismatics/white` | `streams` `BLOCK` |
 | `terralost/alpine-highlands` | `rainfall` `1.77`, `pondDensity` `2` |
 | `tropical/volcanic-plains`, `tropical/volcanoes` | `rainfall` `1.8`, `pondDensity` `3`, `fluid` `lava`, `climateZones` `false` |
 | `carving/ice`, `carving/moss`, `carving/sulfur` and most of their children | fluid `water` in Overworld and `lava` in Underworld, own `cavePools`; `carving/ice` and `carving/ice/crevasse-field` add `crevasses` |
