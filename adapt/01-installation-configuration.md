@@ -99,13 +99,21 @@ Armor from other mods counts as armor in every adaptation with no setup, found b
 
 ## SQL and Redis
 
-SQL is authoritative when `sql.enabled` is true. `sql.type` picks the database: `MYSQL` (the default) or `SQLITE`.
+`sql.mode` picks where Adapt keeps player data:
+
+| Mode | Where profiles are kept |
+|---|---|
+| `SQLITE` (default) | One local database file, `adapt.db` |
+| `JSON` | One file per player, `players/<uuid>.json` |
+| `MYSQL` | A MySQL schema that several servers can share |
+
+Local files are in Adapt's data folder: `plugins/Adapt/data/` on a plugin server, and `<world>/adapt/` inside the world folder on Fabric, Forge, and NeoForge.
+
+The Fabric, Forge, and NeoForge jars contain the SQLite and MySQL drivers. Paper, Purpur, Leaf, Folia, Canvas, and Spigot include both themselves. Adapt downloads neither.
 
 ### SQLite
 
-With `sql.type = "SQLITE"`, Adapt keeps `ADAPT_DATA` and `ADAPT_DATA_FENCE` in one local file, `data/adapt.db` by default (`sql.file`). Nothing needs to be created first, and the server settings (`sql.host`, `sql.port`, `sql.database`, `sql.username`, `sql.password`) are ignored. Advancement progress stays in `data/advancements.db`.
-
-Paper, Purpur, Leaf, Folia, Canvas, and Spigot already include the SQLite driver. Fabric, Forge, and NeoForge servers do not, so on first start Adapt downloads `sqlite-jdbc-3.49.1.0.jar` from Maven Central into `config/adapt/libraries/` and checks its SHA-256 before loading it. A server without internet access needs that file placed there by hand; the console names the address, the path, and the expected hash when the download fails.
+With `sql.mode = "SQLITE"`, Adapt keeps `ADAPT_DATA` and `ADAPT_DATA_FENCE` in one local file, `adapt.db` in the data folder by default (`sql.file`). Nothing needs to be created first, and the server settings (`sql.host`, `sql.port`, `sql.database`, `sql.username`, `sql.password`) are ignored. On plugin servers, advancement progress stays in `data/advancements.db`.
 
 `sql.journalMode` sets how SQLite protects writes:
 
@@ -119,24 +127,28 @@ WAL is the default because each save touches the disk fewer times and backup too
 
 Back up `adapt.db` with the server stopped, or copy it together with its `-wal` file in WAL mode. Servers on the same machine can share one SQLite file. Servers on different machines need MySQL.
 
-Switching stores converts player data on the next start: the profiles are copied into the new store and the old local store is moved to `data/archive/<store>-<time>/`. Converting into MySQL only adds players the network does not have yet; a profile already in MySQL is never overwritten by a local copy, and the console lists the players it kept.
+### Switching stores
+
+Change `sql.mode` and restart. Adapt copies every profile into the new store, reads it back, and moves the old local store to `archive/<store>-<time>/` in the data folder. MySQL tables stay where they are. If the conversion fails, Adapt does not start and the old store is unchanged.
+
+Converting into MySQL only adds players the network does not have yet. A profile already in MySQL is never overwritten by a local copy, and the console lists the players it kept.
 
 ### MySQL
 
-Create the schema and grant `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE TABLE`, and `REFERENCES`. Adapt creates `ADAPT_DATA` and `ADAPT_DATA_FENCE` in that schema. Both tables must use InnoDB before Adapt can use SQL storage:
+Set `sql.mode = "MYSQL"`, create the schema, and grant `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE TABLE`, and `REFERENCES`. Adapt creates `ADAPT_DATA` and `ADAPT_DATA_FENCE` in that schema. Both tables must use InnoDB before Adapt can use SQL storage:
 
 ```sql
 ALTER TABLE ADAPT_DATA ENGINE=InnoDB;
 ALTER TABLE ADAPT_DATA_FENCE ENGINE=InnoDB;
 ```
 
-With `advancements = true`, Adapt also creates four InnoDB tables: `ADAPT_ADVANCEMENT_TEAMS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_PROGRESS`, and `ADAPT_ADVANCEMENT_UNREDEEMED`. `ADAPT_ADVANCEMENT_MIGRATIONS` records completed imports. Include all seven tables in SQL backups. Keep separate Adapt networks in separate schemas.
+On plugin servers with `advancements = true`, Adapt also creates four InnoDB tables: `ADAPT_ADVANCEMENT_TEAMS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_PROGRESS`, and `ADAPT_ADVANCEMENT_UNREDEEMED`. `ADAPT_ADVANCEMENT_MIGRATIONS` records completed imports. Include all seven tables in SQL backups. Keep separate Adapt networks in separate schemas.
 
 At startup, Adapt imports advancement records from `Teams`, `Players`, `Advancements`, and `Unredeemed` when those tables match the advancement storage format. Only namespaces beginning with the literal prefix `adapt_skill_` qualify. Back up the schema and stop other Adapt servers sharing it before the first import. The source tables and their rows remain unchanged.
 
 Existing player names, teams, and advancement entries take precedence. Adapt adds missing players and advancements; pending rewards transfer only with newly imported advancement entries. A completed import does not repeat on later starts, so it cannot restore progress or rewards cleared afterward. An incomplete import remains pending for a later startup.
 
-Credentials go in the JDBC URL. Adapt has no TLS switch of its own. Redis handoff runs only when `redis.enabled` is also true. A fenced write that exhausts its retries is kept as `data/players/<uuid>.json.pending-sql`. See [Cross-server SQL and Redis](/adapt/39-velocity-cross-server).
+Credentials go in the JDBC URL. Adapt has no TLS switch of its own. Redis handoff runs only on plugin servers with `redis.enabled` set to true. A fenced write that exhausts its retries is kept as `players/<uuid>.json.pending-sql` in the data folder. See [Cross-server SQL and Redis](/adapt/39-velocity-cross-server).
 
 ## Learning costs
 
@@ -177,20 +189,23 @@ plugins/Adapt/
   languages/<namespace>/<locale>.toml
   languages/.upstream/
   languages/language-preferences.properties
-  data/players/<uuid>.json
-  data/players/<uuid>.json.pending-sql   # SQL mode only
-  data/players/<uuid>.json.pending-delete # local JSON mode only
+  data/adapt.db                           # sql.mode = SQLITE
+  data/players/<uuid>.json                # sql.mode = JSON
+  data/players/<uuid>.json.pending-sql    # SQLITE and MYSQL
+  data/players/<uuid>.json.pending-delete # JSON
+  data/store                              # the store in use
+  data/archive/<store>-<time>/
   data/server-data.json
   data/value-cache.json
   data/advancements.db
-  data/adapt.db                           # sql.type = SQLITE
-  libraries/sqlite-jdbc-<version>.jar     # SQLite on mod servers
   data/mantle/<namespace>/<world-key>/
 ```
 
 Skill and adaptation files are named after their ids: the skill `adapt:swords` is `skills/adapt/swords.toml`, and the adaptation `adapt:sword/poison_blade` is `adaptations/adapt/sword/poison_blade.toml`. An addon's content uses its own namespace folder, such as `adaptations/alchemist/alchemy/transmute.toml`. `languages/<namespace>/` holds admin overrides of an addon's messages, see [Text and translations](/adapt/45-api-text#admin-overrides).
 
-`data/advancements.db` is the SQLite advancement store used unless player data is stored in MySQL. `data/adapt.db` holds player data when `sql.type` is `SQLITE`, and `libraries/` holds the downloaded SQLite driver on mod servers. `config-archive` timestamps use `yyyy-MM-dd_HHmmss`.
+On Fabric, Forge, and NeoForge the settings are in `config/adapt/` and the contents of `data/` are in `<world>/adapt/`. Per-block world data is in `<world>/data/adapt/` instead of `mantle/`, and there is no `advancements.db`.
+
+`data/advancements.db` is the SQLite advancement store used unless player data is stored in MySQL. `config-archive` timestamps use `yyyy-MM-dd_HHmmss`.
 
 ### `adapt.toml`, general and progression
 
@@ -348,9 +363,8 @@ A skill can be masterworked at `mutations.requiredSkillLevel`. See [Masterwork c
 
 | Key | Default | What it does |
 |---|---:|---|
-| `sql.enabled` | `false` | Makes the `ADAPT_DATA` and `ADAPT_DATA_FENCE` tables authoritative instead of local JSON |
-| `sql.type` | `MYSQL` | `MYSQL` or `SQLITE`. See [SQLite](#sqlite) |
-| `sql.file` | `data/adapt.db` | SQLite database file, relative to the Adapt folder unless absolute. Only read with `SQLITE` |
+| `sql.mode` | `SQLITE` | `SQLITE`, `JSON`, or `MYSQL`. Changing it converts player data on the next start. See [Switching stores](#switching-stores) |
+| `sql.file` | `adapt.db` | SQLite database file, relative to the Adapt data folder unless absolute. Only read with `SQLITE` |
 | `sql.journalMode` | `WAL` | SQLite journal mode: `WAL`, `DELETE`, or `TRUNCATE`. Only read with `SQLITE` |
 | `sql.host` | `localhost` | MySQL-compatible server hostname |
 | `sql.port` | `3306` | Server port |
@@ -365,7 +379,7 @@ A skill can be masterworked at `mutations.requiredSkillLevel`. See [Masterwork c
 
 | Key | Default | What it does |
 |---|---:|---|
-| `redis.enabled` | `false` | Enables Redis pub/sub handoff. Ignored unless `sql.enabled` is also true |
+| `redis.enabled` | `false` | Enables Redis pub/sub handoff on plugin servers. Ignored when `sql.mode` is `JSON` |
 | `redis.host` | `127.0.0.1` | Redis hostname |
 | `redis.port` | `6379` | Redis port |
 | `redis.username` | empty | ACL username. Credentials are only attached when username or password is non-empty |
@@ -471,14 +485,14 @@ Removing Adapt deletes every player's skills, knowledge, and learned adaptations
 
 1. Stop every backend that runs Adapt. With SQL storage, stop every server that shares the schema.
 2. Delete `Adapt v<version> [CraftBukkit] 26.1.2-26.4.1.jar` from each backend's `plugins/` folder, or the Adapt jar from a mod server's `mods/` folder. Players who installed the client mod can remove it from their own `mods/` folder.
-3. Delete `plugins/Adapt/` (`config/adapt/` on a mod server) on each backend. It holds the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and, where the server offers the pack, the resource pack cache and export.
-4. With `sql.enabled = true` and `sql.type = "MYSQL"`, drop Adapt's tables from the `sql.database` schema. An SQLite file is removed with the folder in step 3:
+3. Delete `plugins/Adapt/` on each backend. On a mod server, delete `config/adapt/`, `<world>/adapt/`, and `<world>/data/adapt/`. These folders hold the configuration, language files and per-player language choices, local player profiles, the advancement store, per-world block data, diagnostic reports, the runtime cache, downloaded libraries, and, where the server offers the pack, the resource pack cache and export.
+4. With `sql.mode = "MYSQL"`, drop Adapt's tables from the `sql.database` schema. An SQLite file is removed with the folder in step 3:
 
 | Tables | Created when |
 |---|---|
-| `ADAPT_DATA`, `ADAPT_DATA_FENCE` | `sql.enabled = true` |
-| `ADAPT_ADVANCEMENT_UNREDEEMED`, `ADAPT_ADVANCEMENT_PROGRESS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_TEAMS` | `sql.enabled = true` and `advancements = true`. These hold advancement progress |
-| `ADAPT_ADVANCEMENT_MIGRATIONS` | `sql.enabled = true` and `advancements = true`. This records completed imports |
+| `ADAPT_DATA`, `ADAPT_DATA_FENCE` | `sql.mode = "MYSQL"` |
+| `ADAPT_ADVANCEMENT_UNREDEEMED`, `ADAPT_ADVANCEMENT_PROGRESS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_TEAMS` | `sql.mode = "MYSQL"` and `advancements = true` on a plugin server. These hold advancement progress |
+| `ADAPT_ADVANCEMENT_MIGRATIONS` | `sql.mode = "MYSQL"` and `advancements = true` on a plugin server. This records completed imports |
 
 Drop the advancement tables in the listed order so their foreign keys remain valid until each dependent table is removed.
 

@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 
-SQL is the authority for shared player data. Redis carries a request-correlated snapshot of the SQL owner being replaced. There is no proxy plugin. This path runs only when `sql.enabled` and `redis.enabled` are both true. Every backend that shares players uses the same schema, the same Redis service, and the same Adapt jar. An SQLite file can be shared only by backends on the same machine; backends on different machines use MySQL. `Adapt:data:v2` has no mixed-version decoder.
+SQL is the authority for shared player data. Redis carries a request-correlated snapshot of the SQL owner being replaced. There is no proxy plugin. This path runs only on plugin servers, with `redis.enabled` set to true and `sql.mode` set to `MYSQL` or `SQLITE`. Every backend that shares players uses the same schema, the same Redis service, and the same Adapt jar. An SQLite file can be shared only by backends on the same machine; backends on different machines use MySQL. `Adapt:data:v2` has no mixed-version decoder.
 
 A backend with Redis disabled reads committed SQL only. It cannot recover an uncommitted in-memory snapshot from another backend.
 
@@ -28,7 +28,7 @@ Staging covers a lost reply only after `SETEX` completes. A source that stops be
 
 | Key | Default | What it does |
 |---|---|---|
-| `redis.enabled` | `false` | Handoff. Ignored unless SQL is enabled |
+| `redis.enabled` | `false` | Handoff. Ignored when `sql.mode` is `JSON` |
 | `redis.host` | `"127.0.0.1"` | Redis address |
 | `redis.port` | `6379` | Redis port |
 | `redis.username` | `""` | ACL username. Sent when username or password is set |

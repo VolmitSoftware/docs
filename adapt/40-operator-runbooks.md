@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-08-12T00:00:00.000Z
 ---
 
-Back up `plugins/Adapt/` before replacing the jar. Back up the MySQL schema or the SQLite file when `sql.enabled` is true. Stop every backend that shares that data, then start them on the same jar. `Adapt:data:v2` has no mixed-version decoder.
+Back up `plugins/Adapt/` before replacing the jar, or `config/adapt/`, `<world>/adapt/`, and `<world>/data/adapt/` on a mod server. With `sql.mode = "MYSQL"`, back up the schema too. Stop every backend that shares that data, then start them on the same jar. `Adapt:data:v2` has no mixed-version decoder.
 
 | Change | Action |
 |---|---|
@@ -20,7 +20,7 @@ Back up `plugins/Adapt/` before replacing the jar. Back up the MySQL schema or t
 
 Malformed TOML is rejected. The previous settings stay active.
 
-Local profiles are `data/players/<uuid>.json`. A file Adapt cannot read is left in place. `<uuid>.json.pending-delete` is reset or purge state. `<uuid>.json.pending-sql` is a failed fenced SQL write. See [Cross-server SQL and Redis](/adapt/39-velocity-cross-server).
+With `sql.mode = "JSON"`, profiles are `data/players/<uuid>.json`. A file Adapt cannot read is left in place. `<uuid>.json.pending-delete` is reset or purge state. `<uuid>.json.pending-sql` is a failed fenced SQL write. See [Cross-server SQL and Redis](/adapt/39-velocity-cross-server).
 
 `/adapt default all` archives `adapt.toml` and the skill and adaptation files into `config-archive/<timestamp>/`, then regenerates them. It leaves `models.toml`, language files, and player data alone.
 

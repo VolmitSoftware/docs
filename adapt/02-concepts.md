@@ -103,8 +103,8 @@ On the one-second tick, XP past `experienceMaxLevel` grants 1 wisdom and sets th
 
 ## Storage
 
-Adapt stores one JSON file per player under `data/players/` unless `sql.enabled` is true. SQL stores the profile in `ADAPT_DATA` and the ownership fence in `ADAPT_DATA_FENCE`, either in a MySQL schema or in the local SQLite file `data/adapt.db` (`sql.type`). If a profile cannot be loaded, the player still joins and Adapt stays inactive for that player until the profile loads.
+Adapt stores player data in the local SQLite file `adapt.db` unless `sql.mode` selects `JSON` (one file per player under `players/`) or `MYSQL`. Both databases keep the profile in `ADAPT_DATA` and the ownership fence in `ADAPT_DATA_FENCE`. The files are in `plugins/Adapt/data/` on a plugin server and in `<world>/adapt/` on a mod server. If a profile cannot be loaded, the player still joins and Adapt stays inactive for that player until the profile loads.
 
-With advancements enabled, local advancement progress lives in `data/advancements.db`, also with SQLite storage. MySQL storage keeps it in `ADAPT_ADVANCEMENT_TEAMS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_PROGRESS`, and `ADAPT_ADVANCEMENT_UNREDEEMED` in the configured schema. `ADAPT_ADVANCEMENT_MIGRATIONS` prevents completed startup imports from repeating; include it when backing up or restoring advancement data. See [SQL and Redis](/adapt/01-installation-configuration#sql-and-redis) for import behavior.
+On plugin servers with advancements enabled, advancement progress lives in `data/advancements.db` with `SQLITE` and `JSON` storage. MySQL storage keeps it in `ADAPT_ADVANCEMENT_TEAMS`, `ADAPT_ADVANCEMENT_PLAYERS`, `ADAPT_ADVANCEMENT_PROGRESS`, and `ADAPT_ADVANCEMENT_UNREDEEMED` in the configured schema. `ADAPT_ADVANCEMENT_MIGRATIONS` prevents completed startup imports from repeating; include it when backing up or restoring advancement data. See [SQL and Redis](/adapt/01-installation-configuration#sql-and-redis) for import behavior.
 
 Curves, multipliers, and the key tables are in [Configuration math](/adapt/05-configuration-math).
