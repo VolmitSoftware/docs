@@ -2,7 +2,7 @@
 title: "Loot"
 description: "Iris documentation: Loot"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -93,6 +93,32 @@ With `overrideGlobalLoot: true`, a selected placement table excludes the other s
 Scope multipliers combine and scale the number of tables rolled, not item stack sizes. A factor of `0.5` drops half the tables on average, while `2` doubles them, up to 256 sources.
 
 Each table makes up to `maxTries` attempts to reach a count between `minPicked` and `maxPicked`. Each entry has a 1-in-(`table rarity` × `entry rarity`) chance. Iris rolls it once per container, so an entry that fails cannot appear in that container, however many tries are left. Set `maxTries` above `maxPicked` to allow for unsuccessful attempts.
+
+## Keep loot tables on containers
+
+Iris puts the items into a container when its chunk is loaded for the first time. On mod loaders it waits until a player first comes near. Containers in Minecraft's own structures work differently: they carry the name of a loot table, and Minecraft rolls the items when a player first opens or breaks them. Plugins that give every player their own loot recognize containers by that name.
+
+For the same behavior in Iris worlds, set `generator.keepLootTables` to `true` in [`iris.json`](/iris/03-configuration#generator):
+
+```json
+{
+  "generator": {
+    "keepLootTables": true
+  }
+}
+```
+
+You can switch it at any time, without a restart. It applies to every container that Iris has not filled yet, including those in pregenerated chunks that nobody has visited.
+
+Iris adds the loot tables of all installed packs to Minecraft as `iris:<dimension>/<table>`, whether the setting is on or off. `/loot give @s loot iris:overworld/buildings/home` rolls one of them for you.
+
+With the setting on:
+
+- Every container has one table. Iris uses the table of the object that placed it, and without one it picks one of the dimension, region, or biome tables.
+- A container that already has a Minecraft loot table keeps it.
+- An edited table reaches Minecraft when the server starts, and then counts for every container that nobody has opened.
+- Minecraft cannot roll items of other plugins or entries with `itemFlags`, `attributes`, `dyeColor`, `leatherColor`, or `customNbt`. A container with such a table gets the items directly, and so does one whose table is newer than the last start. The console names each of these tables once.
+- On Bukkit, `LootGenerateEvent` arrives when the container is opened.
 
 ## Loot tables (`IrisLootTable`)
 
