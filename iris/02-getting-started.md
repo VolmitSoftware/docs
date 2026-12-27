@@ -2,7 +2,7 @@
 title: "Getting Started"
 description: "Iris documentation: Getting Started"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -18,7 +18,7 @@ Full command trees and permissions: [04 - Commands & Permissions](/iris/04-comma
 - Iris installed and verified per [01 - Installation & Platforms](/iris/01-installation-platforms)
 - A Java 25 server or mod instance running
 - Operator access on Bukkit (the `iris.all` permission), or permission level 2 / gamemaster on modded for anything that mutates state
-- The managed `overworld` and `underworld` packs present, or your own pack installed under the platform's packs directory
+- One of the managed packs (`overworld`, `underworld` or `end`) or your own pack installed under the platform's packs directory
 
 ## Command syntax
 
@@ -81,23 +81,25 @@ Now run `/iris worlds` (alias `accesslist`). It prints two lists: Iris worlds an
 
 Stage each replacement, then restart once to apply them. Replacing `minecraft:overworld` is how you make Iris generate the selected server main world, and it keeps `level-name`, shared player data, datapacks, and the other dimensions in the same save root. See [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
 
-#### Install the bundled Overworld and Nether pair
+#### Install the bundled Overworld, Nether and End
 
-On a Paper-family server with early plugin bootstrap, the built-in `overworld` and `underworld` packs can replace the two canonical vanilla slots. Plain Spigot cannot use this exact-slot path:
+On a Paper-family server with early plugin bootstrap, the built-in `overworld`, `underworld` and `end` packs can replace the three canonical vanilla slots. Leave out the commands of a dimension you want to keep. Plain Spigot cannot use this exact-slot path:
 
 ```none
 /iris download pack=overworld
 /iris download pack=underworld
+/iris download pack=end
 ```
 
-Wait for each download to finish before starting the next. Restart, then stage both replacements:
+Wait for each download to finish before starting the next. Restart, then stage the replacements:
 
 ```none
 /iris replace minecraft:overworld type=overworld seed=123456789
 /iris replace minecraft:the_nether type=underworld seed=-987654321
+/iris replace minecraft:the_end type=end seed=555
 ```
 
-Restart once more after both report staged. The target directories must already be initialized and `allow-nether=true` must stay enabled; omitting `seed=` keeps that target's existing saved seed. After the restart the worlds retain the exact `minecraft:overworld` and `minecraft:the_nether` identities, so Nether portals keep their canonical routing. Full procedure: [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
+Restart once more after each one reports staged. The target directories must already be initialized, and `allow-nether` and `allow-end` must stay enabled; omitting `seed=` keeps that target's existing saved seed. After the restart the worlds retain the exact `minecraft:overworld`, `minecraft:the_nether` and `minecraft:the_end` identities, so Nether and End portals keep their canonical routing. Full procedure: [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle).
 
 ### Mod
 
@@ -115,7 +117,7 @@ Alias `c`. You cannot pass `seed` without also passing `pack`.
 
 The `pack:dimension` form has to be **quoted** (for example, `"custom_pack:dimensions/sky"`) because Brigadier's unquoted string type does not accept a colon. Use a bare pack such as `overworld` when its dimension key matches its name.
 
-If the pack is not installed, create refuses without downloading anything. Install `overworld` or `underworld` with the matching `pack=` download command, or install another pack with `link=<zip-url>`. Restart, then run create.
+If the pack is not installed, create refuses without downloading anything. Install `overworld`, `underworld` or `end` with the matching `pack=` download command, or install another pack with `link=<zip-url>`. Restart, then run create.
 
 ```none
 /iris create myworld overworld 1337

@@ -2,7 +2,7 @@
 title: "Concepts & Pack Layout"
 description: "Iris documentation: Concepts & Pack Layout"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -168,7 +168,7 @@ Run `/iris pack validate` before creating a world. The pack must have zero block
 
 Downloaded pack keys must match `[a-z0-9_-]+`. The check applies both to a caller-supplied expected key and to the key Iris derives from the archive.
 
-An archive installed through `link=` has no expected key. Iris uses its shortest dimension key, then alphabetical order, as the install folder name while preserving every dimension in the pack. The built-in `overworld` and `underworld` downloads carry their exact expected key. That key picks the folder name. The whole pack is validated before publication.
+An archive installed through `link=` has no expected key. Iris uses its shortest dimension key, then alphabetical order, as the install folder name while preserving every dimension in the pack. The built-in `overworld`, `underworld` and `end` downloads carry their exact expected key. That key picks the folder name. The whole pack is validated before publication.
 
 ## The bundled overworld pack
 

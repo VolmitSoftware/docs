@@ -48,6 +48,7 @@ Rotation uses fixed degrees on `x`, `y`, and `z`, all zero by default. Negative 
 |-------|---------|---------|
 | `object` | required | One load key under `objects/`, without `.iob` |
 | `position` | required | Absolute integer world coordinates; Y is not measured from the dimension floor |
+| `regions` | `[]` | Region load keys. The object generates only when one of them lies at its X and Z; an empty list accepts every region |
 | `rotation` | `{ "x": 0, "y": 0, "z": 0 }` | Fixed degrees per axis, from -360 to 360 |
 | `scale` | Dimension factor | Fixed size multiplier, 0.01 to 50; an explicit value overrides `allObjectScaleFactor` |
 | `scaleInterpolation` | `NONE` | Enlargement interpolation: `NONE`, `TRILINEAR`, `TRICUBIC`, or `TRIHERMITE` |
@@ -59,6 +60,23 @@ Rotation uses fixed degrees on `x`, `y`, and `z`, all zero by default. Negative 
 Missing objects and invalid settings are errors. The origin and the full transformed object must fit inside the dimension's build height; an overflowing object is rejected outright rather than placed as a clipped fragment.
 
 These settings affect newly generated chunks only. They do not repair objects players break, paste into existing chunks, or rewrite existing buildings after a reload. Test in fresh chunks or a disposable world. See [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout).
+
+### Different landmarks per seed
+
+Give the dimension several regions and give each landmark the `regions` it belongs to. The seed decides which region lies at a landmark's position, so every world gets the landmarks of its own region. For a whole group of landmarks, raise the dimension's `regionZoom` until one region covers all their positions:
+
+```json
+{
+  "staticObjects": [
+    { "object": "landmarks/tower", "position": { "x": 0, "y": 100, "z": 0 }, "regions": ["spawn/tower"] },
+    { "object": "landmarks/arch", "position": { "x": 0, "y": 90, "z": 0 }, "regions": ["spawn/arch"] }
+  ]
+}
+```
+
+Iris reads the region only at the object's X and Z. An object that reaches into a neighboring region still generates whole.
+
+`/iris pack validate` reports region keys that do not exist. It also reports an object that would leave the build height, as long as the entry neither scales it nor tilts it around X or Z. Without that check, the error would appear only in the worlds whose region has the object.
 
 ## Tutorial: get one object into the world
 

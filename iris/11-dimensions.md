@@ -168,7 +168,7 @@ World pack snapshots retain these values. Editing the authoring pack does not ch
 |---------------|---------------|
 | `NORMAL` | Overworld |
 | `NETHER` | Nether |
-| `THE_END` | End |
+| `THE_END` | End, with the dragon fight, end gateways and exit portal |
 | `CUSTOM` | Overworld |
 
 `fullbright` is a shortcut for an `ambientLight` of `1.0`. It lights the world evenly with a white ambient light, so nothing is darker in one place than in another. On Minecraft 26.1.2 and newer, monsters that need darkness spawn there as they do in the base template. On 1.21.1 light and darkness are one number, so those monsters only come out of the spawners in structures.
@@ -440,6 +440,53 @@ An explicit placement `scale` overrides this default, including an explicit size
 
 The factor does not change Iris structures.
 
+## Dragon crystals
+
+`dragonCrystals` places the end crystals of the dragon fight in a `THE_END` dimension. They take the place of the ones on Minecraft's obsidian pillars.
+
+```json
+{
+  "dragonCrystals": [
+    { "position": { "x": 52, "y": 92, "z": 41 } },
+    { "position": { "x": -60, "y": 140, "z": 0 }, "regions": ["end/hand"], "fight": false }
+  ]
+}
+```
+
+| Field | Default | Effect |
+|---|---|---|
+| `position` | required | The block the crystal stands in. Iris places only the crystal, so the bedrock below it and the fire around it belong in one of your objects |
+| `regions` | `[]` | Region load keys. The crystal exists only when one of these regions lies at its X and Z; an empty list accepts every region |
+| `fight` | `true` | The crystal counts in the fight and returns when players summon the dragon again. X and Z must be between -144 and 159 |
+
+A crystal with `fight` set to `false` can stand anywhere, and once destroyed it never returns. The dragon heals from the nearest crystal within about 32 blocks, whatever its `fight`.
+
+Each crystal appears when its chunk generates. In a chunk that already exists, a new entry with `fight` appears the next time players summon the dragon, and one without it never does.
+
+When the list is empty, or no entry matches the region of the world, summoning the dragon builds Minecraft's obsidian pillars and clears the blocks around them. `/iris pack validate` reports positions outside these limits and region keys that do not exist.
+
+## Dragon gateways
+
+`dragonGateways` puts the end gateways of a `THE_END` dimension where you want them. They open together when the dragon dies for the first time and lead to the outer End. Without this list, each dragon opens one of Minecraft's 20 gateways on the ring 96 blocks from the middle.
+
+```json
+{
+  "dragonGateways": [
+    { "position": { "x": -290, "y": 109, "z": 61 }, "returnPosition": { "x": -286, "y": 106, "z": 60 }, "regions": ["end/hand"] }
+  ]
+}
+```
+
+| Field | Default | Effect |
+|---|---|---|
+| `position` | required | The gateway itself. Minecraft builds the bedrock around it and clears the rest of a box that is 3 blocks wide and reaches from 2 below to 2 above it. X and Z must be between -512 and 511 |
+| `returnPosition` | required | The block a player's feet are in after coming back. It must be outside that box, on solid ground |
+| `regions` | `[]` | Region load keys. The gateway exists only when one of these regions lies at its X and Z; an empty list accepts every region |
+
+Later dragons open no more gateways. When one is missing, it opens again while players are in the End.
+
+In every End that Iris generates, the dragon flies through blocks without breaking them. The crystals of `dragonCrystals` explode without breaking blocks either; crystals that players place still do.
+
 ## Static objects
 
 `staticObjects` places saved `.iob` objects at exact world coordinates. Each entry names one object and its origin; rotation defaults to zero and an omitted scale inherits `allObjectScaleFactor`. An explicit `scale: 1` preserves the saved size.
@@ -457,7 +504,7 @@ The factor does not change Iris structures.
 }
 ```
 
-The position is the saved object's origin, usually its center, in absolute world X/Y/Z. Placements bypass random-object restrictions and span chunk boundaries, later entries overwrite earlier ones, and the full transformed object must fit within the build height. `edit` changes materials and states for this copy; `bore` clears its bounding box, `smartBore` clears enclosed interiors, and `seed` fixes randomized edits. Changes apply to newly generated chunks only. Full field reference in [20 - Object Placement](/iris/20-object-placement).
+The position is the saved object's origin, usually its center, in absolute world X/Y/Z. Placements bypass random-object restrictions and span chunk boundaries, later entries overwrite earlier ones, and the full transformed object must fit within the build height. `edit` changes materials and states for this copy; `bore` clears its bounding box, `smartBore` clears enclosed interiors, and `seed` fixes randomized edits. `regions` limits an entry to worlds that have one of these regions at its position, so [the seed can choose between several landmarks](/iris/20-object-placement#different-landmarks-per-seed). Changes apply to newly generated chunks only. Full field reference in [20 - Object Placement](/iris/20-object-placement).
 
 ## Structures
 

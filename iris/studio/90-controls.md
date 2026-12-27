@@ -50,6 +50,7 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Connect to server** | Opens the window where you paste the code from your server to work on its pack. |
 | **Create dimension** | Opens the dimension wizard with the blank template. |
 | **Duplicate …** | Opens a copy of this project as a project of its own. The first one stays as it is. |
+| **End** | Opens the newest state of the official End from GitHub as a project. On the website you download the ZIP first and then open it. |
 | **Iris samples** | Shows finished land of this template in 3D, as a whole region or as single places. |
 | **Keep editing** | Goes back to the project. |
 | **Location …** | Shows one small sample place of this template in 3D. |

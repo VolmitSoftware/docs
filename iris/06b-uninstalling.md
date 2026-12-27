@@ -2,7 +2,7 @@
 title: "Uninstalling Iris"
 description: "Remove Iris with its worlds, datapacks, and files, or reinstall it from a clean state"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -175,6 +175,7 @@ To reinstall Iris with no earlier state:
    ```none
    /iris download pack=overworld
    /iris download pack=underworld
+   /iris download pack=end
    ```
 
    Copy your own packs back into the packs folder before the restart.

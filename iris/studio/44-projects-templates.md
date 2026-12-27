@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -24,27 +24,28 @@ A project is one pack that you work on. The start page is where projects begin a
 | 4 | **Connect to server** | Works on a pack that is [on a server](/iris/studio/70-connect-server) |
 | 5 | **Overworld** | Gets the [Overworld pack](#official-packs) from GitHub |
 | 6 | **Underworld** | Gets the Underworld pack from GitHub |
-| 7 | **My templates** | Things you [kept for later](#my-templates) |
-| 8 | **Browse blocks** | Shows [all blocks](/iris/studio/42-blocks-references#look-at-blocks-without-a-project) |
-| 9 | **Recent projects** | Your projects, the last one first |
-| 10 | **Start from a template** | Ready-made worlds. Click one to see it |
-| 11 | **Use template** | Starts a project with this world |
-| 12 | The tabs and regions | What the large picture shows |
-| 13 | The places | Other parts of the same world |
+| 7 | **End** | Gets the End pack from GitHub |
+| 8 | **My templates** | Things you [kept for later](#my-templates) |
+| 9 | **Browse blocks** | Shows [all blocks](/iris/studio/42-blocks-references#look-at-blocks-without-a-project) |
+| 10 | **Recent projects** | Your projects, the last one first |
+| 11 | **Start from a template** | Ready-made worlds. Click one to see it |
+| 12 | **Use template** | Starts a project with this world |
+| 13 | The tabs and regions | What the large picture shows |
+| 14 | The places | Other parts of the same world |
 
 On the right you can look at a ready-made world before you use it. **Iris samples** shows pieces of land that Iris really generated. **Terrain** shows the shape of the land. The names after them, such as **Painted mesas**, are regions of this world. The small pictures at the bottom show other places in it.
 
 ## Official packs
 
-**Overworld** and **Underworld** are the two packs of Iris. Studio gets their current state from [GitHub](https://github.com/IrisDimensions) and makes a project of it. Use this when you want to change one of them for your server.
+**Overworld**, **Underworld** and **End** are the packs of Iris. Studio gets their current state from [GitHub](https://github.com/IrisDimensions) and makes a project of it. Use this when you want to change one of them for your server.
 
 This state can be ahead of the release that [`/iris download`](/iris/25-pack-management#download) puts on a server. To change exactly the pack that your server has, open its folder or connect to the server.
 
-In the desktop app, click **Overworld** or **Underworld**. The size of the download counts up beside the name, and then the project opens.
+In the desktop app, click the pack you want. The size of the download counts up beside the name, and then the project opens.
 
 On the website, the pack takes two steps:
 
-1. Click **Overworld**, then **Download ZIP**. The browser saves the ZIP from GitHub.
+1. Click the pack, then **Download ZIP**. The browser saves the ZIP from GitHub.
 2. Click **Open ZIP** and choose that file.
 
 The ZIP has to be the one from GitHub, unchanged.

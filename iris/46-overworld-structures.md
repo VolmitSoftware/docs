@@ -775,4 +775,4 @@ Eyes of ender, explorer and treasure maps, dolphins and `/locate structure` find
 
 To change what a structure looks like or where it appears, fork the pack first, see [27 - Configuring Overworld](/iris/27-example-configuring-overworld).
 
-Related: [18 - Structures Overview](/iris/18-structures-overview), [21c - Generated Structures](/iris/21c-generated-structures), [44 - Biome Catalog](/iris/44-biome-catalog).
+Related: [46b - Built-In End Pack](/iris/46b-end-pack), [18 - Structures Overview](/iris/18-structures-overview), [21c - Generated Structures](/iris/21c-generated-structures), [44 - Biome Catalog](/iris/44-biome-catalog).

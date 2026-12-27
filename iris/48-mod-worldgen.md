@@ -2,7 +2,7 @@
 title: "Mod Worldgen"
 description: "Use mod biomes, features, structures, dimension types, and dimensions with Iris on Fabric, Forge, and NeoForge"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-15T01:53:36.000Z
@@ -130,7 +130,7 @@ The command stores the replacement in `config/irisworldgen/modded.json`. You can
 
 Each key is the dimension's full `namespace:path`. `type` is `pack` or `pack:dimensionKey`; pack names and dimension keys are case-sensitive. `seed` is optional and defaults to the world seed. The dimension uses the pack's `borrowedDimensionType` when it sets one, otherwise the dimension type Iris generates for the pack. Borrow the dimension's own type to keep its sky, fog, and lighting.
 
-> When a replacement is staged, added, changed, or removed, the next start moves that dimension's `region`, `entities`, and `poi` folders, its Iris Mantle data, and its Iris generation history to `config/irisworldgen/replacement-recovery-<id>/`. The dimension then regenerates. Player data stays in the save. Back up the complete save first, and keep the recovery folder until you have checked the result.
+> When a replacement is staged, added, changed, or removed, the next start moves that dimension's `region`, `entities`, and `poi` folders, its Iris Mantle data, its Iris generation history, and its saved dragon fight to `config/irisworldgen/replacement-recovery-<id>/`. The dimension then regenerates. Player data stays in the save. Back up the complete save first, and keep the recovery folder until you have checked the result.
 {.is-warning}
 
 If a hand-edited entry names the pack, dimension, and seed that the dimension's Iris generation history already uses, Iris keeps the data. A replacement counts as applied only once the loaded dimension generates from Iris with the configured pack and seed. A replacement configured before the world exists applies to the new world; for a mod dimension, Iris needs one earlier start to record which dimensions are level stems. Iris records applied and staged replacements in `<world>/data/irisworldgen/dimension-replacements.json`; include it in world backups.

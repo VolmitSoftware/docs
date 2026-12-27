@@ -108,6 +108,8 @@ The file `dimensions/amber-hills.json`:
 | **Image maps**<br>`imageMaps`{#imageMaps} | Pictures that decide heights, biomes or regions, one entry for each use of a file from the image-maps folder. | List. Each entry: [use of an image map](/iris/studio/settings/image-maps#imagemapbinding) | Empty |
 | **Landmarks**<br>`landmarks`{#landmarks} | Groups of small image maps and objects that repeat across the world at places drawn from the seed. | List. Each entry: [landmark](/iris/studio/settings/image-maps#landmark) | Empty |
 | **Static objects**<br>`staticObjects`{#staticObjects} | Objects at fixed places in the world, such as a spawn building. They are placed when the chunk is generated. Where two of them overlap, the later one in the list wins. | List. Each entry: [object at a fixed place](/iris/studio/settings/object-placement#staticobject) | Empty |
+| **Dragon crystals**<br>`dragonCrystals`{#dragonCrystals} | End crystals that heal the dragon. They take the place of the ones on the obsidian pillars of Minecraft. Each one appears when its chunk is generated, and a destroyed one stays gone until players summon the dragon again. Only for a world whose environment is `THE_END`. When the list is empty, summoning the dragon builds the pillars of Minecraft. | List. Each entry: [end crystal](#dragoncrystal) | Empty |
+| **Dragon gateways**<br>`dragonGateways`{#dragonGateways} | End gateways that open together when the dragon dies for the first time. They replace the ones that Minecraft opens on a ring 96 blocks from the middle. Later dragons open no more, and a missing one opens again while players are in the End. Only for a world whose environment is `THE_END`. When the list is empty, each dragon opens a gateway of Minecraft. | List. Each entry: [end gateway](#dragongateway) | Empty |
 | **Fullbright**<br>`fullbright`{#fullbright} | When true, everything in the dimension is fully lit. | `true` or `false` | `false` |
 | **Upper dimension**<br>`upperDimension`{#upperDimension} | The name of a second dimension whose terrain hangs upside down from the top of the world, like the roof of the nether. `none` turns it off. | Name of a file in [`dimensions`](#settings) | `none` |
 | **Upper dimension gap**<br>`upperDimensionGap`{#upperDimensionGap} | The fewest blocks of air between the ground and the terrain that hangs above it. | Whole number, 0 to 256 | `32` |
@@ -249,6 +251,30 @@ Used by [World border: Center](#worldboundary-center).
 |---|---|---|---|
 | **X**<br>`x`{#worldboundarycenter-x} | The X coordinate of the middle. | Number, -29999984 to 29999984 | `0` |
 | **Z**<br>`z`{#worldboundarycenter-z} | The Z coordinate of the middle. | Number, -29999984 to 29999984 | `0` |
+
+## End crystal {#dragoncrystal}
+
+One end crystal at one place in the world. It heals the dragon while the dragon is near.
+
+Used by [Dragon crystals](#dragonCrystals).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Position**<br>`position`{#dragoncrystal-position} | The block in the world that the crystal stands in. Iris places only the crystal. The bedrock below it and the fire around it belong in an object of the pack. | [Position](/iris/studio/settings/values#position) | **Required** |
+| **Regions**<br>`regions`{#dragoncrystal-regions} | The crystal exists only when the region at its X and Z is one of these. When the list is empty, any region will do. | List. Each entry: name of a file in [`regions`](/iris/studio/settings/regions) | Empty |
+| **Fight**<br>`fight`{#dragoncrystal-fight} | Whether the crystal counts in the dragon fight and returns when players summon the dragon again. Its X and Z must then be between -144 and 159. When false, it can stand anywhere, and a destroyed one never returns. | `true` or `false` | `true` |
+
+## End gateway {#dragongateway}
+
+One end gateway at one place in the world. It opens when the dragon dies for the first time and leads to the outer End.
+
+Used by [Dragon gateways](#dragonGateways).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Position**<br>`position`{#dragongateway-position} | The block in the world that is the gateway. X and Z must be between -512 and 511. When the gateway opens, Minecraft builds bedrock around it and clears the rest of a box that is 3 blocks wide and reaches from 2 below to 2 above it. | [Position](/iris/studio/settings/values#position) | **Required** |
+| **Return position**<br>`returnPosition`{#dragongateway-returnPosition} | The block in the world where a player's feet are after coming back through the gateway. It must be outside the box of the gateway. | [Position](/iris/studio/settings/values#position) | **Required** |
+| **Regions**<br>`regions`{#dragongateway-regions} | The gateway exists only when the region at its X and Z is one of these. When the list is empty, any region will do. | List. Each entry: name of a file in [`regions`](/iris/studio/settings/regions) | Empty |
 
 ## Stacked dimensions {#dimensionstack}
 

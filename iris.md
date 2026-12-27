@@ -120,6 +120,7 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 
 - [Structures Overview](/iris/18-structures-overview)
 - [Built-In Pack Structures](/iris/46-overworld-structures)
+- [Built-In End Pack](/iris/46b-end-pack)
 - [Native Structures & Datapacks](/iris/22-native-structures-datapacks)
 - [Objects](/iris/19-objects)
 - [Object Placement](/iris/20-object-placement)

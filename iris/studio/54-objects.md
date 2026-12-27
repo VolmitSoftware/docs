@@ -428,6 +428,7 @@ A spawn house or a monument needs one exact position. That is a setting of the d
 |---|---|---|
 | **object** | The object, without `.iob` | required |
 | **position** | Its middle in the world | required |
+| **regions** | Places it only in worlds with one of these regions at that spot | every region |
 | **rotation** | Fixed degrees around **x**, **y** and **z**, from -360 to 360 | `0` |
 | **scale** | A fixed size from 0.01 to 50 | the factor of the dimension |
 | **scaleInterpolation** | Rounds the cubes of an enlarged object | `NONE` |
@@ -439,6 +440,39 @@ A fixed object stands there whatever the land is like. Iris does not look for th
 
 > The object must fit between the bottom and the top of the dimension. It replaces what is there, even bedrock.
 {.is-warning}
+
+## Set the crystals of the dragon
+
+In a dimension whose **environment** is `THE_END`, players fight the dragon. You decide where the end crystals that heal it stand.
+
+1. Open **Pack → Dimension** and click the tab **Settings**.
+2. Type `dragonCrystals` in **Find a setting** and click **Add**. In a dimension without a dragon, the setting is not in the list.
+3. Click **Add item** at the top. The new entry **Item 1** opens.
+4. Click **position**. Click **Add** beside **x**, **y** and **z**, and type the block in which the crystal stands.
+
+| Setting | What it does | Default |
+|---|---|---|
+| **position** | The block in which the crystal stands. The bedrock below it and the fire around it belong in one of your objects | required |
+| **regions** | Places it only in worlds with one of these regions at that spot | every region |
+| **fight** | The crystal counts in the fight and returns when players summon the dragon again. **x** and **z** must be between -144 and 159 | `true` |
+
+Turn **fight** off for a crystal farther away. It can stand anywhere, and once destroyed it never returns. [Dragon crystals](/iris/11-dimensions#dragon-crystals) has an example of the file.
+
+## Set the end gateways
+
+In the same dimension, `dragonGateways` decides where the end gateways to the outer End open. Without entries, each dragon opens one of Minecraft's gateways.
+
+1. In the tab **Settings**, type `dragonGateways` in **Find a setting** and click **Add**.
+2. Click **Add item** at the top. The new entry **Item 1** opens.
+3. Fill in **position** and **returnPosition** the same way as for a crystal.
+
+| Setting | What it does | Default |
+|---|---|---|
+| **position** | The gateway itself. Minecraft builds bedrock around it, so keep 2 blocks above and below and 1 block to each side free. **x** and **z** must be between -512 and 511 | required |
+| **returnPosition** | Where a player's feet are after coming back. It must be outside that box, on solid ground | required |
+| **regions** | Opens it only in worlds with one of these regions at that spot | every region |
+
+All of them open when the dragon dies for the first time. [Dragon gateways](/iris/11-dimensions#dragon-gateways) has an example of the file.
 
 ## Remove an object
 

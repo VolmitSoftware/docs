@@ -46,7 +46,7 @@ Not stored:
 - **Biomes.**
 - **Jigsaw blocks, structure blocks, structure voids, and moving-piston placeholders.** These are filtered out when the `.iob` is read. Tile data at an omitted or missing block position is also discarded. A moving-piston placeholder exists only while a piston moves. Normal and sticky pistons are saved.
 
-**Clearing space.** Use `void_air` inside an object where placement should remove existing terrain. Plain `minecraft:air` is not saved. `cave_air` is saved, but a placement does not write it.
+**Clearing space.** Use `void_air` inside an object where placement should remove existing terrain. Plain `minecraft:air` is not saved. `cave_air` is saved too. Structures and [static objects](/iris/20-object-placement#static-objects-at-fixed-coordinates) write it, also on a [site that keeps the land as it is](/iris/21c-generated-structures#land-that-stays-as-it-is). The scattered objects of biomes and regions do not.
 
 ### Size limits
 

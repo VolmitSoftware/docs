@@ -2,7 +2,7 @@
 title: "Iris Studio: World settings"
 description: "Floor, ceiling, sea level and environment of a dimension, and which of them you cannot change later"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -108,7 +108,7 @@ The environment decides how Minecraft treats the world. It has no influence on t
 |---|---|---|
 | **NORMAL** | Blue sky, day and night | Like the Overworld: beds work, raids can happen |
 | **NETHER** | Fog and no sky, always the same light | Like the Nether: beds explode, water evaporates, lava flows far, one block counts as eight in portals |
-| **THE_END** | Dark sky without sun | Like the End: beds explode |
+| **THE_END** | Dark sky without sun | Like the End: beds explode, and players fight the dragon in the middle of the world |
 | **CUSTOM** | Like **NORMAL** | Like **NORMAL**. The server treats it as a kind of world of its own |
 
 To change single rules, for example a Nether where beds work, use [`dimensionOptions`](/iris/studio/settings/dimensions#dimensionOptions) in the [workspace](/iris/studio/41-edit-settings). [Dimensions](/iris/11-dimensions#environment-and-dimension-type-options) lists every option.

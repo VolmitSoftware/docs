@@ -143,7 +143,7 @@ Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-d
 | `facing` | `CENTER` | Where the objects look: `CENTER`, `OUTWARD`, `AXIS` (all toward the entrance) or `RANDOM` |
 | `stray` | `0` | Blocks an object may stand off its spot |
 | `gaps` | `0` | The share of the spots that stay empty |
-| `ground` | `FOLLOW` | `FOLLOW` leaves the land as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, `KEEP` [changes no block of the land](#land-that-stays-as-it-is) |
+| `ground` | `FOLLOW` | `FOLLOW` leaves the land as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, `KEEP` [leaves the land as it is](#land-that-stays-as-it-is) |
 | `maxCut` | `5` | How many blocks a `LEVEL` site may dig into the land or stand over it, up to 32. Where it takes more, the site moves aside |
 | `terraces` | `1` | How many terraces a `LEVEL` site with the `AXIS` pattern may step down through toward its entrance, up to 6 |
 | `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along. With `KEEP`, only the columns the object stands in count |
@@ -187,7 +187,7 @@ The center object looks toward the entrance. On a slope, the entrance is on the 
 }
 ```
 
-Iris levels, digs and fills nothing. The object goes into the ground and into water, and what is empty in it stays land. The plants of the biome grow right up to it.
+Iris levels and fills nothing. The object goes into the ground and into water, what is empty in it stays land, and the plants of the biome grow right up to it. Two things dig the land out, so that rooms and shafts stay open where rock would reach into them: cave air (`minecraft:cave_air`) saved in an object, and what a [recipe](/iris/17-procedural-objects) clears, such as the inside of a box or a building and the blocks of a drawing with [`clear`](/iris/17c-procedural-buildings).
 
 Only the columns in which the object stands in the ground count, with two blocks around. The object gets the middle one of their heights, under water that of the bed. The biome at their edges has to fit, `maxSlope` applies to them, no more than a tenth of them may be water, and no cave may lie right under them. The rest of the object may reach over a cliff, a river or another biome.
 

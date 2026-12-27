@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-All 1115 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
+All 1119 names that settings have in the files of a pack. Look a name up with your browser's search (`Ctrl` + `F`, or `Command` + `F` on a Mac), and click the place where you found it.
 
 ## A {#letter-a}
 
@@ -313,6 +313,8 @@ All 1115 names that settings have in the files of a pack. Look a name up with yo
 | `doors`{#key-doors} | [Doors](/iris/studio/settings/doors#doors), [Building](/iris/studio/settings/procedural-buildings#partbuilding-doors), [Corridors](/iris/studio/settings/structure-layouts#dungeoncorridor-doors) |
 | `dormers`{#key-dormers} | [Building](/iris/studio/settings/procedural-buildings#partbuilding-dormers) |
 | `downfallType`{#key-downfallType} | [Biome of your own](/iris/studio/settings/biomes#biomecustom-downfallType) |
+| `dragonCrystals`{#key-dragonCrystals} | [Dimensions](/iris/studio/settings/dimensions#dragonCrystals) |
+| `dragonGateways`{#key-dragonGateways} | [Dimensions](/iris/studio/settings/dimensions#dragonGateways) |
 | `drainage`{#key-drainage} | [Water of the dimension](/iris/studio/settings/water#hydrology-drainage) |
 | `drawing`{#key-drawing} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-drawing) |
 | `droop`{#key-droop} | [Colony](/iris/studio/settings/procedural-parts#partcolony-droop), [Stem](/iris/studio/settings/procedural-parts#partstem-droop) |
@@ -387,6 +389,7 @@ All 1115 names that settings have in the files of a pack. Look a name up with yo
 | `field`{#key-field} | [Part](/iris/studio/settings/procedural-parts#proceduralpart-field) |
 | `fieldCount`{#key-fieldCount} | [Town](/iris/studio/settings/structure-layouts#townlayout-fieldCount) |
 | `fields`{#key-fields} | [Town](/iris/studio/settings/structure-layouts#townlayout-fields) |
+| `fight`{#key-fight} | [End crystal](/iris/studio/settings/dimensions#dragoncrystal-fight) |
 | `fill`{#key-fill} | [Bottom of a crevasse](/iris/studio/settings/water-policy#crevassebottom-fill) |
 | `filled`{#key-filled} | [Openings in a wall](/iris/studio/settings/procedural-buildings#wallgaps-filled) |
 | `fillEpsilon`{#key-fillEpsilon} | [Where rain runs](/iris/studio/settings/water#hydrologydrainage-fillEpsilon) |
@@ -825,7 +828,7 @@ All 1115 names that settings have in the files of a pack. Look a name up with yo
 | `poolRole`{#key-poolRole} | [Hand](/iris/studio/settings/procedural-parts#parthand-poolRole) |
 | `porch`{#key-porch} | [Front door](/iris/studio/settings/procedural-buildings#buildingdoor-porch) |
 | `pose`{#key-pose} | [Hand](/iris/studio/settings/procedural-parts#parthand-pose) |
-| `position`{#key-position} | [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-position), [Marker on a block of an object](/iris/studio/settings/object-placement#blockmarker-position), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-position) |
+| `position`{#key-position} | [Door of an object](/iris/studio/settings/structure-layouts#objectdoor-position), [Marker on a block of an object](/iris/studio/settings/object-placement#blockmarker-position), [End crystal](/iris/studio/settings/dimensions#dragoncrystal-position), [End gateway](/iris/studio/settings/dimensions#dragongateway-position), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-position) |
 | `postProcessing`{#key-postProcessing} | [Dimensions](/iris/studio/settings/dimensions#postProcessing) |
 | `postProcessingSlabs`{#key-postProcessingSlabs} | [Dimensions](/iris/studio/settings/dimensions#postProcessingSlabs) |
 | `postProcessingWalls`{#key-postProcessingWalls} | [Dimensions](/iris/studio/settings/dimensions#postProcessingWalls) |
@@ -868,7 +871,7 @@ All 1115 names that settings have in the files of a pack. Look a name up with yo
 | `reason`{#key-reason} | [Entities](/iris/studio/settings/entities#reason) |
 | `recipes`{#key-recipes} | [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects-recipes) |
 | `region`{#key-region} | [Region with a weight](/iris/studio/settings/dimensions#regionentry-region) |
-| `regions`{#key-regions} | [Dimensions](/iris/studio/settings/dimensions#regions) |
+| `regions`{#key-regions} | [Dimensions](/iris/studio/settings/dimensions#regions), [End crystal](/iris/studio/settings/dimensions#dragoncrystal-regions), [End gateway](/iris/studio/settings/dimensions#dragongateway-regions), [Object at a fixed place](/iris/studio/settings/object-placement#staticobject-regions) |
 | `regionStyle`{#key-regionStyle} | [Dimensions](/iris/studio/settings/dimensions#regionStyle) |
 | `regionZoom`{#key-regionZoom} | [Dimensions](/iris/studio/settings/dimensions#regionZoom) |
 | `relative`{#key-relative} | [Branches](/iris/studio/settings/procedural-parts#partbranches-relative) |
@@ -887,6 +890,7 @@ All 1115 names that settings have in the files of a pack. Look a name up with yo
 | `rerollable`{#key-rerollable} | [Loot](/iris/studio/settings/loot#rerollable) |
 | `respawnAnchorWorks`{#key-respawnAnchorWorks} | [Rules of the dimension](/iris/studio/settings/dimensions#dimensiontypeoptions-respawnAnchorWorks) |
 | `retaining`{#key-retaining} | [Site](/iris/studio/settings/structure-layouts#sitelayout-retaining), [Town](/iris/studio/settings/structure-layouts#townlayout-retaining) |
+| `returnPosition`{#key-returnPosition} | [End gateway](/iris/studio/settings/dimensions#dragongateway-returnPosition) |
 | `ribs`{#key-ribs} | [Roof](/iris/studio/settings/procedural-buildings#partroof-ribs) |
 | `ridge`{#key-ridge} | [Roof](/iris/studio/settings/procedural-buildings#partroof-ridge) |
 | `right`{#key-right} | [Layer of a drawing](/iris/studio/settings/procedural-buildings#drawinglayer-right), [Block of a piece of furniture](/iris/studio/settings/procedural-buildings#furnitureblock-right) |

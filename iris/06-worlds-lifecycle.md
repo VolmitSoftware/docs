@@ -193,6 +193,31 @@ Restart after both downloads finish. Then stage each replacement, waiting for it
 
 Restart again after both replacements are staged. The first restart loads the packs; the second applies the replacements. Vanilla portals continue to connect this Overworld and Nether pair. A separately created `iris:*` world is outside that pair. A dedicated Fabric, Forge, or NeoForge server uses the same sequence; `allow-nether` is not checked there.
 
+### Replace the End
+
+Start with the vanilla End folder already created and `settings.allow-end: true` in `bukkit.yml`. Download the End pack and restart after the download finishes:
+
+```none
+/iris download pack=end
+```
+
+Stage the replacement and restart again:
+
+```none
+/iris replace minecraft:the_end type=end seed=555
+```
+
+End portals in strongholds lead to the new End, and the dragon fight starts anew. The seed chooses which main island the world gets, so another `seed` can give you another island. A dedicated Fabric, Forge, or NeoForge server uses the same sequence; `allow-end` is not checked there.
+
+To keep the End of Minecraft and add this one beside it, create a world of its own instead. End portals do not lead to it. Use `/iris tp my_end` on Bukkit-family servers and `/iris tp irisworldgen:my_end` on mod loaders:
+
+| Platform | Command |
+|---|---|
+| Bukkit-family | `/iris create name=my_end type=end seed=555` |
+| Fabric, Forge, NeoForge | `/iris create my_end end 555` |
+
+### Players after a replacement
+
 After an Overworld replacement, players whose old positions are unsafe or unavailable are moved to the new safe spawn. If Iris cannot establish a safe spawn, it blocks entry and reports the problem.
 
 ### Replace on Fabric, Forge, and NeoForge
@@ -211,7 +236,7 @@ On a dedicated Fabric, Forge, or NeoForge server, install the pack and restart t
 
 The arguments, aliases, and target names match the Paper-family command: `main`/`overworld`, `nether`/`the_nether`, `end`/`the_end`, and the save's `<level-name>`, `<level-name>_nether`, and `<level-name>_the_end` resolve to the three vanilla dimensions. An Iris world is named `irisworldgen:<name>`, `iris:<name>`, or just `<name>`. The target must already exist, the pack's environment must match a vanilla target, and a target with a staged replacement refuses another until you restart or run `off`. A dimension that a mod creates in code while the server starts, instead of defining it as a level stem, is refused; see [48 - Mod Worldgen](/iris/48-mod-worldgen#replace-a-mod-dimension). The command requires gamemaster level.
 
-On the restart, the target's `region`, `entities`, and `poi` folders, its Iris Mantle data, and its Iris generation history move to `config/irisworldgen/replacement-recovery-<id>/`, and the dimension regenerates in place under the same key and save. `level.dat`, player data, the world seed, datapacks, and the other dimensions stay as they are, so Nether portals keep connecting the Overworld and the Nether. Keep the recovery folder and your complete backup until you have checked the result. Running `/iris replace` again on a replaced dimension regenerates it again.
+On the restart, the target's `region`, `entities`, and `poi` folders, its Iris Mantle data, its Iris generation history, and its saved dragon fight move to `config/irisworldgen/replacement-recovery-<id>/`, and the dimension regenerates in place under the same key and save. `level.dat`, player data, the world seed, datapacks, and the other dimensions stay as they are, so Nether portals keep connecting the Overworld and the Nether. Keep the recovery folder and your complete backup until you have checked the result. Running `/iris replace` again on a replaced dimension regenerates it again.
 
 On mod loaders all dimensions share the save's world seed. A kept seed is the target's current one: the world seed, the seed of an earlier replacement, or an Iris world's own seed. An explicit seed sets the Iris terrain of the replaced dimension only; `/seed` and the other dimensions keep the world seed, and so does Minecraft's own structure placement in that dimension.
 

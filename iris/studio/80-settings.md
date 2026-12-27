@@ -21,7 +21,7 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 132 | [Materials](/iris/studio/53-palettes) |
 | [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Settings](/iris/studio/41-edit-settings) |
 | [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
-| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 126 | [Materials](/iris/studio/53-palettes) |
+| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 134 | [Materials](/iris/studio/53-palettes) |
 | [`doors`](/iris/studio/settings/doors) | The doorways and markers of an object, where structures join it to others | 2 | [Settings](/iris/studio/41-edit-settings) |
 | [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 33 | [Settings](/iris/studio/41-edit-settings) |
 | [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
@@ -43,7 +43,7 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Numbers, ranges and positions](/iris/studio/settings/values) | Small values that many files share | 19 |
 | [Noise and blending](/iris/studio/settings/noise) | Noise styles, ranges with noise, and how heights are blended | 20 |
 | [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 60 |
-| [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 115 |
+| [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 116 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 72 |
 | [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 208 |
 | [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 255 |

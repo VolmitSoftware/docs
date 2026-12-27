@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -57,6 +57,7 @@ Validate installed packs from the server console:
 ```none
 /iris pack validate pack=overworld
 /iris pack validate pack=underworld
+/iris pack validate pack=end
 ```
 
 Each `pack validate` must finish with no blocking errors.
@@ -113,7 +114,7 @@ Folia supports `/iris create` without restarting for ordinary world creation. In
 
 ### Installing the first pack
 
-Use `/iris download pack=overworld`, `/iris download pack=underworld`, or `/iris download link=https://host/path/pack.zip`. The two pack names resolve to the newest stable release. A custom link must use HTTP or HTTPS and end in `.zip`; when the archive contains multiple dimensions, the shortest dimension key becomes the install folder. A successful command leaves the server running and tells you to restart before using the pack.
+Use `/iris download pack=overworld`, `/iris download pack=underworld`, `/iris download pack=end`, or `/iris download link=https://host/path/pack.zip`. The three pack names resolve to the newest stable release. A custom link must use HTTP or HTTPS and end in `.zip`; when the archive contains multiple dimensions, the shortest dimension key becomes the install folder. A successful command leaves the server running and tells you to restart before using the pack.
 
 Create your first world with [02 - Getting Started](/iris/02-getting-started).
 
@@ -135,6 +136,7 @@ Validate the installed packs:
 ```none
 /iris pack validate overworld
 /iris pack validate underworld
+/iris pack validate end
 ```
 
 Resolve blocking pack-validation errors before creating a world.
@@ -229,7 +231,7 @@ Keep both caches for subsequent offline starts. Changing Iris or Minecraft versi
 
 A server can start without installed packs. Download one explicitly before creating worlds.
 
-On Bukkit, use `/iris download pack=overworld`, `/iris download pack=underworld`, or `/iris download link=<http(s)-zip-url>`. To replace an installed pack with a backup of its current files, add `overwrite=true`. For example:
+On Bukkit, use `/iris download pack=overworld`, `/iris download pack=underworld`, `/iris download pack=end`, or `/iris download link=<http(s)-zip-url>`. To replace an installed pack with a backup of its current files, add `overwrite=true`. For example:
 
 ```none
 /iris download pack=overworld overwrite=true

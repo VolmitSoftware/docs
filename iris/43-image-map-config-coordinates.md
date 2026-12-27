@@ -2,7 +2,7 @@
 title: "Image Map Configuration & Coordinates"
 description: "Complete Iris image-map, binding, coordinate, sampling, and world-boundary reference"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-24T00:00:00.000Z
@@ -168,7 +168,7 @@ Iris checks the terrain with fixed maps applied and all landmarks excluded. The 
 
 Each variant has its own binding keys and masks. Include at least one terrain height, biome, region or surface block binding. Image origins use local X/Z. A height mask blends into the underlying height, and a categorical mask selects the landmark at a weight of 0.5 or greater. A map using `ERROR` must cover the entire footprint including its sampling kernel.
 
-Attached objects use [static object fields](/iris/19-objects). Their `position.x` and `position.z` are offsets from the group origin. Their `position.y` is absolute world Y. Rotation turns both the offsets and the objects. Fixed dimension objects take precedence where blocks coincide. Vanilla datapack exports omit image maps and landmarks.
+Attached objects use [static object fields](/iris/20-object-placement#static-objects-at-fixed-coordinates), except `regions`: a landmark chooses its objects with its variants. Their `position.x` and `position.z` are offsets from the group origin. Their `position.y` is absolute world Y. Rotation turns both the offsets and the objects. Fixed dimension objects take precedence where blocks coincide. Vanilla datapack exports omit image maps and landmarks.
 
 ## Axes and anchor
 

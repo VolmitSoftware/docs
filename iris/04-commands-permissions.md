@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -35,7 +35,7 @@ On Bukkit-family servers, creation progress appears on screen and in the console
 
 A player-issued Bukkit create automatically teleports you into the new world. If automatic teleport fails, the world remains available; retry with `/iris tp tutorial`.
 
-If the pack is missing, Iris identifies the exact supported download form (`pack=overworld`, `pack=underworld`, or `link=<zip-url>`) and does not create the world. After a successful runtime pack install, `/iris create` remains locked until the requested server restart loads that pack's registry entries; it reports the restart requirement without restarting or creating a world.
+If the pack is missing, Iris identifies the exact supported download form (`pack=overworld`, `pack=underworld`, `pack=end`, or `link=<zip-url>`) and does not create the world. After a successful runtime pack install, `/iris create` remains locked until the requested server restart loads that pack's registry entries; it reports the restart requirement without restarting or creating a world.
 
 ### Pregenerate an area
 
@@ -85,7 +85,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 | Goal | Bukkit-family | Fabric / Forge / NeoForge | Detailed guide |
 |---|---|---|---|
-| Replace the exact vanilla Overworld and Nether with the bundled pair | **Paper-family, not Spigot:** download `overworld`, then `underworld`. Restart once so their registry data loads, stage both replacements, and restart once more | Same sequence on a dedicated server | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
+| Replace the exact vanilla Overworld, Nether and End with the bundled packs | **Paper-family, not Spigot:** download `overworld`, `underworld` and `end`, one after the other. Restart once so their registry data loads, stage the replacements, and restart once more | Same sequence on a dedicated server | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 | Generate an existing mod dimension with an Iris pack | Not available | `/iris replace examplemod:skylands type=skylands`, then restart | [48 - Mod Worldgen](/iris/48-mod-worldgen#replace-a-mod-dimension) |
 | See the size and piece count of a structure in your pack | `/iris structure info overworld <structure>` | `/iris structure info <structure>` while in its Iris dimension | [21c - Generated Structures](/iris/21c-generated-structures) |
 | Link Iris Studio to the server | `/iris studio editor pack=overworld` | `/iris studio editor pack=overworld` | [Connect a server](/iris/studio/70-connect-server) |
@@ -160,7 +160,7 @@ Use the Bukkit command names shown below.
 | `remove` | `rm` | **Bukkit** | `<world> [delete=true]` | Remove a managed Iris world. Disk deletion defaults to true. `world` is a name, so worlds that exist only on disk are accepted |
 | `loadWorld` | `import` | **Bukkit** | `<world>`, player origin | Load a managed Iris world |
 | `unloadWorld` | | **Bukkit** | `<world>`, player origin | Unload an Iris world |
-| `download` | `dl` | Both | Exactly one of `pack=overworld`, `pack=underworld`, or `link=<http(s)-zip-url>`, plus optional `overwrite=false` | Install the latest stable built-in release or a direct ZIP. `overwrite=true` replaces the installed authoring pack and retains its backup. Close Studio first and restart after installation |
+| `download` | `dl` | Both | Exactly one of `pack=overworld`, `pack=underworld`, `pack=end`, or `link=<http(s)-zip-url>`, plus optional `overwrite=false` | Install the latest stable built-in release or a direct ZIP. `overwrite=true` replaces the installed authoring pack and retains its backup. Close Studio first and restart after installation |
 | `reload` | | Both | — | Reload `iris.json` and locale. Modded also schedules forced datapack regeneration |
 | `catalog` | | **Modded** | `[namespace\|refresh]` | List the worldgen content of loaded mods, show one namespace, or capture the catalog again. See [48 - Mod Worldgen](/iris/48-mod-worldgen) |
 | `seed` | | **Modded** | — | Print world and engine seeds |
@@ -180,7 +180,7 @@ Use the Bukkit command names shown below.
 
 Only one pack download can run at a time. Wait for it to finish before starting another. Progress appears in chat or the console.
 
-The supported exact bundled-pair sequence is `/iris download pack=overworld`, wait for success, then `/iris download pack=underworld` and wait again. Restart once so Minecraft loads their dimension types and custom biomes. Then run `/iris replace minecraft:overworld type=overworld seed=<overworld-seed>` and `/iris replace minecraft:the_nether type=underworld seed=<nether-seed>`. Restart once more to apply both replacements. Omit either seed argument when that slot should retain its existing saved seed.
+To replace the vanilla dimensions with the bundled packs, run `/iris download pack=overworld`, wait for success, then do the same with `pack=underworld` and `pack=end`. Restart once so Minecraft loads their dimension types and custom biomes. Then run `/iris replace minecraft:overworld type=overworld seed=<overworld-seed>`, `/iris replace minecraft:the_nether type=underworld seed=<nether-seed>` and `/iris replace minecraft:the_end type=end seed=<end-seed>`. Restart once more to apply the replacements. Leave out the commands of a dimension you want to keep. Omit a seed argument when that slot should retain its existing saved seed.
 
 ---
 
@@ -194,7 +194,7 @@ Replacement takes effect after a restart and keeps the previous dimension folder
 
 On dedicated Fabric, Forge, and NeoForge servers, `/iris replace` takes the same arguments and target names. An Iris world is `irisworldgen:<name>`, `iris:<name>`, or a bare name. Any other loaded dimension is accepted by its full `namespace:path` when the server creates it from a level stem; dimensions a mod creates in code at startup are refused. The restart moves the target's terrain to `config/irisworldgen/replacement-recovery-<id>/` and regenerates it under the same key. Seed `-9223372036854775808` is reserved there. `/iris replace <target> off` is modded-only. See [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle#replace-on-fabric-forge-and-neoforge).
 
-Multiple distinct slots may be staged with independent seeds before one restart. Replacing both exact Overworld and Nether slots preserves vanilla portal routing between those canonical identities. Replacing an arbitrary `iris:*` world does not add it to that route. Replacing `minecraft:overworld` makes Iris the current main-world generator without changing `level-name`.
+Multiple distinct slots may be staged with independent seeds before one restart. Replacing the exact Overworld, Nether and End slots preserves vanilla portal routing between those canonical identities. Replacing an arbitrary `iris:*` world does not add it to that route. Replacing `minecraft:overworld` makes Iris the current main-world generator without changing `level-name`.
 
 ---
 

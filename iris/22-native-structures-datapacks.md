@@ -21,7 +21,7 @@ For structures that Iris builds from your own objects, see [21c - Generated Stru
 | Choose the places yourself | [Place a native structure yourself](#place-a-native-structure-yourself) |
 | Let an eye of ender or a map lead to a structure of your pack | [Lead eyes of ender and maps to your own structures](#lead-eyes-of-ender-and-maps-to-your-own-structures) |
 | Add structures from a datapack | [Add a structure datapack](#add-a-structure-datapack) |
-| Turn the structures of Minecraft on in Overworld or Underworld | [What the built-in packs keep](#what-the-built-in-packs-keep) |
+| Turn the structures of Minecraft on in Overworld, Underworld or End | [What the built-in packs keep](#what-the-built-in-packs-keep) |
 
 Changes apply to chunks generated afterwards. Terrain and structures that already exist stay as they are.
 
@@ -59,12 +59,13 @@ A structure of the game, of a mod or of a datapack starts on the surface only wh
 
 ## What the built-in packs keep
 
-Overworld and Underworld have [structures of their own](/iris/46-overworld-structures), and turn most of Minecraft's off:
+[Overworld and Underworld](/iris/46-overworld-structures) and [End](/iris/46b-end-pack) have structures of their own, and turn most of Minecraft's off:
 
 | Pack | Structures of Minecraft | Features of Minecraft |
 |---|---|---|
 | Overworld | Abandoned camps | Amethyst geodes |
 | Underworld | None | None |
+| End | None | None |
 
 Abandoned camps stand only in biomes of Minecraft's Overworld. The biomes of Underworld answer with biomes of the Nether, so it has no camps. On [steep land](#steep-land) no camp starts, and Overworld sets a `frequencyOverrides` multiplier of `1.75` for `minecraft:abandoned_camp` to make up for those.
 

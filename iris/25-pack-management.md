@@ -214,20 +214,21 @@ Arguments are positional.
 
 | Command | Syntax |
 |---------|--------|
-| Bukkit and modded | `/iris download pack=overworld`, `/iris download pack=underworld`, or `/iris download link=<http(s)-zip-url>` (alias `/iris dl`) |
+| Bukkit and modded | `/iris download pack=overworld`, `/iris download pack=underworld`, `/iris download pack=end`, or `/iris download link=<http(s)-zip-url>` (alias `/iris dl`) |
 
 | Param | Default | What it does |
 |-------|---------|--------------|
-| `pack` | mutually exclusive with `link` | Accepts exactly `overworld` or `underworld`. Case-insensitive |
+| `pack` | mutually exclusive with `link` | Accepts exactly `overworld`, `underworld` or `end`. Case-insensitive |
 | `link` | mutually exclusive with `pack` | Direct HTTP(S) URL whose path ends in `.zip` |
 | `overwrite` | `false` | Replace an installed authoring pack and retain its previous directory in `packs/.backups/<key>-<id>/` |
 
-`overworld` and `underworld` follow each repository's latest stable GitHub release asset, so a download gets the current release without a new Iris jar. Existing directories are left alone unless you pass `overwrite=true`.
+`overworld`, `underworld` and `end` follow each repository's latest stable GitHub release asset, so a download gets the current release without a new Iris jar. Existing directories are left alone unless you pass `overwrite=true`.
 
 | Pack | Source |
 |------|--------|
 | `overworld` | `https://github.com/IrisDimensions/overworld/releases/latest/download/overworld.zip` |
 | `underworld` | `https://github.com/IrisDimensions/underworld/releases/latest/download/underworld.zip` |
+| `end` | `https://github.com/IrisDimensions/end/releases/latest/download/end.zip` |
 
 World and studio commands never download a pack for you. A GitHub branch archive works through `link=https://github.com/<owner>/<repository>/archive/refs/heads/<branch>.zip`. For a direct ZIP with multiple dimensions, Iris uses the shortest dimension key, then alphabetical order, as the destination folder.
 
@@ -238,6 +239,7 @@ Close the studio world before replacing its authoring pack.
 ```none
 /iris download pack=overworld overwrite=true
 /iris download pack=underworld overwrite=true
+/iris download pack=end overwrite=true
 /iris download link=https://packs.example.test/custom.zip overwrite=true
 ```
 
@@ -247,7 +249,7 @@ After the download completes, validate with `/iris pack validate pack=<key>` on 
 
 ### Startup update notices
 
-Startup checks installed `overworld` and `underworld` packs against their latest stable GitHub releases:
+Startup checks installed `overworld`, `underworld` and `end` packs against their latest stable GitHub releases:
 
 ```none
 [Iris]: Custom Dimensions: 2
@@ -269,6 +271,7 @@ This works on the Paper family and on dedicated Fabric, Forge, and NeoForge serv
 ```none
 /iris download pack=overworld
 /iris download pack=underworld
+/iris download pack=end
 ```
 
 Restart after downloading the packs, then:
@@ -276,11 +279,12 @@ Restart after downloading the packs, then:
 ```none
 /iris replace minecraft:overworld type=overworld seed=123456789
 /iris replace minecraft:the_nether type=underworld seed=-987654321
+/iris replace minecraft:the_end type=end seed=555
 ```
 
-Restart once more after both replacements report staged. Omit `seed=` to keep that slot's existing saved seed.
+Restart once more after each replacement reports staged. Leave out the commands of a dimension you want to keep. Omit `seed=` to keep that slot's existing saved seed.
 
-The Overworld and the Underworld need no datapacks. If a custom pack places structures from a datapack, install that datapack first and restart. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack).
+The built-in packs need no datapacks. If a custom pack places structures from a datapack, install that datapack first and restart. See [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#add-a-structure-datapack).
 
 ## Validate
 

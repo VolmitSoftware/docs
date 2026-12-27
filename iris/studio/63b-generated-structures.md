@@ -248,14 +248,14 @@ A walled town is larger. Raise **Radius in chunks** by two or three when you add
 | **Count**, **Rings**, **Radius**, **Spacing** | How many, in how many rings, how wide, how far apart |
 | **Facing** | Where the objects look |
 | **Stray**, **Gaps** | How far an object may stand off its spot, and the share of the spots that stay empty. Both make a site look old |
-| **Ground** | What the site does to the land: `FOLLOW` leaves it as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, and `KEEP` changes no block of it |
+| **Ground** | What the site does to the land: `FOLLOW` leaves it as it is around the objects, `SMOOTH` evens out bumps, `LEVEL` flattens the whole site, and `KEEP` leaves all of it as it is |
 | **Max slope** | The steepest land it accepts, in blocks up per block along |
 | **Shore** | How many dry blocks a site without **Objects** keeps between its **Center** and the water. Below 0 the object may reach that far into the water, like a stranded ship. It does nothing where the placement allows water |
 | **Fence**, **Path**, **Floor** | What surrounds it, and what it is paved with |
 
 #### Land that stays as it is
 
-`KEEP` under **Ground** is for one huge thing that sticks in the land, such as a stone hand. Iris levels, digs and fills nothing, and the plants grow right up to the object.
+`KEEP` under **Ground** is for one huge thing that sticks in the land, such as a stone hand. Iris levels and fills nothing, and the plants grow right up to the object. It digs only where the object holds `minecraft:cave_air` and where a recipe clears the inside of a box or a building, so rooms and shafts stay open.
 
 ![The choices of Ground: FOLLOW, SMOOTH, LEVEL and KEEP](https://media.volmitsoftware.com/iris-assets/studio/structures/ground-choices.webp)
 

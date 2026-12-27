@@ -41,9 +41,9 @@ Vanilla and mod worldgen run only where Iris runs them.
 | Entity drops | Vanilla until an Iris entity `loot` is set | Entity loot **replaces** vanilla drops |
 | Block drops | Vanilla plus any `blockDrops` | `replaceVanillaDrops: true` suppresses vanilla |
 
-The built-in Overworld lets only amethyst geodes through: `steps` holds `LOCAL_MODIFICATIONS`, and `disabled` leaves out the other features of that step. The built-in Underworld has no `importedFeatures`, so no features of Minecraft generate there. Both packs place ores with `deposits` and carve caves with [named noise profiles and shapes](/iris/15-caves-carving). Of the structures of Minecraft they keep [only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep).
+The built-in Overworld lets only amethyst geodes through: `steps` holds `LOCAL_MODIFICATIONS`, and `disabled` leaves out the other features of that step. The built-in Underworld and End have no `importedFeatures`, so no features of Minecraft generate there. Overworld and Underworld place ores with `deposits` and carve caves with [named noise profiles and shapes](/iris/15-caves-carving). Of the structures of Minecraft the built-in packs keep [only the abandoned camps](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep).
 
-To have more features of Minecraft in one of these packs, [make a copy of it](/iris/27-example-configuring-overworld#1-fork-the-pack) and add their steps to `steps`. `LAKES` brings lava lakes, `UNDERGROUND_STRUCTURES` monster rooms. In a copy of Underworld, also set `enabled` to `true`. Task 1 has an example.
+To have more features of Minecraft in one of these packs, [make a copy of it](/iris/27-example-configuring-overworld#1-fork-the-pack) and add their steps to `steps`. `LAKES` brings lava lakes, `UNDERGROUND_STRUCTURES` monster rooms. In a copy of Underworld or End, also set `enabled` to `true`. Task 1 has an example.
 
 ## Task 1: Import selected vanilla features
 
@@ -271,6 +271,8 @@ This is unrelated to the tree feller (`iris.json` `treeFeller.enabled`, permissi
 ## Task 5: Dimension-type gameplay
 
 `environment` picks the vanilla dimension template (`NORMAL`, `NETHER`, `THE_END`); `CUSTOM` uses the overworld template. `dimensionOptions` then overrides individual attributes. None of these change terrain.
+
+A `THE_END` dimension has the dragon fight with its exit portal and end gateways. [Dragon crystals](/iris/11-dimensions#dragon-crystals) sets where the crystals stand, and [dragon gateways](/iris/11-dimensions#dragon-gateways) where the gateways open. Replacing the End starts a new fight.
 
 ```json
 {

@@ -19,7 +19,7 @@ Most buttons in the bars have a picture and no text. Rest the pointer on one and
 | | Name | What it does |
 |---|---|---|
 | 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer, and in the app it stays [linked](/iris/studio/73b-linked-folder). **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. **Connect to server** gets a pack from a [running server](/iris/studio/70-connect-server) |
-| 2 | **Official packs** | **Overworld** and **Underworld**, the two packs of Iris. The app downloads the one you click and opens it as a project, the website shows the [two steps](/iris/studio/44-projects-templates#official-packs) for it |
+| 2 | **Official packs** | **Overworld**, **Underworld** and **End**, the packs of Iris. The app downloads the one you click and opens it as a project, the website shows the [two steps](/iris/studio/44-projects-templates#official-packs) for it |
 | 3 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
 | 4 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. **Duplicate** beside it makes a copy, and **Remove** deletes it. Projects with the same name get a number, such as **amber-hills (2)** |
 | 5 | **Start from a template** | Thirteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
