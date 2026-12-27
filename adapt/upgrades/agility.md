@@ -81,7 +81,7 @@ Personal controls: Slide control (Tap sneak/Hold sneak). With Hold sneak, releas
 
 Leaving the ground gives you 1, 2 or 2 mid-air charges at levels 1, 2 and 3. A wall jump, a mid-air high jump, an air dash or a grapple spends one, and latching onto a wall gives one back, at most 3 times before you land again. Landing clears the charges.
 
-Hold sneak in midair beside a wall to latch onto it. Release sneak to jump off at 0.8, 0.9 or 1.0 blocks per tick at levels 1, 2 and 3. Away from a wall, press sneak in midair to jump again. This second jump keeps your horizontal momentum, resets your fall distance and lifts you 2.6, 3.2 or 3.8 blocks. Hold sneak on the ground and jump to reach the same height.
+Hold sneak in midair beside a wall to latch onto it. Release sneak to jump off at 0.8, 0.9 or 1.0 blocks per tick at levels 1, 2 and 3. Away from a wall, press sneak in midair to jump again. This second jump keeps your horizontal momentum, resets your fall distance and lifts you 2.6, 3.2 or 3.8 blocks. Hold sneak on the ground and jump to reach the same height. With a mace in your main hand and [Comet](/adapt/upgrades/kinetics#comet-upgraded-kinetics-comet) set to dive while sneaking, that press starts the dive instead and spends no charge.
 
 Left-click air to dash where you look at 1.05, 1.2 or 1.35 blocks per tick with a small upward lift. Each dash costs 1.5 hunger and saturation and needs food in your bar.
 
