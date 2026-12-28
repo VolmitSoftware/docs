@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -21,7 +21,7 @@ A project is one pack that you work on. The start page is where projects begin a
 | 1 | **Create dimension** | Starts the [wizard](/iris/studio/30-wizard-project), which asks you step by step |
 | 2 | **Open folder** | Opens a pack that is a folder on your computer. The app also [links it](/iris/studio/73b-linked-folder) |
 | 3 | **Open ZIP** | Opens a pack ZIP or an `.iris` file |
-| 4 | **Connect to server** | Works on a pack that is [on a server](/iris/studio/70-connect-server) |
+| 4 | **Pair a server** | Opens packs of a [running server](/iris/studio/70-connect-server). Paired servers stand above it with their packs |
 | 5 | **Overworld** | Gets the [Overworld pack](#official-packs) from GitHub |
 | 6 | **Underworld** | Gets the Underworld pack from GitHub |
 | 7 | **End** | Gets the End pack from GitHub |
@@ -39,7 +39,7 @@ On the right you can look at a ready-made world before you use it. **Iris sample
 
 **Overworld**, **Underworld** and **End** are the packs of Iris. Studio gets their current state from [GitHub](https://github.com/IrisDimensions) and makes a project of it. Use this when you want to change one of them for your server.
 
-This state can be ahead of the release that [`/iris download`](/iris/25-pack-management#download) puts on a server. To change exactly the pack that your server has, open its folder or connect to the server.
+This state can be ahead of the release that [`/iris download`](/iris/25-pack-management#download) puts on a server. To change exactly the pack that your server has, open its folder or [pair the server](/iris/studio/70-connect-server).
 
 In the desktop app, click the pack you want. The size of the download counts up beside the name, and then the project opens.
 
@@ -199,7 +199,7 @@ Like projects, templates stay on this device. Use **Export template ZIP** to mov
 
 ## Parts of the ready-made worlds
 
-**Browse Iris templates** opens the two worlds that come with Studio, **Overworld** and **Underworld**. You can take a single region, biome, cave, tree, building or loot table out of them.
+**Browse Iris templates** opens the worlds that come with Studio, **Overworld** and **Underworld**. In a project of the End it opens **End** as well. You can take a single region, biome, cave, tree, building or loot table out of them.
 
 1. Click **My templates**, then **Browse Iris templates**.
 2. Choose **Overworld** or **Underworld**, then a type, for example **Regions**.

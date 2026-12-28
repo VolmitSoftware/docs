@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -106,7 +106,7 @@ The start page shows your version at the bottom left. Use the Iris version with 
 | Save as a Minecraft datapack | No | **Minecraft datapack** |
 | Let Iris check the pack | No | **Validate with Iris** and **Iris checks** |
 | Make a world ahead of time | No | **Pregeneration** |
-| Connect to a server | Yes | Yes |
+| [Pair a server](/iris/studio/70-connect-server) | Yes | Yes |
 | Let other programs edit a project | No | **Agent access (MCP)** |
 | Pop a view out into its own window | Yes | On macOS |
 

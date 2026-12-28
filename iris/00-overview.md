@@ -2,7 +2,7 @@
 title: "Overview"
 description: "Iris documentation: Overview"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -55,7 +55,7 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Install and platforms | Plugin vs mod jars, data dirs, first boot, native worldgen matrix | [01 - Installation & Platforms](/iris/01-installation-platforms) |
 | First steps | Create, load, teleport, pregen, studio | [02 - Getting Started](/iris/02-getting-started) |
 | Configuration | `iris.json` keys, defaults, hotload | [03 - Configuration](/iris/03-configuration) |
-| Commands and permissions | Full `/iris` tree, Bukkit vs modded argument style | [04 - Commands & Permissions](/iris/04-commands-permissions) |
+| Commands and permissions | Full `/iris` tree, permissions, pairing with Iris Studio, Bukkit vs modded argument style | [04 - Commands & Permissions](/iris/04-commands-permissions) |
 | Pack layout | Roots, keys, snippets, generation history | [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout) |
 | Worlds | create / update / load / unload / remove, main world, Folia, generation history | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 | Uninstalling | Removing Iris, its worlds, datapacks, and files; reinstalling from a clean state | [06b - Uninstalling Iris](/iris/06b-uninstalling) |

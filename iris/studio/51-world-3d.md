@@ -2,7 +2,7 @@
 title: "Iris Studio: 3D world"
 description: "Turn, cut and walk through a piece of your dimension as blocks, and compare it before and after a change"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, 3d, preview, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,7 +20,7 @@ Each piece is one region file of a Minecraft world, 512 by 512 blocks, from the 
 |---|---|---|
 | 1 | **Edit in Pack** | Opens the biome you clicked, ready to be changed. [More below](#from-a-hill-to-its-settings) |
 | 2 | **Pop out 3D world** | Moves the view into its own window, so that you can keep it on a second screen. **Dock** brings it back |
-| 3 | **X**, **Z**, **Seed** | Which region you see, and the seed of the world. Region 0, 0 holds the blocks 0 to 511. Region 1, 0 begins at block 512 |
+| 3 | **X**, **Z**, **Seed** | Which region you see, and the seed of the world. Region 0, 0 holds the blocks 0 to 511. Region 1, 0 begins at block 512. In a world of the End, region 0, 0 has X 0, Z 0 in its middle |
 | 4 | **West region**, **North region**, **South region**, **East region** | Go to the region next door |
 | 5 | **Rivers in this region** | Opens the [layer Rivers](/iris/studio/50-maps#rivers) of this square on the map |
 | 6 | **Refresh region** | Builds the region again |
@@ -169,13 +169,13 @@ The cut goes straight through hills, lakes and caves. Make it a little larger th
 
 ## What a sketch leaves out
 
-The browser builds the land in a few seconds. The ground comes from the same noise code as in Iris, so hills, coasts, biomes and soil layers stand where the finished world has them. The caves are carved by the same code too. The rest is drawn from your settings and differs from the finished land:
+The browser builds the land in a few seconds. The ground comes from the same noise code as in Iris, so hills, coasts, biomes, soil layers and [terrain in three dimensions](/iris/47-volumetric-terrain) stand where the finished world has them. Objects with a fixed place in the dimension stand there too. The caves are carved by the same code too. The rest is drawn from your settings and differs from the finished land:
 
 - Single trees, plants and rocks stand in other places. Their kind and their number follow your settings.
 - Caves have their shape and their place, but in steps of 4 blocks, and as if the ground above them were flat. Near the surface, under hills and valleys, the finished caves differ.
 - Rivers, falls, [sea inlets and grottos](/iris/studio/60-hydrology#coasts-and-caves-with-water) have the right size and kind, but take another course. Ponds lie in other hollows. [A few water settings](/iris/studio/60-hydrology#what-the-sketch-leaves-out) have no effect.
-- [Structures](/iris/studio/38-wizard-structures), such as villages and dungeons, are missing. So are ores and creatures.
-- [Terrain in three dimensions](/iris/47-volumetric-terrain) and the terrain transform of a dimension are missing. If the pack uses one of them, the bottom line says **no 3D terrain** or **no terrain transform**.
+- [Structures](/iris/studio/38-wizard-structures), such as villages and dungeons, are missing. So are creatures and the ores below the ground.
+- The terrain transform of a dimension is missing. If the pack uses one, the bottom line says **no terrain transform**.
 - When the caves of a region have more objects than the browser can draw, it leaves some out. The bottom line then says **sampled objects**.
 
 In the [desktop app](/iris/studio/73-desktop-app), or in a browser [connected](/iris/studio/50-maps#get-exact-maps) with it, Iris builds the same region with everything in it. It goes in this order, and the line at the bottom says where it is:

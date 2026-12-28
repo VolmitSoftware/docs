@@ -2,7 +2,7 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -58,7 +58,7 @@ The file `dimensions/amber-hills.json`:
 |---|---|---|---|
 | **Name**<br>`name`{#dimensions-name} | The name people see for this dimension. | Text | **Required.** Starts as `A Dimension` |
 | **Regions**<br>`regions`{#regions} | The regions of this dimension, as names or as a region with a weight. | List. Each entry: name of a file in [`regions`](/iris/studio/settings/regions) or [region with a weight](#regionentry) | **Required** |
-| **Fluid height**<br>`fluidHeight`{#fluidHeight} | The world height of the water surface. 63 puts the sea at Y 63. | Whole number, 0 to 1024 | **Required.** Starts as `63` |
+| **Fluid height**<br>`fluidHeight`{#fluidHeight} | The world height of the water surface. 63 puts the sea at Y 63. | Whole number, -2032 to 1024 | **Required.** Starts as `63` |
 | **Mode**<br>`mode`{#dimensions-mode} | How the world is built: ordinary terrain, an enclosed world, islands or a simple flat world. | [Kind of world](#dimensionmode) | **Required.** Starts as The defaults of [Kind of world](#dimensionmode) |
 | **Logical height**<br>`logicalHeight`{#logicalHeight} | The highest point to which chorus fruit and nether portals can take a player. | Whole number, 0 to 4064 | `256` |
 | **Debug chunk cross sections**<br>`debugChunkCrossSections`{#debugChunkCrossSections} | For testing: leaves out rows of chunks so that you can look into the ground from the side. | `true` or `false` | `false` |

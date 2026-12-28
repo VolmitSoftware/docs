@@ -2,7 +2,7 @@
 title: "Iris Studio: Review"
 description: "Check a new dimension, create the project and find every design decision again later"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, wizard, review"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -93,15 +93,17 @@ You do not have to wait for the last step to read a message. The one about the n
 | **Choose a floor from −2032 to 2016 in steps of 16.** | [World settings](/iris/studio/31-wizard-world) | Type a multiple of 16 in **Floor**, such as `-64` |
 | **Choose a height of 16 to 4064 blocks in steps of 16.** | World settings | Correct **Ceiling**. The number of blocks from floor to ceiling has to be a multiple of 16 |
 | **Sea level must be inside the world.** | World settings | Choose a height between floor and ceiling |
-| **Iris sea level must be between Y 0 and 1024.** | World settings | Raise **Sea level** to 0 or more |
+| **Iris sea level must be at most Y 1024.** | World settings | Lower **Sea level** |
+| **The End regions need Y -128 to 448.** | World settings | Type `-128` in **Floor** and `448` in **Ceiling** |
 | **Keep terrain above the floor and below the ceiling.** | World settings, or [Geography](/iris/studio/32-wizard-geography) | Make the world taller, lower **High offset** or raise **Low offset** |
 | **Leave room for islands above the terrain and below the ceiling.** | Geography, or World settings | Skylands needs 24 free blocks between the hills and the lowest island, and 24 more below the ceiling |
+| **Keep the starter islands between Y … and ….** | Geography | Correct **Minimum island Y** or **Maximum island Y** |
 | **Use an island threshold from 0 to 1.** | Geography | Correct **Island threshold** |
 | **Land chance must be between 0 and 1.** | Geography | Type a number such as `0.6` |
 | **Terrain scale must be positive.**, **Terrain scale must be at most 85.** | Geography | Type a number such as `1` |
 | **Choose distinct names for regions and biomes.** | [Regions and Biomes](/iris/studio/33-wizard-regions-biomes) | Give every region and biome a name of its own |
 | **Choose a land biome for** and the name of a region | Biomes | Turn on at least one land biome for that region |
-| **Choose regions from the current foundation’s dimension pack.** | Regions | Overworld and Underworld regions do not mix. Take out the ones that do not belong |
+| **Choose regions from the current foundation’s dimension pack.** | Regions | Overworld, Underworld and End regions do not mix. Take out the ones that do not belong |
 | **Use a water density from 0 to 1.** | [Water](/iris/studio/35-wizard-water) | Correct **Density (0–1)** |
 | **Use a rainfall multiplier from 0 to 16.** | Regions | Correct **Rainfall** |
 | **Keep ocean depths between 1 and 2032, with shallow depth first.** | Water | Make **Deep depth** larger than **Shallow depth** |

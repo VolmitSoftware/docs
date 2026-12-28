@@ -2,7 +2,7 @@
 title: "Getting Started"
 description: "Iris documentation: Getting Started"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -30,7 +30,7 @@ On Bukkit, use `key=value` for optional and contextual parameters. Required para
 
 Parameters marked contextual, like `world` on pregen, normally come from where you stand. They also never take a positional. Name them with `key=` when you need to override them.
 
-On Fabric, Forge, and NeoForge, arguments are positional and pregen options are literal flags. `download`, `replace` and `studio editor` also take `key=value`.
+On Fabric, Forge, and NeoForge, arguments are positional and pregen options are literal flags. `download`, `replace` and `editor` also take `key=value`.
 
 | Platform | Required args | Optional args | Example |
 |---|---|---|---|
@@ -223,10 +223,10 @@ Run `/iris pregen status` right away and confirm the target dimension, total, an
 
 ## 5. Edit a pack
 
-Packs are edited in [Iris Studio](/iris/studio), an editor that runs in your browser or as a desktop app. [Your first dimension](/iris/studio/10-first-dimension) starts there without a server. To open a pack that is installed on your server, [connect Iris Studio to it](/iris/studio/70-connect-server):
+Packs are edited in [Iris Studio](/iris/studio), an editor that runs in your browser or as a desktop app. [Your first dimension](/iris/studio/10-first-dimension) starts there without a server. To open a pack that is installed on your server, run this command and open the link it gives you. [Pair a server](/iris/studio/70-connect-server) has the details:
 
 ```none
-/iris studio editor pack=overworld
+/iris editor pair pack=overworld
 ```
 
 To see your changes in the game, open the pack in a Studio world. This is a temporary world: Iris discards it when you close it and removes leftovers at startup. When a file in the pack folder is saved, newly generated chunks use the change. Production worlds need the [pack update workflow](/iris/25-pack-management).

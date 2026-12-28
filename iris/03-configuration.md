@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -78,7 +78,8 @@ Missing groups use their defaults.
 | `world` | Entity spawning, effects and pregeneration cache |
 | `autoConfiguration` | Bukkit server timeout settings |
 | `generator` | World creation defaults and generation transitions |
-| `studio` | Studio worlds and the link to Iris Studio |
+| `studio` | Studio worlds |
+| `editor` | Pairing with Iris Studio |
 | `performance` | Caches, memory and background maintenance |
 | `pregen` | Pregeneration scheduling, limits and timeouts |
 | `treeFeller` | Survival tree felling |
@@ -232,13 +233,39 @@ Block lists take block IDs and block tags. This example lets boats climb from ic
 | `entitySpawning` | `true` | Allows mobs in Studio worlds. Natural spawning still requires an eligible player outside spectator mode |
 | `disableTimeAndWeather` | `true` | Freezes the day cycle at noon and disables weather when Studio opens |
 | `autoStartDefaultStudio` | `false` | Opens the default pack's Studio world automatically at startup |
-| `editor.listenAddress` | `127.0.0.1` | IP address the [Iris Studio](/iris/studio/70-connect-server) link listens on. Any address outside this computer needs both TLS files |
-| `editor.port` | `0` | Port for the link. `0` picks a free port each time. Set a fixed port when using `advertisedUrl` |
-| `editor.advertisedUrl` | empty | Public `https://` address that pairing codes carry, without a path. See [Pair a server on another computer](/iris/studio/70-connect-server#a-server-on-another-computer) |
-| `editor.tlsCertificate`, `editor.tlsPrivateKey` | empty | PEM files, relative to the folder of `iris.json`. Set both or neither |
-| `editor.trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the pairing attempt limit |
 
-See [Connect a server](/iris/studio/70-connect-server) for the link and [25 - Pack Management](/iris/25-pack-management) for Studio worlds.
+See [25 - Pack Management](/iris/25-pack-management) for Studio worlds.
+
+## `editor`
+
+This group is for pairing [Iris Studio](/iris/studio/70-connect-server) with the server. A saved change applies without a restart, and paired browsers stay paired. The log names a value that Iris cannot use. Iris then takes the default, and with a wrong `relayUrl` the relay stays off.
+
+| Key | Default | Use |
+|-----|---------|-----|
+| `enabled` | `true` | Allows pairing. `false` closes the listener and the relay, and paired browsers cannot reach the server |
+| `serverName` | empty | Name of the server in Iris Studio. Empty takes the first line of the MOTD, or the name of the server folder |
+| `editorUrl` | `https://iris.volmitsoftware.com` | Address of Iris Studio that the links open |
+| `listenerEnabled` | `true` | Lets browsers connect to the server directly |
+| `listenAddress` | `127.0.0.1` | IP address of the direct connection. Any address outside this computer needs both TLS files |
+| `port` | `9798` | Port of the direct connection. Give each server on the same computer its own. `0` takes a free port at every start |
+| `advertisedUrl` | empty | Public `https://` address that the links carry, without a path. See [Your own HTTPS address](/iris/studio/70-connect-server#your-own-https-address) |
+| `tlsCertificate`, `tlsPrivateKey` | empty | PEM files, relative to the folder of `iris.json`. Set both or neither |
+| `trustedProxies` | empty list | Proxy addresses whose forwarded client address counts toward the limits of an address |
+| `allowedOrigins` | the three addresses of the hosted Iris Studio | Web addresses that may connect directly, such as `https://iris.volmitsoftware.com`. Add the address of a Studio that you host yourself |
+| `tokenDays` | `7` | Days without use after which a pairing ends. From 1 to 365. A link with `expires=` has its own time |
+| `relayEnabled` | `true` | Lets browsers connect through the relay |
+| `relayUrl` | `wss://gloss-relay-437930007071.us-central1.run.app` | Address of the relay. It must begin with `wss://` |
+
+### The relay
+
+The relay passes messages between Iris Studio and a server that has no public address. The server connects out to it when somebody makes the first link, and closes the connection a day after the last pairing has ended. A server where nobody pairs never connects.
+
+> Volmit Software runs the relay at the default address. It stores no messages, but whoever runs a relay can read everything that passes through it: the packs, and the tokens that identify the paired browsers. With such a token, its holder can do what the pairing allows.
+{.is-warning}
+
+To keep the traffic away from it, set `relayEnabled` to `false`. Browsers then need the [direct connection](/iris/studio/70-connect-server#how-studio-reaches-the-server). You can also run the [relay](https://github.com/VolmitSoftware/VolmLib/tree/master/editor-relay) yourself and set `relayUrl` to its address. A browser keeps the addresses from the link it was paired with, so make new links after you change them.
+
+To forbid pairing altogether, set `enabled` to `false`.
 
 ## Modded-only: `modded.json`
 

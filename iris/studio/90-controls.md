@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -47,7 +47,6 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 |---|---|
 | **Browse blocks** | Opens the block browser to look up blocks and their states. No project is needed. |
 | **Close after backup** | Closes the project. It appears when the ZIP is saved. |
-| **Connect to server** | Opens the window where you paste the code from your server to work on its pack. |
 | **Create dimension** | Opens the dimension wizard with the blank template. |
 | **Duplicate …** | Opens a copy of this project as a project of its own. The first one stays as it is. |
 | **End** | Opens the newest state of the official End from GitHub as a project. On the website you download the ZIP first and then open it. |
@@ -343,6 +342,7 @@ Explained on [Projects and templates](/iris/studio/44-projects-templates).
 | **Collection** | A group of your choice, such as a project or a theme. You can search for it in **My templates**. |
 | **Confirm removal** | Deletes the template from this device. Projects that used it keep their files. |
 | **Create from template** | Opens the template as a project of its own. |
+| **End** | Lists the templates from the end pack of Iris. Only there while you work on an End world. |
 | **Export template ZIP** | Saves the template with all its files as a ZIP file that others can import. |
 | **Favorite** | Marks the template with a star, so that the **Favorites** button lists it. |
 | **Favorite …** | Gives the template a star or takes it away. |
@@ -594,6 +594,7 @@ Explained on [Structures](/iris/studio/38-wizard-structures).
 | **Browse landmarks** | Opens **Surface landmarks**, where you pick sets of ready-made models. |
 | **Clear landmarks** | Takes every landmark set out of the world. |
 | **… container loot** | Fills containers that have no loot table of their own with the loot of the ready-made pack. |
+| **End** | Lists the landmarks of the End pack. |
 | **Generated buildings, ruins and dungeons** | Keeps the structures that the ready-made regions bring with them. |
 | **Import a fixed model** | Opens an `.iob`, `.schem` or `.nbt` file from your disk and adds it to the world as an object. |
 | **Model …** | Shows another model of the same set. |
@@ -1651,19 +1652,26 @@ Explained on [Iris checks](/iris/studio/66-iris-checks).
 
 ## Server connection {#server-connection}
 
-Explained on [Connect a server](/iris/studio/70-connect-server).
+Explained on [Pair a server](/iris/studio/70-connect-server).
 
 | On screen | What it does |
 |---|---|
+| **Browser name** | The name that `/iris editor tokens` shows for this pairing. |
 | **Connect** | Opens the page **Connection**. |
-| **Connect to server** | Links Studio with a server, so that you can open a pack that lies there. |
-| **Connecting…** | Stands on the button while Studio fetches the pack. |
-| **Disconnect** | Ends the connection. Your copy of the pack stays open. |
-| **Open .pair file** | Takes the code from a file that the server wrote. |
-| **Open server draft** | Connects and opens a copy of the pack of the server. The server keeps its files as they are. |
-| **Open Studio desktop** | Starts the desktop app for the connection. |
-| **Retry snapshot** | Fetches the pack again after a failed try. The connection is still open. |
-| **Studio code** | The code that the server gives you. It works once, for ten minutes. |
+| **Connection of …** | Opens the page of this server: its state, its packs, and what the pairing allows. |
+| **Copied** | Stands on the button for two seconds after the command is copied. |
+| **Copy** | Copies the command. |
+| **Details** | Shows the fingerprint of the server, its addresses and the name that the server gets for this browser. Shows the address in use, the version of Iris, the fingerprint and the number of the pairing. |
+| **Forget server** | Ends the pairing here and on the server. **Undo** brings it back while the notice shows. Your copies of the packs stay. |
+| **Open Studio desktop** | Pairs in the desktop app instead of the browser. |
+| **Pair …** | The window with the server that the link leads to, and what the pairing allows. |
+| **Pair** | Pairs with the server. When the link is for one pack, that pack opens. |
+| **Pair a server** | The window for a pairing link. Its title names the server once the link is there. Opens the window for a pairing link, with the command to run on the server. |
+| **Pair again** | Opens the window for a new pairing link, with the command that allows the same as before. |
+| **Pairing** | Stands on the button while the server answers. |
+| **Pairing link** | The link that the server shows after the command. It works once, for ten minutes. |
+| **Remember this browser** | Keeps the pairing in this browser. Off, it ends with this tab, which is right for a shared computer. |
+| **Try now** | Tries to reach the server at once, and not only after the next pause. |
 
 ## Server changes {#server-changes}
 
@@ -1671,16 +1679,12 @@ Explained on [Server changes](/iris/studio/71-server-changes).
 
 | On screen | What it does |
 |---|---|
-| **Apply to server** | Sends the listed files. The server checks them first and keeps its old pack as a backup. |
-| **Applying…** | Stands on the button while the server checks the files and takes them. |
-| **Check for updates** | Fetches the pack from the server again and lists what changed there. |
-| **Checking…** | Stands on the button while Studio compares the two copies. |
+| **Apply to server** | Sends the files under **Local changes**. The server checks them first and keeps its old pack as a backup. |
 | **Compare …** | Shows below the list what is different in this file. |
-| **Import selected (…)** | Takes the marked files from the server into your project, as one step that **Undo** takes back. |
-| **Keep local versions** | Keeps your files and counts the changes of the server as seen. |
-| **Mark reviewed** | Counts the state of the server as seen. There is nothing to take over. |
-| **Replace these files on the server** | Your confirmation. **Apply to server** works after you turn it on. |
-| **Review Apply** | Lists every file that would change on the server, before anything is sent. |
+| **Connection** | Opens the page **Connection**. Shown while the server is away or its pairing ended. |
+| **Import …, keep …** | Takes the marked files from the server and keeps your version of the others. In the list for a linked folder, it writes the others into the folder. |
+| **Import selected (…)** | Takes the marked files from the server into your project, as one step that **Undo** takes back. The list for a linked folder has the same button and takes them from the folder. |
+| **Keep local versions** | Keeps your files. They then stand under **Local changes**, and **Apply to server** writes them over those of the server. |
 
 ## Server monitor {#server-monitor}
 
@@ -1691,7 +1695,6 @@ Explained on [Watch a server](/iris/studio/72-server-monitor).
 | **Cancel pregeneration** | Ends the pregeneration on the server. Finished chunks stay. |
 | **Pause** | Holds the pregeneration on the server. |
 | **Resume** | Lets a paused pregeneration go on. |
-| **Retry** | Asks the server for its state again. |
 
 ## Linked folder {#linked-folder}
 
@@ -1700,8 +1703,6 @@ Explained on [Linked folder](/iris/studio/73b-linked-folder).
 | On screen | What it does |
 |---|---|
 | **Choose folder** | Asks for the folder that this project saves into. It can be empty or already hold this pack. |
-| **Import …, keep …** | Takes the selected files from the folder and writes the others from Studio. |
-| **Import selected (…)** | Takes the files from the folder into the project. |
 | **Keep Studio versions** | Writes the files as they are in Studio over those in the folder. |
 | **Open in …** | Opens the pack in this text editor, with files that let it suggest settings and find mistakes. Without a linked folder, it asks for one first. The button is there for every VSCode, VSCodium and Zed on your computer. |
 | **Refresh** | Reads the folder again at once. |

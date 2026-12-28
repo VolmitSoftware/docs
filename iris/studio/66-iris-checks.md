@@ -2,7 +2,7 @@
 title: "Iris Studio: Iris checks"
 description: "Generate one chunk or one region of your dimension with Iris and look inside"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, chunks, region, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -63,7 +63,7 @@ The button with the arrow at the bottom right of the picture, **Download**, save
    **Cancel** stops the rest. What is finished stays, and a line below the picture says how many chunks that is.
 3. Click **Show chunk** to go back to the single chunk, and **Show region** to see the region again.
 
-A region is numbered like the chunks: region 0, 0 holds the chunks 0 to 31, region -1, 0 the chunks -32 to -1 in X direction.
+A region is numbered like the chunks: region 0, 0 holds the chunks 0 to 31, region -1, 0 the chunks -32 to -1 in X direction. In a world of the End, region 0, 0 holds the chunks -16 to 15.
 
 ## The fields
 

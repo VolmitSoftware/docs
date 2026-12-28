@@ -2,7 +2,7 @@
 title: "Iris Studio: Pregeneration"
 description: "Generate a square of chunks as a trial in the desktop app, and prepare a whole world on a server"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, pregeneration, chunks, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -91,7 +91,7 @@ Divide the number of chunks by the chunks per second that your server reaches. A
 
 ### Watch, pause and end it
 
-- In Studio: [connect to the server](/iris/studio/70-connect-server) with `pregen=true` and open [Monitor](/iris/studio/72-server-monitor) on the side **Iris**. It shows the progress, the speed and the time left, with buttons to pause, resume and cancel.
+- In Studio: open a pack of the [paired server](/iris/studio/70-connect-server) and go to [Monitor](/iris/studio/72-server-monitor) on the side **Iris**. It shows the progress, the speed and the time left, with buttons to pause, resume and cancel.
 - On the server: `/iris pregen status` shows the same numbers. `/iris pregen pause` holds the job and `/iris pregen resume` goes on. `/iris pregen stop` ends it after the chunks in progress.
 
 Finished land stays in the world. If you start the same command again later, Iris passes over the chunks that exist. [Pregeneration](/iris/07-pregeneration) in the Iris manual has the details.

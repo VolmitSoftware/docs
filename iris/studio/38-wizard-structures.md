@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Add villages, dungeons, landmarks, loot and night creatures in the Structures step"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, wizard, structures, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -139,7 +139,7 @@ A landmark is one finished model that stands alone in the landscape.
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Overworld**, **Underworld** | Two lists. You can mix them |
+| 1 | **Overworld**, **Underworld**, **End** | A list for each pack. You can mix them. **End** is there only in a design from that foundation |
 | 2 | A set | Click it to look at it |
 | 3 | **Model 1**, **Model 2** | The models of the set. Iris picks one each time |
 | 4 | **Add set**, **Remove set** | Puts the set into your choice, or takes it out |
@@ -162,6 +162,8 @@ The Underworld list has five more:
 | ![A giant skull](https://media.volmitsoftware.com/iris-assets/studio/wizard2/mark-titan-skull.webp) | ![A leaning black spire](https://media.volmitsoftware.com/iris-assets/studio/wizard2/mark-magma-spires.webp) | ![A large teal crystal](https://media.volmitsoftware.com/iris-assets/studio/wizard2/mark-soul-crystals.webp) |
 | **Bone spires** | **Crimson spires** | |
 | ![A small spire of bone and black stone](https://media.volmitsoftware.com/iris-assets/studio/wizard2/mark-bone-spires.webp) | ![A twisted red spire](https://media.volmitsoftware.com/iris-assets/studio/wizard2/mark-crimson-spires.webp) | |
+
+The End list has four: **Corners of a cube**, **Hovering cubes**, **Turned frames** and **Sliced block**. [Built-In End Pack](/iris/46b-end-pack#small-places) describes them.
 
 All sets share one spacing. If you add three sets, Iris picks one of the three for each place, so a single set gets rarer with every set you add. **Clear landmarks** removes them all, and the cross beside a name removes one.
 
@@ -204,7 +206,7 @@ For more creatures and your own loot tables, use [Creatures and loot](/iris/stud
 | **Place as a structure** | Spacing instead of chance | False | Fewer, evenly spread copies | `structures/landmark.json` |
 | **Spacing in chunks** | Width of the squares that get one structure each | 32, from 9 to 4096. Shown with a template, a landmark or a model that is placed as a structure | Half the number gives four times as many. It does not change the towns of the library regions | `dimensions/<identifier>.json`: `structures[].spacing`. `separation` is always 8 |
 | **World seed** | The world on the map. Shown in **Distribution** | 1337 | Other places on the map only | No file |
-| **Overworld container loot** | Loot for containers without a table | True. Only with library regions | False leaves those containers empty | `dimensions/<identifier>.json`: `loot` |
+| **Overworld container loot** | Loot for containers without a table | True. Only with library regions, and not in **End** | False leaves those containers empty | `dimensions/<identifier>.json`: `loot` |
 | **Underworld biome spawners** | Creatures of the Underworld regions | True. Only with Underworld regions | False leaves these regions to the creatures of Minecraft | `spawners/`, `entities/` |
 | **Night spawner with zombie drops** | Zombies from 20:00 to 5:00, at most 3 per chunk. Each drops 1 to 3 iron nuggets | False | More danger and some iron at night | `spawners/night.json`, `entities/stalker.json`, `loot/drops.json`, and `entitySpawners` in the dimension |
 

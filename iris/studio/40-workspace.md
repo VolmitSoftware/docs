@@ -2,7 +2,7 @@
 title: "Iris Studio: The workspace"
 description: "How Views, Pack, Iris, the tabs and the panels of a project fit together"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, workspace, pack, tabs"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -59,7 +59,7 @@ The sidebar has three sides, and all of them show the same project.
 
 - **Views** shows your world: the map, the 3D land, caves, noise, images, blocks, objects and buildings. Nothing you do there changes the dimension. The small key at the right end of a line opens that view from the [keyboard](/iris/studio/46-shortcuts).
 - **Pack** has everything your world is made of, and an editor for each thing. This is where you change it.
-- **Iris** builds real chunks with Iris and holds the connection to a server. [Iris checks](/iris/studio/66-iris-checks) and [Connect to a server](/iris/studio/70-connect-server) explain its pages.
+- **Iris** builds real chunks with Iris and holds the connection to a server. [Iris checks](/iris/studio/66-iris-checks) and [Pair a server](/iris/studio/70-connect-server) explain its pages.
 
 Two buttons lead from one side to the other:
 

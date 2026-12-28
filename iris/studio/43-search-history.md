@@ -2,7 +2,7 @@
 title: "Iris Studio: Search, undo and history"
 description: "Find anything in a project, take changes back, name versions and recover a draft"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, search, undo, history, versions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -100,7 +100,7 @@ If you click the revision you are at, the panel compares it with the one before.
 
 You do not have to save. Studio stores the project after each change and writes **Draft saved** at the bottom. If you leave a moment too early, it asks you to wait and offers **Keep editing**.
 
-The project is a draft on your device. A server does not see it until you [export it](/iris/studio/45-check-export#export) or [send it to a connected server](/iris/studio/71-server-changes).
+The project is a draft on your device. A server does not see it until you [export it](/iris/studio/45-check-export#export) or [send it to a paired server](/iris/studio/71-server-changes).
 
 If the same project is open in two windows and you change it in both, the second one becomes a project of its own. Studio tells you: **Another window changed this draft. Your version was saved as a separate draft.** Both are under [Recent projects](/iris/studio/44-projects-templates#recent-projects).
 

@@ -2,13 +2,13 @@
 title: "Iris Studio: Water"
 description: "Design the rivers, ponds, lakes, sea and beaches of a dimension in the Water step"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, wizard, water, rivers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Water** is step 8 of a new dimension. The upper half is about water on the land: streams, rivers, ponds and lakes. The lower half is about the sea and its beaches. Both halves work on their own, so you can have a dry land by an ocean, or a land full of lakes with no sea at all.
+**Water** is step 8 of a new dimension. The foundation **End** does not have it. The upper half is about water on the land: streams, rivers, ponds and lakes. The lower half is about the sea and its beaches. Both halves work on their own, so you can have a dry land by an ocean, or a land full of lakes with no sea at all.
 
 ![The Water step with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard2/water.webp)
 

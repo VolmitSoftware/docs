@@ -2,7 +2,7 @@
 title: "Iris Studio: Maps"
 description: "Read the map of Iris Studio, switch its layers, measure land and get from a place to the settings that made it"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, maps, biomes, regions, height, rivers, objects"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -277,7 +277,7 @@ The browser draws the map with the same noise code as Iris. With the same seed, 
 Three things need Iris itself, and the map in the browser leaves them out or sketches them:
 
 - **Rivers, ponds and lakes.** They have the amount, width and kind that you set, run through the valleys and join each other, but the finished world has other courses. Do not take the place for a bridge from them.
-- **Terrain in three dimensions**, such as overhangs that a biome asks for with [`terrain3D`](/iris/47-volumetric-terrain). The map shows the ground without them.
+- **Terrain in three dimensions**, such as overhangs that a biome asks for with [`terrain3D`](/iris/47-volumetric-terrain). The map shows the ground without them. The [3D world](/iris/studio/51-world-3d) has them.
 - **The terrain transform** of a dimension, with which [another program](/iris/11-dimensions#external-terrain-transforms) changes the land once more.
 
 ### What the map is missing

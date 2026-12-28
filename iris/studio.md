@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -117,8 +117,8 @@ The side **Pack** changes things. Each page shows the editor and the view that b
 
 - [Iris checks *Let Iris make a chunk or a region*](/iris/studio/66-iris-checks)
 - [Pregeneration *Make the world ahead of time*](/iris/studio/65-pregeneration)
-- [Connect a server *Link Studio to your server*](/iris/studio/70-connect-server)
-- [Server changes *Compare and apply*](/iris/studio/71-server-changes)
+- [Pair a server *Open the packs of a running server*](/iris/studio/70-connect-server)
+- [Server changes *Send your changes and see those of others*](/iris/studio/71-server-changes)
 - [Server monitor *Watch the server from Studio*](/iris/studio/72-server-monitor)
 - [Desktop app *What the app adds*](/iris/studio/73-desktop-app)
 - [Linked folder *Edit the files in VSCode, Zed or another program*](/iris/studio/73b-linked-folder)

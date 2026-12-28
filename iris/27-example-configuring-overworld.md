@@ -2,7 +2,7 @@
 title: "Example - Configuring Overworld"
 description: "Iris documentation: Example - Configuring Overworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -96,7 +96,7 @@ Each setting makes the biome easy to spot in the game:
 
 Do not copy this file into the original `overworld` folder.
 
-You can also [connect Iris Studio](/iris/studio/70-connect-server) to the server and edit the fork there. Studio lists the generators of the pack and marks a wrong key at once.
+You can also [pair Iris Studio](/iris/studio/70-connect-server) with the server and edit the fork there. Studio lists the generators of the pack and marks a wrong key at once.
 
 ## 3. Attach it and focus on it
 

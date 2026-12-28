@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and references"
 description: "Pick blocks and their states, connect one thing with another, and make what is missing on the way"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, blocks, references, mods"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -60,7 +60,7 @@ After you use the block, its states are in `data` below `block`. You can change 
 
 ## Blocks of a mod
 
-[Add the mod to your project](/iris/studio/57-blocks-mods#add-a-mod-or-a-datapack), and the list has its blocks with their names, pictures and states. While you are [connected to a server](/iris/studio/70-connect-server), the list also has the blocks of its mods and plugins.
+[Add the mod to your project](/iris/studio/57-blocks-mods#add-a-mod-or-a-datapack), and the list has its blocks with their names, pictures and states. In a project from a [paired server](/iris/studio/70-connect-server), the list also has the blocks of its mods and plugins.
 
 You can use a block that is not in the list as well:
 

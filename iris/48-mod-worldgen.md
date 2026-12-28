@@ -2,7 +2,7 @@
 title: "Mod Worldgen"
 description: "Use mod biomes, features, structures, dimension types, and dimensions with Iris on Fabric, Forge, and NeoForge"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-15T01:53:36.000Z
@@ -88,7 +88,7 @@ The rule leaves `examplemod` features running only in biomes outside the `minecr
 
 ## Bring mod content into a pack
 
-A mod's biomes become part of a pack when a pack file names them. [Iris Studio](/iris/studio/57-blocks-mods) does this for you: it reads the mods and datapacks of a [linked server](/iris/studio/70-connect-server), or the files you give it, and writes ordinary pack files such as biomes, deposits and decorators.
+A mod's biomes become part of a pack when a pack file names them. [Iris Studio](/iris/studio/57-blocks-mods) does this for you: it reads the mods and datapacks of a [paired server](/iris/studio/70-connect-server), or the files you give it, and writes ordinary pack files such as biomes, deposits and decorators.
 
 A pack made this way still loads on a server without the mod:
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Linked folder"
 description: "Keep a project and a pack folder on your computer the same, and edit the files in VSCode, Zed or another program"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, desktop, folder, vscode, zed, json"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -96,7 +96,7 @@ While you type, the editor
 - shows what a setting does and its default when the pointer rests on it
 - marks what Iris cannot use: a setting that does not exist here, a number outside its range, a block state that the block does not have, a file that is not in the pack, or a block, item or biome that Minecraft does not have
 
-Names with the prefix of a plugin or mod, such as `nexo:ruby_ore`, are not marked, because only the server knows them. [Connect your server](/iris/studio/70-connect-server) to get them as suggestions too.
+Names with the prefix of a plugin or mod, such as `nexo:ruby_ore`, are not marked, because only the server knows them. In a project from a [paired server](/iris/studio/70-connect-server) you get them as suggestions too.
 
 After the first time, Studio keeps the suggestions up to date by itself. A biome that you add, in Studio or in the editor, is on the list as soon as Studio has read it. Keep Studio open for that. If you delete the folder `.iris`, Studio stops.
 

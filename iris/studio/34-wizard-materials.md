@@ -2,7 +2,7 @@
 title: "Iris Studio: Materials"
 description: "Choose the ground, the rock and the ores of your world, and find your way in the block picker"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, blocks, ores"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -41,9 +41,9 @@ The film uses **Rolling hills** without its ready-made regions, so that only the
 
 | Name on screen | What it does | Starts with | What changes in the world | Where it is stored |
 |---|---|---|---|---|
-| **Starter surface** | The top block of the starter biome | From the foundation: grass block, sand, snow block, basalt, moss block or crimson nylium | The ground of the starter biome. Ready-made regions and your own biomes keep theirs | The first entry of `layers` in `biomes/starter.json` |
-| **Base rock** | The block that fills everything below the layers | Stone. In **Desert** sandstone, **Volcanic** blackstone, **Cavernous** deepslate, **Fantasy** calcite, **Underworld** netherrack | Cliffs, cave walls and the deep underground of the whole world, in all regions | `rockPalette` in the dimension. It is left out while the rock is stone |
-| **Overworld deposits** | Which ores and rocks lie in the base rock | All on. In an untouched **Blank** all off | A deposit that is off cannot be found anywhere | `deposits` in the dimension |
+| **Starter surface** | The top block of the starter biome | From the foundation: grass block, sand, snow block, basalt, moss block, crimson nylium or end stone | The ground of the starter biome. Ready-made regions and your own biomes keep theirs | The first entry of `layers` in `biomes/starter.json` |
+| **Base rock** | The block that fills everything below the layers | Stone. In **Desert** sandstone, **Volcanic** blackstone, **Cavernous** deepslate, **Fantasy** calcite, **Underworld** netherrack, **End** end stone | Cliffs, cave walls and the deep underground of the whole world, in all regions | `rockPalette` in the dimension. It is left out while the rock is stone |
+| **Overworld deposits** | Which ores and rocks lie in the base rock | All on. In an untouched **Blank** all off. **End** has no deposits | A deposit that is off cannot be found anywhere | `deposits` in the dimension |
 
 "The dimension" is the file `dimensions/<identifier>.json`.
 

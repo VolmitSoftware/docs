@@ -2,7 +2,7 @@
 title: "Iris Studio: Overview"
 description: "What Iris Studio is for, how it works together with Iris and your server, and which pages to read"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -52,7 +52,7 @@ Studio does not need Iris or a server while you design. You need both when you w
 - Add mobs and the treasure in chests.
 - Check the whole pack for mistakes and save it as a ZIP.
 - Keep a pack folder on your computer up to date while you work in the app.
-- Connect to a running server, compare the design with the pack on it and send your changes.
+- Open the packs of a running server and send your changes to it.
 
 ## What Studio is not for
 
@@ -74,7 +74,7 @@ Studio does not need Iris or a server while you design. You need both when you w
 | Know what one setting does | [Settings](/iris/studio/80-settings) |
 | Use something you built in Minecraft | [Objects](/iris/studio/54-objects#import-your-own-object), and [Structures from your own pieces](/iris/studio/63c-own-pieces) for whole buildings and dungeons |
 | Edit the files in VSCode, Zed or another program | [Linked folder](/iris/studio/73b-linked-folder) |
-| Link Studio to your server | [Connect a server](/iris/studio/70-connect-server) |
+| Open and change the packs of your server | [Pair a server](/iris/studio/70-connect-server) |
 
 You do not have to read the pages in order. Only the course from 10 to 21 builds on the page before it.
 

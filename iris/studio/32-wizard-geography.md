@@ -2,7 +2,7 @@
 title: "Iris Studio: Geography"
 description: "Height of the land, size of land and sea, and the seeds, with pictures of what every value does"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -35,6 +35,8 @@ Two more fields appear when no ready-made region is chosen. That is so in **Blan
 | 2 | **High offset** | How far the highest land lies above the sea |
 
 Ready-made regions bring mountains and valleys of their own. While one is chosen the fields are hidden, and the starter biome has the heights of its foundation. [The foundations](/iris/studio/30-wizard-project#the-foundations) lists them. The starter biome of **Blank** then lies 3 to 32 blocks above the sea.
+
+**End** never has these two fields, and no **Land chance** either. Its islands have [settings of their own](#starter-islands-in-end).
 
 ## Try it
 
@@ -181,6 +183,22 @@ If a value does not fit, the step says **Leave room for islands above the terrai
 | ![Islands close above the trees](https://media.volmitsoftware.com/iris-assets/studio/wizard/islands-52.webp) | ![The same islands high above the land](https://media.volmitsoftware.com/iris-assets/studio/wizard/islands-250.webp) |
 
 A small change of the threshold does much. Go in steps of 0.05 and look at **3D** each time.
+
+## Starter islands in End
+
+With the foundation **End** the step has the same three fields in the group **Starter islands**. They shape the small islands of the starter region and of your own biomes. The ready-made regions keep the shape of their islands.
+
+![The three settings for the islands of the starter region](https://media.volmitsoftware.com/iris-assets/studio/wizard/end-islands.webp =480x)
+
+| | Name on screen | What it does | Starts with and limits | When you raise it | When you lower it | Where it is stored |
+|---|---|---|---|---|---|---|
+| 1 | **Minimum island Y** | The lowest ground on the islands | 52. At least 40 blocks above **Floor** | The lowest islands come up | Islands spread over more height | `expressions/islands/top.json` |
+| 2 | **Maximum island Y** | The highest ground on the islands | 84. At most 240 blocks above **Floor**, and 24 below **Ceiling** | Islands spread over more height | Islands lie closer together | The same formula |
+| 3 | **Island threshold** | How rare islands are | 0.52, from 0 to 1 | Fewer and smaller islands | More and larger islands | `expressions/islands/edge.json` |
+
+**Terrain scale** makes the islands wider or narrower, and **Generator seed** gives other islands. The three files hold formulas with your numbers in them. [Write a formula](/iris/studio/58-noise#write-a-formula) shows how to change such a file after **Create project**.
+
+The map **Height** cannot show islands, because it knows one height for each place. Use **3D** to see them.
 
 ## More shapes than this step has
 

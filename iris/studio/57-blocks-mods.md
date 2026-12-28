@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and mods"
 description: "Bring the ores, trees, biomes and blocks of mods and datapacks into a pack, name blocks and give them a replacement"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, blocks, mods, datapacks, plugins, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -42,7 +42,7 @@ In the desktop app, **Add datapack folder** beside the plus takes a datapack tha
 
 ### From a server
 
-While you are [connected to a server](/iris/studio/70-connect-server), the list has a part **On the server** with its mods and datapacks. **Add** beside a name takes that one, and **Add all** takes everything.
+In a project from a [paired server](/iris/studio/70-connect-server), the list has a part **On the server** with its mods and datapacks. **Add** beside a name takes that one, and **Add all** takes everything.
 
 Take a mod from the server when you have the choice. Some mods don't write into their files where their biomes lie and what ground they have, because their code decides that. The running server knows it, and Studio asks for it when a mod has biomes. The biome then gets its own ground instead of the one of its neighbors.
 
@@ -146,7 +146,7 @@ Many blocks come in several forms, for example a log that stands or lies. These 
 
 To look at a block, open the block picker in any [palette](/iris/studio/53-palettes#choose-a-block) and click the block. You see its picture, its id and all states it has. **Back** leaves without a change. In an object, click a block in the list and then **Inspect block**.
 
-Studio lists the blocks of the Minecraft version that stands at the top of the picker. The blocks of the [mods in your project](#add-a-mod-or-a-datapack) are there too. While you are [connected to a server](/iris/studio/70-connect-server), it lists the blocks of that server, with those of its mods and plugins.
+Studio lists the blocks of the Minecraft version that stands at the top of the picker. The blocks of the [mods in your project](#add-a-mod-or-a-datapack) are there too. In a project from a [paired server](/iris/studio/70-connect-server), it lists the blocks of that server, with those of its mods and plugins.
 
 ## Give a block a name of its own
 
@@ -223,7 +223,7 @@ Iris can place blocks that do not belong to Minecraft. They come from two source
 There are three ways to choose such a block:
 
 - **With the mod in your project.** [Add its file](#add-a-mod-or-a-datapack). The picker has its blocks with their names and pictures.
-- **With a connection.** [Connect Studio to the server](/iris/studio/70-connect-server). The picker then has all blocks of the server, and you search for them by name. This is the way for plugins.
+- **In a project from the server.** [Pair the server](/iris/studio/70-connect-server) and open its pack. The picker then has all blocks of the server, and you search for them by name. This is the way for plugins.
 - **Without both.** Type the full id into **Find a block**, with its colon. **No block matches this search.** appears, and below it the button **Select** with your id.
 
 Without the mod in your project, Studio has no picture for the block. The picker and the editor show a small cube icon, and cross-sections and the land draw a plain light cube. The same goes for a block whose shape is in the code of its mod, such as some machines, and for the blocks of plugins.

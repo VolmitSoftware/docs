@@ -2,7 +2,7 @@
 title: "Iris Studio: World settings"
 description: "Floor, ceiling, sea level and environment of a dimension, and which of them you cannot change later"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,7 +20,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 | 4 | The environment | The kind of Minecraft world: **NORMAL**, **NETHER**, **THE_END** or **CUSTOM** |
 | 5 | The picture | A cut through the world, with the heights your settings give |
 
-Heights in Minecraft are called **Y**. Y 63 is the height of the sea in the normal Overworld, Y -64 is its lowest layer, and Y 319 is the highest place for a block. The step starts with exactly these numbers.
+Heights in Minecraft are called **Y**. Y 63 is the height of the sea in the normal Overworld, Y -64 is its lowest layer, and Y 319 is the highest place for a block. The step starts with exactly these numbers. **End** starts with a floor of -128 and a ceiling of 448, and has no sea level.
 
 ## Try it
 
@@ -39,10 +39,10 @@ Heights in Minecraft are called **Y**. Y 63 is the height of the sea in the norm
 
 | Name on screen | What it does | Starts with | When you raise it | When you lower it | Where it is stored |
 |---|---|---|---|---|---|
-| **Floor** | The Y of the lowest block. Iris puts bedrock there | -64 | Less room for caves and ores | More room below the land. A deep ocean needs it too | `dimensionHeight.min` |
-| **Ceiling** | The Y where the world ends. The highest block is one below it, so 320 allows blocks up to Y 319 | 320 | Room for higher mountains, floating islands and tall buildings | Mountains that are too high are cut flat | `dimensionHeight.max` |
-| **Sea level** | The Y of the sea. The heights of all land count from here | 63, in **Underworld** 36 | Sea and land move up. More rock below, less sky above | Sea and land move down | `fluidHeight` |
-| **NORMAL** **NETHER** **THE_END** **CUSTOM** | Which Minecraft world yours behaves like. See [Environment](#environment) | **NORMAL**, in **Underworld** **NETHER** | | | `environment` |
+| **Floor** | The Y of the lowest block. Iris puts bedrock there, except in **End** | -64, in **End** -128 | Less room for caves and ores | More room below the land. A deep ocean needs it too | `dimensionHeight.min` |
+| **Ceiling** | The Y where the world ends. The highest block is one below it, so 320 allows blocks up to Y 319 | 320, in **End** 448 | Room for higher mountains, floating islands and tall buildings | Mountains that are too high are cut flat | `dimensionHeight.max` |
+| **Sea level** | The Y of the sea. The heights of all land count from here | 63, in **Underworld** 36. **End** has no such field | Sea and land move up. More rock below, less sky above | Sea and land move down | `fluidHeight` |
+| **NORMAL** **NETHER** **THE_END** **CUSTOM** | Which Minecraft world yours behaves like. See [Environment](#environment) | **NORMAL**, in **Underworld** **NETHER**, in **End** **THE_END** | | | `environment` |
 
 All fields are in `dimensions/<identifier>.json`, together with [many others](/iris/studio/settings/dimensions). Studio also writes `logicalHeight` there, which is the full height from floor to ceiling. Minecraft uses it as the limit for teleports, for example for portals and chorus fruit.
 
@@ -52,7 +52,7 @@ All fields are in `dimensions/<identifier>.json`, together with [many others](/i
 |---|---|
 | **Floor** | -2032 to 2016, in steps of 16: -64, -80, -96 and so on |
 | **Ceiling** | 16 to 4064 blocks above **Floor**, in steps of 16 |
-| **Sea level** | 0 to 1024, above **Floor** and below **Ceiling** |
+| **Sea level** | From **Floor** up to 1024, below **Ceiling** |
 | Land | The lowest land has to be at **Floor** or above it, and the highest below **Ceiling**. This counts for the starter biome, whose heights come from the foundation. Without ready-made regions you set them yourself in [Geography](/iris/studio/32-wizard-geography#the-height-of-the-land) |
 
 When a value does not fit, a yellow sentence below the fields names the rule:
@@ -64,10 +64,11 @@ When a value does not fit, a yellow sentence below the fields names the rule:
 | **Choose a floor from −2032 to 2016 in steps of 16.** | Use a multiple of 16, such as -64 or -128 |
 | **Choose a height of 16 to 4064 blocks in steps of 16.** | Change **Ceiling** so that **Ceiling** minus **Floor** is a multiple of 16 |
 | **Sea level must be inside the world.** | Put **Sea level** between **Floor** and **Ceiling** |
-| **Iris sea level must be between Y 0 and 1024.** | Use a sea level from 0 to 1024 |
+| **Iris sea level must be at most Y 1024.** | Lower **Sea level** |
 | **Keep terrain above the floor and below the ceiling.** | Raise **Ceiling** or lower **Floor**. Without ready-made regions you can also change **Low offset** and **High offset** in [Geography](/iris/studio/32-wizard-geography#the-height-of-the-land) |
+| **The End regions need Y -128 to 448.** | Set **Floor** to -128 and **Ceiling** to 448, or click **Clear regions** in [Regions](/iris/studio/33-wizard-regions-biomes) |
 
-A message that starts with **Ocean floor** is about the depth of the ocean, which you set in [Water](/iris/studio/35-wizard-water). **Leave room for islands above the terrain and below the ceiling.** belongs to the foundation **Skylands**, see [Floating islands](/iris/studio/32-wizard-geography#floating-islands-in-skylands).
+A message that starts with **Ocean floor** is about the depth of the ocean, which you set in [Water](/iris/studio/35-wizard-water). **Leave room for islands above the terrain and below the ceiling.** belongs to the foundation **Skylands**, see [Floating islands](/iris/studio/32-wizard-geography#floating-islands-in-skylands). **Keep the starter islands between Y … and ….** belongs to **End**, see [Starter islands](/iris/studio/32-wizard-geography#starter-islands-in-end).
 
 ## What the settings change
 

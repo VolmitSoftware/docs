@@ -2,7 +2,7 @@
 title: "Iris Studio: Geography"
 description: "Decide how large continents, regions and biomes are, which biomes a region has, how high the land rises and where the world ends"
 published: true
-date: 2026-12-25T20:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, geography, regions, biomes, terrain, world height"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -215,7 +215,7 @@ The biome lists, their sizes and the climate go away, because this land brings i
 | 2 | **Bend** | Which side takes the height difference at the border, 0 to 1 | 0.5 |
 | 3 | **Border** | How many blocks from the border each side bends, 16 to 512 | 96 |
 
-With a [connected server](/iris/studio/70-connect-server) the list shows the dimensions of that server with all its datapacks and mods. Without one it shows those of Minecraft and of the [mods in the project](/iris/studio/57-blocks-mods). **Incomplete** behind a dimension means that the mods named there keep parts of its ground in their code. Iris refuses such a dimension.
+In a project from a [paired server](/iris/studio/70-connect-server) the list shows the dimensions of that server with all its datapacks and mods. In other projects it shows those of Minecraft and of the [mods in the project](/iris/studio/57-blocks-mods). **Incomplete** behind a dimension means that the mods named there keep parts of its ground in their code. Iris refuses such a dimension.
 
 The map and the 3D view show the terrain, the water, the caves and the biomes of that land. Trees, plants, ores and villages are placed by the game, so you see them on a server and not here. In the browser, 3D is an estimate: heights and biomes are right, the ground has the blocks that its biome usually has, and the caves of that land are missing.
 
@@ -225,7 +225,7 @@ Studio never saves this land in your project. Exports and folders hold only the 
 
 ![The settings of a biome with its terrain on the left](https://media.volmitsoftware.com/iris-assets/studio/world/geo-biome-screen.webp)
 
-Open it with **Pack → Biomes → the biome → Design → Geography**. The preview on the left builds the biome on its own. **Preview Layers**, **Preview Height map**, **Preview Rivers map** and **Preview 3D terrain** switch it, **Next sample** shows another piece of land, **Fit preview** shows the whole piece again and **Save preview PNG** saves the picture. The camera works as in [3D world](/iris/studio/51-world-3d).
+Open it with **Pack → Biomes → the biome → Design → Geography**. The preview on the left builds the biome on its own. A biome of islands opens at the nearest region with land. **Preview Layers**, **Preview Height map**, **Preview Rivers map** and **Preview 3D terrain** switch it, **Next sample** shows another piece of land, **Fit preview** shows the whole piece again and **Save preview PNG** saves the picture. The camera works as in [3D world](/iris/studio/51-world-3d).
 
 ### Terrain offsets
 

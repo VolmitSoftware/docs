@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ While a job runs, Iris raises or lowers the number of chunks it generates at the
 
 Asynchronous jobs can start chunks in the next MCA region while requests from the previous region are still finishing. The limit applies to the whole job across these regions.
 
-[Iris Studio](/iris/studio/72-server-monitor) can show the job of a connected server, pause it and cancel it.
+[Iris Studio](/iris/studio/72-server-monitor) can show the job of a [paired server](/iris/studio/70-connect-server), pause it and cancel it.
 
 ## Start
 

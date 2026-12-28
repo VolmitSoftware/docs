@@ -2,7 +2,7 @@
 title: "Iris Studio: Regions and Biomes"
 description: "Mix ready-made regions and biomes into your world, add your own, and set the rain"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, reference, design steps, regions, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -90,6 +90,29 @@ The foundation **Underworld** has a list of its own, with four regions for a wor
 
 The full names of these biomes start with "Underworld". The forests in them look different from the ones in the first list, even where the name is the same.
 
+The foundation **End** also has a list of its own. Below each name stands where the region lies:
+
+| Region | | Where it lies |
+|---|---|---|
+| **Galaxy** | | Main island |
+| **Maelstrom** | | Main island |
+| **The Last Hour** | | Main island |
+| **Starfall Shore** | ![Bare end stone with craters and dark shards](https://media.volmitsoftware.com/iris-assets/biomes/end/small/shore-1.webp =260x) | Around the main island |
+| **Helix Reach** | ![Tall spires twisted around each other](https://media.volmitsoftware.com/iris-assets/biomes/end/small/helix-1.webp =260x) | Outer islands |
+| **Violet Groves** | ![Chorus trees and large coiled plants](https://media.volmitsoftware.com/iris-assets/biomes/end/small/groves-1.webp =260x) | Outer islands |
+| **Shattered Hours** | ![A broken clock with its pieces floating around it](https://media.volmitsoftware.com/iris-assets/biomes/end/small/hours-1.webp =260x) | Outer islands |
+| **White Sails** | ![Thin striped fins of pale stone on dark ground](https://media.volmitsoftware.com/iris-assets/biomes/end/small/sails-1.webp =260x) | Outer islands |
+| **Amethyst Rift** | ![Cracked ground full of amethyst](https://media.volmitsoftware.com/iris-assets/biomes/end/small/rift-1.webp =260x) | Outer islands |
+| **Stillfall** | ![Terraces with purple falls that hang still over the edge](https://media.volmitsoftware.com/iris-assets/biomes/end/small/falls-1.webp =260x) | Outer islands |
+| **The Dimming** | ![Black curved thorns under a dark teal sky](https://media.volmitsoftware.com/iris-assets/biomes/end/small/dimming-1.webp =260x) | Outer islands |
+| **The Orrery** | ![Toothed rings floating around a dark center](https://media.volmitsoftware.com/iris-assets/biomes/end/small/orrery-1.webp =260x) | Outer islands |
+| **The Organ** | ![A field of stone pipes of different heights](https://media.volmitsoftware.com/iris-assets/biomes/end/small/organ-1.webp =260x) | Outer islands |
+| **The Unmaking** | ![An island coming apart into floating cubes](https://media.volmitsoftware.com/iris-assets/biomes/end/small/unmaking-1.webp =260x) | Outer islands |
+
+A **main island** lies at X 0, Z 0. It brings the six pillars with their end crystals and the three gateways of the dragon fight. If you choose more than one, the seed of the world picks which of them a world gets. Without one, starter islands take the middle. The outer islands begin about 1,000 blocks away. There every group of islands belongs to one of the other regions, and all of them have the same chance.
+
+Each of these regions has one biome with the same name, and no coast and no caves. [Built-In End Pack](/iris/46b-end-pack) shows them up close, with the End cities, dungeons and landmarks they bring.
+
 ### Your own regions
 
 Below the list you make regions of your own and set how wet the land is.
@@ -104,6 +127,8 @@ Below the list you make regions of your own and set how wet the land is.
 | 4 | The row **Starter** | The climate of the starter region | **Default** | See [Climates](#climates) | The same two fields |
 | 5 | A row for each region of yours | The climate of that region | **Default** | See [Climates](#climates) | The same two fields |
 | 6 | **Remove Pine Coast** | Takes the region out again. The button carries the name of your region | | Its color disappears from the map | |
+
+In **End** the rows for the climate are missing, and each of your regions has only the button that removes it.
 
 A region of your own needs biomes. It begins with one biome from your custom biomes, or with the starter biome if you have none, and in the step **Biomes** you choose its land. To rename a region, remove it and add it again.
 
@@ -171,7 +196,7 @@ The place in both pictures is the same. A region keeps its size when you take bi
 | A land biome, for example **Meadows** | In or out of that region | All in | The landscape of the region. Its trees, animals and height go with it | `landBiomes` in `regions/wild/<name>.json` |
 | **Reset** and the name of the region | Puts all land biomes back. It appears after your first change | | | |
 
-Each region keeps at least one land biome. The last one cannot be clicked. Sea and shore biomes belong to the region and cannot be switched off here. The cave biomes come with the region when [caves are on](/iris/studio/36-wizard-underground).
+Each region keeps at least one land biome. The last one cannot be clicked. Sea and shore biomes belong to the region and cannot be switched off here. The cave biomes come with the region when [caves are on](/iris/studio/36-wizard-underground). The regions of **End** have one biome each, so this list is not there.
 
 ### Your own biomes
 
@@ -188,7 +213,7 @@ Each region keeps at least one land biome. The last one cannot be clicked. Sea a
 | Name on screen | What it does | Starts with and limits | What changes in the world | Where it is stored |
 |---|---|---|---|---|
 | **Biome name** | The name of the biome | Empty. **Starter** and the names of your other biomes are taken | Nothing yet | `name` in the biome. The file gets the same name in small letters, such as `biomes/frost.json` |
-| **Blank** to **Underworld** | The foundation your biome copies: ground, layers, plants, heights and the Minecraft biome behind it | **Rolling hills** | The look of the biome. The [table of foundations](/iris/studio/30-wizard-project#the-foundations) shows them | `layers`, `generators`, `derivative` and others in that file |
+| **Blank** to **End** | The foundation your biome copies: ground, layers, plants, heights and the Minecraft biome behind it | **Rolling hills** | The look of the biome. The [table of foundations](/iris/studio/30-wizard-project#the-foundations) shows them | `layers`, `generators`, `derivative` and others in that file |
 | **Add biome** | Adds the biome | | The starter region gets one more landscape | `landBiomes` in `regions/starter.json` |
 | **Remove Frost** | Takes your biome out. The button carries its name | | | |
 
@@ -196,6 +221,8 @@ Studio fits the heights of your biomes to the starter biome, so that they do not
 
 - A **Blank** biome has the same heights as the starter biome, and a ground of grass blocks.
 - Every other biome keeps the heights of its foundation. If the starter biome lies higher, yours is lifted. In the foundation **Blank**, whose land lies 96 blocks above the sea, a **Desert** biome reaches from 96 to 134 blocks.
+
+In the foundation **End** all your biomes lie on the starter islands. Their ground and their plants come from the foundation you pick, and their shape from [Starter islands](/iris/studio/32-wizard-geography#starter-islands-in-end).
 
 You change the heights of a single biome later in [Geography](/iris/studio/52-geography).
 

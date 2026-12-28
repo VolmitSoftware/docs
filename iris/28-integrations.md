@@ -2,7 +2,7 @@
 title: "Integrations"
 description: "Iris documentation: Integrations"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -91,7 +91,7 @@ Install the provider and its dependencies before loading the Iris pack, and wait
 
 The explicit format is `<plugin-id-lowercase>:<native-namespace>/<native-key>`, and the native key can contain more slashes. A matching explicit form takes precedence.
 
-A native ID resolves only when one active provider claims that exact block. If two providers claim it, Iris logs the qualified alternatives and leaves the native ID unresolved. Use an explicit ID to select the intended provider. An explicit ID for an unavailable provider does not route to another plugin. When [Iris Studio is connected](/iris/studio/70-connect-server) to the server, its block list has the installed blocks and their qualified forms.
+A native ID resolves only when one active provider claims that exact block. If two providers claim it, Iris logs the qualified alternatives and leaves the native ID unresolved. Use an explicit ID to select the intended provider. An explicit ID for an unavailable provider does not route to another plugin. When [Iris Studio is paired](/iris/studio/70-connect-server) with the server, its block list has the installed blocks and their qualified forms.
 
 Block properties use the palette entry's `data` object or a state suffix, `namespace:key[property=value]`. Only properties supported by that provider have meaning: ItemsAdder and Oraxen blocks expose none and reject nonempty property maps, CraftEngine exposes its block and furniture properties, Nexo exposes its furniture properties. Malformed suffixes and duplicate properties fail resolution.
 

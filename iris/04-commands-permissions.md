@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -59,7 +59,7 @@ The player who starts the job sees its progress in a boss bar. From the console 
 
 A temporary Studio world opens and you enter it in spectator mode. Saving pack files updates the world. `/iris studio close` (alias `x`) discards it.
 
-Edit the pack itself in [Iris Studio](/iris/studio). `/iris studio editor` links Iris Studio to the server on every platform. See [Connect a server](/iris/studio/70-connect-server).
+Edit the pack itself in [Iris Studio](/iris/studio). `/iris editor pair` makes a link that pairs Iris Studio with the server, on every platform. See [Pair a server](/iris/studio/70-connect-server).
 
 ### Check a pack before you rely on it
 
@@ -88,7 +88,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 | Replace the exact vanilla Overworld, Nether and End with the bundled packs | **Paper-family, not Spigot:** download `overworld`, `underworld` and `end`, one after the other. Restart once so their registry data loads, stage the replacements, and restart once more | Same sequence on a dedicated server | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 | Generate an existing mod dimension with an Iris pack | Not available | `/iris replace examplemod:skylands type=skylands`, then restart | [48 - Mod Worldgen](/iris/48-mod-worldgen#replace-a-mod-dimension) |
 | See the size and piece count of a structure in your pack | `/iris structure info overworld <structure>` | `/iris structure info <structure>` while in its Iris dimension | [21c - Generated Structures](/iris/21c-generated-structures) |
-| Link Iris Studio to the server | `/iris studio editor pack=overworld` | `/iris studio editor pack=overworld` | [Connect a server](/iris/studio/70-connect-server) |
+| Open a pack of the server in Iris Studio | `/iris editor pair pack=overworld` | `/iris editor pair pack=overworld` | [Pair a server](/iris/studio/70-connect-server) |
 | Remove a disposable Iris world | Evacuate players, `/iris unloadWorld <world>`, then `/iris remove <world>` | `/iris world delete <dimension>` | [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
 
 ## Syntax
@@ -104,7 +104,7 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 ### Modded
 
 - Same root and aliases.
-- Arguments are ordered literals and typed arguments. `download`, `replace` and `studio editor` also take `key=value` options.
+- Arguments are ordered literals and typed arguments. `download`, `replace` and `editor` also take `key=value` options.
 - `/iris` and `/iris help [section]` open command help.
 - Flags are literals where used, such as `sync` and `nocache` of `pregen start`.
 
@@ -114,7 +114,11 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 
 | Permission | Default | Gate |
 |------------|---------|------|
-| `iris.all` | `op` | Use Iris administration commands, change the server language, and run `/iris language update` |
+| `iris.all` | `op` | Use Iris administration commands, change the server language, and run `/iris language update`. Includes `iris.editor.pair` and `iris.editor.notify` |
+| `iris.editor` | `op` | The three permissions below |
+| `iris.editor.pair` | `op` | Use `/iris editor`. Paired browsers can read and change the packs of the server |
+| `iris.editor.commands` | `op` | Make links with `apply:commands`. They let a browser write pack files that run console commands |
+| `iris.editor.notify` | `op` | See in chat when a browser is paired, applies changes or loses its pairing |
 | `volmit.language.admin` | `op` | Change language defaults across enabled Volmit plugins and run `/iris language update` |
 | `iris.debugdump` | `op` | Save and optionally upload diagnostic reports |
 | `iris.update` | `op` | Receive Iris update notices and see Iris in `/volmit plugins updates`. See [Update notifications](/volmlib/api/github-releases) |
@@ -122,13 +126,17 @@ An empty result means the whole pack generates on this version. Detail: [25 - Pa
 | `volmit.language.self` | `true` | Shared requirement for personal language selection |
 | `iris.treefeller` | `op` | Use survival tree felling; also requires `treeFeller.enabled` |
 
-`iris.all` grants the administration command tree except `debug dump`, which checks `iris.debugdump` independently. Personal language selection checks both language permissions independently. Custom-biome restart warnings notify operators and players with this permission.
+`iris.all` grants the administration command tree except `debug dump`, which checks `iris.debugdump` independently, and links with `apply:commands`. Personal language selection checks both language permissions independently. Custom-biome restart warnings notify operators and players with this permission.
+
+> Whoever holds `iris.all` can pair Iris Studio and change every pack on the server with it, without the console. To give somebody the other commands only, deny `iris.editor.pair` for them in your permissions plugin. `enabled: false` in the group [`editor`](/iris/03-configuration#editor) turns pairing off for everybody.
+{.is-warning}
 
 ### Modded
 
 | Gate | Level | Applies to |
 |------|-----------------|------------|
-| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, find/goto, structure, datapack, pack, accesslist. Also `what` and `catalog` |
+| Gamemaster | `Commands.LEVEL_GAMEMASTERS` (2) | Everything that mutates: create/world, studio, object tools, pregen, download, debug, reload, `language update`, evacuate, teleport, seed, find/goto, structure, datapack, pack, accesslist. Also `what`, `catalog` and `editor`, with its notices in chat |
+| Owner | `Commands.LEVEL_OWNERS` (4) or the console | Links with `apply:commands` of `/iris editor pair` |
 | Read-only | `Commands.LEVEL_ALL` (0) | `help`, `version`, `info` (seed field omitted unless gamemaster), `worlds`, `height` and `metrics` |
 
 Anyone can open `/iris` help. Commands that change state require gamemaster level 2.
@@ -172,7 +180,8 @@ Use the Bukkit command names shown below.
 | `developer regen` | `dev regen`, `developer rg` | **Bukkit** | `[radius=5]`, chunk radius `0..64` | Same operation as `studio regen` |
 | `regen` | `rg` | **Modded** | `[radius=0]`, chunk radius `0..64` | Same operation as `studio regen`. Defaults to the current chunk |
 | `object` | `o` | Both | see Object | Object tools |
-| `studio` | `std`, `s` | Both | see Studio | Studio worlds and the link to Iris Studio |
+| `studio` | `std`, `s` | Both | see Studio | Studio worlds |
+| `editor` | | Both | see Editor | Pair Iris Studio with the server |
 | `pack` | `pk` | Both | see Pack | Validate a pack and read its reports |
 | `structure` | `struct`, `str` | Both | see Structure | List, inspect, place and verify structures |
 | `datapack` | `datapacks`, `dp` | **Modded** | see Datapack | Check or install the dimension types of Iris dimensions |
@@ -322,24 +331,57 @@ The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fi
 | `status` | | **Modded** | — | Show open Studio dimensions, packs and pending biome registrations |
 | `create` | `+` | Both | **Bukkit:** `[name=studio]`. **Modded:** `[name]`, `studio` by default | Create a small starter pack |
 | `version` | | Both | **Bukkit:** `[dimension=default]`. **Modded:** `[pack]` | Pack version |
-| `editor` | | Both | `[pack=overworld] [stop=false] [apply=false] [pregen=false]` | Link one installed pack to [Iris Studio](/iris/studio/70-connect-server) |
 | `scoreboard` | `board`, `sidebar`, `sb` | **Bukkit** | — | Toggle the studio debug scoreboard; supported clients hide the numeric score column |
 | `spawn` | `summon` | **Bukkit** | `<entity> <location>` (`location` is contextual) | Spawn an Iris entity |
 
 Iris Studio shows the [region shares and objects of an area](/iris/studio/50-maps), a [sample chest for each loot table](/iris/studio/61-entities-loot) and the [cost of a noise](/iris/studio/68-noise-atlas).
 
-### Link Iris Studio: `/iris studio editor`
+---
 
-The command prints a private code that you enter in Iris Studio. A player needs `iris.all` on Bukkit or gamemaster level 2 on the mod loaders. Players get the code in chat, where a click copies it. The console gets the path of a `.pair` file in the Iris folder. The code expires after ten minutes. A server has one link at a time, and pairing again closes the previous one.
+## Editor: `/iris editor`
+
+| Command | Params | Description |
+|---------|--------|-------------|
+| `pair` | `[pack=] [packs=] [scopes=] [expires=] [label=]` | Make a link that pairs Iris Studio |
+| `status` | | Show the direct connection, the relay, the number of pairings and the fingerprint of the server |
+| `tokens` | `[page=1]` | List the pairings, eight to a page: name, rights, packs, end, last use and browser |
+| `revoke` | `<token\|all>` | End one pairing or all. Also cancels links that nobody has opened yet |
+
+The options take `key=value` in any order on every platform. Only the console and players can use the group. Command blocks, functions and remote consoles get `Use the local console or a player.`
+
+### Pair Iris Studio
+
+```none
+/iris editor pair pack=overworld
+```
+
+A player gets `Link ready. Open it within 10 minutes` with **[Open editor]**, **[Copy]** and **[Revoke]**. The console prints the address. A link works once and for ten minutes. [Pair a server](/iris/studio/70-connect-server) continues in Iris Studio.
 
 | Option | Effect |
 |---|---|
-| `pack` | The installed pack that Studio opens |
-| `pregen=true` | Studio may pause and cancel pregeneration |
-| `apply=true` | Studio may write reviewed changes to a pack that no running world uses. Console only |
-| `stop=true` | Close the link |
+| `pack=pine-coast` | Opens this pack after pairing |
+| `packs=pine-coast,overworld` | Limits the pairing to these packs. Without it, the pairing reaches all |
+| `scopes=read,monitor` | Gives these rights: `read`, `monitor`, `pregen`, `apply` and `apply:commands`. Without it, the pairing has the first four. [What a pairing may do](/iris/studio/70-connect-server#what-a-pairing-may-do) explains them |
+| `expires=12h` | Ends the pairing after this time without use, from one minute to 365 days, with `m`, `h` or `d`. Without it, [`editor.tokenDays`](/iris/03-configuration#editor) counts |
+| `label=[my laptop]` | Names the pairing in `/iris editor tokens`, with up to 64 characters. Brackets hold a name with spaces |
 
-See [Connect a server](/iris/studio/70-connect-server).
+`apply:commands` lets a browser write pack files that run [console commands](/iris/studio/71-server-changes#files-that-run-commands). In game it needs `iris.editor.commands` on Bukkit and operator level 4 on the mod loaders. The console can always give it.
+
+Iris checks every minute whether the player who made a pairing still has the permission, also when the player is offline. Without `iris.editor.pair` the pairing ends. Without `iris.editor.commands` it loses only `apply:commands`. If a permissions plugin cannot say what an offline player has, the pairing goes on for up to seven days. Pairings from the console last until they expire or somebody revokes them.
+
+The log and players with `iris.editor.notify` learn when a browser is paired, when a pairing is revoked and when changes are applied:
+
+```none
+Console's editor paired as tok_Ab3dEf6hIj9kLm2n (my laptop) from Chrome on macOS
+Console's editor applied 1 file to pine-coast (backup pine-coast-40c57a2b-8d1e-4c3f-9a57-2f6e0c1b7d94)
+```
+
+`/iris editor status` answers with two lines. `token` counts the paired browsers, and `pairing` the links that nobody has opened yet:
+
+```none
+Editor ready | listener 127.0.0.1:9798 (http) 1/64 connections | relay off | 1 token, 1 pairing | 1 streams
+Fingerprint sha256:...
+```
 
 ---
 

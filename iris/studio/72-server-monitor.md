@@ -1,14 +1,14 @@
 ---
 title: "Iris Studio: Watch a server"
-description: "See what Iris is doing on a connected server and control a running pregeneration"
+description: "See what Iris is doing on a paired server and control a running pregeneration"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, server, pregeneration, diagnostics"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-While Studio is [connected to a server](/iris/studio/70-connect-server), it can show you what Iris is doing there. Look here before you [apply changes](/iris/studio/71-server-changes), or to follow a long [pregeneration](/iris/studio/01-concepts#pregeneration) without opening the server console.
+In a project from a [paired server](/iris/studio/70-connect-server), Studio can show you what Iris is doing there. Look here before you [apply changes](/iris/studio/71-server-changes), or to follow a long [pregeneration](/iris/studio/01-concepts#pregeneration) without opening the server console.
 
 ## Open the monitor
 
@@ -20,7 +20,7 @@ While Studio is [connected to a server](/iris/studio/70-connect-server), it can 
 1. Click **Iris** in the sidebar.
 2. Click **Monitor**.
 
-The page asks the server again every three seconds while it is open. The line at the top names the pack and the version of Iris on the server. If the server does not answer, the page shows the reason and a **Retry** button.
+The numbers follow the server by themselves. The line at the top names the server and the version of Iris on it. If the server does not answer, the page says **Not reachable** and goes on by itself when the server is back.
 
 ![The page Monitor with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/diagnostics.webp)
 
@@ -64,13 +64,7 @@ Pregeneration makes the land of a world before players get there. Studio shows t
 
 ## Pause, resume and cancel
 
-The buttons and the name of the world appear only if the code was made with `pregen=true`:
-
-```none
-/iris studio editor pack=pine-coast pregen=true
-```
-
-Without it you see the numbers and the line **Connect with pregen=true to pause or cancel this job.**
+The buttons and the name of the world need the right `pregen`, which a link has unless somebody left it out. Without it you see the numbers, the line **Not in this pairing: Control pregeneration** and the command for a link that has it. Without the right `monitor`, the page shows **Not in this pairing** in place of the numbers. [What a pairing may do](/iris/studio/70-connect-server#what-a-pairing-may-do) lists all rights.
 
 - **Pause** stops new chunks. The chunks in flight are finished first.
 - **Resume** goes on where the job stopped.
@@ -78,4 +72,4 @@ Without it you see the numbers and the line **Connect with pregen=true to pause 
 
 ![A paused job with the Resume button](https://media.volmitsoftware.com/iris-assets/studio/server/diagnostics-paused.webp)
 
-The buttons act on the job that you see. If it ends and another one starts while you click, Studio answers **That pregeneration job is no longer running.** and shows the next job a moment later.
+The buttons act on the job that you see. If it ends and another one starts while you click, Studio answers **This pregeneration is over.** and shows the next job a moment later.

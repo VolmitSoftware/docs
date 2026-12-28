@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -208,7 +208,7 @@ To see how many chunks per second a whole server gets out of your pack, run [`/i
 2. If **Project health** names an issue, fix it first. The buttons stay gray until then.
 3. Click **Save ZIP**. Your browser downloads `amber-hills.zip`. The desktop app asks where to put it.
 
-The ZIP holds a folder with the name of your dimension and all its files. To use it on a server, unpack it into the folder `plugins/Iris/packs`, so that the dimension is at `plugins/Iris/packs/amber-hills/dimensions/amber-hills.json`. [Play your dimension](/iris/studio/21-course-play) goes on from there. If Studio is [connected to the server](/iris/studio/70-connect-server), you do not need the ZIP.
+The ZIP holds a folder with the name of your dimension and all its files. To use it on a server, unpack it into the folder `plugins/Iris/packs`, so that the dimension is at `plugins/Iris/packs/amber-hills/dimensions/amber-hills.json`. [Play your dimension](/iris/studio/21-course-play) goes on from there. If you [paired the server](/iris/studio/70-connect-server), you can work on its pack directly and do not need the ZIP.
 
 A ZIP is also the best backup. **Open ZIP** on the start page turns it into a project again, on any computer.
 

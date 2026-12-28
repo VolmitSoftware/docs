@@ -2,7 +2,7 @@
 title: "Iris Studio: Screen tour"
 description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,17 +14,18 @@ Most buttons in the bars have a picture and no text. Rest the pointer on one and
 
 ## The start page
 
-![The start page with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/start.webp)
+![The start page with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/start.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer, and in the app it stays [linked](/iris/studio/73b-linked-folder). **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. **Connect to server** gets a pack from a [running server](/iris/studio/70-connect-server) |
-| 2 | **Official packs** | **Overworld**, **Underworld** and **End**, the packs of Iris. The app downloads the one you click and opens it as a project, the website shows the [two steps](/iris/studio/44-projects-templates#official-packs) for it |
-| 3 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
-| 4 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. **Duplicate** beside it makes a copy, and **Remove** deletes it. Projects with the same name get a number, such as **amber-hills (2)** |
-| 5 | **Start from a template** | Thirteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
-| 6 | The preview | A real piece of the landscape, made by Iris. The next picture explains it |
-| 7 | **Theme** | Dark or light colors |
+| 1 | **Project** | **Create dimension** starts the design steps from nothing. **Open folder** opens a pack folder from your computer, and in the app it stays [linked](/iris/studio/73b-linked-folder). **Open ZIP** opens a pack as a ZIP or a compiled `.iris` file. |
+| 2 | **Servers** | The servers you [paired](/iris/studio/70-connect-server), each with its packs. **Pair a server** adds one |
+| 3 | **Official packs** | **Overworld**, **Underworld** and **End**, the packs of Iris. The app downloads the one you click and opens it as a project, the website shows the [two steps](/iris/studio/44-projects-templates#official-packs) for it |
+| 4 | **Library** | **My templates** keeps designs you want to use again, and has parts of Iris's own packs to copy from. **Browse blocks** shows every block |
+| 5 | **Recent projects** | Your projects on this computer, with the time of the last change. Click one to go on with it. **Duplicate** beside it makes a copy, and **Remove** deletes it. Projects with the same name get a number, such as **amber-hills (2)** |
+| 6 | **Start from a template** | Fourteen beginnings, from an empty field to a whole overworld. Click one to see it on the right |
+| 7 | The preview | A real piece of the landscape, made by Iris. The next picture explains it |
+| 8 | **Theme** | Dark or light colors |
 
 The line at the bottom shows the version of Studio and the Minecraft version whose blocks and mobs it knows. On the right it says **Offline authoring** in the browser and **Local Iris engine** in the app.
 
@@ -50,7 +51,7 @@ Click the picture once to load the land. Then hold the right mouse button and dr
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The steps | Twelve steps, from **Project** to **Review**. Click any of them, in any order |
+| 1 | The steps | Twelve steps, from **Project** to **Review**, or ten for the End. Click any of them, in any order |
 | 2 | The settings | What you can change in this step. **Step 4 of 12** at the top right shows where you are |
 | 3 | **Back**, **Next**, **Review** | One step back, one step on, or straight to the end. On the last step this is **Create project** |
 | 4 | The tabs | Different pictures of the same land, such as **Height** and **3D** |
@@ -168,8 +169,8 @@ The third side has the work that Iris does itself, and the connection to a serve
 |---|---|
 | **Iris checks** | Lets Iris build single chunks or a region from your pack. [Iris checks](/iris/studio/66-iris-checks) |
 | **Pregeneration** (`F9`) | Builds many chunks at once. [Pregeneration](/iris/studio/65-pregeneration) |
-| **Connection** | Connects a browser with the app, and Studio with a server. [Connect a server](/iris/studio/70-connect-server) |
-| **Server changes** | Compares your draft with the server and applies it. [Server changes](/iris/studio/71-server-changes) |
+| **Connection** | Connects a browser with the app, and shows your paired servers. [Pair a server](/iris/studio/70-connect-server) |
+| **Server changes** | Compares your draft with the server and sends your changes. [Server changes](/iris/studio/71-server-changes) |
 | **Monitor** | Shows how the server is doing. [Server monitor](/iris/studio/72-server-monitor) |
 
 ### The buttons on a map
@@ -197,6 +198,7 @@ More buttons appear here when they are needed:
 |---|---|
 | **Unsaved** | Your browser or disk refused to store the project. Click it to try again or to save a ZIP |
 | **Textures offline** | The pictures of blocks and items could not be loaded. Studio tries again by itself. Click it to try at once |
+| **… not reachable**, **… conflict with …** and others | The [server](/iris/studio/70-connect-server#when-the-server-does-not-answer) of the open project needs you, or Studio is reading from it. The button leads to the page with the details |
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
 | **Overworld 7a4c9b4** and similar | The project is an [official pack](/iris/studio/44-projects-templates#official-packs). The button names the state it has from GitHub, and reads **Update Overworld to c8aa75e** when there is a later one |
 | **Agent access (MCP)** | Only in the app. Lets [other programs](/iris/studio/74-mcp) edit the project |

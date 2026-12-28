@@ -2,7 +2,7 @@
 title: "Pack Management"
 description: "Iris documentation: Pack Management"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -55,7 +55,7 @@ For unknown JSON fields, check the file, line and suggested spelling. Iris group
 
 A studio world is a temporary world for looking at a pack while you edit it. Iris applies every saved edit to the chunks you visit next. Existing chunks keep their terrain, and Iris deletes the world when you close it.
 
-Edit the files in Iris Studio and [connect it to the server](/iris/studio/70-connect-server), or save them in `packs/<key>/` with any text editor. A project export from [Iris Studio](/iris/studio) can include the project files for VSCode and Zed, which give you field names, descriptions and checks while you type.
+Edit the files in Iris Studio, which you [pair with the server](/iris/studio/70-connect-server), or save them in `packs/<key>/` with any text editor. A project export from [Iris Studio](/iris/studio) can include the project files for VSCode and Zed, which give you field names, descriptions and checks while you type.
 
 You need operator access on Bukkit or gamemaster access on a mod loader. Keep the server console visible, because validation errors appear there.
 
@@ -107,8 +107,6 @@ These settings are in `iris.json` under `studio`:
 | `entitySpawning` | `true` | Turns Iris ambient spawning on in studio worlds. Production worlds ignore this setting |
 | `disableTimeAndWeather` | `true` | Stops weather and the day cycle in studio worlds and sets noon where the server allows it. Night and storm spawners stay quiet until you set `false` or test in a production world |
 | `autoStartDefaultStudio` | `false` | Opens a studio world for the default pack at startup |
-
-`studio.editor` holds the address settings for [the connection to Iris Studio](/iris/studio/70-connect-server).
 
 ## Hotload rules
 
@@ -167,7 +165,6 @@ The root is `/iris studio`, with the aliases `std` and `s`. Permissions and the 
 | `regen [radius=5]` | `rg` | Rebuilds existing chunks around you with the active pack |
 | `regen-stop` | | Stops regeneration in your current world |
 | `create [name=studio]` | `+` | Writes a starter pack to `packs/<name>` |
-| `editor [pack=overworld]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to the pack |
 | `version [dimension=default]` | | Prints the dimension's `version` field |
 | `scoreboard` | `board`, `sidebar`, `sb` | Toggles a sidebar with the region and biome under you, including cave and flooded biomes. Works in a studio world |
 | `spawn <entity> [location]` | `summon` | Spawns an entity of the pack |
@@ -185,7 +182,6 @@ Arguments are positional.
 | `regen [radius]` | `rg` | Rebuilds existing chunks around you. The default radius is 5 |
 | `regen-stop` | | Stops regeneration in your current world |
 | `create [name]` | `+` | Writes a starter pack to `packs/<name>`. The default name is `studio` |
-| `editor [options]` | | Makes a code that [connects Iris Studio](/iris/studio/70-connect-server) to a pack |
 | `version [pack]` | | Prints the dimension's `version` field |
 | `status` | | Shows the open studio world and pending definitions |
 | `tpstudio` | `stp` | Teleports you to the entry point of the studio world |
@@ -220,7 +216,7 @@ Arguments are positional.
 |-------|---------|--------------|
 | `pack` | mutually exclusive with `link` | Accepts exactly `overworld`, `underworld` or `end`. Case-insensitive |
 | `link` | mutually exclusive with `pack` | Direct HTTP(S) URL whose path ends in `.zip` |
-| `overwrite` | `false` | Replace an installed authoring pack and retain its previous directory in `packs/.backups/<key>-<id>/` |
+| `overwrite` | `false` | Replace an installed authoring pack and retain its previous directory in `packs/.backups/<key>-<id>/`. [Applying from Iris Studio](/iris/studio/71-server-changes#go-back) puts its backups there too, and then keeps the ten newest of the pack |
 
 `overworld`, `underworld` and `end` follow each repository's latest stable GitHub release asset, so a download gets the current release without a new Iris jar. Existing directories are left alone unless you pass `overwrite=true`.
 

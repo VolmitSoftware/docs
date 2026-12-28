@@ -2,7 +2,7 @@
 title: "Your First Recipe"
 description: "Write a recipe for an old tree stump and learn how parts, ranges, variants and decorations work"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -249,7 +249,7 @@ A studio world is a temporary world for trying out a pack. You need operator rig
 5. The small pictures below the preview show the variants after every change.
 6. **Placement → Place object** puts the recipe into a biome.
 
-[Recipe editor](/iris/studio/55-object-designer) explains every button. If your pack is on a server, [connect Studio to it](/iris/studio/70-connect-server).
+[Recipe editor](/iris/studio/55-object-designer) explains every button. If your pack is on a server, [pair Studio with it](/iris/studio/70-connect-server).
 
 ## Next
 

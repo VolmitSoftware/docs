@@ -2,7 +2,7 @@
 title: "Iris Studio: The words"
 description: "Dimension, region, biome, generator, palette, seed and every other word in Studio, explained with pictures"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, glossary, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -208,6 +208,8 @@ A chunk is a column of the world, 16 by 16 blocks wide and as high as the world.
 ### Region file
 
 Minecraft saves 32 by 32 chunks in one file. That is a square of 512 by 512 blocks, and it is also the piece of land that Studio shows in 3D. Its name says where it lies: `r.0.0` begins at X 0, Z 0 and ends at X 511, Z 511. One step to the east is `r.1.0`, one step to the south `r.0.1`. West and north of the middle the numbers are negative.
+
+In a world of the End, Studio shows squares that lie half a square further north and west. The one in the middle goes from X -256, Z -256 to X 255, Z 255, so the whole main island is in it.
 
 ![Nine region files on a map. The one in the middle, r.0.0, is divided into its 1024 chunks](https://media.volmitsoftware.com/iris-assets/studio/learn/files.webp)
 

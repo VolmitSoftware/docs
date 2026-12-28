@@ -2,7 +2,7 @@
 title: "Course 11: Play and Improve"
 description: "Take the finished pack to a Minecraft server, walk around in your dimension and keep improving it"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, course, server, paper, singleplayer"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -255,7 +255,7 @@ New trees, plants and structures therefore appear only in land that does not exi
 
 ### Work directly on the server
 
-Studio can send your changes straight to the server, without a ZIP. [Connect to a server](/iris/studio/70-connect-server) shows how.
+Studio can open the pack on the server and send your changes straight to it, without a ZIP. [Pair a server](/iris/studio/70-connect-server) shows how.
 
 ## Next
 

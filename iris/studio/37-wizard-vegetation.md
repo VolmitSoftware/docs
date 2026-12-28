@@ -2,13 +2,13 @@
 title: "Iris Studio: Vegetation"
 description: "Choose the trees, flowers and ground plants of a dimension in the Vegetation step"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, wizard, plants, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Vegetation** is step 10 of a new dimension. You decide whether the regions from the library keep their own plants, and you design one tree and one flower for your own biomes. Everything else about plants comes later, in the workspace.
+**Vegetation** is step 10 of a new dimension, and step 8 with the foundation **End**. You decide whether the regions from the library keep their own plants, and you design one tree and one flower for your own biomes. Everything else about plants comes later, in the workspace.
 
 ![The Vegetation step with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard2/vegetation.webp)
 

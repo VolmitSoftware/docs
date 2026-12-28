@@ -2,7 +2,7 @@
 title: "Iris"
 description: "Iris world generation engine for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -17,7 +17,7 @@ objects and structures as JSON packs. Iris assembles them when it generates a ch
 |---|---|
 | Command | `/iris` (`ir`, `irs`) |
 | Folia | Supported |
-| Permissions | `iris.all` is the whole `/iris` tree. Grant it to administrators only |
+| Permissions | `iris.all` is the whole `/iris` tree and allows pairing Iris Studio, which can change packs. Grant it to administrators only |
 | Integrations | WorldEdit, Multiverse-Core, PlaceholderAPI, CraftEngine, Nexo, ItemsAdder, ExecutableItems, MMOItems, EcoItems, MythicMobs, MythicCrucible, KGenerators |
 
 <div class="project-preview">

@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -138,6 +138,15 @@ Objects and loot are checked during the build, so their lines appear only in the
 
 The buttons at the bottom stay in place while you scroll. The blue one saves the datapack, **Save report** keeps the list as a file, and **Close** takes you back to the export page. **Show more messages** loads the rest of a long list.
 
+## Pair a server
+
+The app opens the packs of a running server just like the browser does. [Pair a server](/iris/studio/70-connect-server) explains all of it. There are two ways to bring the link into the app:
+
+- Click **Pair a server** on the start page and paste the link into **Pairing link**.
+- On a Mac, open the link in the browser and click **Open Studio desktop**. The browser does not use the link up, so it works in the app.
+
+The app and the browser keep their own pairings. To use a server in both, make two links.
+
 ## Share the preview with the browser
 
 Do you like to work in the browser and still want to see the finished land? The app can lend its Iris to a browser on the same computer. Maps, the 3D world and the pictures of trees and other resources are then made by Iris.
@@ -187,6 +196,7 @@ Studio saves while you work. The app has one folder for everything:
 | Inside it | What it holds |
 |---|---|
 | `drafts` | Your projects with their history, one folder each |
+| `iris-servers.json` | Your paired servers and the keys to them. On macOS and Linux, only your user account can read it. Do not give this file to anybody |
 | `textures` | The pictures of Minecraft's blocks. You may delete this folder while the app is closed, and Studio loads them again |
 
 The files in `drafts` are in a format of Studio's own, so do not edit them. To keep a copy of a project or to give it to somebody, use **Save ZIP** or **Export pack folder**. To work on the files of a pack with other programs, use a [linked folder](/iris/studio/73b-linked-folder).

@@ -2,13 +2,13 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Underground** is step 9 of a new dimension. You choose one cave layout for the whole dimension, look inside it, and switch single underground rooms on or off. Without caves the ground is solid rock with ores in it.
+**Underground** is step 9 of a new dimension. The foundation **End** does not have it. You choose one cave layout for the whole dimension, look inside it, and switch single underground rooms on or off. Without caves the ground is solid rock with ores in it.
 
 ![The Underground step with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/wizard2/underground.webp)
 

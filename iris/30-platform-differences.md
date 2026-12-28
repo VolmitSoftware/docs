@@ -2,7 +2,7 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -57,11 +57,12 @@ Replacement is available on Paper, Purpur, Leaf and Folia and requires a manual 
 
 | Concern | Bukkit | Modded |
 |---------|--------|--------|
-| Syntax | `key=value` options in any order | Positional arguments and bare flag literals. `download`, `replace` and `studio editor` also take `key=value` |
+| Syntax | `key=value` options in any order | Positional arguments and bare flag literals. `download`, `replace` and `editor` also take `key=value` |
 | Root aliases | `iris`, `ir`, `irs` | `iris`, `ir`, `irs` |
 | Staff gate | `iris.all` (default `op`) — required for every `/iris` subcommand | Gamemaster access for anything that mutates, downloads, opens Studio, or starts a pregen |
 | Open to any player | Nothing | All players: `help`, `version`, `info`, `worlds`, `height`, `metrics` (alias `measure`) |
 | Deliberately gated reads | — | `what`, `seed` and `accesslist` need gamemaster access. `worlds` shows the same list as `accesslist`, without the seed, to everybody |
+| Pair Iris Studio | `iris.editor.pair` (default `op`, part of `iris.all`). `iris.editor.commands` for links that may write console commands | Gamemaster access. Operator level 4 for links that may write console commands |
 | Tree feller | `iris.treefeller` (default `op`) | Fabric 26.1.2, 26.2, 26.3 and 26.4.1 use `irisworldgen:treefeller`; Fabric 1.21.1, Forge, and NeoForge use `irisworldgen.treefeller`. All default to gamemaster level |
 | Help | Clickable command menu | Clickable help pages |
 | Find water | `/iris find river type=<type> [teleport=true]`; `teleport=false` prints the position | `/iris find river <type>`, always teleports |
@@ -75,7 +76,7 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | Terrain / hydrology / biomes / objects / structures | yes | yes | yes | yes |
 | Version content gating and `/iris pack compat` | yes | yes | yes | yes |
 | Typed image maps and their validation | yes | yes | yes | yes |
-| Link to Iris Studio (`/iris studio editor`) | yes | yes | yes | yes |
+| Pairing with Iris Studio (`/iris editor`) | yes | yes | yes | yes |
 | Dimension `worldBoundary` | native border | native border | native border | native border |
 | Pack validate / status | yes | yes | yes | yes |
 | Pack download (`/iris download`, root-level on both) | yes | yes | yes | yes |
@@ -115,7 +116,7 @@ Full command tables: [04 - Commands & Permissions](/iris/04-commands-permissions
 | `pregen.moddedPregenInFlight` | Mod loaders only. The most chunks that generate at the same time |
 | `autoConfiguration.*` | Bukkit only. Configures Spigot and Paper timeout settings |
 | `general.progressBossBar` | Both for pregeneration. The bars of other Iris jobs are Bukkit only |
-| `studio.editor.*` | Both. Address and certificate of the link to Iris Studio |
+| `editor.*` | Both. Pairing with Iris Studio |
 
 `modded.json` keys exist only on mod loaders.
 

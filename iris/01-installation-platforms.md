@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -97,7 +97,7 @@ Grant these permissions as needed; both default to operators:
 
 | Permission | Grants |
 |---|---|
-| `iris.all` | The entire `/iris` command tree: worlds, studio, pregen, packs and developer tools |
+| `iris.all` | The entire `/iris` command tree: worlds, studio, pregen, packs and developer tools. It includes [pairing Iris Studio](/iris/04-commands-permissions#pair-iris-studio), which can change the packs |
 | `iris.treefeller` | Survival tree felling with an axe. Nothing else |
 
 `iris.all` grants access to the command tree; it cannot be limited with subcommand nodes such as `iris.all.pregen`. Some tools have additional requirements listed in [04 - Commands & Permissions](/iris/04-commands-permissions).
@@ -164,7 +164,9 @@ To remove Iris and everything it created, see [Uninstalling Iris](/iris/06b-unin
 | Path | What lives there |
 |---|---|
 | `plugins/Iris/iris.json` | Shared settings; see [03 - Configuration](/iris/03-configuration) |
-| `plugins/Iris/packs/<key>/` | Installed packs. Studio worlds and a linked [Iris Studio](/iris/studio/70-connect-server) read this folder |
+| `plugins/Iris/packs/<key>/` | Installed packs. Studio worlds and a paired [Iris Studio](/iris/studio/70-connect-server) work with this folder |
+| `plugins/Iris/packs/.backups/` | The packs that Iris Studio [replaced](/iris/studio/71-server-changes#go-back), the ten newest of each |
+| `plugins/Iris/editor/` | The key of the server and the list of [paired browsers](/iris/studio/70-connect-server). Do not share it. With another key, every browser has to be paired again |
 | `plugins/Iris/languages/<locale>.toml` | Installed translations and custom languages. See [08 - Localization](/iris/08-localization) |
 | `plugins/Iris/languages/.upstream/` | Pristine repository copies and check state Iris uses to merge translation updates; managed by Iris, not for editing |
 | `<level-root>/datapacks/iris/` | The aggregate worldgen datapack Iris compiles from your installed packs. Iris owns this. Do not hand-edit it |
@@ -184,10 +186,12 @@ Paths are relative to the game instance's `config/` directory.
 | Path | What lives there |
 |---|---|
 | `config/irisworldgen/packs/<pack>/` | Installed packs. A pack counts as installed when `dimensions/<dimension>.json` exists |
+| `config/irisworldgen/packs/.backups/` | The packs that Iris Studio [replaced](/iris/studio/71-server-changes#go-back), the ten newest of each |
 | `config/irisworldgen/generated/datapack/iris/` | Generated datapack; do not edit it by hand |
 | `config/irisworldgen/modded.json` | Mod-side config: default pack, primary-world routing, main-world override, dimension replacements |
 | `config/irisworldgen/catalog/worldgen-catalog.json` | Worldgen catalog of the loaded mods, captured at each server start. See [48 - Mod Worldgen](/iris/48-mod-worldgen) |
 | `config/iris/` | Engine data directory: `iris.json` and per-world engine state |
+| `config/iris/editor/` | The key of the server and the list of [paired browsers](/iris/studio/70-connect-server). Do not share it. With another key, every browser has to be paired again |
 | `config/iris/languages/` | Installed translations and custom languages; `.upstream/` inside holds the managed repository copies. See [08 - Localization](/iris/08-localization) |
 | `<save>/datapacks/` | Datapacks from other authors, for this save. See [48a - Add Datapacks](/iris/48a-add-datapacks) |
 
