@@ -2,12 +2,16 @@
 title: "Biome Atlas — Magnetics Dunes"
 description: "Iris biome atlas entry for magnetics/dunes in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `magnetics/dunes` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Magnetics Dunes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-dunes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-dunes.webp) | [![Magnetics Dunes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-dunes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-dunes.webp) |
 
 ## Selection and weighting
 

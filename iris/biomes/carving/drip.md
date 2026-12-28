@@ -2,7 +2,7 @@
 title: "Dripstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/drip"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/drip` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Dripstone Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-drip.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-drip.webp) | [![Dripstone Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-drip.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-drip.webp) |
 
 ## Closing Jaws
 
@@ -94,6 +98,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/drip-child` | Child-only | Dripstone Cavern Child; `minecraft:tuff`, `minecraft:granite`, `minecraft:dripstone_block`, `minecraft:stone` | Underworld Dripstone Cavern Child; `minecraft:basalt`, `minecraft:smooth_basalt` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/drip-child` | [![Dripstone Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-drip-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-drip-child.webp) | [![Dripstone Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-drip-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-drip-child.webp) |
 
 ## Inspect it in game
 

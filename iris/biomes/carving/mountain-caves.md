@@ -2,7 +2,7 @@
 title: "M cave — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mountain-caves"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/mountain-caves` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![M cave in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mountain-caves.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mountain-caves.webp) | [![M cave in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mountain-caves.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mountain-caves.webp) |
 
 ## Named caves
 
@@ -82,6 +86,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/mountain-caves-child` | Child-only | M cave Child; `minecraft:stone`, `minecraft:andesite`, `minecraft:tuff` | Underworld M cave Child; `minecraft:basalt` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/mountain-caves-child` | [![M cave Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-mountain-caves-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mountain-caves-child.webp) | [![M cave Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-mountain-caves-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mountain-caves-child.webp) |
 
 ## Inspect it in game
 

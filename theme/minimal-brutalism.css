@@ -262,6 +262,8 @@
 #root .v-application:has(.contents) .volmit-project-page .contents a { color: var(--volmit-project-ink); }
 #root .v-application:has(.contents) .contents a.is-external-link::after { content: none !important; display: none !important; }
 #root .v-application:has(.contents) .contents a.is-external-link > svg { display: inline-block; width: 14px; height: 14px; margin-left: 4px; vertical-align: middle; }
+#root .v-application:has(.contents) .contents a.is-external-link:has(> img) > svg { display: none; }
+#root .v-application:has(.contents) .contents a:has(> img:only-of-type) { display: block; }
 #root .v-application:has(.contents) .contents :where(ul, ol) { padding-left: 24px; }
 #root .v-application:has(.contents) .contents ul:not(.links-list):not(.grid-list):not(.volmit-link-list) > li { list-style-type: disc; }
 #root .v-application:has(.contents) .contents ul:not(.links-list):not(.grid-list) > li::before { content: none !important; display: none !important; }
@@ -611,6 +613,15 @@
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):nth-child(2) { min-width: 6.5rem; }
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):last-child:nth-child(3) { min-width: 0; }
   #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img) :where(th, td):nth-child(n) { width: 14rem; min-width: 14rem; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(1) img):has(tbody td:nth-child(2):last-child img) :where(th, td):nth-child(n) { width: 50%; min-width: 0; padding: 8px 6px; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) { display: block; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) :where(thead, tbody) { display: block; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) :where(th, td):nth-child(n) { width: auto; min-width: 0; padding: 4px 6px 10px; border: 0; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) :where(th, td):first-child { grid-column: 1 / -1; padding: 10px 6px 0; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) thead th:first-child { display: none; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) thead th:nth-child(n+2) { padding: 10px 6px; }
+  #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(tbody td:nth-child(2) img):has(tbody td:nth-child(3):last-child img) tbody tr { border-bottom: 1px solid var(--volmit-line); }
   #root .v-application:has(.contents) .contents .table-container table.volmit-link-table { display: block; width: 100% !important; min-width: 0 !important; }
   #root .v-application:has(.contents) .contents .volmit-link-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
   #root .v-application:has(.contents) .contents .volmit-link-table tbody { display: block; }

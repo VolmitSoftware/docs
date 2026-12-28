@@ -2,7 +2,7 @@
 title: "Sandstone Oasis Caverns — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sandstone"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/sandstone` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Sandstone Oasis Caverns in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sandstone.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sandstone.webp) | [![Sandstone Oasis Caverns in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sandstone.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sandstone.webp) |
 
 ## Named caves
 
@@ -88,6 +92,10 @@ These variants are reached through the root; they are not additional regional sl
 | `carving/sand-hollows` | Also a direct root; [open its page](/iris/biomes/carving/sand-hollows) | Sunken Oasis Hollows; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta` | Underworld Sunken Oasis Hollows; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
 | `carving/mixed-sandstone` | Child-only; [open its page](/iris/biomes/carving/mixed-sandstone) | Sandstone Cavern; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta` | Underworld Sandstone Cavern; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
 | `carving/sandstone-child` | Child-only | Sandstone Oasis Caverns Child; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:cut_sandstone` | Underworld Sandstone Oasis Caverns Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/sandstone-child` | [![Sandstone Oasis Caverns Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sandstone-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sandstone-child.webp) | [![Sandstone Oasis Caverns Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sandstone-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sandstone-child.webp) |
 
 ## Inspect it in game
 

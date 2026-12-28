@@ -2,7 +2,7 @@
 title: "Biome Atlas — Wilted Lollipops"
 description: "Iris biome atlas entry for estranged/slinky-spires in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,6 +10,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `estranged/slinky-spires` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 The Estranged region adds Frostspar in caves through `procedural/crystals/surface/frostspar`. A central quartz shard rises between smaller tilted shards. The Overworld base is calcite. Underworld uses netherrack.
+
+| Overworld | Underworld |
+|---|---|
+| [![Wilted Lollipops in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/estranged-slinky-spires.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/estranged-slinky-spires.webp) | [![Wilted Lollipops in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/estranged-slinky-spires.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/estranged-slinky-spires.webp) |
 
 ## Selection and weighting
 

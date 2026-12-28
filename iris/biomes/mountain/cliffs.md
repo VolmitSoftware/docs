@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mountain Cliffs"
 description: "Iris biome atlas entry for mountain/cliffs in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mountain/cliffs` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cliffs.webp) | [![Mountain Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cliffs.webp) |
 
 ## Selection and weighting
 
@@ -86,6 +90,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `mountain/cliffs`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-cliffs-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cliffs-extended.webp) | [![Mountain Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-cliffs-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cliffs-extended.webp) |
 
 **Shared terrain:** `cliffs` (20..240); combined authored contribution `20..240` blocks relative to fluid height.
 

@@ -2,12 +2,16 @@
 title: "Biome Atlas — Jagged Peaks"
 description: "Iris biome atlas entry for vanilla/jagged_peaks in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `vanilla/jagged_peaks` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Jagged Peaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-jagged_peaks.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-jagged_peaks.webp) | [![Jagged Peaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-jagged_peaks.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-jagged_peaks.webp) |
 
 ## Selection and weighting
 

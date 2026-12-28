@@ -2,7 +2,7 @@
 title: "Mushroom Tunnels — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mushroom"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/mushroom` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mushroom Tunnels in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mushroom.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mushroom.webp) | [![Mushroom Tunnels in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mushroom.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mushroom.webp) |
 
 ## Under the Gills
 
@@ -87,6 +91,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/mushroom-child` | Child-only | Mushroom Tunnels Child; `minecraft:mycelium` | Underworld Mushroom Tunnels Child; `minecraft:warped_nylium` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/mushroom-child` | [![Mushroom Tunnels Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-mushroom-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mushroom-child.webp) | [![Mushroom Tunnels Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-mushroom-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mushroom-child.webp) |
 
 ## Inspect it in game
 

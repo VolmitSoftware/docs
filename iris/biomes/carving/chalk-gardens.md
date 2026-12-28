@@ -2,7 +2,7 @@
 title: "Chalk Gardens — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/chalk-gardens"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/chalk-gardens` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Chalk Gardens in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-chalk-gardens.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-chalk-gardens.webp) | [![Chalk Gardens in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-chalk-gardens.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-chalk-gardens.webp) |
 
 ## Named caves
 
@@ -91,6 +95,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/chalk-gardens-child` | Child-only | Chalk Gardens Child; `minecraft:calcite`, `minecraft:clay`, `minecraft:sandstone` | Underworld Chalk Gardens Child; `minecraft:basalt`, `minecraft:soul_soil`, `minecraft:smooth_basalt` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/chalk-gardens-child` | [![Chalk Gardens Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-chalk-gardens-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-chalk-gardens-child.webp) | [![Chalk Gardens Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-chalk-gardens-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-chalk-gardens-child.webp) |
 
 ## Inspect it in game
 

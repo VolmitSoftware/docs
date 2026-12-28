@@ -2,12 +2,16 @@
 title: "Biome Atlas — Magnetics Noise"
 description: "Iris biome atlas entry for magnetics/noise in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `magnetics/noise` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Magnetics Noise in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-noise.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-noise.webp) | [![Magnetics Noise in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-noise.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-noise.webp) |
 
 ## Selection and weighting
 

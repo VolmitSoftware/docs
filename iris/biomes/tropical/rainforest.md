@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tropical Rainforest"
 description: "Iris biome atlas entry for tropical/rainforest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tropical/rainforest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Rainforest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-rainforest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-rainforest.webp) | [![Tropical Rainforest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-rainforest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-rainforest.webp) |
 
 ## Selection and weighting
 
@@ -89,6 +93,10 @@ Children that are also direct land roots have their own atlas pages: [`tropical/
 
 This child-only biome is selected from `tropical/rainforest`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Jungle Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-jungle-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-jungle-denmyre.webp) | [![Tropical Jungle Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-jungle-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-jungle-denmyre.webp) |
 
 **Shared terrain:** `jungle` (17..34); combined authored contribution `17..34` blocks relative to fluid height.
 

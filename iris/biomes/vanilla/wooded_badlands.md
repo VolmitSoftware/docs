@@ -2,12 +2,16 @@
 title: "Biome Atlas — Wooded Badlands"
 description: "Iris biome atlas entry for vanilla/wooded_badlands in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `vanilla/wooded_badlands` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Wooded Badlands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-wooded_badlands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-wooded_badlands.webp) | [![Wooded Badlands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-wooded_badlands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-wooded_badlands.webp) |
 
 ## Selection and weighting
 

@@ -2,7 +2,7 @@
 title: "Biome Atlas: Finger Karst"
 description: "Iris biome atlas entry for fallen/finger-karst in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -15,6 +15,10 @@ Steep green towers stand over wet valleys with many streams. Some of the towers 
 ![Mossy towers of stone above streams and forest, some of them fingers](https://media.volmitsoftware.com/iris-assets/structures/fallen/finger-towers.webp)
 
 ![A cupped hand of mossy stone with water that runs over its edge](https://media.volmitsoftware.com/iris-assets/structures/fallen/overflowing-hand.webp)
+
+| Overworld | Underworld |
+|---|---|
+| [![Finger Karst in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-finger-karst.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-finger-karst.webp) | [![Finger Karst in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-finger-karst.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-finger-karst.webp) |
 
 ## Selection and weighting
 

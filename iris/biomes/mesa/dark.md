@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mesa Dark"
 description: "Iris biome atlas entry for mesa/dark in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mesa/dark` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Dark in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-dark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-dark.webp) | [![Mesa Dark in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-dark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-dark.webp) |
 
 ## Selection and weighting
 
@@ -98,6 +102,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `mesa/dark`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `5` slots (20.00%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mesa-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-cliffs.webp) | [![Mesa Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mesa-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-cliffs.webp) |
+
 **Shared terrain:** `ledges` (16..150); combined authored contribution `16..150` blocks relative to fluid height. `ledges` makes stacked level slabs with sudden drops.
 
 - **Overworld:** `minecraft:windswept_savanna` identity; surface 4-2 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:black_terracotta`; 2-3 blocks: `minecraft:gray_terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:tall_dry_grass`, `minecraft:short_dry_grass`, `minecraft:stone_button`, `minecraft:pointed_dripstone`.
@@ -107,6 +115,10 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 This child-only biome is selected from `mesa/dark`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `5` slots (20.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Red in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mesa-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-red.webp) | [![Mesa Red in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mesa-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-red.webp) |
 
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 
@@ -118,6 +130,10 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 This child-only biome is selected from `mesa/dark`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `5` slots (20.00%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Green in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mesa-green.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-green.webp) | [![Mesa Green in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mesa-green.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-green.webp) |
+
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:windswept_savanna` identity; surface 2-3 blocks: `minecraft:lime_terracotta`; 2-3 blocks: `minecraft:green_terracotta`; 2-3 blocks: `minecraft:terracotta`; 2-3 blocks: `minecraft:brown_terracotta`; ground cover `minecraft:short_dry_grass`, `minecraft:tall_dry_grass`, `minecraft:cactus`, `minecraft:stone_button`.
@@ -127,6 +143,10 @@ In that immediate child choice it contributes `1` of `5` slots (20.00%); later c
 
 This child-only biome is selected from `mesa/dark`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `5` slots (20.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Blue in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mesa-blue.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-blue.webp) | [![Mesa Blue in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mesa-blue.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-blue.webp) |
 
 **Shared terrain:** `mesa` (16..160); combined authored contribution `16..160` blocks relative to fluid height.
 

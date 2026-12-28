@@ -2,12 +2,16 @@
 title: "Biome Atlas — Frozen Pine Plains"
 description: "Iris biome atlas entry for frozen/pine-plains in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `frozen/pine-plains` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Pine Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-pine-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-pine-plains.webp) | [![Frozen Pine Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-pine-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-pine-plains.webp) |
 
 ## Selection and weighting
 
@@ -85,6 +89,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `frozen/pine-plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Pine Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-pine-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-pine-hills.webp) | [![Frozen Pine Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-pine-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-pine-hills.webp) |
 
 **Shared terrain:** `steppe` (24..46), `drumlins` (0..50); combined authored contribution `24..96` blocks relative to fluid height. `drumlins` makes low, stretched hills that all point the same way.
 

@@ -2,7 +2,7 @@
 title: "Ice Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/ice: seven child caves with frozen lakes, crevasses, icefalls and a buried hall"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/ice` is a direct cave root in the Overworld and Underworld packs. It is the main cave of the Frozen and Tundra regions. Narrow galleries connect large halls, and seven child biomes divide the halls into rooms with their own floor, pillars and decoration.
 
 Overworld builds the family from packed ice, snow, calcite and blue ice. Underworld keeps the same cave shapes and uses soul sand, soul soil and smooth basalt, with quartz and bone in the brighter rooms.
+
+| Overworld | Underworld |
+|---|---|
+| [![Ice Galleries in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice.webp) | [![Ice Galleries in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice.webp) |
 
 ## Children
 
@@ -23,6 +27,19 @@ Overworld builds the family from packed ice, snow, calcite and blue ice. Underwo
 - `carving/ice/buried-hall` has brick floors, brick pillars and broken slabs.
 
 Pillars take their own biome: `carving/ice/deep-ice` in the halls, `carving/ice/rime` in the garden and `carving/ice/masonry` in the buried hall. These three biomes appear only on pillars.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/ice/buried-hall` | [![Buried Hall in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-buried-hall.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-buried-hall.webp) | [![Buried Hall in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-buried-hall.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-buried-hall.webp) |
+| `carving/ice/crevasse-field` | [![Crevasse Field in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-crevasse-field.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-crevasse-field.webp) | [![Crevasse Field in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-crevasse-field.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-crevasse-field.webp) |
+| `carving/ice/deep-ice` | [![Deep Ice in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-deep-ice.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-deep-ice.webp) | [![Deep Ice in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-deep-ice.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-deep-ice.webp) |
+| `carving/ice/frozen-falls` | [![Frozen Falls in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-frozen-falls.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-frozen-falls.webp) | [![Frozen Falls in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-frozen-falls.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-frozen-falls.webp) |
+| `carving/ice/frozen-lake` | [![Frozen Lake in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-frozen-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-frozen-lake.webp) | [![Frozen Lake in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-frozen-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-frozen-lake.webp) |
+| `carving/ice/ice-forest` | [![Ice Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-ice-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-ice-forest.webp) | [![Ice Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-ice-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-ice-forest.webp) |
+| `carving/ice/masonry` | [![Ice Masonry in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-masonry.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-masonry.webp) | [![Ice Masonry in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-masonry.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-masonry.webp) |
+| `carving/ice/needle-thicket` | [![Needle Thicket in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-needle-thicket.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-needle-thicket.webp) | [![Needle Thicket in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-needle-thicket.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-needle-thicket.webp) |
+| `carving/ice/rime` | [![Rime in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-rime.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-rime.webp) | [![Rime in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-rime.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-rime.webp) |
+| `carving/ice/rime-garden` | [![Rime Garden in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-ice-rime-garden.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-ice-rime-garden.webp) | [![Rime Garden in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-ice-rime-garden.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-ice-rime-garden.webp) |
 
 ## Named caves
 

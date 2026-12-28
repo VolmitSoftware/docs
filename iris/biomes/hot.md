@@ -2,7 +2,7 @@
 title: "Hot Biomes"
 description: "Navigation for the built-in hot biomes across Overworld and Underworld"
 published: true
-date: 2026-10-24T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, hot"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -26,6 +26,20 @@ This family has **2 child-only reachable variants**. Those variants are document
 | [Small Valley](/iris/biomes/hot/small-valley) | `hot/small-valley` | Land | Hot |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Desert Dunes](/iris/biomes/hot/desert-dunes) | ![Hot Desert Dunes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-desert-dunes.webp) | ![Hot Desert Dunes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-desert-dunes.webp) |
+| [Desert Dunes Red](/iris/biomes/hot/desert-dunes-red) | ![Hot Desert Dunes Red in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-desert-dunes-red.webp) | ![Hot Desert Dunes Red in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-desert-dunes-red.webp) |
+| [Mountain Middle](/iris/biomes/hot/mountain-middle) | ![Hot Mountain Middle in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-mountain-middle.webp) | ![Hot Mountain Middle in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-mountain-middle.webp) |
+| [Mountain Plains](/iris/biomes/hot/mountain-plains) | ![Hot Mountain Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-mountain-plains.webp) | ![Hot Mountain Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-mountain-plains.webp) |
+| [Oasis](/iris/biomes/hot/oasis) | ![Hot Oasis in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-oasis.webp) | ![Hot Oasis in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-oasis.webp) |
+| [Sea / Ocean](/iris/biomes/hot/sea/ocean) | ![Hot Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-sea-ocean.webp) | ![Hot Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-sea-ocean.webp) |
+| [Hot Beach](/iris/biomes/shorelines) | ![Hot Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-shore-beach.webp) | ![Hot Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-shore-beach.webp) |
+| [Hot Beach Grass](/iris/biomes/shorelines) | ![Hot Beach Grass in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-shore-beach-grass.webp) | ![Hot Beach Grass in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-shore-beach-grass.webp) |
+| [Small Valley](/iris/biomes/hot/small-valley) | ![Mesa Valley in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-small-valley.webp) | ![Mesa Valley in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-small-valley.webp) |
 
 ## 3D terrain coverage
 

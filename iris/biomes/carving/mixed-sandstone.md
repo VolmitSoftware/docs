@@ -2,7 +2,7 @@
 title: "Sandstone Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/mixed-sandstone"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 The `shapes/sand/braided-beds` shape has 40 × 17 block chambers. Its columns are roughly 20–32 blocks apart and 6–10 blocks thick at the waist. The columns run continuously from floor to ceiling.
+
+| Overworld | Underworld |
+|---|---|
+| [![Sandstone Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mixed-sandstone.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mixed-sandstone.webp) | [![Sandstone Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mixed-sandstone.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mixed-sandstone.webp) |
 
 ## Named caves
 
@@ -78,6 +82,10 @@ These variants are reached through this biome; they are not regional slots.
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/mixed-sandstone-child` | Child-only | Sandstone Cavern Child; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:red_sandstone` | Underworld Sandstone Cavern Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/mixed-sandstone-child` | [![Sandstone Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-mixed-sandstone-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-mixed-sandstone-child.webp) | [![Sandstone Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-mixed-sandstone-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-mixed-sandstone-child.webp) |
 
 ## Inspect it in game
 

@@ -2,12 +2,16 @@
 title: "Biome Atlas — Swamp Roofed Forest"
 description: "Iris biome atlas entry for swamp/roofed-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `swamp/roofed-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Roofed Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-roofed-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-roofed-forest.webp) | [![Swamp Roofed Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-roofed-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-roofed-forest.webp) |
 
 ## Selection and weighting
 
@@ -94,6 +98,10 @@ Children that are also direct land roots have their own atlas pages: [`swamp/sea
 
 This child-only biome is selected from `swamp/roofed-forest`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Roofed Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-roofed-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-roofed-forest-extended.webp) | [![Swamp Roofed Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-roofed-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-roofed-forest-extended.webp) |
 
 **Shared terrain:** `moor` (9..54); combined authored contribution `9..54` blocks relative to fluid height. `moor` makes wide soft domes on level shelves.
 

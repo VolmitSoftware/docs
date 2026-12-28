@@ -2,13 +2,19 @@
 title: "Prismatics Sea — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for prismatics/sea"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `prismatics/sea` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Prismatics Sea in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/prismatics-sea.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/prismatics-sea.webp) | [![Prismatics Sea in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/prismatics-sea.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/prismatics-sea.webp) |
+
+[![Below the surface of Prismatics Sea in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/prismatics-sea-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/prismatics-sea-under.webp)
 
 ## Selection role and weight
 

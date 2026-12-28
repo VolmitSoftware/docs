@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tundra Magic Forest"
 description: "Iris biome atlas entry for temperate/reaching-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/reaching-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Magic Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-reaching-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-reaching-forest.webp) | [![Tundra Magic Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-reaching-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-reaching-forest.webp) |
 
 ## Selection and weighting
 

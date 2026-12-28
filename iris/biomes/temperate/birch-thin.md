@@ -2,12 +2,16 @@
 title: "Biome Atlas — Birch Thin Forest"
 description: "Iris biome atlas entry for temperate/birch-thin in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/birch-thin` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Birch Thin Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-birch-thin.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-birch-thin.webp) | [![Birch Thin Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-birch-thin.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-birch-thin.webp) |
 
 ## Selection and weighting
 

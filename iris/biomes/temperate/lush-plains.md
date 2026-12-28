@@ -2,12 +2,16 @@
 title: "Biome Atlas — Lush Plains"
 description: "Iris biome atlas entry for temperate/lush-plains in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/lush-plains` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Lush Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-lush-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-lush-plains.webp) | [![Lush Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-lush-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-lush-plains.webp) |
 
 ## Selection and weighting
 
@@ -102,6 +106,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `temperate/lush-plains`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `6` slots (16.67%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Lush Plains Yellow in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-lush-plains-yellow.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-lush-plains-yellow.webp) | [![Lush Plains Yellow in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-lush-plains-yellow.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-lush-plains-yellow.webp) |
+
 **Shared terrain:** `plain` (7..23); combined authored contribution `7..23` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:flower_forest` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:dandelion`, `minecraft:wildflowers`, `minecraft:sunflower`, `minecraft:short_grass`, `minecraft:tall_dry_grass`, `minecraft:golden_dandelion`.
@@ -112,6 +120,10 @@ In that immediate child choice it contributes `1` of `6` slots (16.67%); later c
 This child-only biome is selected from `temperate/lush-plains`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `6` slots (16.67%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Lush Plains Red in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-lush-plains-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-lush-plains-red.webp) | [![Lush Plains Red in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-lush-plains-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-lush-plains-red.webp) |
+
 **Shared terrain:** `plain` (7..23); combined authored contribution `7..23` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:flower_forest` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:poppy`, `minecraft:red_tulip`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:rose_bush`, `minecraft:red_shrub`.
@@ -121,6 +133,10 @@ In that immediate child choice it contributes `1` of `6` slots (16.67%); later c
 
 This child-only biome is selected from `temperate/lush-plains`, not from a region list. Its rarity is `2`.
 In that immediate child choice it contributes `2` of `6` slots (33.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Overflowed in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-overflowed.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-overflowed.webp) | [![Overflowed in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-overflowed.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-overflowed.webp) |
 
 **Shared terrain:** `marsh` (-5..2); combined authored contribution `-5..2` blocks relative to fluid height. `marsh` makes level ground with shallow channels that split and join again.
 

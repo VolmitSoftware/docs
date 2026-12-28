@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mesa Valley"
 description: "Iris biome atlas entry for hot/small-valley in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `hot/small-valley` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Valley in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/hot-small-valley.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/hot-small-valley.webp) | [![Mesa Valley in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/hot-small-valley.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/hot-small-valley.webp) |
 
 ## Selection and weighting
 

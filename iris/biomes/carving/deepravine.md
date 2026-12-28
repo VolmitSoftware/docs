@@ -2,7 +2,7 @@
 title: "Deepened Ravine — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/deepravine"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 The `shapes/stone/rift` shape has 34 × 43 block chambers. Its columns are roughly 23–36 blocks apart and 6–12 blocks thick at the waist. Changes with height let the pillars lean or split.
+
+| Overworld | Underworld |
+|---|---|
+| [![Deepened Ravine in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-deepravine.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-deepravine.webp) | [![Deepened Ravine in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-deepravine.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-deepravine.webp) |
 
 ## Named caves
 
@@ -84,6 +88,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/deepravine-child` | Child-only | Deepened Ravine Child; `minecraft:stone`, `minecraft:andesite`, `minecraft:tuff` | Underworld Deepened Ravine Child; `minecraft:basalt` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/deepravine-child` | [![Deepened Ravine Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-deepravine-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-deepravine-child.webp) | [![Deepened Ravine Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-deepravine-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-deepravine-child.webp) |
 
 ## Inspect it in game
 

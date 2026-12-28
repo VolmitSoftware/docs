@@ -2,7 +2,7 @@
 title: "Magnetics Biomes"
 description: "Navigation for the built-in magnetics biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, magnetics"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -25,6 +25,17 @@ This family has **1 child-only reachable variant**. Those variants are documente
 | [Plains](/iris/biomes/magnetics/plains) | `magnetics/plains` | Land | The Magnetics |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Dunes](/iris/biomes/magnetics/dunes) | ![Magnetics Dunes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-dunes.webp) | ![Magnetics Dunes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-dunes.webp) |
+| [Frozen](/iris/biomes/magnetics/frozen) | ![Magnetics Frozen in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-frozen.webp) | ![Magnetics Frozen in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-frozen.webp) |
+| [Glass](/iris/biomes/magnetics/glass) | ![Magnetics Glass in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-glass.webp) | ![Magnetics Glass in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-glass.webp) |
+| [Mycelium](/iris/biomes/magnetics/mycelium) | ![Magnetics Mycelium in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-mycelium.webp) | ![Magnetics Mycelium in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-mycelium.webp) |
+| [Noise](/iris/biomes/magnetics/noise) | ![Magnetics Noise in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-noise.webp) | ![Magnetics Noise in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-noise.webp) |
+| [Plains](/iris/biomes/magnetics/plains) | ![Magnetics Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-plains.webp) | ![Magnetics Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-plains.webp) |
 
 ## 3D terrain coverage
 

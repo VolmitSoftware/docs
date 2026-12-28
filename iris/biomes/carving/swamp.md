@@ -2,7 +2,7 @@
 title: "Swamp Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/swamp"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Sunless oaks grow on the dry ground among fungus stumps, moss pillows and mossy rubble. The recipes ask for enough headroom, so the oaks keep to the higher parts of the cave.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-swamp.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-swamp.webp) | [![Swamp Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-swamp.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-swamp.webp) |
 
 ## Stillwater Shelf
 
@@ -90,6 +94,10 @@ These variants are reached through the root; they are not additional regional sl
 |-----|--------------|---------------------|----------------------|
 | `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt` | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil` |
 | `carving/swamp-child` | Child-only | Swamp Cavern Child; `minecraft:grass_block`, `minecraft:podzol` | Underworld Swamp Cavern Child; `minecraft:soul_soil` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/swamp-child` | [![Swamp Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-swamp-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-swamp-child.webp) | [![Swamp Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-swamp-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-swamp-child.webp) |
 
 ## Inspect it in game
 

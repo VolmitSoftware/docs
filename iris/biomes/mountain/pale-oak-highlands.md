@@ -2,12 +2,16 @@
 title: "Biome Atlas — Pale Oak Highlands"
 description: "Iris biome atlas entry for mountain/pale-oak-highlands in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mountain/pale-oak-highlands` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Pale Oak Highlands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-pale-oak-highlands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-pale-oak-highlands.webp) | [![Pale Oak Highlands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-pale-oak-highlands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-pale-oak-highlands.webp) |
 
 ## Selection and weighting
 

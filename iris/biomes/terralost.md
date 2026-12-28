@@ -2,7 +2,7 @@
 title: "Terralost Biomes"
 description: "Navigation for the built-in terralost biomes across Overworld and Underworld"
 published: true
-date: 2026-09-08T07:09:46.981Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, terralost"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,6 +22,16 @@ This family has no child-only reachable variants.
 | [Ancient Sands](/iris/biomes/terralost/ancient-sands) | `terralost/ancient-sands` | Land | Terralost |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Alpine Grove](/iris/biomes/terralost/alpine-grove) | ![Alpine Grove in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/terralost-alpine-grove.webp) | ![Alpine Grove in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/terralost-alpine-grove.webp) |
+| [Alpine Highlands](/iris/biomes/terralost/alpine-highlands) | ![Alpine Highlands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/terralost-alpine-highlands.webp) | ![Alpine Highlands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/terralost-alpine-highlands.webp) |
+| [Amethyst Canyon](/iris/biomes/terralost/amethyst-canyon) | ![Amethyst Rainforest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/terralost-amethyst-canyon.webp) | ![Amethyst Rainforest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/terralost-amethyst-canyon.webp) |
+| [Amethyst Rainforest](/iris/biomes/terralost/amethyst-rainforest) | ![Amethyst Rainforest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/terralost-amethyst-rainforest.webp) | ![Amethyst Rainforest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/terralost-amethyst-rainforest.webp) |
+| [Ancient Sands](/iris/biomes/terralost/ancient-sands) | ![Ancient Sands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/terralost-ancient-sands.webp) | ![Ancient Sands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/terralost-ancient-sands.webp) |
 
 ## 3D terrain coverage
 

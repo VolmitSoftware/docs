@@ -2,12 +2,14 @@
 title: "Biome Catalog"
 description: "Paired atlas of the built-in Iris Overworld and Underworld biomes"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Use this atlas to choose and configure biomes in the built-in Overworld and Underworld packs. Each entry lists its load key, selection weights, terrain settings, materials, decoration, and creatures. Paired entries show how the two packs use the same terrain with different materials and ecology.
+
+![A wooded valley, on the left in the Overworld and on the right in the Underworld: green oaks on one side, red trees with lights on the other](https://media.volmitsoftware.com/iris-assets/biomes/both.webp)
 
 Both packs use [named procedural recipes](/iris/17-procedural-objects) for trees, rocks, undergrowth, fungi, reefs, crystals, remains and terrain formations. Follow a placement’s `place` key to the matching JSON file inside that pack. Both packs use the same keys, and Underworld builds them of Nether materials. [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) lists the trees of every biome. The hanging roots in Crystalized Overgrown and its child still size themselves to the local cave opening.
 
@@ -37,26 +39,26 @@ Both packs have the same 386 reachable biome identities.
 
 ## Family navigation
 
-| Family | Direct roots | Child-only variants | Scope |
-|---|---:|---:|---|
-| [Carving](/iris/biomes/carving) | 41 | 69 | Region cave selectors, two authored room roots and the dimension-level Deep Dark band |
-| [Estranged](/iris/biomes/estranged) | 15 | 1 | Surreal woodlands, wetlands, and sculptural terrain |
-| [Fallen Lands](/iris/biomes/fallen) | 11 | 0 | Green, quiet land with a few colossal hands of stone and wood, with its own seas, shore and caves |
-| [Frozen](/iris/biomes/frozen) | 19 | 7 | Snow, ice, spruce, mountains, cold water, and shores |
-| [Hot](/iris/biomes/hot) | 9 | 2 | Dunes, desert mountains, oases, warm water, and shores |
-| [Magnetics](/iris/biomes/magnetics) | 6 | 1 | Metallic, glassy, frozen, fungal, and noise-driven terrain |
-| [Mesa](/iris/biomes/mesa) | 6 | 7 | Plateaus, valleys, badlands, and shores |
-| [Mountain](/iris/biomes/mountain) | 9 | 5 | Mountains, cliffs, highlands, and forests |
-| [Mushroom](/iris/biomes/mushroom) | 8 | 2 | Fungal land, water, and shoreline biomes |
-| [Ocean](/iris/biomes/ocean) | 5 | 1 | Shared deep, dark, rich, warm, and shoreline roots |
-| [Prismatics](/iris/biomes/prismatics) | 18 | 0 | Sixteen color families plus shared sea and shore roots |
-| [Savanna](/iris/biomes/savanna) | 5 | 2 | Acacia, savanna, plateau, forest, and shore roots |
-| [Swamp](/iris/biomes/swamp) | 12 | 7 | Marshes, mangroves, forests, lakes, oceans, and shores |
-| [Temperate](/iris/biomes/temperate) | 31 | 12 | Plains, meadows, forests, waters, and shared shores |
-| [Terralost](/iris/biomes/terralost) | 5 | 0 | Alpine, amethyst, and ancient-sand terrain |
-| [Tropical](/iris/biomes/tropical) | 18 | 7 | Rainforests, islands, volcanoes, waters, and distinct shores |
-| [Tundra](/iris/biomes/tundra) | 16 | 10 | Taiga, redwoods, alpine terrain, mountains, water, and shores |
-| [Vanilla](/iris/biomes/vanilla) | 19 | 0 | Vanilla-compatible roots mixed into Iris selectors |
+| Family | Picture | Direct roots | Child-only variants | Scope |
+|---|---|---:|---:|---|
+| [Carving](/iris/biomes/carving) | ![Carving, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/carving.webp) | 41 | 69 | Region cave selectors, two authored room roots and the dimension-level Deep Dark band |
+| [Estranged](/iris/biomes/estranged) | ![Estranged, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/estranged.webp) | 15 | 1 | Surreal woodlands, wetlands, and sculptural terrain |
+| [Fallen Lands](/iris/biomes/fallen) | ![Fallen Lands, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/fallen.webp) | 11 | 0 | Green, quiet land with a few colossal hands of stone and wood, with its own seas, shore and caves |
+| [Frozen](/iris/biomes/frozen) | ![Frozen, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/frozen.webp) | 19 | 7 | Snow, ice, spruce, mountains, cold water, and shores |
+| [Hot](/iris/biomes/hot) | ![Hot, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/hot.webp) | 9 | 2 | Dunes, desert mountains, oases, warm water, and shores |
+| [Magnetics](/iris/biomes/magnetics) | ![Magnetics, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/magnetics.webp) | 6 | 1 | Metallic, glassy, frozen, fungal, and noise-driven terrain |
+| [Mesa](/iris/biomes/mesa) | ![Mesa, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/mesa.webp) | 6 | 7 | Plateaus, valleys, badlands, and shores |
+| [Mountain](/iris/biomes/mountain) | ![Mountain, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/mountain.webp) | 9 | 5 | Mountains, cliffs, highlands, and forests |
+| [Mushroom](/iris/biomes/mushroom) | ![Mushroom, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/mushroom.webp) | 8 | 2 | Fungal land, water, and shoreline biomes |
+| [Ocean](/iris/biomes/ocean) | ![Ocean, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/ocean.webp) | 5 | 1 | Shared deep, dark, rich, warm, and shoreline roots |
+| [Prismatics](/iris/biomes/prismatics) | ![Prismatics, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/prismatics.webp) | 18 | 0 | Sixteen color families plus shared sea and shore roots |
+| [Savanna](/iris/biomes/savanna) | ![Savanna, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/savanna.webp) | 5 | 2 | Acacia, savanna, plateau, forest, and shore roots |
+| [Swamp](/iris/biomes/swamp) | ![Swamp, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/swamp.webp) | 12 | 7 | Marshes, mangroves, forests, lakes, oceans, and shores |
+| [Temperate](/iris/biomes/temperate) | ![Temperate, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/temperate.webp) | 31 | 12 | Plains, meadows, forests, waters, and shared shores |
+| [Terralost](/iris/biomes/terralost) | ![Terralost, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/terralost.webp) | 5 | 0 | Alpine, amethyst, and ancient-sand terrain |
+| [Tropical](/iris/biomes/tropical) | ![Tropical, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/tropical.webp) | 18 | 7 | Rainforests, islands, volcanoes, waters, and distinct shores |
+| [Tundra](/iris/biomes/tundra) | ![Tundra, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/tundra.webp) | 16 | 10 | Taiga, redwoods, alpine terrain, mountains, water, and shores |
+| [Vanilla](/iris/biomes/vanilla) | ![Vanilla, on the left in the Overworld and on the right in the Underworld](https://media.volmitsoftware.com/iris-assets/biomes/families/vanilla.webp) | 19 | 0 | Vanilla-compatible roots mixed into Iris selectors |
 
 The [Sulfur Galleries](/iris/biomes/carving/sulfur) use Minecraft 26.2 blocks. Their five child caves contain stepped springs, wide bubbling pools, banded spires, dense spikes and cinnabar veins. Rare dimension-selected chimney fields surround a shallow basin. Overworld uses native sulfur cubes and water; Underworld keeps the same geometry with blackstone, lava and Nether ecology.
 

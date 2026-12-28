@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tundra Ether"
 description: "Iris biome atlas entry for tundra/ether-extended in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/ether-extended` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Ether in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-ether-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-ether-extended.webp) | [![Tundra Ether in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-ether-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-ether-extended.webp) |
 
 ## Selection and weighting
 

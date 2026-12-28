@@ -2,7 +2,7 @@
 title: "Fallen Lands Biomes"
 description: "Navigation for the built-in biomes of The Fallen Lands across Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, fallen"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -107,6 +107,22 @@ Underworld spawns Nether mobs through the spawners listed on each page.
 | [Unmet Hills](/iris/biomes/fallen/unmet-hills) | `fallen/unmet-hills` | Land | The Fallen Lands |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Ossuary](/iris/biomes/fallen/carving/ossuary) | ![Ossuary in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-carving-ossuary.webp) | ![Ossuary in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-carving-ossuary.webp) |
+| [Reaching Dark](/iris/biomes/fallen/carving/reaching-dark) | ![Reaching Dark in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-carving-reaching-dark.webp) | ![Reaching Dark in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-carving-reaching-dark.webp) |
+| [Clutching Ridges](/iris/biomes/fallen/clutching-ridge) | ![Clutching Ridges in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-clutching-ridge.webp) | ![Clutching Ridges in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-clutching-ridge.webp) |
+| [Drowning Mire](/iris/biomes/fallen/drowning-mire) | ![Drowning Mire in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-drowning-mire.webp) | ![Drowning Mire in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-drowning-mire.webp) |
+| [Finger Karst](/iris/biomes/fallen/finger-karst) | ![Finger Karst in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-finger-karst.webp) | ![Finger Karst in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-finger-karst.webp) |
+| [Knuckle Wood](/iris/biomes/fallen/knuckle-wood) | ![Knuckle Wood in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-knuckle-wood.webp) | ![Knuckle Wood in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-knuckle-wood.webp) |
+| [Rib Glades](/iris/biomes/fallen/rib-glades) | ![Rib Glades in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-rib-glades.webp) | ![Rib Glades in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-rib-glades.webp) |
+| [Sea of Sunken Hands](/iris/biomes/fallen/sea/sunken-hands) | ![Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-sea-sunken-hands.webp) | ![Sea of Sunken Hands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-sea-sunken-hands.webp) |
+| [Deep Sea of Sunken Hands](/iris/biomes/fallen/sea/sunken-hands-deep) | ![Deep Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-sea-sunken-hands-deep.webp) | ![Deep Sea of Sunken Hands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-sea-sunken-hands-deep.webp) |
+| [Fingertip Beach](/iris/biomes/shorelines) | ![Fingertip Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-shore-fingertip-beach.webp) | ![Fingertip Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-shore-fingertip-beach.webp) |
+| [Unmet Hills](/iris/biomes/fallen/unmet-hills) | ![Unmet Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/fallen-unmet-hills.webp) | ![Unmet Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/fallen-unmet-hills.webp) |
 
 ## 3D terrain coverage
 

@@ -2,13 +2,19 @@
 title: "Ocean Warm — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/warm"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `ocean/warm` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Ocean Warm in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-warm.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-warm.webp) | [![Ocean Warm in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-warm.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-warm.webp) |
+
+[![Below the surface of Ocean Warm in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-warm-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-warm-under.webp)
 
 ## Selection role and weight
 
@@ -63,6 +69,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `ocean/warm-bottom` | Child-only | Ocean Warm Bottom; `minecraft:sand` | Underworld Ocean Warm Bottom; `minecraft:blackstone` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `ocean/warm-bottom` | [![Ocean Warm Bottom in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-warm-bottom.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-warm-bottom.webp) | [![Ocean Warm Bottom in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-warm-bottom.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-warm-bottom.webp) |
 
 ## Inspect it in game
 

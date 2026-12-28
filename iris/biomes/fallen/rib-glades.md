@@ -2,7 +2,7 @@
 title: "Biome Atlas: Rib Glades"
 description: "Iris biome atlas entry for fallen/rib-glades in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-12-27T00:00:00.000Z
 `fallen/rib-glades` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Soft meadows lie between groves of oak and birch. The bones of something as large as the hands lie in the grass: rib cages to walk through, spines that arch out of the ground, and a pelvis with trees in it.
+
+| Overworld | Underworld |
+|---|---|
+| [![Rib Glades in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-rib-glades.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-rib-glades.webp) | [![Rib Glades in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-rib-glades.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-rib-glades.webp) |
 
 ## Selection and weighting
 

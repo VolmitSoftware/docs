@@ -2,12 +2,16 @@
 title: "Biome Atlas — Frozen Spruce Plains"
 description: "Iris biome atlas entry for frozen/spruce-plains in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `frozen/spruce-plains` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Spruce Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-spruce-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-spruce-plains.webp) | [![Frozen Spruce Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-spruce-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-spruce-plains.webp) |
 
 ## Selection and weighting
 
@@ -93,6 +97,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `frozen/spruce-plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Spruce Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-spruce-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-spruce-hills.webp) | [![Frozen Spruce Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-spruce-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-spruce-hills.webp) |
+
 **Shared terrain:** `steppe` (24..46), `rare-hills` (0..30); combined authored contribution `24..76` blocks relative to fluid height. `rare-hills` makes a few steep hills on otherwise level ground.
 
 - **Overworld:** `minecraft:snowy_taiga` identity; surface 0-2 blocks: `minecraft:snow_block`; 1 block: `minecraft:grass_block`; 6-28 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:snow`, `minecraft:fern`, `minecraft:brown_mushroom`, `minecraft:large_fern`.
@@ -102,6 +110,10 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 
 This child-only biome is selected from `frozen/spruce-hills`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Spruce Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-spruce-hills-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-spruce-hills-extended.webp) | [![Frozen Spruce Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-spruce-hills-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-spruce-hills-extended.webp) |
 
 **Shared terrain:** `mountain` (22..160); combined authored contribution `22..160` blocks relative to fluid height. `mountain` makes rough, ridged peaks on top of wide hills.
 

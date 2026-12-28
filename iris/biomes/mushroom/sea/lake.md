@@ -2,13 +2,19 @@
 title: "Mushroom Lake — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for mushroom/sea/lake"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `mushroom/sea/lake` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mushroom Lake in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mushroom-sea-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mushroom-sea-lake.webp) | [![Mushroom Lake in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mushroom-sea-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mushroom-sea-lake.webp) |
+
+[![Below the surface of Mushroom Lake in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mushroom-sea-lake-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mushroom-sea-lake-under.webp)
 
 ## Selection role and weight
 

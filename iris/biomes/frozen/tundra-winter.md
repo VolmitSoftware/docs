@@ -2,7 +2,7 @@
 title: "Biome Atlas — Winter Forest"
 description: "Iris biome atlas entry for frozen/tundra-winter in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -10,6 +10,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `frozen/tundra-winter` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
+
+| Overworld | Underworld |
+|---|---|
+| [![Winter Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-tundra-winter.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-tundra-winter.webp) | [![Winter Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-tundra-winter.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-tundra-winter.webp) |
 
 ## Selection and weighting
 

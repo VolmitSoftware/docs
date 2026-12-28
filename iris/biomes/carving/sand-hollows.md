@@ -2,7 +2,7 @@
 title: "Sunken Oasis Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sand-hollows"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 The `shapes/sand/wind-hollows` shape has 53 × 13 block chambers. Its columns are roughly 23–34 blocks apart and 8–10 blocks thick at the waist. Changes with height let the pillars lean or split.
+
+| Overworld | Underworld |
+|---|---|
+| [![Sunken Oasis Hollows in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sand-hollows.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sand-hollows.webp) | [![Sunken Oasis Hollows in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sand-hollows.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sand-hollows.webp) |
 
 ## Last Oasis
 
@@ -92,6 +96,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/sand-hollows-child` | Child-only | Sunken Oasis Hollows Child; `minecraft:moss_block`, `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta`, `minecraft:red_sandstone` | Underworld Sunken Oasis Hollows Child; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/sand-hollows-child` | [![Sunken Oasis Hollows Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sand-hollows-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sand-hollows-child.webp) | [![Sunken Oasis Hollows Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sand-hollows-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sand-hollows-child.webp) |
 
 ## Inspect it in game
 

@@ -2,7 +2,7 @@
 title: "Jungle Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/jungle"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Cavern figs and taro with broad leaves fill the main cavern and its child, with moss pillows and mossy rubble between them. The recipes ask for enough headroom, so low passages stay open.
+
+| Overworld | Underworld |
+|---|---|
+| [![Jungle Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-jungle.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-jungle.webp) | [![Jungle Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-jungle.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-jungle.webp) |
 
 ## Named caves
 
@@ -87,6 +91,10 @@ These variants are reached through the root; they are not additional regional sl
 | `carving/moss` | Also a direct root; [open its page](/iris/biomes/carving/moss) | Moss Galleries; `minecraft:moss_block`, `minecraft:rooted_dirt` | Underworld Moss Galleries; `minecraft:warped_nylium`, `minecraft:soul_soil` |
 | `carving/sand-hollows` | Also a direct root; [open its page](/iris/biomes/carving/sand-hollows) | Sunken Oasis Hollows; `minecraft:sand`, `minecraft:red_sand`, `minecraft:smooth_sandstone`, `minecraft:sandstone`, `minecraft:terracotta` | Underworld Sunken Oasis Hollows; `minecraft:soul_sand`, `minecraft:smooth_basalt`, `minecraft:netherrack` |
 | `carving/jungle-child` | Child-only | Jungle Cavern Child; `minecraft:grass_block`, `minecraft:moss_block` | Underworld Jungle Cavern Child; `minecraft:soul_soil`, `minecraft:warped_wart_block` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/jungle-child` | [![Jungle Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-jungle-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-jungle-child.webp) | [![Jungle Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-jungle-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-jungle-child.webp) |
 
 ## Inspect it in game
 

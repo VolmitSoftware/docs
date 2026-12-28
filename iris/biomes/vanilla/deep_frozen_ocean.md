@@ -2,7 +2,7 @@
 title: "Deep Frozen Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for vanilla/deep_frozen_ocean"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `vanilla/deep_frozen_ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses blackstone and crying obsidian for these forms.
+
+| Overworld | Underworld |
+|---|---|
+| [![Deep Frozen Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-deep_frozen_ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-deep_frozen_ocean.webp) | [![Deep Frozen Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-deep_frozen_ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-deep_frozen_ocean.webp) |
 
 ## Selection role and weight
 

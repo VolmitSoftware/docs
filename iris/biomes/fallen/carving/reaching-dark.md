@@ -2,7 +2,7 @@
 title: "Reaching Dark: Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/carving/reaching-dark"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-12-25T00:00:00.000Z
 `fallen/carving/reaching-dark` is a direct cave root in the Overworld and Underworld packs. Only The Fallen Lands select it.
 
 The main cave of the region. Moss covers the floor. Thick roots and long arms hang from the ceiling, and here and there a hand rises from the ground. A few small bones lie between them. The cave has no lamps.
+
+| Overworld | Underworld |
+|---|---|
+| [![Reaching Dark in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-carving-reaching-dark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-carving-reaching-dark.webp) | [![Reaching Dark in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-carving-reaching-dark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-carving-reaching-dark.webp) |
 
 ## Named caves
 

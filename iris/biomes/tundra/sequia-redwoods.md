@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tundra Sequoia Redwoods"
 description: "Iris biome atlas entry for tundra/sequia-redwoods in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/sequia-redwoods` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Sequoia Redwoods in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-sequia-redwoods.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-sequia-redwoods.webp) | [![Tundra Sequoia Redwoods in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-sequia-redwoods.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-sequia-redwoods.webp) |
 
 ## Selection and weighting
 
@@ -106,6 +110,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `tundra/sequia-redwoods`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Sequoia Redwoods in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-sequia-redwoods-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-sequia-redwoods-extended.webp) | [![Tundra Sequoia Redwoods in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-sequia-redwoods-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-sequia-redwoods-extended.webp) |
 
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 

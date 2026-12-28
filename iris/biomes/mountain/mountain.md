@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mountain"
 description: "Iris biome atlas entry for mountain/mountain in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mountain/mountain` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-mountain.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-mountain.webp) | [![Mountain in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-mountain.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-mountain.webp) |
 
 ## Selection and weighting
 
@@ -88,6 +92,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `mountain/mountain`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Middle in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-mountain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-mountain-extended.webp) | [![Mountain Middle in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-mountain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-mountain-extended.webp) |
 
 **Shared terrain:** `alpine` (26..350); combined authored contribution `26..350` blocks relative to fluid height.
 

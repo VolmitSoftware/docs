@@ -2,7 +2,7 @@
 title: "Tropical Biomes"
 description: "Navigation for the built-in tropical biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, tropical"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -39,6 +39,29 @@ Overworld tropical land, water, and shore biomes inherit their configured Minecr
 | [Wilds](/iris/biomes/tropical/wilds) | `tropical/wilds` | Land | Tropical |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Bamboo Forest](/iris/biomes/tropical/bamboo-forest) | ![Tropical Bamboo Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-bamboo-forest.webp) | ![Tropical Bamboo Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-bamboo-forest.webp) |
+| [Tropical Beach](/iris/biomes/shorelines) | ![Tropical Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-beach.webp) | ![Tropical Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-beach.webp) |
+| [Tropical Beach Bamboo](/iris/biomes/shorelines) | ![Tropical Beach Bamboo in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-beach-bamboo.webp) | ![Tropical Beach Bamboo in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-beach-bamboo.webp) |
+| [Tropical Beach Charred](/iris/biomes/shorelines) | ![Tropical Beach Charred in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-beach-charred.webp) | ![Tropical Beach Charred in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-beach-charred.webp) |
+| [Tropical Island Beach](/iris/biomes/shorelines) | ![Tropical Island Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-island-beach.webp) | ![Tropical Island Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-island-beach.webp) |
+| [Mountain](/iris/biomes/tropical/mountain) | ![Extreme mountains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-mountain.webp) | ![Extreme mountains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-mountain.webp) |
+| [Mountain Extreme](/iris/biomes/tropical/mountain-extreme) | ![Tropical Mountain Extreme in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-mountain-extreme.webp) | ![Tropical Mountain Extreme in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-mountain-extreme.webp) |
+| [Mountain Plains](/iris/biomes/tropical/mountain-plains) | ![Tropical Mountain Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-mountain-plains.webp) | ![Tropical Mountain Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-mountain-plains.webp) |
+| [Plains](/iris/biomes/tropical/plains) | ![Tropical Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-plains.webp) | ![Tropical Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-plains.webp) |
+| [Plains Hills](/iris/biomes/tropical/plains-hills) | ![Tropical Plains Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-plains-hills.webp) | ![Tropical Plains Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-plains-hills.webp) |
+| [Rainforest](/iris/biomes/tropical/rainforest) | ![Tropical Rainforest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-rainforest.webp) | ![Tropical Rainforest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-rainforest.webp) |
+| [Rainforest Hills](/iris/biomes/tropical/rainforest-hills) | ![Rainforest Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-rainforest-hills.webp) | ![Rainforest Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-rainforest-hills.webp) |
+| [Rainforest Island](/iris/biomes/tropical/rainforest-island) | ![Tropical Rainforest Island in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-rainforest-island.webp) | ![Tropical Rainforest Island in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-rainforest-island.webp) |
+| [Rainforest Wicked](/iris/biomes/tropical/rainforest-wicked) | ![Tropical Rainforest Wicked in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-rainforest-wicked.webp) | ![Tropical Rainforest Wicked in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-rainforest-wicked.webp) |
+| [Sea / Ocean](/iris/biomes/tropical/sea/ocean) | ![Tropical Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-sea-ocean.webp) | ![Tropical Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-sea-ocean.webp) |
+| [Submerged Volcanic](/iris/biomes/tropical/submerged-volcanic) | ![Tropical Submerged Volcanic in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-submerged-volcanic.webp) | ![Tropical Submerged Volcanic in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-submerged-volcanic.webp) |
+| [Volcanic Plains](/iris/biomes/tropical/volcanic-plains) | ![Tropical Volcanic Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-volcanic-plains.webp) | ![Tropical Volcanic Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-volcanic-plains.webp) |
+| [Wilds](/iris/biomes/tropical/wilds) | ![Tropical Wilds in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-wilds.webp) | ![Tropical Wilds in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-wilds.webp) |
 
 ## 3D terrain coverage
 

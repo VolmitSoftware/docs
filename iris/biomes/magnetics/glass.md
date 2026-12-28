@@ -2,12 +2,16 @@
 title: "Biome Atlas — Magnetics Glass"
 description: "Iris biome atlas entry for magnetics/glass in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `magnetics/glass` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Magnetics Glass in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-glass.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-glass.webp) | [![Magnetics Glass in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-glass.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-glass.webp) |
 
 ## Selection and weighting
 
@@ -95,6 +99,10 @@ Amethyst clusters and shards grow on top of the glass-shard islands at their ful
 ### Magnetics Glass Shard (`magnetics/glass-shard`)
 
 This biome is reached as a floating-island target, not from a region list. Its rarity is `1`.
+
+| Overworld | Underworld |
+|---|---|
+| [![Magnetics Glass Shard in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-glass-shard.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/magnetics-glass-shard.webp) | [![Magnetics Glass Shard in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-glass-shard.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/magnetics-glass-shard.webp) |
 
 **Shared terrain:** `plain` (0..8); combined authored contribution `0..8` blocks relative to fluid height. `plain` makes broad level shelves joined by gentle ramps.
 

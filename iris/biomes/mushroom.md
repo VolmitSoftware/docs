@@ -2,7 +2,7 @@
 title: "Mushroom Biomes"
 description: "Navigation for the built-in mushroom biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, mushroom"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -37,6 +37,19 @@ Overworld mushroom biomes inherit their configured Minecraft derivative spawn ta
 | [Warped Forest](/iris/biomes/mushroom/warped-forest) | `mushroom/warped-forest` | Land | Mushroom |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Crimson Forest](/iris/biomes/mushroom/crimson-forest) | ![Crimson Mushroom Swamp in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-crimson-forest.webp) | ![Crimson Mushroom Swamp in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-crimson-forest.webp) |
+| [Forest](/iris/biomes/mushroom/forest) | ![Mushroom Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-forest.webp) | ![Mushroom Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-forest.webp) |
+| [Forest Extended](/iris/biomes/mushroom/forest-extended) | ![Mushroom Forest Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-forest-extended.webp) | ![Mushroom Forest Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-forest-extended.webp) |
+| [Plains](/iris/biomes/mushroom/plains) | ![Mushroom Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-plains.webp) | ![Mushroom Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-plains.webp) |
+| [Sea / Lake](/iris/biomes/mushroom/sea/lake) | ![Mushroom Lake in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-sea-lake.webp) | ![Mushroom Lake in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-sea-lake.webp) |
+| [Sea / Ocean](/iris/biomes/mushroom/sea/ocean) | ![Mushroom Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-sea-ocean.webp) | ![Mushroom Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-sea-ocean.webp) |
+| [Mushroom Beach](/iris/biomes/shorelines) | ![Mushroom Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-shore-beach.webp) | ![Mushroom Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-shore-beach.webp) |
+| [Warped Forest](/iris/biomes/mushroom/warped-forest) | ![Mushroom Warped Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-warped-forest.webp) | ![Mushroom Warped Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-warped-forest.webp) |
 
 ## 3D terrain coverage
 

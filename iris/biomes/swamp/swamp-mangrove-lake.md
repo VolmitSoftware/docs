@@ -2,13 +2,17 @@
 title: "Swamp Mangrove Forest — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/swamp-mangrove-lake"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `swamp/swamp-mangrove-lake` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Mangrove Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-swamp-mangrove-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-swamp-mangrove-lake.webp) | [![Swamp Mangrove Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-swamp-mangrove-lake.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-swamp-mangrove-lake.webp) |
 
 ## Selection role and weight
 

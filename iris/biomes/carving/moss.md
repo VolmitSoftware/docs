@@ -2,7 +2,7 @@
 title: "Moss Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/moss: five child caves with dripleaf pools, hanging gardens and mushroom grottos"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-24T16:25:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-12-24T16:25:00.000Z
 `carving/moss` is a direct cave root in the Overworld and Underworld packs. Seven regions select it. Narrow galleries connect large halls, and five child biomes divide the halls into rooms with their own floor, pillars and plants.
 
 Overworld builds the family from moss, rooted dirt and stone. Underworld keeps the same cave shapes and grows them from warped nylium, warped wart blocks and warped hyphae over blackstone and basalt.
+
+| Overworld | Underworld |
+|---|---|
+| [![Moss Galleries in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss.webp) | [![Moss Galleries in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss.webp) |
 
 ## Children
 
@@ -21,6 +25,15 @@ Overworld builds the family from moss, rooted dirt and stone. Underworld keeps t
 - `carving/moss/fallen-colossus` has the thickest pillars of the small rooms and rubble between them.
 
 `carving/moss/overgrowth` appears only on pillars.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/moss/dripleaf-pools` | [![Dripleaf Pools in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-dripleaf-pools.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-dripleaf-pools.webp) | [![Dripleaf Pools in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-dripleaf-pools.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-dripleaf-pools.webp) |
+| `carving/moss/fallen-colossus` | [![Fallen Colossus in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-fallen-colossus.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-fallen-colossus.webp) | [![Fallen Colossus in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-fallen-colossus.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-fallen-colossus.webp) |
+| `carving/moss/hanging-garden` | [![Hanging Garden in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-hanging-garden.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-hanging-garden.webp) | [![Hanging Garden in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-hanging-garden.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-hanging-garden.webp) |
+| `carving/moss/lantern-grotto` | [![Lantern Grotto in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-lantern-grotto.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-lantern-grotto.webp) | [![Lantern Grotto in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-lantern-grotto.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-lantern-grotto.webp) |
+| `carving/moss/overgrowth` | [![Overgrowth in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-overgrowth.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-overgrowth.webp) | [![Overgrowth in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-overgrowth.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-overgrowth.webp) |
+| `carving/moss/pillar-forest` | [![Pillar Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-moss-pillar-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-moss-pillar-forest.webp) | [![Pillar Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-moss-pillar-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-moss-pillar-forest.webp) |
 
 ## Named caves
 

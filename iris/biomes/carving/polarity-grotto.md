@@ -2,7 +2,7 @@
 title: "Polarity Grotto — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/polarity-grotto"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/polarity-grotto` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Polarity Grotto in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-polarity-grotto.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-polarity-grotto.webp) | [![Polarity Grotto in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-polarity-grotto.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-polarity-grotto.webp) |
 
 ## Named caves
 
@@ -75,6 +79,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 ## Child and floating variants
 
 `carving/polarity-grotto-child` is selected through its parent. Its Overworld walls use `deepslate`, `tuff`, `polished_basalt`, `chiseled_deepslate`. Underworld walls use `blackstone`, `soul_soil`, `basalt`, `obsidian`. Both use `procedural/formations/carving/flux-fissure`.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/polarity-grotto-child` | [![Pole Shadows in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-polarity-grotto-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-polarity-grotto-child.webp) | [![Pole Shadows in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-polarity-grotto-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-polarity-grotto-child.webp) |
 
 ## Inspect it in game
 

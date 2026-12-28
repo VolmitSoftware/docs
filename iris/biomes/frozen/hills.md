@@ -2,12 +2,16 @@
 title: "Biome Atlas — Frozen Hills"
 description: "Iris biome atlas entry for frozen/hills in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `frozen/hills` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-hills.webp) | [![Frozen Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-hills.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-hills.webp) |
 
 ## Selection and weighting
 
@@ -88,6 +92,10 @@ Children that are also direct land roots have their own atlas pages: [`frozen/va
 
 This child-only biome is selected from `frozen/hills`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `4` of `9` slots (44.44%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Frozen Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-hills-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-hills-extended.webp) | [![Frozen Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-hills-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-hills-extended.webp) |
 
 **Shared terrain:** `steppe` (24..46), `old-hills` (0..104); combined authored contribution `24..150` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 

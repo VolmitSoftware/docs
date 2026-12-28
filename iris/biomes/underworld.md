@@ -2,12 +2,14 @@
 title: "Underworld"
 description: "Dimension-wide context for the Iris Underworld biome atlas"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, underworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Underworld reuses the Overworld terrain graph at the same seed and coordinates, then replaces its presentation and ecology with Nether-safe content. It is an open, full-height world rather than a vanilla enclosed Nether, so its biome names describe recognizable terrain families rendered through a Nether material language.
+
+![Drowning Mire in the Underworld pack: the same two arches in dark Nether stone, with red trees and lava below them](https://media.volmitsoftware.com/iris-assets/biomes/underworld.webp)
 
 | Property | Value |
 |---|---|

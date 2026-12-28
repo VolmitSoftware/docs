@@ -2,7 +2,7 @@
 title: "Ossuary: Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/carving/ossuary"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-12-25T00:00:00.000Z
 `fallen/carving/ossuary` is a direct cave root in the Overworld and Underworld packs. Only The Fallen Lands select it.
 
 A quieter cave of grey stone and pale moss. It holds the bones of the region at about a third of their size: rib cages, a row of vertebrae, a pelvis, shoulder blades and the bones of single fingers. The cave has no lamps. In Underworld a few candles stand on the floor. They are not lit.
+
+| Overworld | Underworld |
+|---|---|
+| [![Ossuary in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-carving-ossuary.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-carving-ossuary.webp) | [![Ossuary in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-carving-ossuary.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-carving-ossuary.webp) |
 
 ## Named caves
 

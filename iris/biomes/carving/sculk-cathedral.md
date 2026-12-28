@@ -2,13 +2,17 @@
 title: "Sculk Cathedral - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sculk-cathedral"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/sculk-cathedral` is selected through dimension `subterrainFeatures` in both built-in packs. A tall, irregular dark chamber opens around uneven stone banks. Creeping sculk, small amethyst clusters, pale mushrooms and hanging roots decorate its exposed surfaces.
+
+| Overworld | Underworld |
+|---|---|
+| [![Sculk Cathedral in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sculk-cathedral.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sculk-cathedral.webp) | [![Sculk Cathedral in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sculk-cathedral.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sculk-cathedral.webp) |
 
 ## Selection and shape
 

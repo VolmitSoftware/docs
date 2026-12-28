@@ -2,7 +2,7 @@
 title: "Deep Sea of Sunken Hands: Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/sea/sunken-hands-deep"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -15,6 +15,12 @@ The deep part of the same sea. Rib cages, spines and single bones stand on the b
 ![An open hand of stone that stands above a deep sea, its forearm below the surface](https://media.volmitsoftware.com/iris-assets/structures/fallen/drowning-hand.webp)
 
 The hand is the structure `generated/fallen/drowning-hand`. See [Great hands](/iris/46-overworld-structures#great-hands).
+
+| Overworld | Underworld |
+|---|---|
+| [![Deep Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-deep.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-deep.webp) | [![Deep Sea of Sunken Hands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-sea-sunken-hands-deep.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-sea-sunken-hands-deep.webp) |
+
+[![Below the surface of Deep Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-deep-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-deep-under.webp)
 
 ## Selection role and weight
 

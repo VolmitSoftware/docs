@@ -2,12 +2,16 @@
 title: "Biome Atlas — Long tree forest"
 description: "Iris biome atlas entry for temperate/longtree-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/longtree-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Long tree forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-longtree-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-longtree-forest.webp) | [![Long tree forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-longtree-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-longtree-forest.webp) |
 
 ## Selection and weighting
 
@@ -86,6 +90,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `temperate/longtree-forest`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `5` of `6` slots (83.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Long tree forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-longtree-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-longtree-forest-extended.webp) | [![Long tree forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-longtree-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-longtree-forest-extended.webp) |
 
 **Shared terrain:** `woodland` (7..29), `old-hills` (0..96); combined authored contribution `7..125` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 

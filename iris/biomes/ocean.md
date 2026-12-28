@@ -2,7 +2,7 @@
 title: "Ocean Biomes"
 description: "Navigation for the built-in ocean biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, ocean"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -22,3 +22,14 @@ This family has **1 child-only reachable variant**. Those variants are documente
 | [Warm](/iris/biomes/ocean/warm) | `ocean/warm` | Sea | Estranged, Temperate |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Dark Depth Ocean](/iris/biomes/ocean/dark-depth-ocean) | ![Dark depths in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-dark-depth-ocean.webp) | ![Dark depths in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-dark-depth-ocean.webp) |
+| [Deep](/iris/biomes/ocean/deep) | ![Ocean Deep in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-deep.webp) | ![Ocean Deep in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-deep.webp) |
+| [Rich Oceans](/iris/biomes/ocean/rich-oceans) | ![Rich oceans in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-rich-oceans.webp) | ![Rich oceans in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-rich-oceans.webp) |
+| [Ocean Beach](/iris/biomes/shorelines) | ![Ocean Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-shore-beach.webp) | ![Ocean Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-shore-beach.webp) |
+| [Warm](/iris/biomes/ocean/warm) | ![Ocean Warm in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-warm.webp) | ![Ocean Warm in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-warm.webp) |
+

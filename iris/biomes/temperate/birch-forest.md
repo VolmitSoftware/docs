@@ -2,12 +2,16 @@
 title: "Biome Atlas — Birch Forest"
 description: "Iris biome atlas entry for temperate/birch-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/birch-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Birch Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-birch-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-birch-forest.webp) | [![Birch Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-birch-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-birch-forest.webp) |
 
 ## Selection and weighting
 
@@ -103,6 +107,10 @@ Children that are also direct land roots have their own atlas pages: [`temperate
 This child-only biome is selected from `temperate/birch-forest`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `4` of `12` slots (33.33%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Birch Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-birch-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-birch-forest-extended.webp) | [![Birch Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-birch-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-birch-forest-extended.webp) |
+
 **Shared terrain:** `woodland` (7..29), `old-hills` (0..76); combined authored contribution `7..105` blocks relative to fluid height. `old-hills` makes wide, smooth hills.
 
 - **Overworld:** `minecraft:birch_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:gravel`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:allium`, `minecraft:poppy`, `minecraft:dandelion`, `minecraft:azure_bluet`, `minecraft:pink_tulip`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`, `minecraft:short_grass`, `minecraft:tall_grass`, `minecraft:wildflowers`, and 1 more.
@@ -114,6 +122,10 @@ Direct-root children continue on their own pages: [`temperate/birch-thin`](/iris
 
 `temperate/golden-poplar-grove` is a child biome of `temperate/birch-forest`; no region lists it. Its Underworld name is **Crimson Spire Grove**. Its rarity is `3`.
 In that immediate child choice it contributes `4` of `12` slots (33.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Golden Poplar Grove in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-golden-poplar-grove.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-golden-poplar-grove.webp) | [![Crimson Spire Grove in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-golden-poplar-grove.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-golden-poplar-grove.webp) |
 
 **Shared terrain:** `woodland` (7..29), `rare-hills` (0..54); combined authored contribution `7..83` blocks relative to fluid height.
 

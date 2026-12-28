@@ -2,13 +2,17 @@
 title: "Global Deep-Dark Band"
 description: "Paired atlas entry for the dimension-level standard-deepdark carving biome"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `carving/standard-deepdark` is not selected from any region's `caveBiomes` list. Both dimensions add it through the enabled dimension-level `global-deepdark-band`, which contributes an extra carving pass throughout an absolute world-Y band.
+
+| Overworld | Underworld |
+|---|---|
+| [![Deepdark City Expanse in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-standard-deepdark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-standard-deepdark.webp) | [![Deepdark City Expanse in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-standard-deepdark.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-standard-deepdark.webp) |
 
 ## Broken Stair
 
@@ -105,6 +109,14 @@ These variants are reached through the root; they are not additional regional sl
 | `carving/dark-depths` | Child-only | Deepdark Eroded Faults; `minecraft:obsidian` | Underworld Deepdark Eroded Faults; `minecraft:obsidian` |
 | `carving/dark-depths-child` | Child-only descendant of `carving/dark-depths` | Deepdark Eroded Faults Child; `minecraft:obsidian`, `minecraft:blackstone` | Underworld Deepdark Eroded Faults Child; `minecraft:obsidian`, `minecraft:blackstone` |
 | `carving/standard-deepdark-child` | Child-only | Deepdark City Expanse Child; `minecraft:sculk`, `minecraft:deepslate` | Underworld Deepdark City Expanse Child; `minecraft:warped_wart_block`, `minecraft:basalt` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/city-basin` | [![Ancient City Basin in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-city-basin.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-city-basin.webp) | [![Ancient City Basin in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-city-basin.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-city-basin.webp) |
+| `carving/city-basin-child` | [![Ancient City Basin Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-city-basin-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-city-basin-child.webp) | [![Ancient City Basin Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-city-basin-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-city-basin-child.webp) |
+| `carving/dark-depths` | [![Deepdark Eroded Faults in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-dark-depths.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-dark-depths.webp) | [![Deepdark Eroded Faults in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-dark-depths.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-dark-depths.webp) |
+| `carving/dark-depths-child` | [![Deepdark Eroded Faults Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-dark-depths-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-dark-depths-child.webp) | [![Deepdark Eroded Faults Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-dark-depths-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-dark-depths-child.webp) |
+| `carving/standard-deepdark-child` | [![Deepdark City Expanse Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-standard-deepdark-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-standard-deepdark-child.webp) | [![Deepdark City Expanse Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-standard-deepdark-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-standard-deepdark-child.webp) |
 
 ## Inspect it in game
 

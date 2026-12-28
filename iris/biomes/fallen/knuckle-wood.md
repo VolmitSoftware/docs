@@ -2,7 +2,7 @@
 title: "Biome Atlas: Knuckle Wood"
 description: "Iris biome atlas entry for fallen/knuckle-wood in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-12-27T00:00:00.000Z
 An old, closed forest of oak and beech. The hands in it are of dark wood, and some of their fingers have grown on as branches. They burn like every tree.
 
 ![A dark wooden arm above a forest, its hand hanging down between the crowns](https://media.volmitsoftware.com/iris-assets/structures/fallen/limp-hand.webp)
+
+| Overworld | Underworld |
+|---|---|
+| [![Knuckle Wood in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-knuckle-wood.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-knuckle-wood.webp) | [![Knuckle Wood in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-knuckle-wood.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-knuckle-wood.webp) |
 
 ## Selection and weighting
 

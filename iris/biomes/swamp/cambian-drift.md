@@ -2,12 +2,16 @@
 title: "Biome Atlas — Swamp Cambian Drift"
 description: "Iris biome atlas entry for swamp/cambian-drift in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `swamp/cambian-drift` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Cambian Drift in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-cambian-drift.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-cambian-drift.webp) | [![Swamp Cambian Drift in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-cambian-drift.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-cambian-drift.webp) |
 
 ## Selection and weighting
 
@@ -88,6 +92,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `swamp/cambian-drift`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Cambian Drift in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-cambian-drift-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-cambian-drift-extended.webp) | [![Swamp Cambian Drift in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-cambian-drift-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-cambian-drift-extended.webp) |
 
 **Shared terrain:** `woodland` (8..28), `drumlins` (0..70); combined authored contribution `8..98` blocks relative to fluid height. `woodland` makes broad level shelves with soft hills on top.
 

@@ -2,12 +2,14 @@
 title: "Overworld"
 description: "Dimension-wide context for the Iris Overworld biome atlas"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 Overworld is the normal-environment half of the paired biome atlas. It supplies the shared terrain geometry used by Underworld, then renders that geometry with normal-world water, stone, soil, vegetation, structures, mobs, and climate derivatives.
+
+![Drowning Mire in the Overworld pack: a dense forest under two stone arches hung with vines](https://media.volmitsoftware.com/iris-assets/biomes/overworld.webp)
 
 | Property | Value |
 |---|---|

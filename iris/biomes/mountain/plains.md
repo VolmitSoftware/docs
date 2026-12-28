@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mountain Plains"
 description: "Iris biome atlas entry for mountain/plains in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mountain/plains` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-plains.webp) | [![Mountain Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-plains.webp) |
 
 ## Selection and weighting
 
@@ -97,6 +101,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `mountain/plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Plains Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-plain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-plain-extended.webp) | [![Mountain Plains Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-plain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-plain-extended.webp) |
+
 **Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:plains` identity; surface 1 block: `minecraft:grass_block`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:short_dry_grass`, `minecraft:short_grass`, `minecraft:stone_button`, `minecraft:azure_bluet`, `minecraft:white_tulip`, `minecraft:dead_bush`.
@@ -106,6 +114,10 @@ In that immediate child choice it contributes `1` of `3` slots (33.33%); later c
 
 This child-only biome is selected from `mountain/plains`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mountain Plains Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-mplain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-mplain-extended.webp) | [![Mountain Plains Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-mplain-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-mplain-extended.webp) |
 
 **Shared terrain:** `upland` (25..53); combined authored contribution `25..53` blocks relative to fluid height.
 

@@ -2,13 +2,19 @@
 title: "Ocean Deep — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/deep"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `ocean/deep` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Ocean Deep in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-deep.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-deep.webp) | [![Ocean Deep in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-deep.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-deep.webp) |
+
+[![Below the surface of Ocean Deep in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-deep-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-deep-under.webp)
 
 ## Selection role and weight
 

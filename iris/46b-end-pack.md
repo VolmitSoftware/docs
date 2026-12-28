@@ -2,12 +2,14 @@
 title: "Built-In End Pack"
 description: "The main islands, biomes, End cities, dungeons and landmarks of the built-in End pack, and where to find them"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, end, structures, biomes"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
 The End of Time is the built-in pack for the End. It has a main island for the dragon fight, ten biomes on the islands beyond it, and its own End cities, dungeons and landmarks. The pack generates none of Minecraft's End cities.
+
+![The Last Hour, one of the main islands: a round clock face with six dark pillars in its middle, under a purple sky](https://media.volmitsoftware.com/iris-assets/biomes/end.webp)
 
 To install it, run `/iris download pack=end` and restart. [Getting started](/iris/02-getting-started) shows how to replace the End of a server with it, and [Worlds](/iris/06-worlds-lifecycle) how to create a separate world.
 
@@ -35,21 +37,19 @@ The dragon flies through the pillars and towers without breaking them. The exit 
 
 The outer islands begin about 1,000 blocks from the middle. Starfall Shore is the edge of the others and has no structures.
 
-| Biome | Key | What it looks like |
-|-------|-----|--------------------|
-| Starfall Shore | `end/shore` | Bare end stone with craters and dark shards |
-| Helix Reach | `end/helix` | Tall spires twisted around each other |
-| Violet Groves | `end/groves` | Chorus trees and large coiled plants |
-| Shattered Hours | `end/hours` | A broken clock with its pieces floating around it |
-| White Sails | `end/sails` | Thin striped fins of pale stone on dark ground |
-| Amethyst Rift | `end/rift` | Cracked ground full of amethyst |
-| Stillfall | `end/falls` | Terraces with purple falls that hang still over the edge |
-| The Dimming | `end/dimming` | Black curved thorns under a dark teal sky |
-| The Orrery | `end/orrery` | Toothed rings floating around a dark center |
-| The Organ | `end/organ` | A field of stone pipes of different heights |
-| The Unmaking | `end/unmaking` | An island coming apart into floating cubes |
-
-![The eleven biomes in the order of the table, with a second view of The Unmaking at the end](https://media.volmitsoftware.com/iris-assets/structures/end-biomes.webp)
+| Biome | From afar | Up close |
+|---|---|---|
+| Starfall Shore (`end/shore`)<br>Bare end stone with craters and dark shards | [![Starfall Shore: bare end stone with craters and dark shards](https://media.volmitsoftware.com/iris-assets/biomes/end/small/shore-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/shore-1.webp) | [![Starfall Shore up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/shore-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/shore-2.webp) |
+| Helix Reach (`end/helix`)<br>Tall spires twisted around each other | [![Helix Reach: tall spires twisted around each other](https://media.volmitsoftware.com/iris-assets/biomes/end/small/helix-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/helix-1.webp) | [![Helix Reach up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/helix-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/helix-2.webp) |
+| Violet Groves (`end/groves`)<br>Chorus trees and large coiled plants | [![Violet Groves: chorus trees and large coiled plants](https://media.volmitsoftware.com/iris-assets/biomes/end/small/groves-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/groves-1.webp) | [![Violet Groves up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/groves-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/groves-2.webp) |
+| Shattered Hours (`end/hours`)<br>A broken clock with its pieces floating around it | [![Shattered Hours: a broken clock with its pieces floating around it](https://media.volmitsoftware.com/iris-assets/biomes/end/small/hours-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/hours-1.webp) | [![Shattered Hours up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/hours-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/hours-2.webp) |
+| White Sails (`end/sails`)<br>Thin striped fins of pale stone on dark ground | [![White Sails: thin striped fins of pale stone on dark ground](https://media.volmitsoftware.com/iris-assets/biomes/end/small/sails-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/sails-1.webp) | [![White Sails up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/sails-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/sails-2.webp) |
+| Amethyst Rift (`end/rift`)<br>Cracked ground full of amethyst | [![Amethyst Rift: cracked ground full of amethyst](https://media.volmitsoftware.com/iris-assets/biomes/end/small/rift-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/rift-1.webp) | [![Amethyst Rift up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/rift-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/rift-2.webp) |
+| Stillfall (`end/falls`)<br>Terraces with purple falls that hang still over the edge | [![Stillfall: terraces with purple falls that hang still over the edge](https://media.volmitsoftware.com/iris-assets/biomes/end/small/falls-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/falls-1.webp) | [![Stillfall up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/falls-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/falls-2.webp) |
+| The Dimming (`end/dimming`)<br>Black curved thorns under a dark teal sky | [![The Dimming: black curved thorns under a dark teal sky](https://media.volmitsoftware.com/iris-assets/biomes/end/small/dimming-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/dimming-1.webp) | [![The Dimming up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/dimming-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/dimming-2.webp) |
+| The Orrery (`end/orrery`)<br>Toothed rings floating around a dark center | [![The Orrery: toothed rings floating around a dark center](https://media.volmitsoftware.com/iris-assets/biomes/end/small/orrery-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/orrery-1.webp) | [![The Orrery up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/orrery-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/orrery-2.webp) |
+| The Organ (`end/organ`)<br>A field of stone pipes of different heights | [![The Organ: a field of stone pipes of different heights](https://media.volmitsoftware.com/iris-assets/biomes/end/small/organ-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/organ-1.webp) | [![The Organ up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/organ-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/organ-2.webp) |
+| The Unmaking (`end/unmaking`)<br>An island coming apart into floating cubes | [![The Unmaking: an island coming apart into floating cubes](https://media.volmitsoftware.com/iris-assets/biomes/end/small/unmaking-1.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/unmaking-1.webp) | [![The Unmaking up close](https://media.volmitsoftware.com/iris-assets/biomes/end/small/unmaking-2.webp)](https://media.volmitsoftware.com/iris-assets/biomes/end/unmaking-2.webp) |
 
 To travel to one, use its key:
 

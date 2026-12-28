@@ -2,7 +2,7 @@
 title: "Crystalized Overgrown — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/crystalized-overgrown"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/crystalized-overgrown` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Crystalized Overgrown in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-crystalized-overgrown.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-crystalized-overgrown.webp) | [![Crystalized Overgrown in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-crystalized-overgrown.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-crystalized-overgrown.webp) |
 
 ## Named caves
 
@@ -89,6 +93,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/crystalized-overgrown-child` | Child-only | Crystalized Overgrown Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst` | Underworld Crystalized Overgrown Child; `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/crystalized-overgrown-child` | [![Crystalized Overgrown Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-crystalized-overgrown-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-crystalized-overgrown-child.webp) | [![Crystalized Overgrown Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-crystalized-overgrown-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-crystalized-overgrown-child.webp) |
 
 ## Inspect it in game
 

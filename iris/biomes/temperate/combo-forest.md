@@ -2,12 +2,16 @@
 title: "Biome Atlas — Combo Forest"
 description: "Iris biome atlas entry for temperate/combo-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/combo-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Combo Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-combo-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-combo-forest.webp) | [![Combo Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-combo-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-combo-forest.webp) |
 
 ## Selection and weighting
 
@@ -98,6 +102,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `temperate/combo-forest`, not from a region list. Its rarity is `4`.
 In that immediate child choice it contributes `1` of `7` slots (14.29%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Oak Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-oak-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-oak-denmyre.webp) | [![Oak Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-oak-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-oak-denmyre.webp) |
+
 **Shared terrain:** `woodland` (7..24); combined authored contribution `7..24` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:moss_block`, `minecraft:grass_block`, `minecraft:podzol`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:fern`, `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`, `minecraft:lily_of_the_valley`.
@@ -107,6 +115,10 @@ In that immediate child choice it contributes `1` of `7` slots (14.29%); later c
 
 This child-only biome is selected from `temperate/combo-forest`, not from a region list. Its rarity is `2`.
 In that immediate child choice it contributes `3` of `7` slots (42.86%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Combo Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-combo-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-combo-forest-extended.webp) | [![Combo Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-combo-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-combo-forest-extended.webp) |
 
 **Shared terrain:** `woodland` (7..29), `drumlins` (0..60); combined authored contribution `7..89` blocks relative to fluid height. `drumlins` makes low, stretched hills that all point the same way.
 

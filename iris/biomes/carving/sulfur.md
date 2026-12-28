@@ -2,7 +2,7 @@
 title: "Sulfur Galleries - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/sulfur: five child caves with spring terraces, chimneys, spikes and cinnabar veins"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave, sulfur"
 editor: markdown
 dateCreated: 2026-09-03T00:00:00.000Z
@@ -14,6 +14,10 @@ Overworld builds the family from sulfur, cinnabar, tuff and smooth basalt. Under
 
 Overworld permits aquifers in the noise profile. The gallery shape allows floor-supported water up to world Y `-40` at least 18 blocks below the surface. Deep lava has its own level. Underworld uses lava.
 
+| Overworld | Underworld |
+|---|---|
+| [![Sulfur Galleries in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur.webp) | [![Sulfur Galleries in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur.webp) |
+
 ## Children
 
 - `carving/sulfur/spring-terraces` covers the floor with shallow stepped pools.
@@ -23,6 +27,16 @@ Overworld permits aquifers in the noise profile. The gallery shape allows floor-
 - `carving/sulfur/cinnabar-veins` is a tall, narrow room where red rock replaces most of the yellow.
 
 Pillars take their own biome: `carving/sulfur/cinnabar` in the veins and `carving/sulfur/crust` elsewhere. These two biomes appear only on pillars.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/sulfur/bubbling-flats` | [![Bubbling Flats in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-bubbling-flats.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-bubbling-flats.webp) | [![Bubbling Flats in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-bubbling-flats.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-bubbling-flats.webp) |
+| `carving/sulfur/chimney-field` | [![Chimney Field in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-chimney-field.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-chimney-field.webp) | [![Chimney Field in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-chimney-field.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-chimney-field.webp) |
+| `carving/sulfur/cinnabar` | [![Cinnabar in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-cinnabar.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-cinnabar.webp) | [![Cinnabar in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-cinnabar.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-cinnabar.webp) |
+| `carving/sulfur/cinnabar-veins` | [![Cinnabar Veins in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-cinnabar-veins.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-cinnabar-veins.webp) | [![Cinnabar Veins in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-cinnabar-veins.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-cinnabar-veins.webp) |
+| `carving/sulfur/crust` | [![Sulfur Crust in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-crust.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-crust.webp) | [![Sulfur Crust in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-crust.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-crust.webp) |
+| `carving/sulfur/spike-thicket` | [![Spike Thicket in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-spike-thicket.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-spike-thicket.webp) | [![Spike Thicket in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-spike-thicket.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-spike-thicket.webp) |
+| `carving/sulfur/spring-terraces` | [![Spring Terraces in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-sulfur-spring-terraces.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-sulfur-spring-terraces.webp) | [![Spring Terraces in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-sulfur-spring-terraces.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-sulfur-spring-terraces.webp) |
 
 ## Named caves
 

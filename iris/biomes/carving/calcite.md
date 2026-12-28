@@ -2,7 +2,7 @@
 title: "Calcite Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/calcite"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/calcite` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Calcite Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-calcite.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-calcite.webp) | [![Calcite Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-calcite.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-calcite.webp) |
 
 ## Named caves
 
@@ -83,6 +87,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/calcite-child` | Child-only | Calcite Cavern Child; `minecraft:calcite`, `minecraft:diorite`, `minecraft:stone` | Underworld Calcite Cavern Child; `minecraft:basalt`, `minecraft:quartz_block` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/calcite-child` | [![Calcite Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-calcite-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-calcite-child.webp) | [![Calcite Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-calcite-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-calcite-child.webp) |
 
 ## Inspect it in game
 

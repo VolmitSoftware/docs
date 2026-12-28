@@ -2,7 +2,7 @@
 title: "Rocky Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/rocky-cavebiome"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -15,6 +15,10 @@ The noise profiles in this family disable standalone cave aquifers. Overworld ca
 The `shapes/stone/scree` shape has 51 × 23 block chambers. Its columns are roughly 18–30 blocks apart and 8–12 blocks thick at the waist. Changes with height let the pillars lean or split.
 
 The `shapes/stone/web-maze` shape has 24 × 14 block chambers. Its columns are roughly 13–20 blocks apart and 4–6 blocks thick at the waist. Changes with height let the pillars lean or split.
+
+| Overworld | Underworld |
+|---|---|
+| [![Rocky Hollows in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-rocky-cavebiome.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-rocky-cavebiome.webp) | [![Rocky Hollows in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-rocky-cavebiome.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-rocky-cavebiome.webp) |
 
 ## Named caves
 
@@ -109,6 +113,12 @@ These variants are reached through the root; they are not additional regional sl
 | `carving/spider-infestation` | Child-only | Spider Infestation; `minecraft:calcite`, `minecraft:bone_block` | Underworld Spider Infestation; `minecraft:diorite`, `minecraft:bone_block` |
 
 `carving/spider-infestation` branches from the rocky root into a maze of tuff and calcite in Overworld and of basalt and diorite in Underworld. Its child `carving/spider-infestation-child` opens into pockets.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/rocky-cavebiome-child` | [![Rocky Hollows Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-rocky-cavebiome-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-rocky-cavebiome-child.webp) | [![Rocky Hollows Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-rocky-cavebiome-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-rocky-cavebiome-child.webp) |
+| `carving/spider-infestation` | [![Spider Infestation in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-spider-infestation.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-spider-infestation.webp) | [![Spider Infestation in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-spider-infestation.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-spider-infestation.webp) |
+| `carving/spider-infestation-child` | [![Spider Infestation Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-spider-infestation-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-spider-infestation-child.webp) | [![Spider Infestation Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-spider-infestation-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-spider-infestation-child.webp) |
 
 ## Inspect it in game
 

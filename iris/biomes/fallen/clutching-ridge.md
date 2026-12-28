@@ -2,7 +2,7 @@
 title: "Biome Atlas: Clutching Ridges"
 description: "Iris biome atlas entry for fallen/clutching-ridge in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-12-27T00:00:00.000Z
 Long grey crests of bare rock stand above dark hemlocks and knuckle pines. Hands of stone grow out of the ridges or hold on to them. Moss and grass cover their upper sides, so from far away a hand looks like part of the mountain.
 
 ![An open hand of mossy stone that grows out of a ridge, with pines on its knuckles](https://media.volmitsoftware.com/iris-assets/structures/fallen/great-hand-near.webp)
+
+| Overworld | Underworld |
+|---|---|
+| [![Clutching Ridges in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-clutching-ridge.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-clutching-ridge.webp) | [![Clutching Ridges in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-clutching-ridge.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-clutching-ridge.webp) |
 
 ## Selection and weighting
 

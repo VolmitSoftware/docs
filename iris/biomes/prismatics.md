@@ -2,7 +2,7 @@
 title: "Prismatic Biomes"
 description: "Navigation for the built-in prismatic biomes across Overworld and Underworld"
 published: true
-date: 2026-09-08T07:09:46.981Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, prismatics"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -35,6 +35,29 @@ This family has no child-only reachable variants.
 | [Yellow](/iris/biomes/prismatics/yellow) | `prismatics/yellow` | Land | Prismatics |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Black](/iris/biomes/prismatics/black) | ![Prismatics Black in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-black.webp) | ![Prismatics Black in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-black.webp) |
+| [Blue](/iris/biomes/prismatics/blue) | ![Prismatics Blue in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-blue.webp) | ![Prismatics Blue in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-blue.webp) |
+| [Brown](/iris/biomes/prismatics/brown) | ![Prismatics Brown in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-brown.webp) | ![Prismatics Brown in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-brown.webp) |
+| [Cyan](/iris/biomes/prismatics/cyan) | ![Prismatics Cyan in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-cyan.webp) | ![Prismatics Cyan in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-cyan.webp) |
+| [Gray](/iris/biomes/prismatics/gray) | ![Prismatics Gray in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-gray.webp) | ![Prismatics Gray in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-gray.webp) |
+| [Green](/iris/biomes/prismatics/green) | ![Prismatics Green in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-green.webp) | ![Prismatics Green in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-green.webp) |
+| [Light Blue](/iris/biomes/prismatics/light-blue) | ![Prismatics Light Blue in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-light-blue.webp) | ![Prismatics Light Blue in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-light-blue.webp) |
+| [Light Gray](/iris/biomes/prismatics/light-gray) | ![Prismatics Light Gray in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-light-gray.webp) | ![Prismatics Light Gray in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-light-gray.webp) |
+| [Lime](/iris/biomes/prismatics/lime) | ![Prismatics Lime in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-lime.webp) | ![Prismatics Lime in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-lime.webp) |
+| [Magenta](/iris/biomes/prismatics/magenta) | ![Prismatics Magenta in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-magenta.webp) | ![Prismatics Magenta in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-magenta.webp) |
+| [Orange](/iris/biomes/prismatics/orange) | ![Prismatics Orange in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-orange.webp) | ![Prismatics Orange in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-orange.webp) |
+| [Pink](/iris/biomes/prismatics/pink) | ![Prismatics Pink in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-pink.webp) | ![Prismatics Pink in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-pink.webp) |
+| [Purple](/iris/biomes/prismatics/purple) | ![Prismatics Purple in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-purple.webp) | ![Prismatics Purple in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-purple.webp) |
+| [Red](/iris/biomes/prismatics/red) | ![Prismatics Red in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-red.webp) | ![Prismatics Red in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-red.webp) |
+| [Sea](/iris/biomes/prismatics/sea) | ![Prismatics Sea in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-sea.webp) | ![Prismatics Sea in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-sea.webp) |
+| [Prismatics Shore](/iris/biomes/shorelines) | ![Prismatics Shore in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-shore.webp) | ![Prismatics Shore in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-shore.webp) |
+| [White](/iris/biomes/prismatics/white) | ![Prismatics White in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-white.webp) | ![Prismatics White in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-white.webp) |
+| [Yellow](/iris/biomes/prismatics/yellow) | ![Prismatics Yellow in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/prismatics-yellow.webp) | ![Prismatics Yellow in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/prismatics-yellow.webp) |
 
 ## 3D terrain coverage
 

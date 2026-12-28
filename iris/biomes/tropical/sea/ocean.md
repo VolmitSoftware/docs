@@ -2,13 +2,19 @@
 title: "Tropical Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for tropical/sea/ocean"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `tropical/sea/ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-ocean.webp) | [![Tropical Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-sea-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-sea-ocean.webp) |
+
+[![Below the surface of Tropical Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-ocean-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-ocean-under.webp)
 
 ## Selection role and weight
 
@@ -68,6 +74,11 @@ These variants are reached through the root; they are not additional regional sl
 |-----|--------------|---------------------|----------------------|
 | `tropical/sea/coral-ocean` | Child-only | Tropical Coral Ocean; `minecraft:sand`, `minecraft:dirt`, `minecraft:coarse_dirt` | Underworld Tropical Coral Ocean; `minecraft:blackstone` |
 | `tropical/sea/coral-ocean-cliffs` | Child-only | Tropical Coral Ocean Cliffs; `minecraft:sand`, `minecraft:dirt`, `minecraft:coarse_dirt` | Underworld Tropical Coral Ocean Cliffs; `minecraft:blackstone` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `tropical/sea/coral-ocean` | [![Tropical Coral Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-sea-coral-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-coral-ocean.webp) | [![Tropical Coral Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-sea-coral-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-sea-coral-ocean.webp) |
+| `tropical/sea/coral-ocean-cliffs` | [![Tropical Coral Ocean Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-sea-coral-ocean-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-sea-coral-ocean-cliffs.webp) | [![Tropical Coral Ocean Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-sea-coral-ocean-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-sea-coral-ocean-cliffs.webp) |
 
 ## Inspect it in game
 

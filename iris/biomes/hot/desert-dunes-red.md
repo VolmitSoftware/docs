@@ -2,12 +2,16 @@
 title: "Biome Atlas — Hot Desert Dunes Red"
 description: "Iris biome atlas entry for hot/desert-dunes-red in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `hot/desert-dunes-red` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Hot Desert Dunes Red in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/hot-desert-dunes-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/hot-desert-dunes-red.webp) | [![Hot Desert Dunes Red in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/hot-desert-dunes-red.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/hot-desert-dunes-red.webp) |
 
 ## Selection and weighting
 
@@ -85,6 +89,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `hot/desert-dunes-red`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Hot Mountain Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-mountain-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/hot-mountain-cliffs.webp) | [![Hot Mountain Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-mountain-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/hot-mountain-cliffs.webp) |
 
 **Shared terrain:** `cliffs` (16..150); combined authored contribution `16..150` blocks relative to fluid height. `cliffs` makes wide level steps with steep edges.
 

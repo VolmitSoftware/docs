@@ -2,7 +2,7 @@
 title: "Biome Atlas: Drowning Mire"
 description: "Iris biome atlas entry for fallen/drowning-mire in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-12-27T00:00:00.000Z
 Flat water, mud and reeds, with alders and curtain willows on the low banks. Fingertips stick out of the mud, and rib cages stand in the shallows. In a few places a whole hand has not gone under.
 
 ![Tall grey ribs with moss and vines among the trees, with water behind them](https://media.volmitsoftware.com/iris-assets/structures/fallen/rib-cage-far.webp)
+
+| Overworld | Underworld |
+|---|---|
+| [![Drowning Mire in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-drowning-mire.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-drowning-mire.webp) | [![Drowning Mire in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-drowning-mire.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-drowning-mire.webp) |
 
 ## Selection and weighting
 

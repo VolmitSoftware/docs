@@ -2,13 +2,17 @@
 title: "Travertine Gardens - Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/travertine-gardens"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave, subterrain"
 editor: markdown
 dateCreated: 2026-10-04T12:29:38.588Z
 ---
 
 `carving/travertine-gardens` is selected through dimension `subterrainFeatures` in both built-in packs. Seven shallow mineral basins descend through a winding gallery with uneven roofs and curved retaining edges. Mossy banks, dripleaves, mushrooms and calcite growth surround the pools beneath hanging roots and vines.
+
+| Overworld | Underworld |
+|---|---|
+| [![Travertine Gardens in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-travertine-gardens.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-travertine-gardens.webp) | [![Travertine Gardens in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-travertine-gardens.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-travertine-gardens.webp) |
 
 ## Travertine Columns
 

@@ -2,7 +2,7 @@
 title: "Magnetic Hollows — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/magnetic-hollows"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -11,6 +11,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 `carving/magnetic-hollows` is a direct cave root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
+
+| Overworld | Underworld |
+|---|---|
+| [![Magnetic Hollows in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-magnetic-hollows.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-magnetic-hollows.webp) | [![Magnetic Hollows in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-magnetic-hollows.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-magnetic-hollows.webp) |
 
 ## Compass Chamber
 
@@ -81,6 +85,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 ## Child and floating variants
 
 `carving/magnetic-hollows-child` is selected through its parent. Its Overworld walls use `smooth_basalt`, `andesite`, `tuff`, `deepslate`. Underworld walls use `basalt`, `blackstone`, `smooth_basalt`. Both use `procedural/formations/carving/flux-fissure`.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/magnetic-hollows-child` | [![Iron Filings in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-magnetic-hollows-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-magnetic-hollows-child.webp) | [![Iron Filings in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-magnetic-hollows-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-magnetic-hollows-child.webp) |
 
 ## Inspect it in game
 

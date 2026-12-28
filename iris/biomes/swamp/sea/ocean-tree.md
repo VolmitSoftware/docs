@@ -2,13 +2,17 @@
 title: "Swamp Ocean tree — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for swamp/sea/ocean-tree"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `swamp/sea/ocean-tree` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Ocean tree in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-sea-ocean-tree.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-sea-ocean-tree.webp) | [![Swamp Ocean tree in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-sea-ocean-tree.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-sea-ocean-tree.webp) |
 
 ## Selection role and weight
 

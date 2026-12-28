@@ -2,12 +2,16 @@
 title: "Biome Atlas — Stony Peaks"
 description: "Iris biome atlas entry for vanilla/stony_peaks in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `vanilla/stony_peaks` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Stony Peaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-stony_peaks.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/vanilla-stony_peaks.webp) | [![Stony Peaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-stony_peaks.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/vanilla-stony_peaks.webp) |
 
 ## Selection and weighting
 

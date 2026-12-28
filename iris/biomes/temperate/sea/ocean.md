@@ -2,13 +2,19 @@
 title: "Temperate Ocean — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for temperate/sea/ocean"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `temperate/sea/ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Temperate Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-sea-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-sea-ocean.webp) | [![Temperate Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-sea-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-sea-ocean.webp) |
+
+[![Below the surface of Temperate Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-sea-ocean-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-sea-ocean-under.webp)
 
 ## Selection role and weight
 

@@ -2,12 +2,16 @@
 title: "Biome Atlas — Mesa Plateau High"
 description: "Iris biome atlas entry for mesa/plateau-high in Overworld and Underworld"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mesa/plateau-high` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Plateau High in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-plateau-high.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-plateau-high.webp) | [![Mesa Plateau High in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-plateau-high.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-plateau-high.webp) |
 
 ## Selection and weighting
 
@@ -84,6 +88,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 This child-only biome is selected from `mesa/plateau-high`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `3` of `4` slots (75.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Mesa Plateau Dirt high in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mesa-plateau-dirt-high.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mesa-plateau-dirt-high.webp) | [![Mesa Plateau Dirt high in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mesa-plateau-dirt-high.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mesa-plateau-dirt-high.webp) |
 
 **Shared terrain:** `badlands` (12..112); combined authored contribution `12..112` blocks relative to fluid height.
 

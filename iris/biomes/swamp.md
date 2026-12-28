@@ -2,7 +2,7 @@
 title: "Swamp Biomes"
 description: "Navigation for the built-in swamp biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, swamp"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -33,6 +33,23 @@ Overworld swamp wildlife and hostile mobs follow each biome's configured Minecra
 | [Willow Forest](/iris/biomes/swamp/willow-forest) | `swamp/willow-forest` | Land | Swamp |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Cambian Drift](/iris/biomes/swamp/cambian-drift) | ![Swamp Cambian Drift in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-cambian-drift.webp) | ![Swamp Cambian Drift in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-cambian-drift.webp) |
+| [Creaks](/iris/biomes/swamp/creaks) | ![The Creaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-creaks.webp) | ![The Creaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-creaks.webp) |
+| [Marsh](/iris/biomes/swamp/marsh) | ![Swamp Marsh in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-marsh.webp) | ![Swamp Marsh in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-marsh.webp) |
+| [Roofed Forest](/iris/biomes/swamp/roofed-forest) | ![Swamp Roofed Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-roofed-forest.webp) | ![Swamp Roofed Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-roofed-forest.webp) |
+| [Roofed Wayward](/iris/biomes/swamp/roofed-wayward) | ![Swamp Roofed Wayward in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-roofed-wayward.webp) | ![Swamp Roofed Wayward in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-roofed-wayward.webp) |
+| [Sea / Lake](/iris/biomes/swamp/sea/lake) | ![Swampy Marsh in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-sea-lake.webp) | ![Swampy Marsh in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-sea-lake.webp) |
+| [Sea / Ocean](/iris/biomes/swamp/sea/ocean) | ![Swamp Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-sea-ocean.webp) | ![Swamp Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-sea-ocean.webp) |
+| [Sea / Ocean Tree](/iris/biomes/swamp/sea/ocean-tree) | ![Swamp Ocean tree in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-sea-ocean-tree.webp) | ![Swamp Ocean tree in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-sea-ocean-tree.webp) |
+| [Swamp Beach](/iris/biomes/shorelines) | ![Swamp Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-shore-beach.webp) | ![Swamp Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-shore-beach.webp) |
+| [Swamp Forest](/iris/biomes/swamp/swamp-forest) | ![Swamp Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-swamp-forest.webp) | ![Swamp Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-swamp-forest.webp) |
+| [Swamp Mangrove Lake](/iris/biomes/swamp/swamp-mangrove-lake) | ![Swamp Mangrove Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-swamp-mangrove-lake.webp) | ![Swamp Mangrove Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-swamp-mangrove-lake.webp) |
+| [Willow Forest](/iris/biomes/swamp/willow-forest) | ![Swamp Willow Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-willow-forest.webp) | ![Swamp Willow Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-willow-forest.webp) |
 
 ## 3D terrain coverage
 

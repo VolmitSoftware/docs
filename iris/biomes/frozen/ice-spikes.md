@@ -2,7 +2,7 @@
 title: "Biome Atlas — Ice Spikes"
 description: "Iris biome atlas entry for frozen/ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -12,6 +12,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
 
 This biome places the large forms of the frozen recipes: tall crooked spires, wide shard fans, arches, overhangs and spirals. They stand closer together here than in the other frozen biomes, with snow drifts between them.
+
+| Overworld | Underworld |
+|---|---|
+| [![Ice Spikes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-ice-spikes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-ice-spikes.webp) | [![Ice Spikes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-ice-spikes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-ice-spikes.webp) |
 
 ## Underground chambers
 

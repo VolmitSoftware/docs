@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tundra Taiga"
 description: "Iris biome atlas entry for tundra/taiga in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/taiga` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Taiga in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-taiga.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-taiga.webp) | [![Tundra Taiga in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-taiga.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-taiga.webp) |
 
 ## Selection and weighting
 
@@ -89,6 +93,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 
 `tundra/russet-poplar-woods` is a child biome of `tundra/taiga`; no region lists it. Its Underworld name is **Sallow Hyphae Woods**. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Russet Poplar Woods in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-russet-poplar-woods.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-russet-poplar-woods.webp) | [![Sallow Hyphae Woods in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-russet-poplar-woods.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-russet-poplar-woods.webp) |
 
 **Shared terrain:** `steppe` (20..42); combined authored contribution `20..42` blocks relative to fluid height.
 

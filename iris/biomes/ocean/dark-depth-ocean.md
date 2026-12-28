@@ -2,13 +2,19 @@
 title: "Dark depths — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for ocean/dark-depth-ocean"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `ocean/dark-depth-ocean` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Dark depths in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-dark-depth-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-dark-depth-ocean.webp) | [![Dark depths in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-dark-depth-ocean.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/ocean-dark-depth-ocean.webp) |
+
+[![Below the surface of Dark depths in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-dark-depth-ocean-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/ocean-dark-depth-ocean-under.webp)
 
 ## Selection role and weight
 

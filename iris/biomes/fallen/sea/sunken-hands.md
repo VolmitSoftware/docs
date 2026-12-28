@@ -2,7 +2,7 @@
 title: "Sea of Sunken Hands: Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for fallen/sea/sunken-hands"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -15,6 +15,12 @@ Rib cages, spines and single bones lie on the sea floor and stay below the surfa
 ![An arm of mossy stone that reaches out of a shallow sea](https://media.volmitsoftware.com/iris-assets/structures/fallen/raised-hand.webp)
 
 The hand is the structure `generated/fallen/raised-hand`. See [Great hands](/iris/46-overworld-structures#great-hands).
+
+| Overworld | Underworld |
+|---|---|
+| [![Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands.webp) | [![Sea of Sunken Hands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-sea-sunken-hands.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/fallen-sea-sunken-hands.webp) |
+
+[![Below the surface of Sea of Sunken Hands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/fallen-sea-sunken-hands-under.webp)
 
 ## Selection role and weight
 

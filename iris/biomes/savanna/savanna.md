@@ -2,12 +2,16 @@
 title: "Biome Atlas — Savanna"
 description: "Iris biome atlas entry for savanna/savanna in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `savanna/savanna` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Savanna in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-savanna.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-savanna.webp) | [![Savanna in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-savanna.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-savanna.webp) |
 
 ## Selection and weighting
 
@@ -93,6 +97,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `savanna/savanna`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `2` slots (50.00%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Savanna Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/savanna-cliff.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-cliff.webp) | [![Savanna Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/savanna-cliff.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-cliff.webp) |
+
 **Shared terrain:** `mesa` (10..70); combined authored contribution `10..70` blocks relative to fluid height. `mesa` makes flat steps with steep risers.
 
 - **Overworld:** `minecraft:savanna` identity; surface 3-5 blocks at slope >= 6.9: `minecraft:sandstone`, `minecraft:sand`; 3-5 blocks at slope >= 4.6: `minecraft:sand`, `minecraft:coarse_dirt`, `minecraft:gravel`; 1 block: `minecraft:grass_block`; 2-4 blocks: `minecraft:dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_dry_grass`, `minecraft:short_grass`, `minecraft:tall_dry_grass`, `minecraft:bush`, `minecraft:leaf_litter`, `minecraft:dead_bush`, `minecraft:cactus`.
@@ -104,6 +112,10 @@ Direct-root children continue on their own pages: [`savanna/acacia-denmyre`](/ir
 
 This child-only biome is selected from `savanna/cliff`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `3` slots (33.33%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Savanna Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/savanna-cliff-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-cliff-extended.webp) | [![Savanna Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/savanna-cliff-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-cliff-extended.webp) |
 
 **Shared terrain:** `mesa` (10..100); combined authored contribution `10..100` blocks relative to fluid height.
 

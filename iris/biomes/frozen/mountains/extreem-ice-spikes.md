@@ -2,12 +2,16 @@
 title: "Biome Atlas — Glacial"
 description: "Iris biome atlas entry for frozen/mountains/extreem-ice-spikes in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `frozen/mountains/extreem-ice-spikes` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Glacial in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-mountains-extreem-ice-spikes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/frozen-mountains-extreem-ice-spikes.webp) | [![Glacial in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-mountains-extreem-ice-spikes.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/frozen-mountains-extreem-ice-spikes.webp) |
 
 ## Selection and weighting
 

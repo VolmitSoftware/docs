@@ -2,12 +2,16 @@
 title: "Biome Atlas — Shattered Plains"
 description: "Iris biome atlas entry for temperate/shattered-plains in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `temperate/shattered-plains` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Shattered Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-shattered-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/temperate-shattered-plains.webp) | [![Shattered Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-shattered-plains.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/temperate-shattered-plains.webp) |
 
 ## Selection and weighting
 

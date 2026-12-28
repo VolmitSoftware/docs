@@ -2,7 +2,7 @@
 title: "Vanilla Biomes"
 description: "Navigation for the built-in vanilla biomes across Overworld and Underworld"
 published: true
-date: 2026-12-24T16:43:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, vanilla"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -36,6 +36,30 @@ This family has no child-only reachable variants.
 | [Wooded Badlands](/iris/biomes/vanilla/wooded_badlands) | `vanilla/wooded_badlands` | Land | Hot |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Cherry Grove](/iris/biomes/vanilla/cherry_grove) | ![Cherry Grove in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-cherry_grove.webp) | ![Cherry Grove in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-cherry_grove.webp) |
+| [Cold Ocean](/iris/biomes/vanilla/cold_ocean) | ![Cold Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-cold_ocean.webp) | ![Cold Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-cold_ocean.webp) |
+| [Deep Cold Ocean](/iris/biomes/vanilla/deep_cold_ocean) | ![Deep Cold Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-deep_cold_ocean.webp) | ![Deep Cold Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-deep_cold_ocean.webp) |
+| [Deep Frozen Ocean](/iris/biomes/vanilla/deep_frozen_ocean) | ![Deep Frozen Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-deep_frozen_ocean.webp) | ![Deep Frozen Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-deep_frozen_ocean.webp) |
+| [Deep Lukewarm Ocean](/iris/biomes/vanilla/deep_lukewarm_ocean) | ![Deep Lukewarm Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-deep_lukewarm_ocean.webp) | ![Deep Lukewarm Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-deep_lukewarm_ocean.webp) |
+| [Grove](/iris/biomes/vanilla/grove) | ![Grove in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-grove.webp) | ![Grove in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-grove.webp) |
+| [Ice Spikes](/iris/biomes/vanilla/ice_spikes) | ![Ice Spikes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-ice_spikes.webp) | ![Ice Spikes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-ice_spikes.webp) |
+| [Jagged Peaks](/iris/biomes/vanilla/jagged_peaks) | ![Jagged Peaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-jagged_peaks.webp) | ![Jagged Peaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-jagged_peaks.webp) |
+| [Mangrove Swamp](/iris/biomes/vanilla/mangrove_swamp) | ![Mangrove Swamp in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-mangrove_swamp.webp) | ![Mangrove Swamp in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-mangrove_swamp.webp) |
+| [Old Growth Birch Forest](/iris/biomes/vanilla/old_growth_birch_forest) | ![Old Growth Birch Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-old_growth_birch_forest.webp) | ![Old Growth Birch Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-old_growth_birch_forest.webp) |
+| [Old Growth Pine Taiga](/iris/biomes/vanilla/old_growth_pine_taiga) | ![Old Growth Pine Taiga in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-old_growth_pine_taiga.webp) | ![Old Growth Pine Taiga in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-old_growth_pine_taiga.webp) |
+| [Savanna Plateau](/iris/biomes/vanilla/savanna_plateau) | ![Savanna Plateau in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-savanna_plateau.webp) | ![Savanna Plateau in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-savanna_plateau.webp) |
+| [Snowy Slopes](/iris/biomes/vanilla/snowy_slopes) | ![Snowy Slopes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-snowy_slopes.webp) | ![Snowy Slopes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-snowy_slopes.webp) |
+| [Stony Peaks](/iris/biomes/vanilla/stony_peaks) | ![Stony Peaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-stony_peaks.webp) | ![Stony Peaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-stony_peaks.webp) |
+| [Sunflower Plains](/iris/biomes/vanilla/sunflower_plains) | ![Sunflower Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-sunflower_plains.webp) | ![Sunflower Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-sunflower_plains.webp) |
+| [Windswept Forest](/iris/biomes/vanilla/windswept_forest) | ![Windswept Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-windswept_forest.webp) | ![Windswept Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-windswept_forest.webp) |
+| [Windswept Gravelly Hills](/iris/biomes/vanilla/windswept_gravelly_hills) | ![Windswept Gravelly Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-windswept_gravelly_hills.webp) | ![Windswept Gravelly Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-windswept_gravelly_hills.webp) |
+| [Windswept Savanna](/iris/biomes/vanilla/windswept_savanna) | ![Windswept Savanna in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-windswept_savanna.webp) | ![Windswept Savanna in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-windswept_savanna.webp) |
+| [Wooded Badlands](/iris/biomes/vanilla/wooded_badlands) | ![Wooded Badlands in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/vanilla-wooded_badlands.webp) | ![Wooded Badlands in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/vanilla-wooded_badlands.webp) |
 
 ## 3D terrain coverage
 

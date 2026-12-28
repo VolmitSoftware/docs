@@ -2,12 +2,16 @@
 title: "Biome Atlas — Lower Mountain"
 description: "Paired Iris atlas entry for mountain/cute_cliffs in Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `mountain/cute_cliffs` is the paired directly selected land biome in Overworld and Underworld. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Lower Mountain in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cute_cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cute_cliffs.webp) | [![Lower Mountain in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cute_cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cute_cliffs.webp) |
 
 ## Selection and weighting
 
@@ -88,6 +92,10 @@ Each pack’s Mountain Middle biome intentionally lists its own key as its child
 
 - **Overworld:** `minecraft:old_growth_spruce_taiga` identity; surface 1 block(s) at slope 0-2.6: `minecraft:grass_block`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:cyan_terracotta`; 2-4 block(s) at slope >= 3.95: `minecraft:stone`, `minecraft:cobblestone`; 1 block(s) at slope 0-4: `minecraft:grass_block`; 3 block(s) at slope 0-3: `minecraft:dirt`; 3 decorator rule(s) using `minecraft:dandelion`, `minecraft:poppy`, `minecraft:blue_orchid`, `minecraft:allium`, `minecraft:azure_bluet`, `minecraft:red_tulip`, `minecraft:orange_tulip`, `minecraft:white_tulip`, `minecraft:pink_tulip`, and 5 more.
 - **Underworld:** `minecraft:basalt_deltas` identity; surface 1 block(s) at slope 0-2.6: `minecraft:basalt`; 2-4 block(s) at slope >= 3.95: `minecraft:gravel`, `minecraft:warped_nylium`; 2-4 block(s) at slope >= 3.95: `minecraft:blackstone`; 1 block(s) at slope 0-4: `minecraft:basalt`; 3 block(s) at slope 0-3: `minecraft:blackstone`; 4 decorator rule(s) (1 shared snippet reference(s)) using `minecraft:crimson_fungus`, `minecraft:nether_sprouts`, `minecraft:fire`.
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `mountain/cute_cliffs+` | [![Mountain Middle in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-cute_cliffs-plus.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/mountain-cute_cliffs-plus.webp) | [![Mountain Middle in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-cute_cliffs-plus.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/mountain-cute_cliffs-plus.webp) |
 
 ## Floating variants
 

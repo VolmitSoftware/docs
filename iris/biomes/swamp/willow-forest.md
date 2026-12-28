@@ -2,12 +2,16 @@
 title: "Biome Atlas — Swamp Willow Forest"
 description: "Iris biome atlas entry for swamp/willow-forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `swamp/willow-forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Willow Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-willow-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-willow-forest.webp) | [![Swamp Willow Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-willow-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-willow-forest.webp) |
 
 ## Selection and weighting
 
@@ -102,6 +106,10 @@ Children that are also direct land roots have their own atlas pages: [`swamp/mar
 This child-only biome is selected from `swamp/willow-forest`, not from a region list. Its rarity is `1`.
 Its single child-list occurrence contributes `1` of `6` slots (16.67%) in the immediate choice; later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-denmyre.webp) | [![Swamp Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-denmyre.webp) |
+
 **Shared terrain:** `fen` (6..13); combined authored contribution `6..13` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:swamp` identity; surface 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:moss_carpet`, `minecraft:fern`, `minecraft:moss_block`, `minecraft:leaf_litter`, `minecraft:brown_mushroom`, `minecraft:sweet_berry_bush`, `minecraft:dark_oak_button`, `minecraft:tall_grass`.
@@ -111,6 +119,10 @@ Its single child-list occurrence contributes `1` of `6` slots (16.67%) in the im
 
 This child-only biome is selected from `swamp/willow-forest`, not from a region list. Its rarity is `1`.
 Its three repeated child-list occurrences contribute `3` of `6` slots (50.00%) in the immediate choice; later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Swamp Willow Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-willow-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/swamp-willow-forest-extended.webp) | [![Swamp Willow Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-willow-forest-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/swamp-willow-forest-extended.webp) |
 
 **Shared terrain:** `moor` (9..48); combined authored contribution `9..48` blocks relative to fluid height. `moor` makes wide soft domes on level shelves.
 

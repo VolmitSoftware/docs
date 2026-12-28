@@ -2,7 +2,7 @@
 title: "Amethyst Cavern — Cave Biome"
 description: "Paired Overworld and Underworld atlas entry for carving/amethyst"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, cave"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -13,6 +13,10 @@ dateCreated: 2026-08-27T00:00:00.000Z
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
 Ordinary Overworld geodes come from [vanilla placed features](/iris/35-vanilla-passthrough). Look for smooth basalt around calcite and budding amethyst. These small geodes can form outside Terralost. The cave command below locates the large Terralost gallery.
+
+| Overworld | Underworld |
+|---|---|
+| [![Amethyst Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-amethyst.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-amethyst.webp) | [![Amethyst Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-amethyst.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-amethyst.webp) |
 
 ## Hollow Geode
 
@@ -89,6 +93,10 @@ These variants are reached through the root; they are not additional regional sl
 | Key | Reachability | Overworld treatment | Underworld treatment |
 |-----|--------------|---------------------|----------------------|
 | `carving/amethyst-child` | Child-only | Amethyst Cavern Child; `minecraft:amethyst_block`, `minecraft:budding_amethyst`, `minecraft:calcite`, `minecraft:deepslate`, `minecraft:tuff` | Underworld Amethyst Cavern Child; `minecraft:obsidian`, `minecraft:polished_blackstone`, `minecraft:amethyst_block` |
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| `carving/amethyst-child` | [![Amethyst Cavern Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-amethyst-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/carving-amethyst-child.webp) | [![Amethyst Cavern Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-amethyst-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/carving-amethyst-child.webp) |
 
 ## Inspect it in game
 

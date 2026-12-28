@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tropical Rainforest Wicked"
 description: "Iris biome atlas entry for tropical/rainforest-wicked in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tropical/rainforest-wicked` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Rainforest Wicked in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-rainforest-wicked.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-rainforest-wicked.webp) | [![Tropical Rainforest Wicked in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-rainforest-wicked.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-rainforest-wicked.webp) |
 
 ## Selection and weighting
 
@@ -97,6 +101,10 @@ Children that are also direct land roots have their own atlas pages: [`tropical/
 This child-only biome is selected from `tropical/rainforest-wicked`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Jungle Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-jungle-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-jungle-denmyre.webp) | [![Tropical Jungle Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-jungle-denmyre.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-jungle-denmyre.webp) |
+
 **Shared terrain:** `jungle` (17..34); combined authored contribution `17..34` blocks relative to fluid height.
 
 - **Overworld:** `minecraft:jungle` identity; surface 1 block: `minecraft:grass_block`; 1 block: `minecraft:dirt`; 1-3 blocks: `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:short_grass`, `minecraft:pink_petals`, `minecraft:leaf_litter`, `minecraft:fern`, `minecraft:tall_grass`, `minecraft:big_dripleaf`.
@@ -106,6 +114,10 @@ In that immediate child choice it contributes `1` of `4` slots (25.00%); later c
 
 This child-only biome is selected from `tropical/rainforest-wicked`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `1` of `4` slots (25.00%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Rainforest Wicked Child in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-rainforest-wicked-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-rainforest-wicked-child.webp) | [![Tropical Rainforest Wicked Child in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-rainforest-wicked-child.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-rainforest-wicked-child.webp) |
 
 **Shared terrain:** `ridges` (21..220); combined authored contribution `21..220` blocks relative to fluid height. `ridges` makes ridges whose slopes are cut by gullies.
 

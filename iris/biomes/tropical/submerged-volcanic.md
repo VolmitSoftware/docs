@@ -2,13 +2,19 @@
 title: "Tropical Submerged Volcanic — Sea Biome"
 description: "Paired Overworld and Underworld atlas entry for tropical/submerged-volcanic"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas, sea"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 
 `tropical/submerged-volcanic` is a direct sea root in the Overworld and Underworld packs. The packs preserve its spatial identity while changing materials, registered biome effects and ecology for their respective dimensions.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tropical Submerged Volcanic in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-submerged-volcanic.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-submerged-volcanic.webp) | [![Tropical Submerged Volcanic in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-submerged-volcanic.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tropical-submerged-volcanic.webp) |
+
+[![Below the surface of Tropical Submerged Volcanic in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-submerged-volcanic-under.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tropical-submerged-volcanic-under.webp)
 
 ## Selection role and weight
 

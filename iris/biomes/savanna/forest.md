@@ -2,12 +2,16 @@
 title: "Biome Atlas — Savanna Forest"
 description: "Iris biome atlas entry for savanna/forest in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `savanna/forest` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Savanna Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/savanna-forest.webp) | [![Savanna Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/savanna-forest.webp) |
 
 ## Selection and weighting
 

@@ -2,12 +2,16 @@
 title: "Biome Atlas — Tundra Autumn"
 description: "Iris biome atlas entry for tundra/autumn in Overworld and Underworld"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biome-atlas"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
 ---
 `tundra/autumn` is a directly selected land biome in the Overworld and Underworld packs. Overworld and Underworld use the same terrain with different materials, Minecraft biome identities, decorations, and ecology.
+
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Autumn in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-autumn.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-autumn.webp) | [![Tundra Autumn in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-autumn.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-autumn.webp) |
 
 ## Selection and weighting
 
@@ -125,6 +129,10 @@ Both packs place these [recipes](/iris/17-procedural-objects) under the same key
 This child-only biome is selected from `tundra/autumn`, not from a region list. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `8` slots (12.50%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Redwood Cliffs in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-redwood-extended-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-redwood-extended-cliffs.webp) | [![Tundra Redwood Cliffs in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-redwood-extended-cliffs.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-redwood-extended-cliffs.webp) |
+
 **Shared terrain:** `faults` (27..170); combined authored contribution `27..170` blocks relative to fluid height. `faults` makes level blocks shifted up and down along long straight breaks.
 
 - **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:fern`, `minecraft:large_fern`, `minecraft:short_grass`, `minecraft:leaf_litter`, `minecraft:sweet_berry_bush`.
@@ -135,6 +143,10 @@ In that immediate child choice it contributes `1` of `8` slots (12.50%); later c
 This child-only biome is selected from `tundra/autumn`, not from a region list. Its rarity is `1`.
 In that immediate child choice it contributes `3` of `8` slots (37.50%); later child hops are resolved separately.
 
+| Overworld | Underworld |
+|---|---|
+| [![Tundra Autumn in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-autumn-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-autumn-extended.webp) | [![Tundra Autumn in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-autumn-extended.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-autumn-extended.webp) |
+
 **Shared terrain:** `upland` (29..57); combined authored contribution `29..57` blocks relative to fluid height. `upland` makes broad level shelves with small bumps.
 
 - **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:coarse_dirt`, `minecraft:grass_block`, `minecraft:podzol`; 2 blocks: `minecraft:dirt`; 1 block: `minecraft:dirt`, `minecraft:stone`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:sweet_berry_bush`, `minecraft:short_grass`, `minecraft:large_fern`, `minecraft:cornflower`, `minecraft:lily_of_the_valley`.
@@ -144,6 +156,10 @@ In that immediate child choice it contributes `3` of `8` slots (37.50%); later c
 
 `tundra/amber-poplar-forest` is a child biome of `tundra/autumn`; no region lists it. Its Underworld name is **Sable Hyphae Forest**. Its rarity is `3`.
 In that immediate child choice it contributes `1` of `8` slots (12.50%); later child hops are resolved separately.
+
+| Overworld | Underworld |
+|---|---|
+| [![Amber Poplar Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-amber-poplar-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/overworld/tundra-amber-poplar-forest.webp) | [![Sable Hyphae Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-amber-poplar-forest.webp)](https://media.volmitsoftware.com/iris-assets/biomes/underworld/tundra-amber-poplar-forest.webp) |
 
 **Shared terrain:** `woodland` (19..41), `old-hills` (0..80); combined authored contribution `19..121` blocks relative to fluid height.
 

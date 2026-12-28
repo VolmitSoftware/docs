@@ -2,7 +2,7 @@
 title: "Frozen Biomes"
 description: "Navigation for the built-in frozen biomes across Overworld and Underworld"
 published: true
-date: 2026-12-25T12:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "iris, biomes, overworld, underworld, frozen"
 editor: markdown
 dateCreated: 2026-08-27T00:00:00.000Z
@@ -38,6 +38,30 @@ Both packs use matching compact crooked spires, drift boulders, shard fans, fros
 | [Vander](/iris/biomes/frozen/vander) | `frozen/vander` | Land | Frozen |
 
 Return to [44 - Biome Catalog](/iris/44-biome-catalog).
+
+## Pictures
+
+| Biome | Overworld | Underworld |
+|---|---|---|
+| [Fields / Cold Plains](/iris/biomes/frozen/fields/cold-plains) | ![Cold plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-cold-plains.webp) | ![Cold plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-cold-plains.webp) |
+| [Fields / Cold Spines](/iris/biomes/frozen/fields/cold-spines) | ![Cold Spines in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-cold-spines.webp) | ![Cold Spines in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-cold-spines.webp) |
+| [Fields / Hilly Plains](/iris/biomes/frozen/fields/hilly-plains) | ![Hilly Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-hilly-plains.webp) | ![Hilly Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-hilly-plains.webp) |
+| [Fields / Mountain Spruce Winter](/iris/biomes/frozen/fields/mountain-spruce-winter) | ![Mountain Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-mountain-spruce-winter.webp) | ![Mountain Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-mountain-spruce-winter.webp) |
+| [Fields / Mountain Spruce Winter Extended](/iris/biomes/frozen/fields/mountain-spruce-winter-extended) | ![Mountain Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-mountain-spruce-winter-extended.webp) | ![Mountain Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-mountain-spruce-winter-extended.webp) |
+| [Hills](/iris/biomes/frozen/hills) | ![Frozen Hills in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-hills.webp) | ![Frozen Hills in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-hills.webp) |
+| [Ice Spikes](/iris/biomes/frozen/ice-spikes) | ![Ice Spikes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-ice-spikes.webp) | ![Ice Spikes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-ice-spikes.webp) |
+| [Mountains / Extreem Ice Spikes](/iris/biomes/frozen/mountains/extreem-ice-spikes) | ![Glacial in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-mountains-extreem-ice-spikes.webp) | ![Glacial in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-mountains-extreem-ice-spikes.webp) |
+| [Mountains / Large Mountain](/iris/biomes/frozen/mountains/large-mountain) | ![Large Mountain in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-mountains-large-mountain.webp) | ![Large Mountain in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-mountains-large-mountain.webp) |
+| [Mountains / Mountian Alpha](/iris/biomes/frozen/mountains/mountian-alpha) | ![Mountain in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-mountains-mountian-alpha.webp) | ![Mountain in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-mountains-mountian-alpha.webp) |
+| [Pale Pines](/iris/biomes/frozen/pale-pines) | ![Pale Pines in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-pale-pines.webp) | ![Pale Pines in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-pale-pines.webp) |
+| [Pine Plains](/iris/biomes/frozen/pine-plains) | ![Frozen Pine Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-pine-plains.webp) | ![Frozen Pine Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-pine-plains.webp) |
+| [Pines](/iris/biomes/frozen/pines) | ![Frozen Pines in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-pines.webp) | ![Frozen Pines in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-pines.webp) |
+| [Plains](/iris/biomes/frozen/plains) | ![Frozen Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-plains.webp) | ![Frozen Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-plains.webp) |
+| [Sea / Ocean](/iris/biomes/frozen/sea/ocean) | ![Frozen Ocean in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-sea-ocean.webp) | ![Frozen Ocean in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-sea-ocean.webp) |
+| [Frozen Beach](/iris/biomes/shorelines) | ![Frozen Beach in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-shore-beach.webp) | ![Frozen Beach in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-shore-beach.webp) |
+| [Spruce Plains](/iris/biomes/frozen/spruce-plains) | ![Frozen Spruce Plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-spruce-plains.webp) | ![Frozen Spruce Plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-spruce-plains.webp) |
+| [Tundra Winter](/iris/biomes/frozen/tundra-winter) | ![Winter Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-tundra-winter.webp) | ![Winter Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-tundra-winter.webp) |
+| [Vander](/iris/biomes/frozen/vander) | ![Frozen Vander in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-vander.webp) | ![Frozen Vander in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-vander.webp) |
 
 ## 3D terrain coverage
 
