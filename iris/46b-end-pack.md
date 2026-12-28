@@ -21,15 +21,15 @@ The seed of the world picks one of three islands:
 | Maelstrom | Rings of obsidian and purpur run around the middle |
 | The Last Hour | A cracked clock face |
 
-![The three main islands from left to right: Galaxy with its arms, Maelstrom with its dark rings and The Last Hour with clock hands, each with six fangs in the middle and three towers beside it](https://media.volmitsoftware.com/iris-assets/structures/end-main-islands.webp)
+![The three main islands from left to right: Galaxy with its arms, Maelstrom with its dark rings and The Last Hour with clock hands, each with six pillars in the middle and three towers beside it](https://media.volmitsoftware.com/iris-assets/structures/end-main-islands.webp)
 
-Six obsidian fangs lean in over the exit portal, each with an end crystal at its tip. All six crystals heal the dragon, and four new crystals on the exit portal bring it back.
+Six obsidian pillars stand in a ring and lean in over the exit portal. Each one splits into three strands around its end crystal, and the strands close again above it. All six crystals heal the dragon, and four new crystals on the exit portal bring it back.
 
-![The fangs seen from the exit portal, and the places of two gateways: a floor with steps between the fingers of the hand and below the hovering pieces of the broken tower](https://media.volmitsoftware.com/iris-assets/structures/end-gates.webp)
+![The pillars seen from the exit portal, and the places of two gateways: a floor with steps between the fingers of the hand and below the hovering pieces of the broken tower](https://media.volmitsoftware.com/iris-assets/structures/end-gates.webp)
 
-Three broken towers float beside the island: a hand, a ribcage and a tower that has come apart. When you kill the dragon for the first time, an end gateway opens in each of them. Steps of stone lead up to it, and an ender pearl takes you across from the island. The seed picks one of three arrangements for the fangs and the towers.
+Three broken towers float beside the island: a hand, a ribcage and a tower that has come apart. When you kill the dragon for the first time, an end gateway opens in each of them. Steps of stone lead up to it, and an ender pearl takes you across from the island. The seed picks which tower stands where.
 
-The dragon flies through the fangs and towers without breaking them. The exit portal and the platform you arrive on work as in Minecraft.
+The dragon flies through the pillars and towers without breaking them. The exit portal and the platform you arrive on work as in Minecraft.
 
 ## The outer islands
 
