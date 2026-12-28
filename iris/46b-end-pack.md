@@ -7,7 +7,7 @@ tags: "iris, end, structures, biomes"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
-The End of Time is the built-in pack for the End. It has a main island for the dragon fight, ten biomes on the islands beyond it, and its own End cities, dungeons and landmarks. The pack generates none of Minecraft's End cities.
+The built-in End pack has a main island for the dragon fight, ten biomes on the islands beyond it, and its own End cities, dungeons and landmarks. The pack generates none of Minecraft's End cities.
 
 ![The Last Hour, one of the main islands: a round clock face with six dark pillars in its middle, under a purple sky](https://media.volmitsoftware.com/iris-assets/biomes/end.webp)
 
