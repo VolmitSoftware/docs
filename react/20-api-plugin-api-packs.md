@@ -2,7 +2,7 @@
 title: "API - Plugin API Packs"
 description: "Folder-backed community metric definitions for React"
 published: true
-date: 2026-09-30T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-28T00:00:00.000Z
@@ -58,10 +58,10 @@ Use `trusted = true` only for a pack you have reviewed. It allows source types w
 
 ## Manage packs in React Web
 
-Admins see **Plugins** > **API packs** on each server page. The list shows every installed pack with its state, its target plugin and how many of its metrics report. Files that failed to load are listed above it with the reason.
+**Plugins** > **API packs** needs the Admin role. The table lists each pack with its target plugin, version, state and the number of metrics that report, such as "2 of 3". Packs with a problem come first; a file that failed to load has its own row with the reason. The arrow beside a pack unfolds its metrics, each with its sampler id, whether it reports or why not, its source and its samples.
 
-- **New pack** opens an editor with a starting template. **Validate** checks the TOML, and **Install pack** validates again and saves it to the server's pack folder.
-- **Edit** opens an installed pack in the same editor; there the last button reads **Save**.
-- **Delete** asks before it removes the pack from that server.
-
-In Advanced mode the page also lists every pack metric with its sampler id and whether it is reporting, or why not.
+- **New pack** opens an editor with a starting template. Select a row to open an installed pack in the same editor.
+- **Check** has the server test the text and names the line of an error.
+- **Install pack** saves a new pack to the server's pack folder, and **Save** an installed one. The server checks the text again. With a changed `id` the button reads **Install as a second pack**, or **Replace** if another pack has that id; replacing asks first.
+- **...** has **Open a file**, **Save a copy**, **Discard** and **Delete**, which asks before it removes the pack from the server.
+- **Copy folder path** in the **...** menu of the table copies the server's pack folder.

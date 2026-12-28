@@ -2,7 +2,7 @@
 title: "Localization"
 description: "Server and React Web language settings"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -35,8 +35,8 @@ See [Languages](/languages) for the picker, permissions, the full locale list, f
 
 ## React Web locale selection
 
-**Select language** in the top bar's **...** menu switches React Web without reloading the page, and so does **Settings** > **General** > **Language**. The browser stores the choice under `reactor.locale`. On the first visit, it tries a supported browser language, then `REACTOR_LANGUAGE`, then `en_US`. This choice does not change the server setting.
+Choose the language of React Web under **Settings** > **This browser** > **Language**, or type its name into **Search**. The page switches without reloading. The browser stores the choice under `reactor.locale`. On the first visit, it tries a supported browser language, then `REACTOR_LANGUAGE`, then `en_US`. This choice does not change the server setting.
 
 `he_IL` uses right-to-left page direction. Commands, pairing links, and technical values remain left-to-right.
 
-Complete browser catalogs live at `react-web/web/languages/<locale>.json`. The optional `reactor-language.json` overlay applies only to `REACTOR_LANGUAGE`. React Web validates a catalog before switching and keeps the previous language if loading fails.
+The texts live in the React repository under `react-web/languages/<locale>/`, in one JSON file for each area: `shared`, `servers`, `watch`, `code` and `operate`. If you host React Web yourself, put your own texts in `reactor-language.json` beside the page. They apply only to the language that `REACTOR_LANGUAGE` names. React Web validates a catalog before switching and keeps the previous language if loading fails.

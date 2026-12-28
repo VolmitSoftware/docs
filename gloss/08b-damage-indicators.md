@@ -2,7 +2,7 @@
 title: "Damage Indicators"
 description: "Show damage and healing numbers beside entities"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -148,7 +148,7 @@ Paper-derived servers provide the exact `event.critical` value. Spigot sets `eve
 <video src="https://media.volmitsoftware.com/gloss-assets/demos/damage-indicators-editor.webm" aria-label="Damage indicator authoring, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-The indicator stage previews damage, healing, criticals, motion, scale and fading against a rigged target. Check the final look in Minecraft. Browser text and camera rendering differ from the client.
+The stage shows a mob and the numbers that fly off it. Press the mob to hit it, or press it with the right button to heal it; fast presses join or drop numbers by the limits of the document. **Sample** has the amount and **Critical hit**. The time line stops a number at any tick, and **New roll** throws the random values again. In **Orbit**, the path, the offset and both scales have handles. See [Previews](/gloss/18-web-editor#previews).
 
 ## Commands and permissions
 

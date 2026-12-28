@@ -2,7 +2,7 @@
 title: "Animus: Overview"
 description: "What Animus is, how its NPCs work, and where each topic is documented"
 published: true
-date: 2026-11-15T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, npc, overview"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -70,7 +70,7 @@ Other plugins use Animus through its own API: a Bukkit plugin gets an NPC servic
 | [Tutorial: first NPC](/animus/22-tutorial-first-npc) | Make, find, dress and sort NPCs with the Animus menu |
 | [Tutorial: movement](/animus/23-tutorial-movement) | Routes, recordings, mounts and NPCs players can ride, in game |
 | [Tutorial: conversations, shops and combat](/animus/24-tutorial-interaction) | Behaviors, conversations, shops, holograms, GUIs, combat and health |
-| [Tutorial: web editor](/animus/25-tutorial-web-editor) | Pairing, editing, applying and undoing in the browser |
+| [Tutorial: web editor](/animus/25-tutorial-web-editor) | Pairing, editing, trying out, applying and undoing in the browser |
 | [Installation and compatibility](/animus/01-installation-compatibility) | Requirements, supported versions, file layout and platform differences |
 | [Commands and permissions](/animus/02-commands-permissions) | Every `/animus` command and permission node |
 | [Configuration](/animus/03-configuration) | Every `config.toml` setting and live apply |
@@ -88,7 +88,8 @@ Other plugins use Animus through its own API: a Bukkit plugin gets an NPC servic
 | [Combat](/animus/08-combat) | The combat module, targets, guards and protection |
 | [Building](/animus/09-building) | NPCs that build schematics |
 | [In-game menu](/animus/21-in-game-toolkit) | The Animus menu and the wand: changing NPCs in game with `/animus gui` |
-| [Web editor](/animus/14-web-editor) | Pairing the web editor and what it edits |
+| [Web editor](/animus/14-web-editor) | Pairing the web editor, what it edits, and trying it out in the browser |
+| [Connect an assistant (MCP)](/animus/40-mcp) | Letting a program on your computer read and edit the open workspace |
 | [Shops](/animus/10-shops) | Shops, trades, stock and the dtlTraders importer |
 | [Quests](/animus/38-quests) | Animus quests: givers, stages, objectives, rewards and the journal |
 | [GUIs, holograms and menus](/animus/11-guis-holograms-menus) | Chest GUIs, holograms and holographic menus in Gloss formats |

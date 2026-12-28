@@ -2,7 +2,7 @@
 title: "Animus: GUIs, Holograms and Menus"
 description: "Chest GUIs, holograms, holographic menus and text animations in the Gloss formats"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, gui, holograms, menus, gloss"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -21,7 +21,7 @@ Animus opens chest windows, shows holograms and opens holographic menus from JSO
 
 Files live in `plugins/Animus/gui/inventories/` (`config/animus/gui/inventories/` on mod servers). A file at `town/menu.json` has the id `town:menu`. Files must be in a namespace folder.
 
-To start one in game, `/animus gui create town:board rows=4 title="&8Notice board"` writes an empty chest window of that size and reloads the GUIs. Fill it in the file or the [web editor](/animus/14-web-editor#gui-editors), and put it on NPCs with **GUIs** on an NPC's screen in the [Animus menu](/animus/21-in-game-toolkit#guis-and-holograms), in Advanced mode.
+To start one in game, `/animus gui create town:board rows=4 title="&8Notice board"` writes an empty chest window of that size and reloads the GUIs. Fill it in the file or the [web editor](/animus/14-web-editor#gui-editors), where **Play** runs its clicks, and put it on NPCs with **GUIs** on an NPC's screen in the [Animus menu](/animus/21-in-game-toolkit#guis-and-holograms), in Advanced mode.
 
 ```json
 {
@@ -127,7 +127,7 @@ A window closes when the player logs out, dies, changes world or respawns, telep
 
 A hologram file in `gui/holograms/<namespace>/` is a Gloss hologram. Animus shows it to every player within `viewDistance` of its anchor, drawn with display entities that exist only in that player's client. No entity is created on the server, and each player can see a different page, variant or text.
 
-To make one where you stand, run `/animus hologram create town:welcome text="&6Welcome to town"`. It writes a hologram with that one line, anchored 1.5 blocks above your feet and facing your way, and shows it at once. Add lines, pages and actions in the file or the web editor afterwards.
+To make one where you stand, run `/animus hologram create town:welcome text="&6Welcome to town"`. It writes a hologram with that one line, anchored 1.5 blocks above your feet and facing your way, and shows it at once. Add lines, pages and actions in the file or the [web editor](/animus/14-web-editor#gui-editors) afterwards. The editor draws the hologram in 3D, and its clicks and pages work there.
 
 In game, **Hologram** on an NPC's screen in the [Animus menu](/animus/21-in-game-toolkit#hologram) edits the NPC's own text lines and picks a saved hologram to show above it, at the height you set. **Holograms** in the menu's library lists the hologram files.
 
@@ -160,7 +160,7 @@ In game, **Hologram** on an NPC's screen in the [Animus menu](/animus/21-in-game
 
 A menu file in `gui/menus/<namespace>/` is a Gloss menu. A file at `lobby/main.json` has the id `lobby:main`. It opens in front of the player. The menu's `offset` is measured from the player's feet, with x to their right, y up and z the way they face. Each component's `offset` is measured from that center.
 
-Open a menu with `/animus gui menu <id> [player=]`, with `animus:open-gui` and `"kind": "menu"`, with an [NPC binding](#npc-bindings), or with `navigate` from another menu.
+Open a menu with `/animus gui menu <id> [player=]`, with `animus:open-gui` and `"kind": "menu"`, with an [NPC binding](#npc-bindings), or with `navigate` from another menu. The [web editor](/animus/14-web-editor#gui-editors) opens it in 3D as the player sees it, and **Walk away** there shows when it closes or follows.
 
 ```json
 {
@@ -234,4 +234,4 @@ Without Gloss on the same server, move the files yourself. `gui export file` wri
 
 Both imports rewrite Gloss's PlaceholderAPI calls into placeholders. A `{{ }}` hole that holds only `papi('vault_prefix')`, `papi('vault_prefix', 'Member')`, `papiNumber('player_ping', 0)` or `papi('viewer', 'player_name', '')` becomes `%vault_prefix%`, `%player_ping%` or `%player_name%`, and the import lists how many calls it rewrote in each file. The fallback is dropped: when PlaceholderAPI has no value, the placeholder shows as written. A call inside a larger expression, such as `{{ papiNumber('player_ping') < 80 ? '&a' : '&c' }}`, or for the `sender` or `subject` role, is not rewritten, and the file is refused with `unknown function 'papi'`. Write that hole without `papi` and import it again.
 
-The web editor's **Export Gloss bundle** writes each file's Animus id as its Gloss title, so the same bundle imports back to the same ids in the editor. `import gloss file` and `import gloss live` map ids from the Gloss id alone: `town:menu` leaves as `town.menu` and returns as `gloss:town-menu`.
+The web editor's **Export Gloss bundle**, in the workspace menu, writes each file's Animus id as its Gloss title, so the same bundle imports back to the same ids in the editor. `import gloss file` and `import gloss live` map ids from the Gloss id alone: `town:menu` leaves as `town.menu` and returns as `gloss:town-menu`.

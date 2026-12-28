@@ -2,7 +2,7 @@
 title: "Animus: Trait Groups"
 description: "Shared settings that many NPCs take from one file, with merge rules, commands and the Citizens import option"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, npcs, groups, definitions, citizens"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -58,7 +58,7 @@ An NPC lists 1-16 group ids, without repeats. Each must name an existing group f
 The definition an NPC runs with, its effective definition, is built from its groups in list order, then its own fields:
 
 - Objects merge key by key, at every depth. An NPC that sets `"modules": {"animus:look-close": {"range": 6}}` changes only `range` and keeps the rest of the group's look-close settings.
-- `attributes` merge attribute by attribute, and `minecraft:scale` counts as `scale`, so a group may set `scale` and an NPC change only `movement_speed`. The web editor's effective view names the source of each attribute.
+- `attributes` merge attribute by attribute, and `minecraft:scale` counts as `scale`, so a group may set `scale` and an NPC change only `movement_speed`. In the web editor, **From trait groups** on an NPC names the group each value comes from.
 - `behaviors` and `tags` append in order, without duplicates.
 - Every other array and every plain value replaces. Later groups win over earlier ones, and the NPC wins over every group.
 - A `skins` pool sets the NPC's `skin`, unless the NPC sets `skin` itself.
@@ -120,7 +120,7 @@ After conversion, every set of two or more NPCs whose `modules` (apart from `cit
 <video src="https://media.volmitsoftware.com/animus-assets/tutorial/editor/04-trait-groups-editor.webm" aria-label="Creating a trait group and assigning it to three NPCs" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-The [web editor](/animus/14-web-editor) edits group files in the same sections as an NPC, with the same checks as a saved file. An NPC's **What it takes** list, under Trait groups on Basics in Advanced, shows its effective definition with the source of each value, and in Advanced the NPC list adds picked NPCs to a group or takes them out as one change (filter by a folder or a tag and select all to reach those). An NPC saved from the editor with a missing group is refused.
+The [web editor](/animus/14-web-editor#trait-groups) edits group files in the same tabs as an NPC, with the same checks as a saved file. On an NPC, **From trait groups** under **Trait groups and tags** on Basics lists what it gets and from which group, and **Effective values** on the More tab shows the merged definition. With several NPCs picked in the list, **Trait groups** adds them to a group or takes them out as one change; filter by a folder or a tag and press Ctrl+A to reach those. An NPC saved from the editor with a missing group is refused.
 
 ## In game
 

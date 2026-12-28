@@ -2,7 +2,7 @@
 title: "Animus: Shops"
 description: "Shops that sell, buy and trade, chest shops, player shops, money, and importing from dtlTraders"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, shops, trading, economy, vault, dtltraders"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -194,7 +194,7 @@ Only the hotbar and the three storage rows are used; armor, the offhand and the 
 
 ## Chest shops
 
-A shop with `owner` and `containers` is a chest shop: its stock is whatever is in those chests, barrels or other container blocks, and its earnings go into them. It trades items for items only, so its entries are `trade` or `static`, with no money price, no levels, no `stock` field and no `commands`. Players make these shops themselves in game; see [player shops](#player-shops). In the [web editor](/animus/14-web-editor#gui-editors), **New shop** with **Chest shop** makes one: pick its owner by name, its kind and the chest's world and position.
+A shop with `owner` and `containers` is a chest shop: its stock is whatever is in those chests, barrels or other container blocks, and its earnings go into them. It trades items for items only, so its entries are `trade` or `static`, with no money price, no levels, no `stock` field and no `commands`. Players make these shops themselves in game; see [player shops](#player-shops). In the [web editor](/animus/14-web-editor#gui-editors), a new shop that starts from **Chest shop** is one: pick its owner by name, its kind and the chest's world and position.
 
 A trade runs only when every container is in a loaded chunk on the buyer's thread, still holds an inventory, and protection lets the owner open it; otherwise the buyer sees `containerUnavailable` with the reason. A container that is gone, or that protection no longer lets the owner open, also closes the shop with that reason in `closed`. On Bukkit the protection check is WorldGuard's `build` and `chest-access` rules for the owner, online or not. Without WorldGuard every container can be used, and if WorldGuard is installed but disabled or cannot be used, chest shops stay closed. Two listed halves of one double chest count once. Chest shops refuse on mod servers, which do not open containers. Shopkeepers player shops import as chest shops; see [migrating from Citizens](/animus/13-migrating-from-citizens#shopkeepers).
 
@@ -361,4 +361,4 @@ Imported shops with commands need `commandNamespaces = ["dtltraders"]` under `[b
 - Limit windows run per player in real time instead of on one server-uptime clock.
 - Right click buys the listed amount instead of asking for a typed amount.
 - Shops are edited as files or in the [web editor](/animus/14-web-editor). In game, `/animus shop stock` and **Add held item** in the Animus menu add offers from held items, and **Offers** removes them; an offer's price and limits change in the file or the web editor.
-- The [web editor](/animus/14-web-editor#gui-editors) removes the fields an entry's new type cannot use when you change its type. It also shows the notes `/animus shop problems` gives for the window style, at the offer they are about.
+- The [web editor](/animus/14-web-editor#gui-editors) removes the fields an entry's new type cannot use when you change its type. It also shows the notes `/animus shop problems` gives for the window style, at the offer they are about. With **Play** on, you buy and sell in its preview as a player would.

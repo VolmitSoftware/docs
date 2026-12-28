@@ -2,7 +2,7 @@
 title: "Features - Governors & Mechanics"
 description: "Activation, view distance, hopper, redstone, farm, pathfinding, and incident controls"
 published: true
-date: 2026-11-05T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ Pressure-aware governors and world mechanics cover activation ranges, view range
 
 Most governors engage only after sustained tick or incident thresholds. They release through configured hysteresis.
 
-In React Web, open **Tuning** > **Features** in Advanced mode and pick **Governors** in the category filter to list and switch the governors together. Simple mode lists the features by category instead.
+In React Web, open [Tuning](/react/01-installation-configuration#tuning) > **Features and tweaks** and choose **Governors** in the filter to list them. The **...** menu switches all that are shown.
 
 ### `activation-range-governor`
 

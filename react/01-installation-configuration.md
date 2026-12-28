@@ -2,7 +2,7 @@
 title: "Installation & Configuration"
 description: "Install React, configure automatic reloads, connect React Web, and uninstall React"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -25,7 +25,7 @@ Install the selected distribution jar as the only React jar. Each build automati
 1. Put the CraftBukkit jar in `plugins/` for a Bukkit server or proxy. Put a loader-specific jar in `mods/` for a modded server or client.
 2. Start the server once. React initializes its command system and creates the default configuration files.
 3. Grant `react.use` for monitoring or `react.admin` for delegated administration. Server operators and the console already have administrative access.
-4. To connect [React Web](https://react.volmitsoftware.com/) to a remote host, [set up HTTPS or a relay](#connecting-the-server) before pairing.
+4. To connect [React Web](https://react.volmitsoftware.com/), run `/react web pair` and [open the link](#pairing). No port has to be opened: the page reaches the server through [the relay](#the-relay) or its [own address](#the-direct-way).
 
 PlaceholderAPI and the other Volmit plugins are optional.
 
@@ -52,6 +52,7 @@ If you previously delegated `react.use`, review existing pairings with `/react w
 | `languages/.upstream/` | Pristine repository copies and check state React uses to merge translation updates; managed by React, not for editing |
 | `languages/language-preferences.properties` | Per-player locale choices |
 | `history/` | Saved metric history |
+| `snapshots/` | Saved profiles and heatmaps |
 
 ## Global settings
 
@@ -125,15 +126,7 @@ Set `instrumentation = "ALWAYS"` to record continuous plugin-cost history, inclu
 
 ## React Web
 
-The sidebar lists the open server's pages in three groups: **Monitor** (Overview, Performance, Activity, Map, Incidents), **Operate** (Console, Actions) and **Configure** (Tuning, Plugins). Below them, **Home**, **Servers**, **Alerts** and **Settings** cover every paired server. The switcher at the top of the sidebar picks a server, **All servers** or **Pair a server**. On a phone the sidebar opens from the menu button in the top bar.
-
-React Web opens on **Home**. It leads with **Continue**, where each paired server shows its state (**Online**, **Checking**, **Not reachable** or **Pairing ended**), players, TPS, and incidents. **Open** goes to the server's Overview. The **...** menu includes **Forget server**. When a server loses its live connection, its row says **Checking** and dims the last available values. An unanswered check changes its state to **Not reachable**. After a restart, the earlier values stay dimmed until the server measures TPS again. The pairing form includes the command, a **Pairing link** field, and connection setup help.
-
-A server's state reads the same everywhere: **Online**, **Checking** or **Not reachable** for the connection (beside each page title, in the server switcher and on Home), and **Healthy**, **Warning** or **Critical** for how it runs.
-
-The **...** menu in the top bar switches between light and dark, between Simple and Advanced, and the language; the browser remembers each choice. Simple shows what most owners need: **Performance** shows TPS and tick time, and memory in use of the heap's maximum; under **Tuning** the features and the tweaks come grouped by category, each group closed until opened or matched by the search, and **Worlds** lists each world and its state; **Settings** > **Alerts** holds the TPS and tick time thresholds. Advanced adds the **Metrics** page, the internals and events tabs of **Performance** with the collector and spike readings, the tick time percentiles, the view fields on the **Map**, the flat feature and tweak lists with each item's settings under **Tuning**, each world's tick budgets, and every alert threshold. Simple keeps the values it does not show. Interface motion follows your operating system's reduced-motion preference.
-
-A server's **Overview** answers whether it is healthy. Its first line says **Healthy**, **Warning** or **Critical** and names the readings past their thresholds (the thresholds under **Settings** > **Alerts**); then come TPS, tick time, players and memory (of the heap's maximum), the incident score with the open alerts beside the tick time chart, and a few quick actions. Every page, tile and table uses these same thresholds and the same states (Healthy, Warning, Critical, and Not reachable for a server that does not answer). When a server's pairing ends, its pages keep only their title and say since when there is no data. Charts start their scale at zero, or keep a minimum span when the values sit far from zero, so a small wobble does not look like a climb; a reading that does not move shows its value instead of a flat line. Tab to a chart and use the arrow keys to read each sample. The charts on **Overview** and **Performance** switch between **Live**, **1h**, **6h** and **24h**; see [Samplers & Metrics](/react/10-samplers-metrics).
+[React Web](https://react.volmitsoftware.com/) shows and controls your servers from a browser. It opens on **Pair a server** while no server is saved, on **Now** with one server, and on the **Servers** table with several. The paired servers, their names and tags, the alert limits and the settings stay in the browser.
 
 ### Pairing
 
@@ -145,19 +138,34 @@ Pairing gives one browser a token for one server. Run on the server, in game or 
 
 In game the reply is one line, "Link ready. Open it within 10 minutes", with **[Open React Web]**, which opens the link, **[Copy]**, which copies it, and **[Revoke]**, which puts the revoke command in your chat box; revoking before the link is opened cancels it. The console prints the link itself and a second line with the scopes, lifetime and token id. Open the link within 10 minutes; it works once. React Web's own console never shows the link's code. If a browser cannot use the link (its address is not in `allowedOrigins`, or the link expired), the player who made the link gets a chat line saying so and the server log says it once.
 
-The link opens one card with the server's name (`serverName` in `web.toml`, else the first line of the MOTD, else the server folder name), "Link works until HH:MM, once." and what React Web may do there, with the link's role. **Browser name** is how `/react web tokens` lists this browser. **Remember this browser** is on by default: every tab of this browser stays paired until the pairing ends or you **Forget server**. Turn it off on a shared computer; the pairing then ends with the tab. **Pair** exchanges the link for a token, and **Cancel** leaves without pairing. In Advanced, **Details** shows the fingerprint (check it matches `/react web status`), the direct and relay addresses and the link name. React Web removes the link's code from the address bar once it has read it. A link can also be pasted into **Pairing link** on the start page, or into the dialog that **Pair a server** opens.
+The link opens **Pair** with the name of the server (`serverName` in `web.toml`, else the first line of the MOTD, else the server folder name):
+
+| Field | Meaning |
+|---|---|
+| **Allows** | What React Web may do on this server with the link |
+| **Link** | Until when the link works |
+| **Remember this browser** | On by default: every tab of this browser stays paired. Turn it off on a shared computer; the pairing then ends with the tab |
+| **Details** | The **Fingerprint**, which must match `/react web status`, the **Direct** and **Relay** addresses, the **Browser name**, which `/react web tokens` shows, and the **Link name** |
+
+**Pair** exchanges the link for a token and opens the server's **Now** page. **Cancel** returns to the link field. React Web removes the link's code from the address bar once it has read it.
+
+To use a link that you copied, select **+** beside **Servers** and paste the whole link into **Pairing link** on **Pair a server**.
 
 A pairing lasts as long as it is used: it ends after `tokenDays` (7 days) without use, or the `expires=` time without use. Each request and each open live view counts as use. Tokens, the server identity and its fingerprint survive restarts; a link not opened yet does not.
 
-When pairing fails, the card says what happened in one sentence and the next step:
+When pairing fails, the form says what happened and what to do next:
 
-- The link was already used, expired, was revoked or is not a pairing link: run `/react web pair` again and paste the new link into **New link**.
-- The server does not accept React Web's address: add the page's origin to `allowedOrigins` in `plugins/React/web.toml`, then press **Pair** again.
-- The server did not answer: check that it is running, then press **Pair** again.
-- A remote plain-HTTP address needs an [HTTPS reverse proxy or secure relay](#connecting-the-server). If the browser blocked access to a local address, allow local network access for the site, then press **Pair** again.
-- A different server answered (run pair again on the server you want), or the server is busy (wait a few seconds).
+| Message | Next step |
+|---|---|
+| "This link was already used.", "This link expired.", "This link was revoked." or "The server does not know this link." | Run `/react web pair` again and use the new link |
+| "This is not a pairing link." | Copy the whole link from the console or chat |
+| "A different server answered." | Run `/react web pair` on the server you want and use that link |
+| "The server does not accept this page's address." | Add the address that the form shows to `allowedOrigins` in `plugins/React/web.toml`, then select **Pair** |
+| "The server did not answer." | Check that the server and React are running, then select **Pair** |
+| "The browser blocked the connection to your server." | Allow local network access if the browser asks. If the link has only a plain `http://` address, turn on [the relay](#the-relay) or set up an [HTTPS address](#the-direct-way), then make a new link |
+| "The server is busy." | Wait a few seconds, then select **Pair** |
 
-When the pairing is three days or less from its end, its row on Home says "Pairing ends in n days unless used.", counted to the nearest day, and in hours (`h`) on its last day. When the server revokes the token or it expires, the server's pages and its row on Home say "Pairing ended." with a **New link** field and **Pair**; the new link pairs the same entry again, keeping its name and tags. Pairing a server that is already listed works the same way: each server is listed once.
+When three days or less remain and the server is not connected, a line under the toolbar says when the pairing ends. A server whose pairing ended has a lock in the side column, and each of its pages shows the pairing form with the command to run, which has the role that the pairing had. The new link pairs the same entry and keeps its name and tags. Pairing a server that is already listed works the same way: each server is listed once.
 
 | Option | Default | Meaning |
 |---|---|---|
@@ -172,25 +180,58 @@ Treat an admin pairing like console access. See [commands](/react/02-commands-pe
 
 | Command | Effect |
 |---|---|
-| `/react web status` | State, listener address, relay, tokens, open links and sockets, then the fingerprint |
+| `/react web status` | State, listener address, relay, tokens, open links and sockets, then the fingerprint. `relay waits for the first pairing` means that the server has not contacted the relay |
 | `/react web tokens` | Each token's id, label, role or scopes, expiry, last use, the browser it paired from and its open sockets |
 | `/react web revoke <token>` | Revoke a token, or `all`. Its live views close at once and its next request is refused. A link not opened yet is cancelled the same way |
 
-**Forget server**, in a server's **...** menu on Home, asks before it removes the server and its token from this browser. The server keeps the token until it is revoked or expires; the question names the `/react web revoke` command that ends it sooner.
+To remove a server from this browser, select **Edit** beside it in the side column, then **Forget server**. React Web removes the server and its token at once and shows a notice with **Undo** for ten seconds. Forgetting a proxy also forgets the servers behind it.
+
+When the notice has gone, the pairing ends on the server too. If the server does not answer then, or if you close the page while the notice shows, the server keeps the pairing until it ends by itself without use. To end it sooner, run `/react web tokens` and `/react web revoke <token>`.
 
 ### Connecting the server
 
-React Web reaches a server in one of two ways, and a pairing link carries each one that is on. React Web uses the direct listener when it answers, else the relay, and switches when one drops. After the direct listener drops, React Web tries it again after 1, 2 and then every 5 seconds for a minute, then every 15 seconds, and moves back to it as soon as it answers. After a server restart, an open page is live again within a quarter of a second of the server answering.
+React Web reaches a server in two ways: through the relay, which is on by default, and at an address of the server's own. A pairing link carries the ways that are set up. React Web tries them at the same time and uses the first one that proves to be the paired server. When a connection drops, it takes the other one. When the server or the relay restarts, an open page connects again by itself.
 
-**Direct listener.** On a fresh install, the server listens on `127.0.0.1:9696`. For a remote connection from hosted React Web, put a TLS reverse proxy in front of the listener and set `advertisedUrl` to the proxy's public `https://` address. If the proxy or network peer runs on another host, bind React to a private interface it can reach. Only pages from `allowedOrigins` may use the listener. The hosted React Web origin is allowed by default. A page from another origin is refused, and React Web names the setting to change.
+A browser keeps the addresses from the link it paired with. After you change `advertisedUrl` or the relay's `url`, pair it again.
 
-**Relay.** The server opens an outbound connection to a relay, so no port has to be opened and it works behind NAT. Set `relayEnabled = true` and `relayUrl` to a relay you run (`react-web/relay` in the React repository). The connection opens at the first `/react web pair`, not before, so a server nobody paired makes no outbound connection; after that it opens at every start while a pairing exists, and `/react web status` shows `relay waits for the first pairing` until then. When the relay restarts, the server is back on it within a quarter of a second of the relay coming up, for outages up to about 45 seconds. The server signs a random challenge from React Web with its key, so React Web can check that the relay reached the server it paired with. The relay operator can still read the requests it forwards.
+#### The relay
+
+The server connects out to the relay, and the page connects to the same relay. This works behind NAT and on hosts that allow no inbound ports. The server first contacts the relay at the first `/react web pair`, then at every start while a browser is paired. A server that nobody pairs never contacts it.
+
+```toml
+[relay]
+enabled = true
+url = "wss://gloss-relay-437930007071.us-central1.run.app/react"
+```
+
+VolmitSoftware runs this relay on Google Cloud, for React Web and for the editors of Gloss, Animus and Iris.
+
+- **What it can read.** The encrypted connection ends at the relay, so whoever runs it can read what passes through: metrics, console lines, settings, commands and the token of the browser.
+- **What it keeps.** The relay stores no messages and no tokens, and its own log holds only counts and reasons. Google Cloud logs the addresses that connect.
+- **What it cannot do.** It cannot pose as a server that is not connected to it. Before React Web sends the link's code or a token through the relay, the server signs a random challenge with its key, and React Web checks the signature against the key in the link.
+- **Limits.** An open page uses one connection for each paired server that it reaches through the relay. The relay accepts 256 of them from one internet address.
+
+To keep the traffic away from this relay, set `enabled = false` and use the direct way, or run the relay yourself. Its program and instructions are in [`editor-relay` in the VolmLib repository](https://github.com/VolmitSoftware/VolmLib/tree/master/editor-relay). Set `url` to its `wss://` address with `/react` at the end, such as `wss://relay.example.net/react`.
+
+#### The direct way
+
+The server listens on `127.0.0.1:9696`, which only a browser on the same computer reaches. For other browsers, put a reverse proxy with HTTPS in front of the listener and set `advertisedUrl` to its public `https://` address. If the proxy runs on another host, set `listenAddress` to a private address that it can reach.
+
+While the relay is on, a link carries the direct address in two cases: `advertisedUrl` is set, or the player who runs the command plays on the server's own computer. With the relay off, every link carries it.
+
+Only pages from `allowedOrigins` may use the listener. The hosted React Web is allowed by default. A page from another origin is refused, and React Web names the setting to change. Requests through the relay do not need an entry; the relay has its own list of pages.
+
+#### Servers behind a proxy
+
+Pair React Web with a Velocity or BungeeCord proxy that runs React, and the servers behind it appear under it without a pairing of their own. Run `/react network join` in the proxy's console and copy the `networkProxyUrl` and `networkSecret` it prints into `web.toml` on each backend. The proxy must reach each backend's listener.
+
+### Web settings
 
 `web.toml` applies when it is saved. Existing live connections close during reconfiguration and clients reconnect; tokens and the server identity are kept. Invalid input or a failed reconfiguration restores the previous working configuration and reports the failure in the server console.
 
 | Key | Default | Purpose |
 |---|---:|---|
-| `listenerEnabled` | `true` | Enable direct HTTP and WebSocket access |
+| `listenerEnabled` | `true` | Run the web listener. Pairing and the relay need it too |
 | `listenAddress` | `127.0.0.1` | Interface for the HTTP listener. Use a specific private address when a trusted peer on another host needs access |
 | `port` | `9696` | Preferred port |
 | `advertisedUrl` | empty | Public direct address a pairing link carries |
@@ -199,14 +240,108 @@ React Web reaches a server in one of two ways, and a pairing link carries each o
 | `serverName` | empty | Name React Web shows; empty uses the MOTD, else the server folder name |
 | `tokenDays` | `7` | Days a pairing lasts without use |
 | `requireTokenForReads` | `true` | Require authentication for read endpoints |
-| `relayEnabled` | `false` | Also connect out to a relay |
-| `relayUrl` | empty | Relay `wss://` URL |
+| `networkProxyUrl` | empty | On a backend: the React address of its proxy |
+| `networkSecret` | empty | The key shared by the proxy and its backends. React on the proxy writes one at its first start |
+| `networkServerName` | empty | On a backend: its name in the proxy's server list; empty finds it by its game port |
+| `profilerIntervalMs` | `10` | Time between [profiler](/react/10-samplers-metrics#profiler) samples when a start names none; 1–1000 ms |
+| `profilerMaxSeconds` | `600` | Seconds before the profiler stops itself when a start names no limit; 1–3600 |
+| `snapshotRetention` | `50` | Profile and heatmap snapshots kept, 1–1000. A new one past the limit deletes the oldest |
 
-React's direct listener is HTTP only. An older `web.toml` with `corsOrigins` moves its entries to `allowedOrigins` once; entries it does not accept are dropped and logged. Pairings made with the old pasted codes no longer work: React removes them at the first start and logs it. React Web lists such a server as **Pairing ended** with a **New link** field, and each browser pairs again.
+The table `[relay]` in the same file:
 
-**Servers** shows how many servers are healthy, the worst TPS and tick time, the players online, the servers that need attention (any server that is not Healthy; the list is there only when one is), and a table of every server with its state, players, TPS and open alerts (Advanced adds each token's role and transport). Its **Compare** tab ranks one metric across servers, best first; for tick time, memory, incident score, GC time and ping the lowest value ranks first, and servers that read the same share a rank. **Alerts** lists the open alerts of every server, with filters for severity and server; a row opens that server's Incidents page.
+| Key | Default | Purpose |
+|---|---|---|
+| `enabled` | `true` | Connect to [the relay](#the-relay) and name it in pairing links |
+| `url` | the relay of VolmitSoftware, shown above | Address of the relay: `wss://`, without `/agent` at the end |
 
-**Settings** has three tabs: **General** (theme, language, Simple or Advanced), **Servers** (names and tags under **Edit**, **Remove** in each row's **...** menu, and in Advanced mode each token's role as the server reports it, with what it allows behind its (i), plus import, export and Remove all) and **Alerts** (the thresholds at which alerts open). Everything there is kept in the browser.
+React's direct listener is HTTP only.
+
+### Finding your way
+
+The side column lists the paired servers. Each row shows the server's state, its last minutes of tick time and its TPS; a proxy shows its players and has the servers behind it below. Below the list are the pages of the selected server:
+
+| Group | Pages |
+|---|---|
+| **Monitor** | [Now](#now), [Metrics](/react/10-samplers-metrics#metrics-in-react-web), [Map](/react/05-features-maps-overlays#map-in-react-web), [Profiler](/react/10-samplers-metrics#profiler) |
+| **Operate** | [Console](/react/09-actions-catalog#console-and-actions-in-react-web), [Plugins](/react/10-samplers-metrics#plugin-cost) (**Mods** on a mod server), [Tuning](#tuning) |
+
+**Map**, **Plugins** and **Tuning** are disabled on a proxy. On a phone the side column opens with the button at the start of the toolbar.
+
+**Search** in the toolbar (`Ctrl+K`; on a Mac, use `Cmd` for `Ctrl` in every shortcut) finds servers, pages, metrics, features, tweaks, actions, plugins and settings. Type two block coordinates, such as `120 -340`, to open that place on the map. `F1` lists all keyboard shortcuts.
+
+The panel on the right shows the details of what you select. `Ctrl+J` or the last button of the page header hides it.
+
+A line under the toolbar reports critical alerts, servers that do not answer, ended pairings and unsaved changes, each with a button that leads to it.
+
+A control that your role does not allow is disabled and names the role it needs. The footer shows your role on the server and the connection. **In use** in the server's details says whether it is direct or goes through the relay.
+
+| Connection | Meaning |
+|---|---|
+| **Online** | The server answers |
+| **Checking** | React Web waits for an answer |
+| **Not reachable** | The server does not answer. Its last values stay, dimmed. **Try now** asks at once |
+| **Pairing ended** | The token expired or was revoked. Pair again |
+| **Another server answered** | A different server uses the saved address. It gets no token |
+
+### Now
+
+**Now** says whether the server runs well and what to do if it does not. Its header reads **Healthy**, or **Warning** or **Critical** with the time it has lasted. The next row has TPS, tick time, players and heap in use; select one to open it in **Metrics**.
+
+- **Problems** lists the values past their [alert limit](#settings) and the server's open [incidents](/react/12-incident-mode-playbooks#structured-incident-history), critical ones first.
+- **Tick time** draws the chart with P50, P95, P99 and its limit, and marks each incident.
+- **Earlier** lists resolved incidents and acknowledged alerts.
+
+Select a problem to see its last hour, **Cause**, **Where**, **What to do**, **What React did** and **Evidence** in the panel, as far as the server knows them. **Show on map** opens the chunk. The actions under **What to do** fit the problem; one marked **Destructive** needs the Admin role and asks before it runs.
+
+**Acknowledge** (`A`) takes an alert off the list. It returns when the value recovers and goes past its limit again. While no problem is selected, the panel shows the incident score with its contributing factors. **Copy a report** in the **...** menu copies the state, the values and the problems as text.
+
+On a proxy, **Now** lists the servers behind it with their state, version, address, loader, platform, last contact, players, latency, TPS, tick time and heap in use.
+
+### Tuning
+
+**Tuning** changes React on the selected server.
+
+- **Features and tweaks** lists every feature and tweak by category. **On** and **Off** act at once and can be undone. The filter shows only features, tweaks, governors, what is on, what is off, or what you changed in this visit, and the **...** menu turns everything shown on or off. Open a row to edit its settings.
+- **Preset** applies **Off**, **Light**, **Balanced** or **High**. It lists the features that change and asks first, because it cannot be undone. It needs the Admin role.
+- **Worlds** shows the state of each world and its **Budget**, **Panic** and **Release** limits for [per-world tick budgets](/react/06-features-governors-mechanics#per-world-tick-budget).
+- **Configuration** edits `react.toml`. Changes need the Admin role.
+
+React Web sends changed settings, limits and configuration together when you select **Save** (`Ctrl+S`). **Discard** drops them.
+
+### Servers and alerts
+
+**All servers** in the side column opens two tabs.
+
+**Servers** has a row for each server, those with a problem first. The counts in the header, such as "1 critical" or "1 not reachable", narrow the table to those servers. **Compare** ranks the servers by one metric, best first; for tick time, memory, incident score, GC time and ping the lowest value ranks first, and servers that read the same share a rank. **Tag** narrows the table once a server has tags. Select a row to open the server.
+
+**Edit** in a row opens the **Details**, where you change the name and the tags and see the address, the path in use, the role, when the pairing ends unless you use it, and the fingerprint. **Pair again** and **Forget server** are there too.
+
+The table also has the role and the path of each server. The **...** menu has **Import connections**, which replaces the saved servers, **Export connections** and a command to forget all servers. The exported file contains access tokens: keep it private.
+
+**Alerts** lists the open alerts of every server, with filters for severity and server. Select one to open it on that server's **Now**. **Acknowledge** moves it to **Acknowledged**, where **Open again** brings it back. The **...** menu acknowledges every alert that the filters show.
+
+### Settings
+
+The gear in the toolbar opens **Settings**. They apply to this browser and to every server in it.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| **Theme** | Match system | Match system, Light or Dark |
+| **Language** | The browser's | See [Localization](/react/13-localization#react-web-locale-selection) |
+
+**Alert limits** decide when a value counts as a problem on every page:
+
+| Limit | Default |
+|---|---:|
+| TPS, warning below | `18` |
+| TPS, critical below | `10` |
+| Tick time, warning above | `50` ms |
+| Incident score, warning above | `50`; critical from `70` |
+| GC time, warning above | `15` % |
+| Ping p95, warning above | `200` ms |
+| Heap in use, warning above | `90` % |
+
+A limit is saved with Enter or when you leave the field. The arrow beside a changed limit restores its default.
 
 ## Language
 
@@ -231,7 +366,7 @@ React keeps its configuration, metric history, React Web pairings, and per-playe
 | `random-tick-governor.toml` | Restores each world's random tick speed |
 
 2. Keep React running while players visit the areas they use. React does not force chunks to load. Stacks in unloaded chunks expand when their chunk next loads with React installed. Saved pause and sleep markers from an interrupted shutdown are also cleared as their entities load.
-3. Run `/react web revoke all`, then in every browser that paired with this server use **Forget server** in the server's **...** menu on the start page. React Web keeps server profiles and tokens in the browser.
+3. Run `/react web revoke all`, then in every browser that paired with this server select **Edit** beside the server and **Forget server**. React Web keeps server profiles and tokens in the browser.
 
 ### Remove React
 
@@ -266,6 +401,6 @@ These commands repair mobs that are loaded when you run them:
 1. Stop the server.
 2. Delete `plugins/React/`.
 3. Start the server with the React jar in `plugins/`. React creates default configuration and a new React Web server identity.
-4. Use **Forget server** for the old server in React Web and pair again with `/react web pair`.
+4. In React Web, select **Edit** beside the old server and **Forget server**, then pair again with `/react web pair`.
 
 Entity leftovers listed under What remains stay in the world. A reinstalled React reads stored stack counts again and, with `mob-stacking` disabled, splits those stacks as their chunks load.

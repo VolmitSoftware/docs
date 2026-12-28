@@ -2,7 +2,7 @@
 title: React
 description: React performance monitoring and optimization for Paper, Purpur, Leaf, Folia, Canvas, Spigot, and mod servers
 published: true
-date: 2026-12-18T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: react
 editor: markdown
 dateCreated: 2026-08-21T00:31:42.920Z
@@ -55,6 +55,7 @@ React measures where server time goes, then gives you tools to act on it.
 - [Incident Mode & Playbooks *Incident score and response*](/react/12-incident-mode-playbooks)
 - [Localization *Locales and editable catalogs*](/react/13-localization)
 - [NMS Bridges & Platform Notes *Bridge availability and platform support*](/react/14-nms-bridges-platform-notes)
+- [Connect an Assistant (MCP) *Let a program read React Web and prepare settings*](/react/21-mcp)
 {.links-list}
 
 ## Developer API

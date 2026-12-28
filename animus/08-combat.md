@@ -2,7 +2,7 @@
 title: "Animus: Combat"
 description: "The combat module: target rules, weapons, guards, protection and limits"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, combat, guards, worldguard, sentinel"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -65,7 +65,7 @@ Every hit asks [protection](#protection) first, as combat hits do, so WorldGuard
 
 On death, drops and experience fall where it died, the player who dealt the last blow, or shot the projectile that did, gets a mob kill on their statistics, and the `death` [behavior trigger](/animus/07-behaviors#automatic-triggers) runs with the killer as its player. A behavior gives commands, rewards or messages on death with `animus:command` or `animus:message` from that trigger; `context.killer` and `context.killer_type` say who it was.
 
-After a respawn delay it comes back at full health at its next point and walks back to its post, as combat NPCs do after a fight; a patrolling NPC picks up its route from the first point. With `permadeath` it stays dead: after its fall has played, Animus sets `dead` to `true` in its definition as one transaction. The definition is kept, the NPC is not shown, and a restart keeps it dead. `/animus npc revive <npc>`, **Revive** on an NPC's screen in the Animus menu (Advanced mode) or the editor's Revive button clears the mark, and it spawns at its definition position. On an NPC that is merely waiting to respawn, revive brings it back at once. A revive during the fall that cannot bring the NPC back, because no respawn point is loaded, changes nothing: the permadeath is still recorded when the fall ends.
+After a respawn delay it comes back at full health at its next point and walks back to its post, as combat NPCs do after a fight; a patrolling NPC picks up its route from the first point. With `permadeath` it stays dead: after its fall has played, Animus sets `dead` to `true` in its definition as one transaction. The definition is kept, the NPC is not shown, and a restart keeps it dead. `/animus npc revive <npc>`, **Revive** on an NPC's screen in the Animus menu (Advanced mode) or **Revive** on the NPC's Combat tab in the web editor clears the mark, and it spawns at its definition position. On an NPC that is merely waiting to respawn, revive brings it back at once. A revive during the fall that cannot bring the NPC back, because no respawn point is loaded, changes nothing: the permadeath is still recorded when the fall ends.
 
 ### Projectiles and the environment
 

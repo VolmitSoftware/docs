@@ -2,7 +2,7 @@
 title: "Drop Labels"
 description: "Label dropped items and render them as display-backed models"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -186,7 +186,7 @@ An omitted `labels.style` uses center billboard, glyph shadow, see-through, cent
 
 Labels retain their authored functions, viewer expressions, and named particle spans. Viewer-dependent formats keep a literal count/type name on the underlying item; their authored text is evaluated only for the player viewing the label. Label particles use the label's vertical offset and the configured global particle range; a larger display view range does not increase the particle range.
 
-The editor's **Presentation** selector edits the default or any conditional variant with the same forms, including label text, per-material names, bundle text, display style, box, particles, physics, script, and animation. Adding variants, the audience, physics and script are in Advanced mode. On the drop stage, a cube draws the block's real model and a flat item draws the item's extruded texture, both over the rendered world, and each sample drop shows the label its presentation produces.
+In the editor, the document's own settings are the default presentation, and **Looks** in Contents lists the conditional variants with the same groups, including label text, per-material names, bundle text, display style, box, particles, physics, script, and animation. **Animation profiles** and **Property maps** are lists in Contents. On the drop stage, a cube draws the block's real model and a flat item draws the item's extruded texture, both over the rendered world, and each sample drop shows the label its presentation produces. Press the item to throw the next one. **Item** in **Sample** keeps it to one item, **New roll** throws it another way, and **In water** throws it into a pool.
 
 `NATURAL` keeps the airborne rotation and settles the nearest face toward the ground. Partial blocks are positioned against their actual bounds instead of intersecting the surface.
 

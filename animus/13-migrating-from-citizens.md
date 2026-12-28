@@ -2,7 +2,7 @@
 title: "Animus: Migrating from Citizens"
 description: "Import Citizens NPCs with Sentinel, dtlTraders, Shopkeepers, Builder and Denizen data"
 published: true
-date: 2026-11-15T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, citizens, migration, import, sentinel, denizen, shopkeepers, converter"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -154,7 +154,7 @@ Import archives and transaction files can hold player names and other private da
 
 ## Converting in the browser
 
-The [web editor](/animus/14-web-editor) converts a `saves.yml` in the browser with the same rules: open **Import**, pick Citizens as the source, pick the file with **Choose saves.yml** and press **Convert**. The file is read on your computer and converting never uploads it. The browser reads only the save, so Citizens shops and the CitizensCMD and CommandNPC commands convert when the server or the converter previews the import with those files beside the save. The review says in plain words what the import makes, then lists what was not converted and the warnings. Each warning names the NPC by its Citizens id and name, and the field it is about: the trait in Simple, such as `NPC #0 (Toll Keeper), dropstrait trait: Not an item; not converted`, and the `saves.yml` key under that NPC in Advanced, such as `traits.dropstrait.drops.2`. An NPC that did not convert names the field of its definition that failed, such as `position`. **Result** keeps the same list, with **Copy warnings** to take it along as text, and names the new workspace that **Open as workspace** and **Send to server** make, after what was converted, such as `Citizens import`. In Advanced it shows the full migration warnings and downloads a zip to unpack into the data folder. The zip holds `imports/saves.yml` and the staged `imports/<import-id>/` folder, so `/animus import citizens preview` on the server finds the same preview and continues from step 6.
+The [web editor](/animus/14-web-editor) converts a `saves.yml` in the browser with the same rules: open **Import**, pick Citizens as the source, press **Choose** beside `saves.yml`, pick the file and press **Convert**. The file is read on your computer and converting never uploads it. The browser reads only the save, so Citizens shops and the CitizensCMD and CommandNPC commands convert when the server or the converter previews the import with those files beside the save. **Review** counts what the import makes, then lists what needs a repair, what was not converted and the warnings. Each warning names the NPC by its Citizens id and name, and the `saves.yml` key under that NPC it is about, such as `NPC #0 (Toll Keeper), traits.dropstrait.drops.2: Not an item; not converted`. An NPC that did not convert names the field of its definition that failed, such as `position`. **Result** keeps the warnings, with **Copy warnings** to take them along as text. **Open workspace** and **Send to a server** make a new workspace named after what was converted, such as `Citizens import`. **Download** saves a zip to unpack into the data folder. The zip holds `imports/saves.yml` and the staged `imports/<import-id>/` folder, so `/animus import citizens preview` on the server finds the same preview and continues from step 6.
 
 <div class="animus-demo">
 <p><strong>Browser conversion</strong> Browser editor.</p>
@@ -165,7 +165,7 @@ A Shopkeepers `save.yml` (with its `config.yml`, if you have it) converts the sa
 
 A Denizen folder converts the same way: pick Denizen as the source, press **Choose folder** and pick `plugins/Denizen`. The editor reads every `.dsc` and `.yml` file under `scripts/`, `server_flags.dat` and `player_flags/`, lists any other files it skipped, and binds assignments to the NPCs of the Citizens save chosen beside it. Its zip holds the folder under `imports/denizen/` and the staged `imports/denizen/<import-id>/` tree; unzip it beside the Citizens import and run `/animus import citizens` as in [Denizen](#denizen).
 
-With a paired server whose pairing may import, the Already on my server source has the server convert the saves it has (or files you upload), and **Install** and **Roll back** do what `apply` and `rollback` do.
+With a paired server whose pairing may import, the Saves on my server source has the server convert the saves it has (or files you upload), and **Install** and **Roll back** do what `apply` and `rollback` do.
 
 ## Where the files go
 

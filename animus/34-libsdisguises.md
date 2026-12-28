@@ -2,7 +2,7 @@
 title: "Animus: LibsDisguises"
 description: "NPCs that look like a LibsDisguises disguise, what each disguise option becomes, and importing the disguises Citizens NPCs wore"
 published: true
-date: 2026-11-10T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, npcs, libsdisguises, disguises, citizens"
 editor: markdown
 dateCreated: 2026-11-09T00:00:00.000Z
@@ -34,7 +34,7 @@ From the game or the console:
 
 The first sets a disguise from text; quote it when it has spaces. The second uses the custom disguise named `knight`. With no disguise given, the command shows the disguise, the body it gives and the options that body leaves out. `reset` removes it. Text LibsDisguises cannot read is refused with LibsDisguises' reason, and nothing is saved. The command needs `animus.npc.edit`.
 
-In the [web editor](/animus/14-web-editor), the **Disguise** field sits in the NPC's **Body** section. A [trait group](/animus/18-trait-groups) may hold a `disguise` for every NPC that lists it.
+In the [web editor](/animus/14-web-editor), **Disguise** sits under **Other plugins** on the NPC's Look tab. A [trait group](/animus/18-trait-groups) may hold a `disguise` for every NPC that lists it.
 
 The file keeps the NPC's own `type`, `name` and body fields. The disguise's values replace them in the NPC that is shown, so removing the disguise brings the NPC's own body back. `/animus inspect` shows the disguised body type, and **[JSON]** copies the file as stored.
 

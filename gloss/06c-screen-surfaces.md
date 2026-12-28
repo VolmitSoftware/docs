@@ -2,7 +2,7 @@
 title: "Screen Surfaces"
 description: "Configure conditional action bars, boss bars, and titles"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-10-03T00:00:00.000Z
@@ -146,9 +146,9 @@ Use a `surface` action in any behavior event, interval, scene, or menu to submit
 
 `audience.scope` defaults to `viewer`; `server`, `world`, and `radius` are also supported. World and radius scopes use the triggering player's location. Radius requires a positive `audience.radius` of at most 4096 blocks. `audience.when` is a boolean or expression, default `true`, evaluated for each recipient. Explicit actions use `show` and the audience condition; `select.when` remains automatic/event selection. Global behavior intervals can use server scope without a triggering player.
 
-The editor exposes automatic selection, bossbar group and flags, delivery policy, and **Event subscriptions**. Add up to 64 subscriptions, choose each event, and set its interval, delay, and, in Advanced mode, its viewer condition. Blank delay and condition use the runtime defaults. Changing an interval event to another event removes its interval; choosing an interval starts at 20 ticks unless a value already exists. Subscriptions can be reordered or removed, and edits support undo and redo. Imported extension fields remain intact. Malformed subscription shapes remain available in Code view for repair.
+The editor sets automatic selection, bossbar group and flags, delivery policy, and the event subscriptions, which are the list **Events** in Contents. Add up to 64 events, choose what each one waits for, and set its interval, delay, and viewer condition. Blank delay and condition use the runtime defaults. Changing an interval event to another event removes its interval; choosing an interval starts at 20 ticks unless a value already exists. Subscriptions can be reordered or removed, and edits support undo and redo. Imported extension fields remain intact. Malformed subscription shapes remain available in **Code** for repair.
 
-Event-only documents remain silent in the automatic preview. Subscriptions execute on their supported server platform; the browser does not generate join, world-change, or timer events. Client sky, fog, and music effects require Minecraft to view.
+The stage draws the surface on the player's screen. For an event-only document the line in the bar names its events, or **By a surface action**. A press on the text sends it again through the delivery policy, and the time line marks each showing as **Shown**, **Waits** or **Refused**. For a title, the ends of the fade in, the stay, the fade out and the repeat are marks on the time line too; drag one to change the document. In [World](/gloss/18-web-editor#world) the surface appears when its event happens there, such as a join or a change of world. **Darken sky** and **Create fog** of a boss bar show behind it, and **Boss music** is only named in the line in the bar.
 
 ## Settings and commands
 

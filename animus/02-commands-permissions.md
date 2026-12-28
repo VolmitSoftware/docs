@@ -2,7 +2,7 @@
 title: "Animus: Commands and Permissions"
 description: "Every /animus command and permission node"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, commands, permissions"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -78,7 +78,7 @@ Replies are one or two lines. In game, values you may need again are clickable, 
 | `animus.build.donate` | Everyone | `/animus build donate <build>` |
 | `animus.quests.use` | Everyone | Taking [quests](/animus/38-quests) from NPCs, their `!` markers, the offer buttons, and the journal with `/quests`, `/questlog` or `/animus quest journal` |
 | `animus.hotload.notify` | Operators | The note block chime and the one-line notice when a data file is added, changed, removed or refused (see [live apply](/animus/03-configuration#live-apply)) |
-| `animus.editor.commands` | Operators | Pairing the [web editor](/animus/14-web-editor#console-commands) with `apply:commands`, which can run console commands, `/animus import citizens apply` of an import whose commands need a namespace the allow-list does not name yet, and `/animus edit` on an NPC whose [schedule](/animus/30-npc-schedules) has arrival commands. The console may always do all three |
+| `animus.editor.commands` | Operators, of level 4 on mod servers | Pairing the [web editor](/animus/14-web-editor#console-commands) with `apply:commands`, which can run console commands, `/animus import citizens apply` of an import whose commands need a namespace the allow-list does not name yet, `/animus edit` on an NPC whose [schedule](/animus/30-npc-schedules) has arrival commands, `/animus import denizen release` of a behavior that runs commands, and saving such a behavior in game. The console may always do all of these |
 | `animus.editor.notify` | Operators | The sound and chat line when the [web editor](/animus/14-web-editor#in-game-notices) changes the server or is refused. The player who paired the token gets its notices without it |
 
 `animus.admin` is the parent of the management nodes below, so a server that grants `animus.admin` keeps every command. Grant the child nodes to give staff part of it. The [Animus menu](/animus/21-in-game-toolkit#permissions) checks the same nodes on every click: a screen or button needs the node of what it changes.
@@ -135,7 +135,7 @@ A command that lends permissions also needs each lent node held by the owner. A 
 
 Feature modules can name their own nodes, such as a `permission` on `animus:riding`, `animus:hire`, a shop, a shop entry or a GUI. Animus does not declare those nodes, so operators hold them (on mod servers, permission level 2 and above) and everyone else needs them granted by your permission plugin.
 
-On mod servers, "Operators" means permission level 2 or higher, and `animus.status`, `animus.build.donate`, `animus.quests.use` and `animus.seat` are open to everyone. A permission mod can grant any node through the vanilla permission formed by replacing the node's first dot with a colon: `animus.admin` is `animus:admin` and `animus.ride.town` is `animus:ride.town`. `animus:admin` grants every management node, as on Paper.
+On mod servers, "Operators" means permission level 2 or higher, except for `animus.editor.commands`, which takes level 4 because it amounts to console access. `animus.status`, `animus.build.donate`, `animus.quests.use` and `animus.seat` are open to everyone. A permission mod can grant any node through the vanilla permission formed by replacing the node's first dot with a colon: `animus.admin` is `animus:admin` and `animus.ride.town` is `animus:ride.town`. `animus:admin` grants every management node, as on Paper.
 
 ## Status and NPC management
 
@@ -410,11 +410,11 @@ See [shops](/animus/10-shops) and [GUIs, holograms and menus](/animus/11-guis-ho
 | Command | Effect |
 |---|---|
 | `/animus editor status` | Listener, relay and open connections |
-| `/animus editor pair [label=] [scopes=] [folders=] [expires=]` | Print a single-use pairing link. It grants every scope except `apply:commands` unless `scopes` lists fewer. `scopes` and `folders` are comma-separated; `folders` limits the token to NPCs in those folders; `expires` is how long it lasts without use, like `7d`, `12h` or `30m` |
+| `/animus editor pair [label=] [scopes=] [folders=] [expires=]` | Print a single-use pairing link. It grants every scope except `apply:commands` unless `scopes` lists fewer. `scopes` and `folders` are comma-separated; `folders` limits the token to NPCs in those folders; `expires` is how long it lasts without use, like `7d`, `12h` or `30m`, at most `365d` |
 | `/animus editor tokens [page=1]` | Paired browsers, as a paged list. Click a row to put `/animus editor revoke <token>` in your chat box |
 | `/animus editor revoke <token>` | Revoke a token, or `all`, and close their connections. Also cancels a link not opened yet |
 
-See [web editor](/animus/14-web-editor#pairing).
+Only players who type them and the server's own console may run these. Command blocks, functions, RCON and `/execute as` get `Use the local console or a player`. See [web editor](/animus/14-web-editor#pairing).
 
 ## Tools
 

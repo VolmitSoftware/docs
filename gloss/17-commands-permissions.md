@@ -175,7 +175,7 @@ FeatherBoard and AnimatedScoreboard imports produce board and animation document
 - `gloss.language.self` (also requires `volmit.language.self`)
 - `volmit.language.self` (shared personal language requirement)
 
-`gloss.editor` grants the three web editor nodes, all operator-only by default: `gloss.editor.pair` for the `/gloss editor` commands, `gloss.editor.commands` to pair the `publish:commands` scope in game (the console always may), and `gloss.editor.notify` for chat lines about pairings, publishes, revocations and failed pairings. A player's tokens end when they lose `gloss.editor.pair`. See [Web Editor & Sync](/gloss/18-web-editor#managing-tokens).
+`gloss.editor` grants the three web editor nodes, all operator-only by default: `gloss.editor.pair` for the `/gloss editor` commands, `gloss.editor.commands` to pair the `publish:commands` scope in game (the console always may), and `gloss.editor.notify` for chat lines about pairings, publishes, revocations and failed pairings. A player's tokens and open links end when they lose `gloss.editor.pair`. See [Web Editor & Sync](/gloss/18-web-editor#managing-tokens).
 
 Dynamic permissions are `gloss.open.<menuId>`, `gloss.bubbles.style.<styleId>`, and, when enabled, `gloss.emoji.<emojiId>`.
 

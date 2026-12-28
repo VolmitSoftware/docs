@@ -2,7 +2,7 @@
 title: "Entity Overlays"
 description: "Show nearby entity health, names, combat attributes, React counts, and Adapt Insight"
 published: true
-date: 2026-12-05T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-09-05T20:00:00.000Z
@@ -190,7 +190,8 @@ An Insight target can appear beyond the ordinary overlay radius, and the hologra
 
 Import, export, undo and publishing use the singleton id `default`, exported to
 `entity-overlays/default.json`. Sample controls change the preview only, never Adapt or React
-configuration. Check text size and placement in a Minecraft client. The browser preview does not reproduce the client renderer. See [Web Editor & Sync](/gloss/18-web-editor).
+configuration. The stage shows a mob with its overlay; press the mob to hit it, down to zero health and back. Zombies,
+skeletons, creepers, pigs, cows and sheep have their models, and other mobs are flat pictures. See [Previews](/gloss/18-web-editor#previews).
 
 ## Permission-selected nametags
 
@@ -291,6 +292,6 @@ A presentation accepts up to 16 `lines`, each with `text` and `show`; `style` an
 
 Players hidden from a viewer remain excluded regardless of these settings. Vanilla name suppression starts only after the replacement display is admitted for that viewer; refused or culled replacements leave the native name available. Team-conflict policy can allow another plugin to retain control of that native name.
 
-`[nameplates]` in `config.toml` controls `viewerRange`, `maxSubjectsPerViewer`, and `refreshIntervalTicks`. Each defaults to `0`, inheriting the entity-overlay document’s corresponding value. Explicit values give nameplates their own range, nearest-player population limit, and update cadence. Both features still share `maxActiveOverlays` and the configured display budgets. The editor exposes these presentation controls for base layouts and variants, and its player preview can simulate sneaking, invisibility, spectator mode, NPCs, and the wearer’s own view.
+`[nameplates]` in `config.toml` controls `viewerRange`, `maxSubjectsPerViewer`, and `refreshIntervalTicks`. Each defaults to `0`, inheriting the entity-overlay document’s corresponding value. Explicit values give nameplates their own range, nearest-player population limit, and update cadence. Both features still share `maxActiveOverlays` and the configured display budgets. The editor has these presentation controls for the default presentation and its variants, and **Sample** on its stage can simulate sneaking, invisibility, spectator mode, NPCs, and the wearer’s own view.
 
 Use `/gloss nametag refresh` or `/gloss nameplate refresh` to request a refresh. Valid document edits reload automatically, including the first saved change; deleting a document removes its assignment. Changing assignment permissions takes effect on the next feature refresh.

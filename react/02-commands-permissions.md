@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "React command syntax, aliases, and permission requirements"
 published: true
-date: 2026-11-01T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -168,9 +168,9 @@ The pack folder is also scanned every three seconds. Invalid changed files retai
 | Subcommand | Description |
 |------------|-------------|
 | `pair [label=] [role=] [scopes=a,b] [expires=7d]` | Make a pairing link for one browser. It works once and lasts 10 minutes. See [React Web pairing](/react/01-installation-configuration#pairing). The listener must be running; otherwise no link is made and the reply says why |
-| `status` | State, listener address, relay, how many tokens and open links, open sockets, then the server fingerprint. In game, click the fingerprint to copy it |
+| `status` | State, listener address, [relay](/react/01-installation-configuration#the-relay), how many tokens and open links, open sockets, then the server fingerprint. In game, click the fingerprint to copy it |
 | `tokens` | Each token's id, label, role or scopes, expiry, last use, the browser it paired from and its open sockets |
-| `revoke <id>` | Revoke a token, or `all`. Its sockets close at once and its next request is refused. A link not opened yet is cancelled the same way |
+| `revoke <id>` | Revoke a token, or `all`. Its sockets close at once and its next request is refused. A link not opened yet is cancelled the same way. **Forget server** in React Web ends the pairing of that browser too |
 
 All `/react web` subcommands require React administrative permission. Pairing options use names such as `label=laptop` and `role=viewer`.
 
@@ -190,12 +190,37 @@ All `/react web` subcommands require React administrative permission. Pairing op
 | Scope | Allows |
 |-------|--------|
 | `read` | Metrics, history, features, tweaks, worlds, incidents, actions and settings, read only |
-| `op:execute` | Switching features and tweaks, world settings and actions that are not destructive |
+| `op:execute` | Switching features and tweaks, world settings, actions that are not destructive, the profiler and snapshots |
 | `admin` | Editing `react.toml`, presets, destructive actions, plugin API packs, and the player list with teleport |
 | `console:read` | Reading the server console |
 | `console:execute` | Running console commands |
 
-Only `admin` and the console scopes reach the console, run a console command, or teleport a player; treat an admin pairing like console access. Viewer and operator sessions can select a heatmap square and copy its coordinates but get no player list or teleport control. Every accepted change is written to `plugins/React/web/audit.log` and announced to online operators with the token label, role, and what changed.
+Only `admin` and the console scopes reach the console, run a console command, or teleport a player; treat an admin pairing like console access. Viewer and operator sessions can select a map cell and copy its position, but get no player list, and their **Teleport** button is disabled. Every accepted change is written to `plugins/React/web/audit.log` and announced to online operators with the token label, role, and what changed.
+
+## `/react profiler` (`prof`)
+
+| Subcommand | Description |
+|------------|-------------|
+| `start [interval=] [threads=server\|all] [seconds=]` | Start sampling. `interval` is 1–1000 ms and `seconds` 1–3600; both default to `web.toml` |
+| `stop` | Stop sampling and keep the samples |
+| `status` | State, sample count and the five busiest plugins |
+
+See [Profiler](/react/10-samplers-metrics#profiler).
+
+## `/react snapshot` (`snap`)
+
+| Subcommand | Aliases | Description |
+|------------|---------|-------------|
+| `profile [label=]` | | Save the current profile on the server; the label has at most 64 characters |
+| `list` | `ls` | List the newest ten saved profiles and heatmaps |
+
+## `/react network`
+
+| Subcommand | Description |
+|------------|-------------|
+| `status` | The servers behind this proxy, or this server's link to its proxy |
+| `list` | Every server behind the proxy |
+| `join` | Print what a backend puts in `web.toml` to join this proxy. Console only |
 
 ## Validation and load testing
 

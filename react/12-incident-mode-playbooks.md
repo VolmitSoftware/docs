@@ -2,7 +2,7 @@
 title: "Incident Mode & Playbooks"
 description: "Incident scoring, event-rate limits, and sequential mitigation actions"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,7 +50,7 @@ The `incident` controller retains up to 256 structured events and atomically per
 
 `GET /api/v1/incidents?limit=20` returns newest events first together with the current atomic score snapshot and Incident Mode state. Each event includes its incident and event IDs, kind, phase, severity, occurrence and start time, source, title, summary, cause, optional world location, evidence, mitigation actions, and context values. Circuit Manager records its selected component, bounds, current-window events, global redstone event span, threshold, and fixed throttle. Trinity coordination records engagement, recovery, Iris and Adapt trigger evidence, guard activation, and playbook queue or terminal status.
 
-React Web's **Incidents** page refreshes this endpoint every five seconds and shows when the list was last refreshed if a refresh is late or fails. It opens with the incident level read from the incident score (Normal, Elevated or Critical, the same level as the score tile and the Overview) and the contributor with the most score points, then the incident score, scheduler backlog and backlog growth, then the latest incidents, open ones first. Each incident row shows its severity (or **Resolved** once it is over), how long ago it started, its title and cause; opening it shows the summary, location and mitigation actions. In Advanced mode the page adds the contributing factors with their normalized pressure, and each incident's phase, source, evidence and context values. Nothing is parsed from console text.
+React Web shows the incidents on the server's [Now](/react/01-installation-configuration#now) page and refreshes them every five seconds. **Problems** lists the open ones with the alerts; an incident and an alert about the same value share a row. **Earlier** lists the resolved ones with the time they lasted. Select one to see its cause, location, mitigation actions (**What React did**), evidence, context values, phase and source. While no problem is selected, the panel shows the incident score, its level (Normal, Elevated or Critical), the scheduler backlog, its growth and the contributing factors with their points, also those with 0 points. If a refresh fails, the header says how old the list is. Nothing is parsed from console text.
 
 ## Action `action-incident-playbook`
 

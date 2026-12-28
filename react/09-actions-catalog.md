@@ -2,12 +2,18 @@
 title: "Actions Catalog"
 description: "Operator actions, parameters, and safety rules"
 published: true
-date: 2026-10-07T13:54:17.452Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Operator actions queue one-time cleanup or lag-response jobs. Every action TOML inherits `enabled = true`; command and API parameters belong to one ticket and are not persisted.
+
+## Console and actions in React Web
+
+**Console** shows the server log and takes commands. Reading it needs the `console:read` scope, and running a command needs `console:execute`; the Admin role has both. Filter the log by **All**, **Warnings and errors** or **Errors**, or search it. **Pause** holds new lines back until **Resume**. The **...** menu clears the view and saves the shown lines as a file.
+
+The **Actions** panel beside the log lists every action with **Run**. An action with parameters opens a form first, and one marked **Destructive** needs the Admin role and always asks. **Recent runs** shows the state and the result of the actions that you started in this visit.
 
 ## Actions
 

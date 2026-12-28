@@ -2,7 +2,7 @@
 title: "Animus: Movement and Mounts"
 description: "Navigation, routes, look-close, movement settings, mounted NPCs, NPCs on real entities, NPCs players can ride, seats and hiring"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, navigation, routes, mounts, riding, hire"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -68,7 +68,7 @@ An NPC follows a route, a list of points, with the `animus:navigation` module:
 
 To send an NPC to different places at different times of day, give it a [schedule](/animus/30-npc-schedules) instead.
 
-In game, **Movement** on an NPC's screen in the [Animus menu](/animus/21-in-game-toolkit#movement) makes a route by walking it, puts a saved route on the NPC, and changes a route's points, loop, order, mode and speed.
+In game, **Movement** on an NPC's screen in the [Animus menu](/animus/21-in-game-toolkit#movement) makes a route by walking it, puts a saved route on the NPC, and changes a route's points, loop, order, mode and speed. The [web editor](/animus/14-web-editor#routes) draws a route on a map and shows the NPC walking it in 3D, over your server's blocks when it is paired, with every point the NPC cannot reach named.
 
 A reusable route lives at `routes/<name>.json` in the data folder, at most 64 KiB:
 
@@ -207,7 +207,7 @@ Every field is optional. With `openDoors`, the NPC opens each door just before i
 
 ### Movement styles
 
-A style says how an NPC moves along a leg: the pose viewers see, its speed and where the path may go. The leg's style is the point's `style`, else the route's `style`, else the NPC's `movement.style`. A trait group's `movement.style` applies like any other movement field. Set it with the editor's Movement, route and point dropdowns, the in-game Edit screen (`/animus tools`), or `/animus edit guard {"movement": {"style": "sneak"}}`, which changes only `movement.style`.
+A style says how an NPC moves along a leg: the pose viewers see, its speed and where the path may go. The leg's style is the point's `style`, else the route's `style`, else the NPC's `movement.style`. A trait group's `movement.style` applies like any other movement field. Set it with **Style** in the web editor (on the Movement tab in Advanced, in a route's **Route settings** and on its points), the in-game Edit screen (`/animus tools`), or `/animus edit guard {"movement": {"style": "sneak"}}`, which changes only `movement.style`.
 
 | Style | Speed | Player body | Other bodies | Path |
 |---|---|---|---|---|

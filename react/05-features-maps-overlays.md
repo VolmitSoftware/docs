@@ -2,7 +2,7 @@
 title: "Features - Maps & Overlays"
 description: "Configure heatmaps, pie maps, list maps, and pressure overlays"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -24,11 +24,24 @@ All heatmaps and overlays below inherit these fields unless noted.
 
 In-game heatmaps face north. X increases east/right and Z increases south/down. Unloaded, quiet, measured, center, and MCA-boundary chunks use distinct markings.
 
-React Web shows these heatmaps on each server's **Map** page. Pick the world and the heatmap at the top of the map. The zoom buttons, the mouse wheel and dragging the grid move the view, and Center spawn returns to the world spawn. The grid is a north-up square that fits the page at any width. Close views show individual chunks; wider views group them into larger cells.
+## Map in React Web
 
-Select a cell with a click or the arrow keys to see its chunks, block range, region file and samples under the grid. Copy position copies its center as `world X Z`; grouped cells use the center of the represented area. Admins can choose an online player and confirm a safe teleport to that center. The destination may load or generate the chunk.
+**Map** shows these heatmaps for one server. Choose the world and the heatmap in the header. The map opens at the world spawn, with north at the top. Close views show single chunks; wider views group them into larger cells.
 
-In Advanced mode the map also has center X, center Z and radius fields, applied on Enter or when the field loses focus, buttons that move the view one radius north, south, east or west, Fit border, and the spatial sampler tiles.
+| To | Do this |
+|---|---|
+| Move the map | Drag it, or hold `Shift` with the arrow keys |
+| Zoom | Use the mouse wheel, pinch, or `+` and `-` |
+| Return to the spawn | **Go to spawn** or `Home` |
+| See the world border | **Show the whole border** |
+| Open a place | **...** > **Go to a place**, with X and Z in blocks or chunks and a radius in chunks |
+| Pick a cell | Select it, or use the arrow keys |
+| Copy its position | **Copy position** or `Enter`; it copies `world X Z` of the cell's center |
+| Keep the heatmap on the server | **Save a snapshot**, which needs the Operator role. It is listed under [Profiler](/react/10-samplers-metrics#profiler) > **Snapshots** |
+
+The panel on the right shows the blocks, region file, peak, average and samples of the picked cell. Its **Legend** has the lowest and the highest value and a link to the hottest chunk. The page address carries the world, heatmap, position and radius, so a copied address opens the same view.
+
+Admins can also move a player: pick a cell, choose the player under **Teleport**, select **Teleport** and confirm. The player goes to the center of the cell. The destination may load or generate the chunk.
 
 Coordinate-grid detail queries use `centerChunkX`, `centerChunkZ`, and `radius`. `radius` is bounded to 1–1,875,000 chunks, and invalid requests receive HTTP 400.
 

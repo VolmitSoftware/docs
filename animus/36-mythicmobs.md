@@ -2,7 +2,7 @@
 title: "Animus: MythicMobs"
 description: "NPCs made from Mythic mob types, their mob skills, the mythic:cast-skill action and Animus NPCs in Mythic skill files"
 published: true
-date: 2026-11-10T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, mythicmobs, mythic, skills, integration, citizens"
 editor: markdown
 dateCreated: 2026-11-09T00:00:00.000Z
@@ -49,7 +49,7 @@ The look is copied once. Afterwards the NPC's own fields can change freely, and 
 | `mob` | required | The Mythic mob type whose skills the NPC runs: 1 to 64 letters, digits, `_`, `.` or `-`. |
 | `enabled` | `true` | `false` keeps the module but runs none of the mob's skills. |
 
-`/animus mythic` writes this module. In the [web editor](/animus/14-web-editor) it appears under the NPC's **Modules**, and while the server reports MythicMobs, **Add a known module** adds it to any NPC.
+`/animus mythic` writes this module. In the [web editor](/animus/14-web-editor) it sits under **Other plugins** on an NPC's Look tab, while the server reports MythicMobs or the NPC has the module.
 
 ## Mob skills on NPC events
 

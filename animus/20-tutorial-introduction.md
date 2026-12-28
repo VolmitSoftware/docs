@@ -2,7 +2,7 @@
 title: "Animus Tutorial: Introduction"
 description: "Install Animus, set it up, and make, skin and walk your first NPC"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, tutorial, quick start, setup, first npc"
 editor: markdown
 dateCreated: 2026-11-07T00:00:00.000Z
@@ -59,7 +59,7 @@ Skins only show on player bodies. The quickest way is a Minecraft account's name
 
 Animus looks the account up on Mojang, saves its signed skin once in `skins/<sha256>.json` and points the guard's `skin` field at it, so other NPCs can share it. It works from the console too, and `/animus npc skin guard reset` takes the skin off. The server needs internet access for the lookup; online mode is not required.
 
-Other ways: in the [Animus menu](/animus/21-in-game-toolkit#skins), the guard's **Skin** has **My skin** and **Player name**, and the [web editor](/animus/14-web-editor) (step 7) makes a skin from a PNG file or a web address under **Appearance**.
+Other ways: in the [Animus menu](/animus/21-in-game-toolkit#skins), the guard's **Skin** has **My skin** and **Player name**, and the [web editor](/animus/14-web-editor) (step 7) makes a skin from a PNG file with **Change** beside **Skin**.
 
 ## 5. Move it and name it
 
@@ -90,10 +90,10 @@ The [web editor](/animus/14-web-editor) edits every Animus file with a 3D previe
 /animus editor pair
 ```
 
-Click **[Open editor]** in the reply. The pairing link works once, within 10 minutes. The default token can read, check and apply files but cannot spawn or despawn NPCs; add the `spawn` scope when you want that:
+Click **[Open editor]** in the reply. The pairing link works once, within 10 minutes. By default the pairing can do everything except change files that run console commands. List fewer [scopes](/animus/14-web-editor#pairing) to narrow it:
 
 ```none
-/animus editor pair scopes=read,validate,preview,apply:npcs,apply:behaviors,apply:gui,apply:rigs,terrain,spawn
+/animus editor pair scopes=read,validate,preview,apply:npcs
 ```
 
 ## 8. Coming from Citizens

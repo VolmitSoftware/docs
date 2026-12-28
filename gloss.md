@@ -2,7 +2,7 @@
 title: Gloss
 description: Set up Gloss displays, menus, chat effects, scoreboards, and server text
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-21T00:31:30.433Z
@@ -15,7 +15,7 @@ Gloss draws text, menus, and item displays in the world and on the HUD: hologram
 <section class="volmit-headliner" aria-labelledby="gloss-editor-headline">
   <p class="volmit-headliner__kicker">Gloss / Web editor</p>
   <h2 id="gloss-editor-headline">Build and preview Gloss layouts in the browser.</h2>
-  <p>Edit menus, panels, holograms, scoreboards, and other Gloss documents with forms, JSON tools, and visual previews.</p>
+  <p>Edit menus, panels, holograms, scoreboards, and other Gloss documents with forms and JSON tools, and try them in a playable block world.</p>
   <nav class="volmit-headliner__actions" aria-label="Gloss web editor">
     <a href="https://gloss.volmitsoftware.com/">Open Gloss Editor</a>
     <a href="/gloss/18-web-editor-tutorial">Editor tutorial</a>
@@ -74,6 +74,7 @@ On first start, Gloss can import menus, images, panels, previews, and settings f
 - [Data Files & Hot Reload](/gloss/03-data-files)
 - [Web Editor & Sync](/gloss/18-web-editor)
 - [Web editor tutorial](/gloss/18-web-editor-tutorial)
+- [Connect an assistant (MCP)](/gloss/18c-mcp)
 - [Self-Hosted Editor Relay](/gloss/18b-sync-relay)
 - [Localization](/gloss/19-localization)
 - [Behaviors and State](/gloss/19b-behaviors)

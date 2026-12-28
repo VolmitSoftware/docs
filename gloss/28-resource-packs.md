@@ -2,7 +2,7 @@
 title: "Resource Packs & Glyph Fonts"
 description: "Author bitmap glyphs, build named fonts, and deliver the Gloss resource pack"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-10-07T00:00:00.000Z
@@ -10,7 +10,12 @@ dateCreated: 2026-10-07T00:00:00.000Z
 
 Gloss builds Java resource packs from PNG images and `glyphs/*.json` documents. Glyph expressions use the declared font only after the viewer reports the current Gloss pack successfully loaded. Other viewers receive the declared text fallback.
 
-In the [web editor](/gloss/18-web-editor), switch to Advanced and create a **Glyphs** document, or open one from a [paired server](/gloss/18-web-editor#pairing). Its form in the centre edits font identity, bitmaps, overlays, spacing, and waypoint styles. Import PNG files through **File > Images** and use their paths relative to `images/`. Code view provides the same fields with validation and completion; exporting and publishing retain additional authored fields.
+In the [web editor](/gloss/18-web-editor), create a **Glyphs** document, or open one from a [paired server](/gloss/18-web-editor#pairing). The document sets the font identity and spacing, and Contents lists its glyphs, overlays, and waypoint styles. Import PNG files through **Images** in the top bar and use their paths relative to `images/`. The stage has a sheet of all glyphs over a chat line: press a glyph to put it into the line, or turn on **Without pack** to read what players without the pack get. **Code** provides the same fields with validation and completion; exporting and publishing retain additional authored fields.
+
+<div class="gloss-demo" data-demo="glyph-editor">
+<p><strong>Glyph authoring</strong> Browser editor. Silent capture.</p>
+<video src="https://media.volmitsoftware.com/gloss-assets/demos/glyph-editor.webm" aria-label="Glyph authoring, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
 
 ## Enable and deliver a pack
 

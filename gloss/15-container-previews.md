@@ -2,7 +2,7 @@
 title: "Container Previews"
 description: "Show container contents in a holographic card when a player looks at them"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -105,7 +105,9 @@ ignored. `scale` defaults to `0.65` (range `0.25`–`4`) and `viewDistance` to `
 `accessCheckTicks` controls container-protection rechecks (default `10`). Both accept integers
 from `1` through `1200`, and neither can disable checking. An access recheck also refreshes content.
 Lower access intervals detect protection changes sooner; changed access closes the current preview.
-Valid document reloads rebuild open previews using the new intervals. The editor exposes both under Refresh.
+Valid document reloads rebuild open previews using the new intervals. The editor has both in the **Settings** group.
+
+In the editor, **Design** draws the card flat so that you can move its parts, and **Play** shows the block with the card over it. Press the block to open and close it, and press a slot of the card to take its stack or to put back what you hold; the card follows. See [Play](/gloss/18-web-editor#play).
 
 All top-level keys are optional:
 
@@ -475,8 +477,8 @@ The preview lexer treats `%` as modulo, so raw `%player_name%` is not placeholde
 `player.name`, `papi('player_name')` or `papiNumber('player_ping', 0)` instead, and a registered
 `PreviewStateProvider` for typed domain state PAPI does not expose.
 
-In the web editor, open the **...** menu of a container preview's **Elements** list and choose **Create random preview** to
-replace its content with an editable example using all four element types. **New document > Random** creates a new one.
+In the web editor, choose **Randomize** in the **...** menu of a container preview to
+replace its content with an editable example using all four element types. **Random** in **New document** creates a new one.
 
 ## The included documents
 

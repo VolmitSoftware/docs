@@ -2,7 +2,7 @@
 title: "Animus: Model Engine"
 description: "Show Model Engine models on NPCs, map NPC states to model animations and import modelled Citizens NPCs"
 published: true
-date: 2026-11-10T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, modelengine, models, animations, integration"
 editor: markdown
 dateCreated: 2026-11-09T00:00:00.000Z
@@ -44,7 +44,7 @@ The model is the `animus:modelengine` module of the NPC's definition:
 
 A malformed module is refused at spawn with its field named, for example `$.modules.animus:modelengine.scale: expected 0.0625..16`. An NPC shows either a [rig](/animus/06-rigs-animations) or a Model Engine model; a definition with both is refused. A model id Model Engine does not have leaves the NPC on its own body, and the console names the id once.
 
-The same settings can be set one at a time with [`/animus npc model`](/animus/02-commands-permissions#status-and-npc-management), and the [web editor](/animus/14-web-editor) lists `animus:modelengine` with the other modules of an NPC. A change applies as other definition edits do: viewers get the new model within a second.
+The same settings can be set one at a time with [`/animus npc model`](/animus/02-commands-permissions#status-and-npc-management), and the [web editor](/animus/14-web-editor) has it under **Other plugins** on an NPC's Look tab. A change applies as other definition edits do: viewers get the new model within a second.
 
 ```none
 /animus npc model drake model drake

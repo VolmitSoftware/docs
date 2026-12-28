@@ -2,7 +2,7 @@
 title: "Animus: Rigs and Animations"
 description: "Bone rigs, keyframe animations, playback commands, resource pack layout and sampling rules"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, rigs, animations, resource-pack, blockbench"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -136,7 +136,7 @@ Bones that show vanilla items and blocks need no resource pack. A custom bone sh
 | `pack/assets/animus/models/item/<rig path>/<bone>.json` | The bone's cubes as an item model, centered on the bone's pivot at (8, 8, 8) and shrunk to the -16..32 model bounds when needed; the bone's visual `scale` makes up the difference |
 | `pack/assets/animus/textures/item/<rig path>/<texture>.png` | Embedded Blockbench textures |
 
-The [web editor](/animus/14-web-editor)'s Blockbench import and its Download server files button write exactly these files; unzip an exported `<rig>-server-files.zip` into the data folder and run `/animus pack build`. The editor's import also keeps Blockbench sound keyframes that name a vanilla sound as `animus:play-sound` events, and keeps both values of a two-value keyframe as two keyframes a thousandth of a tick apart.
+The [web editor](/animus/14-web-editor#rig-and-animation-editor)'s **Import .bbmodel** and **Download server files** write exactly these files; unzip an exported `<rig>-server-files.zip` into the data folder and run `/animus pack build`. The editor's import also keeps Blockbench sound keyframes that name a vanilla sound as `animus:play-sound` events, and keeps both values of a two-value keyframe as two keyframes a thousandth of a tick apart.
 
 ### Blockbench models on the server
 

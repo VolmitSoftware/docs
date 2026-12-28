@@ -2,7 +2,7 @@
 title: "Behaviors and State"
 description: "Run actions from player events, chat matches, timers, and named events"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-10-07T22:00:00.000Z
@@ -101,11 +101,16 @@ Disconnecting resets the player's session and cancels its pending tasks; disabli
 
 `fire` uses a one-based entry number and runs the selected entry with its permission and condition checks; it does not require its usual event selector to match. Set `player` when actions need a player.
 
-In the [web editor](/gloss/18-web-editor), switch to Advanced and create or import a Behaviors document. Its form in the centre edits trigger names, chat patterns, conditions, permissions, and the **Chat matching** limits. **State declarations** provides named rows with scope, type, and an optional default value. The **Override** switch enables an explicit default; disabled, the declared type supplies its default. Renaming a key does not rewrite expressions or actions referring to that key.
+<div class="gloss-demo" data-demo="behavior-editor">
+<p><strong>Behavior authoring</strong> Browser editor. Silent capture.</p>
+<video src="https://media.volmitsoftware.com/gloss-assets/demos/behavior-editor.webm" aria-label="Behavior stage with a chat trigger, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
 
-Action lists support add, remove, reorder, and undo. The shared action controls include commands, sounds, messages, navigation, teleportation, proxy connections, dialogs, and supported flow and state actions. Nested controls edit `sequence` steps and `onSkip`, `parallel` branches, `repeat` steps, `if`/`chance`/`cooldown` branches, and `switch` cases and defaults. Sequence steps expose their `atTicks` cue. State actions expose the key, value expression, and target role. Use the remaining action fields or Code view for payloads without dedicated controls.
+In the [web editor](/gloss/18-web-editor), create or import a Behaviors document. **Triggers** in Contents lists what starts the behavior; each trigger has its chat pattern or other options, condition, permission, and actions. **State** lists the declared keys with scope, type, and an optional default; without one, the declared type supplies its default. Renaming a key does not rewrite expressions or actions referring to that key. The document itself has **Enabled**, **Allow server commands**, and the **Chat matching** limits.
 
-Imported extension fields and untouched omitted defaults survive form edits. Malformed action lists and state declarations remain available in Code view; nested lists beyond 32 editor levels also use Code view. Browser validation checks flow limits, state defaults, server-command authorization, and RE2 patterns. Named action calls are unavailable in behaviors; imported calls report errors at their action paths and remain editable in Code view. The browser does not execute server actions.
+Action lists support add, remove, reorder, and undo. The shared action controls include commands, sounds, messages, navigation, teleportation, proxy connections, dialogs, and supported flow and state actions. Nested controls edit `sequence` steps and `onSkip`, `parallel` branches, `repeat` steps, `if`/`chance`/`cooldown` branches, and `switch` cases and defaults. Sequence steps expose their `atTicks` cue. State actions expose the key, value expression, and target role. Use the remaining action fields or **Code** for payloads without dedicated controls.
+
+Imported extension fields and untouched omitted defaults survive edits. Malformed action lists and state declarations remain available in **Code**. Browser validation checks flow limits, state defaults, server-command authorization, and RE2 patterns. Named action calls are unavailable in behaviors; imported calls report errors at their action paths and remain editable in **Code**. The stage is a small world with what each trigger needs, such as a chat, a menu or a block, and **Run** starts a trigger without its event. Messages, sounds, menus, surfaces and state changes show there. A teleport moves the player. Commands and changes of server are not run; a gray line in the chat names them. See [World](/gloss/18-web-editor#world).
 
 ## Importing older Gloss documents
 

@@ -2,7 +2,7 @@
 title: "Animus: NPC Schedules"
 description: "Places an NPC goes at set times of the Minecraft day, what it does there, and importing NPC Destinations"
 published: true
-date: 2026-11-10T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, schedules, navigation, npc destinations, citizens"
 editor: markdown
 dateCreated: 2026-11-09T00:00:00.000Z
@@ -98,7 +98,9 @@ Arrival commands run from the console, so changing an NPC whose schedule has any
 
 ## Web editor
 
-The NPC's **Modules** section adds a schedule from **Add a known module**: it starts with one location at the block the NPC stands on, at time 1000. Each location is a form with its fields, and the list has add, move and remove buttons. In Advanced, the NPC list's **Module** action turns `animus:schedule` on and off for several NPCs at once.
+**Add** beside **Schedule** on an NPC's Movement tab adds a schedule: it starts with one location at the block the NPC stands on, at time 1000. Each location is a form with its fields, and the list adds, moves and removes them. **Modules** turns the schedule on and off for several NPCs picked in the list.
+
+The [town](/animus/14-web-editor#the-town) plays the day with every NPC at its place: its clock runs at up to twice the speed, and **Storm** in its **...** menu switches to the locations for storms.
 
 ## Importing NPC Destinations
 

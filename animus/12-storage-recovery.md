@@ -2,7 +2,7 @@
 title: "Animus: Storage and Recovery"
 description: "How Animus stores files, recovers from bad edits and crashes, and rolls changes back"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, storage, recovery, rollback, backups"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -123,7 +123,7 @@ Rollback restores the exact previous bytes of every file in the transaction, inc
 
 ### Backup rotation
 
-Receipts rotate right after startup, in the background so a server with years of history starts at normal speed, and every 6 hours while the server runs. The newest `files.backupsKept` receipts (200 by default) and every receipt younger than `files.backupDays` days (14 by default) are kept; older receipts beyond those are removed, and with them the stored copies under `state/objects/transaction-data/` that no remaining receipt names. A Citizens import still waiting for review keeps its receipts until it is accepted or rolled back. The log names how many receipts and copies were removed. A removed transaction can no longer be rolled back, and the editor's **Undo** for that apply says so.
+Receipts rotate right after startup, in the background so a server with years of history starts at normal speed, and every 6 hours while the server runs. The newest `files.backupsKept` receipts (200 by default) and every receipt younger than `files.backupDays` days (14 by default) are kept; older receipts beyond those are removed, and with them the stored copies under `state/objects/transaction-data/` that no remaining receipt names. A Citizens import still waiting for review keeps its receipts until it is accepted or rolled back. The log names how many receipts and copies were removed. A removed transaction can no longer be rolled back, and the editor's **Undo on the server** for that apply says so.
 
 Keep `backups/` together with `state/objects/`, since a receipt may refer to stored copies there. Settings archives such as `backups/config-<hash>.json` are not receipts and never rotate.
 

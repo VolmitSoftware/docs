@@ -2,7 +2,7 @@
 title: "Animus: Behaviors"
 description: "JSON behavior files, triggers, built-in capabilities, packs and state"
 published: true
-date: 2026-11-15T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, behaviors, triggers, dialogue, quests, packs"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -503,7 +503,7 @@ A server behavior runs only when it is listed in `server-behaviors.json` at the 
 
 The list holds at most 256 ids. It is read at startup and by `/animus behaviors reload`. A listed id that is missing, unavailable or not a server behavior is reported and skipped. Removing an id cancels that behavior's running runs, as replacing a behavior does. Accepting the `denizen` review of `/animus import citizens preview` adds the imported server behaviors to this file, and rolling the import back removes them.
 
-The web editor edits this list as the Server behaviors file: add, remove and reorder the workspace's server behaviors, then apply it with the `apply:behaviors` scope. The list has no `revision`. The **Server behavior** switch in a behavior's **Behavior** section sets `"server": true` and raises any timer below 20 ticks to 20.
+The web editor edits this list as **Server behaviors** in the Library: add, remove and reorder the workspace's server behaviors, then apply it with the `apply:behaviors` scope. The list has no `revision`. **Run on the server**, under **Settings** on a behavior's **Steps** tab, sets `"server": true`, adds the behavior to the list and raises any timer below 20 ticks to 20.
 
 A server behavior has no NPC. It may declare only `execution`, `player` and `global` variables, and it may use only these events: `player_join`, `player_quit`, `player_chat`, `command`, `server_start`, `timer`, `player_death`, `player_respawn`, `player_world_change`, `module` and the [world events](#world-events). NPC behaviors cannot use the player and server events. Capabilities that need an NPC refuse a server run with `no-npc`: `say`, `look` (unless `npc` names one), `navigate`, `stop-navigation`, `play-recording`, `resume-patrol`, `set-appearance`, `set-equipment`, `set-attribute`, `combat-control`, `build`, `play-animation`, `stop-animation`, `choices`, `npc-state`, `player-in-range`, flags and quests with `npc` or `relationship` scope, sounds and particles `at` the NPC, and teleports of or to the NPC.
 
@@ -919,6 +919,8 @@ The schema catches most mistakes as you type, and the compiler has the final wor
 Diagnostics say what a position accepts. A misspelled field lists the allowed fields and suggests the nearest one, such as `unsupported field for action; allowed: type, capability, arguments, bindings, expressions, templates; did you mean capability?`, and the same holds for node types, trigger events, routines, variables, argument names and capability IDs. Value problems name the expected type, range, choices or alternatives.
 
 ## Checking behaviors offline
+
+**Test** in the [web editor](/animus/14-web-editor#testing) runs a behavior without a server: the NPC acts it out, and you answer its questions.
 
 The converter checks a directory without a server, using the same catalog, compiler and built-in capability checks:
 

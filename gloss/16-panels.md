@@ -2,7 +2,7 @@
 title: "Panels"
 description: "Place persistent hologram menus in the world"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -110,10 +110,12 @@ definition and logs the failure by filename; a broken file on first startup does
 <video src="https://media.volmitsoftware.com/gloss-assets/demos/world-panel-editor.webm" aria-label="World panel authoring, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-In a menu flow map, an Advanced kind, open the inspector's **World panel** section and use **Create world panel** to supply an id, root menu, world key and world UUID.
-**Import** reads a runtime panel file. Once linked, **Export world panel** in the inspector's **...** menu writes that definition
-without the local flow layout. The inspector edits placement, world binding, follow behavior,
-visibility and `show`. Duplicating a linked panel assigns a new runtime id and UUID while copying
+In a menu flow map, select **World panel** in Contents, enter the root menu, panel id, world key and world UUID, and choose **Create world panel**.
+**Import world panel** reads a runtime panel file. Once linked, **Export world panel** in the panel's **...** menu writes that definition
+without the local flow layout. The panel's settings hold placement, world binding, follow behavior,
+audience, ranges and `show`. In **Design**, **World panel** in the bar shows the panel in a block world, where you
+drag its place, height, direction and size; **Play** lets you use it, and **Panel access** in **Sample** tries it
+without the view or interaction permission. Duplicating a linked panel assigns a new runtime id and UUID while copying
 its settings, and applied edits support undo and redo.
 
 ## Placement, rotation and scale
@@ -308,7 +310,7 @@ stays open. `/gloss panel cancel` discards the staged state and clears the previ
 ## Opening a panel in the web editor
 
 A [paired web editor](/gloss/18-web-editor#pairing) lists every panel under Menus and screens as a
-flow map (an Advanced kind) with its world panel linked, next to the menus and images it uses. Browser autosave stays local, and
+flow map with its world panel linked, next to the menus and images it uses. Browser autosave stays local, and
 **Publish** sends your changes; the server applies each one after checking it still matches the copy
 you started from. Pairing needs `gloss.editor.pair`.
 

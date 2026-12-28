@@ -2,7 +2,7 @@
 title: "Animus"
 description: "JSON-defined NPCs with behaviors, navigation, combat, shops, GUIs, and a web editor"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, npc, bukkit, paper, spigot, folia, fabric, neoforge, forge"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -56,6 +56,7 @@ Animus manages NPCs. Each NPC is a JSON definition file that you can edit by han
 
 - [In-game menu *Change NPCs in game with /animus gui*](/animus/21-in-game-toolkit)
 - [Web editor *Pairing and editing in the browser*](/animus/14-web-editor)
+- [Connect an assistant (MCP) *A program on your computer edits the open workspace*](/animus/40-mcp)
 - [Shops *Buy, sell, and trade pages*](/animus/10-shops)
 - [Quests *Givers, stages, rewards, and the journal*](/animus/38-quests)
 - [GUIs, holograms, and menus *Gloss-format windows and text*](/animus/11-guis-holograms-menus)

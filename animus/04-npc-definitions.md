@@ -2,7 +2,7 @@
 title: "Animus: NPC Definitions"
 description: "NPC files, spawning, live edits, appearance, text, inventory and presentation limits"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, npcs, definitions, appearance, hotload"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-11-05T00:00:00.000Z
 
 Each NPC is defined in its NPC file, a JSON file at `npcs/<folders>/<id>.json` in the Animus data folder, directly in `npcs/` or up to 8 folders deep, and the file name must be the `id` (`plugins/Animus/` on Bukkit, `config/animus/` on [mod servers](/animus/16-mod-servers)). Animus shows NPCs to players with packets only: no NPC body is registered as a world entity, and a dormant definition creates nothing in the world.
 
-Folders are yours to arrange: `npcs/guard.json`, `npcs/town/guard.json` and `npcs/world/town/market/guard.json` are all valid places. The folder path is the NPC's folder, stored in its `group` field. `folder=` on commands, editor tokens limited to folders and the web editor's folder tree use it. Ids stay unique across every folder, so moving an NPC between folders never clashes with another NPC of the same id. The web editor's NPC browser can make, rename, move and delete folders; see [the web editor](/animus/14-web-editor).
+Folders are yours to arrange: `npcs/guard.json`, `npcs/town/guard.json` and `npcs/world/town/market/guard.json` are all valid places. The folder path is the NPC's folder, stored in its `group` field. `folder=` on commands, editor tokens limited to folders and the web editor's folder tree use it. Ids stay unique across every folder, so moving an NPC between folders never clashes with another NPC of the same id. The [web editor](/animus/14-web-editor#npcs-trait-groups-routes-recordings-skins-and-packs) renames and moves folders.
 
 ## NPC file
 
@@ -117,7 +117,7 @@ These fields are optional. Every viewer sees the same result, and it is rebuilt 
 | `inventory` | `size` is a multiple of 9 from 9 to 72; `slots` maps slot numbers to items. The file counts slots from 0, so each number is below `size`. See [inventory](#inventory). |
 | `tags` | At most 32 distinct labels of 1-32 lowercase letters, digits, `_` or `-`, starting with a letter or digit. The [web editor](/animus/14-web-editor) uses them to find and group NPCs. The server stores them and does not act on them. |
 
-`skin`, a pose other than `standing`, `armorStand` and another body's settings are refused on a body that cannot show them, so after changing `type`, remove what the old body used. The [web editor](/animus/14-web-editor) lists these fields with a remove button.
+`skin`, a pose other than `standing`, `armorStand` and another body's settings are refused on a body that cannot show them, so after changing `type`, remove what the old body used. The [web editor](/animus/14-web-editor) lists them under the body with **Remove what is left over**, and offers to take the skin off.
 
 `/animus spawn` checks every equipment item against the running server, so an unknown item or bad component text is refused as `$.equipment.<slot>.id` or `.components`. The [`animus:set-equipment`](/animus/07-behaviors) action replaces a slot until restart or the next definition change.
 
@@ -318,7 +318,7 @@ A player body wears the skin file its `skin` names, `skins/<sha256>.json`, named
 
 A player body without a skin shows one of Minecraft's nine default characters (Steve, Alex, Ari, Efe, Kai, Makena, Noor, Sunny or Zuri) with slim or classic arms, picked from the NPC's `uuid`, so it is the same one on every client. The [web editor](/animus/14-web-editor#npcs-trait-groups-routes-recordings-skins-and-packs) names and draws that same skin.
 
-A skin from a player name, or your own, comes signed from Mojang: `/animus npc skin <npc> <name>`, or **Player name** in the web editor's skin chooser on a paired server. A skin [MineSkin](https://mineskin.org) already signed is read by its link or id (`https://mineskin.org/skins/<uuid>`, `https://minesk.in/<id>`): `url=` with a MineSkin link, **Skin address** in the Animus menu, or **MineSkin link or id** in the web editor. A PNG or any other PNG address is signed through MineSkin with the key in [`[skins]`](/animus/03-configuration#skins): the web editor's upload on a paired server, `/animus npc skin url=` or `file=`, and **Skin address** in the Animus menu. A skin an NPC or trait group wears that is still unsigned but keeps its `image` or a texture address, such as one uploaded in a web editor that was not paired, is signed within about 15 seconds of being worn: the signed file replaces it, every wearer moves to it as one change with **[Undo]**, and the console says so in one line. An unsigned skin with neither is named once in the console; upload its PNG again. A refused signing is tried again after 30 minutes.
+A skin from a player name, or your own, comes signed from Mojang: `/animus npc skin <npc> <name>`, or **Player name** in the web editor's skin chooser. A skin [MineSkin](https://mineskin.org) already signed is read by its link or id (`https://mineskin.org/skins/<uuid>`, `https://minesk.in/<id>`): `url=` with a MineSkin link, **Skin address** in the Animus menu, or **MineSkin** in the web editor's skin chooser. A PNG or any other PNG address is signed through MineSkin with the key in [`[skins]`](/animus/03-configuration#skins): the web editor's upload on a paired server, `/animus npc skin url=` or `file=`, and **Skin address** in the Animus menu. A skin an NPC or trait group wears that is still unsigned but keeps its `image` or a texture address, such as one uploaded in a web editor that was not paired, is signed within about 15 seconds of being worn: the signed file replaces it, every wearer moves to it as one change with **[Undo]**, and the console says so in one line. An unsigned skin with neither is named once in the console; upload its PNG again. A refused signing is tried again after 30 minutes.
 
 `animus:skin` says where a player body's skin comes from beyond its file:
 
@@ -359,7 +359,7 @@ The inventory is stored data. Nothing renders it and no item moves in or out of 
 
 `owner` names the player who owns the NPC, as Citizens' owner trait does; an NPC without it is a server NPC. A player owns what they make, and without `animus.admin` they change only NPCs they own, up to their limit of NPCs; only an admin changes the field itself. An owned NPC can never do more than its owner may: running commands, operator commands, lent permissions, server behaviors, reaching other players and making items each need an `animus.owned.*` node its owner holds, checked whenever the definition is saved and again as its behaviors run. [NPCs players own](/animus/02-commands-permissions#npcs-players-own) lists the nodes and what each allows.
 
-`/animus inspect` ends its first line with `owner` and the player's last known name, or their UUID when the server never saw them. In the web editor, **Owner** sits under Basics, Identity in Advanced mode, and picks the player by name from the players the paired server has seen; it also takes a UUID typed in. Plugins and modules read it with `NpcDefinition.owner()` and from the definition snapshot.
+`/animus inspect` ends its first line with `owner` and the player's last known name, or their UUID when the server never saw them. In the web editor, **Owner** sits under Basics, Identity, and picks the player by name from the players the paired server has seen; it also takes a UUID typed in. Plugins and modules read it with `NpcDefinition.owner()` and from the definition snapshot.
 
 ## Interactions
 
@@ -371,7 +371,7 @@ A click with the [wand](/animus/21-in-game-toolkit#the-wand) edits the NPC, and 
 2. The first of these that answers opens, and the rest never see the click: hiring (`animus:hire`, right-click), a [quest](/animus/38-quests) that has something for the player (right-click), the shop (`animus:shop`) and the GUI (`animus:gui`), each on the click its `openOn` names.
 3. A right-click without sneaking that nothing above took: the player rides the NPC when **Players can ride it** (`animus:riding`) is on, else takes the [seat](/animus/05-movement-mounts-riding#sitting-on-an-npc).
 
-A sneaking player with `animus.admin` skips the shop, the GUI, quests and hiring. The web editor's **Talk and trade** tab says who answers each click when more than one thing does, such as "Right-click starts Greeter, then opens Bakery."
+A sneaking player with `animus.admin` skips the shop, the GUI, quests and hiring. The web editor says who answers each click under **On click**, below an NPC's preview, and a press on the NPC [in the preview](/animus/14-web-editor#npcs-trait-groups-routes-recordings-skins-and-packs) plays what a click does.
 
 ## Work and visibility limits
 

@@ -2,7 +2,7 @@
 title: "Server List MOTD"
 description: "Configure server-list responses, request selectors, icons and server links"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -194,13 +194,13 @@ Edits to `motd.json` and to `[features] motd` in `gloss.toml` both apply automat
 A [paired web editor](/gloss/18-web-editor#pairing) lists this document under HUD and server list and
 publishes your changes to it.
 
-The editor exposes rotation, icon sets, server state, request selectors, count policies, hover-sample modes, and independent server links in the inspector. Unknown imported fields remain in the exported document, including fields inside policy objects. Edits participate in undo and redo.
+Each entry in Contents has its lines, weight, server icon and icon set, hover sample and counts with their modes, and, under **When**, its request selectors. The document itself has the rotation, the server state, an icon and icon set of its own, and independent server links. Unknown imported fields remain in the exported document, including fields inside policy objects. Edits participate in undo and redo.
 
-In Advanced mode, enable **Status request simulator** above the preview to supply a requested hostname, client protocol number, an ISO timestamp with `Z` or a UTC offset, real online and maximum counts, and a server-state override. Select Paper, Spigot, or Velocity to apply that platform's supported status fields. A blank protocol represents unavailable metadata; a blank state uses the document state. The simulator shows eligible responses, the selected entry, resolved icon path, and published links. Turn off **MOTD feature enabled** to check independently published links.
+Open **Sample** on the stage and turn on **Simulate request selection** to supply a requested hostname, client protocol number, an ISO timestamp with `Z` or a UTC offset, and a server-state override. The real counts are **Online** and **Max online** in the same sample. Select Paper, Spigot, or Velocity to apply that platform's supported status fields. A blank protocol represents unavailable metadata, a blank time is the current time, and a blank state uses the document state. The sample then shows the selected entry, resolved icon path, and published links. Turn off **MOTD feature enabled** to check independently published links.
 
-**Refresh ping** advances the simulated sequence position and weighted sample. Time rotation uses the supplied timestamp. Named time zones apply IANA calendar and daylight-saving rules. The preview's weighted samples are reproducible; they do not predict a live server's random selection. Direct entry inspection bypasses request selectors.
+The stage is the server list of the game. A press on the server sends a new ping, which advances the simulated sequence position and weighted sample. Time rotation uses the supplied timestamp. Named time zones apply IANA calendar and daylight-saving rules. The preview's weighted samples are reproducible; they do not predict a live server's random selection. Without the simulation, the stage shows the entry you select in Contents and bypasses request selectors.
 
-The editor previews a compatible client, so configured version text leaves the player count and ping bars visible. Hover the player count to read a replacement sample list. Inherited samples come from the real server response and are not available in this preview. Images render when their files are available in the editor workspace; otherwise the resolved path is still shown. Server-link labels and URLs are listed for inspection rather than rendered as a Minecraft pause menu.
+The editor previews a compatible client, so configured version text leaves the player count and ping bars visible. Hover or press the player count to read the sample list; an inherited list has the sample players of the editor, up to 12. Images render when their files are available in the editor workspace; otherwise **Server icon** in the sample still has the resolved path. The arrow on the icon joins the server, where **Server Links** in the pause menu lists the links. A press on a link opens its settings.
 
 MOTD documents use schema 1. See [Data Files & Hot Reload](/gloss/03-data-files) and
 [Tablist](/gloss/06-tablist).

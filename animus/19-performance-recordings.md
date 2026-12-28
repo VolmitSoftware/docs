@@ -2,7 +2,7 @@
 title: "Animus: Performance Recordings"
 description: "Recording a player's movement and replaying it on an NPC: files, capture commands, the ghost, playback and settings"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, recordings, playback, navigation, ghost"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -255,6 +255,10 @@ recording=market-loop playback=loop cursor=420/1180 state=playing
 | `finished` | A `once` playback reached its last frame |
 
 A missing or invalid recording is shown as `route-error=` with the reason. The NPC keeps playing its last valid recording, or stands at its position when it never had one. With `recordings.enabled = false`, NPCs with a recording stand still and show `route-error=recordings are disabled in config.toml`.
+
+### In the web editor
+
+A recording opens in 3D in the [web editor](/animus/14-web-editor#recordings), played by the first NPC that uses it. There you scrub through it, jump to its events, trim its start and end, and set its playback and speed.
 
 ### Making a route from a recording
 

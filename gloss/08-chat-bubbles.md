@@ -2,7 +2,7 @@
 title: "Chat Bubbles"
 description: "Show a player's chat above their head"
 published: true
-date: 2026-11-28T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -260,7 +260,7 @@ Channel messages apply enabled emoji tokens and triggers when the sender has `gl
 <video src="https://media.volmitsoftware.com/gloss-assets/demos/channel-editor.webm" aria-label="Chat channel authoring, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-Enable `channels = true` under `[features]` in `gloss.toml` to use Gloss chat formatting and mentions. The switch applies on config reload, including when enabling channels after startup. Chat commands are registered at startup and become usable when channels are enabled. Channel documents use schema 2 under `channels/<id>.json`. In a [paired web editor](/gloss/18-web-editor#pairing), open the global channel under Chat; its **Player mentions** section edits the enabled switch, the tagged message format, the tagged-name style, and the sound.
+Enable `channels = true` under `[features]` in `gloss.toml` to use Gloss chat formatting and mentions. The switch applies on config reload, including when enabling channels after startup. Chat commands are registered at startup and become usable when channels are enabled. Channel documents use schema 2 under `channels/<id>.json`. In a [paired web editor](/gloss/18-web-editor#pairing), open the global channel under Chat; its **Player mentions** group sets whether mentions are enabled, the sender permission, the mention pattern, the tagged name style, the tagged message format, and the sound.
 
 Type `@Alex` to mention the online player whose account name is Alex. Matching is case-insensitive and uses the whole name. The tagged recipient sees the highlighted message and hears one notification sound; other recipients see the ordinary channel format. Repeating the same mention in one message does not play multiple sounds. Only recipients allowed to hear the channel receive the notification.
 

@@ -2,7 +2,7 @@
 title: "Overview"
 description: "Choose React features, tweaks, actions, and monitoring tools"
 published: true
-date: 2026-10-13T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -33,5 +33,6 @@ React monitors server performance. Optional features and tweaks control specific
 | [18 - API - Metric Publishing](/react/18-api-metric-publishing) | Metrics API |
 | [19 - API - PlaceholderAPI](/react/19-api-placeholderapi) | `%react_…%` keys |
 | [20 - API - Plugin API Packs](/react/20-api-plugin-api-packs) | Community metric definitions, schema, sources, and web management |
+| [21 - Connect an Assistant (MCP)](/react/21-mcp) | Let a program on your computer read React Web and prepare settings |
 
-Docs `00`–`15` are for operators. Docs `16`–`20` serve plugin developers and pack authors; page 20 also contains the operator workflow.
+Docs `00`–`15` and `21` are for operators. Docs `16`–`20` serve plugin developers and pack authors; page 20 also contains the operator workflow.

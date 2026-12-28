@@ -968,6 +968,10 @@
               {
                 "title": "NMS Bridges & Platform Notes",
                 "href": "/react/14-nms-bridges-platform-notes"
+              },
+              {
+                "title": "Connect an Assistant (MCP)",
+                "href": "/react/21-mcp"
               }
             ]
           }
@@ -1258,6 +1262,10 @@
                 "href": "/gloss/18-web-editor-tutorial"
               },
               {
+                "title": "Connect an assistant (MCP)",
+                "href": "/gloss/18c-mcp"
+              },
+              {
                 "title": "Self-Hosted Editor Relay",
                 "href": "/gloss/18b-sync-relay"
               },
@@ -1441,6 +1449,10 @@
               {
                 "title": "Web editor",
                 "href": "/animus/14-web-editor"
+              },
+              {
+                "title": "Connect an assistant (MCP)",
+                "href": "/animus/40-mcp"
               },
               {
                 "title": "Shops",

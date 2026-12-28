@@ -2,7 +2,7 @@
 title: "Animus: Quests"
 description: "Built-in quests with givers, stages, objectives, rewards, a journal and behavior hooks"
 published: true
-date: 2026-11-09T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "animus, quests, npc, behaviors, journal"
 editor: markdown
 dateCreated: 2026-11-09T00:00:00.000Z
@@ -181,4 +181,4 @@ Each player's quests are saved in `plugins/Animus/state/quests/<uuid>.json` two 
 
 Quests run the same on Paper, Spigot, Folia and the mod loaders. On Folia, quest work runs on the player's region, and a kill counts on the killer's region. On mod servers, use `/animus quest journal` for the journal; the economy is the one a [Java module](/animus/99-java-modules-api) provides, and NPC kill objectives do not count.
 
-The [web editor](/animus/14-web-editor) edits quests as Quest files.
+The [web editor](/animus/14-web-editor#quests) edits quests under **Quests** in the Library. Its preview goes through a quest step by step, and in [the town](/animus/14-web-editor#the-town) you take it from its giver and hand it in.

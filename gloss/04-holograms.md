@@ -2,7 +2,7 @@
 title: "Holograms"
 description: "Create, edit, position, and format persistent Gloss holograms"
 published: true
-date: 2026-12-05T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -12,7 +12,7 @@ Each JSON file in `plugins/Gloss/holograms/` defines one persistent hologram. Th
 
 Hologram text, object lines and box parts share the limits in `[visibility]`. Each entity shown to one viewer consumes one unit; a world display shown to ten viewers consumes ten units. Existing groups reconcile their membership and admission on each refresh; a refused group stays hidden and retries on its next refresh. Reduced and minimal detail omit boxes and particle layers; culled detail hides the hologram. Text and object-line groups are admitted independently of optional boxes. World displays require a server API that can hide an entity before viewer admission; Gloss does not publish a display when that capability fails.
 
-A [paired web editor](/gloss/18-web-editor#pairing) lists every hologram under World. Check text size and placement in a Minecraft client, since the browser preview does not reproduce the client renderer.
+A [paired web editor](/gloss/18-web-editor#pairing) lists every hologram under World. Its stage draws the hologram in a block world with the letters, textures and brightness of the client, at the distance, angle and time of day you choose. In **Player**, a press on a line runs its click actions and turns the page. Mobs other than players, zombies, skeletons, creepers, pigs, cows and sheep are flat pictures there, and a player head wears a default skin. See [Previews](/gloss/18-web-editor#previews).
 
 ## The hologram document
 

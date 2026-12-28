@@ -2,7 +2,7 @@
 title: "Animus: Configuration"
 description: "Every config.toml setting, its default and range, and how changes apply live"
 published: true
-date: 2026-11-12T00:00:00.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, configuration, config.toml, hotload"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -431,7 +431,7 @@ These keys control how the [web editor](/animus/14-web-editor) reaches the serve
 | `tlsCertificate` | `""` | File path | PEM certificate. Set together with `tlsPrivateKey` |
 | `tlsPrivateKey` | `""` | File path | PEM private key |
 | `allowedOrigins` | `["https://animus.volmitsoftware.com", "https://animus-editor.web.app", "https://animus-editor.firebaseapp.com"]` | At most 32 | Browser origins accepted, as `scheme://host[:port]`. `http://` only on loopback. To use an editor you serve yourself, add its origin, such as `http://127.0.0.1:8098` |
-| `tokenDays` | `7` | 1-365 | Days a pairing lasts without use. Each use starts the days again |
+| `tokenDays` | `7` | 1-365 | Days a pairing lasts without use. Each use starts the days again, so a pairing in use never ends by age |
 | `auditDays` | `30` | 1-3650 | Days of editor audit log kept |
 | `requestBodyBytes` | `4194304` | 1024-67108864 | Size of one request |
 | `importBodyBytes` | `16777216` | 1024-268435456 | Size of one uploaded import |
@@ -447,7 +447,7 @@ These keys control how the [web editor](/animus/14-web-editor) reaches the serve
 | `idempotencyHours` | `24` | 1-168 | How long the result of an applied change set is remembered for safe retries |
 | `terrainRadius` | `160` | 0-1024 | How far the editor may read terrain, in blocks, around each NPC the token can see: its position, its route points and the legs between them, its schedule places, its anchors, and where it stands now while spawned. `0` turns terrain reads off |
 | `relayEnabled` | `true` | | Use the relay. The server connects only after the first `/animus editor pair`, and at each start while a token or pairing exists, so a server nobody paired never dials out |
-| `relayUrl` | `"wss://animus-relay-823521865655.us-central1.run.app"` | `wss://` URL | Relay address, the Volmit relay by default. `ws://` only on `127.0.0.1` or `localhost` |
+| `relayUrl` | `"wss://gloss-relay-437930007071.us-central1.run.app"` | `wss://` URL | Relay address. The default is the relay of all Volmit web editors. `ws://` only on `127.0.0.1` or `localhost` |
 | `relayReconnectMinSeconds` | `1` | 1-3600 | Shortest wait before reconnecting to the relay |
 | `relayReconnectMaxSeconds` | `60` | `relayReconnectMinSeconds`-3600 | Longest wait before reconnecting |
 | `relayFrameBytes` | `1048576` | 65536-16777216 | Largest relay message |

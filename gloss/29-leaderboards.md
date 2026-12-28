@@ -2,7 +2,7 @@
 title: "Leaderboards"
 description: "Rank players by a statistic, placeholder or metric and show the rows in any text"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-11-03T22:20:00.000Z
@@ -10,7 +10,12 @@ dateCreated: 2026-11-03T22:20:00.000Z
 
 A leaderboard ranks players by a number that Gloss samples while they are online. Each file in `plugins/Gloss/leaderboards/` is one board, and its file name is the board's id. Boards draw nothing themselves. Holograms, scoreboards and other text read their rows through expressions.
 
-A [paired web editor](/gloss/18-web-editor#pairing) lists every board under HUD and server list. The editor's form sets the source, rows, order, resets, offline players and row text, and keeps any other keys in the file.
+A [paired web editor](/gloss/18-web-editor#pairing) lists every board under HUD and server list. The editor sets the source, rows, order, resets, offline players and row text, and keeps any other keys in the file. The stage ranks sample players in a hologram and a sidebar, using those of the workspace that read the board when there are any. Press a row to raise that player above the next one.
+
+<div class="gloss-demo" data-demo="leaderboard-editor">
+<p><strong>Leaderboard authoring</strong> Browser editor. Silent capture.</p>
+<video src="https://media.volmitsoftware.com/gloss-assets/demos/leaderboard-editor.webm" aria-label="Leaderboard authoring, browser editor" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
 
 ## Document
 

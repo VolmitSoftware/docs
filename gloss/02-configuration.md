@@ -417,10 +417,11 @@ The web editor's pairing, the server's own listener and its relay connection. Se
 | `enabled` | `true` | | Turn the web editor on: pairing, the listener and the relay connection |
 | `serverName` | `""` | At most 64 characters | Name the editor shows for this server. Empty uses the first line of the MOTD, else the server folder's name |
 | `editorUrl` | `"https://gloss.volmitsoftware.com"` | | Editor address that pairing links open |
-| `listenerEnabled` | `true` | | Serve the editor on this server's own HTTP listener |
+| `listenerEnabled` | `true` | | Accept browsers on this server's own HTTP listener. It opens with the first pairing |
 | `listenAddress` | `"127.0.0.1"` | | Address the listener binds. Plain HTTP only on loopback; any other address needs `tlsCertificate` and `tlsPrivateKey` |
 | `port` | `9799` | 0 to 65535 | Listener port; `0` picks a free one |
 | `advertisedUrl` | `""` | | The `https://` address of a TLS proxy in front of the loopback listener. Pairing links carry it |
+| `trustedProxies` | `[]` | At most 32 | IP addresses of proxies in front of the listener. A request from one counts under the client address it names in `X-Forwarded-For` |
 | `tlsCertificate` | `""` | | PEM certificate chain, relative to the Gloss folder |
 | `tlsPrivateKey` | `""` | | Unencrypted PKCS#8 PEM private key for `tlsCertificate`, relative to the Gloss folder |
 | `allowedOrigins` | `["https://gloss.volmitsoftware.com", "https://gloss-editor.web.app", "https://gloss-editor.firebaseapp.com"]` | At most 32 | Exact browser origins (`scheme://host[:port]`) the listener accepts; `http://` only on loopback |
@@ -447,7 +448,7 @@ Values outside a range are clamped. Gloss checks the addresses when it loads the
 - An `allowedOrigins` entry that is not `scheme://host[:port]`, or is `http://` on another host, is dropped with a warning.
 - `tlsCertificate` and `tlsPrivateKey` work only together. With one of them empty, TLS stays off and Gloss logs a warning.
 
-With `enabled = false`, `/gloss editor` answers `Editor not running; set [editor] enabled = true in gloss.toml`. The relay connection opens at the first `/gloss editor pair`, then at every start while a token exists.
+With `enabled = false`, `/gloss editor` answers `Editor not running; set [editor] enabled = true in gloss.toml`. The listener and the relay connection open at the first `/gloss editor pair`, then at every start while a token exists, and close a day after the last one ended.
 
 Every `[editor]` key applies when `gloss.toml` reloads. A listener key restarts only the listener, a relay key only the relay connection, and paired browsers stay paired. The server's key and the tokens live in `plugins/Gloss/editor/`.
 

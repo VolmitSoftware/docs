@@ -2,7 +2,7 @@
 title: "Samplers & Metrics"
 description: "Metric IDs, measurement units, availability, and history behavior"
 published: true
-date: 2026-10-17T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "react"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -25,21 +25,11 @@ Samplers are React's measurement units. They feed monitors, map renderers, and P
   first and last source timestamps. Repeated cached readings remain separate captures.
 - History is kept on disk under `plugins/React/history/`. Retention per tier is in
   [01 - Installation & Configuration](/react/01-installation-configuration#metric-history).
-- In React Web, switch to Advanced mode to see the **Metrics** page. It lists every sampler with
-  its current, minimum and maximum reading (twenty to a page, the unit once under its name) and
-  charts one sampler's stored history over the last hour, day, week, 30 days or everything kept;
-  the chart's (i) names the stored span, point count and resolution. A sampler that has stored nothing says so instead of
-  showing a date range. The address carries the sampler (`?metric=<id>`), and the sampler rows on
-  **Performance > Internals** open their history there. A sampler missing from the latest live
-  update shows `--` until it reports again.
-- The charts on **Overview** and **Performance** (tick time and its percentiles, heap, disk and
-  network rates, React's own tick time) have a range switch in their heading. **Live** draws the
-  readings since the page opened. **1h**, **6h** and **24h** draw what the server kept, as 360
-  averages of 10 seconds, 1 minute and 4 minutes, and keep adding live readings. The pick applies
-  to every chart of that server, and the browser remembers it. React keeps these ranges in memory
-  for those samplers only (about 170 KB, whatever the uptime), fills them from the stored history
-  when it starts, so they survive a restart, and updates them on its history thread, never the
-  server thread.
+- For tick time and its percentiles, heap, disk and network rates, and React's own tick time, React
+  also keeps the last hour, six hours and day in memory, as 360 averages of 10 seconds, 1 minute and
+  4 minutes (about 170 KB, whatever the uptime). It fills them from the stored history when it
+  starts, so they survive a restart, and updates them on its history thread, never the server
+  thread.
 - `GET /api/v1/metrics/range?range=1h` (or `6h`, `24h`; optional `ids=a,b` to narrow the samplers)
   returns one range in one response: `range`, `stepMs`, `fromMs`, `toMs` and, per sampler, 360
   `values`, oldest first, `null` where nothing was recorded. The bucket that is still filling is
@@ -66,6 +56,48 @@ Samplers are React's measurement units. They feed monitors, map renderers, and P
   `top-world-mspt`, `/react chunk worst`, and the chunk ranking used by
   `action-quarantine-hot-chunks`, `action-prewarm-critical-chunks`, and
   `action-trim-entities-by-age-priority`.
+
+## Metrics in React Web
+
+**Metrics** draws one sampler above a table of its group. The groups are **All**, **Ticks**, **Memory**, **Host**, **World**, **Players**, **Plugins** and **React**. Each row shows the sampler id, the current reading and the last four minutes; select a row to draw it. **Search metrics** looks through all groups. **Host** has **Facts** about the machine under its table.
+
+A range applies to every chart of every server, and the browser remembers it:
+
+| Range | Shows |
+|---|---|
+| **Live** | The last ten minutes and each new reading |
+| **1h**, **6h**, **24h** | The averages that React keeps in memory, or stored history for the other samplers, and each new reading |
+| **7d**, **30d**, **All** | Stored history |
+
+Below the chart are the average, the lowest and the highest value of the range. The dashed line is the [alert limit](/react/01-installation-configuration#settings). Tick time is drawn with P50, P95 and P99. The line below the chart also says since when the server stores the sampler. Tab to a chart and use the arrow keys to read each value.
+
+The address carries the sampler (`?metric=<id>`), so a copied address opens the same chart. The table leaves out samplers for which this server never had a value. One that has only stored values shows the date of the last one. Metrics of [API packs](/react/20-api-plugin-api-packs) always have a row.
+
+## Profiler
+
+The profiler samples what the server's threads run, so you can see which plugin and which method the time goes to. A server has one profiler: starting, stopping and clearing it applies to everyone who looks at it. Controlling it and saving snapshots need the Operator role.
+
+1. Open **Profiler** in React Web and set the sampler in the panel on the right: **Interval** (10 ms), **Threads** (**Server thread** or **All threads**) and **Stops after** (10 min). A shorter interval catches shorter calls but costs the server thread more.
+2. Select **Start**, and **Stop** when you have enough samples. They stay until you start again or choose **Clear** in the **...** menu.
+3. Read the samples in one of the views:
+
+| View | Shows |
+|---|---|
+| **Plugins** | Each plugin's share of the samples and its top method. Select one for details; **Only** narrows the other views to it |
+| **Methods** | The methods with the most time of their own (**Self**) or with everything they call (**Total**) |
+| **Call tree** | Which method calls which |
+| **Flame graph** | The call tree as boxes; the wider, the more samples. Select a box to zoom in |
+| **Threads** | The share and state of each thread |
+
+**Idle threads** includes threads that only wait. **Update every** sets how often the page reads new samples.
+
+**Save a snapshot** keeps the profile on the server in `plugins/React/snapshots/`. **Snapshots** lists the saved profiles and heatmaps, where you open, export or delete them. The server keeps the newest 50; `snapshotRetention` in [`web.toml`](/react/01-installation-configuration#web-settings) changes that.
+
+[`/react profiler`](/react/02-commands-permissions#react-profiler-prof) and [`/react snapshot`](/react/02-commands-permissions#react-snapshot-snap) do the same from the game or the console. For a JDK Flight Recorder file, use the action [`capture-profile`](/react/09-actions-catalog#capture-profile).
+
+## Plugin cost
+
+**Plugins** > **Installed** in React Web (**Mods** on a mod server) lists every plugin with its version, the time measured on the server thread and its share, split into kinds such as tasks, events and entities. Select a plugin for its cost by kind and for links to its metrics and to the profiler. The cost of event handlers is measured by [event instrumentation](/react/01-installation-configuration#event-instrumentation).
 
 ## Built-in samplers
 

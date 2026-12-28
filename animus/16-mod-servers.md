@@ -2,7 +2,7 @@
 title: "Animus: Mod Servers"
 description: "Running Animus on Fabric, NeoForge and Forge servers, and what differs from Bukkit"
 published: true
-date: 2026-12-21T00:53:31.000Z
+date: 2026-12-27T00:00:00.000Z
 tags: "animus, fabric, neoforge, forge, mods, compatibility"
 editor: markdown
 dateCreated: 2026-11-05T00:00:00.000Z
@@ -47,7 +47,8 @@ After installing, run `/animus status` from the console or as an operator to che
 |---|---|
 | `animus.status` | Everyone |
 | `animus.build.donate` | Everyone |
-| `animus.admin` and the nodes under it, `animus.debug`, `animus.debug.mode`, `animus.hotload.notify`, `animus.editor.commands`, `animus.editor.notify` | Operators (permission level 2 and above) |
+| `animus.admin` and the nodes under it, `animus.debug`, `animus.debug.mode`, `animus.hotload.notify`, `animus.editor.notify` | Operators (permission level 2 and above) |
+| `animus.editor.commands` | Operators of permission level 4 |
 | `animus.ride` and the custom nodes `animus:riding` names in `permission` | Operators |
 | `animus.seat` | Everyone |
 

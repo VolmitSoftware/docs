@@ -2,7 +2,7 @@
 title: "Scoreboards & Groups"
 description: "Create conditional scoreboards and select them by player or Vault group"
 published: true
-date: 2026-11-13T00:00:00.000Z
+date: 2026-12-28T00:00:00.000Z
 tags: "gloss"
 editor: markdown
 dateCreated: 2026-08-19T00:00:00.000Z
@@ -16,13 +16,13 @@ For conditional action bars, boss bars, and titles, see [Screen Surfaces](/gloss
 
 A [paired web editor](/gloss/18-web-editor#pairing) lists every board under HUD and server list.
 
-In the editor's Advanced mode, expand **Row settings** beneath a row to set its stable ID, visibility condition, score value, score format, or section reference. Editing the label preserves these settings.
+In the editor, open a line to set its **Row type**, **Row ID**, **Value**, **Score format**, and **Line visibility**. The row type **Section reference** places a section instead of text. Editing the text preserves these settings.
 
-In Advanced mode, use **Reusable sections** to add, rename, or remove named row lists; renaming updates references throughout that presentation. **Rotating pages** edits each page’s ID, condition, duration, title inheritance, rows, and rotation order. Removing a referenced section leaves a validation error until its references are updated.
+**Sections** in Contents adds, renames, or removes named row lists; renaming updates references throughout that presentation. **Pages** holds each page’s ID, condition, duration, title, rows, and rotation order; **Same as the look** keeps the presentation's title. Removing a referenced section leaves a validation error until its references are updated.
 
-**Layout policy** selects truncation or overflow rejection and overrides title, text, and value intervals independently. These controls are available for the default presentation and every variant.
+**Rotation and refresh** selects truncation or overflow rejection and overrides title, text, and value intervals independently. **Looks** in Contents lists the default presentation and every variant, and each has these controls.
 
-In Advanced mode, **Native objectives** enables and configures player-list and below-name slots, including viewer and subject conditions, formats, refresh intervals, and conflict policies. Unknown properties survive editing, export, and undo. The sidebar preview expands sections and rotates eligible pages against the selected viewer context and the browser clock. Native player-list and below-name placement is controlled by Minecraft and is not rendered in the sidebar preview.
+**Objectives** in Contents enables and configures the **Player list** and **Below name** slots, including viewer and subject conditions, formats, refresh intervals, and conflict policies. Unknown properties survive editing, export, and undo. The sidebar preview expands sections and rotates eligible pages against the selected viewer context and the browser clock. Native player-list and below-name placement is controlled by Minecraft and is not rendered in the sidebar preview.
 
 ## The board document
 
@@ -325,7 +325,7 @@ keep the rows ordered.
 
 With `[features] boards = false`, no Gloss sidebar renders. Board documents remain editable.
 
-The web editor can edit board selection, the base presentation, and complete variants.
+The web editor can edit board selection, the default presentation, and complete variants.
 
 ## Groups
 
