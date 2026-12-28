@@ -109,9 +109,9 @@ These are much smaller than a city: one chest, one shulker box and two shulkers,
 
 ## Dungeons
 
-A sunken cut is a sharp-edged hole that goes right through an island. The land that was cut out of it hangs in the hole in pieces, with rooms inside them. Stairs lead down from piece to piece to an open room at the bottom, where a beacon stands among the treasure chests. Its beam shows from far away.
+A sunken cut is a sharp-edged hole that goes right through an island. The land that was cut out of it hangs in the hole in pieces, with rooms inside them. Stairs lead down from piece to piece to an open room at the bottom, where a tall column of light stands among the treasure chests.
 
-![The three sunken cuts from above, each with the beam of its beacon, then the view up from the bottom, the treasure room and the view down from the edge](https://media.volmitsoftware.com/iris-assets/structures/end-dungeons.webp)
+![The three sunken cuts from above, then the view up from the bottom, the treasure room and the view down from the edge](https://media.volmitsoftware.com/iris-assets/structures/end-dungeons.webp)
 
 | Key | Shape | Rooms | Depth in blocks | Chests |
 |-----|-------|-------|-----------------|--------|
@@ -119,7 +119,7 @@ A sunken cut is a sharp-edged hole that goes right through an island. The land t
 | `end/dungeon/cut-2` | Five long slices side by side | 10 | 83 | 7 |
 | `end/dungeon/cut-3` | Five plates around a well, and a deep pillar beside them | 12 | 105 | 8 |
 
-Each also has an ender chest, three shulker boxes and twelve shulkers. The chests at the beacon hold the best loot, such as diamonds, enchanted diamond tools and netherite scrap. One chest at the bottom of `cut-3` can hold an elytra.
+Each also has an ender chest, three shulker boxes and twelve shulkers. The chests around the column hold the best loot, such as diamonds, enchanted diamond tools and netherite scrap. One chest at the bottom of `cut-3` can hold an elytra.
 
 Sunken cuts are in Amethyst Rift, Stillfall, The Dimming, The Unmaking and White Sails.
 
