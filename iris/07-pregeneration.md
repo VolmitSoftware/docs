@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-29T03:57:57.143Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -10,6 +10,8 @@ dateCreated: 2026-08-09T00:00:00.000Z
 Pregeneration creates chunks before players explore them. Each job covers a square around a center coordinate, with the radius measured in blocks. Iris runs one pregeneration job at a time per server.
 
 While a job runs, Iris raises or lowers the number of chunks it generates at the same time. It follows the measured speed and the memory left in the Java heap. A larger area needs more time and disk space, but not more memory.
+
+Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunks finish, Iris can prepare structure locations, base heights, water and deep lava caves for the next region. With [GPU acceleration](/iris/03-configuration#gpu-acceleration), Iris can also process a region’s tunnels in bands 128 blocks high. It only requests the cave shapes and heights in use. The CPU completes any work that a chunk needs before a batch is ready.
 
 Asynchronous jobs can start chunks in the next MCA region while requests from the previous region are still finishing. The limit applies to the whole job across these regions.
 

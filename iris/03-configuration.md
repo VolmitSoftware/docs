@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-29T04:27:26.648Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -47,6 +47,24 @@ This example shows where the fields belong; keep the other settings in your file
 ## Storage durability
 
 Iris writes generation-history and saved-biome records immediately and forces them to storage in the background within about two seconds. It also forces every pending record when the world saves, when the server shuts down, when a pregeneration job finishes, and before a pack update is activated. A crash of the server process loses no records. An operating-system crash or power loss can lose the records written in the last two seconds. The JVM option `-Diris.durability=relaxed` disables forced writes entirely and relies on operating-system buffering. It preserves the record formats, but a crash or power loss can lose recent writes. Remove the option to restore the default policy.
+
+## GPU acceleration
+
+On 64-bit Java 25, Iris looks for an OpenCL GPU when the world uses hydrology or cave carving. Place `--enable-native-access=ALL-UNNAMED` before `-jar`. The startup log names the GPU and the calculations it supports.
+
+| Calculation | GPU work | CPU work |
+|---|---|---|
+| Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
+| River channels | Finds the nearest wet segments around a change in water level on devices with double precision | Checks the selected segments, resolves uncertain distances and sets the water levels |
+| River banks | Rules out distant river segments on dense river banks and around ponds | Measures exact distances and chooses the river, bank and water level |
+| Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
+| Simplex tunnels | Calculates carve masks on devices with double precision. On single-precision devices it identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
+
+Iris uses the CPU while the driver starts, when a batch is too small or unavailable, and when a device check fails. If a water calculation repeatedly takes too long on the GPU, Iris runs it on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. The pack and world files work on either path.
+
+| JVM property | Default | Takes effect | Use |
+|---|---|---|---|
+| `iris.gpu` | `auto` | **Restart** | Add `-Diris.gpu=off` before `-jar` to disable these OpenCL calculations. The existing `-Dvolmlib.gpu=off` and `-Dvolmlib.native=off` switches also disable them. |
 
 ## Native Billow noise
 
