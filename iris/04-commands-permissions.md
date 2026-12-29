@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-29T09:48:57.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -215,7 +215,7 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 |---|---|---|
 | `engine-status` | `enginestatus` | Show engine and cache statistics, the total loaded chunks across Iris worlds and each world’s count from the same sample |
 | `update-world` | | Same operation as [`/iris pack update-world`](#pack-iris-pack-pk) |
-| `pack-benchmark` | `packbenchmark` | Measure pack generation speed. Takes `dimension=overworld` (alias `pack`) and `radius=2048` in regions |
+| `pack-benchmark` | `packbenchmark` | Measure pack generation speed. Takes `dimension=overworld` (alias `pack`) and `radius=2048` in blocks. For the End pack, use `/iris developer pack-benchmark dimension=end radius=512` |
 | `regen` | `rg` | Same operation as `/iris studio regen` |
 | `delete-chunk` | `dc` | Player only. Delete the blocks of nearby chunks in an Iris world. `radius=0` is the current chunk |
 | `upgrade` | | Install the dimension datapack for another Minecraft version before you update the server. `version=latest` |

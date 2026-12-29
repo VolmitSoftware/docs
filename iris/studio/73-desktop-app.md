@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-29T04:32:55.528Z
+date: 2026-12-29T09:48:57.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -24,7 +24,7 @@ The desktop app is Studio with Iris built in. The browser draws the ground, the 
 3. When the line says **1,024 chunks**, the land is complete. As long as it begins with **Estimate**, a part of the picture is not from Iris yet.
 4. Turn it with the right mouse button. [3D world](/iris/studio/51-world-3d) explains the other controls.
 
-The built-in Iris engine can use an OpenCL GPU to plan drainage, check river banks and identify cells that stay solid during tunnel carving. Devices with double precision can also compute tunnel shapes, locate nearby river channels and sample shoreline noise. The preview works on the CPU when a compatible GPU is unavailable. See [GPU acceleration](/iris/03-configuration#gpu-acceleration) for the calculations each device handles.
+The built-in Iris engine can use an OpenCL GPU to plan drainage, check river banks and identify cells that stay solid during tunnel carving. Devices with double precision can also compute tunnel shapes, locate nearby river channels and sample shoreline noise. For standard End terrain, the desktop engine uses Metal on Apple Silicon or double-precision OpenCL on Windows and Linux. If you edit a terrain expression, the CPU evaluates the affected shape. The preview works on the CPU when a compatible GPU is unavailable. See [GPU acceleration](/iris/03-configuration#gpu-acceleration) for the calculations each device handles.
 
 The first region after you open or change a project takes the longest, because Iris reads the pack and plans the water first. Depending on your computer, that is between ten seconds and a minute. You can keep working in the meantime.
 

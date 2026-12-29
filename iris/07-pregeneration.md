@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-29T07:14:07.000Z
+date: 2026-12-29T09:48:57.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,9 @@ While a job runs, Iris raises or lowers the number of chunks it generates at the
 
 Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunks finish, Iris can prepare structure locations, base heights, water and deep lava caves for the next region.
 
-With [GPU acceleration](/iris/03-configuration#gpu-acceleration), Iris can process tunnels across a region in bands 128 blocks high. When many chunks use the same tunnel shape at the same height, an idle GPU can prepare that band for the next neighboring region. The CPU handles any calculations a chunk needs before the GPU results are ready.
+With [GPU acceleration](/iris/03-configuration#gpu-acceleration), Iris can calculate terrain for the End pack in small tiles as the job advances. It uses the same terrain settings as exploration.
+
+Iris can also process tunnels across a region in bands 128 blocks high. When many chunks use the same tunnel shape at the same height, an idle GPU can prepare that band for the next neighboring region. The CPU handles any calculations a chunk needs before the GPU results are ready.
 
 Asynchronous jobs can start chunks in the next MCA region while requests from the previous region are still finishing. The limit applies to the whole job across these regions.
 

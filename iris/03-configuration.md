@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T04:27:26.648Z
+date: 2026-12-29T09:48:57.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,10 +50,11 @@ Iris writes generation-history and saved-biome records immediately and forces th
 
 ## GPU acceleration
 
-On 64-bit Java 25, Iris looks for an OpenCL GPU when the world uses hydrology or cave carving. Place `--enable-native-access=ALL-UNNAMED` before `-jar`. The startup log names the GPU and the calculations it supports.
+On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. Water and caves use OpenCL. The bundled End terrain calculations use Metal on Apple Silicon with ARM64 Java or double-precision OpenCL on Windows and Linux. When Iris first uses the GPU for an End terrain profile, the log names the backend and profile.
 
 | Calculation | GPU work | CPU work |
 |---|---|---|
+| End terrain | Samples 3D noise and determines which blocks are solid for matching End profiles | Evaluates precision-sensitive expressions, handles biome boundaries and checks uncertain columns |
 | Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
 | River channels | Finds the nearest wet segments around a change in water level on devices with double precision | Checks the selected segments, resolves uncertain distances and sets the water levels |
 | River banks | Rules out distant river segments on dense river banks and around ponds | Measures exact distances and chooses the river, bank and water level |
@@ -64,7 +65,7 @@ Iris uses the CPU while the driver starts, when a batch is too small or unavaila
 
 | JVM property | Default | Takes effect | Use |
 |---|---|---|---|
-| `iris.gpu` | `auto` | **Restart** | Add `-Diris.gpu=off` before `-jar` to disable these OpenCL calculations. The existing `-Dvolmlib.gpu=off` and `-Dvolmlib.native=off` switches also disable them. |
+| `iris.gpu` | `auto` | **Restart** | Add `-Diris.gpu=off` before `-jar` to disable Metal and OpenCL calculations. The existing `-Dvolmlib.gpu=off` and `-Dvolmlib.native=off` switches also disable them. |
 
 ## Native Billow noise
 
