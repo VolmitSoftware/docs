@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T11:09:16.000Z
+date: 2026-12-29T15:12:04.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -58,9 +58,10 @@ On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-nativ
 | Matching End profiles | Also samples 3D noise for recognized terrain expressions | Evaluates precision-sensitive expressions and handles profile boundaries |
 | Block surfaces | Finds exposed decorations that may need support checks | Checks support, handles spikes and removes unsupported decorations |
 | Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
-| River channels | Metal and double-precision OpenCL find candidates for the nearest wet segment of each river around a change in water level | Checks the selected segments, resolves uncertain distances and sets the water levels |
-| River banks | Metal finds nearby candidates for each bank, valley and water edge. OpenCL rules out distant segments along rivers and around ponds | Measures exact distances and chooses the river, bank and water level |
+| River channels | Metal and OpenCL on Windows and Linux find candidates for the nearest wet segment of each river around a change in water level | Checks the selected segments, resolves uncertain distances and sets the water levels |
+| River banks | Metal and OpenCL on Windows and Linux find nearby candidates for each bank, valley and water edge. OpenCL can also rule out distant segments around ponds | Measures exact distances and chooses the river, bank and water level |
 | Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
+| Cave density | On Windows and Linux, double-precision OpenCL evaluates groups of 3D cave density and warp samples built from signed simplex noise | Checks the first group for each supported noise graph, evaluates unsupported styles and applies the carving rules |
 | Simplex tunnels | Metal and double-precision OpenCL calculate which blocks to carve. Single-precision OpenCL identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
 
 Iris uses the CPU while the driver starts, when the GPU is busy, when a batch is too small or when a device check fails. If a water, surface or terrain interpolation task repeatedly takes too long, Iris runs that task on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. Both paths use the same pack and world files.

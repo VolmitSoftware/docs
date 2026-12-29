@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-29T11:09:16.000Z
+date: 2026-12-29T15:12:04.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -24,7 +24,7 @@ The desktop app is Studio with Iris built in. The browser draws the ground, the 
 3. When the line says **1,024 chunks**, the land is complete. As long as it begins with **Estimate**, a part of the picture is not from Iris yet.
 4. Turn it with the right mouse button. [3D world](/iris/studio/51-world-3d) explains the other controls.
 
-The desktop engine can use Metal on Apple Silicon or OpenCL on Windows and Linux to check block surfaces and interpolate volumetric terrain in built-in and custom packs. Terrain interpolation on OpenCL requires double precision. The CPU evaluates custom expressions, so edits to a biome or style carry through to the preview. Metal and double-precision OpenCL can also calculate which blocks to carve for simplex tunnels. The CPU handles uncertain cells and local restrictions. Metal can search river banks and channels in the preview. OpenCL supports drainage and river banks, and can search channels on devices with double precision. The preview works on the CPU when a compatible GPU is unavailable. See [GPU acceleration](/iris/03-configuration#gpu-acceleration) for the calculations each device handles.
+The desktop engine can use Metal on Apple Silicon or OpenCL on Windows and Linux to check block surfaces and interpolate volumetric terrain in built-in and custom packs. Terrain interpolation on OpenCL requires double precision. The CPU evaluates custom expressions, so edits to a biome or style carry through to the preview. Metal and double-precision OpenCL can also calculate which blocks to carve for simplex tunnels. The CPU handles uncertain cells and local restrictions. Metal on Apple Silicon and OpenCL on Windows and Linux can search river banks and channels in the preview. On Windows and Linux, double-precision OpenCL can also evaluate supported simplex cave density and warp samples. OpenCL supports drainage on all three platforms. The preview works on the CPU when a compatible GPU is unavailable. See [GPU acceleration](/iris/03-configuration#gpu-acceleration) for the calculations each device handles.
 
 The first region after you open or change a project takes the longest, because Iris reads the pack and plans the water first. Depending on your computer, that is between ten seconds and a minute. You can keep working in the meantime.
 

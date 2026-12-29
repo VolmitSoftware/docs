@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-29T11:09:16.000Z
+date: 2026-12-29T15:12:04.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -13,7 +13,7 @@ While a job runs, Iris raises or lowers the number of chunks it generates at the
 
 Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunks finish, Iris can prepare structure locations, base heights, water and deep lava caves for the next region.
 
-Pregeneration and exploration use the same [GPU acceleration](/iris/03-configuration#gpu-acceleration). As each chunk is generated, Iris can send groups of volumetric terrain columns and block surface checks to the GPU. On Apple Silicon, Metal can also search dense river banks and channels around changes in water level. The CPU checks the selected river segments and sets the final water levels. These calculations work with built-in and custom packs. A pack without volumetric terrain can still use the GPU for other tasks.
+Pregeneration and exploration use the same [GPU acceleration](/iris/03-configuration#gpu-acceleration). As each chunk is generated, Iris can send groups of volumetric terrain columns and block surface checks to the GPU. Metal on Apple Silicon and OpenCL on Windows and Linux can search dense river banks and channels around changes in water level. On Windows and Linux, a device with double precision can also evaluate batches of simplex noise for cave density and warping. The CPU checks the selected river segments and sets the final water levels. These calculations work with built-in and custom packs. A pack without volumetric terrain can still use the GPU for other tasks.
 
 For eligible simplex tunnels, Metal and double-precision OpenCL can calculate which blocks to carve across a 512 × 512 block region in bands 128 blocks high. The CPU checks cells near the carving threshold and applies local restrictions such as water and biome boundaries. When many chunks use the same tunnel shape at the same height, an idle GPU can prepare that band for the next neighboring region. The CPU handles any calculations a chunk needs before the GPU results are ready.
 
