@@ -16,6 +16,7 @@
   let loadingTimeout = null;
   let contentNode = null;
   let mountedPath = null;
+  let linkedHeadingShown = false;
   let scheduled = false;
   let pageObserver = null;
   let pageWatching = false;
@@ -2598,6 +2599,19 @@
         mountPageToc(app, main, content);
       }
       alignReferenceToc(main);
+      showLinkedHeading();
+    }
+  }
+
+  // Wiki.js scrolls to the linked heading from the top, past every picture on the way. Starting at the heading skips them.
+  function showLinkedHeading() {
+    if (linkedHeadingShown) {
+      return;
+    }
+    linkedHeadingShown = true;
+    const heading = window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (heading && window.scrollY === 0) {
+      heading.scrollIntoView({ block: 'start', behavior: 'instant' });
     }
   }
 
@@ -2654,7 +2668,20 @@
     }
   }
 
+  // Wiki.js strips the loading attribute. Pictures with a set size keep their place while they load, so only those load on demand.
+  function deferPictures() {
+    const contents = document.querySelector('#root > page > template[slot="contents"]');
+    for (const image of contents?.content.querySelectorAll('img[src][width][height]') ?? []) {
+      const source = image.getAttribute('src');
+      image.removeAttribute('src');
+      image.setAttribute('loading', 'lazy');
+      image.setAttribute('src', source);
+    }
+  }
+
   async function start() {
+    // The capture phase runs before Wiki.js reads the template.
+    window.addEventListener('readystatechange', deferPictures, { capture: true, once: true });
     applyFavicons();
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', applyFavicons, { once: true });
