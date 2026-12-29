@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T20:56:10.000Z
+date: 2026-12-29T21:48:47.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -63,7 +63,7 @@ On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-nativ
 | River banks | Metal on Apple Silicon and OpenCL on Windows and Linux find nearby candidates for each bank, valley and water edge. Metal can search several chunks together while the CPU samples the terrain. OpenCL can also rule out distant segments around ponds | Measures exact distances and chooses the river, bank and water level |
 | Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
 | Cave density | On Windows and Linux, double-precision OpenCL evaluates groups of 3D cave density and warp samples built from signed simplex noise | Checks the first group for each supported noise graph, evaluates unsupported styles and applies the carving rules |
-| Simplex caverns | On Apple Silicon, Metal identifies open and solid blocks in rooms with fixed coverage and supported simplex noise | Checks uncertain cells and applies pillars, terraces, water and depth limits |
+| Simplex caverns | Metal and OpenCL identify open and solid blocks in rooms with fixed coverage and supported simplex noise | Checks uncertain cells and applies pillars, terraces, water and depth limits |
 | Simplex tunnels | Metal and double-precision OpenCL calculate which blocks to carve. Single-precision OpenCL identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
 
 Iris uses the CPU while the driver starts, when the GPU is busy, when a batch is too small or when a device check fails. If a water, surface or terrain interpolation task repeatedly takes too long, Iris runs that task on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. Both paths use the same pack and world files.

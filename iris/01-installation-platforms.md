@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-29T21:04:50.000Z
+date: 2026-12-29T21:48:47.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -38,7 +38,7 @@ Install only one Iris platform jar in the `plugins/` or `mods/` folder.
 
 Native Billow noise is enabled by default when a compatible native library is available. Mod jars include it. The Bukkit jar downloads the library for your platform from GitHub on first start into `plugins/Iris/cache/natives/` and uses it only when it matches the checksum pinned in the jar. Start Java 25 with `--enable-native-access=ALL-UNNAMED` before `-jar` to allow it; unavailable native support uses Java sampling, which generates the same terrain more slowly. Minecraft 1.21.1 uses Java sampling and supports the Java 21 Vector API kernels. See [Configuration](/iris/03-configuration#native-billow-noise) and [Workspace builds](/volmlib/api/building).
 
-Iris automatically detects [GPU support](/iris/03-configuration#gpu-acceleration) on 64-bit Java 25. On Apple Silicon, use ARM64 Java for the bundled Metal support. Metal supports volumetric terrain, block surface checks, eligible simplex tunnels and caverns, and river searches. On macOS, Iris can also use the system OpenCL framework for drainage, river banks and tunnel bounds. Windows and Linux use OpenCL 1.2 drivers for tasks including dense river searches. Volumetric terrain and supported cave density calculations on OpenCL require double precision. On Bukkit 26.4 servers, Metal on Apple Silicon and OpenCL on Windows and Linux can also calculate biome boundaries. Iris also runs entirely on the CPU.
+Iris automatically detects [GPU support](/iris/03-configuration#gpu-acceleration) on 64-bit Java 25. On Apple Silicon, use ARM64 Java for the bundled Metal support. Metal supports volumetric terrain, block surface checks, eligible simplex tunnels and caverns, and river searches. On macOS, Iris can also use the system OpenCL framework for drainage, river banks and tunnel bounds. Windows and Linux use OpenCL 1.2 drivers for tasks including dense river searches and simplex cavern rooms. Volumetric terrain and supported cave density calculations on OpenCL require double precision. On Bukkit 26.4 servers, Metal on Apple Silicon and OpenCL on Windows and Linux can also calculate biome boundaries. Iris also runs entirely on the CPU.
 
 For a local source build, run `./gradlew buildAll` from the Iris repository. It builds and verifies Bukkit and the Fabric, Forge, and NeoForge matrix, plus the API and SPI artifacts. Build one mod jar with `./gradlew verify<Loader><version>`, writing the version with underscores, for example `./gradlew verifyFabric26_2` or `./gradlew verifyNeoForge1_21_1`. Artifacts remain in the project and adapter build directories. Source builds require Java 25 and a Java 21 toolchain for the 1.21.1 target.
 
