@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T10:34:38.000Z
+date: 2026-12-29T11:09:16.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,7 +50,7 @@ Iris writes generation-history and saved-biome records immediately and forces th
 
 ## GPU acceleration
 
-On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. On Apple Silicon with ARM64 Java, Iris uses Metal for volumetric terrain, block surface checks and eligible simplex tunnels. Windows and Linux use OpenCL for these tasks, with double precision required for volumetric terrain. All three systems use OpenCL for water calculations. The log names the device when Iris first uses it for surface checks and reports when terrain interpolation or Metal tunnel carving starts.
+On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. On Apple Silicon with ARM64 Java, Iris uses Metal for volumetric terrain, block surface checks, eligible simplex tunnels and dense river searches. Windows and Linux use OpenCL, with double precision required for volumetric terrain. All three systems can use OpenCL for water calculations. The log names the device when Iris first uses it for surface checks and reports when terrain interpolation or Metal tunnel carving starts.
 
 | Calculation | GPU work | CPU work |
 |---|---|---|
@@ -58,8 +58,8 @@ On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-nativ
 | Matching End profiles | Also samples 3D noise for recognized terrain expressions | Evaluates precision-sensitive expressions and handles profile boundaries |
 | Block surfaces | Finds exposed decorations that may need support checks | Checks support, handles spikes and removes unsupported decorations |
 | Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
-| River channels | Finds the nearest wet segments around a change in water level on devices with double precision | Checks the selected segments, resolves uncertain distances and sets the water levels |
-| River banks | Rules out distant river segments on dense river banks and around ponds | Measures exact distances and chooses the river, bank and water level |
+| River channels | Metal and double-precision OpenCL find candidates for the nearest wet segment of each river around a change in water level | Checks the selected segments, resolves uncertain distances and sets the water levels |
+| River banks | Metal finds nearby candidates for each bank, valley and water edge. OpenCL rules out distant segments along rivers and around ponds | Measures exact distances and chooses the river, bank and water level |
 | Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
 | Simplex tunnels | Metal and double-precision OpenCL calculate which blocks to carve. Single-precision OpenCL identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
 
