@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T09:48:57.000Z
+date: 2026-12-29T10:17:16.330Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,18 +50,20 @@ Iris writes generation-history and saved-biome records immediately and forces th
 
 ## GPU acceleration
 
-On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. Water and caves use OpenCL. The bundled End terrain calculations use Metal on Apple Silicon with ARM64 Java or double-precision OpenCL on Windows and Linux. When Iris first uses the GPU for an End terrain profile, the log names the backend and profile.
+On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. On Apple Silicon with ARM64 Java, Iris uses Metal for volumetric terrain and block surface checks. Windows and Linux use OpenCL for these tasks, with double precision required for volumetric terrain. Water and tunnels use OpenCL on all three systems. The log names the device when Iris first uses it for surface checks and reports when terrain interpolation starts.
 
 | Calculation | GPU work | CPU work |
 |---|---|---|
-| End terrain | Samples 3D noise and determines which blocks are solid for matching End profiles | Evaluates precision-sensitive expressions, handles biome boundaries and checks uncertain columns |
+| [Volumetric terrain](/iris/47-volumetric-terrain) | Interpolates dense groups of terrain columns, including blends between biomes, and identifies solid blocks and fissures | Samples the pack’s density and crack settings, evaluates custom expressions and checks uncertain columns |
+| Matching End profiles | Also samples 3D noise for recognized terrain expressions | Evaluates precision-sensitive expressions and handles profile boundaries |
+| Block surfaces | Finds exposed decorations that may need support checks | Checks support, handles spikes and removes unsupported decorations |
 | Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
 | River channels | Finds the nearest wet segments around a change in water level on devices with double precision | Checks the selected segments, resolves uncertain distances and sets the water levels |
 | River banks | Rules out distant river segments on dense river banks and around ponds | Measures exact distances and chooses the river, bank and water level |
 | Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
 | Simplex tunnels | Calculates carve masks on devices with double precision. On single-precision devices it identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
 
-Iris uses the CPU while the driver starts, when a batch is too small or unavailable, and when a device check fails. If a water calculation repeatedly takes too long on the GPU, Iris runs it on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. The pack and world files work on either path.
+Iris uses the CPU while the driver starts, when the GPU is busy, when a batch is too small or when a device check fails. If a water, surface or terrain interpolation task repeatedly takes too long, Iris runs that task on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. Both paths use the same pack and world files.
 
 | JVM property | Default | Takes effect | Use |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "Volumetric Terrain"
 description: "Iris documentation: Volumetric Terrain"
 published: true
-date: 2026-12-29T09:48:57.000Z
+date: 2026-12-29T10:17:16.330Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-08T12:00:00.000Z
@@ -13,7 +13,7 @@ In the settings lists, `terrain3D` is a part of [biomes](/iris/studio/settings/b
 
 ## What it does
 
-The standard End pack can use [GPU acceleration](/iris/03-configuration#gpu-acceleration) for its terrain profiles. Iris checks the profile and the expressions it references. When you edit a shape or one of its inputs, Iris uses the pack expressions on the CPU for that shape.
+Iris can use [GPU acceleration](/iris/03-configuration#gpu-acceleration) for dense groups of `terrain3D` columns in any pack, including columns that blend neighboring biomes. The CPU samples custom expressions and styles. The GPU interpolates those samples and identifies solid blocks and fissures. Iris uses the CPU for columns close to a solid or air boundary where rounding could affect the result. Matching End profiles can also run their noise calculations on the GPU. You can edit a profile without changing any GPU settings.
 
 With no enabled profiles, the pack keeps its ordinary height-based terrain. An enabled profile can divide one solid terrain column into several solid spans separated by air.
 

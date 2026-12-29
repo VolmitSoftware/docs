@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-29T09:48:57.000Z
+date: 2026-12-29T10:17:16.330Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -215,7 +215,7 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 |---|---|---|
 | `engine-status` | `enginestatus` | Show engine and cache statistics, the total loaded chunks across Iris worlds and each world’s count from the same sample |
 | `update-world` | | Same operation as [`/iris pack update-world`](#pack-iris-pack-pk) |
-| `pack-benchmark` | `packbenchmark` | Measure pack generation speed. Takes `dimension=overworld` (alias `pack`) and `radius=2048` in blocks. For the End pack, use `/iris developer pack-benchmark dimension=end radius=512` |
+| `pack-benchmark` | `packbenchmark` | Measure generation speed for an installed pack. Defaults to `dimension=overworld` (alias `pack`) and `radius=2048` in blocks. For a smaller area, use `/iris developer pack-benchmark dimension=overworld radius=512` |
 | `regen` | `rg` | Same operation as `/iris studio regen` |
 | `delete-chunk` | `dc` | Player only. Delete the blocks of nearby chunks in an Iris world. `radius=0` is the current chunk |
 | `upgrade` | | Install the dimension datapack for another Minecraft version before you update the server. `version=latest` |
@@ -224,6 +224,9 @@ Multiple distinct slots may be staged with independent seeds before one restart.
 | `gen-hash` | `genhash` | Hash generated chunks in a fixed area |
 | `golden-hash` | `goldenhash`, `gold` | Capture or verify a reference hash. Use a disposable world because this can delete the mantle |
 | `mca` | | Pass the folder containing `region` to count saved chunks. For example, use `/iris developer mca world=world/dimensions/minecraft/overworld` on Paper 26.4.1. Iris reports an error if a region index is invalid |
+
+> Each `pack-benchmark` run deletes and recreates the Iris world named `benchmark` with seed `1337`. Reserve that name for the command. Iris prints the results to the console and saves a report in `plugins/Iris/packbenchmarks/`.
+{.is-warning}
 
 Both hash commands use `center-x` and `center-z` in chunk coordinates. `gen-hash` also accepts `centerX` and `centerZ`.
 
