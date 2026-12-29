@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-29T10:17:16.330Z
+date: 2026-12-29T10:34:38.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -15,7 +15,7 @@ Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunk
 
 Pregeneration and exploration use the same [GPU acceleration](/iris/03-configuration#gpu-acceleration). As each chunk is generated, Iris can send groups of volumetric terrain columns and block surface checks to the GPU. This works with built-in and custom packs. A pack without volumetric terrain can still use the GPU for other tasks.
 
-Iris can also process tunnels across a region in bands 128 blocks high. When many chunks use the same tunnel shape at the same height, an idle GPU can prepare that band for the next neighboring region. The CPU handles any calculations a chunk needs before the GPU results are ready.
+For eligible simplex tunnels, Metal and double-precision OpenCL can calculate which blocks to carve across a 512 × 512 block region in bands 128 blocks high. The CPU checks cells near the carving threshold and applies local restrictions such as water and biome boundaries. When many chunks use the same tunnel shape at the same height, an idle GPU can prepare that band for the next neighboring region. The CPU handles any calculations a chunk needs before the GPU results are ready.
 
 Asynchronous jobs can start chunks in the next MCA region while requests from the previous region are still finishing. The limit applies to the whole job across these regions.
 

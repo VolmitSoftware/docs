@@ -2,7 +2,7 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-29T10:17:16.330Z
+date: 2026-12-29T10:34:38.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -38,7 +38,7 @@ Install only one Iris platform jar in the `plugins/` or `mods/` folder.
 
 Native Billow noise is enabled by default when a compatible native library is available. Mod jars include it. The Bukkit jar downloads the library for your platform from GitHub on first start into `plugins/Iris/cache/natives/` and uses it only when it matches the checksum pinned in the jar. Start Java 25 with `--enable-native-access=ALL-UNNAMED` before `-jar` to allow it; unavailable native support uses Java sampling, which generates the same terrain more slowly. Minecraft 1.21.1 uses Java sampling and supports the Java 21 Vector API kernels. See [Configuration](/iris/03-configuration#native-billow-noise) and [Workspace builds](/volmlib/api/building).
 
-Iris automatically detects [GPU support](/iris/03-configuration#gpu-acceleration) on 64-bit Java 25. On Apple Silicon, use ARM64 Java for the bundled Metal support. Metal handles volumetric terrain and block surface checks. Water and tunnels use the system OpenCL framework on macOS. Windows and Linux use OpenCL 1.2 drivers. Volumetric terrain on OpenCL requires double precision. Iris also runs entirely on the CPU.
+Iris automatically detects [GPU support](/iris/03-configuration#gpu-acceleration) on 64-bit Java 25. On Apple Silicon, use ARM64 Java for the bundled Metal support. Metal handles volumetric terrain, block surface checks and eligible simplex tunnels. Iris uses the system OpenCL framework on macOS for water calculations and can use it for tunnel bounds when Metal is unavailable. Windows and Linux use OpenCL 1.2 drivers. Volumetric terrain on OpenCL requires double precision. Iris also runs entirely on the CPU.
 
 For a local source build, run `./gradlew buildAll` from the Iris repository. It builds and verifies Bukkit and the Fabric, Forge, and NeoForge matrix, plus the API and SPI artifacts. Build one mod jar with `./gradlew verify<Loader><version>`, writing the version with underscores, for example `./gradlew verifyFabric26_2` or `./gradlew verifyNeoForge1_21_1`. Artifacts remain in the project and adapter build directories. Source builds require Java 25 and a Java 21 toolchain for the 1.21.1 target.
 
