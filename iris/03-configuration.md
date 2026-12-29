@@ -2,7 +2,7 @@
 title: "Configuration"
 description: "Iris documentation: Configuration"
 published: true
-date: 2026-12-29T15:12:04.000Z
+date: 2026-12-29T20:56:10.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -50,18 +50,20 @@ Iris writes generation-history and saved-biome records immediately and forces th
 
 ## GPU acceleration
 
-On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. On Apple Silicon with ARM64 Java, Iris uses Metal for volumetric terrain, block surface checks, eligible simplex tunnels and dense river searches. Windows and Linux use OpenCL, with double precision required for volumetric terrain. All three systems can use OpenCL for water calculations. The log names the device when Iris first uses it for surface checks and reports when terrain interpolation or Metal tunnel carving starts.
+On 64-bit Java 25, Iris detects GPU support automatically. Place `--enable-native-access=ALL-UNNAMED` before `-jar` to allow access to native libraries. On Apple Silicon with ARM64 Java, Iris uses Metal for volumetric terrain, block surface checks, eligible simplex tunnels and caverns, and river searches. Windows and Linux use OpenCL, with double precision required for volumetric terrain. All three systems can use OpenCL for water calculations. The log names the device when Iris first uses it for surface checks and reports when terrain interpolation or Metal cave carving starts.
 
 | Calculation | GPU work | CPU work |
 |---|---|---|
 | [Volumetric terrain](/iris/47-volumetric-terrain) | Interpolates dense groups of terrain columns, including blends between biomes, and identifies solid blocks and fissures | Samples the pack’s density and crack settings, evaluates custom expressions and checks uncertain columns |
 | Matching End profiles | Also samples 3D noise for recognized terrain expressions | Evaluates precision-sensitive expressions and handles profile boundaries |
+| Biome boundaries on Bukkit 26.4 | Metal on Apple Silicon and OpenCL on Windows and Linux select the nearest biome sample for blocks where several biomes meet | Resolves ties and fills areas with a single biome |
 | Block surfaces | Finds exposed decorations that may need support checks | Checks support, handles spikes and removes unsupported decorations |
 | Drainage | Finds downhill neighbors on large elevation grids | Resolves ties and uncertain slopes |
-| River channels | Metal and OpenCL on Windows and Linux find candidates for the nearest wet segment of each river around a change in water level | Checks the selected segments, resolves uncertain distances and sets the water levels |
-| River banks | Metal and OpenCL on Windows and Linux find nearby candidates for each bank, valley and water edge. OpenCL can also rule out distant segments around ponds | Measures exact distances and chooses the river, bank and water level |
+| River channels | Metal on Apple Silicon and OpenCL on Windows and Linux find candidates for the nearest wet segment of each river around a change in water level | Checks the selected segments, resolves uncertain distances and sets the water levels |
+| River banks | Metal on Apple Silicon and OpenCL on Windows and Linux find nearby candidates for each bank, valley and water edge. Metal can search several chunks together while the CPU samples the terrain. OpenCL can also rule out distant segments around ponds | Measures exact distances and chooses the river, bank and water level |
 | Pond shorelines | Samples noise on devices with double precision | Samples the same noise on other devices |
 | Cave density | On Windows and Linux, double-precision OpenCL evaluates groups of 3D cave density and warp samples built from signed simplex noise | Checks the first group for each supported noise graph, evaluates unsupported styles and applies the carving rules |
+| Simplex caverns | On Apple Silicon, Metal identifies open and solid blocks in rooms with fixed coverage and supported simplex noise | Checks uncertain cells and applies pillars, terraces, water and depth limits |
 | Simplex tunnels | Metal and double-precision OpenCL calculate which blocks to carve. Single-precision OpenCL identifies cells that must stay solid | Handles unsupported noise styles, uncertain cells and local restrictions such as water, depth and biome boundaries |
 
 Iris uses the CPU while the driver starts, when the GPU is busy, when a batch is too small or when a device check fails. If a water, surface or terrain interpolation task repeatedly takes too long, Iris runs that task on the CPU for ten seconds before trying the GPU again. Java 21 runs these calculations on the CPU. Both paths use the same pack and world files.
