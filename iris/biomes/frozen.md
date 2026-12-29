@@ -41,6 +41,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#frozen) shows all 26 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Fields / Cold Plains](/iris/biomes/frozen/fields/cold-plains) | ![Cold plains in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/frozen-fields-cold-plains.webp) | ![Cold plains in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/frozen-fields-cold-plains.webp) |

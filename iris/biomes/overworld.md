@@ -11,6 +11,8 @@ Overworld is the normal-environment half of the paired biome atlas. It supplies 
 
 ![Drowning Mire in the Overworld pack: a dense forest under two stone arches hung with vines](https://media.volmitsoftware.com/iris-assets/biomes/overworld.webp)
 
+The [Biome Gallery](/iris/biomes/gallery) has a picture of all 386 biomes.
+
 | Property | Value |
 |---|---|
 | Built-in pack | Overworld |

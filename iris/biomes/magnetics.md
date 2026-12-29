@@ -28,6 +28,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#magnetics) shows all 7 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Dunes](/iris/biomes/magnetics/dunes) | ![Magnetics Dunes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/magnetics-dunes.webp) | ![Magnetics Dunes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/magnetics-dunes.webp) |

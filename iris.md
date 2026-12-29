@@ -92,6 +92,7 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 - [Regions](/iris/12-regions)
 - [Biomes](/iris/13-biomes)
 - [Biome Catalog](/iris/44-biome-catalog)
+- [Biome Gallery](/iris/biomes/gallery)
 - [Snippets](/iris/24-pack-mods-snippets)
 - [Pack Management](/iris/25-pack-management)
 {.links-list}

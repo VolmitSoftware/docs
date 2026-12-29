@@ -36,6 +36,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#swamp) shows all 19 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Cambian Drift](/iris/biomes/swamp/cambian-drift) | ![Swamp Cambian Drift in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/swamp-cambian-drift.webp) | ![Swamp Cambian Drift in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/swamp-cambian-drift.webp) |

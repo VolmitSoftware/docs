@@ -29,6 +29,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#mountain) shows all 14 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Calcite Base](/iris/biomes/mountain/calcite-base) | ![Calcite Peaks in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mountain-calcite-base.webp) | ![Calcite Peaks in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mountain-calcite-base.webp) |

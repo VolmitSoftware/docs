@@ -11,6 +11,8 @@ Underworld reuses the Overworld terrain graph at the same seed and coordinates, 
 
 ![Drowning Mire in the Underworld pack: the same two arches in dark Nether stone, with red trees and lava below them](https://media.volmitsoftware.com/iris-assets/biomes/underworld.webp)
 
+The [Biome Gallery](/iris/biomes/gallery) has a picture of all 386 biomes.
+
 | Property | Value |
 |---|---|
 | Built-in pack | Underworld |

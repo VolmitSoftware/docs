@@ -36,6 +36,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#tundra) shows all 26 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Autumn](/iris/biomes/tundra/autumn) | ![Tundra Autumn in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tundra-autumn.webp) | ![Tundra Autumn in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tundra-autumn.webp) |

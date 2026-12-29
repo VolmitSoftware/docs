@@ -25,6 +25,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#ocean) shows all 6 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Dark Depth Ocean](/iris/biomes/ocean/dark-depth-ocean) | ![Dark depths in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/ocean-dark-depth-ocean.webp) | ![Dark depths in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/ocean-dark-depth-ocean.webp) |

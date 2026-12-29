@@ -55,6 +55,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#temperate) shows all 43 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Birch Denmyre](/iris/biomes/temperate/birch-denmyre) | ![Temperate Birch Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/temperate-birch-denmyre.webp) | ![Temperate Birch Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/temperate-birch-denmyre.webp) |

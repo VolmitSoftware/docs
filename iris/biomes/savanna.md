@@ -25,6 +25,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#savanna) shows all 7 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Acacia Denmyre](/iris/biomes/savanna/acacia-denmyre) | ![Savanna Acacia Denmyre in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/savanna-acacia-denmyre.webp) | ![Savanna Acacia Denmyre in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/savanna-acacia-denmyre.webp) |

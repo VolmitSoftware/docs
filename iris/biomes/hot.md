@@ -29,6 +29,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#hot) shows all 11 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Desert Dunes](/iris/biomes/hot/desert-dunes) | ![Hot Desert Dunes in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/hot-desert-dunes.webp) | ![Hot Desert Dunes in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/hot-desert-dunes.webp) |

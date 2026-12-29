@@ -40,6 +40,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#mushroom) shows all 10 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Crimson Forest](/iris/biomes/mushroom/crimson-forest) | ![Crimson Mushroom Swamp in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/mushroom-crimson-forest.webp) | ![Crimson Mushroom Swamp in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/mushroom-crimson-forest.webp) |

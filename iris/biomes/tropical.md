@@ -42,6 +42,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#tropical) shows all 25 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Bamboo Forest](/iris/biomes/tropical/bamboo-forest) | ![Tropical Bamboo Forest in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/tropical-bamboo-forest.webp) | ![Tropical Bamboo Forest in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/tropical-bamboo-forest.webp) |

@@ -72,6 +72,8 @@ Each family lists its [named cave files](/iris/15-caves-carving). In both packs 
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#carving) shows all 110 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Amethyst](/iris/biomes/carving/amethyst) | ![Amethyst Cavern in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/carving-amethyst.webp) | ![Amethyst Cavern in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/carving-amethyst.webp) |

@@ -20,7 +20,8 @@ The guides cover server operation and pack authoring. Pages `90` to `94` cover t
 | Write a pack from scratch | [05 - Concepts & Pack Layout](/iris/05-concepts-pack-layout) → [25 - Pack Management](/iris/25-pack-management) → [26 - Example - Minimal Dimension](/iris/26-example-minimal-dimension) |
 | Shape terrain and lay out biomes | [11 - Dimensions](/iris/11-dimensions) → [12 - Regions](/iris/12-regions) → [13 - Biomes](/iris/13-biomes) → [14 - Generators & Noise](/iris/14-generators-noise) → [47 - Volumetric Terrain](/iris/47-volumetric-terrain) |
 | Drive generation from PNG data | [37 - Image Maps](/iris/37-image-maps) → [38 - Image Map Encodings](/iris/38-image-map-encodings) → [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
-| Browse every active built-in biome | [44 - Biome Catalog](/iris/44-biome-catalog) |
+| See a picture of every built-in biome | [Biome Gallery](/iris/biomes/gallery) |
+| Look up the settings of a built-in biome | [44 - Biome Catalog](/iris/44-biome-catalog) |
 | Find the towns, castles and dungeons of the built-in packs | [46 - Built-In Pack Structures](/iris/46-overworld-structures) |
 | Find the biomes, End cities and dungeons of the built-in End pack | [46b - Built-In End Pack](/iris/46b-end-pack) |
 | Add caves, surface detail, and vegetation | [15 - Caves & Carving](/iris/15-caves-carving) → [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) → [17 - Procedural Objects](/iris/17-procedural-objects) |

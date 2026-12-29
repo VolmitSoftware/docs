@@ -50,6 +50,8 @@ Return to [44 - Biome Catalog](/iris/44-biome-catalog).
 
 ## Pictures
 
+The [gallery](/iris/biomes/gallery#estranged) shows all 16 biomes of this family, with the child variants.
+
 | Biome | Overworld | Underworld |
 |---|---|---|
 | [Baobab Grove](/iris/biomes/estranged/baobab-grove) | ![Baobab Grove in the Overworld pack](https://media.volmitsoftware.com/iris-assets/biomes/overworld/small/estranged-baobab-grove.webp) | ![Baobab Grove in the Underworld pack](https://media.volmitsoftware.com/iris-assets/biomes/underworld/small/estranged-baobab-grove.webp) |
