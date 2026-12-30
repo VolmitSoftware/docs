@@ -11,7 +11,7 @@ Pregeneration creates chunks before players explore them. Each job covers a squa
 
 While a job runs, Iris raises or lowers the number of chunks it generates at the same time. It follows the measured speed and the memory left in the Java heap. A larger area needs more time and disk space, but not more memory.
 
-Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunks finish, Iris can prepare structure locations, base heights, water and deep lava caves for the next region.
+Each MCA region spans 32 × 32 chunks, or 512 × 512 blocks. While earlier chunks finish, Iris can prepare structure locations, base heights, water and deep lava caves for the regions that follow. The more processors and Java heap the server has, the more regions it prepares at the same time.
 
 Pregeneration and exploration use the same [GPU acceleration](/iris/03-configuration#gpu-acceleration). As each chunk is generated, Iris can send groups of volumetric terrain columns and block surface checks to the GPU. Metal on Apple Silicon and OpenCL on Windows and Linux can search dense river banks and channels around changes in water level. On Windows and Linux, a device with double precision can also evaluate batches of simplex noise for cave density and warping. The CPU checks the selected river segments and sets the final water levels. These calculations work with built-in and custom packs. A pack without volumetric terrain can still use the GPU for other tasks.
 
@@ -62,7 +62,7 @@ With the [Studio connection](/iris/03-configuration#editor) enabled, click **Wat
 
 The watch link grants no access. Use a device paired with `monitor` permission. To pair for reading and monitoring, run `/iris editor pair scopes=read,monitor` and open the private pairing link on that device. Keep the pairing link private even if you share the watch link.
 
-Slow generation tasks produce a warning and continue waiting for their required terrain data. Pregeneration prepares the water plans of the current region and the next one ahead of the chunks it generates. Chunks wait for complete water plans; exceeding a warning interval does not discard a chunk or omit its water, caves, or objects.
+Slow generation tasks produce a warning and continue waiting for their required terrain data. Pregeneration prepares the water plans of the current region and the ones that follow ahead of the chunks it generates. Chunks wait for complete water plans; exceeding a warning interval does not discard a chunk or omit its water, caves, or objects.
 
 A chunk generation error on a Paper-family server halts the server's chunk system, so the job aborts at once, reports the failing chunk, and counts its outstanding requests as failed instead of waiting for them. When a job is stopped, requests that have not completed within 60 seconds (120 seconds on mod loaders) are counted as failed and regenerate on the next run. Fix the reported error, then rerun the job.
 
