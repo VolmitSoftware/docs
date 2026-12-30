@@ -2,7 +2,7 @@
 title: "Procedural Objects"
 description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -97,6 +97,8 @@ Parts are placed in the order you write them, and a later part replaces the bloc
 | `scale` | `3` | The size of those patches in blocks |
 | `falloff` | `0` | Thins the part toward its edge. 1 thins it evenly, 2 keeps a dense core |
 | `joined` | the parent's setting | `true` adds a block wherever a block of the part would meet another one only at an edge or corner. Thin leaning stems, spirals and small clusters then have no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects. `false` marks a part that may float: `/iris pack validate` doesn't report its loose blocks |
+| `enabled` | `true` | Turn off a branch without deleting it. A disabled alternative takes no share of a choice |
+| `salt` | `0` | Changes the rolls of the part and its children, leaving sibling seeds alone |
 | `chance` | `1` | The chance that the part grows at all, together with its children |
 | `when` | none | A condition for the part, see [Params, choices and themes](#params-choices-and-themes) |
 | `mirror` | `false` | Swaps left and right of a box, wall, roof, steps, building, set of blocks or drawing, before it is turned. Its children stay as they are |
@@ -320,6 +322,7 @@ Places copies of `part` around a spot.
 | `radius` | `2` | How far from the middle they reach. `SURFACE` covers the whole role unless you set it |
 | `layout` | `RANDOM` | See below |
 | `facing` | any | The direction a `LINE` runs, the first copy of a `RING` sits or the rows of a `GRID` look |
+| `margin` | `0` | Blocks reserved for posts or trim at each end of a `BAYS` row |
 | `rows` | a square grid | Rows of a `GRID` |
 | `spacing` | fills the radius | Blocks between the copies of a `GRID`, or the least distance between two for `SURFACE` |
 | `on`, `face` | everything, `ANY` | For `SURFACE`: the role it covers, and which faces: `ANY`, `UP`, `DOWN` or `SIDE` |
@@ -327,6 +330,7 @@ Places copies of `part` around a spot.
 
 | Layout | Where the copies stand |
 |--------|------------------------|
+| `BAYS` | Fits copies side by side, all looking in the `facing` direction. Each space is at least `spacing` blocks wide, or one block if unset. This layout ignores `count` |
 | `RANDOM` | Anywhere inside the radius |
 | `RING` | On a circle |
 | `LINE` | In a row |
@@ -398,6 +402,8 @@ Stems in a cluster lean away from the middle. Set `lean` to 0 to keep them uprig
 ```
 
 ### Colony
+
+Set `avoidance` and `sunlight` from 0 to 1. Both default to 0. A positive `avoidance` steers branches away from earlier parts and excludes occupied targets and new branch centers. Increasing `sunlight` favors targets open to the sky. At 1, an earlier block above a target excludes it. These tests use parts already built in this object. Thick limbs and foliage can still overlap them.
 
 Branches that search for free space inside a crown and split where they find it. No two come out alike. Use it for tree crowns, roots, vines and coral. The crown forms are shown on [17b - Procedural Trees](/iris/17b-procedural-trees#crowns).
 
@@ -633,6 +639,32 @@ Save this group of three boulders as `procedural/rocks/boulder-group.json`.
 }
 ```
 
+#### Give a linked recipe its own inputs
+
+Save this pier as `procedural/build/pier.json`. Its height is a named parameter.
+
+```json
+{
+  "materials": [{"role":"stone","block":"minecraft:stone_bricks"}],
+  "params": [{"name":"rise","value":6}],
+  "parts": [{"role":"stone","box":{"width":3,"depth":3,"height":{"param":"rise"}}}]
+}
+```
+
+In a second recipe, give each reference a different value for `rise`. Save it as `procedural/build/terrace.json` and use `/iris object paste procedural/build/terrace` to place both piers.
+
+```json
+{
+  "materials": [{"role":"stone","block":"minecraft:stone_bricks"}],
+  "parts": [
+    {"role":"stone","offset":{"x":-4},"object":{"place":["procedural/build/pier"],"inputs":[{"name":"rise","value":4}]}},
+    {"role":"stone","offset":{"x":4},"object":{"place":["procedural/build/pier"],"inputs":[{"name":"rise","value":8}]}}
+  ]
+}
+```
+
+Each name must exist in the linked recipe and appear only once per reference. A value can use a parameter of the parent. Omit an input to keep the source recipe's own value. Keep the link chain free of cycles.
+
 ### Box, wall, roof and steps
 
 These build with stairs, slabs and fences of their material. What you grow from a box or a building stands on top of it, and a roof without a width covers its parent.
@@ -760,10 +792,11 @@ Places single blocks around the spot. Each entry has a position seen from the fr
 |-------|---------|--------------|
 | `right`, `up`, `out` | `0` | Position in blocks. Negative numbers go left, down and back |
 | `role` | the part's role | The material the block is cut from |
-| `form` | `FULL` | `FULL`, `WHOLE`, `STAIRS`, `SLAB`, `WALL`, `FENCE`, `FENCE_GATE`, `PANE`, `DOOR`, `TRAPDOOR`, `BUTTON` or `PRESSURE_PLATE`. `WHOLE` gives the full glass block when the material is a glass pane |
+| `form` | `FULL` | `FULL`, `WHOLE`, `STAIRS`, `SLAB`, `WALL`, `FENCE`, `FENCE_GATE`, `PANE`, `DOOR`, `TRAPDOOR`, `BUTTON`, `PRESSURE_PLATE` or `CARPET`. `WHOLE` gives the full glass block when the material is a glass pane. `CARPET` turns wool into the carpet of its color, and gives a slab for a material without a carpet |
 | `turn` | `0` | Degrees it is turned clockwise from facing the front |
 | `upper` | `false` | Puts a slab, stair or trapdoor in the upper half of its spot |
 | `fixture` | none | A block of its own instead, with what it holds. See [Loot, spawners, signs and markers](#loot-spawners-signs-and-markers) |
+| `marker` | none | A [marker](/iris/23c-markers) placed on the block when it has no `fixture`, such as one that lays a [cushion](/iris/23c-markers#cushions-on-seats) on a chair |
 
 Save this signpost as `procedural/sites/signpost.json`.
 
@@ -789,6 +822,108 @@ Save this signpost as `procedural/sites/signpost.json`.
 }
 ```
 
+## Warp an object with noise
+
+Give a mushroom a bent stalk and a wavy cap by putting `warps` beside `parts`. Save this as `procedural/fungi/bent-cap.json` and open it in the [object graph](/iris/studio/55-object-designer#edit-the-object-graph).
+
+```json
+{
+  "seed": 309,
+  "variants": 6,
+  "materials": [
+    {"role": "stalk", "block": "minecraft:mushroom_stem"},
+    {"role": "cap", "block": "minecraft:red_mushroom_block"}
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {"length": [10, 14], "radius": 1.3},
+      "children": [{"role": "cap", "blob": {"radius": 7, "height": 3, "depth": 0}}]
+    }
+  ],
+  "warps": [
+    {"x": 3, "z": 2, "fade": 7, "noise": {"style": "SIMPLEX", "zoom": 0.4}},
+    {"x": 0, "y": 1, "z": 0, "noise": {"style": "CLOUDS", "zoom": 0.18}}
+  ]
+}
+```
+
+The first warp bends the stalk sideways, reaching full strength seven blocks above the origin. The second lifts and lowers columns of that bent shape. Set `enabled` to `false` on either warp to see what the other does alone.
+
+Iris grows all the parts, applies up to eight warps in list order, then paints the object, applies wear and adds decorations. The default `NOISE` operation moves whole columns up or down, then rows east or west, then rows north or south. Each step samples the coordinates left by the preceding step. This is domain warping in the object's own coordinates. Swapping two warps can change the shape.
+
+| Field | Default | What it controls |
+|---|---|---|
+| `enabled` | `true` | Whether to apply this warp |
+| `noise` | `{"style":"SIMPLEX","zoom":0.4}` | A [noise style](/iris/14-generators-noise). Smaller zooms give tighter bends. Use `expression` for a noise design from the pack, or `fracture` to distort the pattern with another noise |
+| `x`, `y`, `z` | `3`, `0`, `3` | Movement on each axis from −32 to 32 blocks. Negative amounts reverse the direction. Values below half in the noise move blocks in the negative direction, values above half in the positive direction |
+| `fade` | `5` | Height from 0 to 256 where horizontal movement reaches full strength. A positive fade keeps the base still sideways. Zero moves the base too |
+
+Distances and fade accept [numbers](#numbers), including ranges and params. Each is sampled once per warp at position 0. With a `rootRole`, columns containing that role at or below the origin keep their height. For a building with a level floor, leave `y` at zero. Strong shifts can separate neighboring blocks, including doors, stairs and thin branches. Anchors and block contents move with their blocks. The finished shape still has to fit the [recipe limits](#recipe-fields).
+
+### Apply a modifier to part of an object
+
+Set `"mask":{"protectAccess":true}` on a modifier to keep foundations, floors, stairs, doors, furniture, anchors and interior passages clear of its changes. Protection also applies when the mask is inverted. It defaults to `false` and applies to this stage only.
+
+Save this as `procedural/study/separated.json`. The same number sets the height of the tower and the start of the roof. The first stage twists the upper layers. The second lifts the roof two blocks. Increase `gap` to pull it farther away.
+
+```json
+{
+  "params": [
+    {"name":"floors","whole":true,"value":[2,4]},
+    {"name":"rise","value":{"param":"floors"},"formula":{"operation":"MULTIPLY","b":5}},
+    {"name":"gap","value":2}
+  ],
+  "materials": [
+    {"role":"wall","block":"minecraft:stone_bricks"},
+    {"role":"roof","block":"minecraft:oxidized_copper"}
+  ],
+  "parts": [
+    {"role":"wall","box":{"width":9,"depth":9,"height":{"param":"rise"}}},
+    {"role":"roof","offset":{"y":{"param":"rise"}},"box":{"width":11,"depth":11,"height":3,"taper":2}}
+  ],
+  "warps": [
+    {"mode":"TWIST","amount":32,"span":{"param":"rise"},"mask":{"bottom":4}},
+    {"mode":"EXPLODE","amount":{"param":"gap"},"span":{"param":"rise"},"mask":{"on":["roof"]}}
+  ]
+}
+```
+
+Each stage reads the shape left by the previous one. `amount` defaults to 4 and accepts −180 to 180. `span` defaults to 16 blocks and accepts 1 to 256. Both take [numbers](#numbers). The pivot is `pivotX`, `pivotY` and `pivotZ`, each from −256 to 256 and initially zero.
+
+| `mode` | Effect |
+|---|---|
+| `BEND`, `SHEAR` | Move toward X over the height `span` above the pivot. Bend starts gently, shear moves at a constant rate |
+| `TWIST` | Turn layers up to `amount` degrees about the pivot over the same rise |
+| `TAPER`, `INFLATE` | Reduce the radius by a percentage at the top or increase it at mid-height |
+| `EXPLODE` | Separate horizontal slices of thickness `span` by `amount` blocks |
+| `SUBDIVIDE`, `FRACTURE` | Separate square tiles or three-dimensional chunks of side `span` |
+| `COLLAPSE` | Drop each selected block by up to the magnitude of `amount`, stopping on support or at `pivotY` |
+| `ATTRACT`, `REPEL` | Pull toward the pivot or push away, fading to zero at radius `span` |
+| `LATTICE` | Displace one control point by `x`, `y` and `z` with a soft falloff over `span`. Chain stages for several points |
+| `HOLLOW`, `INSET` | Keep the outer layers as a shell or remove those layers |
+| `BEVEL`, `ERODE` | Remove edges or remove exposed blocks where noise reaches 0.5 |
+| `EXTRUDE`, `REPEAT` | Extend upward one block at a time or copy at intervals of `span` along X. A negative amount reverses the direction |
+| `MIRROR` | Fill empty space across the plane `pivotX` |
+
+Cuts and repeated copies use the magnitude of `amount` rounded to at most 32 steps. Compression can merge blocks. Fixed blocks keep their positions. Copies skip containers with stored data and fixtures. `when` takes a [condition](#params-choices-and-themes). `salt` changes the stage's noise and range rolls.
+
+Combine the following tests in `mask`. For example, `{"on":["roof"],"bottom":10,"region":"TOP"}` includes the tops of roof blocks at layer 10 and higher. A mask selects roles before their material is painted.
+
+| Test | Meaning |
+|---|---|
+| `on` | List of roles. Empty allows every role |
+| `bottom`, `top` | Inclusive layer range from the origin. Defaults to −256 through 256 |
+| `region` | `ALL`, `SURFACE`, `EDGES`, `CORNERS`, `TOP`, `BOTTOM` or `INTERIOR`. Exposed axes determine edges and corners |
+| `CONNECTED` as region | Follow face neighbors from the block at the pivot. An empty starting position selects nothing |
+| `SPHERE` as region | Stay within `span` blocks of the pivot |
+| `threshold` | Minimum noise at X and Z, from 0 to 1. Zero ignores the noise test |
+| `stencil` | Equal-length strings of 0 and 1, up to 256 rows by 256 columns. A 1 passes. Omit or use an empty list to pass every cell |
+| `overhead` | The rows run from top to bottom by default. Set to true for north to south. The columns run from west to east in either view |
+| `invert` | Select the complement of the combined tests |
+
+For example, `{"mode":"BEND","amount":6,"mask":{"stencil":["01","00"]}}` bends the upper east quarter. Each variant stretches the grid to its own bounds at the start of this stage. A column of painted pixels includes the blocks behind it. Add `"on":["roof"]` inside the mask to affect only the roof in that area. A grid of all zeros passes nothing.
+
 ## Materials
 
 A material gives a role its blocks. Logs turn along the stem they belong to, and stairs, slabs and fences for built parts are found by the name of the block.
@@ -800,7 +935,7 @@ A material gives a role its blocks. Logs turn along the stem they belong to, and
 | `palette` | none | A [palette](/iris/16-surfaces-decorators-deposits#material-palette) of several blocks, used instead of `block` |
 | `bands` | `0` | Above 0, the palette moves on every so many blocks of height, for layers of rock. Give the palette a wide `style` such as `SIMPLEX`, so each layer is one block |
 | `smooth` | `false` | Rounds stepped edges off with stairs and slabs of the same material |
-| `forms` | by name | The blocks for `stairs`, `slab`, `wall`, `fence`, `gate`, `pane`, `door`, `trapdoor`, `button` and `pressurePlate`, when the block has none of its own or you want others. The broken edges and the rubble of a ruin use them too. White wool with the `slab` `minecraft:white_carpet` ends in carpet |
+| `forms` | by name | The blocks for `stairs`, `slab`, `wall`, `fence`, `gate`, `pane`, `door`, `trapdoor`, `button`, `pressurePlate` and `carpet`, when the block has none of its own or you want others. The broken edges and the rubble of a ruin use them too. White wool with the `slab` `minecraft:white_carpet` ends in carpet |
 | `rules` | none | Swaps for some of the blocks. The first rule that fits a block wins |
 | `takes` | its own role | The role of a theme's material it takes instead, see [Themes](/iris/17c-procedural-buildings#themes) |
 
@@ -808,6 +943,9 @@ A rule needs a `block` or a `palette` (with `bands` if you like). All the other 
 
 | Rule field | Default | Which blocks it swaps |
 |------------|---------|-----------------------|
+| `enabled` | `true` | Set to `false` to skip this rule |
+| `site` | `ANY` | `SKY` selects the highest block of a column. `SHELTER` selects an open top with cover higher up. `CORNER` needs an open side on each horizontal axis. `BASE` selects the lowest layer. `BURIED` requires six occupied neighbors |
+| `field`, `threshold` | none, `0.5` | A noise style limits the rule to columns whose value meets or exceeds the threshold. For example, `"field":{"style":"SIMPLEX","zoom":0.24},"threshold":0.6` groups moss in patches |
 | `chance` | `1` | This share. A curve runs from the bottom of the object to the top |
 | `pattern`, `scale` | `RANDOM`, `3` | `PATCHES` swaps whole patches of about this size |
 | `height` | all | Those within a stretch of the object's height, as `{"from": 0, "to": 0.3}` |
@@ -817,6 +955,26 @@ A rule needs a `block` or a `palette` (with `bands` if you like). All the other 
 A rule with `minecraft:air` leaves the block out.
 
 ## Params, choices and themes
+
+To give a house a 20% share of straight walls, 55% of slight leans and 25% of strong leans, put this entry in `params`. Use `{"param":"crookedness"}` for the lean. The two cutoffs are cumulative.
+
+```json
+{"name":"crookedness","whole":true,"value":0,"formula":{"operation":"PICK","b":1,"c":2,"low":0.2,"high":0.75}}
+```
+
+An input can use a param listed earlier. Iris applies `formula` to `value`, `b` (default 1) and `c` (default 2) before rounding `whole`. A number supplied by the host takes precedence. With `enabled` off the main value passes through. Change `salt` to draw new inputs for this calculation alone.
+
+| `operation` | Result |
+|---|---|
+| `VALUE` | The main value |
+| `ADD`, `SUBTRACT`, `MULTIPLY`, `DIVIDE` | Combine the main value with B. Dividing by zero gives zero |
+| `MIN`, `MAX`, `CLAMP` | Take the lesser or greater of the value and B, or keep the value between B and C |
+| `BLEND` | Mix the value toward B by the fraction C |
+| `REMAP` | Map the interval `low` to `high` onto B to C. Equal endpoints give B |
+| `CURVE` | Sample the curve in B at the main value |
+| `SWITCH` | Take B at or above `low`, otherwise C |
+| `PICK` | Draw the main value, B or C with cutoffs `low` and `high`, default 0.2 and 0.75 |
+| `TRIANGLE` | Draw between the value and B, favoring the middle |
 
 These make the variants of one recipe differ in more than size.
 
@@ -942,7 +1100,7 @@ A block can hold something, in two places: as the `fixture` of a `blocks` entry,
 | `loot` | Loot tables, one of which is rolled. Use a table of the pack by its path in `loot/`, or one of the game such as `minecraft:chests/simple_dungeon` |
 | `spawner` | The entity a `minecraft:spawner` makes, such as `minecraft:zombie` |
 | `sign` | Up to four lines of text for a sign |
-| `marker` | A [marker](/iris/23c-markers) from the pack's `markers/` folder, whose spawners bring mobs or villagers |
+| `marker` | A [marker](/iris/23c-markers) from the pack's `markers/` folder, whose spawners bring mobs, villagers or [cushions](/iris/23c-markers#cushions-on-seats). A block that is cut from a material takes a `marker` without a fixture |
 | `when` | For a fixture: when this doesn't hold, the block stays but is empty |
 
 Pack loot goes into chests, barrels, dispensers, droppers, hoppers and shulker boxes. Game tables also work in crafters, decorated pots, suspicious sand and suspicious gravel.
@@ -999,6 +1157,7 @@ Then write `"snippet/procedural-material/weathered-bark"` in the place of a mate
 | `parts` | required | The root [parts](#parts) |
 | `params` | none | Named numbers |
 | `themes` | none | Sets of materials |
+| `warps` | none | [Noise warps](#warp-an-object-with-noise) applied in order to the whole shape |
 | `wear` | none | [Wear](#wear) |
 | `decorations` | none | [Decorations](#decorations) |
 | `joined` | `false` | Sets `joined` for every part that doesn't set its own, see [Parts](#parts) |

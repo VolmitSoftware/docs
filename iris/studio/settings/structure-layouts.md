@@ -2,7 +2,7 @@
 title: "Settings: Generated structures"
 description: "Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -37,6 +37,7 @@ Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
+| **Environment**<br>`environment`{#structurelayout-environment} | Values from shared maps, given to every recipe of the site before it calculates its own params. | List. Each entry: [shared environment value](#layoutfield) | Empty |
 | **Themes**<br>`themes`{#structurelayout-themes} | Themes, one of which is drawn for the whole site and given to every procedural object in it. Empty leaves each object its own. | List. Each entry: [theme](/iris/studio/settings/procedural-parts#proceduraltheme) | Empty |
 | **Decay**<br>`decay`{#structurelayout-decay} | How decayed the site is, from 0 (intact) to 1 (only foundations), rolled once per site. Unset leaves each object its own. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | Not set |
 | **Blocks to next site**<br>`apart`{#structurelayout-apart} | Blocks from the middle of this site to the middle of any other site that sets this too. The smaller number of the two counts, and the larger site stays. 0 lets sites stand side by side. | Whole number, 0 to 512 | `0` |
@@ -45,6 +46,20 @@ Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 | **Site**<br>`site`{#structurelayout-site} | Objects in a ring, a grid, along an axis or scattered. | [Site](#sitelayout) | Not set |
 | **Dungeon**<br>`dungeon`{#structurelayout-dungeon} | Rooms and corridors under the ground. | [Dungeon](#dungeonlayout) | Not set |
 | **Assembly**<br>`assembly`{#structurelayout-assembly} | Saved objects joined door to door, on the surface or under it. | [Assembly](#assemblylayout) | Not set |
+
+## Shared environment value {#layoutfield}
+
+A number shared by recipes at a site. Use the same noise and seed across structures for a continuous map.
+
+Used by [Objects to choose from: District](#layoutpiece-district), [Layout: Environment](#structurelayout-environment).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Name**<br>`name`{#layoutfield-name} | A recipe param to set. Plot width, depth and cave room are reserved. | Text | **Required** |
+| **Noise**<br>`noise`{#layoutfield-noise} | Noise sampled at the site center in world coordinates. Without a noise every site takes the low value. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
+| **Seed**<br>`seed`{#layoutfield-seed} | A common seed for this map across all sites. | Whole number | `0` |
+| **Low**<br>`low`{#layoutfield-low} | The value where noise is zero, or the constant when there is no noise. | Number | `0` |
+| **High**<br>`high`{#layoutfield-high} | The value where noise is one. | Number | `1` |
 
 ## Town {#townlayout}
 
@@ -83,6 +98,7 @@ Used on the page [Generated structures](/iris/studio/settings/structure-layouts)
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **District**<br>`district`{#layoutpiece-district} | District overrides for a fitted building in a town or compound. Combine with Zone to give different areas their own numbers. | List. Each entry: [shared environment value](#layoutfield) | Empty |
 | **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
 | **Follow ground**<br>`followGround`{#layoutpiece-followGround} | Whether each column of the piece goes up and down with the ground, like a road over a hill, so that Iris does not level the ground for it. Its sink layers go into the ground in every column. This suits pens and sheds, not houses. Only the buildings of a town and the pieces of an assembly can do so, and none with a door in its top or bottom. | `true` or `false` | `false` |
@@ -307,6 +323,7 @@ Used by [Layout: Dungeon](#structurelayout-dungeon).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
+| **Route**<br>`route`{#dungeonlayout-route} | Required rooms in construction order. The first is the entrance and the last the end. Leave empty for a random main path. Count can add side rooms and Loops can add shortcuts. | List. Each entry: [room on a dungeon route](#dungeonstage) | Empty |
 | **Count**<br>`count`{#dungeonlayout-count} | How many rooms it has, the first and the end room included. | [Number, range or curve](/iris/studio/settings/values#numbers), 2 to 64 | `[9, 13]` |
 | **Levels**<br>`levels`{#dungeonlayout-levels} | How many levels it has, one below the other and joined by stairs. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 6 | `1` |
 | **Branches**<br>`branches`{#dungeonlayout-branches} | How many of the rooms lie on side branches instead of the way from the entrance to the end room. | Number, 0 to 1 | `0.4` |
@@ -338,41 +355,24 @@ Used by [Layout: Dungeon](#structurelayout-dungeon).
 }
 ```
 
-## Entrance of a dungeon {#dungeonentrance}
+## Room on a dungeon route {#dungeonstage}
 
-The way into a dungeon.
+One required chamber. Connect it to an earlier room to make a branch.
 
-Used by [Dungeon: Entrance](#dungeonlayout-entrance).
-
-| Setting | What it does | Value | When left out |
-|---|---|---|---|
-| **Way**<br>`way`{#dungeonentrance-way} | How it is entered. | `STAIRS`, `SHAFT` or `NONE`, see [what they do](#values-dungeonway) | `STAIRS` |
-| **Top**<br>`top`{#dungeonentrance-top} | One of these stands over the stairs or the shaft, like a mausoleum or a mine head. Its middle needs open floor: a shaft goes down there, and stairs go down from there to the back. Empty leaves an opening with a low wall around it. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
-| **Cave reach**<br>`caveReach`{#dungeonentrance-caveReach} | How far away a cave may be for the first room to open into it, in blocks. Only used when nothing leads to the surface. | Whole number, 0 to 48 | `24` |
-
-## Corridors {#dungeoncorridor}
-
-A kind of corridor between the rooms of a dungeon.
-
-Used by [Dungeon: Corridors](#dungeonlayout-corridors).
+Used by [Dungeon: Route](#dungeonlayout-route).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Weight**<br>`weight`{#dungeoncorridor-weight} | How often it is chosen compared to the other corridors. | Whole number, 1 to 1000 | `1` |
-| **Style**<br>`style`{#dungeoncorridor-style} | How they are built. | `VAULT`, `TUNNEL`, `BURROW`, `CANAL` or `CHASM`, see [what they do](#values-dungeoncorridorstyle) | `VAULT` |
-| **Width**<br>`width`{#dungeoncorridor-width} | How wide they are between their walls, in blocks. A `CANAL` is at least 3 wide. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 7 | `3` |
-| **Height**<br>`height`{#dungeoncorridor-height} | How high they are, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 9 | `4` |
-| **Supports**<br>`supports`{#dungeoncorridor-supports} | How many blocks apart the ribs of a `VAULT` or the timber frames of a `TUNNEL` stand. 0 builds none. | Whole number, 0 to 32 | `5` |
-| **Doors**<br>`doors`{#dungeoncorridor-doors} | How many of the openings to rooms have a door, from 0 (all are open arches) to 1 (all). | Number, 0 to 1 | `0` |
-| **Rails**<br>`rails`{#dungeoncorridor-rails} | How many of the corridors have rails laid, from 0 (none) to 1 (all). Corridors that stray have none. | Number, 0 to 1 | `0` |
-| **Wander**<br>`wander`{#dungeoncorridor-wander} | How far they stray from the straight way, from 0 (not at all) to 1 (up to 5 blocks). A `CANAL` and a `CHASM` run straight. | Number, 0 to 1 | `0` |
-| **Fluid**<br>`fluid`{#dungeoncorridor-fluid} | The fluid in a `CANAL`, or at the bottom of a `CHASM`. Unset takes water for a `CANAL` and leaves a `CHASM` dry. | [Block](/iris/studio/80-settings#block) | As [`style`](#dungeoncorridor-style) |
+| **Id**<br>`id`{#dungeonstage-id} | Unique name of this room within the route. | Text | **Required** |
+| **From**<br>`from`{#dungeonstage-from} | The earlier room to grow from. Empty follows the previous room. The first room starts at the entrance. | Text | Empty |
+| **Level**<br>`level`{#dungeonstage-level} | Level below the entrance, starting at zero. Set Levels high enough to include it. | Whole number, 0 to 5 | `0` |
+| **Chamber**<br>`chamber`{#dungeonstage-chamber} | Design and furniture for this chamber. Weight, zone and copy limits apply only to randomly drawn rooms. | [Room of a dungeon](#dungeonroom) | The defaults of [Room of a dungeon](#dungeonroom) |
 
 ## Room of a dungeon {#dungeonroom}
 
 A kind of room a dungeon builds itself, out of the theme's materials.
 
-Used by [Dungeon: Chambers](#dungeonlayout-chambers), [Dungeon: End chamber](#dungeonlayout-endChamber).
+Used by [Dungeon: Chambers](#dungeonlayout-chambers), [Dungeon: End chamber](#dungeonlayout-endChamber), [Room on a dungeon route: Chamber](#dungeonstage-chamber).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -406,6 +406,36 @@ Used by [Room of a dungeon: Basin](#dungeonroom-basin).
 | **Fluid**<br>`fluid`{#dungeonbasin-fluid} | The fluid that fills it up to the floor. Unset leaves it dry. | [Block](/iris/studio/80-settings#block) | Not set |
 | **Bridge**<br>`bridge`{#dungeonbasin-bridge} | If true a bridge leads over it from every door, except over a dry one with steps all around. | `true` or `false` | `true` |
 | **Islands**<br>`islands`{#dungeonbasin-islands} | How much of it islands take that are level with the floor, from 0 (none) to 1 (about half of it). With a bridge, planks lead to them. | Number, 0 to 1 | `0` |
+
+## Entrance of a dungeon {#dungeonentrance}
+
+The way into a dungeon.
+
+Used by [Dungeon: Entrance](#dungeonlayout-entrance).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Way**<br>`way`{#dungeonentrance-way} | How it is entered. | `STAIRS`, `SHAFT` or `NONE`, see [what they do](#values-dungeonway) | `STAIRS` |
+| **Top**<br>`top`{#dungeonentrance-top} | One of these stands over the stairs or the shaft, like a mausoleum or a mine head. Its middle needs open floor: a shaft goes down there, and stairs go down from there to the back. Empty leaves an opening with a low wall around it. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Cave reach**<br>`caveReach`{#dungeonentrance-caveReach} | How far away a cave may be for the first room to open into it, in blocks. Only used when nothing leads to the surface. | Whole number, 0 to 48 | `24` |
+
+## Corridors {#dungeoncorridor}
+
+A kind of corridor between the rooms of a dungeon.
+
+Used by [Dungeon: Corridors](#dungeonlayout-corridors).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Weight**<br>`weight`{#dungeoncorridor-weight} | How often it is chosen compared to the other corridors. | Whole number, 1 to 1000 | `1` |
+| **Style**<br>`style`{#dungeoncorridor-style} | How they are built. | `VAULT`, `TUNNEL`, `BURROW`, `CANAL` or `CHASM`, see [what they do](#values-dungeoncorridorstyle) | `VAULT` |
+| **Width**<br>`width`{#dungeoncorridor-width} | How wide they are between their walls, in blocks. A `CANAL` is at least 3 wide. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 7 | `3` |
+| **Height**<br>`height`{#dungeoncorridor-height} | How high they are, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 3 to 9 | `4` |
+| **Supports**<br>`supports`{#dungeoncorridor-supports} | How many blocks apart the ribs of a `VAULT` or the timber frames of a `TUNNEL` stand. 0 builds none. | Whole number, 0 to 32 | `5` |
+| **Doors**<br>`doors`{#dungeoncorridor-doors} | How many of the openings to rooms have a door, from 0 (all are open arches) to 1 (all). | Number, 0 to 1 | `0` |
+| **Rails**<br>`rails`{#dungeoncorridor-rails} | How many of the corridors have rails laid, from 0 (none) to 1 (all). Corridors that stray have none. | Number, 0 to 1 | `0` |
+| **Wander**<br>`wander`{#dungeoncorridor-wander} | How far they stray from the straight way, from 0 (not at all) to 1 (up to 5 blocks). A `CANAL` and a `CHASM` run straight. | Number, 0 to 1 | `0` |
+| **Fluid**<br>`fluid`{#dungeoncorridor-fluid} | The fluid in a `CANAL`, or at the bottom of a `CHASM`. Unset takes water for a `CANAL` and leaves a `CHASM` dry. | [Block](/iris/studio/80-settings#block) | As [`style`](#dungeoncorridor-style) |
 
 ## Contents of a dungeon {#dungeoncontent}
 

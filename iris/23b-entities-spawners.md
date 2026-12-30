@@ -2,7 +2,7 @@
 title: "Entities & Spawners"
 description: "Iris documentation: Entities & Spawners"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -128,6 +128,7 @@ The `mythicmobs` namespace selects Iris's MythicMobs provider, and `JumpingSpide
 | `removable` | boolean | `true` | Allows native distance despawning. Set false for a permanent set-piece mob; `keepEntity` and `world.forcePersistEntities` also prevent distance despawning |
 | `keepEntity` | boolean | `false` | Forces persistence. Also forced globally by `world.forcePersistEntities` |
 | `baby` | boolean | `false` | Spawns the baby variant for ageable types |
+| `color` | string | null | The color of a cushion, sheep or shulker, or of the collar of a tamed wolf or cat: one of the 16 dye colors such as `LIGHT_BLUE`. `SURFACE` takes the color of the block it stands on, so a cushion on red carpet is red. Without a color, or on a block that has none, it comes as the game makes it |
 | `helmet` / `chestplate` / `leggings` / `boots` / `mainHand` / `offHand` | `IrisLoot` | null | One equipment slot each, built like a loot entry. The entry's own `rarity` is a 1-in-N roll for whether the slot gets filled at all. That is how you get "one in five wears a helmet" |
 | `passengers` | `IrisEntity[]` | `[]` | Riders, spawned and mounted after the host. Nests, so a rider can carry a rider |
 | `attributes` | `IrisAttributeModifier[]` | `[]` | Attribute modifiers applied to the mob. Generated inhabitants derive authored modifier rolls and identities from their spawn seed |

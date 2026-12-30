@@ -2,7 +2,7 @@
 title: "Iris Studio: Pair a server"
 description: "Pair Studio with a running server by one link, then open and change its packs"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris, iris-studio, server, pairing"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -155,6 +155,8 @@ Without other options, a link reaches all packs and has the first four rights. N
 | `pregen` | **Control pregeneration** | Pause, resume and cancel it |
 | `apply` | **Apply packs** | [Write changed files](/iris/studio/71-server-changes) into the packs |
 | `apply:commands` | **Apply files that run console commands** | Write [files with commands](/iris/studio/71-server-changes#files-that-run-commands) too. A link has this right only if you name it |
+
+For a [watch link from Minecraft](/iris/studio/72-server-monitor#open-a-job-from-minecraft), `/iris editor pair scopes=read,monitor` permits reading packs and watching progress. A player who receives a watch URL still needs their own pairing.
 
 No pairing can type commands into the server, read the files of other plugins or change worlds. Hidden files and files that Iris does not use stay on the server.
 

@@ -2,7 +2,7 @@
 title: "Procedural Trees"
 description: "Write recipes for living and dead trees, with crowns, roots, leaf decay and tree felling"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
@@ -54,6 +54,10 @@ The leaf clump is what makes a crown thick or airy. A `radius` around 2 closes i
 
 ## Crowns
 
+A colony can steer its branches while they grow. Add `"bias":{"x":0.25,"y":0.12}` to `colony` to push each step east and a little upward. Negative Y pulls downward. Use a param for the strength to vary it between trees.
+
+To leave a space on the east side of the crown, add `"avoid":{"x":4,"y":9,"z":0},"clearance":3`. The center is relative to the base. Branches steer away and omit targets and new branch points inside that radius. The trunk and leaf blobs can still enter that space. Zero clearance turns this test off. [Draw a crown in Studio](/iris/studio/56-procedural#colony) to set the radius at each height.
+
 ![Seven oaks with the crowns round, dome, cone, vase, column, umbrella and tiers, and a round one leaning in the wind](/iris-assets/procedural/crowns.png)
 
 | `crown` | Form | Fits |
@@ -67,6 +71,10 @@ The leaf clump is what makes a crown thick or airy. A `radius` around 2 closes i
 | `TIERS` | Separate layers with gaps between them | Cedars, bonsais |
 
 `profile` replaces these with a curve of your own. `sweep` moves the crown off to one side, as for the last tree in the picture, and `droop` lets the branches hang.
+
+### Grow around another part
+
+In a garden recipe, put the wall before the tree in `parts`. Set `"avoidance":0.9,"sunlight":0.8` inside the tree's `colony`. The branch centers steer away from the wall and favor open sky. Set both to zero for growth independent of earlier parts. A colony can only sense blocks already placed in the same recipe. Allow extra room for foliage and trunk thickness. See [Colony](/iris/17-procedural-objects#colony).
 
 ## Grow a conifer
 

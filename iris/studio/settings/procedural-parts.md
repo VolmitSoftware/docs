@@ -2,7 +2,7 @@
 title: "Settings: Parts of a recipe"
 description: "Stems, branches, blobs, materials and the other parts of a recipe"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-parts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -21,6 +21,8 @@ Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Role**<br>`role`{#proceduralpart-role} | The role of the blocks this part places, matching a material's role, such as wood or leaves. Unset, it takes its parent's role. | A name from `materials.role` | As the part it belongs to |
+| **Enabled**<br>`enabled`{#proceduralpart-enabled} | Turn off this part and its children while keeping their settings. | `true` or `false` | `true` |
+| **Salt**<br>`salt`{#proceduralpart-salt} | Reroll this part and its children without changing the other branches. | Whole number | `0` |
 | **At**<br>`at`{#proceduralpart-at} | Where on its parent this part sits, from the base (0) to the tip (1). Unset, it sits at the tip of a stem, the top of a blob or in the palm of a hand. A copy slides there from its place in the layout, and one on a colony or a hand slides back along its branch or finger. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
 | **Offset**<br>`offset`{#proceduralpart-offset} | Moves this part from where it sits, in blocks. | [Shift](#partoffset) | Not set |
 | **Mode**<br>`mode`{#proceduralpart-mode} | How this part's blocks combine with the blocks earlier parts placed. | `ADD`, `FILL` or `CARVE`, see [what they do](#values-partmode) | `ADD` |
@@ -56,7 +58,7 @@ Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts
 
 A shift in blocks along each axis. Each axis takes a number or a \[min, max\] range.
 
-Used by [Part: Offset](#proceduralpart-offset).
+Used by [Colony: Bias](#partcolony-bias), [Colony: Avoid](#partcolony-avoid), [Part: Offset](#proceduralpart-offset).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -153,12 +155,13 @@ Used by [Part: Cluster](#proceduralpart-cluster).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Part**<br>`part`{#partcluster-part} | The part each copy is made of. | [Part](#proceduralpart) | **Required** |
-| **Count**<br>`count`{#partcluster-count} | How many copies to place. `SURFACE` places fewer when there is no room for more. | [Number, range or curve](/iris/studio/settings/values#numbers) | `5` |
+| **Count**<br>`count`{#partcluster-count} | How many copies to place. `BAYS` fits the count from spacing instead. `SURFACE` places fewer when there is no room for more. | [Number, range or curve](/iris/studio/settings/values#numbers) | `5` |
 | **Radius**<br>`radius`{#partcluster-radius} | How far sideways from the center copies are placed, in blocks. Unset, 2, or for `SURFACE` as far as the role reaches. | [Number, range or curve](/iris/studio/settings/values#numbers) | `2` |
-| **Layout**<br>`layout`{#partcluster-layout} | How the copies are laid out. | `RANDOM`, `RING`, `LINE`, `GOLDEN`, `GRID` or `SURFACE`, see [what they do](#values-clusterlayout) | `RANDOM` |
-| **Facing**<br>`facing`{#partcluster-facing} | The compass direction in degrees a `LINE` runs, the first copy of a `RING` or `GOLDEN` layout sits, or the rows of a `GRID` look. Unset, any direction. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Random |
+| **Layout**<br>`layout`{#partcluster-layout} | How the copies are laid out. | One of [7 values](#values-clusterlayout) | `RANDOM` |
+| **Facing**<br>`facing`{#partcluster-facing} | The compass direction in degrees a `LINE` runs, the first copy of a `RING` or `GOLDEN` layout sits, or the front of a `GRID` or `BAYS` row looks. Unset, any direction. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Random |
 | **Rows**<br>`rows`{#partcluster-rows} | How many rows a `GRID` has. Unset, as many as it has columns. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | Fitted |
-| **Spacing**<br>`spacing`{#partcluster-spacing} | Blocks between the copies of a `GRID`, or the least between any two for `SURFACE`. Unset, a `GRID` fills the radius. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | Fitted |
+| **Spacing**<br>`spacing`{#partcluster-spacing} | Minimum bay width for `BAYS` (one block if unset), blocks between the copies of a `GRID`, or the least between any two for `SURFACE`. Unset, a `GRID` fills the radius. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | Fitted |
+| **Margin**<br>`margin`{#partcluster-margin} | Blocks to reserve at each end of a `BAYS` row for posts or corner trim. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `0` |
 | **On**<br>`on`{#partcluster-on} | The role `SURFACE` covers. Unset, everything placed so far. | A name from `materials.role` | Not set |
 | **Face**<br>`face`{#partcluster-face} | The faces `SURFACE` covers. | `ANY`, `UP`, `DOWN` or `SIDE`, see [what they do](#values-ruleface) | `ANY` |
 | **Tilt**<br>`tilt`{#partcluster-tilt} | How far each copy tilts away from the center, in degrees from straight up, or for `SURFACE` from straight out. A range gives each copy its own tilt; a curve runs from the center (0) to the edge (1). | [Number, range or curve](/iris/studio/settings/values#numbers) | `0` |
@@ -173,6 +176,11 @@ Used by [Part: Colony](#proceduralpart-colony).
 |---|---|---|---|
 | **Radius**<br>`radius`{#partcolony-radius} | How far the crown reaches from its middle, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), 0.5 to 96 | `6` |
 | **Height**<br>`height`{#partcolony-height} | How tall the crown is, in blocks, measured the way the colony grows. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `8` |
+| **Bias**<br>`bias`{#partcolony-bias} | Steer branch growth at each step. Try X 0.25 for wind from the west or Y 0.2 for growth toward the light. | [Shift](#partoffset) | Not set |
+| **Avoidance**<br>`avoidance`{#partcolony-avoidance} | Steer branches away from occupied blocks of earlier parts. A positive value also excludes occupied targets and new branch centers. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Sunlight**<br>`sunlight`{#partcolony-sunlight} | Prefer crown targets under open sky in the object. At 1 only targets above earlier parts in their column attract branches. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
+| **Avoid**<br>`avoid`{#partcolony-avoid} | Center of a space the crown grows around, in blocks relative to the tree base. | [Shift](#partoffset) | Not set |
+| **Clearance**<br>`clearance`{#partcolony-clearance} | Radius to keep clear of branch tips and their targets. Zero switches avoidance off. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `0` |
 | **Crown**<br>`crown`{#partcolony-crown} | The form of the crown. | One of [7 values](#values-colonycrown) | `ROUND` |
 | **Profile**<br>`profile`{#partcolony-profile} | The width of the crown from its near end (0) to its far end (1), as a fraction of the radius. Set, it is used instead of the crown's form. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 2 | As [`crown`](#partcolony-crown) |
 | **Hollow**<br>`hollow`{#partcolony-hollow} | How much of the crown's middle stays free of twigs, from 0 to 1, for long bare branches that only fill out at the edge. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0` |
@@ -343,8 +351,20 @@ Used by [Part: Object](#proceduralpart-object).
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Place**<br>`place`{#partobject-place} | The objects to choose from. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Inputs**<br>`inputs`{#partobject-inputs} | Set named params of the linked recipe for this instance. Unlisted params keep their own rolls. | List. Each entry: [linked recipe input](#instanceinput) | Empty |
 | **Facing**<br>`facing`{#partobject-facing} | The compass direction in degrees its front looks, to the nearest quarter turn. 0 is south, the way objects are drawn. Unset, away from the center of its cluster or branch, or as drawn. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
 | **Mirror**<br>`mirror`{#partobject-mirror} | Whether it may be flipped left to right. | `NONE` or `RANDOM`, see [what they do](/iris/studio/settings/object-placement#values-objectmirror) | `NONE` |
+
+## Linked recipe input {#instanceinput}
+
+One input of an embedded generator.
+
+Used by [Object as a part: Inputs](#partobject-inputs).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Name**<br>`name`{#instanceinput-name} | Name declared by the linked recipe. | Text | **Required** |
+| **Value**<br>`value`{#instanceinput-value} | A number, range or reference to a parent param. | [Number, range or curve](/iris/studio/settings/values#numbers) | **Required.** Starts as `1` |
 
 ## Alternative {#proceduralchoice}
 
@@ -361,7 +381,7 @@ Used by [Part: Choose](#proceduralpart-choose).
 
 When something is there. Everything that is set has to hold.
 
-Used by [Roof: When](/iris/studio/settings/procedural-buildings#partroof-when), [Furniture: When](/iris/studio/settings/procedural-buildings#roomfurniture-when), [Decoration: When](#proceduraldecoration-when), [Block with contents: When](#proceduralfixture-when), [Part: When](#proceduralpart-when).
+Used by [Roof: When](/iris/studio/settings/procedural-buildings#partroof-when), [Furniture: When](/iris/studio/settings/procedural-buildings#roomfurniture-when), [Decoration: When](#proceduraldecoration-when), [Block with contents: When](#proceduralfixture-when), [Part: When](#proceduralpart-when), [Change the shape of an object: When](#proceduralwarp-when).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -396,6 +416,7 @@ Used by [Material: Rules](#proceduralmaterial-rules).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
+| **Enabled**<br>`enabled`{#materialrule-enabled} | Turn off to skip this rule and keep its position in the list. | `true` or `false` | `true` |
 | **Block**<br>`block`{#materialrule-block} | The block to swap in. Ignored when palette is set. | [Block](/iris/studio/80-settings#block) | Not set |
 | **Palette**<br>`palette`{#materialrule-palette} | A noise palette to swap in. | [Palette of blocks](/iris/studio/settings/surface#materialpalette) | Not set |
 | **Bands**<br>`bands`{#materialrule-bands} | If above 0, the palette changes every this many blocks of height, for strata. | Whole number, 0 or more | `0` |
@@ -405,6 +426,9 @@ Used by [Material: Rules](#proceduralmaterial-rules).
 | **Height**<br>`height`{#materialrule-height} | Only swaps blocks within this stretch of the object's height, from the bottom (0) to the top (1). | [Stretch of a part](#proceduralspan) | Not set |
 | **Along**<br>`along`{#materialrule-along} | Only swaps blocks within this stretch of their own part, from its base (0) to its tip (1). | [Stretch of a part](#proceduralspan) | Not set |
 | **Face**<br>`face`{#materialrule-face} | Only swaps blocks open to the air on this side. | `ANY`, `UP`, `DOWN` or `SIDE`, see [what they do](#values-ruleface) | Not set |
+| **Site**<br>`site`{#materialrule-site} | Only swap blocks in this part of the shape. | `ANY`, `SKY`, `SHELTER`, `CORNER`, `BASE` or `BURIED`, see [what they do](#values-materialsite) | `ANY` |
+| **Field**<br>`field`{#materialrule-field} | Optional noise in object columns, such as a moisture or weathering map. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
+| **Threshold**<br>`threshold`{#materialrule-threshold} | Only columns at or above this sample pass when a field is set. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | `0.5` |
 
 ## Decoration {#proceduraldecoration}
 
@@ -456,6 +480,23 @@ Used by [Procedural objects: Params](/iris/studio/settings/procedural#params), [
 | **Name**<br>`name`{#proceduralparam-name} | The name part values use. A structure sets width and depth to fit the plot, and a cave placement sets room to the free height. | Text | **Required** |
 | **Value**<br>`value`{#proceduralparam-value} | The value, rolled once per variant when nothing else sets it. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
 | **Whole**<br>`whole`{#proceduralparam-whole} | If true the value is a whole number, as sizes in blocks and numbered kinds are. | `true` or `false` | `false` |
+| **Formula**<br>`formula`{#proceduralparam-formula} | Optional calculation or weighted choice, applied before rounding the result. | [Calculate a value](#proceduralformula) | Not set |
+
+## Calculate a value {#proceduralformula}
+
+Combine the main value with other inputs, or draw a weighted outcome.
+
+Used by [Param: Formula](#proceduralparam-formula).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Enabled**<br>`enabled`{#proceduralformula-enabled} | When off, pass the main value through without the operation. | `true` or `false` | `true` |
+| **Operation**<br>`operation`{#proceduralformula-operation} | Calculation to make with the value, B and C. | One of [14 values](#values-paramoperation) | `VALUE` |
+| **B**<br>`b`{#proceduralformula-b} | Second input, or the curve to sample for Curve. | [Number, range or curve](/iris/studio/settings/values#numbers) | `1` |
+| **C**<br>`c`{#proceduralformula-c} | Third input, such as the mix for Blend or the last choice for Pick. | [Number, range or curve](/iris/studio/settings/values#numbers) | `2` |
+| **Low**<br>`low`{#proceduralformula-low} | Start of the input interval, switch threshold or end of the first probability share. | Number | `0.2` |
+| **High**<br>`high`{#proceduralformula-high} | End of the input interval or end of the second probability share. | Number | `0.75` |
+| **Salt**<br>`salt`{#proceduralformula-salt} | Change this number to reroll this param independently of the others. | Whole number | `0` |
 
 ## Theme {#proceduraltheme}
 
@@ -469,6 +510,48 @@ Used by [Procedural objects: Themes](/iris/studio/settings/procedural#themes), [
 | **Name**<br>`name`{#proceduraltheme-name} | A name conditions can check for. | Text | Empty |
 | **Weight**<br>`weight`{#proceduraltheme-weight} | How often this theme is drawn compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Params**<br>`params`{#proceduraltheme-params} | Values the theme gives to params of the object, such as one that picks the kind of roof. A param the object does not have is left out, and one the structure sets stays as set. | List. Each entry: [param](#proceduralparam) | Empty |
+
+## Change the shape of an object {#proceduralwarp}
+
+Changes the shape before materials, wear and decoration. Each operation receives the blocks left by the previous one.
+
+Used by [Procedural objects: Warps](/iris/studio/settings/procedural#warps).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **Enabled**<br>`enabled`{#proceduralwarp-enabled} | Turn off to see the object without this warp and keep its settings. | `true` or `false` | `true` |
+| **Noise**<br>`noise`{#proceduralwarp-noise} | Noise in object coordinates. A smaller zoom makes tighter ripples. A style can use an expression or a fracture of its own. | [Noise style](/iris/studio/settings/noise#generatorstyle) | `{"style": "SIMPLEX", "zoom": 0.4}` |
+| **X**<br>`x`{#proceduralwarp-x} | Farthest a row moves east or west, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), -32 to 32 | `3` |
+| **Y**<br>`y`{#proceduralwarp-y} | Farthest a column moves up or down. Columns with the roots of a grounded tree stay at their height. | [Number, range or curve](/iris/studio/settings/values#numbers), -32 to 32 | `0` |
+| **Z**<br>`z`{#proceduralwarp-z} | Farthest a row moves north or south, in blocks. | [Number, range or curve](/iris/studio/settings/values#numbers), -32 to 32 | `3` |
+| **Fade**<br>`fade`{#proceduralwarp-fade} | Blocks above the origin where sideways movement reaches full strength. Below that it fades to zero at the base. Zero moves the base too. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 256 | `5` |
+| **Mode**<br>`mode`{#proceduralwarp-mode} | What to do with the selected blocks. | One of [20 values](#values-warpmode) | `NOISE` |
+| **Amount**<br>`amount`{#proceduralwarp-amount} | Degrees of twist, percent of taper or inflation, or a distance in blocks. Cut and copy counts use up to 32 steps. | [Number, range or curve](/iris/studio/settings/values#numbers), -180 to 180 | `4` |
+| **Span**<br>`span`{#proceduralwarp-span} | Height of a bend or twist, radius of influence, fragment size, or spacing between copies. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 256 | `16` |
+| **Pivot X**<br>`pivotX`{#proceduralwarp-pivotX} | East position of the pivot in blocks. | Whole number, -256 to 256 | `0` |
+| **Pivot Y**<br>`pivotY`{#proceduralwarp-pivotY} | Height of the pivot in blocks. | Whole number, -256 to 256 | `0` |
+| **Pivot Z**<br>`pivotZ`{#proceduralwarp-pivotZ} | South position of the pivot in blocks. | Whole number, -256 to 256 | `0` |
+| **Mask**<br>`mask`{#proceduralwarp-mask} | Which blocks to change. Without a mask the whole object is selected. | [Select blocks for a modifier](#warpmask) | Not set |
+| **When**<br>`when`{#proceduralwarp-when} | Limit this operation to particular variants, themes or ages. | [Condition](#proceduralcondition) | Not set |
+| **Salt**<br>`salt`{#proceduralwarp-salt} | Changes the noise and range rolls for this stage without changing the recipe seed. | Whole number | `0` |
+
+## Select blocks for a modifier {#warpmask}
+
+Only blocks that pass every selection move. Tests use the object as it enters this stage.
+
+Used by [Change the shape of an object: Mask](#proceduralwarp-mask).
+
+| Setting | What it does | Value | When left out |
+|---|---|---|---|
+| **On**<br>`on`{#warpmask-on} | Which roles the operation affects. Leave empty for all roles. | List. Each entry: a name from `materials.role`, or another name | Empty |
+| **Region**<br>`region`{#warpmask-region} | Limit the selection by the shape of the object. | One of [9 values](#values-warpregion) | `ALL` |
+| **Bottom**<br>`bottom`{#warpmask-bottom} | Lowest layer relative to the origin, included. | Whole number | `-256` |
+| **Top**<br>`top`{#warpmask-top} | Highest layer relative to the origin, included. | Whole number | `256` |
+| **Threshold**<br>`threshold`{#warpmask-threshold} | Select columns where this stage's noise meets or exceeds this value. Zero ignores noise. | Number, 0 to 1 | `0` |
+| **Stencil**<br>`stencil`{#warpmask-stencil} | Painted rows. Use 1 to include a cell and 0 to exclude it. The grid fits the incoming silhouette, left to right and top to bottom. Empty selects the whole silhouette. | List of texts | Empty |
+| **Overhead**<br>`overhead`{#warpmask-overhead} | Project the painted rows down from above, north to south, instead of through the front from top to bottom. | `true` or `false` | `false` |
+| **Protect access**<br>`protectAccess`{#warpmask-protectAccess} | Keep foundations, floors, stairs, doors, furniture, anchors and cleared rooms in place. Prevent this stage from filling their passageways, even when inverted. | `true` or `false` | `false` |
+| **Invert**<br>`invert`{#warpmask-invert} | Select everything outside the combined mask instead. | `true` or `false` | `false` |
 
 ## Wear {#proceduralwear}
 
@@ -510,6 +593,7 @@ Used by [Cluster: Layout](#partcluster-layout).
 | `GOLDEN` | A sunflower spiral filling the radius evenly. |
 | `GRID` | In rows and columns. |
 | `SURFACE` | Over the open faces of a role earlier parts placed, each copy growing straight out of its face, such as fungi on a log. |
+| `BAYS` | Divide twice the radius into equal bays after leaving a margin at each end. One copy faces forward in the center of each bay. |
 
 ### Colony, Crown {#values-colonycrown}
 
@@ -586,6 +670,40 @@ Used by [Hand: Side](#parthand-side).
 | `LEFT` | A left hand. |
 | `RIGHT` | A right hand. |
 
+### Swap within a material, Site {#values-materialsite}
+
+Used by [Swap within a material: Site](#materialrule-site).
+
+| Value | What it does |
+|---|---|
+| `ANY` | Anywhere in the object. |
+| `SKY` | Highest block of each column. |
+| `SHELTER` | An open top with another block higher in the column. |
+| `CORNER` | At least one open side on each horizontal axis. |
+| `BASE` | On the lowest layer of the object. |
+| `BURIED` | Surrounded on all six faces. |
+
+### Calculate a value, Operation {#values-paramoperation}
+
+Used by [Calculate a value: Operation](#proceduralformula-operation).
+
+| Value | What it does |
+|---|---|
+| `VALUE` | Use the value itself. |
+| `ADD` | Add B to the value. |
+| `SUBTRACT` | Subtract B from the value. |
+| `MULTIPLY` | Multiply the value by B. |
+| `DIVIDE` | Divide the value by B. Zero gives zero. |
+| `MIN` | Keep the smaller of the value and B. |
+| `MAX` | Keep the larger of the value and B. |
+| `CLAMP` | Keep the value between B and C. |
+| `BLEND` | Blend the value into B by C, from zero to one. |
+| `REMAP` | Map the interval from Low to High onto the interval from B to C. |
+| `SWITCH` | Use B when the value is at least Low, otherwise C. |
+| `PICK` | Pick the value, B or C using Low and High as cumulative probabilities. |
+| `CURVE` | Sample the curve in B at the value, from zero to one. |
+| `TRIANGLE` | Roll between the value and B with a preference for the middle. |
+
 ### Part, Mode {#values-partmode}
 
 Used by [Part: Mode](#proceduralpart-mode).
@@ -626,3 +744,46 @@ Used by [Swap within a material: Face](#materialrule-face), [Cluster: Face](#par
 | `UP` | Open above. |
 | `DOWN` | Open below. |
 | `SIDE` | Open on a horizontal side. |
+
+### Change the shape of an object, Mode {#values-warpmode}
+
+Used by [Change the shape of an object: Mode](#proceduralwarp-mode).
+
+| Value | What it does |
+|---|---|
+| `NOISE` | Moves whole rows and columns with a noise field. |
+| `BEND` | Bows the object toward X with a quadratic profile. |
+| `TWIST` | Turns successive layers about the vertical axis in degrees. |
+| `SHEAR` | Slides each layer toward X in proportion to its height. |
+| `TAPER` | Pulls the sides inward by a percentage of their radius at the top. |
+| `INFLATE` | Pushes the sides outward, most at the middle of the rise. |
+| `EXPLODE` | Moves horizontal slices apart vertically. |
+| `COLLAPSE` | Drops each selected block onto the support below it, stopping at Pivot Y or after Amount blocks. |
+| `FRACTURE` | Breaks the shape into chunks and pushes them away from the pivot. |
+| `ATTRACT` | Pulls blocks toward the pivot within the given reach. |
+| `REPEL` | Pushes blocks away from the pivot within the given reach. |
+| `LATTICE` | Moves a local control point in X, Y and Z with a soft falloff. |
+| `HOLLOW` | Leaves a shell as thick as the amount. |
+| `INSET` | Removes exposed layers from all sides. |
+| `BEVEL` | Cuts away exposed edges and corners. |
+| `ERODE` | Wears away exposed blocks above the noise threshold. |
+| `EXTRUDE` | Extends selected blocks upward or downward by the amount. |
+| `MIRROR` | Fills the reflected half across the pivot on X. |
+| `REPEAT` | Repeats selected blocks at intervals along X. |
+| `SUBDIVIDE` | Opens seams between tiles in the horizontal plane. |
+
+### Select blocks for a modifier, Region {#values-warpregion}
+
+Used by [Select blocks for a modifier: Region](#warpmask-region).
+
+| Value | What it does |
+|---|---|
+| `ALL` | Every block. |
+| `SURFACE` | Blocks with a face open to air. |
+| `EDGES` | Blocks exposed on at least two axes. |
+| `CORNERS` | Blocks exposed on all three axes. |
+| `TOP` | Blocks open to the sky or an empty space above. |
+| `BOTTOM` | Blocks with space underneath. |
+| `INTERIOR` | Blocks surrounded on all six sides. |
+| `CONNECTED` | Only the face-connected piece touching the pivot. |
+| `SPHERE` | Blocks inside the sphere around the pivot. |

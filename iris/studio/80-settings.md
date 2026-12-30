@@ -2,7 +2,7 @@
 title: "Iris Studio: All settings"
 description: "Every setting of every file in a pack, and how to read the lists"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -23,13 +23,13 @@ Each kind of file has a folder of its own, and a page of its own here. If the wo
 | [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
 | [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 134 | [Materials](/iris/studio/53-palettes) |
 | [`doors`](/iris/studio/settings/doors) | The doorways and markers of an object, where structures join it to others | 2 | [Settings](/iris/studio/41-edit-settings) |
-| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 33 | [Settings](/iris/studio/41-edit-settings) |
+| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 34 | [Settings](/iris/studio/41-edit-settings) |
 | [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
 | [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
 | [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
-| [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 15 | [Objects](/iris/studio/54-objects) |
+| [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 16 | [Objects](/iris/studio/54-objects) |
 | [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Settings](/iris/studio/41-edit-settings) |
 | [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
 | [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 6 | [Structures](/iris/studio/63-structures) |
@@ -45,9 +45,9 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Ground, plants and ores](/iris/studio/settings/surface) | Palettes, plants, slopes and ores | 60 |
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 116 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 72 |
-| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 208 |
-| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 255 |
-| [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 155 |
+| [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 220 |
+| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 302 |
+| [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 161 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
 | [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, lava caves, sea inlets and sea caves | 56 |
 | [Water of a biome or region](/iris/studio/settings/water-policy) | How wet an area is, and which water it may have | 42 |

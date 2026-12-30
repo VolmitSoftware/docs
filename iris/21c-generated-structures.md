@@ -2,7 +2,7 @@
 title: "Generated Structures"
 description: "Write villages, walled towns, forts, crypts and stone circles as rules, or join rooms you built by hand door to door"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -102,6 +102,18 @@ Trees and scattered objects in the way of a layout are removed whole, even where
 
 ## Settings for every layout
 
+### Share a map across a settlement
+
+Give a house recipe a `wealth` param and use it to drive its furniture or a [calculation](/iris/17-procedural-objects#params-choices-and-themes). Put this entry in `layout.environment` on each structure that follows the same map.
+
+```json
+[{"name":"wealth","noise":{"style":"SIMPLEX","zoom":6},"seed":81,"low":0,"high":3}]
+```
+
+Iris samples the noise once at the site center in world X and Z. It maps zero to `low` and one to `high`. Use `noise.expression` for a design from the pack. The same seed and style sample the same map in every site. An entry without noise sets a constant `low`. Recipes without that param ignore it. Reserve `width`, `depth` and `room` for the host.
+
+For a district, put `"zone":[0,0.3],"district":[{"name":"wealth","low":3}]` on a town building entry alongside `place`. Sites then use the shared map and these central buildings take the override. Another entry can put the same recipe in an outer zone with a different value. Fitted town furniture and compound pieces can take overrides too.
+
 These go in `layout`, next to `site`, `town`, `compound`, `dungeon` or `assembly`.
 
 | Field | Default | What it does |
@@ -164,9 +176,9 @@ A `fence` has these settings. It also fits the fields of a town.
 | `posts`, `postSpacing` | none, `6` | Taller posts, and the blocks between them |
 | `gate` | `3` | Width of the opening. 0 closes it |
 
-With `FOLLOW` and `SMOOTH`, the ground is level only where an object touches it, with two blocks around, and before its entrance. It follows the outline of the object, so a tent or a fallen trunk doesn't stand on a square. Under a part that is higher up, such as a branch or an awning, the land stays as it is.
+With `FOLLOW` and `SMOOTH`, the ground is level only where an object stands and before its entrance. The blocks around it slope with the land. The level ground follows the outline of the object, so a tent or a fallen trunk doesn't stand on a square. Under a part that is higher up, such as a branch or an awning, the land stays as it is.
 
-In every kind of layout, the edge of ground that was raised or cut runs out as a slope of one block down for every one to three blocks out, in the blocks of the biome and with an uneven edge.
+In every kind of layout, the edge of ground that was raised or cut runs out as a slope of one block down for every one to three blocks out, in the blocks of the biome and with an uneven edge. The slope is steeper only where the hillside itself is. A gap of up to three blocks between two level places is filled.
 
 The center object looks toward the entrance. On a slope, the entrance is on the low side.
 
@@ -272,7 +284,7 @@ The hamlet, `structures/examples/hamlet.json`:
 }
 ```
 
-Main roads leave the square and fade out beyond the last house. Lanes branch off where more buildings fit. Roads go around hills, climb with steps and cross water on bridges. A house gets level ground only under its own walls and before its door. Gardens, fields and pens follow the land. Where no slope leads from a house to the land within 7 blocks of it, the house is left out or built somewhere else. No road, building, garden or field lies in a gorge or a deep hollow, and a wall goes around them too. A town needs a square on level ground and room for at least half of its buildings.
+Main roads leave the square and fade out beyond the last house. Lanes branch off where more buildings fit. Roads go around hills, climb with steps and cross water on bridges. A house gets level ground only under its own walls and before its door. The same goes for the furniture of a town, and for the towers and gates of its wall. Gardens, fields and pens follow the land. Where no slope leads from a house to the land within 7 blocks of it, the house is left out or built somewhere else. No road, building, garden or field lies in a gorge or a deep hollow, and a wall goes around them too. A town needs a square on level ground and room for at least half of its buildings.
 
 | Field | Default | What it does |
 |-------|---------|--------------|
@@ -330,7 +342,7 @@ With a `wall`, the houses and gardens stand inside a wall with towers. Every mai
 
 A walled town needs two or three chunks more than an open one, so raise `maxSizeChunks`, here from 5 to 8. Give the gates the width of the roads.
 
-The wall ends at rivers and cliffs, so that on foot the gates are the only way in. Where the land has no room for such a wall, the town isn't placed. See [Walls](#walls) for all settings.
+The wall ends at rivers and cliffs, so that on foot the gates are the only way in. Where the land has no room for such a wall, the town isn't placed. A worn wall without that room keeps its open ends, and so does a ruin. See [Walls](#walls) for all settings.
 
 ## Compounds
 
@@ -382,7 +394,7 @@ The main building is placed first and the others stand along the wall, looking a
 | `maxSlope` | `0.5` | The steepest land it accepts, in blocks up per block along |
 | `clearance` | `64` | Trees whose branches are lower than this above the yard are removed |
 | `floor` | the biome's | Paves the yard |
-| `path`, `pathWidth` | none, `3` | Paths from the gate to every door |
+| `path`, `pathWidth` | none, `3` | Paths through the gate and to every door |
 | `road` | `24` | How far the road runs on outside the gate |
 
 | `cloister` | Default | What it does |
@@ -416,7 +428,7 @@ Towns and compounds have the same walls. A wall stays level and steps up where t
 | `rise` | `5` | Height above the walk, from 0 to 24. From 4 up they have a room inside |
 | `spacing` | `28` | About how many blocks apart they stand along a long wall |
 | `roofs` | open tops | Roofs to choose from, with the shapes and settings of a [building's roofs](/iris/17c-procedural-buildings#roofs). They take the roles `roof`, `trim`, `finial` and `light` of the theme |
-| `objects` | none | Your own towers instead. Their front looks inside |
+| `objects` | none | Your own towers instead. Their front looks inside. A tower need not fill its plot: the wall runs on until it meets the blocks of the tower |
 
 With a range for `width` or `rise`, every tower draws its own size, and the two beside a gate take the largest. A roof with a `when` is only chosen where its condition holds.
 
@@ -442,7 +454,7 @@ This wall has towers of different heights under tall, bent hats, and iron spikes
 |---------|---------|--------------|
 | `width` | `3` | Width of the way through |
 | `flanked` | `true` | Two towers beside it. Without them it is an arch in the wall |
-| `objects` | none | Your own gates instead, with the way through in the middle. Their front looks out |
+| `objects` | none | Your own gates instead, with the way through in the middle. Their front looks out. The wall runs on until it meets the blocks of the gate |
 
 | `moat` | Default | What it does |
 |--------|---------|--------------|
@@ -454,9 +466,37 @@ This wall has towers of different heights under tall, bent hats, and iron spikes
 
 A recipe for a tower or a gate can declare a param named `rampart`. It is set to the height of the walk above the ground, so the walk meets the tower at a floor.
 
+Iris walls up a door on the ground where the wall covers it or where it leads out in front of the wall. Doors on the walk stay open. Roads and paths go on through the gate.
+
 In ruins, the wall loses its top, breaks open and collapses along with the buildings, and trees and bushes take back the yard.
 
 ## Dungeons
+
+### Require rooms and connections
+
+For a crypt with two branches, save this as `structures/guarded.json`. Follow the guard room to the cells, or take the library passage to the vault.
+
+```json
+{
+  "maxSizeChunks": 6,
+  "layout": {
+    "dungeon": {
+      "count": 5, "loops": 0, "depth": 16,
+      "route": [
+        {"id":"stairs"},
+        {"id":"guard","chamber":{"shape":"CROSS","width":13,"length":13}},
+        {"id":"library"},
+        {"id":"cells","from":"guard"},
+        {"id":"vault","from":"library","chamber":{"shape":"HALL"}}
+      ]
+    }
+  }
+}
+```
+
+The first room is the entrance and the last is the end. Each `id` must be unique. An omitted `from` connects to the previous room. A named connection must point back to an earlier room. `level` starts at zero at the entrance and must fit the number of `levels`. Use `chamber` for the room shape and furniture. Set two to 64 rooms. Iris retries a layout that misses a required connection and leaves out the dungeon if no attempt fits. A larger `count` allows extra side rooms. `loops` allows shortcuts. An empty route uses the random main path.
+
+For a hidden side chamber, connect it to an earlier room and set its `chamber.secret` to `1`. Give the last room a different parent so that the hidden chamber is a dead end. Iris checks all the connections before sealing a door. A room that leads to another required room stays open, as do the entrance and the last room. See [secret rooms](#pools-pits-galleries-and-secret-rooms) for what the player sees.
 
 ![A crypt with its ceiling taken off, showing rooms with tombs, corridors and a pillared end room, and the same crypt from the side with stairs down from the surface](/iris-assets/procedural/crypt.png)
 
@@ -598,7 +638,7 @@ A dungeon with `NONE` can't be seen from the surface. Set the height of its firs
 | `basin` | none | Sinks the middle of the room for a pool or a pit, see [below](#pools-pits-galleries-and-secret-rooms) |
 | `gallery` | `false` | A walk with a railing halfway up along the walls, with stairs or a ladder to it |
 | `secret` | `0` | The chance that the room is walled up |
-| `rough` | `false` | Hews it out of the rock, with uneven walls and timber under the ceiling |
+| `rough` | `false` | Hews it out of the rock, with uneven walls and timber under the ceiling. The rock holds torches and lamps like a wall |
 | `furniture` | none | What stands in it, as in the [rooms of a building](/iris/17c-procedural-buildings#rooms-and-furniture) |
 
 | Shape | Look |
@@ -681,7 +721,7 @@ For a flooded dungeon with canals, and a bridge over a cleft here and there, use
 | `basin` | Default | What it does |
 |---------|---------|--------------|
 | `depth` | `3` | How deep it is, from 1 to 16 blocks |
-| `edge` | `2` | Blocks of floor between it and the walls, from 1 to 4. In a `RING` the basin takes the place of the core instead |
+| `edge` | `2` | Blocks of floor between it and the walls, from 1 to 4. Lava and deep dry pits take one more for the railing, and a room too small for that gets no basin. In a `RING` the basin takes the place of the core instead |
 | `fluid` | dry | The block that fills it up to the floor, such as `minecraft:water` or `minecraft:lava` |
 | `bridge` | `true` | Leads a bridge over it from every door |
 | `islands` | `0` | How much of it is islands level with the floor, from 0 to 1. 1 is about half of it |
@@ -690,7 +730,7 @@ A dry basin up to 3 blocks deep has steps all around, like an arena, and needs n
 
 A `gallery` needs a height of 8 and a room 9 blocks wide. Furniture `at` `WALL` or `HIGH_ON_WALL` stands on the walk too, so a library has shelves on both floors. `CAVERN` and `LABYRINTH` have no gallery.
 
-A `secret` room has a patch of the theme's `rubble` at the end of its corridor, two blocks high, and nothing else shows where to dig. Only a room at the end of a side way can be secret, so keep `branches` at 0.3 or more, and give the room a `min` of 1.
+A `secret` room has a patch of the theme's `rubble` at the end of its corridor, two blocks high, and nothing else shows where to dig. Only a room at the end of a side way can be secret. For a random route, keep `branches` at 0.3 or more and give the room a `min` of 1.
 
 These `chambers` are a flooded hall, a library with a gallery, and one hidden room for the best loot:
 

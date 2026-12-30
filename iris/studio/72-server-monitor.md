@@ -2,13 +2,28 @@
 title: "Iris Studio: Watch a server"
 description: "See what Iris is doing on a paired server and control a running pregeneration"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris, iris-studio, server, pregeneration, diagnostics"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
 In a project from a [paired server](/iris/studio/70-connect-server), Studio can show you what Iris is doing there. Look here before you [apply changes](/iris/studio/71-server-changes), or to follow a long [pregeneration](/iris/studio/01-concepts#pregeneration) without opening the server console.
+
+## Open a job from Minecraft
+
+<div class="studio-demo">
+<p><strong>Watch one pregeneration</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/server/watch-job-editor.webm" width="1280" height="800" aria-label="The watch window shows the counts and four generation rates, then a paused job and the end of the run." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Start a [pregeneration](/iris/07-pregeneration) or run `/iris pregen status` while one runs. **Watch in Iris Studio** opens the job in your browser. The console displays the same URL.
+2. Use a browser [paired with the server](/iris/studio/70-connect-server) with **Monitor the server**. If Studio asks you to pair, run `/iris editor pair scopes=read,monitor` with permission to pair. Click **Paste pairing link**, paste the private link and confirm. A pairing for the same server without a pack takes you back to the job.
+3. Read the generated and total chunks above the progress bar. **In flight** counts chunks still being processed. **Failed** counts failures. Compare the 10, 30 and 60 second rates with **Overall** in chunks per second. The estimate of time remaining disappears while the job is paused or cancelling.
+
+This window only watches. To pause or cancel a job from Studio, use **Monitor** in a server project with **Control pregeneration**. On macOS, **Open in desktop** passes the job to an installed copy of Studio, which uses its own pairing.
+
+The watch URL identifies one server and job. It contains no pairing secret. If that job ends or a different one starts, run `/iris pregen status` for the current job. The old link cannot tell you whether a past job finished or was cancelled.
 
 ## Open the monitor
 

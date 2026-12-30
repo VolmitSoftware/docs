@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -966,86 +966,212 @@ Explained on [Recipe editor](/iris/studio/55-object-designer).
 
 | On screen | What it does |
 |---|---|
+| **Above** | Projects the same painted cells down from above, with north at the top. |
 | **Add child** | Opens **Add part** for a part that belongs to the selected one. |
 | **Add layer** | Puts an empty layer on top of the one you see. |
+| **Add mask** | Limits a stage by role, position, surface or noise. |
+| **Add modifier** | Selects a shape operation to apply after the current stages. |
 | **Add param** | Adds a named number that several parts can share. Iris rolls it once for each variant. |
 | **Add part** | Opens the list of shapes, snippets, saved parts and other recipes that you can add to the object. |
 | **Add role** | Adds a material under a name that parts can use. Names that built parts already ask for are in the list. |
 | **Add root** | Opens **Add part** for a part at the top of the tree, which grows on no other part. |
+| **Add rule** | Adds a test at the end of the list for this role. The first match supplies the block. |
 | **Add symbol** | Adds a symbol to the legend and chooses it. Then set its role and its form below. |
 | **Add theme** | Adds a set of materials. Iris draws one of the themes for each variant. |
+| **Add value** | Names a new param, then opens the calculation list. |
+| **Add warp** | Puts a noise and a warp before the result. Each warp changes the shape left by the last one. |
+| **Adjust …** | Changes the selected setting and redraws the sketch. |
+| **Age** | Sets the age param of the branching manor. The house gains wings and can gain a tower before it wears down. |
 | **All part settings** | Opens the selected part in the **Settings** tab, with every setting it can have. |
 | **All references** | Lists every file that uses this object. Shown when more than 8 places use it. |
 | **All settings of …** | Opens this entry in the **Settings** tab, with every setting it can have. |
+| **Arrange** | Puts the nodes back in growing order, with the result at the right. |
+| **Bare** | Leaves out optional furnishings. Loot chests can still appear. |
+| **Base fade** | Height in blocks where sideways shifts reach full strength. Zero lets the base move too. |
+| **Bent** | Sets roof bend to four blocks and tilt to one where the roof uses it. |
+| **Breed copy** | Starts a new recipe with independent numbers taken in turn from the two favorites. |
+| **Bypass formula** | Uses the main value directly, retaining the calculation. |
+| **Bypass part** | Skips this part and what grows on it. |
+| **Bypass rule** | Skips this rule and keeps its settings. |
+| **Bypass warp** | Skips this warp and keeps its settings in the recipe. |
+| **Calculation** | Picks the operation that combines the inputs of a value. |
 | **Change character** | Gives the symbol another character, in the legend and in every row. |
+| **Change modifier** | Switches the operation and keeps its inputs. |
 | **Character** | The character that stands for the symbol in the rows. |
+| **Check 100 seeds** | Checks the first sketch of each of a hundred consecutive seeds for empty, clipped and disconnected shapes. |
 | **Child** | Puts the added part under the selected one, so that it grows on it. |
 | **Choose a recipe** | Picks the recipe whose parts are copied in. |
 | **Choose object** | Picks the object from the pack that the part places. |
 | **Choose pose** | The picture of the hand in its pose. Opens the list of poses, each drawn with the other settings of this hand. |
 | **Choose snippet** | Picks the snippet file that becomes the part. |
 | **Clear highlight** | Shows all blocks of the model the same again. |
+| **Close brush** | Hides the drawing surface and keeps its selection. |
+| **Close playback** | Returns to the editable sketch. |
+| **Connect …** | Chooses which number on the target takes the selected value. |
+| **Connect to** | Picks a target node and then one of its numeric inputs. |
+| **Construction stage** | Moves between the parts, modifiers and finished sketch. |
+| **Copies** | Extra copies along X. A negative number repeats them westward. |
+| **Crooked** | Gives the walls the strongest lean of the three presets. |
+| **Crooked share** | Sets the chance of the strongest lean. High on the crookedness node is one minus this fraction. |
 | **Decay** | How worn the preview looks, from 0 to 100%. It does not change the file. |
+| **Decoration settings** | Opens the decorations of this recipe. |
+| **Degrees** | Angle of rotation at full height. |
+| **Displacement** | Opens the distances and the fade of this warp. |
+| **Done** | Closes the brush and shows the result. |
 | **Duplicate layer** | Puts a copy of this layer on top of it. |
 | **Duplicate part** | Adds a copy of the selected part, with everything on it, at the end of the same list. |
-| **Erase** | Your next clicks empty the cells. The part leaves what is there as it is. |
+| **Earlier rule** | Tests this rule one place sooner. |
+| **Edit material** | Shows the material for this role in the object graph. |
+| **Edit noise design** | Opens the chosen design in the noise designer. |
+| **Edit repetition** | Opens the nearest part that repeats the selected block. |
+| **Edit warp noise** | Selects the noise feeding this warp. |
+| **Enable formula** | Applies the saved calculation again. |
+| **Enable part** | Returns a bypassed branch to the object. |
+| **Enable rule** | Includes this rule when choosing a block. |
+| **Enable warp** | Applies a bypassed warp again. |
+| **Erase** | Your next clicks empty the cells. The part leaves what is there as it is. Changes the brush to an eraser. Click again to paint. Removes a cell from the projected mask. |
+| **Far wall** | Favors the wall across from the entrance to each room. |
+| **Favorite** | Keeps this sketch’s rolled values as one of two parents. |
 | **Filter materials** | Shows only blocks of the model whose name has this text. |
+| **Find node** | Searches the visible graph by name or path and brings the selected node into view. |
 | **Finger …** | Opens settings for this finger alone, counted from the thumb. What it does not set it shares with the other fingers. |
 | **Fingertips** | Puts the added part at the tip of every finger. It takes the place of **Limb tips** while a hand is selected. |
+| **Finish painting** | Shows the result of the modifier with the current mask. |
+| **Floor gap** | Sets the distance between the five-block sections of the disassembling house. Zero puts them together. |
 | **Forget …** | Deletes that saved part from your library. Objects that already use it keep their copy. |
+| **Front** | Projects painted cells through the depth of the object. |
+| **Full** | Tries to fit three main pieces in each room and adds the remaining decorations. |
+| **Full result** | Restores the complete preview after previewing a stage. |
+| **Furnished** | Tries to fit two main pieces in each room and adds details such as a kitchen table. |
 | **Generate variants** | Lets Iris build all variants in place of the sketch. Only in the desktop app or in a browser linked to it. |
+| **Gentle** | Sets roof bend to one block and tilt to zero. |
+| **Handles** | Shows a slider for an unlinked numeric setting on this part or modifier. |
+| **Hide gallery** | Closes the gallery without changing the selected variant. |
+| **Hide handles** | Hides the slider above the sketch. |
+| **Hierarchy** | Returns to the list of parts. Warps still affect the preview. |
+| **Highlight** | Colors the selected part and its children blue in the sketch. |
 | **Insert another recipe** | Copies the parts of another recipe into this one, with the materials and params they need. |
 | **Inspect block** | Opens the highlighted block in the block browser, with its states. |
+| **Inspect variant …** | Shows this variant in the main preview. |
+| **Later rule** | Tests this rule one place later. |
 | **Layer** | The layer you see and draw in. The lowest one is number 1. |
 | **Layer above** | Goes one layer up. |
 | **Layer below** | Goes one layer down. |
+| **Level** | Sets roof bend and tilt to zero, keeping the roof shape and pitch. |
 | **Limb tips** | Puts the added part at the tip of every branch that the selected part grows, such as a clump of leaves. |
+| **Link recipe** | Inserts a reference to a recipe in this pack. Changes to the source reach every copy. |
+| **Material nodes** | Shows or hides the materials and their ordered lists of rules in the graph. |
 | **Material role** | The name of the role. Parts use it to ask for their blocks. |
 | **Materials** | Shows which blocks each role of the object uses, and the decorations on it. |
+| **Middle** | Favors the middle of each room for the main furniture. |
+| **Mixed** | Lets each variant choose straight, slightly leaning or crooked walls. |
+| **Modifier** | Adds a stage to the object graph. |
 | **Move part** | Moves the selected part, with everything on it, under another part or to the top of the tree. |
+| **Move warp earlier** | Exchanges this warp and its noise with the preceding pair. |
+| **Move warp later** | Exchanges this warp and its noise with the following pair. |
 | **Mutate** | Changes the numbers of all parts at random by up to 20 percent. The locked ones stay. |
+| **Name** | Unique name for a value in this recipe. |
+| **New noise design** | Creates a noise design in the pack. Return to **Noise** to choose it for a warp. |
 | **New template** | Opens the list of ready-made objects and makes a recipe from the one you pick. |
+| **Next page** | Shows the following group of variants. |
+| **Next stage** | Steps forward by one modifier, before wear and decoration. |
+| **Next variant** | Shows the following variant in the graph preview. |
 | **Next variants** | Shows the four variants after these. |
+| **Noise** | Opens the pattern that moves the blocks. |
+| **Noise design** | Chooses a noise design from the pack to move the blocks. |
+| **Object graph** | Shows the same parts as connected nodes, with the warps, their noises and the result. |
 | **Object placement** | Sets how often and how the object appears in that biome or region, next to a preview of the land with it. |
 | **Object templates** | Picks a ready-made object to start from, such as an oak, a palm, a bush, a boulder or a stone arch. |
 | **Only this subtree** | Previews only the selected part and what grows on it. The button reads **Subtree**. |
 | **Option** | Adds the part as one more alternative. One of the alternatives grows at that place. |
 | **Other name** | Lets you type a name that is not in the list. |
+| **Paint** | Includes a cell in the projected mask. |
+| **Paint in 3D** | Shows the blocks before this modifier. Click a block to mark its column in the mask. |
+| **Paint mask** | Opens a brush on the silhouette of the incoming shape. Drag to select blocks through the shape. |
+| **… … · Palette** | Opens the rule for this material. |
 | **Params** | Shows the named numbers that several parts can share. |
 | **Part name** | The name of the part in your library. It has to be one that the library does not have yet. |
 | **Parts** | Shows the settings of the part that is selected in the tree. |
+| **Pause** | Holds the current stage of the sketch. |
+| **Percent** | How much of the radius to add at the middle or take away at the top. |
 | **Pick symbol** | Your next click in the layer chooses the symbol that is there and does not draw. |
 | **Place #…** | Like **Place object**, but only for the variant that the preview shows. |
 | **Place object** | Asks for a biome or region, then opens the window where you try the object out there. |
 | **Placement** | Shows where the object is used and which blocks it needs. You can place it in a biome or region here. |
+| **Play** | Runs from here or restarts a finished build. |
+| **Play build** | Plays the construction of the current sketch without editing the recipe. |
 | **Pose** | Picks how the hand is held. Settings that you made yourself stay as they are. |
 | **Preview seed** | Another seed for the preview only. The recipe keeps its own. |
+| **Preview stage** | Moves through the modifiers without changing the recipe. Zero shows the parts alone. |
+| **Preview to here** | Shows the model after the selected stage, leaving the later stages in the file. |
+| **Previous page** | Shows the preceding group of variants. |
+| **Previous stage** | Steps back one modifier, stopping at the shape made by the parts. |
+| **Previous variant** | Shows the preceding variant in the graph preview. |
 | **Previous variants** | Shows the four variants before these. |
 | **Recipe seed** | The number that all variants come from. The same seed and settings always give the same variants. |
 | **Remove layer** | Takes this layer out. The ones above it move down. |
+| **Remove paint** | Removes the painted restriction and keeps the other mask tests. |
 | **Remove part** | Deletes the selected part with everything on it. The last root part stays. |
 | **Remove symbol** | Takes the symbol out of the legend and empties its cells in every layer. |
 | **Rename …** | Gives this role, param or theme another name, everywhere in the recipe. |
+| **Rename value** | Changes the name in the recipe and its connections. |
+| **Replace with a noise style** | Picks a built-in style for this warp in place of its noise design, image map or snippet. |
+| **Reroll decor** | Changes the independent furniture draws and any variable placement and decor level. Keeps the recipe seed and roof settings. |
+| **Reroll part** | Changes the random draws of this branch independently of its siblings. |
+| **Reroll roof** | Changes the independent roof draws and any variable bend and tilt. Keeps the recipe seed and wall lean. |
+| **Reroll stage** | Changes the noise and range rolls of this stage. |
+| **Reroll value** | Changes the seed of this value and recalculates what depends on it. |
+| **Reset …** | Returns this input to the value chosen by the linked recipe. |
 | **Reset decay** | Shows the decay that the file sets again. |
 | **Reset preview** | Goes back to the seed of the recipe. |
+| **Return to sketch** | Uses the editable sketch in place of the generated model. |
+| **Rewind** | Returns to the start of the build. |
 | **Role** | The name of the role. Parts use it to ask for their blocks. |
+| **Save as recipe** | Creates a recipe file from the selected part and its children. |
 | **Save part** | Keeps the selected part, with everything on it, in your library. **Add part** lists it under **Saved parts**. |
 | **Save to library** | Stores the part together with the materials of the object and the params that the part uses. |
+| **Select … …** | Selects a node and shows its settings under **Parts**. |
 | **Select …** | Selects that part and shows its settings under **Parts**. |
+| **Set …** | Gives this copy its own value for a parameter in the linked recipe. |
+| **Shape** | Returns to the shape controls from a noise input. |
+| **Shift X** | How many blocks a row can move east or west. |
+| **Shift Y** | How many blocks a column can move up or down. |
+| **Shift Z** | How many blocks a row can move north or south. |
+| **Show all nodes** | Fits the whole graph into the space above the preview. |
+| **Show final result** | Includes all enabled stages in the preview again. |
+| **Slight** | Gives the walls a small lean where the plot allows it. |
 | **Snippet** | Opens the list of parts that the pack keeps in snippet files. |
+| **Sparse** | Tries to fit one main piece of furniture in each room. |
+| **Stop checks** | Stops after the current seed and keeps the list so far. |
+| **Straight** | Keeps the walls upright. Roof bend and tilt keep their own values. |
+| **Straight share** | Sets the chance of upright walls. This is Low on the crookedness node. |
+| **Subtree** | Switches between the complete object and the branch growing from the selected part. |
 | **Themes** | Shows the sets of materials that a variant can draw, and how worn the object is. |
 | **Thumb** | Opens the settings of the thumb alone, such as its **Spread**, **Curl** and **Length**. |
 | **Toggle …** | Folds or unfolds the parts that grow on that one. |
+| **Unfavorite** | Removes the sketch from the pair. |
 | **Unlock all** | Removes all locks, so that **Mutate** changes every number again. |
+| **Use crown shape** | Removes the drawn profile and grows toward the chosen crown shape. |
 | **Use seed** | Writes the preview seed into the recipe. |
-| **Used by …** | Picks one of these structures and opens it. |
 | **Used by (…)** | Opens the list of structures that use this recipe. |
+| **Used by …** | Picks one of these structures and opens it. |
+| **Value** | Creates a named number that can drive several inputs. |
 | **Variant …** | Shows that variant in the large preview. |
+| **Variant gallery** | Shows up to twelve variants at once. |
 | **Variants** | Shows how many variants there are, their seeds, and **Mutate** for random changes. |
+| **Vary** | Chooses a decor level from sparse to full for each variant. |
+| **Vary by house** | Chooses a furniture placement for each variant. |
+| **Vary roof** | Draws a bend from two to four blocks and a tilt from zero to two on roofs that use it. |
 | **Vary seed** | Writes a random seed into the file, so that every variant comes out different. |
+| **Viewport handle** | Chooses which numeric setting the slider changes. |
+| **Wall** | Places the main furniture against a wall where it fits. |
+| **Weighted** | Picks straight, slight or crooked walls. Slight lean takes the share left after the two sliders. |
 | **Whole model** | Previews the object with all its parts. |
+| **Window settings** | Opens the window settings of the selected building or wall. |
+| **Zoom in** | Enlarges the nodes around the center of the graph. |
+| **Zoom out** | Shows more of the graph. |
 
-Settings of the pack that you can change here: [Variants](/iris/studio/settings/procedural#variants).
+Settings of the pack that you can change here: [Amount](/iris/studio/settings/procedural-parts#proceduralwarp-amount), [Gap](/iris/studio/settings/procedural-parts#parthand-gap), [Span](/iris/studio/settings/procedural-parts#proceduralwarp-span), [Variants](/iris/studio/settings/procedural#variants).
 
 ## Compare objects {#compare-objects}
 
@@ -1582,16 +1708,27 @@ Explained on [Structures](/iris/studio/63-structures).
 | On screen | What it does |
 |---|---|
 | **Add placement** | Asks for a dimension, region or biome and lets the structure generate there. |
+| **Add room** | Gives a new chamber its own name and connects it to the chosen parent. |
+| **Add spawners** | Adds the proposed spawners to the furniture of the rooms in one edit. Existing furniture stays. |
 | **Allow river crossings** | Lets the structure cover rivers, ponds and lakes. Otherwise its objects keep out of such water. |
 | **Allow submerged starts** | Lets the structure generate where its start is under water. Otherwise Iris skips such a place. |
 | **Assemble** | Has Iris plan the structure once more. Only in the desktop app or in a browser linked to it. |
 | **Assembly seed** | The number that decides which of the possible versions the preview shows. It does not change the file. |
 | **Assembly timeline** | Goes to any step. The picture shows what stands at that step. |
 | **Block replacements** | Opens the list of blocks that Iris swaps for others in everything this structure places. |
+| **Connect room** | Selects the earlier room from which to dig this one. |
 | **Cutaway** | Cuts the model off at half its height, so that you can look inside. A structure with rooms under the ground has a button for each level in its place. |
 | **Decay** | How worn the structure looks in the preview, from 0 to 100%. It does not change the file. |
+| **Design route** | Creates an entrance, a guard room and a vault for this dungeon. |
+| **Encounters** | Shows how to share a spawner budget among the rooms. |
+| **… · End** | Selects the last room, which is the goal of this route. |
 | **Family** | What the structure looks like at a glance, for example `fort`. Iris keeps structures of one family apart. Empty means the name of its folder. |
 | **Final layout** | Goes to the last step, which shows the finished structure. |
+| **Fit route** | Fits all the room nodes into the graph. |
+| **From …** | Changes the earlier room to connect to. |
+| **Grow from …** | Adds a chamber connected to this one. Growing from the last room extends the route. |
+| **Include side rooms** | Shares the budget with branches off the path to the end. |
+| **Inspect room …** | Selects a chamber and shows its settings. |
 | **Loot** | Opens the loot settings of this structure. |
 | **Missing …** | The object of this step, which the pack does not have. |
 | **Next** | Goes one object on. |
@@ -1600,17 +1737,26 @@ Explained on [Structures](/iris/studio/63-structures).
 | **Place …** | Picks the dimension, region or biome where the structure generates. |
 | **Previous** | Goes one object back. |
 | **Radius in chunks** | How far the structure may reach from its middle, in chunks. |
+| **Random route** | Removes the required route and returns to the random main path. |
 | **Remove from …** | Stops the structure from generating through this placement. The structure itself stays in the pack. |
+| **Rename room** | Changes the name and the connections that use it. |
 | **Reset decay** | Shows the decay that the structure sets again. |
 | **Retry placement preview** | Draws the map again after an error. |
+| **Room graph** | Shows the connections between the required rooms. Drag from an earlier room to a later room to connect them. |
+| **Room name** | Unique name within the route. |
 | **Sample placements** | Asks Iris for the places where the structure starts. Only in the desktop app or in a browser linked to it. |
 | **Save structure image** | Saves the plan at the current step as a PNG on your disk, from above or from the south, whichever you see. |
+| **Show dungeon** | Returns to the preview of the rooms and layout. |
 | **Spacing in chunks** | The side of a grid cell. Each cell gets one structure at most, so a larger number makes the structure rarer. |
+| **Spawner budget** | How many new skeleton spawners to request across the selected route. |
 | **Stands in for** | Opens the list of Minecraft structures that this one stands in for. Eyes of ender and maps that look for one of them lead here. |
+| **… · Start** | Selects the entrance room. |
 | **Start** | Goes to the first object. |
 | **Use sketch** | Goes back to the places that Studio works out on its own. |
 | **View in 3D** | Opens the region that you picked on the map in the **3D world** view. |
 | **World seed** | The seed of the world that the map and all other previews show. |
+| **Zoom in** | Enlarges the rooms around the center of the graph. |
+| **Zoom out** | Shows more of the dungeon route. |
 
 Settings of the pack that you can change here: [Anchor](/iris/studio/settings/structure-placement#structureplacement-anchor), [Density](/iris/studio/settings/structure-placement#structureplacement-density), [Distribution](/iris/studio/settings/structure-placement#structureplacement-distribution), [Max height](/iris/studio/settings/structure-placement#structureplacement-maxHeight), [Min height](/iris/studio/settings/structure-placement#structureplacement-minHeight), [Placement ID](/iris/studio/settings/structure-placement#structureplacement-placementId), [Ring count](/iris/studio/settings/structure-placement#structureplacement-ringCount), [Ring distance](/iris/studio/settings/structure-placement#structureplacement-ringDistance), [Ring spread](/iris/studio/settings/structure-placement#structureplacement-ringSpread), [Salt](/iris/studio/settings/structure-placement#structureplacement-salt), [Separation](/iris/studio/settings/structure-placement#structureplacement-separation), [Terrain](/iris/studio/settings/a-z#key-terrain).
 
@@ -1693,8 +1839,11 @@ Explained on [Watch a server](/iris/studio/72-server-monitor).
 | On screen | What it does |
 |---|---|
 | **Cancel pregeneration** | Ends the pregeneration on the server. Finished chunks stay. |
+| **Open in desktop** | On a Mac, passes the watch link to the installed app. The app uses its own saved pairing. |
+| **Paste pairing link** | Opens the pairing window. Pair with monitor access, then the job opens here. |
 | **Pause** | Holds the pregeneration on the server. |
 | **Resume** | Lets a paused pregeneration go on. |
+| **Watch pregeneration** | Follows the job named in the chat link. Shows progress, rates and time remaining without opening a pack. |
 
 ## Linked folder {#linked-folder}
 

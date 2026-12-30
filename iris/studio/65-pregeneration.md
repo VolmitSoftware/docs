@@ -2,7 +2,7 @@
 title: "Iris Studio: Pregeneration"
 description: "Generate a square of chunks as a trial in the desktop app, and prepare a whole world on a server"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris, iris-studio, pregeneration, chunks, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -90,6 +90,8 @@ The area is a square. Its size in chunks grows quickly:
 Divide the number of chunks by the chunks per second that your server reaches. At 100 chunks per second, a radius of 2,000 blocks takes a little more than ten minutes. The real speed depends on the computer and on your dimension, and the job tells you both the speed and the time left while it runs.
 
 ### Watch, pause and end it
+
+Click **Watch in Iris Studio** after starting a job on the Minecraft server. Run `/iris pregen status` to get the link again. The [watch window](/iris/studio/72-server-monitor#open-a-job-from-minecraft) shows that job without opening a project. The estimate under **Try it in Studio** is a separate local test.
 
 - In Studio: open a pack of the [paired server](/iris/studio/70-connect-server) and go to [Monitor](/iris/studio/72-server-monitor) on the side **Iris**. It shows the progress, the speed and the time left, with buttons to pause, resume and cancel.
 - On the server: `/iris pregen status` shows the same numbers. `/iris pregen pause` holds the job and `/iris pregen resume` goes on. `/iris pregen stop` ends it after the chunks in progress.

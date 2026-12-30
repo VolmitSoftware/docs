@@ -2,7 +2,7 @@
 title: "Built-In Pack Structures"
 description: "The towns, castles, ruins, sites and dungeons that generate in the built-in Overworld and Underworld packs, and where to find them"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, overworld, underworld, structures"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -77,43 +77,45 @@ Distances are in chunks. Each row is counted on its own. Where the ground does n
 | The two hands that reach for each other, in The Fallen Lands | 36 | 18 |
 | Sunless mines | 39 | 17 |
 | Great hands in the sea, in The Fallen Lands | 40 | 20 |
-| Camps, stone circles, henges, graveyards, temples and shrines, farms, lodges and inns, fairy rings, haunted manors | 42 | 18 |
-| Lost mines, silent cities | 47 | 20 |
+| Silent cities | 47 | 20 |
+| Camps, stone circles, henges, graveyards, temples and shrines, fairy rings | 50 | 21 |
 | Old places in Estranged | 51 | 22 |
-| Bog huts | 52 | 22 |
-| Desert pyramids | 55 | 24 |
 | Wells | 64 | 28 |
-| Mines | 67 | 29 |
-| Proving halls | 69 | 30 |
-| Castles and monasteries in the hot deserts | 70 | 30 |
-| Jungle pyramids | 73 | 31 |
+| Lost mines | 66 | 28 |
+| Bog huts | 74 | 31 |
 | Giant bones | 76 | 33 |
 | Fortresses and sea fortresses, in Underworld | 77 | 33 |
-| Snow houses | 80 | 34 |
+| Desert pyramids | 78 | 34 |
 | Shattered gates | 81 | 35 |
-| Black towers | 84 | 36 |
-| Hamlets | 87 | 37 |
-| Fairs, webbed hamlets and other [oddities](#oddities), in Overworld | 96 | 41 |
+| Mines | 95 | 41 |
+| Farms, lodges and inns, haunted manors, abandoned hamlets | 97 | 42 |
+| Proving halls | 98 | 42 |
 | Shattered gates in Frozen, Hot and Terralost | 98 | 42 |
+| Castles and monasteries in the hot deserts | 99 | 42 |
+| Jungle pyramids | 103 | 44 |
 | Bastions, in Underworld | 104 | 45 |
-| Raider outposts | 107 | 46 |
-| Crypts | 108 | 46 |
-| Dark mansions | 119 | 51 |
-| Castles and monasteries | 135 | 58 |
-| Forts and stockades | 140 | 60 |
-| Dungeons | 141 | 61 |
+| Snow houses | 113 | 48 |
+| Black towers | 119 | 51 |
+| Hamlets | 123 | 53 |
+| Fairs, webbed hamlets and other [oddities](#oddities), in Overworld | 136 | 58 |
+| Raider outposts | 151 | 65 |
+| Crypts | 153 | 65 |
 | Buried streets | 158 | 68 |
 | Buried streets in Frozen, Hot and Terralost | 160 | 69 |
-| Walled towns, and pagoda towns | 168 | 72 |
+| Dark mansions | 168 | 72 |
 | Ruined towns | 175 | 75 |
+| Castles and monasteries | 191 | 82 |
 | Buried keeps | 192 | 83 |
-| Towns | 240 | 103 |
+| Forts and stockades | 198 | 85 |
+| Dungeons | 200 | 86 |
+| Walled towns, and pagoda towns | 238 | 102 |
+| Towns | 340 | 146 |
 
 Structures that look alike keep apart as well, whatever their row: a hamlet stands farther from the next hamlet than from a mill or a graveyard. A ruined town counts as a ruin, a henge as a stone circle, a crypt as a graveyard and a stockade as a fort. [Structures that look alike](/iris/18-structures-overview#structures-that-look-alike) explains the rule.
 
 Large structures also keep clear of each other, whatever their kind. Between the centres of two towns, forts, castles or monasteries lie at least 400 blocks. To a dark mansion it is 300 blocks, to a hamlet, a haunted manor or a pyramid 250, to a raider outpost 200, and between two great hands 260 blocks.
 
-Domed towns count as towns, and in the hot deserts also as walled towns. In The Fallen Lands, `fallen-bone-pit` takes turns with the crypts.
+Domed towns count as towns, and in the hot deserts also as walled towns. In The Fallen Lands, `fallen-bone-pit` takes turns with the crypts. Haunted manors take turns with crooked ruins.
 
 ## Camps
 
@@ -175,7 +177,7 @@ Old holy places, long left alone. Each stands on the land as it is, with a few g
 | `generated/lodge/hunting-lodge` | A great log lodge with a bath house, a store house and drying racks | Tundra, northern woods |
 | `generated/lodge/lone-cabin` | A cabin, a trapper's hut or a lookout in the woods | Tundra, northern woods |
 
-They are as common as camps and stone circles and take turns with them. So do the abandoned hamlets of these styles.
+They take turns with each other and with the abandoned hamlets of these styles.
 
 ## Old places
 
@@ -226,7 +228,7 @@ In this table the pale woods include `frozen/pale-pines`. The snowy peaks of Tun
 | `generated/menhir/pale-menhir` | The same of weathered andesite and diorite | Cherry groves, pale woods, `temperate/roughplains` |
 | `generated/menhir/dark-menhir` | The same of blackstone | Terralost, volcanic land |
 | `generated/menhir/fallen-stones` | Standing stones that have fallen over | Frozen |
-| `generated/crooked-ruin/crooked-ruin` | A leaning crooked house without a roof | Estranged, Swamp, Terralost, The Fallen Lands |
+| `generated/crooked-ruin/crooked-ruin` | A leaning crooked house without a roof | Estranged, Swamp, Terralost, pale woods, The Fallen Lands |
 | `generated/domed-ruin/domed-ruin` | A clay house with a broken dome | Hot |
 | `generated/ruin/buried-caravanserai` | A caravanserai under a dune | Hot |
 | `generated/ruin/fallen-granary` | Mud granaries that have fallen in, half buried in red sand | Hot |
@@ -360,9 +362,11 @@ A monastery has a chapel, a dining hall, dormitories, a library and a barn aroun
 
 ## Crooked places
 
-Tall, narrow houses that lean and get wider toward the top, with big lit windows and steep dark roofs whose tips bend over. Between them stand spiral trees, lantern posts, pumpkin fields and iron fences. The walls are grey, purple, green or striped in black and white.
+Tall, narrow houses stand straight or lean out over the street. The steep roofs can bend even where the walls are straight. Between them stand spiral trees, lantern posts, pumpkin fields and iron fences. The walls are grey, purple, green or striped in black and white.
 
-![A crooked town with a clock tower beside a river, and a crooked castle with a moat](https://media.volmitsoftware.com/iris-assets/structures/crooked.webp)
+In `procedural/buildings/crooked/`, open `big-house.json`, `tall-house.json` or `haunted-house.json`. Iris draws the footprint, floors and roof for each variant and fits rooms from `snippet/procedural-room/crooked/` inside. Change the [wall lean, roof and furniture in Studio](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture) or set the [params in the recipe](/iris/17c-procedural-buildings#crooked-and-curved-walls).
+
+![A crooked town with a clock tower and a crooked castle with a moat](https://media.volmitsoftware.com/iris-assets/structures/crooked.webp)
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
@@ -405,22 +409,24 @@ Cottages with sagging roofs of thatch, moss, red tiles or cherry blossom, round 
 | `generated/hamlet/storybook-hamlet` | A few storybook cottages with gardens and pumpkin fields | Magic forests |
 | `generated/town/storybook-town` | A storybook town with a mill, a bakery and flower fields | Magic forests |
 
-Villagers live in the hamlets, towns and castles. `storybook-hamlet` also takes turns with the stone circles there, so even a small magic forest can have one.
+Villagers live in the hamlets, towns and castles. On Minecraft 26.3 and newer, some chairs have a cushion. `storybook-hamlet` also takes turns with the stone circles there, so even a small magic forest can have one.
 
 ## Domed places
 
-Rounded clay houses grown together like termite hills, with coloured domes and thin twisted towers that end in gold. Striped awnings shade the streets, and palms stand beside the fountains. The domes are turquoise, ruby or ivory.
+Rounded clay houses stand close together, with coloured domes and slender upright towers that end in gold. Striped awnings shade the streets, and palms stand beside the fountains. The domes are turquoise, ruby or ivory.
 
-![A walled domed town in a desert, and a domed palace with twisted towers](https://media.volmitsoftware.com/iris-assets/structures/domed.webp)
+Under `procedural/buildings/domed/`, the towers start with `bow` at `0`. Give it a range such as `[0, 12]` to let the shafts curve. The wall gate and wall tower also have `roof_bend`, which starts at `0`. These settings are independent of the Crooked houses.
+
+![A walled domed town and a palace with upright towers](https://media.volmitsoftware.com/iris-assets/structures/domed.webp)
 
 | Key | What stands there | Where |
 |-----|-------------------|-------|
-| `generated/castle/domed-palace` | A palace of domes and towers with gardens and fountains inside a wall | Hot |
+| `generated/castle/domed-palace` | A palace of domes and towers with gardens and fountains inside a wall, and often a treasure vault under the great hall | Hot |
 | `generated/hamlet/domed-hamlet` | A few domed houses with awnings, palms and fields | Hot |
 | `generated/temple/domed-shrine` | A domed hall in a worn, partly overgrown court, with lamps, palms and at most one fountain scattered around it | Hot |
 | `generated/town/domed-town` | A domed town with markets, a bath house, an inn and stables, inside a wall with pointed battlements | Hot |
 
-Villagers and wandering traders live here, with camels in the stables.
+Villagers and wandering traders live here, with camels in the stables. On Minecraft 26.3 and newer, colored cushions lie around the low tables.
 
 ## Pagoda places
 
@@ -435,7 +441,7 @@ White houses between red or dark posts, with roofs stacked one over the other. T
 | `generated/temple/pagoda-shrine` | A shrine hall in a worn, partly overgrown court, with stone lanterns, bonsai and boulders scattered around it | Cherry groves, `tropical/bamboo-forest` |
 | `generated/town/pagoda-town` | A walled town around a tall pagoda, with tea houses, workshops, a training hall and gardens | Cherry groves, `tropical/bamboo-forest` |
 
-Villagers live here, and iron golems guard the gates. Pandas, cats and parrots share the gardens.
+Villagers live here, and iron golems guard the gates. Pandas, cats and parrots share the gardens. On Minecraft 26.3 and newer, the floor seats have cushions.
 
 ## Oddities
 

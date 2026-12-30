@@ -2,7 +2,7 @@
 title: "Iris Studio: Trees, rocks and buildings from recipes"
 description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -40,11 +40,23 @@ A new recipe can start from one of these. The list is in **Start with** when you
 | ![Bush](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-bush.webp) **Bush** | ![Boulder](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-boulder.webp) **Boulder** | ![Crystal fan](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-crystal-fan.webp) **Crystal fan** |
 | ![Stalactite](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stalactite.webp) **Stalactite** | ![Stone arch](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-stone-arch.webp) **Stone arch** | ![Basalt spires](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-basalt-spires.webp) **Basalt spires** |
 | ![Giant mushroom](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-mushroom.webp) **Giant mushroom** | ![Giant hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-giant-hand.webp) **Giant hand** | ![Cupped hand](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-cupped-hand.webp) **Cupped hand** |
-| ![Almost touching hands](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-almost-touching-hands.webp) **Almost touching hands** | | |
+| ![Almost touching hands](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-almost-touching-hands.webp) **Almost touching hands** | ![Umbrella tree](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-umbrella-tree.webp) **Umbrella tree** | ![Balloon tree](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-balloon-tree.webp) **Balloon tree** |
 
-Six more make buildings: **Cottage**, **Crooked house**, **Mushroom house**, **Pagoda**, **Stone tower** and **Ruined house**. [Generated structures](/iris/studio/63b-generated-structures) shows how to work with them. The Overworld and Rolling hills templates of a project bring many finished houses, too: look in **Pack → Building parts**. Open one, and use **Manage resource** to make a copy you can change.
+![A copper roof above a row of fitted windows](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-fitted-gallery.webp)
+
+Choose **Fitted gallery** to repeat windows along a wall. **Span** controls the half width, **Bay** the space per window and **Damp** the threshold for moss. Open [the recipe editor](/iris/studio/55-object-designer#find-what-made-a-block) to inspect one of the copies.
+
+Choose **Umbrella tree** for a flat crown with a wind bias. Change `size` to adjust the radius and the linked height together. Choose **Balloon tree** for a rounded crown on a swaying trunk. The trunk starts with a radius of 0.9 blocks so the wood stays connected along the curve. The `fullness` value ranges from 6 to 11 and controls **Inflate** on the leaves. Higher values can open gaps in the crown.
+
+The building templates are **Cottage**, **Crooked house**, **Domed tower**, **Mushroom house**, **Pagoda**, **Stone tower**, **Ruined house**, [**Branching manor** and **Disassembling house**](/iris/studio/63b-generated-structures#grow-and-age-a-manor). The Overworld and Rolling hills projects also bring finished houses under **Pack → Building parts**. Open one and use **Manage resource** to make a copy you can change.
+
+Start from **Crooked house** to [vary the lean, roof and furniture](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture). **Domed tower** has the same shortcuts under **Params** and starts with upright walls.
 
 ## Seeds and variants
+
+In **Variants**, open **Variant gallery** to choose among up to twelve pictures per page. If the recipe has at least two independent params, choose **Favorite** on two sketches. **Breed copy** starts a new file with independent values taken in turn from each parent. The copy keeps calculations that depend on earlier values. A third favorite replaces the oldest. Favorites belong to the open recipe.
+
+**Check 100 seeds** starts at the preview seed and checks sketch 0 at each consecutive seed. Select a flagged seed to inspect empty, clipped or disconnected shapes. The test follows shared block faces. Floating roofs and separate branches may be intentional. It uses approximate noise and cannot verify doors or player access. **Stop checks** keeps the results so far.
 
 A variant is one finished object. When Iris places a recipe, it picks one of its variants for each spot, and the placement can turn it and flip it. The variants of a recipe are always the same ones, on every server, because they all come from its seed: a number that decides everything that is left to chance.
 
@@ -147,6 +159,8 @@ You find them under **Part** at the end of the **Parts** tab. **Role** is at the
 | **Falloff** | Thins the part toward its edge | 0 | 1 thins it evenly, 2 and more keep a dense middle |
 | **Joined** | Closes gaps at edges and corners | as parent | For thin shapes that lean |
 | **Chance** | The chance that the part grows at all, with everything on it | 1 | 0.5 leaves it out of half the variants |
+| **Enabled** | Includes this part and its children | On |
+| **Salt** | Changes this part's rolls independently | 0 |
 | **When** | Grows it only when a condition holds | none | See [Params](#params) and [Themes](#themes) |
 | **Turn** | Turns a box, wall, roof, steps, building or blocks clockwise | 0 | 90, 180 or 270. Its children don't turn with it |
 | **Anchor** | A name for this spot | none | A structure leads its path to the spot named `entrance` |
@@ -297,6 +311,8 @@ The **Length** of the copied stem as 4, as keyframes from 6 to 1, and from 1 to 
 
 ## Cluster
 
+With **Layout** set to `BAYS`, the cluster fits a row of copies into twice the **Radius**. **Margin** reserves space at each end and defaults to 0. **Spacing** gives the minimum width of each bay and defaults to one block here. The copies face the same way. This layout calculates the count. With a radius of 10, margin of 1 and spacing of 6, three copies fit.
+
 Places copies of a part around a spot.
 
 | Name | What it does | Default | What changes |
@@ -328,6 +344,17 @@ Places copies of a part around a spot.
 A `GRID` with a **Spacing** of 2, 4 and 6.
 
 ## Colony
+
+**Avoidance** steers branches away from earlier parts of the same object. **Sunlight** favors open sky above the crown targets. Both range from 0 to 1 and start at 0. A wall must come before the colony to influence its branches. Leave extra space for thick branches and leaves.
+
+<div class="studio-demo">
+<p><strong>Draw the outline of a crown</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/crown-profile-editor.webm" width="1280" height="800" aria-label="Drawing one side of a crown changes the radius of the tree at each height." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Select the colony part. Draw from the base to the tip on either side of **Crown profile**. The center line is the axis. The other two guides mark the chosen radius. Release to grow the tree. A stroke replaces the sampled heights it covers. **Use crown shape** removes the custom curve.
+
+**Bias** steers new branches. Start with X 0.25 for growth toward the east or Y 0.2 for growth toward light above the crown. **Avoid** places a center relative to the tree base. **Clearance** sets the radius that targets and new branch points avoid. Trunks and leaf clumps can still cross it.
 
 A trunk that splits into branches, which search for free space inside a crown. No two variants look alike, and it is the quickest way to a natural tree: one colony with a blob of leaves on its branch tips. The part that grows at the tips is its **Limb tips** child.
 
@@ -546,6 +573,8 @@ A solid body that noise has worn down. Noise is a smooth random pattern, see [Co
 
 ## Object
 
+To place a linked generator, pick a recipe from this pack. Under **Instance inputs** you can set a different value for each named parameter on this copy. See [Link to a recipe in the pack](/iris/studio/55-object-designer#link-to-a-recipe-in-the-pack).
+
 Puts another recipe or a saved object of your pack into this one. It keeps its own blocks. In a cluster it makes groups: three boulders in a ring, or tents around a fire.
 
 | Name | What it does | Default | What changes |
@@ -731,6 +760,24 @@ Windows, doors, rooms and furniture have settings of their own. [Procedural buil
 
 **Alternatives** holds several options, and each variant grows one of them. Select it and use **Add child** with **Option** to add another. Every option has a **Weight**: 2 is drawn twice as often as 1. An option that holds only an empty group grows nothing.
 
+## Bend a tree or pull a house apart
+
+For floor separation choose **Object graph → Modifier → Explode**. Set **Span** to one storey in blocks. **Gap** opens the space between floors. Set **Pivot Y** to the first floor. Add a second modifier, **Collapse**, to let blocks fall onto the first support underneath. Add a **When** condition on decay to start the collapse at a chosen age. Drag **Decay** to preview the stages. **Reset decay** returns to the recipe's own value.
+
+For a twisted tower, choose **Twist**, set **Span** to its height and adjust **Degrees**. Use **Mask → Bottom** to leave the entrance alone. A roof-only mask can follow a different bend. Strong deformations can break stairs and separate neighbors. Inspect the result at several heights.
+
+Open **Design → Object graph**. A part sets the outline. A warp then moves blocks of the whole object. Try these starting shapes with **Bypass warp** and **Enable warp** to see how much the noise changes them.
+
+| Shape | Parts | Warp |
+|---|---|---|
+| Umbrella tree | Choose **Umbrella** for the crown of a [Colony](#colony), or put a [Blob](#blob) with radius 9, height 4 and depth 0 on a stem | Set **Shift X** to 3, **Shift Z** to 1 and **Base fade** to 10 so the crown moves more than the trunk |
+| Balloon tree | Put a blob with radius 5, height 7 and depth 6 on a thin [Stem](#stem). Give the blob its own leaf or wool material | Start with **Shift X** at 1 and **Shift Y** and **Shift Z** at 0. Raise **Zoom** under **Noise** for a gentler curve |
+| A house coming apart | Build a [house](#building) with two storeys. Give it a second independent roof or wall part if you want to move that piece with **Offset** | Set **Shift X** to 8, **Shift Y** and **Shift Z** to 0 and **Base fade** to 8. Reduce **Zoom** to separate rows near the roof. [Wear](#wear) breaks away blocks and adds rubble |
+
+To make several stages of the same shape, add a [param](#params) for the distance and choose it with the pencil beside **X** under **Ranges and params**. Change that one value to try each stage. Each variant is a static object. For a clean gap between whole floors, put each floor in its own part and change its **Offset**.
+
+See [Edit the object graph](/iris/studio/55-object-designer#edit-the-object-graph) for connections, previews and noise designs, and [Warp an object with noise](/iris/17-procedural-objects#warp-an-object-with-noise) for a complete recipe.
+
 ## Blocks and materials
 
 Parts don't name blocks. They name a role, such as `wood` or `leaves`, and the **Materials** tab says which blocks that role has. Change the role `wood` once, and every trunk and branch follows.
@@ -767,6 +814,9 @@ A rule replaces some of the blocks of a material: moss on top of a rock, snow on
 | Name | Which blocks it swaps | Default |
 |------|-----------------------|---------|
 | **Block**, **Palette**, **Bands** | What it puts there. `air` leaves a hole | |
+| **Enabled** | Bypass a rule to skip its test | On |
+| **Site** | Highest in a column (`SKY`), open top under cover (`SHELTER`), open on both horizontal axes (`CORNER`), bottom layer (`BASE`) or enclosed on all faces (`BURIED`) | `ANY` |
+| **Field**, **Threshold** | Columns where the noise value reaches the threshold | No field, 0.5 |
 | **Chance** | This share. A curve runs from the bottom of the object to its top | 1 |
 | **Pattern**, **Scale** | Single blocks, or patches of about this size | `RANDOM`, 3 |
 | **Height** | Those between two heights of the object, from 0 to 1 | all |
@@ -812,6 +862,8 @@ A rule replaces some of the blocks of a material: moss on top of a rock, snow on
 | ![Vines on a ball of leaves that get longer](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-decoration-length.webp) | ![Moss carpet on a stone, a little, more and everywhere](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-decoration-chance.webp) |
 
 ## Params
+
+A value node is a param with an optional **Formula**. Choose **Object graph → Value** for calculations, weighted choices and switches. The number on each node comes from the current sketch. [Connect a number to several settings](/iris/studio/55-object-designer#connect-a-number-to-several-settings) shows how to use it. See the [operations and inputs](/iris/17-procedural-objects#params-choices-and-themes) for B, C, Low and High.
 
 A param is a number with a name that several settings share. Say the trunk and the crown should grow together: make a param `size`, use it for the length of the trunk, and use it times 0.6 for the radius of the crown. A tall tree then always has a wide crown.
 

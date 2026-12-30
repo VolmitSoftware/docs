@@ -2,7 +2,7 @@
 title: "Pregeneration"
 description: "Iris documentation: Pregeneration"
 published: true
-date: 2026-12-29T21:48:47.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -55,6 +55,12 @@ The console prints a progress line every 30 seconds. To ask for the numbers at a
 ```
 
 Status reports the world, completed and total chunks, progress, generation rate, elapsed time, estimated time remaining, and pause state. Failed chunks are reported separately when present. When the job ends, the console prints a summary with the generated and failed chunks and the duration.
+
+### Watch in Iris Studio
+
+With the [Studio connection](/iris/03-configuration#editor) enabled, click **Watch in Iris Studio** in the start message. To get the link again while the job runs, use `/iris pregen status`. The console prints the URL. The browser opens the [live monitor](/iris/studio/72-server-monitor#open-a-job-from-minecraft) for that job. You can leave the game and keep the monitor open.
+
+The watch link grants no access. Use a device paired with `monitor` permission. To pair for reading and monitoring, run `/iris editor pair scopes=read,monitor` and open the private pairing link on that device. Keep the pairing link private even if you share the watch link.
 
 Slow generation tasks produce a warning and continue waiting for their required terrain data. Pregeneration prepares the water plans of the current region and the next one ahead of the chunks it generates. Chunks wait for complete water plans; exceeding a warning interval does not discard a chunk or omit its water, caves, or objects.
 

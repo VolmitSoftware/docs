@@ -2,7 +2,7 @@
 title: "Settings: Entities"
 description: "A mob with its name, equipment and abilities"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, entities"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -63,6 +63,7 @@ The file `entities/fox.json`:
 | **Spawn effect rise out of ground**<br>`spawnEffectRiseOutOfGround`{#spawnEffectRiseOutOfGround} | Lets the mob rise slowly out of the ground when it appears. | `true` or `false` | `false` |
 | **Panda main gene**<br>`pandaMainGene`{#pandaMainGene} | The main gene of a panda. | `NORMAL`, `LAZY`, `WORRIED`, `PLAYFUL`, `BROWN`, `WEAK` or `AGGRESSIVE` | Not set |
 | **Panda hidden gene**<br>`pandaHiddenGene`{#pandaHiddenGene} | The hidden gene of a panda. | `NORMAL`, `LAZY`, `WORRIED`, `PLAYFUL`, `BROWN`, `WEAK` or `AGGRESSIVE` | Not set |
+| **Color**<br>`color`{#color} | The color of a cushion, a sheep or a shulker, or of the collar of a cat or a wolf. `SURFACE` takes it from the block it stands on: on a red carpet a cushion is red. | `SURFACE`, `WHITE`, `ORANGE`, `MAGENTA`, `LIGHT_BLUE`, `YELLOW`, `LIME`, `PINK`, `GRAY`, `LIGHT_GRAY`, `CYAN`, `PURPLE`, `BLUE`, `BROWN`, `GREEN`, `RED` or `BLACK` | Not set |
 | **Baby**<br>`baby`{#baby} | Makes the mob a baby, if its kind has babies. | `true` or `false` | `false` |
 | **Keep entity**<br>`keepEntity`{#keepEntity} | Keeps the mob in the world even when no player is near. | `true` or `false` | `false` |
 | **Surface**<br>`surface`{#surface} | What the mob has to stand on or be in to spawn. | `LAND`, `ANIMAL`, `WATER`, `OVERWORLD` or `LAVA`, see [what they do](/iris/studio/settings/surface#values-surface) | `LAND` |

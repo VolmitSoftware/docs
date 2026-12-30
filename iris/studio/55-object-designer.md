@@ -1,8 +1,8 @@
 ---
 title: "Iris Studio: Recipe editor"
-description: "Design a tree, a rock or a house from parts, and compare two models side by side"
+description: "Connect parts in the object graph, warp a tree or a house with noise and compare variants"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,21 +18,104 @@ This page explains the editor. [Recipes](/iris/studio/56-procedural) shows with 
 
 ## The editor at a glance
 
-![The recipe editor with a red mushroom open and eleven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer.webp)
+![The recipe editor with a red mushroom open and twelve numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **New template** | Starts another recipe from one of 13 [templates](/iris/studio/56-procedural#the-templates) |
-| 2 | **Vary seed** | Writes a random seed into the recipe, so all variants change |
-| 3 | Preview | The chosen variant. Hold the right mouse button to turn it, drag with the left one to move it, scroll to come closer |
-| 4 | **Decay** | Shows the object as a ruin, from 0% to 100%. Only the picture changes. **Reset decay** goes back to the value of the recipe |
-| 5 | **Sketch · … variants** | Small pictures of the variants, four at a time. Click one to see it large |
-| 6 | **Add root**, **Add child** | Put another part on the ground, or onto the selected part |
-| 7 | **Whole model**, **Subtree** | Show everything, or only the selected part and what grows from it |
-| 8 | **Hierarchy** | All parts. A part that is indented grows from the one above it |
-| 9 | Tools for the selected part | **Move part**, **Move part up**, **Move part down**, **Duplicate part**, **Save part**, **Remove part** |
-| 10 | Tabs | **Parts** has the settings of the selected part. **Materials** has the blocks, **Params** and **Themes** the values that parts share, **Variants** the seed, and **Placement** the places in the world |
-| 11 | Settings | Every setting of the selected part. Names with a small arrow fold open |
+| 1 | **Object graph** | Connect parts and apply noise warps above the live preview |
+| 2 | **New template** | Starts another recipe from a [template](/iris/studio/56-procedural#the-templates) |
+| 3 | **Vary seed** | Writes a random seed into the recipe, so all variants change |
+| 4 | Preview | The chosen variant. Hold the right mouse button to turn it, drag with the left one to move it, scroll to come closer |
+| 5 | **Decay** | Shows the object as a ruin, from 0% to 100%. Only the picture changes. **Reset decay** goes back to the value of the recipe |
+| 6 | **Sketch · … variants** | Small pictures of the variants, four at a time. Click one to see it large |
+| 7 | **Add root**, **Add child** | Put another part on the ground, or onto the selected part |
+| 8 | **Whole model**, **Subtree** | Show everything, or only the selected part and what grows from it |
+| 9 | **Hierarchy** | All parts. A part that is indented grows from the one above it |
+| 10 | Tools for the selected part | **Move part**, **Move part up**, **Move part down**, **Duplicate part**, **Save part**, **Remove part** |
+| 11 | Tabs | **Parts** has the settings of the selected part. **Materials** has the blocks, **Params** and **Themes** the values that parts share, **Variants** the seed, and **Placement** the places in the world |
+| 12 | Settings | Every setting of the selected part. Names with a small arrow fold open |
+
+## Find what made a block
+
+<div class="studio-demo">
+<p><strong>Inspect the windows of a fitted gallery</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/inspect-recipe-editor.webm" width="1280" height="800" aria-label="Selecting a window reveals its repeated group. The editor plays the build, shows two wall rules and paints a shear on the roof." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Start a recipe from **Fitted gallery**. In **Design**, click the glass in the sketch. The hierarchy expands to the part that placed it. The inspector lists the block, role, position in the recipe, linked numbers and the material tests that ran. **Clear selection** dismisses these details.
+
+- **Edit repetition** opens the nearest group of copies. Adjust the cluster's spacing to change how many windows fit.
+- **Edit material** opens the role in the graph. A window made by a wall or building can also lead to **Window settings**. A block placed as decoration leads to **Decoration settings**.
+- **Highlight** marks all copies of the selected part and its children in blue. Cut through a wall to pick a block behind it.
+- **Handles** shows a slider. Choose a numeric setting from the list above the sketch. Ranges, curves and linked values keep their connections. Edit those in the inspector. One drag makes one undo step.
+
+**Play build** steps through the root parts, the modifiers and the finished sketch. For an object with a single root, the first four steps reveal it from bottom to top. Pause and use **Construction stage** to inspect a step. **Rewind** returns to the start and **Close playback** resumes editing. Playback leaves the recipe and the seed intact.
+
+For a model generated by Iris, use **Return to sketch** before picking a part. A sketch can differ from the generated blocks, especially when a recipe uses noise or a palette.
+
+## Edit the object graph
+
+Open a recipe on **Design** and click **Object graph** above the preview. Follow the wires from a child to the part it grows on. The roots meet at **Parts**. From there, the whole shape passes through each warp to **Result**. **Hierarchy** takes you back to the same recipe. Changes in either view appear in both.
+
+<div class="studio-demo">
+<p><strong>Bend a mushroom with noise</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/object-graph-editor.webm" aria-label="The object graph of a mushroom gets a noise warp. Changing the sideways shift bends the stalk and moves the cap." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Click a part to edit its settings. **Add child** grows another part on it. **Add root** starts a separate branch at the origin.
+2. Drag the dot on the right of a part onto its new parent to move that branch. Drop it on **Parts** to make it a root. **Move part** offers the same choices in a list. A branch cannot grow on itself, and a part that supplies a required copy stays attached.
+3. Click **Add warp**. Studio connects a **Noise** node to a **Warp** node. Under **Displacement**, drag **Shift X** or **Shift Z** to bend rows sideways. **Shift Y** lifts and lowers whole columns. Raise **Base fade** to keep more of the foot steady. **Undo** reverses a continuous slider adjustment in one step. Under **Ranges and params**, type a distance or click the pencil to give the variants different distances.
+4. Select **Noise** or click **Edit warp noise**. Light areas in the noise picture move blocks in the positive direction of each axis, dark areas the other way. Choose a style and adjust **Zoom**. For domain warping, add **Fracture** and set its noise and **Multiplier** to bend the first pattern before it moves the shape.
+5. Click **Bypass warp** to check the original shape and **Enable warp** to bring the effect back. The arrows beside the variant number change the model. Select a part and click **Subtree** to see its branch alone.
+
+For a custom pattern, use **Noise design** to choose a [design in the pack](/iris/studio/69-noise-designer). **Edit noise design** opens it. To make one, click **New noise design**, connect its nodes to **Result**, then return to the recipe and choose the design. Choosing a built-in style again replaces the design on this warp.
+
+Add another warp to act on the shape left by the first. Use **Move warp earlier** or **Move warp later**, or drag the output of a warp to the one it should precede. Drop it on **Result** to put it last. Drag a noise output to another modifier with a noise input to exchange the two patterns. **Warp** and **Erode** accept noise directly. For any other modifier, add a mask and raise **Threshold** above zero to give it a noise input. **Remove warp** deletes the pair.
+
+Drag a node by its body to move it on the canvas. Drag the background to pan, and scroll to zoom. **Show all nodes** fits the graph into the window. **Arrange** restores the automatic layout. Drag the divider above the model to give the graph more room. Node positions are temporary. Connections, distances and noise settings are saved with the recipe.
+
+While **Sampling warp noise** appears, the sketch uses an approximate pattern. The model updates when the samples arrive. Use **Generate variants** in the desktop app to check the finished blocks with Iris. See [Bend a tree or pull a house apart](/iris/studio/56-procedural#bend-a-tree-or-pull-a-house-apart) for starting values.
+
+Use **Find node** to search by name or path. Selecting a result brings it into view, even from **Show all nodes**.
+
+### Decide which blocks to use
+
+Turn on **Material nodes**. Select a material, then click **Add rule** or open an existing rule. The first matching rule supplies the block. Try **Site** `CORNER` on the wall, followed by a moss rule with a noise **Field** and **Threshold**. Bypass a rule to see what the next one paints. Enable it again to keep its place.
+
+Use **Earlier rule** and **Later rule** to change the order, or drag a rule's output to another rule in that material to put it before the target. Drag to the material itself to put it last. A noise output copies its pattern into a rule. A value output can supply **Chance** or the threshold of a field.
+
+### Connect a number to several settings
+
+<div class="studio-demo">
+<p><strong>Use one value to bend a mushroom cap</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/linked-values-editor.webm" width="1280" height="800" aria-label="The cap is selected by role and the result of a multiplication is connected to the bend amount." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Open **Object graph** and choose **Modifier → Bend**. Click **Add mask** and select the cap's material role. With no roles selected, the mask allows all roles.
+2. Click **Value**, enter `reach`, click **Add value** and choose **Multiply**. Set **Value** to 3 and **B** to 2. The node displays 6 for this sketch.
+3. Drag the right socket of `reach` to **Bend**, then choose **Amount**. You can also use **Connect to** and choose the node and input by name. Reuse that output for another part or a later calculation. A connection replaces the number on that input. To disconnect it, open the number editor and choose **Constant**.
+4. Click **Bypass formula** to use 3. **Enable formula** restores the multiplication. **Used by** lists the connected nodes. **Rename value** keeps their references.
+5. Click **Preview to here** on a stage. Drag **Preview stage** or click **Previous stage** and **Next stage**. Zero shows the parts, and each step includes one more modifier. Choose **Full result** to include wear and decorations and enable a complete desktop generation. **Hierarchy** and **Object graph** edit the same recipe. Both keep your formulas and connections.
+
+Only numeric inputs that accept a procedural value appear in the picker. Later values may use earlier ones. To reroll a branch, select its top part and click **Reroll part**. **Bypass part** also skips its children. **Reroll value** and **Reroll stage** change separate seeds. A constant has the same result on every roll.
+
+Use **Add mask** to limit a stage by role, layer, region or noise. For a connected region, set the pivot inside the piece to move. For a noise mask, raise **Threshold** above zero and open **Noise** to choose the design. **Invert** reverses the combined selection. **Clear mask** restores all blocks. See the [modifier settings](/iris/17-procedural-objects#apply-a-modifier-to-part-of-an-object) for the units of each operation.
+
+### Paint where a modifier acts
+
+For a brush on the model itself, select a modifier with a mask and click **Paint in 3D**. The sketch shows the incoming model and colors selected blocks blue. **Paint** includes a cell and **Erase** removes it. Each click works through the whole depth of that cell, or down the column when **Above** is selected. **Done** and **Finish painting** both show the result.
+
+Enable **Protect access** to keep foundations, floors, stairs, doorways, furniture and marked interior spaces in place. Inverting the mask still leaves them protected.
+
+<div class="studio-demo">
+<p><strong>Paint one side of the cap</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/paint-mask-editor.webm" width="1280" height="800" aria-label="The brush selects part of a mushroom for bending. Changing to the overhead view projects the same stroke down through the cap." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Select a modifier, choose **Add mask** and open **Paint mask**. The gray silhouette shows the sketch as it enters this stage.
+2. In **Front**, drag over one side. Each blue stroke selects blocks through the full depth. Choose **Above** to apply the same drawing down through the object. The top of this view faces north.
+3. Release the brush to update the model. The drawing scales to fit each variant. Role, height, region and noise tests narrow the painted selection. **Invert** reverses the result after all the tests.
+4. Click **Erase** and drag to take cells out. Click **Erase** again to paint. **Undo** reverses one stroke. Erasing every cell selects nothing. **Remove paint** leaves the other mask tests in effect. **Close brush** hides the drawing surface.
 
 ## Build a mushroom from nothing
 
@@ -184,6 +267,19 @@ There are three more ways to use something twice:
 | Copy a whole recipe of this pack into this one | **Insert another recipe** at the bottom of the **Add part** panel |
 | Place another recipe or a saved object inside this one, and follow its changes | The part [**Object**](/iris/studio/56-procedural#object) |
 | Share one part between recipes, so a change reaches all of them | A [snippet](/iris/studio/41-edit-settings#snippets). **Snippet** appears in the panel when the pack has one for parts |
+
+### Link to a recipe in the pack
+
+<div class="studio-demo">
+<p><strong>Change one copy of a pier</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-instance-editor.webm" width="1280" height="800" aria-label="The rise input is set on a linked pier, reset, and the source recipe is opened." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Select the part to reuse and click **Save part** → **Save as recipe**. Give the new recipe a name. Its named parameters become inputs for other recipes.
+2. Open a different recipe. Use **Add root** or **Add child**, then **Link recipe** under **Combine recipes**. Choose the source. A link that would put a recipe inside itself is refused.
+3. Under **Instance inputs**, click **Set** beside a name to set the value on this copy. **Reset** restores the source's choice. **Open linked recipe** edits the source for every reference.
+
+Use **Insert another recipe** when you want to edit the inserted parts independently. See [the linked piers](/iris/17-procedural-objects#give-a-linked-recipe-its-own-inputs) for the corresponding files.
 
 ## Undo
 

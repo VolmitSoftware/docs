@@ -2,7 +2,7 @@
 title: "Settings: Procedural objects"
 description: "A recipe that grows trees, rocks and ruins in many versions"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -56,6 +56,7 @@ The file `procedural/birch.json`:
 | **Seed**<br>`seed`{#seed} | The seed every variant is baked from. The same seed and settings always bake the same variants. | Whole number | `1337` |
 | **Params**<br>`params`{#params} | Named numbers parts share, rolled once per variant. | List. Each entry: [param](/iris/studio/settings/procedural-parts#proceduralparam) | Empty |
 | **Themes**<br>`themes`{#themes} | Sets of materials, one of which is drawn per variant. | List. Each entry: [theme](/iris/studio/settings/procedural-parts#proceduraltheme) | Empty |
+| **Warps**<br>`warps`{#warps} | Modifiers in the order they change the shape, before painting, wear and decoration. | List. Each entry: [change the shape of an object](/iris/studio/settings/procedural-parts#proceduralwarp) | Empty |
 | **Wear**<br>`wear`{#wear} | How time has worn the object down. | [Wear](/iris/studio/settings/procedural-parts#proceduralwear) | Not set |
 | **Decorations**<br>`decorations`{#decorations} | Blocks placed against the finished object, such as vines, moss or fruit. | List. Each entry: [decoration](/iris/studio/settings/procedural-parts#proceduraldecoration) | Empty |
 | **Joined**<br>`joined`{#joined} | If true a block is added wherever two blocks of the object would meet only at an edge or corner, so thin leaning shapes have no gaps. Leaves, plants, chains and pointed dripstone stay as they are. A part can set its own. | `true` or `false` | `false` |

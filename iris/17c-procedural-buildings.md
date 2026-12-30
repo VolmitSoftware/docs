@@ -2,7 +2,7 @@
 title: "Procedural Buildings"
 description: "Write recipes for houses and towers with rooms, furniture, roofs, themes and decay"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
@@ -204,14 +204,18 @@ A building bends only as far as its `width` and `depth` allow, so make them larg
 
 A `storeyHeight` of 5 or 6 bends most smoothly, and leaves room for windows above a `skirt`. A building with a `skirt` has no balcony. A round or octagonal tower only 7 to 9 blocks wide moves its walls from floor to floor and not block by block, so its rooms and windows stay whole.
 
-This crooked house is narrow at the ground and wide under its bent roof. Save it as `procedural/buildings/crooked-house.json`. It uses the rooms of the cottage above.
+Save this as `procedural/buildings/crooked-house.json`. It uses the rooms of the cottage above. One roll of `crookedness` controls the walls on every floor. Set its value to `0` for straight walls, `1` for a slight lean or `2` for a strong lean. Use `[0, 2]` for all three, or `[0, 1]` to leave out the strongest lean. The roof and the footprint have their own choices.
 
 ```json
 {
   "variants": 12,
   "params": [
     {"name": "width", "whole": true, "value": [21, 25]},
-    {"name": "depth", "whole": true, "value": [15, 19]}
+    {"name": "depth", "whole": true, "value": [15, 19]},
+    {"name": "crookedness", "whole": true, "value": [0, 2]},
+    {"name": "roof_bend", "whole": true, "value": [2, 4]},
+    {"name": "roof_tilt", "whole": true, "value": [0, 2]},
+    {"name": "room_size", "whole": true, "value": [32, 58]}
   ],
   "materials": [
     {"role": "wall", "block": "minecraft:gray_terracotta"},
@@ -229,14 +233,17 @@ This crooked house is narrow at the ground and wide under its bent roof. Save it
         "depth": {"param": "depth"},
         "storeys": [3, 4],
         "storeyHeight": 5,
-        "lean": 1,
-        "sway": 1,
-        "swell": 0.5,
+        "footprints": ["RECTANGLE", "L", "T"],
+        "lean": {"param": "crookedness", "times": 0.9},
+        "sway": {"param": "crookedness", "times": 0.4},
+        "swell": {"param": "crookedness", "times": 0.23},
+        "roomSize": {"param": "room_size"},
         "foot": 2,
         "frames": ["CORNERS"],
         "windows": [{"width": 2, "height": 3, "surrounds": true}],
         "roofs": [
-          {"shape": "GABLE", "pitch": 2, "overhang": 2, "bend": [2, 4], "tilt": [0, 2], "finial": 2}
+          {"shape": "GABLE", "pitch": 2, "overhang": 2, "bend": {"param": "roof_bend"}, "tilt": {"param": "roof_tilt"}},
+          {"shape": "HIP", "pitch": 2, "overhang": 2, "bend": {"param": "roof_bend"}, "tilt": {"param": "roof_tilt"}, "finial": 2}
         ],
         "rooms": [
           "snippet/procedural-room/home/kitchen",
@@ -248,6 +255,20 @@ This crooked house is narrow at the ground and wide under its bent roof. Save it
   ]
 }
 ```
+
+To vary the furniture too, add `{"name": "layout", "whole": true, "value": [0, 2]}` and `{"name": "decor", "whole": true, "value": [1, 3]}` to `params`. Add the following three entries to the `furniture` list of a room. Each variant picks a spot for the lecterns and tries to place as many as `decor` asks for. Setting `decor` to `0` skips them.
+
+```json
+[
+  {"at": "WALL", "when": {"param": "layout", "min": 0, "max": 0}, "count": {"param": "decor"}, "blocks": [{"fixture": {"block": "minecraft:lectern"}}]},
+  {"at": "MIDDLE", "when": {"param": "layout", "min": 1, "max": 1}, "count": {"param": "decor"}, "blocks": [{"fixture": {"block": "minecraft:lectern"}}]},
+  {"at": "FAR_WALL", "when": {"param": "layout", "min": 2, "max": 2}, "count": {"param": "decor"}, "blocks": [{"fixture": {"block": "minecraft:lectern"}}]}
+]
+```
+
+Use a copy of the room snippet if other buildings share the original. The [Crooked house and Domed tower templates](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture) already include these params and room rules.
+
+![Three wall angles on a tall house, three roof profiles on a large house and three furniture layouts on the same ground floor](https://media.volmitsoftware.com/iris-assets/structures/house-choices.webp)
 
 `skirt` together with `taper` makes a pagoda. Every floor steps in by one block, and every roof corner curls up:
 
@@ -267,6 +288,10 @@ This crooked house is narrow at the ground and wide under its bent roof. Save it
 ```
 
 ## Walls, windows and doors
+
+For repeated windows on a custom facade, put a [cluster](/iris/17-procedural-objects#cluster) after the wall. Set `layout` to `BAYS`, `radius` to 10, `margin` to 1, `spacing` to 6 and `facing` to 0. Three equal bays fill the 18 usable blocks. Change the radius to 16 for five bays. Use a group as the copy to keep a window, trim and planter together. **Fitted gallery** in [Studio](/iris/studio/56-procedural#the-templates) gives a complete example.
+
+When leaning an upper wall with a modifier, turn on `mask.protectAccess` on that modifier. Check the doorway and stairwell in a cutaway. This keeps the passages already defined in the incoming model clear during the change.
 
 ![Four houses: mixed windows of all shapes, a wide chimney with pots, a tower with two galleries, and an attic with its roof cut open](https://media.volmitsoftware.com/iris-assets/structures/house-details.webp)
 
@@ -348,6 +373,7 @@ Flowers and ivy from the `decorations` of the recipe stay outside: those with `a
 | Field | Default | What it does |
 |-------|---------|--------------|
 | `roofs` | a gable roof of pitch 1 | Roofs to choose from |
+| `roofSalt` | `0` | A nonzero integer gives roof choices and their styles separate random draws. Change it to try another roof with the same floor and window draws. A wider overhang or an attic can still affect the plan |
 | `wingRoofs` | like the main roof | Roofs for turrets, and for wings higher or lower than the main one |
 | `openRoof` | `false` | Leaves out the top ceiling, so the top floor is open to the roof |
 | `dormers` | `0` | The chance of windows built out of a sloped roof |
@@ -469,15 +495,19 @@ A wide chimney needs a plot 4 blocks wider than the house, and gets narrower whe
 
 ## Rooms and furniture
 
+To favor a pantry off a kitchen, list `{"name":"kitchen","least":1,"levels":["GROUND"]}` before `{"name":"pantry","beside":"kitchen","least":1,"levels":["GROUND"]}` in `rooms`. Iris first looks for a fitting room with an interior doorway into an assigned kitchen. A shared wall alone does not count. If none fits, the ordinary size and floor rules still apply. For rooms drawn by weight, a matching neighbor multiplies the weight by four.
+
 ![Two cottages cut open: the ground floor of an L-shaped one with a fireplace, and the ground floor and upper floor of a larger one with six rooms](/iris-assets/procedural/building-rooms.png)
 
 `rooms` lists the kinds of rooms. Each kind says where it may go and what stands in it.
+
+Set `furnitureSalt` on the building to a nonzero integer to draw furniture placement separately from the facade. For example, keep the seed and room definitions and change `furnitureSalt` from `1` to `2` to refurnish the same plan. Both salts default to `0`, which uses the building’s shared draws. Switching from shared to separate roof draws can change the rest of the building once.
 
 | Room field | Default | What it does |
 |------------|---------|--------------|
 | `name` | none | What it is |
 | `weight` | `1` | How often it is picked compared to the others that fit |
-| `least`, `most` | `0`, no limit | How many of it a building has. `least` is filled first, in the largest rooms |
+| `least`, `most` | `0`, no limit | How many of it a building has. `least` is filled first, in the largest rooms. `most` holds while another kind fits: rooms left over take the kind with the highest `most`, then the highest `weight` |
 | `smallest`, `largest` | `4`, any size | Floor area it fits, in blocks |
 | `levels` | all | `GROUND`, `UPPER` or `BASEMENT` |
 | `entrance` | `true` | Whether the front door may open into it |
@@ -504,7 +534,7 @@ A wide chimney needs a plot 4 blocks wider than the house, and gets narrower whe
 | `HIGH_ON_WALL` | On the wall at head height |
 | `FLOOR` | Flat on the floor, such as a rug |
 
-The `blocks` of a piece work as in the [blocks part](/iris/17-procedural-objects#blocks): `right`, `up` and `out` count from its spot, seen from inside the room, and a block is cut from a role or is a `fixture` with [loot](/iris/17-procedural-objects#loot-spawners-signs-and-markers). For `CEILING`, `up` counts downward. A bed brings its other half. Blocks without a role or fixture use the role `furniture`.
+The `blocks` of a piece work as in the [blocks part](/iris/17-procedural-objects#blocks): `right`, `up` and `out` count from its spot, seen from inside the room, and a block is cut from a role or is a `fixture` with [loot](/iris/17-procedural-objects#loot-spawners-signs-and-markers). For `CEILING`, `up` counts downward. A bed brings its other half. Blocks without a role or fixture use the role `furniture`. A `marker` on a chair can lay a [cushion](/iris/23c-markers#cushions-on-seats) on it.
 
 Furniture never blocks a door, the stairs or the only way through a room. A piece that finds no free spot is left out.
 
@@ -619,6 +649,7 @@ The layers go from the bottom to the top, and the last row of each is the front.
 | `turn` | none | Degrees it is turned clockwise from facing the front. A log stands upright, and lies down once it has a `turn` |
 | `upper` | `false` | Puts a slab, stair or trapdoor in the upper half of its spot |
 | `fixture` | none | A block of its own instead, with [what it holds](/iris/17-procedural-objects#loot-spawners-signs-and-markers). A bed brings its other half |
+| `marker` | none | A [marker](/iris/23c-markers) placed on the block when it has no `fixture`, such as one that lays a [cushion](/iris/23c-markers#cushions-on-seats) on a chair |
 | `clear` | `false` | Takes away what earlier parts placed there, such as the inside of a box. Below the ground the object stands on, the position is dug out |
 
 | `layers` entry | Default | What it does |

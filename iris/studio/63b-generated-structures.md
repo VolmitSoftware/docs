@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -47,15 +47,73 @@ These choices under **Start with** are buildings:
 | Template | What you get |
 |---|---|
 | **Cottage** | A timber house with one or two floors, a living room, a kitchen and bedrooms, in oak or spruce. It fits the plot it gets |
-| **Crooked house** | A timber house of two or three floors that leans over, under a tall bent roof, with a crooked chimney |
+| **Crooked house** | A timber house of two to four floors, with a rectangular, L or T plan, a steep roof and a chimney |
+| **Domed tower** | An upright sandstone tower of three to five floors, round or octagonal, with a dome or an onion roof |
 | **Mushroom house** | A round house under a red or brown mushroom cap |
 | **Pagoda** | Three or four floors that narrow toward the top, each under a roof with curled corners |
 | **Stone tower** | A round tower with a guard room below and beds above |
+| **Branching manor** | A house with recursive side wings, an optional tower, a pantry that favors the kitchen and an age control |
+| **Disassembling house** | A timber house with adjustable gaps between the floors |
 | **Ruined house** | An old house of cobblestone and dark oak, with broken walls and roof, vines and moss |
 
 A building without a template works too. Choose **Required fields only** under **Start with**, and in the **Design** tab add a part of the kind **Building**. [Building](/iris/studio/56-procedural#building) shows what each of its settings changes.
 
+### Vary the lean, roof and furniture
+
+Choose **Weighted** in **Params** for an uneven mix. **Straight share** starts at 20% and **Crooked share** at 25%. The remaining 55% get a slight lean. Move either slider to change the mix. For example, set the first to 40% and the second to 10% to give half the houses a slight lean. These are chances for each draw. A small batch can have a different mix.
+
+In **Object graph**, select `crookedness` to see the same settings as **Pick** cutoffs. **Low** is the share of straight walls. **High** is the share of straight and slightly crooked walls together. The fixed lean buttons bypass the formula. The domed tower starts upright.
+
+<div class="studio-demo">
+<p><strong>Three wall angles on the same house</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/structures/lean-editor.webm" width="1280" height="800" aria-label="Changing the wall lean of a Crooked house, mixing variants and choosing a furniture layout" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+1. Make a **Crooked house** or **Domed tower** and open **Design → Params**. Keep one variant selected while you try **Straight**, **Slight** and **Crooked** under **Wall lean**. A narrow plot can limit how far the walls move.
+2. Choose **Mixed** to let Iris pick any of the three for each variant. For a street with only straight and slightly crooked houses, edit the range of `crookedness` below the buttons. Set the minimum to `0` and the maximum to `1`.
+3. Under **Roof bend**, try **Level**, **Gentle**, **Bent** or **Vary roof** on the same house. **Level** sets `roof_bend` and `roof_tilt` to zero. The pitch stays the same. **Vary roof** chooses a bend of two to four blocks and a tilt of zero to two. In **Parts**, select the **Building** and edit **Footprints**, **Roofs** and **Pitch**. Keep one entry to use the same shape every time, or add several for Iris to choose from.
+4. Under **Furniture placement**, choose **Wall**, **Middle** or **Far wall** for the main furniture in each room. **Vary by house** rolls one of the three for the whole variant. Iris leaves space for doors, stairs and a path through the room. Lower `room_size` to divide large floors into smaller rooms.
+5. Under **Decor**, choose **Bare** to leave out optional furnishings. Loot chests can still appear. **Sparse**, **Furnished** and **Full** try to fit one, two or three main pieces per room. **Vary** picks a level for each variant. Edit the pieces under **Rooms → Furniture** and exterior details under **Materials → Decorations**.
+6. Choose **Reroll roof** for another roof from the list or **Reroll decor** to refurnish the rooms. A reroll keeps fixed values and redraws variable ones in that group. The recipe seed stays the same and a roll can repeat. Use **Undo** to return to the previous draw.
+
+The four templates with these controls start with **Roof salt** and **Furniture salt** set to 1 under **Parts → Building**. Each reroll advances the corresponding number on buildings with independent draws. To opt into either control on an older recipe, set its salt to 1. The first change from zero can redraw the building. After that, roof choices draw separately from the floor count and window style. A roof that needs more space can still change how the building fits on the plot.
+6. On desktop, click **Generate variants** and lower **Object layer** to inspect the rooms. The browser sketch shows the exterior.
+
+![Domed tower with Straight selected in Params](https://media.volmitsoftware.com/iris-assets/studio/structures/domed-tower.webp)
+
+The **Domed tower** starts straight. Its `roof_bend` moves the tip of the onion roof. The round dome stays centered. In the [built-in Domed buildings](/iris/46-overworld-structures#domed-places), the tower shafts use a separate param named `bow`.
+
+The same shortcuts work on the built-in Crooked houses under **Pack → Building parts**. They edit ordinary params. A custom range can leave all the buttons in a row unselected. If you rename those params or replace the links to them, use the individual settings below.
+
+### Grow and age a manor
+
+<div class="studio-demo">
+<p><strong>Follow one manor from its first house to a ruin</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/structures/manor-editor.webm" width="1280" height="800" aria-label="Changing Age on the same variant adds wings and later breaks the house apart." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Choose **Branching manor** under **New → Recipe**. Select **Design → Params**. Move **Age** from 0 to 100% with the same variant selected. The slider writes `age` into the recipe, so moving it back restores the earlier stage. The template starts at 45%.
+
+- At 20%, a wing grows from one or both sides. Each wing repeats the rule once. Edit **Depth** on its **Branches** part to change the number of repetitions. The wings share the main floor count minus one and draw their own windows and roofs.
+- At 35%, the rear tower appears on the variants whose `tower` value is 1. The **Pick** settings give it a 65% chance. Use `sides` to set the number of wing chains and `floors` to change the main house.
+- Above 50%, `damage` increases from 0 to 1. **Erode** starts at 60%, **Fracture** at 74% and **Collapse** at 82%. Change the **When** settings on the parts and modifiers to move these points. Moving **Age** clears a temporary **Decay** preview.
+
+The parts have separate floor plans. Check their overlap, doors and stairs with **Generate variants** before placing a manor.
+
+### Pull the floors apart
+
+<div class="studio-demo">
+<p><strong>Separate the house and put it back together</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/structures/disassembly-editor.webm" width="1280" height="800" aria-label="Floor gap separates the house into layers and returns them to the original position." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Make a **Disassembling house** and open **Params**. **Floor gap** writes a gap of 0 to 12 blocks between successive sections. It starts at 3. Set it to 0 for a complete house. In **Object graph**, select **Explode**. Its **Span** is 5 to match the storey height. If you change that height, change **Span** and the bottom of the mask to match.
+
+Both shortcuts control plain numbers. A range or a formula in place of the number leaves that control to the value editor.
+
 ### Rooms and furniture
+
+Set **Beside** to the name of a room listed earlier to favor a doorway between the two. Give a kitchen a minimum of one, then give the pantry **Beside** `kitchen`. Both need to fit on the same floor.
 
 Iris divides every floor into rooms and gives each one a use from your list, with its furniture. **Room size** says how large the rooms become.
 
@@ -88,7 +146,7 @@ Click the building in **Hierarchy** and scroll to **Rooms** on the right. The pl
 
 Each block has a place, counted from the spot and seen from inside the room: **Right**, **Up** and **Out**, away from the wall. On the ceiling, **Up** counts downward. Then say what it is:
 
-- **Role** and **Form** use the wood or stone of the theme. A table is a `FENCE` with a `PRESSURE_PLATE` on top.
+- **Role** and **Form** use the wood or stone of the theme. A table is a `FENCE` with a `PRESSURE_PLATE` on top. A seat can take a **Marker** that lays a [cushion](/iris/23c-markers#cushions-on-seats) on it.
 - **Fixture** is any other block. Here you also give a chest its **Loot**, a spawner its **Spawner**, or a spot its **Marker** for villagers and guards.
 
 [Rooms and furniture](/iris/17c-procedural-buildings#rooms-and-furniture) has every setting and a kitchen to copy.
@@ -207,6 +265,8 @@ The fronts of all objects face south. The template buildings already do.
 
 ### Towns
 
+Under **Layout → Environment**, add a shared param by name. Set **Low** for a constant, or choose **Noise**, **Seed** and **High** for a map. The site center supplies the sample. In a building entry, use **Zone** for the part of town and **District** for local overrides. For example, vary a house's `decor` from 1 to 3 by noise, then set it to 3 for buildings around the square. See [shared maps](/iris/21c-generated-structures#share-a-map-across-a-settlement).
+
 ![The Design tab of a hamlet with its buildings and settings](https://media.volmitsoftware.com/iris-assets/studio/structures/town.webp)
 
 | Name | What it does |
@@ -268,6 +328,23 @@ The form then leaves out the settings that would change nothing: **Floor**, **Pa
 The buildings of a fort stand on ground of their own, so `KEEP` is not among the choices of a compound. [Land that stays as it is](/iris/21c-generated-structures#land-that-stays-as-it-is) in the Iris manual has an example as text.
 
 ### Dungeons
+
+<div class="studio-demo">
+<p><strong>Branch the dungeon route</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/structures/route-editor.webm" width="1280" height="800" aria-label="A library grows from the guard room and becomes the path to the vault." autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Open a crypt on **Design**. Click **Design route** for a required entrance, guard room and vault. Use the plus beside a room to add a branch. The plus on the last room extends the goal. Select a room to edit its **Chamber** and **Level**. Click **From** and choose an earlier room to move the connection. Rename a room with the pencil. Remove leaf rooms first.
+
+Choose **Room graph**. The blue path follows the required connections from the first room to the last. Other lines are branches. Drag from an earlier room to a later one to replace the later room’s parent. Click a room to edit it or select it in the list and use **From**. Drag the background to pan, scroll to zoom and use **Fit route** to see the whole plan. **Show dungeon** returns to the preview.
+
+To conceal a side room, select a branch with no rooms after it and set **Chamber → Secret** to **1**. Iris closes its doorway with a patch of rubble. The entrance, the last room and any room leading to another required room stay open.
+
+Open **Encounters**. Set **Spawner budget** to the number of skeleton spawners to add. The preview gives deeper rooms more weight by the number of connections from the entrance. By default it counts only the path to the last room. **Include side rooms** also counts the named branches. The entrance and rooms from shared snippets stay clear of these additions.
+
+Review the proposed numbers and click **Add spawners**. This appends wall fixtures to the rooms in one edit. Existing furniture and the contents of the dungeon still apply. Change the mob under the room’s **Chamber → Furniture**. A fixture needs a free spot. **Undo** removes the additions together.
+
+Set **Loops** to zero to prevent shortcuts. **Count** above the route length allows extra side rooms. On desktop, click **Assemble** and inspect each level. Every required connection must fit. **Random route** removes the required rooms. See [room connections](/iris/21c-generated-structures#require-rooms-and-connections) for the recipe.
 
 ![The Design tab of a crypt with its settings](https://media.volmitsoftware.com/iris-assets/studio/structures/dungeon.webp)
 

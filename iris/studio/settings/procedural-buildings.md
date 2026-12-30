@@ -2,7 +2,7 @@
 title: "Settings: Buildings in a recipe"
 description: "Walls, roofs, rooms and furniture of a recipe"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -51,12 +51,14 @@ Used by [Part: Building](/iris/studio/settings/procedural-parts#proceduralpart-b
 | **Doors**<br>`doors`{#partbuilding-doors} | The front doors it may have. Each building draws one. | List. Each entry: [front door](#buildingdoor) | Empty |
 | **Roofs**<br>`roofs`{#partbuilding-roofs} | The roofs it may have, over the building's own width and depth. Each building draws one; empty makes a gable roof. | List. Each entry: [roof](#partroof) | Empty |
 | **Wing roofs**<br>`wingRoofs`{#partbuilding-wingRoofs} | The roofs turrets, and side wings that end higher or lower than the main wing, may have. Empty makes them like the main one. | List. Each entry: [roof](#partroof) | Empty |
+| **Roof salt**<br>`roofSalt`{#partbuilding-roofSalt} | A nonzero number gives the main and wing roofs their own random draws. Change it to redraw the roofs. Zero uses the building's draws. | Whole number | `0` |
 | **Open roof**<br>`openRoof`{#partbuilding-openRoof} | If true the top floor is open to the roof, with beams across. | `true` or `false` | `false` |
 | **Dormers**<br>`dormers`{#partbuilding-dormers} | The chance a sloped roof has windows built out of it. | Number, 0 to 1 | `0` |
 | **Attic**<br>`attic`{#partbuilding-attic} | The chance that the space under a `GABLE`, `GAMBREL`, `HIP` or `MANSARD` roof is a floor of its own, with rooms for upper floors. The roof has to leave 4 blocks under its ridge. | Number, 0 to 1 | `0` |
 | **Balcony**<br>`balcony`{#partbuilding-balcony} | The chance of a balcony over the front door. | Number, 0 to 1 | `0` |
 | **Room size**<br>`roomSize`{#partbuilding-roomSize} | Blocks of floor a room should have. Larger floors are split into rooms of about this size. | [Number, range or curve](/iris/studio/settings/values#numbers), 6 to 4096 | `16` |
 | **Rooms**<br>`rooms`{#partbuilding-rooms} | The rooms to pick from. Empty leaves them bare. | List. Each entry: [room](#buildingroom) | Empty |
+| **Furniture salt**<br>`furnitureSalt`{#partbuilding-furnitureSalt} | A nonzero number gives furniture placement its own random draws. Change it to refurnish the rooms. Zero uses the building's draws. | Whole number | `0` |
 
 ## Chimney {#buildingchimney}
 
@@ -147,13 +149,14 @@ Used by [Building: Rooms](#partbuilding-rooms).
 | **Name**<br>`name`{#buildingroom-name} | What it is, such as kitchen or bedroom. | Text | Empty |
 | **Weight**<br>`weight`{#buildingroom-weight} | How often it is picked compared to the others that fit. | Whole number, 1 to 1000 | `1` |
 | **Least**<br>`least`{#buildingroom-least} | How many a building gets, in its larger rooms, before others are picked. Where there are too few rooms, one is cut off from a large one. | Whole number, 0 to 256 | `0` |
-| **Most**<br>`most`{#buildingroom-most} | The most a building has; 0 for no limit. | Whole number, 0 to 256 | `0` |
+| **Most**<br>`most`{#buildingroom-most} | The most a building has while another kind fits; 0 for no limit. Rooms left over take the kind with the highest most, then the highest weight. | Whole number, 0 to 256 | `0` |
 | **Smallest**<br>`smallest`{#buildingroom-smallest} | The smallest floor it fits on, in blocks. | Whole number, 1 to 4096 | `4` |
 | **Largest**<br>`largest`{#buildingroom-largest} | The largest floor it fits on, in blocks; 0 for any. | Whole number, 0 to 4096 | `0` |
 | **Levels**<br>`levels`{#buildingroom-levels} | The floors it may be on. Empty allows all of them. | List. Each entry: `GROUND`, `UPPER` or `BASEMENT`, see [what they do](#values-roomlevel) | Empty |
 | **Entrance**<br>`entrance`{#buildingroom-entrance} | If true the front door may open into it. | `true` or `false` | `true` |
 | **Hearth**<br>`hearth`{#buildingroom-hearth} | If true it has a fireplace, with a chimney through the roof. A building has one. | `true` or `false` | `false` |
 | **Furniture**<br>`furniture`{#buildingroom-furniture} | What stands in it. Pieces named first are placed first. | List. Each entry: [furniture](#roomfurniture) | Empty |
+| **Beside**<br>`beside`{#buildingroom-beside} | Prefer a room with an interior door to this named kind. Put required rooms first, for example kitchen before pantry. | Text | Empty |
 
 ## Furniture {#roomfurniture}
 
@@ -183,9 +186,10 @@ Used by [Furniture: Blocks](#roomfurniture-blocks), [Part: Blocks](/iris/studio/
 | **Out**<br>`out`{#furnitureblock-out} | Blocks out from the wall, or toward the front. | Whole number, -64 to 64 | `0` |
 | **Fixture**<br>`fixture`{#furnitureblock-fixture} | The block, with what it holds. A bed brings its other half. A direction written on the block counts with its front to the south and turns with the piece. | [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture) | Not set |
 | **Role**<br>`role`{#furnitureblock-role} | The material role the block is cut from when it has no fixture. Unset, it is furniture in a room and the part's own role outdoors. | Text | Empty |
-| **Form**<br>`form`{#furnitureblock-form} | What it is cut to when it has no fixture. | One of [12 values](#values-blockform) | `FULL` |
+| **Form**<br>`form`{#furnitureblock-form} | What it is cut to when it has no fixture. | One of [13 values](#values-blockform) | `FULL` |
 | **Turn**<br>`turn`{#furnitureblock-turn} | Degrees it is turned clockwise from facing the front. | Whole number: `0`, `90`, `180` or `270` | `0` |
 | **Upper**<br>`upper`{#furnitureblock-upper} | If true a slab, stair or trapdoor takes the upper half of its spot. | `true` or `false` | `false` |
+| **Marker**<br>`marker`{#furnitureblock-marker} | The marker placed on it when it has no fixture, such as one that lays a cushion on a chair. | Name of a file in [`markers`](/iris/studio/settings/markers) | Empty |
 
 ## Cut blocks of a material {#materialforms}
 
@@ -205,6 +209,7 @@ Used by [Material: Forms](/iris/studio/settings/procedural-parts#proceduralmater
 | **Trapdoor**<br>`trapdoor`{#materialforms-trapdoor} | The trapdoor. | [Block](/iris/studio/80-settings#block) | Empty |
 | **Button**<br>`button`{#materialforms-button} | The button. | [Block](/iris/studio/80-settings#block) | Empty |
 | **Pressure plate**<br>`pressurePlate`{#materialforms-pressurePlate} | The pressure plate. | [Block](/iris/studio/80-settings#block) | Empty |
+| **Carpet**<br>`carpet`{#materialforms-carpet} | The carpet. | [Block](/iris/studio/80-settings#block) | Empty |
 
 ## Box {#partbox}
 
@@ -222,7 +227,7 @@ Used by [Part: Box](/iris/studio/settings/procedural-parts#proceduralpart-box).
 | **Walls**<br>`walls`{#partbox-walls} | How thick the walls are when it is hollow. Unset, it is solid. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 64 | Not set |
 | **Floor**<br>`floor`{#partbox-floor} | If true a hollow box has a floor of the floor role. | `true` or `false` | `true` |
 | **Lid**<br>`lid`{#partbox-lid} | If true a hollow box is closed at the top. | `true` or `false` | `false` |
-| **Form**<br>`form`{#partbox-form} | What its blocks are cut to, such as fences around a pen. | One of [12 values](#values-blockform) | `FULL` |
+| **Form**<br>`form`{#partbox-form} | What its blocks are cut to, such as fences around a pen. | One of [13 values](#values-blockform) | `FULL` |
 
 ## Drawing {#partdrawing}
 
@@ -247,9 +252,10 @@ Used by [Drawing: Legend](#partdrawing-legend).
 | **Clear**<br>`clear`{#drawingsymbol-clear} | If true it takes away what earlier parts placed there, such as the inside of a room. Below the ground the object stands on, the position is dug out. | `true` or `false` | `false` |
 | **Fixture**<br>`fixture`{#drawingsymbol-fixture} | The block, with what it holds. A bed brings its other half. A direction written on the block counts with its front to the south and turns with the drawing. | [Block with contents](/iris/studio/settings/procedural-parts#proceduralfixture) | Not set |
 | **Role**<br>`role`{#drawingsymbol-role} | The material role the block is cut from when it has no fixture. Unset, it is the part's own role. | Text | Empty |
-| **Form**<br>`form`{#drawingsymbol-form} | What it is cut to when it has no fixture. | One of [12 values](#values-blockform) | `FULL` |
+| **Form**<br>`form`{#drawingsymbol-form} | What it is cut to when it has no fixture. | One of [13 values](#values-blockform) | `FULL` |
 | **Turn**<br>`turn`{#drawingsymbol-turn} | Degrees it is turned clockwise from facing the front. Stairs and beds have their back to the first row at 0. Set it on a whole block to lay a log down; unset, logs stand. | Whole number: `0`, `90`, `180` or `270` | Not set |
 | **Upper**<br>`upper`{#drawingsymbol-upper} | If true a slab, stair or trapdoor takes the upper half of its spot. | `true` or `false` | `false` |
+| **Marker**<br>`marker`{#drawingsymbol-marker} | The marker placed on it when it has no fixture, such as one that lays a cushion on a chair. | Name of a file in [`markers`](/iris/studio/settings/markers) | Empty |
 
 ## Layer of a drawing {#drawinglayer}
 
@@ -331,6 +337,7 @@ Used by [Symbol of a drawing: Form](#drawingsymbol-form), [Block of a piece of f
 | `TRAPDOOR` | A trapdoor. |
 | `BUTTON` | A button. |
 | `PRESSURE_PLATE` | A pressure plate. |
+| `CARPET` | A carpet, or a slab for what has none. |
 
 ### Building, Footprints {#values-buildingfootprint}
 

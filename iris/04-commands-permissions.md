@@ -2,7 +2,7 @@
 title: "Commands & Permissions"
 description: "Iris documentation: Commands & Permissions"
 published: true
-date: 2026-12-29T10:17:16.330Z
+date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -48,7 +48,7 @@ Radius is in **blocks** and measured from the center, so `352` covers a 704x704 
 
 On Bukkit, `world` resolves from the sender's current world when omitted and is hidden from the in-game usage line, but `world=` still works. Use it from console. `center=me` uses your own position. On modded, `at` must come after the dimension, never before it. The flags `sync` and `nocache` are literals in any order. The resumable checkpoint cache is on unless you pass `nocache`.
 
-The player who starts the job sees its progress in a boss bar. From the console or as another player, use `/iris pregen status`. A running job prints the target world, generated and total chunks, percent, chunks/s, ETA, elapsed time, the generation method, and a failure count. No output line for failures means nothing has failed. `/iris pregen pause` toggles. `/iris pregen stop` finishes in-flight work before cancelling. Only one job runs server-wide. Detail: [07 - Pregeneration](/iris/07-pregeneration).
+The player who starts the job sees its progress in a boss bar. With the Studio connection enabled, both a successful start and `/iris pregen status` during the job offer **Watch in Iris Studio**. [Follow the job](/iris/studio/72-server-monitor#open-a-job-from-minecraft) with a pairing that includes `monitor`. From the console or as another player, use `/iris pregen status`. A running job prints the target world, generated and total chunks, percent, chunks/s, ETA, elapsed time, the generation method, and a failure count. No output line for failures means nothing has failed. `/iris pregen pause` toggles. `/iris pregen stop` finishes in-flight work before cancelling. Only one job runs server-wide. Detail: [07 - Pregeneration](/iris/07-pregeneration).
 
 ### Open a Studio world for a pack
 

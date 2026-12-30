@@ -2,7 +2,7 @@
 title: "Localization"
 description: "Iris documentation: Localization"
 published: true
-date: 2026-12-20T17:03:13.748Z
+date: 2026-12-30T09:40:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -29,6 +29,8 @@ base = "de_DE"
 ```
 
 A `base` locale can name its own `base`, up to four levels. Without a `name`, the picker shows the standard locale name, or the file name for a custom language. On Bukkit, `/iris debug dump` reports the selected language, the repository source, the stored revision, and the last check time and error.
+
+In the `[iris.editor]` section, `watch` sets the text of the [pregeneration link](/iris/07-pregeneration#watch-in-iris-studio) in chat. `watch_hover` sets its tooltip. The URL comes from the server's Studio configuration.
 
 ## Pack reports on Bukkit
 
