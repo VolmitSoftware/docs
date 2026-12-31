@@ -2,13 +2,13 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-30T12:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A generated structure is a list of rules. You name the buildings, how many there are and what lies between them, and Iris plans a new village, castle or dungeon at every spot. [Structures](/iris/studio/63-structures) shows how to look at such a plan and where structures stand.
+A generated structure is a list of rules. You name the buildings, how many there are and what lies between them, and Iris plans a new village, castle or dungeon at every spot. [Structures](/iris/studio/63-structures) shows how to look at such a plan and where structures stand. [Wild builds](/iris/studio/56b-wild-builds#towns) turns the templates into a mushroom village, a pagoda city and a witch fort.
 
 | Kind | What Iris makes |
 |---|---|

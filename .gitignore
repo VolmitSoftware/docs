@@ -11,6 +11,7 @@ AGENTS.md
 # Video clips and the pictures of the Iris Studio guide, of generated structures and of the procedural guides live in Cloudflare R2 (README.md, Media)
 *.webm
 /iris-assets/studio/
+/iris-assets/packs/
 /iris-assets/biomes/
 /iris-assets/structures/
 /iris-assets/procedural/guide/

@@ -100,6 +100,8 @@ The theme finds clips by their `-pov.webm`, `-observer.webm`, `-ingame.webm`, an
 
 The pictures of the Iris Studio guide, of generated structures and of the procedural guides are in the bucket as well. Git ignores `iris-assets/studio`, `iris-assets/structures` and `iris-assets/procedural/guide`, and pages embed these pictures by full URL. Other pictures stay in Git.
 
+Packs to download are in `iris-assets/packs`, in the bucket only. Pages link them by full URL.
+
 Copy clips between a checkout and the bucket with [rclone](https://rclone.org) and a remote named `r2` that holds an R2 API token for the bucket:
 
 ```sh
@@ -107,6 +109,8 @@ rclone copy r2:volmit-docs-media . --include "/*-assets/**.webm" --update
 rclone copy . r2:volmit-docs-media --include "/*-assets/**.webm" --update --header-upload "Content-Type: video/webm" --header-upload "Cache-Control: public, max-age=86400"
 rclone copy r2:volmit-docs-media . --include "/iris-assets/studio/**.webp" --update
 rclone copy . r2:volmit-docs-media --include "/iris-assets/studio/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
+rclone copy r2:volmit-docs-media . --include "/iris-assets/packs/*.zip" --update
+rclone copy . r2:volmit-docs-media --include "/iris-assets/packs/*.zip" --update --header-upload "Content-Type: application/zip" --header-upload "Cache-Control: public, max-age=86400"
 rclone copy r2:volmit-docs-media . --include "/iris-assets/structures/**.webp" --update
 rclone copy . r2:volmit-docs-media --include "/iris-assets/structures/**.webp" --update --header-upload "Content-Type: image/webp" --header-upload "Cache-Control: public, max-age=86400"
 rclone copy r2:volmit-docs-media . --include "/iris-assets/procedural/guide/**.webp" --update

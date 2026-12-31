@@ -2,7 +2,7 @@
 title: "Iris Studio: Trees, rocks and buildings from recipes"
 description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
 published: true
-date: 2026-12-30T09:37:00.000Z
+date: 2026-12-30T12:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 A recipe tells Iris how to build an object: which parts it has, how large they may get and which blocks they use. From one recipe Iris makes several variants, so a single file gives you a forest of different trees. You write recipes in **Pack**, on the tab **Design**, and watch them grow beside the settings.
 
-You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels are explained on [Recipe editor](/iris/studio/55-object-designer). This page is about what you can grow with it.
+You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels are explained on [Recipe editor](/iris/studio/55-object-designer). This page is about what you can grow with it. [Wild builds](/iris/studio/56b-wild-builds) puts the parts together into a kraken, a sky island and homes in a tree.
 
 ## Grow your first tree
 

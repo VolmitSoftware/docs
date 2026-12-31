@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-30T12:00:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -104,6 +104,7 @@ The side **Pack** changes things. Each page shows the editor and the view that b
 - [Doors *Say where rooms and buildings join*](/iris/studio/54b-doors)
 - [Recipe editor *Build a model from parts*](/iris/studio/55-object-designer)
 - [Recipes *Trees, rocks and buildings that vary*](/iris/studio/56-procedural)
+- [Wild builds *A kraken, a witch tower and whole towns, step by step*](/iris/studio/56b-wild-builds)
 - [Structures *Look at a plan and choose where it stands*](/iris/studio/63-structures)
 - [Generated structures *Make houses, villages, castles and dungeons*](/iris/studio/63b-generated-structures)
 - [Structures from your own pieces *Build parts in Minecraft and let Iris combine them*](/iris/studio/63c-own-pieces)
