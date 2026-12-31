@@ -131,9 +131,9 @@ Minimal entry:
 }
 ```
 
-For a saved model, use the path under `objects/` without `.iob`. For a [named recipe](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/giant-baobab#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for recipes and binary models.
+For a saved model, use the path under `objects/` without `.iob`. For a [procedural object](/iris/17-procedural-objects), keep the `procedural/` prefix and omit `.json`. Both kinds can share a `place` list. For example, `procedural/trees/estranged/giant-baobab#0` selects the first shape. Omitting `#0` allows any variant. Use distinct keys for procedural objects and binary models.
 
-Named recipes also work in `proceduralObjects.recipes` of a biome or region. That list is placed after `objects` and takes the same fields. `/iris goto object` and saplings look in both. The command also finds objects on floating islands and in the upper dimension, and the `loot` of such a placement fills its chests. A placement that resizes a recipe omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
+Procedural objects also work in `proceduralObjects.recipes` of a biome or region. That list is placed after `objects` and takes the same fields. `/iris goto object` and saplings look in both. The command also finds objects on floating islands and in the upper dimension, and the `loot` of such a placement fills its chests. A placement that resizes a procedural object omits one-block attachments. At the original scale, decorations require an adjacent support after rotation.
 
 ## 2. How often does it spawn?
 
@@ -345,7 +345,7 @@ A second guard rejects surface-anchored placements that resolve to y <= 1 in a b
 
 `mode` decides how the object Y is chosen and whether the terrain moves to meet it. The default, `CENTER_HEIGHT`, takes a single height sample at the anchor column and uses it for the whole object. Cheap, and fine for anything small or anything on flat ground.
 
-Objects made from a recipe rest on the ground under their own lowest blocks instead of the anchor column. Cluster copies that stand on the ground each get a height of their own, so a ring of crystals or mushrooms follows a slope. Copies that grow into each other stay one piece, and a copy whose spot is under water is left out unless the placement is meant for water.
+Procedural objects rest on the ground under their own lowest blocks instead of the anchor column. Cluster copies that stand on the ground each get a height of their own, so a ring of crystals or mushrooms follows a slope. Copies that grow into each other stay one piece, and a copy whose spot is under water is left out unless the placement is meant for water.
 
 **Height sampling.** These four modes only change which sample wins.
 
@@ -401,9 +401,9 @@ They anchor like `CENTER_HEIGHT`. They then raise or carve every column out to a
 { "rotation": { "enabled": true, "yAxis": { "enabled": true, "min": 0, "max": 270, "interval": 90 } } }
 ```
 
-Per axis (`xAxis`, `yAxis`, `zAxis`, each `{enabled, min, max, interval}`): `min == max == 0` means any multiple of `interval`. `min == max` at some other value locks the object to that angle. Anything else picks a multiple of `interval` and clips it into `[min, max]`. In the free case an `interval` below 1 is treated as 1 (one-degree steps). In a clipped range, `interval: 0` also uses one-degree steps; positive fractional intervals retain their authored step size. Non-90-degree angles look bad at block resolution. A [recipe](/iris/17-procedural-objects) with stairs, slabs, buds, vines or other blocks that have a shape or a side only turns by quarters: its angle around Y goes to the nearest multiple of 90, and an X or Z axis that allows any other angle is ignored. Saved models turn by the angle you ask for. Turn rotation off with `"rotation": { "enabled": false }`. X and Z rotation are incompatible with `bottom: true`.
+Per axis (`xAxis`, `yAxis`, `zAxis`, each `{enabled, min, max, interval}`): `min == max == 0` means any multiple of `interval`. `min == max` at some other value locks the object to that angle. Anything else picks a multiple of `interval` and clips it into `[min, max]`. In the free case an `interval` below 1 is treated as 1 (one-degree steps). In a clipped range, `interval: 0` also uses one-degree steps; positive fractional intervals retain their authored step size. Non-90-degree angles look bad at block resolution. A [procedural object](/iris/17-procedural-objects) with stairs, slabs, buds, vines or other blocks that have a shape or a side only turns by quarters: its angle around Y goes to the nearest multiple of 90, and an X or Z axis that allows any other angle is ignored. Saved models turn by the angle you ask for. Turn rotation off with `"rotation": { "enabled": false }`. X and Z rotation are incompatible with `bottom: true`.
 
-`mirror` flips objects left to right before they are turned. With `"mirror": "RANDOM"`, half of the placements use the mirror image, which doubles the number of shapes without a second file. The front stays in front. Leave it at `NONE` for objects with a sign, a banner pattern or anything else that has to read the right way round. It works for saved models and [recipes](/iris/17-procedural-objects).
+`mirror` flips objects left to right before they are turned. With `"mirror": "RANDOM"`, half of the placements use the mirror image, which doubles the number of shapes without a second file. The front stays in front. Leave it at `NONE` for objects with a sign, a banner pattern or anything else that has to read the right way round. It works for saved models and [procedural objects](/iris/17-procedural-objects).
 
 ```json
 { "place": ["ruins/chapel"], "mirror": "RANDOM" }
@@ -431,7 +431,7 @@ At fractional sizes, each output block takes the material of the source block wi
 { "underwater": true, "waterloggable": true, "isDolphinTarget": true }
 ```
 
-`underwater: true` places on the floor of the sea, a river, a pond or a lake. The object has to fit into the depth there. A saved object is skipped where its top would reach the surface. A [recipe](/iris/17-procedural-objects) with the mode `CENTER_HEIGHT` is looked at part by part, and at least one block of water stays over its highest block, up to three over a tall part. A house of a sunken town or the stern of a broken ship that would reach out of the water, lie buried in a slope or hang over an edge is left out, and nothing is placed where that would be more than half of the object. A placement with `separation` then draws again, up to eight times, so a shallow spot gets one of the lower variants. Turn on `forcePlace` for what stands out of the water on purpose. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement).
+`underwater: true` places on the floor of the sea, a river, a pond or a lake. The object has to fit into the depth there. A saved object is skipped where its top would reach the surface. A [procedural object](/iris/17-procedural-objects) with the mode `CENTER_HEIGHT` is looked at part by part, and at least one block of water stays over its highest block, up to three over a tall part. A house of a sunken town or the stern of a broken ship that would reach out of the water, lie buried in a slope or hang over an edge is left out, and nothing is placed where that would be more than half of the object. A placement with `separation` then draws again, up to eight times, so a shallow spot gets one of the lower variants. Turn on `forcePlace` for what stands out of the water on purpose. Structure placements invert this flag: `underwater: true` **allows** submerged starts, and `false` skips underwater columns. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement).
 
 `onwater: true` places on the fluid surface instead, for boats and docks, and only where the anchor column holds fluid; a dry anchor column is skipped.
 
@@ -606,7 +606,7 @@ Candidate blocks are shuffled, so which ones get marked varies per placement. `m
 
 | Mode | In-world result |
 |---|---|
-| `CENTER_HEIGHT` | One height sample under the middle carries the whole object, cheap and correct on flat ground. Recipe objects rest on the ground under their own feet |
+| `CENTER_HEIGHT` | One height sample under the middle carries the whole object, cheap and correct on flat ground. Procedural objects rest on the ground under their own feet |
 | `MAX_HEIGHT` / `FAST_MAX_HEIGHT` | Nothing gets buried, but the object hangs off the downhill side of cliffs |
 | `MIN_HEIGHT` / `FAST_MIN_HEIGHT` | Nothing overhangs, but slopes swallow the uphill side |
 | `PAINT` | Follows a connected nearby surface, allowing up to four blocks of height change per step and clipping columns beyond cliffs |

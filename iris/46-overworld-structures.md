@@ -364,7 +364,7 @@ A monastery has a chapel, a dining hall, dormitories, a library and a barn aroun
 
 Tall, narrow houses stand straight or lean out over the street. The steep roofs can bend even where the walls are straight. Between them stand spiral trees, lantern posts, pumpkin fields and iron fences. The walls are grey, purple, green or striped in black and white.
 
-In `procedural/buildings/crooked/`, open `big-house.json`, `tall-house.json` or `haunted-house.json`. Iris draws the footprint, floors and roof for each variant and fits rooms from `snippet/procedural-room/crooked/` inside. Change the [wall lean, roof and furniture in Studio](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture) or set the [params in the recipe](/iris/17c-procedural-buildings#crooked-and-curved-walls).
+In `procedural/buildings/crooked/`, open `big-house.json`, `tall-house.json` or `haunted-house.json`. Iris draws the footprint, floors and roof for each variant and fits rooms from `snippet/procedural-room/crooked/` inside. Change the [wall lean, roof and furniture in Studio](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture) or set the [params in the object](/iris/17c-procedural-buildings#crooked-and-curved-walls).
 
 ![A crooked town with a clock tower and a crooked castle with a moat](https://media.volmitsoftware.com/iris-assets/structures/crooked.webp)
 
@@ -723,7 +723,7 @@ The end portal of a buried keep lacks most of its eyes. Fill the frames with eye
 
 Wrecks, ruins and palaces under the sea are [procedural objects](/iris/17-procedural-objects) that sea biomes place themselves, so `goto` and `place` do not know them.
 
-| Recipe | What lies there | Where |
+| Procedural object | What lies there | Where |
 |--------|-----------------|-------|
 | `procedural/shipwrecks/sunken-cog`, `sunken-galleon`, `sunken-whaler` | Wrecks on their side, stern up or with a broken bow, with holds and cabins to swim through | The seas of the mild regions, and two of the three in the warm or the cold ones |
 | `procedural/shipwrecks/sunken-junk` | A sunken junk | Warm seas |

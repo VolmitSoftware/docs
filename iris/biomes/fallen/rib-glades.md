@@ -75,9 +75,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Trees, Overworld | `procedural/trees/temperate/forest-oak`, `procedural/trees/temperate/field-oak`, `procedural/trees/temperate/young-clump-birch`; `procedural/trees/swamp/young-wayward-oak`; `procedural/fallen/trees/crooked-sapling` |
 | Trees, Underworld | `procedural/trees/temperate/young-clump-birch`; `procedural/trees/swamp/young-wayward-oak` |

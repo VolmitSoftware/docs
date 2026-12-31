@@ -2,15 +2,15 @@
 title: "Settings: Caves"
 description: "A cave design: tunnels, caverns, or a cave made of noise"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A cave file describes one kind of cave. Dimensions, regions and biomes name it in their list of caves, so the same design can be used in several places. In Studio you change it under **Pack → Caves**, see [Caves](/iris/studio/62-cave-explorer).
+A cave file describes one kind of cave. Dimensions, regions and biomes name it in their list of caves, so the same design can be used in several places. In Studio you change it under **Caves**, see [Caves](/iris/studio/62-cave-explorer).
 
-Studio shows it in [Caves](/iris/studio/62-cave-explorer) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Caves and carving](/iris/15-caves-carving).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Caves and carving](/iris/15-caves-carving).
 
 ## Example {#example}
 

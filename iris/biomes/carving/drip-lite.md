@@ -72,9 +72,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/drip-lite`, `carving/drip-lite-child` | Rocks | `procedural/rocks/cavern/dripstone-rubble`, `procedural/rocks/cavern/dripstone-slab`, `procedural/rocks/cavern/dripstone-spikes` |
 

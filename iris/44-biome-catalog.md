@@ -15,7 +15,7 @@ Use this atlas to choose and configure biomes in the built-in Overworld and Unde
 
 The [Biome Gallery](/iris/biomes/gallery) shows every biome of both packs on one page. Jump to a family: [Carving](/iris/biomes/gallery#carving) (110), [Estranged](/iris/biomes/gallery#estranged) (16), [Fallen Lands](/iris/biomes/gallery#fallen-lands) (11), [Frozen](/iris/biomes/gallery#frozen) (26), [Hot](/iris/biomes/gallery#hot) (11), [Magnetics](/iris/biomes/gallery#magnetics) (7), [Mesa](/iris/biomes/gallery#mesa) (13), [Mountain](/iris/biomes/gallery#mountain) (14), [Mushroom](/iris/biomes/gallery#mushroom) (10), [Ocean](/iris/biomes/gallery#ocean) (6), [Prismatics](/iris/biomes/gallery#prismatics) (18), [Savanna](/iris/biomes/gallery#savanna) (7), [Swamp](/iris/biomes/gallery#swamp) (19), [Temperate](/iris/biomes/gallery#temperate) (43), [Terralost](/iris/biomes/gallery#terralost) (5), [Tropical](/iris/biomes/gallery#tropical) (25), [Tundra](/iris/biomes/gallery#tundra) (26), [Vanilla](/iris/biomes/gallery#vanilla) (19).
 
-Both packs use [named procedural recipes](/iris/17-procedural-objects) for trees, rocks, undergrowth, fungi, reefs, crystals, remains and terrain formations. Follow a placement’s `place` key to the matching JSON file inside that pack. Both packs use the same keys, and Underworld builds them of Nether materials. [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) lists the trees of every biome. The hanging roots in Crystalized Overgrown and its child still size themselves to the local cave opening.
+Both packs use [named procedural objects](/iris/17-procedural-objects) for trees, rocks, undergrowth, fungi, reefs, crystals, remains and terrain formations. Follow a placement’s `place` key to the matching JSON file inside that pack. Both packs use the same keys, and Underworld builds them of Nether materials. [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) lists the trees of every biome. The hanging roots in Crystalized Overgrown and its child still size themselves to the local cave opening.
 
 For biome configuration, see [13 - Biomes](/iris/13-biomes). To edit the built-in pack, see [27 - Configuring Overworld](/iris/27-example-configuring-overworld). The [terrain shaping reference](/iris/biomes/terrain-shaping) compares the shared 3D terrain profiles.
 
@@ -82,7 +82,7 @@ Overworld wildlife and hostile mobs follow each biome's native derivative spawn 
 
 [The Fallen Lands](/iris/biomes/fallen) are green ridges, karst, hills, woods and a mire, in which a few hands up to 125 blocks high stand. Single fingers and the bones of something as large lie between them.
 
-Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) range from giant baobabs on [buttress roots](/iris/17b-procedural-trees#roots) to stiltroots standing in shallow water. Their recipes are in `procedural/trees/estranged/` of each pack. Both packs use the same shapes in different blocks.
+Procedural trees in the [Estranged woodlands](/iris/biomes/estranged) range from giant baobabs on [buttress roots](/iris/17b-procedural-trees#roots) to stiltroots standing in shallow water. Their procedural objects are in `procedural/trees/estranged/` of each pack. Both packs use the same shapes in different blocks.
 
 ## Read the atlas
 

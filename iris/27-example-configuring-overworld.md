@@ -43,7 +43,7 @@ overworld/
 Make the fork in [Iris Studio](/iris/studio), in the browser or in the desktop app:
 
 1. Pack the folder `packs/overworld/` of your server into a ZIP file. In Studio, click **Open ZIP** on the start page and choose the file. Studio works on a copy, so the pack on the server stays as it is.
-2. Open **Pack** and click **Dimension**. Click **Manage resource**, the three dots at the top right, type `my-overworld` into **Name** and click **Rename**. The file of the dimension is now `dimensions/my-overworld.json`.
+2. Click **Dimension** in the list on the left. Click the three dots at the top right, choose **Rename**, type `my-overworld` and click **Rename**. The file of the dimension is now `dimensions/my-overworld.json`.
 3. Click **Export dimension** at the bottom right, then **Save ZIP**. The ZIP holds a folder with the name of the dimension.
 4. Stop the server, unpack the ZIP into the packs root and start the server again. The dimension has to be at `packs/my-overworld/dimensions/my-overworld.json`.
 
@@ -176,7 +176,7 @@ Do not invent region or biome keys. List the directories under `regions/` and `b
 - `derivative` and `vanillaDerivative` are both `minecraft:plains`
 - `generators` is `[{ "generator": "plain", "min": 7, "max": 23 }]`: 7 to 23 blocks above sea level
 - `layers` is one block of grass over two blocks of dirt, then mixed bands of coarse dirt and stone. The dimension rock palette fills below
-- `proceduralObjects.recipes` places [recipes](/iris/17-procedural-objects) such as `procedural/trees/temperate/field-oak` and `procedural/rocks/meadow/boulder-nest`, and rarely a tent camp or a broken cart
+- `proceduralObjects.recipes` places [procedural objects](/iris/17-procedural-objects) such as `procedural/trees/temperate/field-oak` and `procedural/rocks/meadow/boulder-nest`, and rarely a tent camp or a broken cart
 - `decorators` scatter grass and meadow flowers and add the shared snippets `snippet/decorator/plants/leaf-litter-veins-c0-25` and `snippet/decorator/shrubs/bush`. Grass and flowers use a `SIMPLEX` style, so they stand thicker in some places than in others. The `patchFill` of the grass is `0.45` and that of the flowers `0.25`, which makes the groups of flowers looser
 
 `generators/plain.json` is the height source both that biome and your meadow use: a `PLATEAU` layer at zoom 3 with a trace of `SIMPLEX` on top, behind a `ROUND` interpolator at horizontal scale 52.

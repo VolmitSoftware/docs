@@ -52,7 +52,7 @@ Note `hills/rolling`. Subfolders are yours to organize however you like. They be
 | `structures/ruins/keep.json` | `structures/` | `ruins/keep` |
 | `snippet/style/soft.json` | (snippets, see below) | `snippet/style/soft` |
 
-There is no namespace and no type prefix. [Object recipes](/iris/17-procedural-objects) are the one exception: placements name them with their folder, as in `procedural/trees/hill-oak`. You never write `biomes/plains` or `iris:plains`. The field you fill in already knows it wants a biome, so it searches `biomes/` for you. Cross-references everywhere (region biome lists, object placements, spawner entity ids, structure placements) use exactly these keys.
+There is no namespace and no type prefix. [Procedural objects](/iris/17-procedural-objects) are the one exception: placements name them with their folder, as in `procedural/trees/hill-oak`. You never write `biomes/plains` or `iris:plains`. The field you fill in already knows it wants a biome, so it searches `biomes/` for you. Cross-references everywhere (region biome lists, object placements, spawner entity ids, structure placements) use exactly these keys.
 
 ### Filenames
 
@@ -82,7 +82,7 @@ A resource must be referenced by the selected dimension, directly or through its
 
 ## Snippets
 
-A snippet is a JSON fragment you write once and reference from many places. Fields that support snippets accept an inline object or a string pointing at a snippet file. Iris Studio offers [**Extract snippet**](/iris/studio/41-edit-settings#snippets) at those fields.
+A snippet is a JSON fragment you write once and reference from many places. Fields that support snippets accept an inline object or a string pointing at a snippet file. Iris Studio offers [**Make shared setting**](/iris/studio/41-edit-settings#shared-settings) at those fields.
 
 ```json
 "style": "snippet/style/soft-hills"
@@ -142,7 +142,7 @@ Use these folders and file extensions for pack resources.
 | `caves/` | `.json` | [Named noise profiles, tunnels, chambers and pillars](/iris/15-caves-carving) |
 | `generators/` | `.json` | Reusable noise/height math that biomes point at. Edit here to change terrain shape across many biomes at once |
 | `objects/` | `.iob` | Binary block models saved from the wand or imported from schematics. Referenced by placements, never edited as text |
-| `procedural/` | `.json` | [Named object recipes](/iris/17-procedural-objects) for trees, rocks, buildings and other shapes |
+| `procedural/` | `.json` | [Procedural objects](/iris/17-procedural-objects) for trees, rocks, buildings and other shapes |
 | `doors/` | `.json` | [Doorways of saved objects](/iris/21c-generated-structures#object-doors). Each file has the key of its object: `doors/keep/hall.json` for `objects/keep/hall.iob` |
 | `structures/` | `.json` | [Towns, compounds, sites, dungeons and assemblies](/iris/18-structures-overview#iris-structures) |
 | `entities/` | `.json` | Entity definitions with equipment, attributes, and custom data, used by spawners and markers |
@@ -182,7 +182,7 @@ For orientation when reading `packs/overworld/`:
 | `caves/**` | Reusable profiles under `noise/` and geometry under `shapes/` |
 | `generators/**` | Shared terrain generators |
 | `objects/**` | `.iob` trees, structures and clutter |
-| `procedural/**` | Recipes for trees, buildings, ruins, rocks, crystals, coral and fungi |
+| `procedural/**` | Procedural objects for trees, buildings, ruins, rocks, crystals, coral and fungi |
 | `structures/generated/**` | [Generated structures](/iris/46-overworld-structures): camps, towns, castles, crypts, dungeons and ruins |
 | `loot/**` | Container loot tables |
 | `expressions/**` | Math expressions used by cave wall palettes |

@@ -2,29 +2,28 @@
 title: "Iris Studio: Change settings"
 description: "How the settings list works and how to use every kind of control in it"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, settings, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-Everything in your dimension is a setting: how high the hills are, which block the ground is made of, how rare a biome is. Everything in **Pack** shows its settings in the same list, on its tab **Settings**, so once you know this page you can change any of them. You cannot break anything for good. **Undo** takes back every change.
+Everything in your dimension is a setting: how high the hills are, which block the ground is made of, how rare a biome is. Everything in your pack shows its settings in the same list, on its tab **Settings**, so once you know this page you can change any of them. You cannot break anything for good. **Undo** takes back every change.
 
-To follow along, open the project from [Your first dimension](/iris/studio/10-first-dimension), open **Pack → Biomes → Meadows** and click the tab **Settings**.
+To follow along, open the project from [Your first dimension](/iris/studio/10-first-dimension), click **Biomes** in the tree, then **Meadows**, and open the tab **Settings**.
 
 ## Read the list
 
-![The settings of a biome with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/form.webp)
+![The settings of a biome with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/form.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Find a setting** | Shortens the list to names that contain your text |
+| 1 | **Find a setting** | Shows only the settings whose name contains your text, also those [deep inside](#find-a-setting-that-sits-inside-others) others |
 | 2 | **All** and **Set** | **All** shows every setting a biome can have, **Set** only those that this one has. The numbers count them |
-| 3 | **Search nested** | Finds settings [deep inside](#find-a-setting-that-sits-inside-others) others |
-| 4 | **Add property** | Adds a setting that is not in the file yet |
-| 5 | The name | Click it to see [more about the setting](#see-more-about-a-setting) on the right |
-| 6 | The value | Click it to change it |
-| 7 | The cross | Takes the setting out of the file, so Iris uses the [default](#defaults) |
+| 3 | **Add property** | Adds a setting that is not in the file yet |
+| 4 | The name | Click it to see [more about the setting](#see-more-about-a-setting) on the right. For a list, a choice, a color or a switch it does the same as a click on the value |
+| 5 | The value | Click it to change it |
+| 6 | The cross | Takes the setting out of the file, so Iris uses the [default](#defaults) |
 
 The names are written as they are in the file: `landChance` is the chance of land. Rest the pointer on a line and a short text explains the setting, says what kind of value it takes and names its default. For the whole story of a setting, see the [settings reference](/iris/studio/80-settings).
 
@@ -91,7 +90,7 @@ Many numbers also have a slider. Click the name of the setting, and the slider a
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/slider-editor.webm" aria-label="Lowering landChance with the slider while two small maps show the difference, then applying it" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Dimension** and click **Settings**.
+1. Click **Dimension** in the tree and open **Settings**.
 2. Click the name `landChance`. It sets how much of your world is land.
 3. Drag the slider to the left. **Current** shows your world as it is, **Preview** as it would be.
 4. Click **Apply value** to use the number, or **Discard** to leave everything as it was.
@@ -181,7 +180,7 @@ A small arrow before a name means that more settings are inside. Click the name 
 | 2 | A setting inside | Works like any other |
 | 3 | A setting inside that is not set | **Add** writes it into the file |
 
-The line at the top shows where you are, for example **Layers 1 › Palette**, the palette of the first layer. **Add property** or **Add item** always adds at this place. The arrow in front goes up one level, and **Root** goes back to the start.
+The line at the top shows where you are, for example **Layers 1 › Palette**, the palette of the first layer. **Add property** or **Add item** always adds at this place. The arrow in front goes up one level, and **Root** closes everything and goes back to the start.
 
 ### Another file
 
@@ -197,7 +196,7 @@ A range has a smallest and a largest value, such as the height of your world. In
 
 ### Expression
 
-An expression is a formula that gives a number for each place in the world. Expressions are under **Pack → Noise designs**. The tab **Design** shows the formula as boxes with lines between them, and the picture it makes.
+An expression is a formula that gives a number for each place in the world. In the tree they are under **Noise designs**. The tab **Design** shows the formula as boxes with lines between them, and the picture it makes.
 
 ![Two noises and a blend as boxes, with the land they make](https://media.volmitsoftware.com/iris-assets/studio/workspace/control-expression.webp)
 
@@ -205,7 +204,7 @@ The same design stands as text under **Formula** on the right. Change a box and 
 
 ### Number that changes: curves
 
-The recipes for trees, rocks and buildings have numbers that do not have to be the same everywhere. A pencil next to such a number opens **Edit**. At the top you choose the form:
+Procedural trees, rocks and buildings have numbers that do not have to be the same everywhere. A pencil next to such a number opens a panel for it. At the top you choose the form:
 
 | Form | What it does | Example |
 |---|---|---|
@@ -233,7 +232,7 @@ The graph runs from the start (0, left) to the end (1, right). For a trunk that 
 
 ## See more about a setting
 
-Click the name of a setting, or its sliders button, and the right side shows its details. Depending on the setting you find there:
+Click the name of a setting, or its sliders button, and the lower part of the right side shows its details. Depending on the setting you find there:
 
 | Name | What it does |
 |---|---|
@@ -243,59 +242,59 @@ Click the name of a setting, or its sliders button, and the right side shows its
 | **Range**, **Minimum entries** | The limits |
 | **Open** and a name | Opens the entry the value points at |
 | **Edit build limits** | Changes the height of the world, its logical height and the sea level together, so that they fit. For a dimension |
-| **Extract snippet**, **Inline copy** | See [Snippets](#snippets) |
-| **Select variant** | Picks one of the shapes that a recipe makes |
+| **Make shared setting**, **Inline copy** | See [Shared settings](#shared-settings) |
+| **Select variant** | Picks one of the shapes that a procedural object makes |
 
 In a narrow window the details open as a panel of their own, **Setting details**.
 
 ## Find a setting that sits inside others
 
-**Find a setting** looks at the level you see. **Search nested** looks at everything in the file.
+**Find a setting** looks at everything in the file. The settings of the level you see come first. Below them, **Other levels** has the rest.
 
 <div class="studio-demo">
 <p><strong>Find a setting deep inside a file</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/nested-editor.webm" aria-label="Searching a biome for the word chance and jumping to one of the results" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Search nested**, or press `Ctrl` + `F` (on a Mac `Command` + `F`).
+1. Click **Find a setting**, or press `Ctrl` + `F` (on a Mac `Command` + `F`).
 2. Type `chance`.
-3. Click **Set only** to leave out what the file does not mention.
-4. Click a line. Studio goes to the setting and marks it.
+3. Click **Set** to leave out what the file does not mention.
+4. Click a line under **Other levels**. Studio goes to the setting and marks it.
 
-With **All keys** the list also has settings that are not in the file. **Locate** shows you where to add one. **Add path** creates the setting together with everything around it that is missing. One **Undo** removes all of it.
+With **All** the list also has settings that are not in the file. An arrow in front of a line leads to the place where you can add one. A plus in front of it creates the setting together with everything around it that is missing. One **Undo** removes all of it.
 
 ## Another form for the same setting
 
 Some settings accept more than one kind of value. The entry of a region can be the name of a biome, or a name together with a weight. The button with two arrows in a circle opens **Value format**, where you choose. Studio keeps what fits and fills in the rest.
 
-## Snippets
+## Shared settings
 
-A snippet is a part of a file that got its own file, so that several files can share it. If ten biomes point at the same grass snippet, you change the grass once and all ten follow.
+A shared setting is a part of a file that got its own file, so that several files can use it. If ten biomes point at the same grass, you change the grass once and all ten follow. In the pack these files are in the folder `snippet`.
 
 <div class="studio-demo">
-<p><strong>Turn a layer into a snippet</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/snippet-editor.webm" aria-label="Moving a ground layer of a biome into a snippet file" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>Turn a layer into a shared setting</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/snippet-editor.webm" aria-label="Moving a ground layer of a biome into a shared setting" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Open the list `layers` and click the sliders of **Item 1**.
-2. Click **Extract snippet** on the right.
+2. Click **Make shared setting** on the right.
 3. Type `Amber grass` into **Name**. **Start with** says **Current settings**, which is the layer you clicked.
-4. Click **Create**. The entry shows the name of the snippet.
-5. In another biome, click the two arrows in a circle at a layer, choose **Snippet** and pick **Amber grass**.
+4. Click **Create**. The entry shows the name of the shared setting.
+5. In another biome, click the two arrows in a circle at a layer, choose **Shared setting** and pick **Amber grass**.
 
-All snippets are under **Pack → Shared settings**.
+The tree lists all of them under **Shared settings**.
 
-**Inline copy** does the opposite. It copies the content of the snippet back into this file. From then on the snippet and this file go their own ways. Use it when one biome should be different from the rest.
+**Inline copy** does the opposite. It copies the content of the shared setting back into this file. From then on the two go their own ways. Use it when one biome should be different from the rest.
 
 ## Preview next to the settings
 
-The small picture on the right belongs to the file you edit and changes with it. A biome shows a piece of land, a dimension a map, a palette its blocks. The buttons above it choose what you see, such as the layers of the ground, the height, the rivers or the land in 3D. Studio draws the picture quickly and leaves some things out. The [3D world](/iris/studio/51-world-3d) shows how the whole piece of land comes out.
+The small picture at the top right belongs to the entry you edit and changes with it. A biome shows a piece of land, a dimension a map, a palette its blocks. The buttons above it choose what you see, such as the layers of the ground, the height, the rivers or the land in 3D. Studio draws the picture quickly and leaves some things out. The [3D world](/iris/studio/51-world-3d) shows how the whole piece of land comes out.
 
 ## Design
 
-**Design** next to **Settings** is a second way to change the same entry, and for most work the better one. It is made for the kind: a biome has the tabs **Geography**, **Materials** and **Water**, a recipe shows its parts, a terrain shape its layers of noise, a castle its walls and towers. The picture beside it follows every change. The names are written as words there, **Land chance** in place of `landChance`. The pages under [Pack](/iris/studio#editors-in-pack) explain each of these editors.
+**Design** next to **Settings** is a second way to change the same entry, and for most work the better one. It is made for the kind: a biome has the tabs **Geography**, **Materials** and **Water**, a procedural object shows its parts, a terrain shape its layers of noise, a castle its walls and towers. The picture beside it follows every change. The names are written as words there, **Land chance** in place of `landChance`. The [other pages of this guide](/iris/studio) explain each of these editors.
 
-![The Design section of a building recipe](https://media.volmitsoftware.com/iris-assets/studio/workspace/design-form.webp)
+![The settings of a building on the tab Design](https://media.volmitsoftware.com/iris-assets/studio/workspace/design-form.webp)
 
 The controls work as described above, with a few differences:
 

@@ -90,9 +90,9 @@ In Overworld, `carving/standard-deepdark`, `carving/city-basin`, `carving/city-b
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/standard-deepdark`, `carving/standard-deepdark-child` | Rocks | `procedural/rocks/cavern/deepslate-rubble`, `procedural/rocks/cavern/deepslate-slab`, `procedural/rocks/cavern/deepslate-spikes` |
 | `carving/city-basin`, `carving/city-basin-child` | Rocks | `procedural/rocks/cavern/deepslate-rubble`, `procedural/rocks/cavern/deepslate-slab` |

@@ -47,9 +47,9 @@ Hands of stone do not burn. The wooden hands of the Knuckle Wood do, like every 
 
 ## Single pieces
 
-The single fingers, the bones and everything in the caves are [recipes](/iris/17-procedural-objects) under `procedural/fallen/` that the biomes place. The chance counts per chunk for the whole group that a biome places together, before the distance to the next piece is checked.
+The single fingers, the bones and everything in the caves are [procedural objects](/iris/17-procedural-objects) under `procedural/fallen/` that the biomes place. The chance counts per chunk for the whole group that a biome places together, before the distance to the next piece is checked.
 
-| Recipes | What they are | Where | Chance |
+| Objects | What they are | Where | Chance |
 |---|---|---|---|
 | `ridge/lone-finger`, `karst/lone-finger`, `wood/lone-finger` | A finger that broke off, upright or leaning, about 15 to 30 blocks high | Clutching Ridges, Finger Karst, Unmet Hills, Knuckle Wood | 0.7 to 1.4%, 64 to 96 blocks apart |
 | `ridge/knuckles`, `wood/knuckles` | A fist, sunk in to the knuckles | Clutching Ridges, Unmet Hills, Knuckle Wood | In the same group as the finger |

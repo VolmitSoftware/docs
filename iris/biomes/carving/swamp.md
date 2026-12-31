@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-Sunless oaks grow on the dry ground among fungus stumps, moss pillows and mossy rubble. The recipes ask for enough headroom, so the oaks keep to the higher parts of the cave.
+Sunless oaks grow on the dry ground among fungus stumps, moss pillows and mossy rubble. They ask for enough headroom, so the oaks keep to the higher parts of the cave.
 
 | Overworld | Underworld |
 |---|---|
@@ -79,9 +79,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/swamp`, `carving/swamp-child` | Undergrowth | `procedural/undergrowth/cave/sunless-oak`, `procedural/undergrowth/cave/fungus-stump`, `procedural/undergrowth/cave/moss-pillows` |
 |  | Rocks | `procedural/rocks/cavern/moss-rubble`, `procedural/rocks/cavern/moss-slab` |

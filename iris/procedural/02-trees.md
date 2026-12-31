@@ -9,9 +9,9 @@ dateCreated: 2026-12-27T00:00:00.000Z
 ---
 In this guide you grow an old oak with crooked limbs, roots and hanging vines. Then you change the same steps into a fir, a leaning willow and a dead tree.
 
-![Four old oaks from one recipe, each with its own trunk and crown](https://media.volmitsoftware.com/iris-assets/procedural/guide/02-oaks.webp)
+![Four old oaks from one procedural object, each with its own trunk and crown](https://media.volmitsoftware.com/iris-assets/procedural/guide/02-oaks.webp)
 
-You need to know what a part, a role and a range are. [Your First Recipe](/iris/procedural/01-first-recipe) explains them.
+You need to know what a part, a role and a range are. [Your First Procedural Object](/iris/procedural/01-first-object) explains them.
 
 ## Grow the trunk
 
@@ -141,7 +141,7 @@ The vines hang 1 to 4 blocks down from the edge of the crown. The moss lies on t
 
 ## Decide what happens to the leaves
 
-Minecraft removes leaves that are too far from wood. You don't have to plan for that, because Iris marks every leaf of a recipe for you. Leaves up to 6 blocks from wood behave as on any other tree: they stay as long as the wood stands and fall after somebody cuts it. Leaves farther out never fall.
+Minecraft removes leaves that are too far from wood. You don't have to plan for that, because Iris marks every leaf of a procedural object for you. Leaves up to 6 blocks from wood behave as on any other tree: they stay as long as the wood stands and fall after somebody cuts it. Leaves farther out never fall.
 
 If no leaf should ever fall, add `"leafDecay": false` beside `variants`.
 
@@ -206,7 +206,7 @@ Save this as `procedural/trees/wayside-oak.json`.
 }
 ```
 
-In a biome it needs an entry like the one for the [stump](/iris/procedural/01-first-recipe#put-it-into-a-biome). A `density` of 3 to 5 with a `chance` of 1 makes a forest.
+In a biome it needs an entry like the one for the [stump](/iris/procedural/01-first-object#put-it-into-a-biome). A `density` of 3 to 5 with a `chance` of 1 makes a forest.
 
 ## Turn it into a fir
 
@@ -386,12 +386,12 @@ Players can cut down a whole tree at once when it has a `rootRole` and [tree fel
 
 ## In Iris Studio
 
-1. Open **Pack → Trees**, click **New tree**, the plus at the top of the list, and choose a template under **Start with**: **Branching oak**, **Tall spruce** or **Willow** are close to the trees above.
-2. The **Hierarchy** lists the parts. Click the trunk or the colony and change its numbers beside the preview. A **Colony** gets its leaves with **Add child → Limb tips**.
+1. Click the plus beside **Trees** and pick a template under **Start with**. **Branching oak**, **Tall spruce** and **Willow** are close to the trees above.
+2. The tab **Parts** lists the parts. Click the trunk or the colony and change its numbers beside the preview. A **Colony** gets its leaves with **Add child → Limb tips**.
 3. **Taper** and the length of branches are curves: click the pencil and drag the points under **Keyframes**.
 4. **Root role** and **Canopy role** are on the **Variants** tab, below the buttons.
 
-[Recipes](/iris/studio/56-procedural#colony) shows every setting of a colony as a picture.
+[Procedural objects](/iris/studio/56-procedural#colony) shows every setting of a colony as a picture.
 
 ## Next
 

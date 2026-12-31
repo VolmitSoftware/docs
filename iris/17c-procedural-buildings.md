@@ -1,17 +1,17 @@
 ---
 title: "Procedural Buildings"
-description: "Write recipes for houses and towers with rooms, furniture, roofs, themes and decay"
+description: "Write procedural objects for houses and towers with rooms, furniture, roofs, themes and decay"
 published: true
 date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-23T06:00:00.000Z
 ---
-The `building` part makes a whole house or tower: walls, floors, stairs, rooms, windows, doors, a roof and furniture. You give it a size and lists of roofs, windows, doors and rooms to choose from, and every variant is a building of its own. The rest of the file is an ordinary [recipe](/iris/17-procedural-objects).
+The `building` part makes a whole house or tower: walls, floors, stairs, rooms, windows, doors, a roof and furniture. You give it a size and lists of roofs, windows, doors and rooms to choose from, and every variant is a building of its own. The rest of the file is an ordinary [procedural object](/iris/17-procedural-objects).
 
 ![The same two-storey cottage in oak, in spruce and in sandstone](/iris-assets/procedural/building-themes.png)
 
-[Make a House](/iris/procedural/04-houses) builds one step by step. You can also build a house with a live preview in Iris Studio. [Make a house](/iris/studio/63b-generated-structures#make-a-house) shows the steps, from a template to rooms, furniture and themes of your own. The settings list for [recipe buildings](/iris/studio/settings/procedural-buildings) has every key with its default and its limits.
+[Make a House](/iris/procedural/04-houses) builds one step by step. You can also build a house with a live preview in Iris Studio. [Make a house](/iris/studio/63b-generated-structures#make-a-house) shows the steps, from a template to rooms, furniture and themes of your own. The settings list for [procedural buildings](/iris/studio/settings/procedural-buildings) has every key with its default and its limits.
 
 ## Build a cottage
 
@@ -364,7 +364,7 @@ This house has a round door in a ring of stone, and no two windows need to be al
 }
 ```
 
-Flowers and ivy from the `decorations` of the recipe stay outside: those with `at` set to `GROUND` or `SIDE` never grow in the rooms.
+Flowers and ivy from the `decorations` of the object stay outside: those with `at` set to `GROUND` or `SIDE` never grow in the rooms.
 
 ## Roofs
 
@@ -538,7 +538,7 @@ The `blocks` of a piece work as in the [blocks part](/iris/17-procedural-objects
 
 Furniture never blocks a door, the stairs or the only way through a room. A piece that finds no free spot is left out.
 
-A param can pick between pieces. This forge has one of three workstations. The recipe that uses it declares the param `smith`: `{"name": "smith", "whole": true, "value": [1, 3]}`.
+A param can pick between pieces. This forge has one of three workstations. The object that uses it declares the param `smith`: `{"name": "smith", "whole": true, "value": [1, 3]}`.
 
 ```json
 {
@@ -670,7 +670,7 @@ A drawing can be a file of its own. Save the object with `legend` and `layers` a
 }
 ```
 
-`mirror` works for a `building` and the other built parts too, see [How a recipe grows](/iris/17-procedural-objects#how-a-recipe-grows). Stairs, doors and beds follow.
+`mirror` works for a `building` and the other built parts too, see [How a procedural object grows](/iris/17-procedural-objects#how-a-procedural-object-grows). Stairs, doors and beds follow.
 
 ## Materials of a building
 
@@ -704,7 +704,7 @@ Name full blocks such as `minecraft:oak_planks`. The stairs, slabs, fences and d
 
 ## Themes
 
-A theme swaps the materials of a building in one go, as in the picture at the top. The recipe's `themes` are the looks it may have on its own, one drawn per variant. A [structure layout](/iris/21c-generated-structures) brings its own themes, which replace those of every building in it, so a village is all of one kind.
+A theme swaps the materials of a building in one go, as in the picture at the top. The object's `themes` are the looks it may have on its own, one drawn per variant. A [structure layout](/iris/21c-generated-structures) brings its own themes, which replace those of every building in it, so a village is all of one kind.
 
 This is the spruce theme of the picture, `snippet/procedural-theme/village/spruce.json`:
 
@@ -729,11 +729,11 @@ This is the spruce theme of the picture, `snippet/procedural-theme/village/spruc
 | `name` | none | A name for conditions |
 | `weight` | `1` | How often it is drawn compared to the others |
 | `materials` | required | One [material](/iris/17-procedural-objects#materials) per role |
-| `params` | none | Values for params of the recipe. Params the recipe doesn't have are ignored |
+| `params` | none | Values for params of the object. Params the object doesn't have are ignored |
 
-A theme's material replaces the recipe's material of the same role. Roles that the theme leaves out keep the recipe's own blocks. A theme may also hold roles that only some recipes use, such as `masonry` above.
+A theme's material replaces the object's material of the same role. Roles that the theme leaves out keep the object's own blocks. A theme may also hold roles that only some procedural objects use, such as `masonry` above.
 
-To use another role of the theme, set `takes` on the recipe's material. This watchtower has walls of the theme's `masonry`, so it stays a stone tower between timber houses. Save it as `procedural/buildings/watchtower.json`.
+To use another role of the theme, set `takes` on the object's material. This watchtower has walls of the theme's `masonry`, so it stays a stone tower between timber houses. Save it as `procedural/buildings/watchtower.json`.
 
 ```json
 {
@@ -767,7 +767,7 @@ To use another role of the theme, set `takes` on the recipe's material. This wat
 }
 ```
 
-On its own, or with a theme that has no `masonry`, the tower uses the blocks written in the recipe.
+On its own, or with a theme that has no `masonry`, the tower uses the blocks written in the object.
 
 A theme can also change the shape of a building through `params`. This desert theme sets a param named `flat`:
 
@@ -783,7 +783,7 @@ A theme can also change the shape of a building through `params`. This desert th
 }
 ```
 
-The recipe declares `flat` as 0 and has a roof for each value, so its houses get gable roofs and the ones of the desert flat roofs:
+The object declares `flat` as 0 and has a roof for each value, so its houses get gable roofs and the ones of the desert flat roofs:
 
 ```json
 {

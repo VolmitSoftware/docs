@@ -1,14 +1,14 @@
 ---
-title: "Settings: Parts of a recipe"
-description: "Stems, branches, blobs, materials and the other parts of a recipe"
+title: "Settings: Parts of a procedural object"
+description: "Stems, branches, blobs, materials and the other parts of a procedural object"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-parts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A [recipe](/iris/studio/settings/procedural) is made of parts, and each part has one shape: a stem, a blob, branches and so on. Here are all of these shapes, and the materials, themes and decorations that go with them.
+A [procedural object](/iris/studio/settings/procedural) is made of parts, and each part has one shape: a stem, a blob, branches and so on. Here are all of these shapes, and the materials, themes and decorations that go with them.
 
 How it works in the world is on [Procedural Objects](/iris/17-procedural-objects).
 
@@ -16,7 +16,7 @@ How it works in the world is on [Procedural Objects](/iris/17-procedural-objects
 
 One piece of a procedural object. Set at most one shape, or choose between alternatives; children grow from this part.
 
-Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts of a recipe](/iris/studio/settings/procedural-parts).
+Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts of a procedural object](/iris/studio/settings/procedural-parts).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Used on the pages [Procedural objects](/iris/studio/settings/procedural), [Parts
 | **Pattern**<br>`pattern`{#proceduralpart-pattern} | How the density is spread over the blocks. | `RANDOM` or `PATCHES`, see [what they do](#values-partpattern) | `RANDOM` |
 | **Scale**<br>`scale`{#proceduralpart-scale} | The size of the patches in blocks for the `PATCHES` pattern. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 or more | `3` |
 | **Falloff**<br>`falloff`{#proceduralpart-falloff} | Thins the blocks toward the edge of the shape: 1 thins evenly, 2 keeps a dense core. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 or more | `0` |
-| **Joined**<br>`joined`{#proceduralpart-joined} | If true a block is added wherever a block of this part would meet another only at an edge or corner, so a thin leaning stem has no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects. If false its blocks may float, so checking the pack does not warn about them. Unset, it takes its parent's, and a part at the base takes the recipe's. | `true` or `false` | As the part it belongs to |
+| **Joined**<br>`joined`{#proceduralpart-joined} | If true a block is added wherever a block of this part would meet another only at an edge or corner, so a thin leaning stem has no gaps. Leaves, plants, chains and pointed dripstone stay as they are, and so do buildings and placed objects. If false its blocks may float, so checking the pack does not warn about them. Unset, it takes its parent's, and a part at the base takes that of the object. | `true` or `false` | As the part it belongs to |
 | **Stem**<br>`stem`{#proceduralpart-stem} | A line that grows from here: a trunk, branch, spire, stalk or shard. | [Stem](#partstem) | Not set |
 | **Blob**<br>`blob`{#proceduralpart-blob} | A rounded volume: a leaf crown, boulder, cap or coral head. | [Blob](#partblob) | Not set |
 | **Branches**<br>`branches`{#proceduralpart-branches} | Copies of a part grown out of this part's parent along its length. | [Branches](#partbranches) | Not set |
@@ -350,12 +350,12 @@ Used by [Part: Object](#proceduralpart-object).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Place**<br>`place`{#partobject-place} | The objects to choose from. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
-| **Inputs**<br>`inputs`{#partobject-inputs} | Set named params of the linked recipe for this instance. Unlisted params keep their own rolls. | List. Each entry: [linked recipe input](#instanceinput) | Empty |
+| **Place**<br>`place`{#partobject-place} | The objects to choose from. | List. Each entry: name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Inputs**<br>`inputs`{#partobject-inputs} | Set named params of the linked procedural object for this instance. Unlisted params keep their own rolls. | List. Each entry: [linked procedural object input](#instanceinput) | Empty |
 | **Facing**<br>`facing`{#partobject-facing} | The compass direction in degrees its front looks, to the nearest quarter turn. 0 is south, the way objects are drawn. Unset, away from the center of its cluster or branch, or as drawn. | [Number, range or curve](/iris/studio/settings/values#numbers), -360 to 360 | Outward |
 | **Mirror**<br>`mirror`{#partobject-mirror} | Whether it may be flipped left to right. | `NONE` or `RANDOM`, see [what they do](/iris/studio/settings/object-placement#values-objectmirror) | `NONE` |
 
-## Linked recipe input {#instanceinput}
+## Linked procedural object input {#instanceinput}
 
 One input of an embedded generator.
 
@@ -363,7 +363,7 @@ Used by [Object as a part: Inputs](#partobject-inputs).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Name**<br>`name`{#instanceinput-name} | Name declared by the linked recipe. | Text | **Required** |
+| **Name**<br>`name`{#instanceinput-name} | Name declared by the linked procedural object. | Text | **Required** |
 | **Value**<br>`value`{#instanceinput-value} | A number, range or reference to a parent param. | [Number, range or curve](/iris/studio/settings/values#numbers) | **Required.** Starts as `1` |
 
 ## Alternative {#proceduralchoice}
@@ -533,7 +533,7 @@ Used by [Procedural objects: Warps](/iris/studio/settings/procedural#warps).
 | **Pivot Z**<br>`pivotZ`{#proceduralwarp-pivotZ} | South position of the pivot in blocks. | Whole number, -256 to 256 | `0` |
 | **Mask**<br>`mask`{#proceduralwarp-mask} | Which blocks to change. Without a mask the whole object is selected. | [Select blocks for a modifier](#warpmask) | Not set |
 | **When**<br>`when`{#proceduralwarp-when} | Limit this operation to particular variants, themes or ages. | [Condition](#proceduralcondition) | Not set |
-| **Salt**<br>`salt`{#proceduralwarp-salt} | Changes the noise and range rolls for this stage without changing the recipe seed. | Whole number | `0` |
+| **Salt**<br>`salt`{#proceduralwarp-salt} | Changes the noise and range rolls for this stage without changing the seed of the object. | Whole number | `0` |
 
 ## Select blocks for a modifier {#warpmask}
 

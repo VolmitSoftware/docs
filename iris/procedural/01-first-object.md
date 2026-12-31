@@ -1,19 +1,19 @@
 ---
-title: "Your First Recipe"
-description: "Write a recipe for an old tree stump and learn how parts, ranges, variants and decorations work"
+title: "Your First Procedural Object"
+description: "Write a procedural object for an old tree stump and learn how parts, ranges, variants and decorations work"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
-A recipe is a file that describes a thing by its parts and leaves the numbers open. Iris grows a set of different objects from it. Here you write one for an old mossy stump, and every other guide in this section builds on the same ideas.
+A procedural object is a file that describes a thing by its parts and leaves the numbers open. Iris grows a set of different objects from it. Here you write one for an old mossy stump, and every other guide in this section builds on the same ideas.
 
-![Four mossy stumps from one recipe, wide and narrow, some with a young shoot on top](https://media.volmitsoftware.com/iris-assets/procedural/guide/01-stumps.webp)
+![Four mossy stumps from one procedural object, wide and narrow, some with a young shoot on top](https://media.volmitsoftware.com/iris-assets/procedural/guide/01-stumps.webp)
 
 ## Where the file goes
 
-Recipes are JSON files in the `procedural/` folder of a pack. On a server, packs are in `plugins/Iris/packs/`, and with Fabric, Forge or NeoForge in `config/irisworldgen/packs/`. If you have no pack yet, [create one](/iris/25-pack-management#create-a-pack).
+Procedural objects are JSON files in the `procedural/` folder of a pack. On a server, packs are in `plugins/Iris/packs/`, and with Fabric, Forge or NeoForge in `config/irisworldgen/packs/`. If you have no pack yet, [create one](/iris/25-pack-management#create-a-pack).
 
 You can write the file in a text editor or build it in [Iris Studio](/iris/studio), where you click and see the result at once. Studio writes the same file, so either way works, and you can change between them.
 
@@ -197,7 +197,7 @@ Save this as `procedural/stumps/mossy-stump.json`.
 
 ## Put it into a biome
 
-A recipe stands nowhere until a biome places it. Open the file of a biome in the `biomes/` folder and add this entry to its `objects` list. If the biome has no such list, add the whole block.
+A procedural object stands nowhere until a biome places it. Open the file of a biome in the `biomes/` folder and add this entry to its `objects` list. If the biome has no such list, add the whole block.
 
 ```json
 {
@@ -225,7 +225,7 @@ A studio world is a temporary world for trying out a pack. You need operator rig
    ```
 
 2. Look at a block of the ground and type `/iris object paste procedural/stumps/mossy-stump`. That puts the first variant there. `/iris object undo` takes it away again.
-3. Change a number in the recipe and save the file. Iris reads the pack again and updates the studio world.
+3. Change a number in the object and save the file. Iris reads the pack again and updates the studio world.
 4. Paste again, or fly to land that was not there before. Chunks that already exist stay as they are.
 5. `/iris studio close` deletes the world. Your pack stays.
 
@@ -242,18 +242,18 @@ A studio world is a temporary world for trying out a pack. You need operator rig
 
 ## In Iris Studio
 
-1. Open **Pack**, click **New**, the plus beside the search, and choose **Recipe**. Type a name, choose **Required fields only** under **Start with** and click **Create**.
-2. Click **Add root** and choose **Stem**. The pencil beside **Length** turns a number into a **Range**.
-3. **Add child** hangs another part onto the selected one. **Hierarchy** lists them all.
+1. In the list on the left, click the plus beside **Objects**. Type a name and click **Create**. The object starts empty.
+2. Click **Stem** among the kinds of parts. The pencil beside **Length** turns a number into a **Range**.
+3. **Add child** hangs another part onto the selected one, and **Add part** starts a new one beside it. **Parts** lists them all.
 4. The **Materials** tab has the roles, and **Decorations** at its end. The **Variants** tab has the number of variants and the seed.
 5. The small pictures below the preview show the variants after every change.
-6. **Placement → Place object** puts the recipe into a biome.
+6. **Place** above the preview puts the object into a biome.
 
-[Recipe editor](/iris/studio/55-object-designer) explains every button. If your pack is on a server, [pair Studio with it](/iris/studio/70-connect-server).
+[Procedural object editor](/iris/studio/55-object-designer) explains every button. If your pack is on a server, [pair Studio with it](/iris/studio/70-connect-server).
 
 ## Next
 
 - [Make a Tree *Trunk, limbs, leaves and roots, step by step*](/iris/procedural/02-trees)
-- [Make Rocks, Mushrooms and Logs *Four short recipes to copy and change*](/iris/procedural/03-rocks-and-plants)
+- [Make Rocks, Mushrooms and Logs *Four short procedural objects to copy and change*](/iris/procedural/03-rocks-and-plants)
 - [Procedural Objects *Every part and every setting*](/iris/17-procedural-objects)
 {.links-list}

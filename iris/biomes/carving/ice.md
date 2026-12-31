@@ -160,9 +160,9 @@ Where the table says Minecraft, the color of the derivative stays.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/ice`, `carving/ice/ice-forest` | Formations | `procedural/formations/carving/icicles` |
 |  | Crystals | `procedural/crystals/carving/shattered-ice` |

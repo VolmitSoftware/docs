@@ -73,9 +73,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `tundra/magic-forest` | Trees | `procedural/trees/magic/elder-tree`, `procedural/trees/magic/rope-tree`, `procedural/trees/magic/serpent-tree`, `procedural/trees/magic/rose-tree`, `procedural/trees/magic/young-rope-tree` |
 |  | Undergrowth | `procedural/undergrowth/magic/bowed-bush`, `procedural/undergrowth/magic/fallen-rope-tree` |

@@ -104,7 +104,7 @@ The answer has to be:
 Pack 'pine-coast' has 0 blocking errors and 0 warnings.
 ```
 
-When Iris finds something, each line below names one problem, for example a biome that is missing. Repair it in Studio under **Project issues** and save the ZIP again.
+When Iris finds something, each line below names one problem, for example a biome that is missing. Repair it in Studio under **Overview** and save the ZIP again.
 
 Iris also mentions that the pack `overworld` is not installed. That is the ready-made pack of Iris. You do not need it for your own dimension.
 
@@ -163,7 +163,7 @@ In the game you see the progress in a bar at the top of the screen. The console 
 
 ### Look around
 
-This is the land you know from the map in the browser. With the same seed the regions, biomes, coasts and hills lie at the same coordinates. The halls and tunnels below it are the ones from **Region caves**, except close to the surface. The rivers, the lakes and every single tree are new to you: the browser only sketched them, and Iris chose their places when it built the world. Everybody who uses your pack with the seed `1337` gets the land you see now.
+This is the land you know from the map in the browser. With the same seed the regions, biomes, coasts and hills lie at the same coordinates. The halls and tunnels below it are the ones from the tab **Caves** of **3D world**, except close to the surface. The rivers, the lakes and every single tree are new to you: the browser only sketched them, and Iris chose their places when it built the world. Everybody who uses your pack with the seed `1337` gets the land you see now.
 
 A fresh server starts you in survival mode, where you walk. To fly, type `/gamemode creative` and press the space bar twice. `/gamemode spectator` also takes you through walls and into the caves, and `/gamemode survival` brings you back.
 
@@ -259,4 +259,4 @@ Studio can open the pack on the server and send your changes straight to it, wit
 
 ## Next
 
-You have built a whole dimension: land, biomes, water, caves, plants, buildings, animals and loot. The [reference](/iris/studio/40-workspace) explains every tool in detail. Good places to go on are [Water](/iris/studio/60-hydrology) for rivers and [the recipe editor](/iris/studio/55-object-designer) for your own buildings.
+You have built a whole dimension: land, biomes, water, caves, plants, buildings, animals and loot. The [reference](/iris/studio/40-workspace) explains every tool in detail. Good places to go on are [Water](/iris/studio/60-hydrology) for rivers and [the procedural object editor](/iris/studio/55-object-designer) for your own buildings.

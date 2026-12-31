@@ -11,7 +11,7 @@ In this guide you dig an old wine cellar: vaulted halls with rows of barrels, a 
 
 ![Four rooms of the finished cellars from inside: a hall with barrels, a room with a pool, a store with pots and a small table, and a pillared hall with a huge cask](https://media.volmitsoftware.com/iris-assets/procedural/guide/07-cellars.webp)
 
-You need to know what a role and a range are. [Your First Recipe](/iris/procedural/01-first-recipe) explains them.
+You need to know what a role and a range are. [Your First Procedural Object](/iris/procedural/01-first-object) explains them.
 
 ## Dig the first rooms
 
@@ -549,7 +549,7 @@ The same file makes other dungeons when you change the theme and a few lines.
 
 ## In Iris Studio
 
-1. Open **Pack**, click **New** and choose **Dungeon**. **Crypt** under **Start with** is a finished one to change.
+1. Click the plus beside **Dungeons**. **Crypt** under **Start with** is a finished one to change.
 2. **Count**, **Levels**, **Branches** and **Loops** are in the **Design** tab. The pencil beside a number turns it into a range or a curve.
 3. The plus beside **Chambers**, **Corridors** or **Contents** adds a kind. **End chamber** is the last room.
 4. **Entrance** has the way in and the house on top of it.

@@ -28,18 +28,18 @@ Something to find makes people explore. In this lesson Pine Coast gets a wooden 
 
 Studio takes `.schem` files, `.nbt` files of a structure block, and Iris' own format `.iob`. To make one, build something in Minecraft, select it with WorldEdit and save it with `//copy` and `//schem save lookout`. The Iris wand saves `.iob` files, as [Objects](/iris/19-objects#capture-and-save-an-object) shows.
 
-No build at hand? Take the lookout from this lesson. Choose **Overview**, **My templates**, **Browse Iris templates**, **Objects**, type `tower` and click **Tower**. Type `Lookout` in **Name** and click **Add to project**. Then go on with [the next section](#spread-the-lookout-over-the-highlands).
+No build at hand? Take the lookout from this lesson. Click the plus beside **Objects**, then **My templates** and **Browse Iris templates**, type `tower` and click **Tower**. Type `Lookout` in **Name** and click **Add to project**. Then go on with [the next section](#spread-the-lookout-over-the-highlands).
 
 <div class="studio-demo">
 <p><strong>Import an object</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/lookout-import-editor.webm" aria-label="Choosing the file of a lookout tower, importing it and turning the tower" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Object**. Choose the file on your computer, here `lookout.schem`.
-2. The panel **Import objects** shows the size of the build. Click **Import 1 object**. The tower opens on its tab **Design** and has the name of the file, **Lookout**.
+1. Click the plus beside **Objects** in the tree, then **Import** and **Import objects**. Choose the file on your computer, here `lookout.schem`.
+2. The window shows the size of the build. Click **Import 1 object**. The tower opens on its tab **Design** and has the name of the file, **Lookout**.
 3. Hold the right mouse button on the picture and drag to look at every side.
 
-The object is in your pack now, but no part of the world uses it yet. [Objects](/iris/studio/54-objects#import-your-own-object) explains the panel, and how to import many files at once.
+The object is in your pack now, but no part of the world uses it yet. [Objects](/iris/studio/54-objects#import-your-own-object) explains the window, and how to import many files at once.
 
 ## Spread the lookout over the highlands
 
@@ -48,11 +48,11 @@ The object is in your pack now, but no part of the world uses it yet. [Objects](
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/lookout-place-editor.webm" aria-label="Placing the lookout in the highlands with a chance of 0.005, a spacing of 128 and the mode VACUUM" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Lookout** in **Pack** if it is not open: click **Search pack** and type its name. Click **Design**, then **Place object**, and choose **Highlands**.
+1. If the tower is not open, click **Lookout** under **Objects** in the tree. Click **Place** above the picture and choose **Highlands**.
 2. Type `0.005` in **Chance per chunk** and press Enter. That is one chunk in two hundred.
 3. Type `128` in **Spacing** and press Enter. Two lookouts now keep at least 128 blocks between them.
 4. Click the small target at the top right of the picture, **Focus changed blocks**. Studio compares the land with and without the towers, and the picture jumps to one of them. This one stands on a steep slope.
-5. Hold the right mouse button and drag to the left and a little up, until you see the tower from the side. Its posts on the upper side sink into the slope. If the lower part of the tower is cut off, click **Focus changed blocks** again.
+5. Hold the right mouse button and drag a little to the left and up, until you see the tower from the side. Turn the mouse wheel to come closer. Its posts on the upper side sink into the slope. If the lower part of the tower is cut off, click **Focus changed blocks** again.
 6. Scroll down in the list under **Placement mode** and click **VACUUM**, the name without anything after it. Then click **Add placement**.
 
 ### How a building meets a slope
@@ -75,7 +75,7 @@ A **fixed object** stands at the coordinates you type, on every world made with 
 
 You need the coordinates of the spot and the height of its ground. Studio shows both:
 
-1. Click **Views**, then **Map**, and choose the layer **Height**, or press `3`.
+1. Click **Map** in the tree and choose the layer **Height**, or press `3`.
 2. Point at the land. The bar at the bottom shows the biome, **X**, **Z** and, behind **Y**, the height of the ground.
 3. Look for a level spot: move the pointer a few blocks to every side, and **Y** should hardly change. A headland above the sea is a good place. Write the three numbers down.
 
@@ -88,9 +88,9 @@ The steps below use X `567` and Z `288` with the ground at Y `95`. Type your own
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/lookout-fixed-editor.webm" aria-label="Opening the dimension settings, adding an item to staticObjects and typing its position" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **Dimension**, then the tab **Settings**.
+1. Click **Dimension** in the tree and then the tab **Settings**.
 2. Type `static` in **Find a setting**. Click **Add** in the row **staticObjects**, then **Add item**.
-3. The new entry opens. Studio has filled in the first recipe of your pack as **object**. Click it and choose **Lookout**.
+3. The new entry opens. Studio has filled in **Lookout** as **object**, the only saved object of your pack. If another name stands there, click it and choose **Lookout**.
 4. Open **position**. Click **Add** in the rows **x**, **y** and **z** and type `567`, `102` and `288`.
 
 > The position is the **middle** of the object, not its foot. The lookout is 15 blocks high, so its middle is 7 blocks above its lowest block. Add 7 to the height of the ground: `95` gives **y** `102`.
@@ -115,10 +115,10 @@ Structures come with many parts, and Studio brings finished ones.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/henge-editor.webm" aria-label="Finding the henge in the Iris templates and adding it to the meadow" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Overview**, **My templates**, **Browse Iris templates** and **Structures**.
+1. Click the plus beside **Structures** in the tree, then **My templates** and **Browse Iris templates**.
 2. Type `henge` and click **Northern henge**. The list below the picture names everything it brings with it.
 3. Click **Leave unassigned** beside **Place in** and choose **Meadow**.
-4. Click **Add to project**. The structure opens in **Pack**.
+4. Click **Add to project**. The structure opens, and the picture shows what a circle can look like.
 
 ### Decide how many there are
 
@@ -127,7 +127,7 @@ Structures come with many parts, and Studio brings finished ones.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/henge-map-editor.webm" aria-label="Opening the placement of the henge, changing the spacing and looking at the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Design** and then **Placement** on the right. If you left the henge, it is under **Pack → Structures**.
+1. Click **Placement** on the right. If you left the henge, it is under **Structures** in the tree.
 2. The map shows your biomes from above, without rivers and lakes. Every orange dot is a candidate, and the line below the map counts them: there are two. Every 32 by 32 chunks hold one candidate at most, and most of them do not lie in a meadow.
 3. Type `12` in **Spacing in chunks** and press Enter. Now there are 24 dots, all of them in meadows. Your map may show another piece of land than the picture, and another number of dots.
 4. Click a dot, then **View in 3D**. Studio opens the piece of land the dot lies in, 512 by 512 blocks. The dot itself is not marked there.
@@ -166,20 +166,20 @@ You can also start a structure of your own from a template. The crypt has stairs
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/dungeon-editor.webm" aria-label="Creating a crypt from the template, looking at its rooms and placing it in the whole dimension" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**. If a list of structures is open there, click **Back to Pack** at its top. Click **New**, the plus beside **Search pack**, and then **Dungeon**.
-2. Type `Old crypt` in **Name**. Click **Start with**, choose **Crypt** and click **Create**.
+1. Click the plus beside **Dungeons** in the tree.
+2. Type `Old crypt` in **Name**. Click the box beside **Start with**, choose **Crypt** and click **Create**.
 3. The crypt opens on its tab **Design**. The two pictures show its kinds of rooms, a rectangle and a cross. **Count** on the right says how many rooms each crypt gets, here 6 to 8.
 4. Click the tab **Placement** and then **Add placement**. Choose **Pine Coast**, the dimension. The crypt can now be anywhere on the land.
 5. Type `24` in **Spacing in chunks** and press Enter. The line below the map counts the new dots.
 
 **Anchor** stays on `SURFACE`: the way in stands on the ground, and Iris digs the rooms below it. They keep away from the caves of lesson 6.
 
-The browser shows the rooms one by one. In the [desktop app](/iris/studio/73-desktop-app) you see the whole crypt under **Views → Structures**, with the ground cut open above its rooms. [Look into a dungeon](/iris/studio/63-structures#look-into-a-dungeon) shows it, and [Dungeons](/iris/studio/63b-generated-structures#dungeons) explains the settings, such as more floors or a room you built yourself.
+The browser shows the rooms one by one. In the [desktop app](/iris/studio/73-desktop-app) the tab **Design** shows the whole crypt, with the ground cut open above its rooms. [Look into a dungeon](/iris/studio/63-structures#look-into-a-dungeon) shows it, and [Dungeons](/iris/studio/63b-generated-structures#dungeons) explains the settings, such as more floors or a room you built yourself.
 
 ## Check your work
 
-- Search for **Lookout** in **Pack** and open it. Its tab **Uses** names **Highlands** under **Used by**.
-- **Pack → Structures** lists **Northern henge**, and **Pack → Dungeons** lists **Old crypt**. Both have dots on the map under **Design → Placement**.
+- Open **Lookout** under **Objects**. Its tab **Uses** names **Highlands** and **Pine Coast** under **Used by**.
+- **Structures** in the tree lists **Northern henge**, and **Dungeons** lists **Old crypt**. Both have dots on the map under **Design** and **Placement**.
 - There is no **Project issues** sign at the top right.
 
 Save a ZIP and rename it to `pine-coast-8.zip`.

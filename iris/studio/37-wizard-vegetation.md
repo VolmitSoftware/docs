@@ -2,7 +2,7 @@
 title: "Iris Studio: Vegetation"
 description: "Choose the trees, flowers and ground plants of a dimension in the Vegetation step"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, wizard, plants, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -39,7 +39,7 @@ The switch is missing when the design has no regions from the library, for examp
 
 ## Design a tree
 
-A procedural tree is a recipe. Iris grows each tree from it, with small differences, so a forest does not look like copies of one tree. Six variants come from this recipe.
+A procedural tree is a set of rules. Iris grows each tree from it, with small differences, so a forest does not look like copies of one tree. This one has six variants.
 
 <div class="studio-demo">
 <p><strong>From bare hills to a forest</strong></p>
@@ -108,7 +108,7 @@ Some foundations bring a ground plant without asking: short grass with Standard 
 
 - These trees do not grow under water. The more water you choose in [Water](/iris/studio/35-wizard-water), the fewer of them find a place.
 - Plants of the library regions belong to their biomes. If you take a region out in [Regions](/iris/studio/33-wizard-regions-biomes), its plants go with it.
-- **Regional vegetation and objects** also adds many files. [Review](/iris/studio/39-wizard-review) counts them under **Trees**, **Plants and rocks**, **Objects** and **Recipes**.
+- **Regional vegetation and objects** also adds many files. [Review](/iris/studio/39-wizard-review) counts them under **Trees**, **Plants and rocks** and **Objects**.
 
 ## Everything this step leaves for later
 
@@ -116,9 +116,9 @@ The wizard makes one tree and one flower. After **Create project** you can chang
 
 | I want | Where |
 |---|---|
-| More or fewer trees | **Pack → Biomes**, then the biome, **Design** and [Geography](/iris/studio/52-geography): the numbers **Chance** and **Density** of the tree under **Vegetation and objects** |
-| Another kind of tree in one biome | **Pack → New → Tree** makes one from a [recipe](/iris/studio/56-procedural). Its tab **Placement** adds it to the biome |
-| Roots, curved trunks, fruit, hanging leaves | **Pack → Trees**, then the tree, **Design** and the tab [Parts](/iris/studio/56-procedural) |
+| More or fewer trees | **Biomes** in the tree, then the biome, **Design** and [Geography](/iris/studio/52-geography): the numbers **Chance** and **Density** of the tree under **Vegetation and objects** |
+| Another kind of tree in one biome | The plus beside **Trees** in the tree makes a [procedural tree](/iris/studio/56-procedural). **Place** over its picture adds it to the biome |
+| Roots, curved trunks, fruit, hanging leaves | **Trees** in the tree, then the tree, **Design** and [Parts](/iris/studio/56-procedural) |
 | Grass, ferns, mixed flowers, sugar cane, plants under water | **Add ground cover** in the [Geography](/iris/studio/52-geography) of the biome. [Surfaces and decorators](/iris/16-surfaces-decorators-deposits) explains every setting |
-| Kelp, seagrass and lily pads in rivers and ponds | **Pack → [Water](/iris/studio/60-hydrology)**, button **Add water plant** |
-| Boulders, fallen logs and other models | **Pack → Recipes**. Saved models are in **Plants and rocks** and **Objects**, see [Objects](/iris/studio/54-objects) |
+| Kelp, seagrass and lily pads in rivers and ponds | **[Water](/iris/studio/60-hydrology)** in the tree, button **Add water plant** on the tabs **Channels** and **Ponds** |
+| Boulders, fallen logs and other models | **Plants and rocks** and **Objects** in the tree, see [Objects](/iris/studio/54-objects) |

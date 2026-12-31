@@ -2,7 +2,7 @@
 title: "Course 4: Materials"
 description: "Cover Pine Coast with forest floor, sand and bare cliffs, and put rock and ores below"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, course, palettes, layers, ores"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -29,11 +29,11 @@ This is the finished land, as Iris builds it. **3D world** in the browser shows 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/floor-editor.webm" aria-label="Opening the materials of the pine forest, taking the Forest floor template and giving podzol the weight 5" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Biomes → Pine Forest** and click **Design**, then the tab **Materials** below it. The picture is a piece of ground, cut open. It is a thin plate, because the only layer is one block of grass.
+1. Click **Biomes** in the tree and then **Pine Forest**. Click the tab **Design**, then **Materials** below it. The picture is a piece of ground, cut open. It is a thin plate, because the only layer is one block of grass.
 2. Click **Material templates**, then **Replace with Forest floor**. The ground gets three layers. They read from the top: grass stands above dirt, and dirt above stone.
 3. **Layer 1** is open on the right. Type `5` in **Weight** under `podzol` and press Enter.
 
-![The Materials editor with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/palettes.webp)
+![The materials of the pine forest with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/palettes.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -50,7 +50,7 @@ This is the finished land, as Iris builds it. **3D world** in the browser shows 
 | 2 | 2 to 4 | 8 dirt, 2 rooted dirt | Soil. Without it players hit stone with the second block, and trees look planted into rock |
 | 3 | 2 to 3 | 5 stone, 1 andesite | The first rock |
 
-Now make the meadow lighter. Click **Meadow** in the list on the left, open **Design → Materials** and remove `coarse_dirt` and `podzol` from **Layer 1** with the X at the end of their lines. Only grass is left on top. The soil below stays.
+Now make the meadow lighter. Click **Meadow** in the tree, then **Design** and **Materials**. Remove `coarse_dirt` and `podzol` from **Layer 1** with the X at the end of their lines. Only grass is left on top. The soil below stays.
 
 ### Patches
 
@@ -82,10 +82,10 @@ Podzol and grass are mixed evenly, like salt and pepper. In a real forest the da
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/sand-editor.webm" aria-label="Replacing the layers of the beach with the Sandstone template and changing suspicious sand to gravel" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the materials of **Beach**, then **Material templates**, then **Replace with Sandstone**.
+1. Click **Beach** in the tree, then **Design** and **Materials**. Click **Material templates** and then **Replace with Sandstone**.
 2. The second block is `suspicious_sand`, which players brush to find treasure. Click its picture, the small cube before the name. The window **Blocks** opens. Type `gravel` in **Find a block**, click **gravel** and then **Use block**. The pencil in the same line is for other settings of the block.
 3. Type `3` in **Weight** under `gravel`.
-4. Open the materials of **Sea**, then **Material templates**, then **Replace with Reef bed**. The sea floor gets sand, gravel and clay.
+4. Open the materials of **Sea** in the same way. Click **Material templates** and then **Replace with Reef bed**. The sea floor gets sand, gravel and clay.
 
 Look at the layers of the beach: two to three blocks of sand, and sandstone below. The sandstone has a job. Sand falls when there is nothing below it, and a cave under the beach would swallow it.
 
@@ -119,7 +119,7 @@ Grass does not hold on a cliff. For the highlands you set a limit: where the gro
 
 ## The rock below
 
-Under the last layer of every biome lies the **base rock** of the dimension. It goes down to the bottom of the world, and you see it on cliffs, in caves and whenever you dig. Open **Pack → Dimension** with **Design → Materials** to see its two tabs:
+Under the last layer of every biome lies the **base rock** of the dimension. It goes down to the bottom of the world, and you see it on cliffs, in caves and whenever you dig. Click **Dimension** in the tree, then **Materials**, to see its two tabs:
 
 | Tab | What it is | Pine Coast |
 |---|---|---|
@@ -141,7 +141,7 @@ Iris puts ores into the ground only when you ask for them, so you decide where e
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/ores-editor.webm" aria-label="Adding a deposit to the dimension, setting its heights and sizes and choosing coal ore" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Dimension** and click the tab **Settings**.
+1. Click **Dimension** in the tree and then the tab **Settings**.
 2. Type `deposits` in **Find a setting** and click the line `deposits`. The list gets a first entry, **Item 1**. Click it.
 3. Scroll down and fill in the values for coal from the table below.
 4. Click `palette` and then its **Item 1**. Scroll down to the line `block` and click **air** in it. Type `coal_ore` in **Find a block**, click **coal ore** and then **Use block**. Do not skip this: a deposit that keeps `air` cuts holes into the rock.
@@ -171,7 +171,7 @@ This piece of rock is about 50 blocks wide and lies around Y -10. The black dots
 
 ## Check your work
 
-- **Materials** in **Views** shows two rows for **Sea** and three for each of the other four biomes.
+- The tab **Materials** of **Sea** has two layers, and that of each of the other four biomes has three.
 - **3D world** shows gray cliffs in the highlands. Click the arrows beside **Seed** until you come to a bay: its beach has sand and gravel.
 - In the settings of the dimension, the line `deposits` says **4 entries**. Open each **Item** and its `palette`: the blocks are coal ore, iron ore, diamond ore and andesite, and none is `air`.
 - There is no **Project issues** sign at the top right.

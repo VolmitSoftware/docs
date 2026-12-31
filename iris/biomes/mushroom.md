@@ -13,9 +13,9 @@ This family has **2 child-only reachable variants**. Those variants are document
 
 ## Procedural objects
 
-The `mushroom` region adds these [recipes](/iris/17-procedural-objects) in all of its biomes. The page of a biome lists its own.
+The `mushroom` region adds these [procedural objects](/iris/17-procedural-objects) in all of its biomes. The page of a biome lists its own.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Fungi | `procedural/fungi/surface/red-cap-mushroom`, `procedural/fungi/surface/brown-table-mushroom`, `procedural/fungi/surface/spindle-toadstool` |
 

@@ -208,33 +208,33 @@
             ]
           },
           {
-            "title": "Views",
+            "title": "World",
             "links": [
               {
                 "title": "Map",
                 "href": "/iris/studio/50-maps"
               },
               {
+                "title": "Load layers",
+                "href": "/iris/studio/67-load-views"
+              },
+              {
                 "title": "3D world",
                 "href": "/iris/studio/51-world-3d"
               },
               {
-                "title": "Noise atlas",
-                "href": "/iris/studio/68-noise-atlas"
+                "title": "Geography",
+                "href": "/iris/studio/52-geography"
               },
               {
-                "title": "Load layers",
-                "href": "/iris/studio/67-load-views"
+                "title": "Materials",
+                "href": "/iris/studio/53-palettes"
               }
             ]
           },
           {
-            "title": "Editors in Pack",
+            "title": "Land",
             "links": [
-              {
-                "title": "Geography",
-                "href": "/iris/studio/52-geography"
-              },
               {
                 "title": "Terrain shapes",
                 "href": "/iris/studio/58-noise"
@@ -244,8 +244,12 @@
                 "href": "/iris/studio/69-noise-designer"
               },
               {
-                "title": "Materials",
-                "href": "/iris/studio/53-palettes"
+                "title": "Noise atlas",
+                "href": "/iris/studio/68-noise-atlas"
+              },
+              {
+                "title": "Image maps",
+                "href": "/iris/studio/59-image-maps"
               },
               {
                 "title": "Water",
@@ -254,21 +258,22 @@
               {
                 "title": "Caves",
                 "href": "/iris/studio/62-cave-explorer"
-              },
+              }
+            ]
+          },
+          {
+            "title": "Nature and builds",
+            "links": [
               {
                 "title": "Objects",
                 "href": "/iris/studio/54-objects"
               },
               {
-                "title": "Doors",
-                "href": "/iris/studio/54b-doors"
-              },
-              {
-                "title": "Recipe editor",
+                "title": "Procedural object editor",
                 "href": "/iris/studio/55-object-designer"
               },
               {
-                "title": "Recipes",
+                "title": "Procedural objects",
                 "href": "/iris/studio/56-procedural"
               },
               {
@@ -288,13 +293,23 @@
                 "href": "/iris/studio/63c-own-pieces"
               },
               {
+                "title": "Doors",
+                "href": "/iris/studio/54b-doors"
+              }
+            ]
+          },
+          {
+            "title": "Life",
+            "links": [
+              {
                 "title": "Creatures and loot",
                 "href": "/iris/studio/61-entities-loot"
-              },
-              {
-                "title": "Image maps",
-                "href": "/iris/studio/59-image-maps"
-              },
+              }
+            ]
+          },
+          {
+            "title": "Shared",
+            "links": [
               {
                 "title": "Blocks and mods",
                 "href": "/iris/studio/57-blocks-mods"
@@ -373,8 +388,8 @@
             "title": "Make your own",
             "links": [
               {
-                "title": "Your First Recipe",
-                "href": "/iris/procedural/01-first-recipe"
+                "title": "Your First Procedural Object",
+                "href": "/iris/procedural/01-first-object"
               },
               {
                 "title": "Make a Tree",

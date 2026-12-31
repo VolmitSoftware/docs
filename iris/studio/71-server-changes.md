@@ -2,7 +2,7 @@
 title: "Iris Studio: Changes on a server"
 description: "Send your changes to a server, see what others changed there and go back to an older pack"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, server, apply, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,7 +18,7 @@ When you open a pack from a [paired server](/iris/studio/70-connect-server), you
 </div>
 
 1. Change something. In the film, [`rarity`](/iris/studio/settings/biomes#rarity) of a biome goes from `1` to `3`, so the biome turns up less often.
-2. Click **Iris** in the sidebar, then **Server changes**.
+2. Click **Server changes** in the tree, under **Iris**.
 3. Look through the list **Local changes**. Click a file to see what changes in it. The value before the arrow is the one on the server, the value after it is yours.
 4. Click **Apply to server**.
 

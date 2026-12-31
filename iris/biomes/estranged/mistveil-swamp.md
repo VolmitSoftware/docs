@@ -48,7 +48,7 @@ Each pack retains its own materials, decoration, objects, and ores. Floating isl
 
 - `estranged/mistveil-swamp`: Wetland water and soft banks keep their height-based terrain.
 
-The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
+The procedural trees use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
 
 ## Overworld treatment
 
@@ -76,9 +76,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Trees | `procedural/trees/estranged/mistveil-spire`, `procedural/trees/estranged/young-mistveil` |
 | Undergrowth | `procedural/undergrowth/swamp/bog-log` |

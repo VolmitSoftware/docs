@@ -1,15 +1,15 @@
 ---
 title: "Procedural Trees"
-description: "Write recipes for living and dead trees, with crowns, roots, leaf decay and tree felling"
+description: "Write procedural objects for living and dead trees, with crowns, roots, leaf decay and tree felling"
 published: true
 date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-09-19T00:00:00.000Z
 ---
-A tree is a [recipe](/iris/17-procedural-objects) that sets `rootRole`. The role it names is the wood that has to reach the ground. Everything else is made of the same parts as other recipes, and a biome or region places it in the same way.
+A tree is a [procedural object](/iris/17-procedural-objects) that sets `rootRole`. The role it names is the wood that has to reach the ground. Everything else is made of the same parts as other procedural objects, and a biome or region places it in the same way.
 
-[Make a Tree](/iris/procedural/02-trees) builds one step by step. You can also grow a tree with a live preview in the [recipe editor](/iris/studio/55-object-designer) of Iris Studio. The settings list for [recipe parts](/iris/studio/settings/procedural-parts) has every key with its default and its limits.
+[Make a Tree](/iris/procedural/02-trees) builds one step by step. You can also grow a tree with a live preview in the [procedural object editor](/iris/studio/55-object-designer) of Iris Studio. The settings list for [procedural parts](/iris/studio/settings/procedural-parts) has every key with its default and its limits.
 
 ## Grow a broadleaf tree
 
@@ -74,7 +74,7 @@ To leave a space on the east side of the crown, add `"avoid":{"x":4,"y":9,"z":0}
 
 ### Grow around another part
 
-In a garden recipe, put the wall before the tree in `parts`. Set `"avoidance":0.9,"sunlight":0.8` inside the tree's `colony`. The branch centers steer away from the wall and favor open sky. Set both to zero for growth independent of earlier parts. A colony can only sense blocks already placed in the same recipe. Allow extra room for foliage and trunk thickness. See [Colony](/iris/17-procedural-objects#colony).
+In a procedural garden, put the wall before the tree in `parts`. Set `"avoidance":0.9,"sunlight":0.8` inside the tree's `colony`. The branch centers steer away from the wall and favor open sky. Set both to zero for growth independent of earlier parts. A colony can only sense blocks already placed in the same procedural object. Allow extra room for foliage and trunk thickness. See [Colony](/iris/17-procedural-objects#colony).
 
 ## Grow a conifer
 
@@ -186,7 +186,7 @@ Logs, wood and stripped logs of every kind count. Around a trunk of any other bl
 
 Players can fell whole trees with an axe when [tree felling](/iris/28-integrations#tree-feller) is on. It works on:
 
-- recipes with `rootRole` set
+- procedural objects with `rootRole` set
 - saved models under `objects/trees/`
 - any object in a placement with a `trees` entry, see below
 
@@ -228,19 +228,19 @@ Find one in an Iris world:
 /iris what biome
 ```
 
-Overworld poplar blocks, red shrubs and shelf mushrooms require Minecraft 26.3 or newer. The Underworld has shroomlights in place of shelf mushrooms, and its golden poplar recipes glow at the top. Underworld canopies don't decay.
+Overworld poplar blocks, red shrubs and shelf mushrooms require Minecraft 26.3 or newer. The Underworld has shroomlights in place of shelf mushrooms, and its golden procedural poplars glow at the top. Underworld canopies don't decay.
 
-The recipes are named after the color and the form of the tree. `procedural/trees/temperate/golden-poplar` is the full-grown tree, and `young-golden-poplar`, `leaning-golden-poplar` and `forked-golden-poplar` are its other forms. The amber and russet recipes in `procedural/trees/tundra/` follow the same pattern.
+The objects are named after the color and the form of the tree. `procedural/trees/temperate/golden-poplar` is the full-grown tree, and `young-golden-poplar`, `leaning-golden-poplar` and `forked-golden-poplar` are its other forms. The amber and russet procedural objects in `procedural/trees/tundra/` follow the same pattern.
 
-The golden, amber and russet biomes mix these recipes with saved models. Overworld's models are `trees/poplar/<form>-<color>`, with the extra form `broken` and the colors `yellow`, `orange` and `red`, and `fallen-1`, `fallen-2`, `stump-1` and `stump-2` for deadwood. Underworld models are `underworld/<palette>/trees/poplar/<name>`, where the palette is `wastes` for golden poplars and `soul` for the other two.
+The golden, amber and russet biomes mix these objects with saved models. Overworld's models are `trees/poplar/<form>-<color>`, with the extra form `broken` and the colors `yellow`, `orange` and `red`, and `fallen-1`, `fallen-2`, `stump-1` and `stump-2` for deadwood. Underworld models are `underworld/<palette>/trees/poplar/<name>`, where the palette is `wastes` for golden poplars and `soul` for the other two.
 
-Emberbark Poplar Grove uses recipes only. `flame-poplar`, `young-flame-poplar` and `charred-poplar` stand in `procedural/trees/estranged/`, next to `fallen-flame-poplar` and `flame-poplar-stump` for its deadwood.
+Emberbark Poplar Grove uses procedural objects only. `flame-poplar`, `young-flame-poplar` and `charred-poplar` stand in `procedural/trees/estranged/`, next to `fallen-flame-poplar` and `flame-poplar-stump` for its deadwood.
 
 Change the mix with `chance` and `density` in the biome's `objects` and `proceduralObjects.recipes`.
 
 See the atlas entries for [Golden Poplar Grove](/iris/biomes/temperate/birch-forest#golden-poplar-grove), [Amber Poplar Forest](/iris/biomes/tundra/autumn#amber-poplar-forest), [Russet Poplar Woods](/iris/biomes/tundra/taiga#russet-poplar-woods) and [Emberbark Poplar Grove](/iris/biomes/estranged/emberbark-woods#emberbark-poplar-grove).
 
-For shelf mushrooms on the trunk of your own tree, add this to the recipe's `decorations`. The mushrooms turn to face away from the wood.
+For shelf mushrooms on the trunk of your own tree, add this to the object's `decorations`. The mushrooms turn to face away from the wood.
 
 ```json
 {
@@ -253,7 +253,7 @@ For shelf mushrooms on the trunk of your own tree, add this to the recipe's `dec
 
 ## Trees of the built-in packs
 
-The tables list the tree recipes each biome of the Overworld and Underworld packs places, for each biome family. Both packs use the same keys with their own blocks. The keys are relative to `procedural/`, so `trees/temperate/field-oak` is the file `procedural/trees/temperate/field-oak.json`. Copy one into your pack to use it or to change it.
+The tables list the procedural trees each biome of the Overworld and Underworld packs places, for each biome family. Both packs use the same keys with their own blocks. The keys are relative to `procedural/`, so `trees/temperate/field-oak` is the file `procedural/trees/temperate/field-oak.json`. Copy one into your pack to use it or to change it.
 
 ### Estranged
 

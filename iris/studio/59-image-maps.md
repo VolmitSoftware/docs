@@ -2,7 +2,7 @@
 title: "Iris Studio: Image maps"
 description: "Put your own drawing into the world as height, biomes, regions, surface blocks or a mask"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, image map, heightmap, png"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 An image map puts a picture you drew into the world. You paint an island in any drawing program, and the island appears at the place you choose, with the height you choose. Use one when a certain shape has to be in a certain place: a coast for your spawn, a map of a known world, or an arena.
 
-**Pack → Image maps** lists the maps, each together with its picture, and the tab **Design** of a map is its editor. A picture has a line of its own when no map or more than one map uses it. **Views → Image maps**, key `I`, shows them without changing anything. **Edit in Pack**, or `E`, leads from there to the editor.
+Click **Image maps** in the tree, or press `I`. The list has every map together with its picture. A picture has a line of its own when no map or more than one map uses it. Click a map to open it. Its tab **Design** is the editor.
 
 ## The three parts
 
@@ -38,14 +38,15 @@ One pixel covers one block unless you change it. A picture of 1000 by 1000 pixel
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/image-create-editor.webm" aria-label="Importing a grayscale PNG, creating an image map from it and setting the lowest and highest point" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack** and then **New**, the plus beside the search. Click **Image map** and choose **Image**.
+1. Click the plus beside **Image maps** in the tree.
 2. Type a name in **Name**, for example `Coast`.
-3. Click **Import image** and choose the PNG on your computer.
-4. You see the picture alone. Click **Create image map**.
-5. Under **Interpretation** choose what the pixels mean. `GRAYSCALE_HEIGHT` reads black as low land and white as high land. Studio shows only the choices that fit your picture.
-6. Click **Create map**.
-7. Type `40` in **Minimum height** and `130` in **Maximum height**, and press `Enter` after each.
-8. Click a place in **World sampling**. Studio writes the position and the height at that place.
+3. Click **Import image** and choose the PNG on your computer. To use a picture that is in the pack already, choose it in the row **Image**.
+4. Under **Interpretation** choose what the pixels mean. `GRAYSCALE_HEIGHT` reads black as low land and white as high land. Studio shows only the choices that fit your picture.
+5. Click **Create**. The map opens with your picture on the left and the result on the right.
+6. Type `40` in **Minimum height** and `130` in **Maximum height**, and press `Enter` after each.
+7. Click a place in **World sampling**. Studio writes the position and the height at that place.
+
+**Image only** under **Interpretation** adds the picture without a map. **Create image map** on the page of the picture makes one later.
 
 You can also make a map without a drawing: **Create heightmap** in the editor of a [terrain shape](/iris/studio/58-noise) saves the noise on screen as a picture and a map, ready to be painted over.
 
@@ -54,8 +55,8 @@ You can also make a map without a drawing: **Create heightmap** in the editor of
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/heightmap-editor.webm" aria-label="Creating a heightmap from the noise on screen" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Terrain shapes**, choose one, click **Design** and set **Span in blocks** to the width you need.
-2. Click **Create heightmap**, type a name in **Name** and click **Create map**.
+1. Open a terrain shape from the tree. Click **View** and set **Span in blocks** to the width you need.
+2. Click **Create heightmap**, type a name in **Name** and click **Create**.
 3. The map covers the same blocks as the picture did, with 16-bit steps.
 
 ## The editor
@@ -65,13 +66,15 @@ You can also make a map without a drawing: **Create heightmap** in the editor of
 | | Name | What it does |
 |---|---|---|
 | 1 | The list | Every map of the pack, and the pictures that do not belong to a single map |
-| 2 | **Import image**, **Replace image** | Adds a picture, or puts another picture in place of the open one. Everything that uses it stays connected |
-| 3 | **Create image map** | Makes another map from the same picture |
-| 4 | **Save source**, and the arrow **Save interpretation** next to it | Downloads the picture as it is, or the picture as the map reads it |
-| 5 | **Source pixels** | Your picture. Click a pixel to read its color and value |
-| 6 | **World sampling** | The same picture in the world, after size, rotation and curve. The dark part on the left is cut out by a [mask](#masks). Click a place to read its result |
+| 2 | **Replace image** | Puts another picture in place of the open one. Everything that uses it stays connected |
+| 3 | **Save source**, and the arrow **Save interpretation** next to it | Downloads the picture as it is, or the picture as the map reads it |
+| 4 | **Source pixels** | Your picture. Click a pixel to read its color and value |
+| 5 | **World sampling** | The same picture in the world, after size, rotation and curve. The dark part on the left is cut out by a [mask](#masks). Click a place to read its result |
+| 6 | **2D**, **3D** | A height map from above, or as a relief. Drag to turn the relief. **Save interpretation** then saves it as you see it |
 | 7 | **Chunks**, **Regions grid**, **World boundary** | Lines for chunks of 16 blocks, for region files of 512 blocks and for the world border |
 | 8 | **Map**, **Position**, **Legend**, **Bindings** | The settings. **Legend** appears only for color maps |
+
+To make another map from the same picture, click the plus beside **Image maps** and choose the picture in the row **Image**.
 
 With **Chunks** and **World boundary** switched on, **World sampling** looks like this. The yellow frame is the world border:
 
@@ -172,7 +175,7 @@ All heights have to fit into the world. If the minimum or the maximum lies outsi
 | **Rotation** | A quarter turn, clockwise | `DEG_0` | Turns around the source pixel |
 | **Mirror X**, **Mirror Z** | Flips the picture sideways, or top to bottom | off | Happens before the rotation |
 | **World origin** X, Z | The block on which the source pixel lies | 0, 0 | X grows to the east, Z grows to the south |
-| **Source pixel** X, Z | The point of the picture you hold it by | The middle in a map from **Create image map**, else 0, 0, the top left corner | The picture turns around this point |
+| **Source pixel** X, Z | The point of the picture you hold it by | The middle in a map that you make in Studio, else 0, 0, the top left corner | The picture turns around this point |
 | **Center source** | Puts the source pixel into the middle of the picture | | With the origin 0, 0 the middle of your picture is the middle of the world |
 
 The yellow frame is the same square of 192 by 192 blocks in each picture:
@@ -183,7 +186,7 @@ The yellow frame is the same square of 192 by 192 blocks in each picture:
 
 ### Outside the picture
 
-A world is larger than a picture. **Out of bounds** in the **Map** tab decides what lies around it. **Create image map** starts with `CLAMP`. Scroll out in **World sampling** to see it. Studio draws everything outside the picture darker.
+A world is larger than a picture. **Out of bounds** in the **Map** tab decides what lies around it. A new map starts with `CLAMP`. Scroll out in **World sampling** to see it. Studio draws everything outside the picture darker.
 
 | `FALLBACK` | `CLAMP` | `REPEAT` | `MIRROR` |
 |---|---|---|---|
@@ -204,7 +207,7 @@ A world is larger than a picture. **Out of bounds** in the **Map** tab decides w
 3. Type a name in **Name**, or keep the one Studio suggests.
 4. Click what the map is for, for example `TERRAIN_HEIGHT`, and then **Add binding**.
 5. To limit the map to an area, click **Add mask** and choose a mask of this dimension. **World sampling** is dark where the mask is black. The noise makes the land there again.
-6. To see the land, open **Views → 3D world** in the [desktop app](/iris/studio/73-desktop-app), or in a browser [connected](/iris/studio/50-maps#get-exact-maps) with it.
+6. To see the land, open **3D world** in the [desktop app](/iris/studio/73-desktop-app), or in a browser [connected](/iris/studio/50-maps#get-exact-maps) with it.
 
 | Binding | What the map decides | Map types |
 |---|---|---|
@@ -251,8 +254,6 @@ Without a mask, a map covers the whole world. With one, white means *use the map
 > The browser alone cannot draw a dimension that uses a map for `TERRAIN_HEIGHT`, `BIOME` or `REGION`. **Map** and **3D world** say **No preview** there and name the setting. The pack is fine all the same. The same is true for [landmarks](/iris/37-image-maps#place-a-coastal-landmark), which are maps that Iris puts in several places. The [desktop app](/iris/studio/73-desktop-app) draws them all. `SURFACE_BLOCK` works in the browser too, and shows only in the 3D world.
 {.is-info}
 
-In **Views → Image maps** a click on a picture shows the color and what it stands for. To give a color a target, open the editor.
-
 ## Paint biomes, regions or blocks
 
 <div class="studio-demo">
@@ -273,7 +274,7 @@ In **Views → Image maps** a click on a picture shows the color and what it sta
 |---|---|---|
 | 1 | **Legend targets** | Whether the colors stand for biomes (`BIOME`), regions (`REGION`) or blocks (`SURFACE_BLOCK`) |
 | 2 | **Add color** | Adds a color by its number. Studio lists the first 64 colors of the picture by itself |
-| 3 | A color | Shows its target. Click it to choose another one |
+| 3 | A color | Shows its target. Click it to choose another one. The button behind it opens the target, or shows the block in 3D |
 
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
@@ -287,10 +288,10 @@ A biome in the legend also has to be in a [region](/iris/studio/01-concepts#regi
 
 A layer of a [terrain shape](/iris/studio/58-noise) can read an image map in place of a noise style. Black is then the minimum of the terrain band and white is the maximum. You can mix the picture with other layers, for example with a little noise that makes the slopes look natural.
 
-1. Open **Pack → Terrain shapes**, choose one, click **Design** and select a layer.
+1. Open a terrain shape from the tree and select a layer.
 2. Set **Style zoom** to 1. Your picture then keeps the size it has in **Position**.
 3. Click **Image map** and choose your map.
-4. Open **Views → 3D world** in the [desktop app](/iris/studio/73-desktop-app). The browser alone draws neither the noise nor the land of a layer that reads a picture.
+4. Open **3D world** in the [desktop app](/iris/studio/73-desktop-app). The browser alone draws neither the noise nor the land of a layer that reads a picture.
 
 | The map | The land |
 |---|---|

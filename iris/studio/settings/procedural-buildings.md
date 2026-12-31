@@ -1,14 +1,14 @@
 ---
-title: "Settings: Buildings in a recipe"
-description: "Walls, roofs, rooms and furniture of a recipe"
+title: "Settings: Buildings in a procedural object"
+description: "Walls, roofs, rooms and furniture of a procedural object"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, procedural-buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-These parts of a [recipe](/iris/studio/settings/procedural) make buildings: a whole house with rooms, or a single wall, roof or flight of steps.
+These parts of a [procedural object](/iris/studio/settings/procedural) make buildings: a whole house with rooms, or a single wall, roof or flight of steps.
 
 How it works in the world is on [Procedural Buildings](/iris/17c-procedural-buildings).
 

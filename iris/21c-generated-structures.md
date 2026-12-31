@@ -25,7 +25,7 @@ The guides build a [village](/iris/procedural/05-villages), a [castle and a camp
 
 ## Make a stone circle
 
-A layout places objects. These can be saved models or [recipes](/iris/17-procedural-objects). Start with a standing stone, `procedural/sites/standing-stone.json`:
+A layout places objects. These can be saved models or [procedural objects](/iris/17-procedural-objects). Start with a standing stone, `procedural/sites/standing-stone.json`:
 
 ```json
 {
@@ -104,21 +104,21 @@ Trees and scattered objects in the way of a layout are removed whole, even where
 
 ### Share a map across a settlement
 
-Give a house recipe a `wealth` param and use it to drive its furniture or a [calculation](/iris/17-procedural-objects#params-choices-and-themes). Put this entry in `layout.environment` on each structure that follows the same map.
+Give a procedural house a `wealth` param and use it to drive its furniture or a [calculation](/iris/17-procedural-objects#params-choices-and-themes). Put this entry in `layout.environment` on each structure that follows the same map.
 
 ```json
 [{"name":"wealth","noise":{"style":"SIMPLEX","zoom":6},"seed":81,"low":0,"high":3}]
 ```
 
-Iris samples the noise once at the site center in world X and Z. It maps zero to `low` and one to `high`. Use `noise.expression` for a design from the pack. The same seed and style sample the same map in every site. An entry without noise sets a constant `low`. Recipes without that param ignore it. Reserve `width`, `depth` and `room` for the host.
+Iris samples the noise once at the site center in world X and Z. It maps zero to `low` and one to `high`. Use `noise.expression` for a design from the pack. The same seed and style sample the same map in every site. An entry without noise sets a constant `low`. Procedural objects without that param ignore it. Reserve `width`, `depth` and `room` for the host.
 
-For a district, put `"zone":[0,0.3],"district":[{"name":"wealth","low":3}]` on a town building entry alongside `place`. Sites then use the shared map and these central buildings take the override. Another entry can put the same recipe in an outer zone with a different value. Fitted town furniture and compound pieces can take overrides too.
+For a district, put `"zone":[0,0.3],"district":[{"name":"wealth","low":3}]` on a town building entry alongside `place`. Sites then use the shared map and these central buildings take the override. Another entry can put the same procedural object in an outer zone with a different value. Fitted town furniture and compound pieces can take overrides too.
 
 These go in `layout`, next to `site`, `town`, `compound`, `dungeon` or `assembly`.
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `themes` | each object's own | [Themes](/iris/17c-procedural-buildings#themes), one of which is drawn for the whole structure and given to every recipe in it |
+| `themes` | each object's own | [Themes](/iris/17c-procedural-buildings#themes), one of which is drawn for the whole structure and given to every procedural object in it |
 | `decay` | each object's own | How ruined it is, from 0 to 1. A wide range such as `[0.1, 0.8]` makes every site a different age. Keep it near 0 where people live. Roads, fences, walls and corridors fall apart along with the buildings |
 | `apart` | `0` | How many blocks the middle of this structure keeps from the middle of any other one that sets `apart`, up to 512 |
 
@@ -128,14 +128,14 @@ Lists such as `buildings`, `objects` and `center` hold entries of this form:
 
 | Field | Default | What it does |
 |-------|---------|--------------|
-| `place` | required | The recipes and saved objects to choose from. Their front faces south |
+| `place` | required | The procedural and saved objects to choose from. Their front faces south |
 | `weight` | `1` | How often this entry is chosen compared to the others |
 | `min`, `max` | `0`, no limit | How many the structure has at least and at most. Iris finds a place for the `min` before anything else. A compound and an assembly aren't placed without it. A town, a site and a dungeon do without a piece that fits nowhere. Towns and sites try the smaller objects of the entry before they leave it out |
 | `zone` | `[0, 1]` | Where it may stand, from the middle (0) to the edge (1). `[0, 0.3]` keeps shops near the square. In a dungeon it runs from the entrance (0) to the end room (1), in an assembly from the start (0) to the last piece (1) |
 | `sink` | `0` | How many of its lowest layers go into the ground, up to 16. Saved houses with their floor in the lowest layer need 1 |
 | `followGround` | `false` | For the pieces of an assembly and the `buildings` of a town. `true` moves each column of the piece up or down with the ground, like a road over a hill. Use it for pens, sheds and fences, not for houses. The `sink` layers go into the ground in every column, and over water the piece lies on the surface |
 
-A recipe with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a recipe leads to its door, and a path to a saved object to the middle of its front or to the door you [list](#object-doors) there.
+A procedural object with the params `width` and `depth` is built to the size of its plot, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). A path to a procedural object leads to its door, and a path to a saved object to the middle of its front or to the door you [list](#object-doors) there.
 
 Surfaces such as `path`, `floor` and `blocks` are [palettes](/iris/16-surfaces-decorators-deposits#material-palette).
 
@@ -199,11 +199,11 @@ The center object looks toward the entrance. On a slope, the entrance is on the 
 }
 ```
 
-Iris levels and fills nothing. The object goes into the ground and into water, what is empty in it stays land, and the plants of the biome grow right up to it. Two things dig the land out, so that rooms and shafts stay open where rock would reach into them: cave air (`minecraft:cave_air`) saved in an object, and what a [recipe](/iris/17-procedural-objects) clears, such as the inside of a box or a building and the blocks of a drawing with [`clear`](/iris/17c-procedural-buildings).
+Iris levels and fills nothing. The object goes into the ground and into water, what is empty in it stays land, and the plants of the biome grow right up to it. Two things dig the land out, so that rooms and shafts stay open where rock would reach into them: cave air (`minecraft:cave_air`) saved in an object, and what a [procedural object](/iris/17-procedural-objects) clears, such as the inside of a box or a building and the blocks of a drawing with [`clear`](/iris/17c-procedural-buildings).
 
 Only the columns in which the object stands in the ground count, with two blocks around. The object gets the middle one of their heights, under water that of the bed. The biome at their edges has to fit, `maxSlope` applies to them, no more than a tenth of them may be water, and no cave may lie right under them. The rest of the object may reach over a cliff, a river or another biome.
 
-Let the foot go deep into the ground, with parts of the recipe below its origin or with `sink`: 15 to 25 blocks for a foot 50 blocks wide. Where more than a fifth of the foot would end above the ground, the site moves aside. That also keeps a thing with two feet from standing on one.
+Let the foot go deep into the ground, with parts of the object below its origin or with `sink`: 15 to 25 blocks for a foot 50 blocks wide. Where more than a fifth of the foot would end above the ground, the site moves aside. That also keeps a thing with two feet from standing on one.
 
 Pack validation refuses a `path`, `steps`, `floor`, `retaining` or `fence` and saved objects with [doors](#object-doors) in a site with `KEEP`. Only a site can have it, not a compound.
 
@@ -464,7 +464,7 @@ This wall has towers of different heights under tall, bent hats, and iron spikes
 | `bed` | gravel, coarse dirt and clay | The ground under the fluid |
 | `bridge` | spruce planks | What the bridges are made of |
 
-A recipe for a tower or a gate can declare a param named `rampart`. It is set to the height of the walk above the ground, so the walk meets the tower at a floor.
+A procedural object for a tower or a gate can declare a param named `rampart`. It is set to the height of the walk above the ground, so the walk meets the tower at a floor.
 
 Iris walls up a door on the ground where the wall covers it or where it leads out in front of the wall. Doors on the walk stay open. Roads and paths go on through the gate.
 
@@ -767,7 +767,7 @@ These `chambers` are a flooded hall, a library with a gallery, and one hidden ro
 
 ![A dungeon on two levels with bends, stairs and an eight-sided end room, from above and from the side](/iris-assets/procedural/dungeon-passages.png)
 
-`rooms` and `end` take recipes and saved objects. Their front is the way in, and a corridor breaks through the middle of a wall. They can have a pit: what the recipe clears below the floor stays open if the recipe also has a block at the bottom of it.
+`rooms` and `end` take procedural objects and saved objects. Their front is the way in, and a corridor breaks through the middle of a wall. They can have a pit: what the object clears below the floor stays open if the object also has a block at the bottom of it.
 
 A saved room with [object doors](#object-doors) is entered through any of its doors, even several in one wall or on an upper floor. The rest of its walls stays closed, and its `sink` isn't used.
 
@@ -892,7 +892,7 @@ In towns, compounds and sites, the path to a saved building leads to the `SOUTH`
 
 ## Assemblies
 
-An assembly starts with one saved object and joins others to its doors, then to theirs. Build a few halls, corners, stairs and rooms by hand and [list their doors](#object-doors), and Iris puts every site together differently. Only saved objects can have doors, so an assembly takes no recipes.
+An assembly starts with one saved object and joins others to its doors, then to theirs. Build a few halls, corners, stairs and rooms by hand and [list their doors](#object-doors), and Iris puts every site together differently. Only saved objects can have doors, so an assembly takes no procedural objects.
 
 The three examples below are templates in [Iris Studio](/iris/studio/63b-generated-structures), with all their objects and doors.
 

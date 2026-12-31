@@ -2,7 +2,7 @@
 title: "Iris Studio: Overview"
 description: "What Iris Studio is for, how it works together with Iris and your server, and which pages to read"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -91,6 +91,6 @@ You need no account and no programming.
 
 - Rest the pointer on a button without text and its name appears.
 - **Shortcuts** at the bottom right of the workspace lists all keys. The `/` key opens it too.
-- **Search everywhere** at the top right finds files, settings and actions by name.
+- **Search** over the tree finds things, pages and settings by name. `Ctrl` + `K` puts the cursor there.
 - **Project issues** appears at the top right when a file has a mistake or something worth a second look. [Check and export](/iris/studio/45-check-export) explains it.
 - People who use Iris answer questions on the [Volmit Software Discord](https://volmitsoftware.com/discord).

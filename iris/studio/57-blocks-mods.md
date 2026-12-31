@@ -2,15 +2,15 @@
 title: "Iris Studio: Blocks and mods"
 description: "Bring the ores, trees, biomes and blocks of mods and datapacks into a pack, name blocks and give them a replacement"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, blocks, mods, datapacks, plugins, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-**Pack → Mods and datapacks** holds the mods and datapacks that you use in your project. It shows what each of them has, and brings its ores, plants, trees, biomes, structures, blocks and items into the pack.
+The list **Mods and datapacks**, under **Shared** in the tree on the left, holds the mods and datapacks that you use in your project. It shows what each of them has, and brings its ores, plants, trees, biomes, structures, blocks and items into the pack.
 
-**Pack → Blocks** is the place for blocks that need more than a click in the [block picker](/iris/studio/53-palettes#choose-a-block): a block you use in many places, or a block with a replacement for servers that don't have it. **Blocks** appears in **Pack** as soon as you have made the first one. The tab **Design** of an entry is its editor.
+The list **Blocks** above it is the place for blocks that need more than a click in the [block picker](/iris/studio/53-palettes#choose-a-block): a block you use in many places, or a block with a replacement for servers that don't have it. The tab **Design** of a block is its editor.
 
 | You want to | Go to |
 |---|---|
@@ -32,17 +32,16 @@ A mod is a `.jar` file. Mods for Fabric, Forge and NeoForge work. A datapack is 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/mods-add-editor.webm" aria-label="A mod is added from a file, Iris takes over its ore, one of its biomes goes into a region, two of its blocks are mixed into the cobblestone, and the map shows the new biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack** and click **Mods and datapacks**.
-2. Click the plus, **Add mod or datapack**, and choose one or several files. You can also drop them anywhere on Studio.
-3. The page of the mod opens. After several files, the list shows all of them.
+1. Click the plus beside **Mods and datapacks**, **Add mod or datapack**, and choose one or several files. You can also drop them anywhere on Studio.
+2. The page of the mod opens. After several files, the list shows all of them.
 
-In the desktop app, **Add datapack folder** beside the plus takes a datapack that is not packed.
+In the desktop app, the plus asks for **Files** or a **Datapack folder**. The folder is for a datapack that is not packed.
 
 **It holds nothing that Studio can use.** means that the file has no blocks, items, creatures or land. Many mods only change how the game plays.
 
 ### From a server
 
-In a project from a [paired server](/iris/studio/70-connect-server), the list has a part **On the server** with its mods and datapacks. **Add** beside a name takes that one, and **Add all** takes everything.
+In a project from a [paired server](/iris/studio/70-connect-server), the page **Mods and datapacks** has a part **On the server** with its mods and datapacks. **Add** beside a name takes that one, and **Add all** takes everything.
 
 Take a mod from the server when you have the choice. Some mods don't write into their files where their biomes lie and what ground they have, because their code decides that. The running server knows it, and Studio asks for it when a mod has biomes. The biome then gets its own ground instead of the one of its neighbors.
 
@@ -150,21 +149,21 @@ Studio lists the blocks of the Minecraft version that stands at the top of the p
 
 ## Give a block a name of its own
 
-An entry in **Pack → Blocks** holds one block with its states under a name you choose. Everywhere else you use the name. When you want another block, you change this one entry.
+An entry of the list **Blocks** holds one block with its states under a name you choose. Everywhere else you use the name. When you want another block, you change this one entry.
 
 ![A block of the pack with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/blocks-view.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **New block** | The plus at the top of the list adds an entry |
-| 2 | **Edit block and states** | Opens the block picker |
+| 1 | **New block** | The plus beside **Blocks** adds an entry |
+| 2 | **Choose block** | The pencil opens the block picker |
 | 3 | Picture | The block with the states you chose |
-| 4 | **Block states** | Each state in a line of its own. **Default** leaves it to Minecraft |
+| 4 | States | Each state in a line of its own, such as **Facing**. **Default** leaves it to Minecraft |
 | 5 | **Weight** | How often the block is chosen in a list of blocks |
 | 6 | **Backup** | [The replacement](#a-block-with-a-backup) |
 | 7 | **Add tile data** | What a block with contents holds, such as a sign or a spawner |
 
-**Used by** below the states lists every setting that uses the name. Click a line to open it there. **All references** appears when there are more than twelve, and opens the tab [Uses](/iris/studio/64-pack-references).
+The tab [Uses](/iris/studio/64-pack-references) lists every setting that uses the name. Click a line to open it there. **Not used** at the end of the settings means that there is none.
 
 | Name on screen | What it does | Starts with | What changes |
 |---|---|---|---|
@@ -172,12 +171,12 @@ An entry in **Pack → Blocks** holds one block with its states under a name you
 | **Debug** | Writes a line to the server console when the block is used | **False** | For finding out why a palette places nothing. It also needs the debug option in the [settings of Iris](/iris/03-configuration) |
 | **Choose backup**, **Clear backup** | Sets or removes the replacement | none | See below |
 | **Add tile data**, **Tile data** | Opens the contents of the block as a list of settings | none | It does not come along when you use the block by its name. Set it on the block in the palette, with the pencil beside it |
-| **Save as template** | Keeps the block for your [other projects](/iris/studio/44-projects-templates) | | |
-| **New block** | Adds another entry | | |
+
+The three dots beside the block have **Save as template**, which keeps it for your [other projects](/iris/studio/44-projects-templates).
 
 To use the name, open the block picker and click **Pack blocks**, which is there as soon as the pack has a block of its own. The picker shows only the blocks of your pack. Choose yours and click **Use block**. It says **Inherits** and the block behind the name. States you set here are for this one place, and it keeps them when you change the entry.
 
-One name can stand for another name, as long as they don't go round in a circle. Studio tells you when they do: **Circular reference. Choose a different base block.**
+One name can stand for another name, as long as they don't go round in a circle. Studio tells you when they do: **Circular block reference. Choose another base block.**
 
 ## A block with a backup
 
@@ -188,11 +187,11 @@ Minecraft gets blocks with almost every version, and mods bring their own. A ser
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/blocks-backup-editor.webm" aria-label="The block Amber floor gets a block of a mod and orange terracotta as its backup, and is then added to the ground of a biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack**, click **New**, the plus beside the search, and choose **Block**.
-2. Type `Amber floor` in **Name** and click **Create**. Click the tab **Design**.
-3. Click **Edit block and states**. Type the full id of the block, here `amberworks:amber_tiles`, and click **Select amberworks:amber_tiles**. Then click **Use block**.
+1. Click the plus beside **Blocks**.
+2. Type `Amber floor` in **Name** and click **Create**.
+3. Click **Choose block**, the pencil. Type the full id of the block, here `amberworks:amber_tiles`, and click **Select amberworks:amber_tiles**. Then click **Use block**.
 4. Click **Choose backup**, search for `orange_terracotta` and click **Use block**.
-5. Open a biome in **Pack → Biomes** and click **Design**, then **Materials**. Click **Add material**, then **Pack blocks**.
+5. Open a biome and click **Design**, then **Materials**. Click **Add block**, the plus beside **Blocks**, and then **Pack blocks**.
 6. Choose **Amber floor** and click **Use block**.
 
 On a server with that mod, the ground has amber tiles. On all other servers it has orange terracotta. Studio draws the block of a mod with its own picture when the [mod is in your project](#add-a-mod-or-a-datapack), and as a plain light cube otherwise. It never draws the backup.
@@ -228,7 +227,7 @@ There are three ways to choose such a block:
 
 Without the mod in your project, Studio has no picture for the block. The picker and the editor show a small cube icon, and cross-sections and the land draw a plain light cube. The same goes for a block whose shape is in the code of its mod, such as some machines, and for the blocks of plugins.
 
-The word **Unknown** beside the name means that Studio has neither the mod nor a server with it. The pack works all the same. Compare the id with the one in the mod, because a typing error looks exactly like this. [Project issues](/iris/studio/45-check-export#project-issues) reports an id that the connected server does not have.
+**No visible preview model for this block.** in the picker means that Studio has no picture for it. The pack works all the same. Compare the id with the one in the mod, because a typing error looks exactly like this. [Project issues](/iris/studio/45-check-export#project-issues) reports an id that the connected server does not have.
 
 If the block has states that Studio doesn't know, click **Set state** in the picker. Type the name under **State name**, such as `facing`, and the value under **State value**, such as `north`. **Reset states** removes them all.
 

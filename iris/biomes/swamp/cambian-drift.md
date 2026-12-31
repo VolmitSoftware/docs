@@ -75,9 +75,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `swamp/cambian-drift` | Trees | `procedural/trees/swamp/drift-mast`, `procedural/trees/swamp/snapped-drift-mast`, `procedural/trees/swamp/plated-fungus` |
 |  | Undergrowth | `procedural/undergrowth/swamp/bog-log`, `procedural/undergrowth/swamp/thorn-tangle` |

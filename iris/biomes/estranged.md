@@ -17,9 +17,9 @@ River, pond, and lake beds use the dimension hydrology palettes. Overworld beds 
 
 ## Procedural objects
 
-The `estranged` region adds these [recipes](/iris/17-procedural-objects) in all of its biomes. The page of a biome lists its own.
+The `estranged` region adds these [procedural objects](/iris/17-procedural-objects) in all of its biomes. The page of a biome lists its own.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Formations | `procedural/formations/surface/obelisk`, `procedural/formations/surface/boulder` |
 | Crystals | `procedural/crystals/surface/amethyst-cluster`, `procedural/crystals/surface/frostspar` |

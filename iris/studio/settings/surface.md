@@ -2,7 +2,7 @@
 title: "Settings: Ground, plants and ores"
 description: "Palettes, plants, slopes and ores"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, surface"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,7 +16,7 @@ How it works in the world is on [Surfaces, decorators and deposits](/iris/16-sur
 
 One or more blocks and the noise that mixes them. A list of blocks or a single block works too.
 
-Used on the pages [Dimensions](/iris/studio/settings/dimensions), [Ground, plants and ores](/iris/studio/settings/surface), [Placing objects](/iris/studio/settings/object-placement), [Water of a biome or region](/iris/studio/settings/water-policy), [Rivers, ponds and lakes](/iris/studio/settings/water), [Water below ground and at the coast](/iris/studio/settings/water-underground), [Parts of a recipe](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing structures](/iris/studio/settings/structure-placement).
+Used on the pages [Dimensions](/iris/studio/settings/dimensions), [Ground, plants and ores](/iris/studio/settings/surface), [Placing objects](/iris/studio/settings/object-placement), [Water of a biome or region](/iris/studio/settings/water-policy), [Rivers, ponds and lakes](/iris/studio/settings/water), [Water below ground and at the coast](/iris/studio/settings/water-underground), [Parts of a procedural object](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing structures](/iris/studio/settings/structure-placement).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|

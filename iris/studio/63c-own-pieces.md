@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures from your own pieces"
 description: "Take rooms from a template or from your own builds, change them in Minecraft, and let Iris join them door to door"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, structures, assemblies, objects, doors, worldedit"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -17,7 +17,7 @@ An assembly is a structure made of rooms that you built block by block. You make
 
 ## Start from a template
 
-1. In **Pack**, click **New** and choose **Structure**.
+1. Click the plus beside **Structures**.
 2. Type `My vaults` under **Name**, click **Start with** and choose **Sunken vaults**.
 3. Click **Create**. Studio adds the structure `structures/my-vaults.json`, seven objects in the folder `objects/my-vaults` and their doors.
 
@@ -25,7 +25,7 @@ The seven objects are a crossing, a hall, a bend, stairs, a cell, a vault and a 
 
 ## Take the pieces to Minecraft
 
-1. Open the list **Building parts** and click **Object grid** at its top. Choose the folder **My vaults**.
+1. Click **Building parts** in the tree. Click **All folders** and choose `objects/my-vaults`.
 2. Click **Select**, then **All**, then **Export**.
 3. Leave **Format** on **Schematic** and click **Save ZIP with 7 objects**.
 4. Unpack the ZIP into the folder for schematics of WorldEdit, which is `plugins/WorldEdit/schematics` on a server. [Load a schematic with WorldEdit](/iris/studio/47-download-blocks#load-a-schematic-with-worldedit) lists the others.
@@ -51,8 +51,8 @@ Two things have to stay as they are, or you set the doors again later:
 
 ## Bring them back
 
-1. In the object grid, open the folder **My vaults** and click **Import**. Choose the changed `.schem` files.
-2. **Folder** says `objects/my-vaults`, and the panel counts the names that are in use. Click **Replace**.
+1. Click the plus beside **Objects**, then **Import** and **Import objects**. Choose the changed `.schem` files.
+2. Click **Folder** and choose `my-vaults`. The panel counts the names that are in use. Click **Replace**.
 3. Leave **Keep air** on **True**. The air of a room tells Iris what to dig out.
 4. Click **Import**, followed by the number of objects.
 
@@ -67,19 +67,19 @@ The structure uses the changed pieces at once. Look at one of them and check tha
 
 **Weight**, **Min**, **Max** and **Zone** decide [how often it appears and where](/iris/studio/63b-generated-structures#assemblies).
 
-To start with no template at all, import your pieces and set their doors first. Then choose **Structure** under **New** and **Assembly** under **Start with**. It begins with an object of your pack. Without doors it stays the only piece.
+To start with no template at all, import your pieces and set their doors first. Then click the plus beside **Structures** and choose **Blank assembly** under **Start with**. It begins with an object of your pack. Without doors it stays the only piece.
 
 ## Look at the result
 
-The browser joins the pieces to one picture, **Assembly**, at the end of the sketch. In the [desktop app](/iris/studio/73-desktop-app), Iris plans the structure, and the list **Refused** says which pieces found no place and why. [What did not fit](/iris/studio/63-structures#what-did-not-fit) explains the reasons.
+The browser joins the pieces to one sketch, and **Next seed** shows another one. In the [desktop app](/iris/studio/73-desktop-app), Iris plans the structure, and the list **Refused** says which pieces found no place and why. [What did not fit](/iris/studio/63-structures#what-did-not-fit) explains the reasons.
 
 When the plan looks right, [place it in the world](/iris/studio/63b-generated-structures#place-it-in-the-world).
 
 ## Keep the set as a template
 
-1. Open the structure, click **Manage resource** (the three dots) and then **Save as template**.
+1. Click the three dots beside the structure and then **Save as template**.
 2. Type a name and click **Save template**. The template holds the structure, its objects, their doors and their markers.
-3. To give it to somebody, open **Overview**, then **My templates**, choose the template and click **Export template ZIP**.
+3. To give it to somebody, click the plus beside **Structures** and then **My templates**. Choose the template and click **Export template ZIP**.
 
 The other person clicks **Import template ZIP** in **My templates**. [Projects and templates](/iris/studio/44-projects-templates#my-templates) has more about it.
 

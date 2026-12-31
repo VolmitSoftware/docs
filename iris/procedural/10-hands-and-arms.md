@@ -9,9 +9,9 @@ dateCreated: 2026-12-27T00:00:00.000Z
 ---
 A hand is a part like a stem or a rock. You choose a pose and a size, and Iris draws the arm, the palm and every finger with its joints. In this guide you raise a weathered stone arm that moss and small trees have taken over. After it come a hand that carries an oak, one that holds water, two that almost touch, and a tree whose limbs are arms.
 
-![Four stone arms from one recipe, with moss, grass and small trees on their fingers](https://media.volmitsoftware.com/iris-assets/procedural/guide/10-hands.webp)
+![Four stone arms from one procedural object, with moss, grass and small trees on their fingers](https://media.volmitsoftware.com/iris-assets/procedural/guide/10-hands.webp)
 
-You need to know what a part, a role and a range are. [Your First Recipe](/iris/procedural/01-first-recipe) explains them.
+You need to know what a part, a role and a range are. [Your First Procedural Object](/iris/procedural/01-first-object) explains them.
 
 ## Raise an arm
 
@@ -27,7 +27,7 @@ Save this as `procedural/hands/weathered-hand.json`.
 
 ![Three wooden arms that reach out of the ground with half open hands](https://media.volmitsoftware.com/iris-assets/procedural/guide/10-arm.webp)
 
-`size` is the number of blocks from the wrist to the longest fingertip. The arm and the fingers are measured by it, and the arm adds one and a half times as much. With 22 to 28 the whole thing is about 50 to 60 blocks high. The same recipe with a `size` of 10 stands in a garden, and with 50 it is a landmark.
+`size` is the number of blocks from the wrist to the longest fingertip. The arm and the fingers are measured by it, and the arm adds one and a half times as much. With 22 to 28 the whole thing is about 50 to 60 blocks high. The same procedural object with a `size` of 10 stands in a garden, and with 50 it is a landmark.
 
 ## Choose a pose
 
@@ -406,12 +406,12 @@ Hands grow from any other part. Here they are the limbs of a dead tree. Save thi
 
 ## In Iris Studio
 
-1. Click **New** in **Pack**, choose **Recipe** and pick a template under **Start with**: **Giant hand**, **Cupped hand** or **Almost touching hands**.
-2. Click the hand in the **Hierarchy**. The picture of the hand at the top of **Parts** opens the list of poses, each drawn with your own settings.
+1. Click the plus beside **Objects** and pick a template under **Start with**: **Giant hand**, **Cupped hand** or **Almost touching hands**.
+2. Click the hand in the list **Parts**. The picture of the hand at the top of **Part** opens the list of poses, each drawn with your own settings.
 3. Below **Fingers** is a button for the thumb and for each finger. Click one to give it settings of its own.
 4. To add a hand to another object, select the part it grows from and choose **Add child → Hand**. While a hand is selected, the same panel can put a part on its **Fingertips**.
 
-[Recipes](/iris/studio/56-procedural#hand) shows what the settings change.
+[Procedural objects](/iris/studio/56-procedural#hand) shows what the settings change.
 
 ## Next
 

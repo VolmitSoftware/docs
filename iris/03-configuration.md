@@ -165,7 +165,7 @@ To manage the timeouts yourself, set the corresponding options to `false` and re
 |-----|---------|--------------|-----|
 | `generationTransitionWidthBlocks` | `256` | Next generation activation | Width of terrain-height and water-level transitions beside saved chunks. Range: 16–8192 blocks. Existing transitions keep their recorded width |
 | `defaultWorldType` | `"overworld"` | Live | **Bukkit only.** Pack used when a world or Studio command omits one, or a world generator entry uses the bare `Iris` generator. Mod loaders use `modded.json`'s `defaultPack` |
-| `preventLeafDecay` | `true` | **Restart** | Makes the leaves of saved objects persistent. Separate from the dimension's `preventLeafDecay` pack setting. Recipes use their own `leafDecay` instead of both |
+| `preventLeafDecay` | `true` | **Restart** | Makes the leaves of saved objects persistent. Separate from the dimension's `preventLeafDecay` pack setting. Procedural objects use their own `leafDecay` instead of both |
 
 Transitions change only new chunks. The new terrain keeps its local shape as its height meets the saved boundary. Cave openings and physical biome matching use only the first four blocks beside that boundary. The remaining band uses the new pack's materials and biomes.
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Linked folder"
 description: "Keep a project and a pack folder on your computer the same, and edit the files in VSCode, Zed or another program"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, desktop, folder, vscode, zed, json"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -24,11 +24,11 @@ To start from a folder, click **Open folder** on the start page and choose the f
 
 To link a project that is open:
 
-1. Click **Linked folder** in the toolbar, beside **History**.
+1. Click **Linked folder** in the tree, under **Project**.
 2. Click **Choose folder**.
 3. Choose an empty folder, or one that holds the same pack.
 
-<video src="https://media.volmitsoftware.com/iris-assets/studio/server/folder-editor.webm" aria-label="Opening Linked folder in the toolbar, choosing an empty folder that then gets the whole pack, and writing the files for VSCode and Zed" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/server/folder-editor.webm" aria-label="Opening Linked folder in the tree, choosing an empty folder that then gets the whole pack, and writing the files for VSCode and Zed" autoplay muted loop playsinline controls preload="metadata"></video>
 
 An empty folder gets the whole pack. If the folder holds the same pack, files that only one side has are copied to the other. For files that are different, Studio [asks you which version to keep](#when-both-sides-changed) and changes none of them before that. It refuses a folder with another pack.
 
@@ -84,7 +84,7 @@ Shortcuts to files elsewhere (symbolic links) are not supported and appear under
 
 You can write a whole pack in a text editor and keep Studio beside it for the maps. Apart from objects and pictures, every file of a pack is plain text, and Studio adds files that tell VSCode and Zed which settings Iris has.
 
-1. Click **Linked folder** in the toolbar.
+1. Click **Linked folder** in the tree.
 2. Click **Open in VSCode** or **Open in Zed**. If the project has no folder yet, Studio asks for one first. An empty folder is fine.
 3. When Zed asks whether you trust the project, say yes. Without that it suggests nothing.
 4. Open `biomes/temperate/meadows.json` and start a line with `"`. The list shows the settings of a biome.
@@ -106,7 +106,7 @@ If there is no button for your editor, click **VSCode and Zed files**. Then choo
 |---|---|
 | `<key>.code-workspace` | The settings for VSCode |
 | `.zed/settings.json` | The settings for Zed |
-| `.iris/schema/` | The description of every kind of file and [snippet](/iris/studio/41-edit-settings#snippets), used by both |
+| `.iris/schema/` | The description of every kind of file and [shared setting](/iris/studio/41-edit-settings#shared-settings), used by both |
 
 If you have a `.code-workspace` file or Zed settings of your own there, Studio adds its lines and keeps the rest. A settings file with comments or mistakes in it stays as it is, and the message says so.
 

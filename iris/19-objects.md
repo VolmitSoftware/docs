@@ -13,7 +13,7 @@ An Iris object is a saved build with its blocks and block-entity data. It is sto
 
 Custom blocks from a content provider keep their qualified provider IDs when saved. CraftEngine furniture entities are not captured by direct previews. See [28 - Integrations](/iris/28-integrations).
 
-The [Objects](/iris/studio/54-objects) view of Iris Studio shows all objects and recipes of a pack in 3D. Studio also [compares two objects](/iris/studio/55-object-designer#compare-objects), places them in biomes, and imports and exports files ([section 5](#5-importing-and-exporting-files)). It needs no server.
+[Iris Studio](/iris/studio/54-objects) shows all saved and procedural objects of a pack as pictures and in 3D. Studio also [compares two objects](/iris/studio/55-object-designer#compare-objects), places them in biomes, and imports and exports files ([section 5](#5-importing-and-exporting-files)). It needs no server.
 
 ## Capture and save an object
 
@@ -154,7 +154,7 @@ The paste lands on the block you are looking at, with the object bottom resting 
 
 Alias `u`. It reverts pastes and `/iris structure place` placements, not blocks you placed by hand.
 
-`<object>` can also be a [recipe](/iris/17-procedural-objects), such as `procedural/trees/hill-oak`. Then the first of its variants is pasted. Add `#` and a number for another one: `procedural/trees/hill-oak#2` is the third.
+`<object>` can also be a [procedural object](/iris/17-procedural-objects), such as `procedural/trees/hill-oak`. Then the first of its variants is pasted. Add `#` and a number for another one: `procedural/trees/hill-oak#2` is the third.
 
 `paste ... edit=true` also gives you a wand fitted to the pasted bounds. The selection follows the pasted rotation and encloses its transformed footprint. To edit an existing object, paste it, change it, then save the same key with `overwrite=true`.
 
@@ -165,7 +165,7 @@ Inspection and maintenance:
 - `/iris object dust` (alias `d`): gives Glowstone Dust named "Dust of Revealing". Right-click a block in an Iris world and Iris names the placement that owns it. If saved biome information is still loading, Iris asks you to reveal the block again shortly. The inspection resumes on your next click after the data is ready.
 - `/iris find object <object> [teleport=true]`: `/iris goto object` is the same command under an alias. You have to be standing in an Iris world. It searches outward for a generated instance and gives up after 120 seconds. `teleport=false` prints the coordinates instead of moving you.
 
-Leaves decay when no log is within six blocks of them. To fix a tree, open it in the [object view](/iris/studio/54-objects) of Iris Studio, or select several trees in the object grid.
+Leaves decay when no log is within six blocks of them. To fix a tree, open it in [Iris Studio](/iris/studio/54-objects), or select several trees in the object grid.
 
 ## 5. Importing and exporting files
 
@@ -173,7 +173,7 @@ Iris Studio reads and writes object files on your computer. It needs no server.
 
 ### Import into a pack
 
-1. Open the pack in Studio and choose **Import objects**, or drop the files on the window. Studio takes `.iob` files, Sponge and WorldEdit `.schem` files, and Minecraft structure files in `.nbt` format, one by one or as a whole folder.
+1. Open the pack in Studio and click the plus beside **Objects**, then **Import** and **Import objects**. You can also drop the files on the window. Studio takes `.iob` files, Sponge and WorldEdit `.schem` files, and Minecraft structure files in `.nbt` format, one by one or as a whole folder.
 2. Choose the folder of the pack in **Folder**.
 3. Choose **Keep both** or **Replace** for names that the pack uses already.
 4. Leave **Keep air** off for scenery. It saves the air blocks of the build in the object, and placements in biomes and regions do not write them.
@@ -183,7 +183,7 @@ Block entities such as chests, signs and spawners come along. The lowest layer t
 
 ### Export from a pack
 
-Select one or more objects in the **Objects** view and choose **Export objects**. **Schematic** writes a `.schem` file for WorldEdit, and **Iris object** writes the `.iob` file. Several objects are saved as one ZIP file that keeps their folders.
+Click **Objects** in the tree, then **Select**. Click the objects you want and choose **Export**. **Schematic** writes a `.schem` file for WorldEdit, and **Iris object** writes the `.iob` file. Several objects are saved as one ZIP file that keeps their folders.
 
 [Download blocks](/iris/studio/47-download-blocks) shows how to load a schematic with WorldEdit.
 

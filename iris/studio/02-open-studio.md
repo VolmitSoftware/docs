@@ -2,7 +2,7 @@
 title: "Iris Studio: Open Studio"
 description: "Use Iris Studio in the browser or install the app for macOS, Windows or Linux, and move projects between computers"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, install, desktop"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -41,7 +41,7 @@ Click **Unsaved**, then **Save recovery ZIP**, and open that file later with **O
 
 ## As an app
 
-The app contains Iris itself. It shows the finished land instead of a sketch, and it can make a world ahead of time. The downloads are on the [releases page](https://github.com/VolmitSoftware/iris-studio/releases) of Iris Studio. Open the top entry and look under **Assets**. If the page has no download for you, use Studio in the browser.
+The app contains Iris itself. It shows the finished land instead of a sketch, and it can generate a whole area as a trial. The downloads are on the [releases page](https://github.com/VolmitSoftware/iris-studio/releases) of Iris Studio. Open the top entry and look under **Assets**. If the page has no download for you, use Studio in the browser.
 
 | Computer | File |
 |---|---|
@@ -96,7 +96,7 @@ The start page shows your version at the bottom left. Use the Iris version with 
 
 | | Browser | App |
 |---|---|---|
-| Every design step, view and setting | Yes | Yes |
+| Every design step, page and setting | Yes | Yes |
 | Map and 3D land | The land where Iris puts it, with sketched rivers, trees and plants | The finished land, made by Iris |
 | Templates, history, undo | Yes | Yes |
 | Save and open ZIP files | Yes | Yes |
@@ -104,11 +104,11 @@ The start page shows your version at the bottom left. Use the Iris version with 
 | Save the pack as a folder | No | **Export pack folder** |
 | Compile the pack into one `.iris` file | No | **Compile .iris** |
 | Save as a Minecraft datapack | No | **Minecraft datapack** |
-| Let Iris check the pack | No | **Validate with Iris** and **Iris checks** |
-| Make a world ahead of time | No | **Pregeneration** |
+| Let Iris check the whole pack | No | **Validate with Iris** |
+| Generate a whole area as a trial | No | [**Iris checks**](/iris/studio/65-pregeneration) |
 | [Pair a server](/iris/studio/70-connect-server) | Yes | Yes |
 | Let other programs edit a project | No | **Agent access (MCP)** |
-| Pop a view out into its own window | Yes | On macOS |
+| Put a picture into a window of its own | Yes | On macOS |
 
 You can also use both together. The browser shows the finished land while the app runs on the same computer with the same project open. [Desktop app](/iris/studio/73-desktop-app) explains how to pair them.
 
@@ -127,7 +127,7 @@ Studio does not send your projects anywhere. You carry them over as a ZIP. This 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/learn/move-editor.webm" aria-label="Saving the project as a ZIP on one computer and opening it with Open ZIP on another" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the project and click **Export dimension** at the bottom right.
+1. Open the project and click **Export**, the last row of the tree.
 2. Click **Save ZIP**. The file has the name of your dimension, for example `amber-hills.zip`.
 3. Copy the file to the other computer.
 4. Open Studio there and click **Open ZIP** on the start page.

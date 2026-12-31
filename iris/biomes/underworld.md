@@ -53,7 +53,7 @@ The thirteen regions and the global Deep Dark band remain recognizable at the sa
 
 ## Structures and terrain parity
 
-Underworld does not copy Overworld ores, deposits, palettes, or colors. Those systems are intentionally independent. It imports no features of Minecraft and generates no Minecraft structures, see [What the built-in packs keep](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep). The towns, castles, dungeons and other [generated structures](/iris/46-overworld-structures#in-underworld) share their keys and placements with Overworld and are built of Nether materials. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Recipes have the same keys, shapes, chances, seeds and support settings, with Nether materials.
+Underworld does not copy Overworld ores, deposits, palettes, or colors. Those systems are intentionally independent. It imports no features of Minecraft and generates no Minecraft structures, see [What the built-in packs keep](/iris/22-native-structures-datapacks#what-the-built-in-packs-keep). The towns, castles, dungeons and other [generated structures](/iris/46-overworld-structures#in-underworld) share their keys and placements with Overworld and are built of Nether materials. Terrain shape, selection geometry, child layout, cave shapes, and floating-island geometry follow Overworld. Procedural objects have the same keys, shapes, chances, seeds and support settings, with Nether materials.
 
 Frozen surface decorations use compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Soul forms use soul soil and bone. Blackstone forms use blackstone and crying obsidian.
 

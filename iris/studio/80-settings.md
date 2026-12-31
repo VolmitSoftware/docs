@@ -2,7 +2,7 @@
 title: "Iris Studio: All settings"
 description: "Every setting of every file in a pack, and how to read the lists"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,23 +16,23 @@ Looking for one name? [Settings from A to Z](/iris/studio/settings/a-z) lists ev
 
 Each kind of file has a folder of its own, and a page of its own here. If the words are unknown to you, read [the ideas behind a world](/iris/studio/01-concepts) first.
 
-| Folder | What is in it | Settings | Where Studio shows it |
+| Folder | What is in it | Settings | In the tree |
 |---|---|---|---|
-| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 132 | [Materials](/iris/studio/53-palettes) |
-| [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Settings](/iris/studio/41-edit-settings) |
+| [`biomes`](/iris/studio/settings/biomes) | One kind of landscape: ground, height, plants, objects | 132 | [Biomes](/iris/studio/52-geography) |
+| [`blocks`](/iris/studio/settings/blocks) | A block with a name of your own | 6 | [Blocks](/iris/studio/57-blocks-mods) |
 | [`caves`](/iris/studio/settings/caves) | A cave design: tunnels, caverns, or a cave made of noise | 96 | [Caves](/iris/studio/62-cave-explorer) |
-| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 134 | [Materials](/iris/studio/53-palettes) |
-| [`doors`](/iris/studio/settings/doors) | The doorways and markers of an object, where structures join it to others | 2 | [Settings](/iris/studio/41-edit-settings) |
-| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 34 | [Settings](/iris/studio/41-edit-settings) |
-| [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise atlas](/iris/studio/68-noise-atlas) |
-| [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Noise atlas](/iris/studio/68-noise-atlas) |
+| [`dimensions`](/iris/studio/settings/dimensions) | The world itself: size, water level, regions, caves, rivers | 134 | [Dimension](/iris/studio/52-geography), [Water](/iris/studio/60-hydrology) |
+| [`doors`](/iris/studio/settings/doors) | The doorways and markers of an object, where structures join it to others | 2 | [Doors](/iris/studio/54b-doors) |
+| [`entities`](/iris/studio/settings/entities) | A mob with its name, equipment and abilities | 34 | [Creatures](/iris/studio/61-entities-loot) |
+| [`expressions`](/iris/studio/settings/expressions) | A formula that works like a noise style | 12 | [Noise designs](/iris/studio/69-noise-designer) |
+| [`generators`](/iris/studio/settings/generators) | The noise that makes hills, plains and sea floors | 32 | [Terrain shapes](/iris/studio/58-noise) |
 | [`image-maps`](/iris/studio/settings/image-maps) | A picture that decides heights, biomes or regions | 56 | [Image maps](/iris/studio/59-image-maps) |
-| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Settings](/iris/studio/41-edit-settings) |
-| [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Settings](/iris/studio/41-edit-settings) |
-| [`procedural`](/iris/studio/settings/procedural) | A recipe that grows trees, rocks and ruins in many versions | 16 | [Objects](/iris/studio/54-objects) |
-| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Settings](/iris/studio/41-edit-settings) |
-| [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Settings](/iris/studio/41-edit-settings) |
-| [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 6 | [Structures](/iris/studio/63-structures) |
+| [`loot`](/iris/studio/settings/loot) | What chests and mobs hold | 41 | [Loot](/iris/studio/61-entities-loot) |
+| [`markers`](/iris/studio/settings/markers) | Spots inside objects where mobs can spawn | 4 | [Markers](/iris/studio/61-entities-loot) |
+| [`procedural`](/iris/studio/settings/procedural) | A procedural object that grows trees, rocks and ruins in many versions | 16 | [Trees](/iris/studio/56-procedural), [Plants and rocks](/iris/studio/56-procedural), [Objects](/iris/studio/54-objects), [Building parts](/iris/studio/63c-own-pieces) |
+| [`regions`](/iris/studio/settings/regions) | A part of the world with its own set of biomes | 33 | [Regions](/iris/studio/52-geography) |
+| [`spawners`](/iris/studio/settings/spawners) | Where, when and how often mobs appear | 13 | [Spawns](/iris/studio/61-entities-loot) |
+| [`structures`](/iris/studio/settings/structures) | A village, a castle, a dungeon or a group of objects, built from rules | 6 | [Towns](/iris/studio/63b-generated-structures), [Castles](/iris/studio/63b-generated-structures), [Dungeons](/iris/studio/63b-generated-structures), [Structures](/iris/studio/63-structures) |
 
 ## Parts that many files share {#shared}
 
@@ -46,8 +46,8 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 | [Placing objects](/iris/studio/settings/object-placement) | Where trees, rocks and houses stand, and how they meet the ground | 116 |
 | [Placing structures](/iris/studio/settings/structure-placement) | Where structures stand, and which ones Minecraft builds itself | 72 |
 | [Generated structures](/iris/studio/settings/structure-layouts) | Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules | 220 |
-| [Parts of a recipe](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a recipe | 302 |
-| [Buildings in a recipe](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a recipe | 161 |
+| [Parts of a procedural object](/iris/studio/settings/procedural-parts) | Stems, branches, blobs, materials and the other parts of a procedural object | 302 |
+| [Buildings in a procedural object](/iris/studio/settings/procedural-buildings) | Walls, roofs, rooms and furniture of a procedural object | 161 |
 | [Rivers, ponds and lakes](/iris/studio/settings/water) | Rivers, ponds and lakes of a dimension | 147 |
 | [Water below ground and at the coast](/iris/studio/settings/water-underground) | Cave pools, springs, lava caves, sea inlets and sea caves | 56 |
 | [Water of a biome or region](/iris/studio/settings/water-policy) | How wet an area is, and which water it may have | 42 |
@@ -58,7 +58,7 @@ Some groups of settings appear in many files. A palette of blocks looks the same
 
 | Column | What it says |
 |---|---|
-| **Setting** | The name in words, as the **Design** section shows it, and below it the name in the file, as the **Settings** list shows it |
+| **Setting** | The name in words, as the **Design** tab shows it, and below it the name in the file, as the **Settings** tab shows it |
 | **What it does** | The effect in the world. A setting that it names is a link when it is on the same page |
 | **Value** | What you can enter, with the smallest and the largest number. A link leads to the settings or the list behind it |
 | **When left out** | What Iris uses when the file does not mention the setting |
@@ -95,9 +95,9 @@ To go back to a default, take the setting out of the file with the cross behind 
 
 1. Open the file and select **Settings**.
 2. Type a part of the name into **Find a setting**. The list shows the settings that the file has and those that you can add.
-3. A setting can sit inside another one, such as `zoom` inside `style`. Click **Search nested** to look through all levels.
+3. A setting can sit inside another one, such as `zoom` inside `style`. The search finds those too and lists them under **Other levels**. Click one to go there.
 
-To find a setting anywhere in the pack, use [Search everywhere](/iris/studio/43-search-history#search-everywhere). Hold the pointer over the name of a setting to read what it does without leaving Studio.
+To find a setting anywhere in the pack, type its name into the [search over the tree](/iris/studio/43-search-history). Hold the pointer over the name of a setting to read what it does without leaving Studio.
 
 ## Names from Minecraft {#minecraft}
 

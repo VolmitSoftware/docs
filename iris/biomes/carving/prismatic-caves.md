@@ -277,9 +277,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/prismatic-black`, `carving/prismatic-black-child` | Rocks | `procedural/rocks/prismatic/black-spikes`, `procedural/rocks/prismatic/black-rubble` |
 |  | Crystals | `procedural/crystals/prismatic/black-shards`, `procedural/crystals/prismatic/black-prisms` |

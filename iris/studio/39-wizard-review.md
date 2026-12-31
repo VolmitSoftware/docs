@@ -2,7 +2,7 @@
 title: "Iris Studio: Review"
 description: "Check a new dimension, create the project and find every design decision again later"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, wizard, review"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,7 +14,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **2169 files ready** | The number of files. **Resource references checked.** means that every file another one asks for is there |
+| 1 | **3751 files ready** | The number of files. **Resource references checked.** means that every file another one asks for is there |
 | 2 | The list | What the pack holds, by kind |
 | 3 | The preview | The region you looked at last, with all steps together |
 
@@ -42,7 +42,7 @@ The workspace opens at the place you looked at, with the same world seed. From t
 
 ## What the numbers mean
 
-A pack is a folder of small files. Studio sorts them by what they are, with the same names that **Pack** has in the workspace. The list shows only the kinds your design uses. The last column is what a Standard Overworld has.
+A pack is a folder of small files. Studio sorts them by what they are, with the same names as the [tree](/iris/studio/03-screen-tour#the-tree) of the workspace. The list shows only the kinds your design uses. The last column is what a Standard Overworld has.
 
 | Name | What it holds | Which step makes them | Example |
 |---|---|---|---|
@@ -52,12 +52,12 @@ A pack is a folder of small files. Studio sorts them by what they are, with the 
 | **Terrain shapes** | The rules for the shape of the land | [Geography](/iris/studio/32-wizard-geography) | 16 |
 | **Noise designs** | Patterns made from formulas, for example for boards and stripes on buildings | The library regions | 8 |
 | **Caves** | The shape of caves | [Underground](/iris/studio/36-wizard-underground) | 28 |
-| **Trees**, **Plants and rocks**, **Objects**, **Recipes** | Trees, boulders and other models. A recipe builds a new model each time | [Vegetation](/iris/studio/37-wizard-vegetation), [Structures](/iris/studio/38-wizard-structures) | 62 trees and 88 recipes |
-| **Castles**, **Dungeons**, **Towns**, **Structures** | Places that Iris puts together from many models | [Structures](/iris/studio/38-wizard-structures) | 25, 28, 22 and 28 |
-| **Building parts** | The houses, rooms and walls these places are made of | [Structures](/iris/studio/38-wizard-structures) | 351 |
-| **Creatures**, **Spawns**, **Markers** | Creatures, when and where they appear, and marked spots inside buildings | [Structures](/iris/studio/38-wizard-structures) | 61, 50 and 50 |
-| **Loot** | What chests and creatures give | [Structures](/iris/studio/38-wizard-structures) | 76 |
-| **Shared settings** | Parts that several files use, such as a list of wall blocks | The library regions | 1180 |
+| **Trees**, **Plants and rocks**, **Objects** | Trees, boulders and other models. Most are procedural objects, which look different each time | [Vegetation](/iris/studio/37-wizard-vegetation), [Structures](/iris/studio/38-wizard-structures) | 62 trees and 80 objects |
+| **Towns**, **Castles**, **Dungeons**, **Structures** | Places that Iris puts together from many models | [Structures](/iris/studio/38-wizard-structures) | 37, 24, 28 and 63 |
+| **Building parts** | The houses, rooms and walls these places are made of | [Structures](/iris/studio/38-wizard-structures) | 582 |
+| **Creatures**, **Spawns**, **Markers** | Creatures, when and where they appear, and marked spots inside buildings | [Structures](/iris/studio/38-wizard-structures) | 57, 46 and 46 |
+| **Loot** | What chests and creatures give | [Structures](/iris/studio/38-wizard-structures) | 102 |
+| **Shared settings** | Parts that several files use, such as a list of wall blocks | The library regions | 2404 |
 
 Most files come with the regions from the library. A design from **Blank** has only a handful. Many files are nothing to worry about: Iris reads the ones it needs.
 
@@ -115,27 +115,27 @@ You do not have to wait for the last step to read a message. The one about the n
 
 ## Change your mind later
 
-Every decision of the twelve steps is a value in a file, and every value stays open. You do not come back to the wizard for it. In the workspace, the side **Pack** has an editor for each part:
+Every decision of the twelve steps is a value in a file, and every value stays open. You do not come back to the wizard for it. In the workspace, the [tree](/iris/studio/03-screen-tour#the-tree) has a page for each part:
 
-![The side Pack of a new project with the list of its parts](https://media.volmitsoftware.com/iris-assets/studio/wizard2/after.webp)
+![A new project in the workspace, with the tree of its parts and the map](https://media.volmitsoftware.com/iris-assets/studio/wizard2/after.webp)
 
 <div class="studio-demo">
 <p><strong>More water in a finished project</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard2/change-clip-editor.webm" aria-label="Opening Water in Pack, looking at the region in 3D and setting the water density to 1" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard2/change-clip-editor.webm" aria-label="Opening Water in the tree, looking at the region in 3D and setting the water density to 1" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack** at the top left, then **Water**.
+1. Click **Water** in the tree.
 2. Click **3D** above the preview.
-3. Type `1` in **Water density** and click **Set**, or press `Enter`. More streams and ponds appear, as in the [Water](/iris/studio/35-wizard-water) step.
+3. Type `1` in **Water density** and press `Enter`. More streams and ponds appear, as in the [Water](/iris/studio/35-wizard-water) step.
 4. Studio saves the change by itself. Press `Ctrl` + `Z` to take it back (`Command` + `Z` on a Mac).
 
-| I want to change | Where in **Pack** | File and field |
+| I want to change | Where in the tree | File and field |
 |---|---|---|
 | The name of the dimension | **Dimension → Design → [Geography](/iris/studio/52-geography)** | `dimensions/<identifier>.json`: `name` |
 | Floor, ceiling and sea level | The same tab, **World settings** | `dimensionHeight`, `fluidHeight` |
 | How much is land, and how wide lands and seas are | The same tab, group **Geography** | `landChance`, `continentZoom` |
 | Which regions there are and how large they are | The same tab. The [map](/iris/studio/50-maps) shows the result on its layer **Regions** (`2`) | `dimensions/<identifier>.json`: `regions`, `regionZoom` |
-| Which biomes a region has | **Regions**, then the region, **Design → Geography** | `regions/<key>.json`: `landBiomes`, `seaBiomes`, `shoreBiomes`, `caveBiomes` |
+| Which biomes a region has | **Regions**, then the region, **Design** | `regions/<key>.json`: `landBiomes`, `seaBiomes`, `shoreBiomes`, `caveBiomes` |
 | How high and how rough the hills are | **Biomes**, then the biome, **Design → Geography** for the height. **[Terrain shapes](/iris/studio/58-noise)** for the shape | `generators` in the biome, and `generators/<key>.json` |
 | The blocks of ground, seabed and beach | **Biomes**, then the biome, **Design → [Materials](/iris/studio/53-palettes)** | `biomes/<key>.json`: `layers` |
 | The rock below | **Dimension → Design → Materials** | `dimensions/<identifier>.json`: `rockPalette` |
@@ -144,9 +144,9 @@ Every decision of the twelve steps is a value in a file, and every value stays o
 | Shape, depth and pillars of the caves | **[Caves](/iris/studio/62-cave-explorer)**, then **Halls**, **Design** | `caves/halls.json` |
 | Trees and how many there are | **[Trees](/iris/studio/56-procedural)** for the tree, the **Geography** of the biome for the number | `procedural/trees/canopy.json`, and `proceduralObjects` in the biome |
 | Flowers, grass and other ground plants | **Biomes**, then the biome, **Design → Geography**, **Vegetation and objects** | `biomes/<key>.json`: `decorators` |
-| Villages, dungeons and their distance | **[Castles, Towns, Dungeons and Structures](/iris/studio/63b-generated-structures)**, then the place, **Design** | `structures/<key>.json`, and `structures` in the dimension or region |
+| Villages, dungeons and their distance | **[Towns, Castles, Dungeons and Structures](/iris/studio/63b-generated-structures)**, then the place, **Design** | `structures/<key>.json`, and `structures` in the dimension or region |
 | Creatures and the contents of chests | **[Creatures, Spawns, Markers and Loot](/iris/studio/61-entities-loot)** | `spawners/`, `entities/`, `loot/` |
-| Anything else | [Search everywhere](/iris/studio/43-search-history) | Type the word you remember from the wizard |
+| Anything else | [**Search**](/iris/studio/43-search-history) over the tree | Type the word you remember from the wizard |
 
 You can also start again without losing anything: open the start page, click **Create dimension** and make a second project. The first one stays in the list.
 

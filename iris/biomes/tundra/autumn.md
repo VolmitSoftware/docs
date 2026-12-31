@@ -102,9 +102,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `tundra/autumn` | Trees | `procedural/trees/tundra/`: `golden-larch`, `young-larch`, `rowan`, `broken-larch` |
 |  | Undergrowth | `procedural/undergrowth/tundra/burning-bush`, `procedural/undergrowth/tundra/autumn-bramble`, `procedural/undergrowth/tundra/jagged-stump`; `procedural/undergrowth/temperate/pumpkin-patch` |
@@ -166,7 +166,7 @@ In that immediate child choice it contributes `1` of `8` slots (12.50%); later c
 - **Overworld:** `minecraft:taiga` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:lily_of_the_valley`, `minecraft:white_tulip`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
 - **Underworld:** `minecraft:soul_sand_valley` identity; surface 1 block: `minecraft:soul_soil`, `minecraft:soul_sand`, `minecraft:warped_nylium`; 2-4 blocks: `minecraft:soul_soil`, `minecraft:netherrack`; 6-18 blocks: `minecraft:basalt`, `minecraft:blackstone`; ground cover `minecraft:crimson_roots`, `minecraft:warped_roots`, `minecraft:warped_fungus`, `minecraft:nether_sprouts`, `minecraft:soul_fire`.
 
-Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four recipes add young, mature, leaning and forked poplars between them.
+Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four procedural trees add young, mature, leaning and forked poplars between them.
 
 ```none
 /iris find biome tundra/amber-poplar-forest

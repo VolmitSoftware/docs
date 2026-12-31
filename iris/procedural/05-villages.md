@@ -28,12 +28,12 @@ A village is a structure with a layout. Structures have a folder of their own. S
 
 - `count` is how many buildings a village has, here five to seven.
 - `roads` is how many main roads leave the square. Smaller lanes branch off by themselves.
-- Every house gets a plot and looks at the road. The params `width` and `depth` of the recipe take the size of that plot.
+- Every house gets a plot and looks at the road. The params `width` and `depth` of the object take the size of that plot.
 - `maxSizeChunks` is how far the village may reach from its middle, in chunks. 5 is enough for about a dozen houses.
 
 ## Put a well on the square
 
-The well is a small recipe of boxes and fences. Save it as `procedural/village/well.json`.
+The well is a small procedural object of boxes and fences. Save it as `procedural/village/well.json`.
 
 ```json
 {
@@ -498,7 +498,7 @@ An iron golem works the same way. `entities/village/golem.json`:
 }
 ```
 
-The golem needs a place outside. This recipe is one flat stone. Save it as `procedural/village/guard-stone.json`.
+The golem needs a place outside. This object is one flat stone. Save it as `procedural/village/guard-stone.json`.
 
 ```json
 {
@@ -675,10 +675,10 @@ Save this as `structures/villages/willowbrook.json`.
 
 ## In Iris Studio
 
-1. Open **Pack**, click **New**, the plus beside the search, and choose **Town**. Under **Start with**, **Hamlet** gives you a village with its recipes, ready to change.
+1. Click the plus beside **Towns**. Under **Start with**, **Hamlet** gives you a village with its procedural objects, ready to change.
 2. The **Design** tab has the settings of this page under the same names: **Count**, **Buildings**, **Wall**, **Fields**, **Gardens** and **Furniture**. In an entry of **Buildings**, choose your house under **Place**.
 3. **Themes**, **Decay** and **Radius in chunks**, which is `maxSizeChunks`, are at the end of the **Structure** tab.
-4. A click on the picture of a building opens its recipe. A **Fixture** in a room has a field for its **Marker**.
+4. A click on the picture of a building opens its procedural object. A **Fixture** in a room has a field for its **Marker**.
 
 The [desktop app](/iris/studio/73-desktop-app) shows the plan of a whole village and draws it again after every change. [Make a village](/iris/studio/63b-generated-structures#make-a-village) goes through it in pictures.
 

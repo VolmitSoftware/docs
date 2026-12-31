@@ -93,7 +93,7 @@ test('sidebar renders subgroup context and keeps browsing state within a project
     assert.ok(sidebar);
     assert.equal(sidebar.querySelector('[aria-current="page"]').textContent, 'Dimensions');
     assert.deepEqual([...sidebar.querySelectorAll('.reference-subgroup-heading')].map((heading) => heading.textContent), [
-      'Start here', 'Build your own dimension', 'The design steps', 'The workspace', 'Views', 'Editors in Pack', 'Iris, server and desktop app', 'Reference',
+      'Start here', 'Build your own dimension', 'The design steps', 'The workspace', 'World', 'Land', 'Nature and builds', 'Life', 'Shared', 'Iris, server and desktop app', 'Reference',
       'Make your own', 'Every field',
       'Pack structure', 'Terrain', 'Image maps', 'Structures and objects', 'Surfaces and loot'
     ]);

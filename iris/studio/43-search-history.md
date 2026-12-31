@@ -2,7 +2,7 @@
 title: "Iris Studio: Search, undo and history"
 description: "Find anything in a project, take changes back, name versions and recover a draft"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, search, undo, history, versions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -17,27 +17,22 @@ A pack can hold hundreds of things. This page shows how to find the one you need
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/search-editor.webm" aria-label="Opening the search with the keyboard, finding everything with flower and jumping to landChance" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Press `Ctrl` + `K` (on a Mac `Command` + `K`), or click **Search everywhere** at the top right.
-2. Type `flower`. The list shows everything with this word: biomes, plants, settings.
-3. Click **Settings** and type `landChance`.
-4. Press `Enter` to open the marked line. The dimension opens with `landChance` marked.
+1. Press `Ctrl` + `K` (on a Mac `Command` + `K`), or click **Search** above the tree.
+2. Type `flower`. The tree shows everything with this word: biomes, plants, settings.
+3. Type `landChance` in its place.
+4. Press `Enter`. The dimension opens with `landChance` marked.
 
-![The search with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/search-panel.webp)
+![A search with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/search-panel.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | The field | A part of a word is enough. Capitals, spaces, `_`, `-`, `.` and `/` make no difference: `oak beach` finds `oak-beach` |
-| 2 | **All**, **Names**, **Settings**, **Actions** | Where to look |
-| 3 | The results | The name, and below it what it is, or where the setting is |
-| 4 | The keys | Arrows choose, `Enter` opens, `Esc` closes |
+| 2 | The names | Everything in the tree whose name fits, in its list. The pages are there too: `export` finds **Export**. If you paste a key such as `hot/beach`, that entry comes first |
+| 3 | **Settings** | Every setting in the whole pack whose name, place or value fits, with the thing it belongs to. Type `oak_stairs` to find each place that uses this block |
 
-| Tab | What it finds |
-|---|---|
-| **Names** | Everything in the pack by its name and its kind. With an empty field, what you opened last comes first. If you paste a key such as `hot/beach`, that entry is at the top |
-| **Settings** | Every setting in the whole pack, by its name, its place or its value. Type `oak_stairs` to find each place that uses this block |
-| **Actions** | Every view and every layer of the map, and actions such as **History**, **Export dimension** or **Theme** |
+The arrow keys choose a line, and `Enter` opens it. If you have not chosen one, `Enter` opens the first. The search stays while you open one line after the other. `Ctrl` + `K` goes back to the field and selects your text, so you can type the next word over it. The cross in the field, or `Esc` while the cursor is in it, brings the whole tree back.
 
-**Settings** finds what is set. To find a setting that a biome could have but does not, open the biome first, search under **Settings** and click **Available keys**. Studio then looks through [everything the open entry accepts](/iris/studio/41-edit-settings#find-a-setting-that-sits-inside-others).
+This search finds what is set. To find a setting that a biome could have but does not, open the biome, go to its tab **Settings** and use [Find a setting](/iris/studio/41-edit-settings#find-a-setting-that-sits-inside-others) there.
 
 ## Undo and redo
 
@@ -59,10 +54,10 @@ Studio keeps a list of all your changes. Each one is called a revision.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/history-editor.webm" aria-label="Changing two settings, undoing and redoing one, naming a version and restoring the first revision" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Dimension** and click **Settings**. Set `landChance` to `0.3` and `fluidHeight` to `80`, each with `Enter`.
+1. Click **Dimension** in the tree and open **Settings**. Set `landChance` to `0.3` and `fluidHeight` to `80`, each with `Enter`.
 2. Click **Undo**. The sea level is 63 again. Click **Redo**. It is 80.
-3. Click **History**, the clock at the top.
-4. Click **Name version**, type `High sea level` and click **Save version**.
+3. Click **History**, near the end of the tree.
+4. Click the pencil of the first revision, type `High sea level` and click **Save version**.
 5. Click **Revision 1**. A panel shows what is different from now.
 6. Click **Restore version**. Your project is back at its first state. This is a revision too, so **Undo** takes you forward again.
 
@@ -70,12 +65,9 @@ Studio keeps a list of all your changes. Each one is called a revision.
 
 | Name | What it does |
 |---|---|
-| **Name version** | Gives the current state a name |
-| **Previous revision**, **Next revision** | The same as undo and redo |
 | **Named versions** | The versions you named. They stay until you remove the name |
-| **Revisions** | Every change, newest first, with its time and what it changed. The marked one is where you are |
-| Pencil | Names this revision |
-| Two arrows | Compares it with your project, the same as a click on the line |
+| **Revisions** | Every change, newest first, with its time and what it changed. The marked one is where you are. Click one to compare it with your project |
+| Pencil | Gives this version a name. In the panel of a version that has one, **Remove name** takes it away |
 
 ### Compare and restore
 

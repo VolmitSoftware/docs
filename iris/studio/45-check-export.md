@@ -2,7 +2,7 @@
 title: "Iris Studio: Check and export"
 description: "What every message means, how to fix it, and all the ways to take your pack with you"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, export, issues, zip, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -20,7 +20,7 @@ The sign at the top right of the workspace tells you how the pack is doing:
 | Yellow triangle | Warnings. The pack works, but something may not be what you want |
 | Red sign | At least one error. Fix it before you export |
 
-Click it to see the list.
+Click it to see the list. It is the tab **Issues** of **Overview**, which is under **Project** in the tree.
 
 ![The list of issues with one error and one warning](https://media.volmitsoftware.com/iris-assets/studio/workspace/issues.webp)
 
@@ -35,7 +35,7 @@ Click it to see the list.
 
 An error is something that Iris refuses. A warning is something that Iris reads differently from what is written, or a name that looks like a typing mistake. Errors cannot be ignored.
 
-The numbers above the list count messages, not places. Hints about your world, unused files and unknown settings that don't look like a typing mistake are not in this list. You find them under [Project health](#project-health).
+The numbers count messages, not places. Hints about your world, unused files and unknown settings that don't look like a typing mistake are on the [other tabs](#hints-and-unused-files) of **Overview**.
 
 ## Repair a missing file
 
@@ -73,7 +73,7 @@ If you deleted the entry by mistake, **Undo** is quicker.
 | **Unknown noise style “…”** | Iris has no noise of this name | Click the message and choose a style |
 | **Unknown value “…”** | The setting takes a name from a list, and this one is not in it | Click the message and choose one from the list |
 | **Unknown key “…”, which Iris refuses** | Caves, 3D terrain and the weighted biomes and regions of a list allow only settings that Iris knows | Correct the name of the setting or remove it |
-| **… is below the minimum of …**, **… is above the maximum of …**, **Must be one of …** | A number that Iris does not take here, for example in a loot table, a recipe, a cave or the layout of a structure | Click the message and choose a number that is allowed |
+| **… is below the minimum of …**, **… is above the maximum of …**, **Must be one of …** | A number that Iris does not take here, for example in a loot table, a procedural object, a cave or the layout of a structure | Click the message and choose a number that is allowed |
 | **Cannot read …** | The file is not valid JSON. This happens with packs that were edited by hand | Open the file in a text editor, fix the place it names and open the pack again |
 | **Must contain a JSON object** | The file is empty or holds something else | The same |
 | **Creates a circular block reference to …** | A block of your pack is based on itself, maybe through another one | Open one of them and choose a normal block |
@@ -101,7 +101,7 @@ Studio has no message for a block of a mod or plugin that it does not know, beca
 
 ## When Iris refuses the pack
 
-When Iris can't load the pack, a view that needs it shows a red panel in place of the picture, or above the last one.
+When Iris can't load the pack, a page that needs it shows a red panel in place of the picture, or above the last one.
 
 | Title | What it means |
 |---|---|
@@ -110,27 +110,18 @@ When Iris can't load the pack, a view that needs it shows a red panel in place o
 
 The problems from Iris are in **Project issues** too, as errors, until you change the setting. In the design steps there is no list, so the panel shows the text alone.
 
-## Project health
+## Hints and unused files
 
-**Overview** and **Export dimension** both show **Project health**. It sums up the result and has some hints that **Project issues** does not show.
+**Overview** has more tabs beside **Issues**. A tab is there when it has something to show, and its number says how much.
 
-![The export page with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-page.webp)
-
-| | Name | What it does |
-|---|---|---|
-| 1 | The buttons | The [ways to export](#export) your pack |
-| 2 | The result | **Local reference checks passed.** means that you can export. Otherwise it says how many issues are left, with the first ones and **Review issues** below. **… errors from Iris** counts what only Iris [reported in a view](#when-iris-refuses-the-pack). You can still save the pack with these, but Iris will refuse it on a server too |
-| 3 | **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants). **Unused resources refer to …** means that something nothing uses names a missing file |
-
-There can be more groups. Click one to see what is in it.
-
-| Group | What it lists |
+| Tab | What it lists |
 |---|---|
+| **Design observations** | Hints about your world, for example a land biome without trees and plants. If you want bare ground there, do nothing. Otherwise [add plants](/iris/studio/17-course-plants). **Unused resources refer to …** means that something nothing uses names a missing file |
 | **Block compatibility** | Blocks and states that are not in the block catalog |
 | **Unlisted keys** | Settings that Iris does not know and ignores, each with the places that have it. If you typed one yourself, look for a typing mistake |
-| **Unused** | Only in **Overview**. Everything that the dimension does not use. It does no harm. The export can [leave it out](#leave-out-unused-files) |
+| **Unused files** | Everything that the dimension does not use. It does no harm. The export can [leave it out](#leave-out-unused-files) |
 
-If you ignored warnings, **Manage ignored warnings** brings you to them.
+Click a line to open the place it is about. None of this stops an export.
 
 ## Speed test
 
@@ -138,15 +129,15 @@ The speed test measures how long a server works on one chunk of your dimension, 
 
 <div class="studio-demo">
 <p><strong>Test a pack and find the most expensive biome</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/speed-editor.webm" aria-label="Starting the speed test in Pack, reading the result and opening the tab Biomes" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/speed-editor.webm" aria-label="Opening the speed test in the tree, reading its result and opening the tab Biomes" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack** and click the gauge, **Speed test**, beside **Search pack**.
-2. If your pack has several dimensions, choose one on the right.
+1. Click **Speed test** in the tree, under **Iris**.
+2. If your pack has several dimensions, choose one at the top right.
 3. Click **Start**. Iris builds 512 chunks at eight places that lie far apart, so that the test meets many regions and biomes. It does so once to warm up and three times to measure. A small pack takes about a minute, a large one several. The places and the seed are the same in every test.
 4. Read the result. **Stop** ends a test early, without a result.
 
-The test uses the pack as it is when you click **Start**, with every change you made. It does not hold up the maps and views, so you can close the panel and go on working. The gauge stays bright until the test is done.
+The test uses the pack as it is when you click **Start**, with every change you made. It does not hold up the maps and pictures, so you can open other pages and go on working.
 
 ### Read the result
 
@@ -204,9 +195,20 @@ To see how many chunks per second a whole server gets out of your pack, run [`/i
 
 ## Export
 
-1. Click **Export dimension** at the bottom right, or press `Ctrl` + `S` (on a Mac `Command` + `S`).
-2. If **Project health** names an issue, fix it first. The buttons stay gray until then.
+1. Click **Export**, the last line of the tree, or press `Ctrl` + `S` (on a Mac `Command` + `S`).
+2. If the page says that there is an error, click **Show errors** and fix it first. The buttons stay gray until then.
 3. Click **Save ZIP**. Your browser downloads `amber-hills.zip`. The desktop app asks where to put it.
+
+![The export page with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-page.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Save ZIP** | Writes the whole pack into one file |
+| 2 | **Git handoff** | Writes a file that [Git](#git-handoff) can clone |
+| 3 | **VSCode and Zed files** | Adds project files for these two text editors, so that they suggest settings and values and mark mistakes while you [edit the JSON files](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed). A server ignores them |
+| 4 | **Remove unused files** | Leaves out [files that the pack does not use](#leave-out-unused-files) |
+
+The two switches change what the buttons above them write. Both start on **False**.
 
 The ZIP holds a folder with the name of your dimension and all its files. To use it on a server, unpack it into the folder `plugins/Iris/packs`, so that the dimension is at `plugins/Iris/packs/amber-hills/dimensions/amber-hills.json`. [Play your dimension](/iris/studio/21-course-play) goes on from there. If you [paired the server](/iris/studio/70-connect-server), you can work on its pack directly and do not need the ZIP.
 
@@ -216,27 +218,20 @@ A ZIP is also the best backup. **Open ZIP** on the start page turns it into a pr
 |---|---|---|---|
 | **Save ZIP** | One file with the whole pack | Yes | Yes |
 | **Export pack folder** | The pack as a folder, without unpacking | No | Yes |
-| **Save as template** | A copy in [My templates](/iris/studio/44-projects-templates#my-templates) | Yes | Yes |
 | **Git handoff** | A file that [Git](#git-handoff) can clone | Yes | Yes |
-| **Region screenshot** | A [picture of the land](#region-screenshot) | Yes | Yes |
 | **Validate with Iris** | A report from Iris itself | No | Yes |
 | **Compile .iris** | One compiled file | No | Yes |
 | **Minecraft datapack** | A world for Minecraft without Iris | No | Yes |
 
 **Export pack folder** makes a folder with the name of your dimension at the place you choose. There must not be a folder of that name yet. To keep a folder up to date while you work, [link it](/iris/studio/73b-linked-folder) instead.
 
-Two switches below the buttons change what **Save ZIP**, **Export pack folder** and **Git handoff** write. Both start on **False**.
-
-| Name | What it adds or leaves out |
-|---|---|
-| **VSCode and Zed files** | Adds project files for these two text editors, so that they suggest settings and values and mark mistakes while you [edit the JSON files](/iris/studio/73b-linked-folder#edit-the-files-in-vscode-or-zed). A server ignores them |
-| **Remove unused files** | Leaves out [files that the pack does not use](#leave-out-unused-files) |
+To keep the whole project for your next world, [save it as a template](/iris/studio/44-projects-templates#save-a-template). For a picture of the land, use [Download](/iris/studio/47-download-blocks) in the 3D world.
 
 ### Leave out unused files
 
 A pack collects things over time: a tree you tried and took out again, or the loot table of a chest that is gone. **Remove unused files** leaves them out of the export. Your project keeps them.
 
-1. Click **Export dimension** and set **Remove unused files** to **True**.
+1. Click **Export** in the tree and set **Remove unused files** to **True**.
 2. The button beside it says how many files that are and how large they are together. Click it to see the list. **Show … more** loads the rest.
 3. Click a file in the list to open it, if you are not sure about it.
 4. Click **Save ZIP**.
@@ -257,17 +252,6 @@ git clone amber-hills.bundle amber-hills
 ```
 
 The new folder `amber-hills` holds the pack with one commit on the branch `main`. The history from Studio is not in it. Nothing is sent over the internet.
-
-## Region screenshot
-
-**Region screenshot** makes a picture of a piece of land, 512 × 512 blocks. To save the blocks and not only a picture, use [Download](/iris/studio/47-download-blocks) in the 3D world. It uses the region and the seed you have open in the [3D world](/iris/studio/51-world-3d).
-
-![A region ready for its picture](https://media.volmitsoftware.com/iris-assets/studio/workspace/export-screenshot.webp)
-
-1. Go to a place you like in **3D world**.
-2. Open **Export dimension** and click **Region screenshot**.
-3. Hold the right mouse button and drag to turn the land. Scroll to come closer. The rulers cut it open.
-4. Wait until the land is complete, then click **Save region PNG** below it.
 
 ## Build with Iris on the desktop
 

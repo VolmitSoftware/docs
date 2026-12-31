@@ -2,7 +2,7 @@
 title: "Course 6: Caves"
 description: "Carve halls and tunnels below Pine Coast, open them to the surface and cover them in moss"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, course, caves, underground"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -17,9 +17,8 @@ The picture shows one hall from above. Iris built it, and everything above Y -14
 ## The words you need
 
 - **Carving**: Iris removes rock to make a cave. It happens after the land has its shape.
-- **Cave file**: the shape of one kind of cave, such as wide halls or long tunnels.
+- **Cave file**: the shape of one kind of cave, such as wide halls or long tunnels. You add it to the whole dimension, to one region or to one biome.
 - **Cave biome**: what a cave looks like. It has blocks for the floor, the walls and the ceiling, and it can have plants and creatures.
-- **Assign**: to say where a cave file is used: in the whole dimension, in one region or in one biome.
 
 Shape and look are two things on purpose. The same halls can be mossy below a forest and icy below a snow field.
 
@@ -27,25 +26,23 @@ Shape and look are two things on purpose. The same halls can be mossy below a fo
 
 <div class="studio-demo">
 <p><strong>Wide halls with pillars</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/halls-editor.webm" aria-label="Making a cave named Halls from the template Pillar halls and assigning it to the dimension" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/halls-editor.webm" aria-label="Making a cave named Halls with the plus beside Caves, starting with Pillar halls and adding it to the dimension" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **Caves** if it is in the list. A pack without caves does not show it, so click **New**, the plus beside **Search pack**, and then **Cave**.
+1. Click the plus beside **Caves** in the tree. The window **New cave** opens.
 2. Type `Halls` in **Name**. Click the choice behind **Start with** and take **Pillar halls**. Click **Create**.
-3. The cave opens with its settings. Click **Design**, and you see a cube of rock with a hall in it.
-4. Nothing uses this shape yet. Click **Assign cave** and choose **Pine Coast**.
-5. Leave **ADD** selected and click **Assign cave**. **ADD** keeps the caves that are already there.
+3. The page of the cave opens. It shows a cube of rock with a hall in it.
+4. Nothing uses this shape yet. Click **Dimension** in the tree, then **Design** and **Geography**.
+5. Scroll down on the right to **Caves**. Click the plus beside it and choose **Halls**. Leave **ADD** behind **Cave mode**.
 
-![A cave on its Design tab with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/cave-design.webp)
+![The page of a cave with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/cave-design.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Your caves |
-| 2 | **Cave templates** | Ready shapes to start another cave from |
-| 3 | **Assign cave** | Says where the shape is used |
-| 4 | **Across X**, **Across Z**, **From above**, **3D cutaway** | How you look at the cube of rock |
-| 5 | **Shape**, **Limits**, **Fluids**, **Position** | Groups of settings. **Position** only moves the cube you look at |
-| 6 | **Size**, **Height**, **Coverage** | How large the halls are and how many there are |
+| 1 | The line of the cave | Opens it. The plus beside **Caves** makes another one |
+| 2 | **Across X**, **Across Z**, **From above**, **3D cutaway** | How you look at the cube of rock |
+| 3 | **Shape**, **Limits**, **Fluids**, **Position** | Groups of settings. **Position** only moves the cube you look at |
+| 4 | **Size**, **Height**, **Coverage** | How large the halls are and how many there are |
 
 | Name | What it does | Value here | Another value |
 |---|---|---|---|
@@ -61,12 +58,12 @@ Halls alone are islands in the rock. Tunnels lead from one to the next.
 
 <div class="studio-demo">
 <p><strong>Tunnels between the halls</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/passages-editor.webm" aria-label="Creating Winding passages, assigning them to the dimension and setting the gaps to 160 and 70" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/passages-editor.webm" aria-label="Making the cave Passages from Winding passages, setting the gaps to 160 and 70 and adding it to the dimension" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Cave templates** and choose **Winding passages**. Type `Passages` in **Name** and click **Create**. Click **Design** again.
-2. Click **Assign cave**, choose **Pine Coast**, leave **ADD** selected and click **Assign cave**. The dimension has both shapes.
-3. On the tab **Shape**, go to **Tunnel**. Type `160` in **Horizontal gap** and `70` in **Vertical gap**. The cube is only 64 blocks wide, so hardly a tunnel is left in it. The pictures below show more of the land.
+1. Click the plus beside **Caves** again. Type `Passages` in **Name**, take **Winding passages** behind **Start with** and click **Create**.
+2. On the tab **Shape**, go to **Round tunnel**. Type `160` in **Horizontal gap** and `70` in **Vertical gap**. The cube is only 64 blocks wide, so hardly a tunnel is left in it. The pictures below show more of the land.
+3. Click **Dimension** in the tree, scroll down to **Caves**, click the plus and choose **Passages**. The dimension has both shapes.
 
 | Finished land cut open: halls alone | With tunnels, gaps `42` and `34` | With tunnels, gaps `160` and `70` |
 |---|---|---|
@@ -87,7 +84,7 @@ So far the caves are closed. Iris keeps some rock between a cave and the ground 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/mouths-editor.webm" aria-label="Opening the tab Limits of the passages and turning on Opens to surface" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Stay in **Passages** and open the tab **Limits**. If you left it, open **Pack → Caves → Passages → Design**.
+1. Click **Caves** in the tree, then **Passages**, then the tab **Limits**.
 2. Turn on **Opens to surface**. Where a tunnel meets the ground, it breaks through. The cube has no surface, so nothing changes in it.
 
 ![Finished land: a gray cliff with the mossy mouth of a tunnel](https://media.volmitsoftware.com/iris-assets/studio/course/cave-mouth.webp)
@@ -107,9 +104,9 @@ Without a cave biome, a cave takes the blocks of the land above it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/moss-editor.webm" aria-label="Adding a cave biome to the lowlands, naming it Moss Cave, choosing lush caves and adding it to the uplands" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Regions → Lowlands** and click **Design**, then the tab **Geography**. Click the plus beside **Cave biomes** and then **Create biome** at the bottom of the list.
+1. Click **Regions** in the tree and then **Lowlands**. On the tab **Geography**, click the plus beside **Cave biomes** and then **Create biome** at the bottom of the list.
 2. Type `Moss Cave` in **Name** and click **Create**.
-3. Click **Moss Cave** in the list **Cave biomes**. Its own page opens.
+3. Click **Moss Cave** in the list **Cave biomes**. Its own page opens and shows a cave with its blocks.
 4. Choose **minecraft:lush_caves** in **Biome** and in **Vanilla biome**. In Minecraft, axolotls and glow squids live there.
 5. Open the region **Uplands**. Click the plus beside **Cave biomes** and choose **Moss Cave**.
 
@@ -123,10 +120,10 @@ Without a cave biome, a cave takes the blocks of the land above it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/mossblocks-editor.webm" aria-label="Changing grass to moss and clay in the materials of the biome and adding a layer to the cave ceiling" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Biomes → Moss Cave** and click **Design**, then the tab **Materials**.
+1. Click **Biomes** in the tree, then **Moss Cave**, then the tab **Materials**.
 2. The floor is one layer of grass. Click the picture of `grass_block`, choose `moss_block` and click **Use block**. Type `5` in **Weight**.
 3. Click the plus beside **Blocks** and choose `clay`. Five of six blocks are moss, and the sixth is clay. Axolotls appear in water above clay.
-4. Click **Cave ceiling** above the picture, then **Add layer**. Choose `moss_block`.
+4. Click **Cave ceiling** above the picture, then **Choose first block**. Take `moss_block`.
 5. Click the plus beside **Blocks** and choose `stone`. Half of the ceiling stays bare.
 
 A ceiling needs blocks that hold by themselves. Sand and gravel fall as soon as a block next to them changes.
@@ -138,7 +135,7 @@ A ceiling needs blocks that hold by themselves. Sand and gravel fall as soon as 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/pools-editor.webm" aria-label="Choosing Underground river in Water templates" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Water**.
+1. Click **Water** in the tree.
 2. Click **Water templates** and choose **Underground river**. The tab **Caves** opens.
 3. Stay on this tab. In the group **Cave pools**, **Fill cave pools** is on, **Density** is `0.6` and **Stream chance** is `0.65`: most pools become small streams that run over the floor.
 
@@ -148,26 +145,26 @@ With `0` in **Stream chance** the water stands still in pools. A higher **Densit
 
 <div class="studio-demo">
 <p><strong>All caves below one region</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/explore-editor.webm" aria-label="Opening Region caves, turning the caves, cutting off the top and switching to Section" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/explore-editor.webm" aria-label="Opening the tab Caves of the 3D world, turning the caves, cutting off the top and switching to Section" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Caves** in **Views**, or press `C`. Click **Region caves** at the top of the list. The rock is invisible, and the caves are solid: mint is air, called **Opening** below the picture, and blue is water.
+1. Click **3D world** in the tree and then the tab **Caves** above the land. The rock is invisible, and the caves are solid: mint is air, called **Opening** below the picture, and blue is water.
 2. Hold the right mouse button and drag to turn them.
 3. Drag the top number of the **Y** ruler down. The upper caves disappear, and you see the halls below.
 4. Click **Section** for a flat cut through rock and caves.
 
-![Region caves: wide halls in mint with long tunnels between them](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
+![The caves of one region: wide halls in mint with long tunnels between them](https://media.volmitsoftware.com/iris-assets/studio/course/region-caves.webp)
 
-The page [Caves](/iris/studio/62-cave-explorer) explains every setting and shows the other nine templates.
+The page [Caves](/iris/studio/62-cave-explorer) explains every setting. [The eleven layouts](/iris/studio/36-wizard-underground#the-eleven-layouts) shows the other shapes you can start with.
 
 > The halls and tunnels have the shape and the place that Iris gives them. Only close to the surface they differ, because this picture leaves out the hills above them. The [desktop app](/iris/studio/73-desktop-app) shows everything as Iris builds it.
 {.is-info}
 
 ## Check your work
 
-- **Region caves** shows wide halls and long tunnels between them.
-- **Pack → Caves** lists **Halls** and **Passages**. The tab **Uses** of each names **Pine Coast**.
-- In **Pack → Dimension → Design → Geography**, **Carving enabled** is on.
+- **3D world** with the tab **Caves** shows wide halls and long tunnels between them.
+- **Caves** in the tree lists **Halls** and **Passages**. The tab **Uses** of each names **Pine Coast**.
+- Click **Dimension** in the tree and scroll down on the tab **Geography**: **Carving enabled** is on.
 - Both regions have **Moss Cave** in **Cave biomes**.
 - There is no **Project issues** sign at the top right.
 

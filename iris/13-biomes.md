@@ -313,7 +313,7 @@ When a biome has any custom derivative, that custom biome becomes the visible bi
 | `humidity` | double -3..3 | `0.4` | Written as vanilla `downfall`. Affects foliage tint and fire spread. |
 | `downfallType` | `IrisBiomeCustomPrecipType` | `rain` | `none`, `rain` or `snow`. `none` also clears the `has_precipitation` flag. |
 | `spawnRarity` | int 0-20 | `0` | Controls initial creature spawning probability. Leave at `0` unless you are also supplying `spawns`. |
-| `spawns` | `IrisBiomeCustomSpawn[]` | empty | Mob spawn entries grouped by category. Only meaningful together with `spawnRarity`. Nonempty lists are **merged** with the vanilla derivative table, not a replace. An empty list leaves vanilla in charge. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). |
+| `spawns` | `IrisBiomeCustomSpawn[]` | empty | Mob spawn entries grouped by category. Only meaningful together with `spawnRarity`. Nonempty lists are **merged** with the vanilla derivative table, not a replace. An empty list leaves vanilla in charge. Example in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). |
 | `tags` | string[] | empty | Extra biome tags, e.g. `minecraft:allows_surface_slime_spawns`. |
 | `ambientParticle` | `IrisBiomeCustomParticle` | `null` | Client-rendered ambient particle. No server cost. |
 | `skyColor` | hex | `#79a8e1` | Upper sky color. |
@@ -353,7 +353,7 @@ Custom biomes are installed by datapack compilation. A world usually has to be r
 |-------|------|--------------|
 | `decorators` | `IrisDecorator[]` | Grass, flowers, cactus, kelp and similar surface scatter, bucketed by `partOf` (surface, ceiling, shore line, sea surface, sea floor). See [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits). |
 | `objects` | `IrisObjectPlacement[]` | `.iob` placements. Split at runtime into surface and carving sets by each placement `carvingSupport`. See [20 - Object Placement](/iris/20-object-placement). |
-| `proceduralObjects` | `IrisProceduralObjects` | Placements for trees, rocks, ruins, coral and other objects built from recipes. They go in its `recipes` list. See [17 - Procedural Objects](/iris/17-procedural-objects). |
+| `proceduralObjects` | `IrisProceduralObjects` | Placements of procedural objects: trees, rocks, ruins, coral and more. They go in its `recipes` list. See [17 - Procedural Objects](/iris/17-procedural-objects). |
 | `structures` | `IrisStructurePlacement[]` | Placements of Iris and native structures, evaluated where this biome owns the chunk center. See [18 - Structures Overview](/iris/18-structures-overview#natural-placement). |
 | `floatingChildBiomes` | `IrisFloatingChildBiomes[]` | Floating islands above this biome columns, drawn using another biome materials. See below. |
 | `mergeFloatingChildBiomes` | boolean | When true every floating entry samples independently and islands can overlap. When false (default) one entry is chosen per column. |
@@ -462,7 +462,7 @@ A floating target does not need to be listed in a region. Iris registers every b
 | `objectShrinkFactor` | `1` (0.01-1) | Uniform scale for inherited, extra and free-floating objects. Drop it to about `0.5` so full-size trees do not dwarf a small island. |
 | `extraObjects` | `[]` | Extra placements on the island top, whatever `topObjectMode` says. |
 | `floatingObjects` | `[]` | Placements that float in the air above or below the island. `translate.y` sets their height, see [the example](#objects-in-the-air). |
-| `topObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` ignores `topObjectOverrides`. `MERGE` places them after the inherited objects and recipes. `REPLACE` places only the overrides. |
+| `topObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` ignores `topObjectOverrides`. `MERGE` places them after the inherited ones. `REPLACE` places only the overrides. |
 | `topObjectOverrides` | `[]` | Consumed according to `topObjectMode`. |
 | `bottomObjectMode` | `INHERIT_ONLY` | `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` behave identically because there is no inherited bottom set. |
 | `bottomObjectOverrides` | `[]` | Placements flipped 180 degrees around X, turned to a random side and set flush against the lowest solid face. Directional blocks (stairs, doors, slabs) will not survive the flip. Use logs, leaves, stone, ice or glass. |

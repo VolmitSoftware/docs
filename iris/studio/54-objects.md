@@ -2,7 +2,7 @@
 title: "Iris Studio: Objects"
 description: "Find, import and export trees, rocks and buildings, and decide where they stand in the world"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, objects, placement, trees"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,31 +10,27 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 An object is a saved model made of blocks: a tree, a rock, a camp, a whole house. It is one file that ends in `.iob`. Iris stamps it into the world as often as you like.
 
-If you want many different trees instead of copies of one, use a [recipe](/iris/studio/56-procedural). Recipes are placed the same way, so this page counts for them too.
+If you want many different trees instead of copies of one, use a [procedural object](/iris/studio/56-procedural). It is placed the same way, so this page counts for it too.
 
-A project made in Studio grows most of its trees, rocks and houses from recipes and holds few saved objects. The library has more of them, such as the watchtowers on this page: open **My templates** in the **Overview**, click **Browse Iris templates** and choose **Objects**. **Add to project** puts a model into your pack. You can also [import your own](#import-your-own-object). **Pack** shows the list **Objects** as soon as there is something in it.
+A project made in Studio grows most of its trees, rocks and houses from procedural objects and holds few saved ones. Iris has more of them, such as the watchtowers on this page: click the plus beside **Objects** in the tree, then **My templates** and **Browse Iris templates**. **Add to project** puts a model into your pack. You can also [import your own](#import-your-own-object).
 
 ## The object grid
 
-The grid shows every object and recipe of the pack as a picture. Press `O` to open it in **Views → Objects**. In **Pack**, the button **Object grid** at the top of the lists **Trees**, **Plants and rocks**, **Objects**, **Recipes** and **Building parts** opens the same grid with the buttons that change the pack.
+A click on **Objects** in the tree, or the key `O`, shows all objects of this list as pictures, saved ones and procedural ones. **Trees**, **Plants and rocks** and **Building parts** have a grid of their own. **Building parts** holds everything that a structure uses.
 
 ![The object grid of a pack with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-grid.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Search objects** | Shows the objects whose name or folder has these words |
-| 2 | Folders | The folders of `objects`, then those of the recipes, each with the number of objects in it. **All** shows everything |
+| 1 | **Filter objects** | Shows the objects whose name or folder has these words |
+| 2 | **All folders** | Opens the list of folders, each with the number of pictures in it. The button then shows the folder you chose |
 | 3 | **Select** | Marks several objects at once |
 | 4 | **Smaller pictures**, **Larger pictures** | Change the size of the pictures |
-| 5 | **Show in Views** | Opens this folder in **Views → Objects**. There the button is called **Edit in Pack**, or `E`, and leads back |
-| 6 | **Import** | [Adds objects from files](#import-your-own-object) |
-| 7 | An object | Its picture, its name and its size: width, height and depth. Each variant of a recipe has a picture of its own, with its number after the name |
+| 5 | **Fix leaves** | Looks at all objects that the grid shows and [gives their leaves the logs they need](#fix-leaves). It is there when the grid has saved objects |
+| 6 | **New object** | Makes a [procedural object](/iris/studio/55-object-designer) or [adds objects from files](#import-your-own-object) |
+| 7 | An object | Its picture, its name and its size: width, height and depth. Each variant of a procedural object has a picture of its own, with its number after the name |
 
-In **Pack**, a click on an object opens [its editor](#the-editor), and a right-click offers **Select**, **Duplicate**, **Manage** and **Delete**. In **Views**, the object opens beside the grid, with its blocks and [doors](/iris/studio/54b-doors), and **Compare** puts [two of them side by side](/iris/studio/55-object-designer#compare-objects).
-
-**Fix leaves** beside **Import** looks at all objects that the grid shows and [gives their leaves the logs they need](#fix-leaves).
-
-In a narrow window, the button **All folders** opens the list of folders, and an open object takes the whole width. **Back to Objects** leads back to the grid.
+A click on an object opens [its editor](#the-editor). A right-click offers **Select**, **Rename**, **Duplicate**, **Save as template**, **Download** and **Delete**.
 
 ### Work on several objects
 
@@ -43,41 +39,41 @@ In a narrow window, the button **All folders** opens the list of folders, and an
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-several-editor.webm" aria-label="Opening a folder in the object grid, selecting two watchtowers and placing them together in a biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the grid in **Pack** and choose a folder.
+1. Click **Objects** and choose a folder.
 2. Click **Select**, then the objects. **All** marks everything the grid shows, and **None** clears the marks.
 3. Click what you want to do with them:
 
 | Button | What it does |
 |---|---|
 | **Export** | [Saves them as files](#export-objects) |
-| **Fix leaves** | [Grows branches to leaves without a log](#fix-leaves). Recipes have no such button |
+| **Fix leaves** | [Grows branches to leaves without a log](#fix-leaves). It is there when one of them is a saved object |
 | **Place** | Asks for a biome or region and adds one placement with all of them. Iris picks one of them for every copy. The placement opens in the settings |
 | **Delete** | Removes them from the pack. The panel first names them and lists what uses them. The key `Delete` does the same |
 
-**Done** or `Esc` ends the selection. In **Views**, only **Export** is there.
+**Done** or `Esc` ends the selection.
 
 ## The editor
 
-The editor is the tab **Design** of an object in **Pack**. The pack sorts its objects by what they are: **Trees**, **Plants and rocks**, **Objects** and **Building parts**.
+The editor is the tab **Design** of a saved object. Click the object in the tree or in the grid to open it. The [editor of a procedural object](/iris/studio/55-object-designer) looks different.
 
-![The Design tab of a wooden watchtower with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
+![The Design tab of a wooden watchtower with ten numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | List | The entries of this kind, by name. **New** adds one |
+| 1 | List | The objects of this kind by name. A click opens one |
 | 2 | Preview | The object. Right-drag turns it, scroll zooms, left-drag moves it |
 | 3 | **X**, **Y** and **Z** sliders | Cut slices off. The one on the right takes the top away, layer by layer |
 | 4 | **Frame selection**, **Perspective**, **Surface**, **Fit object**, **Download** | Bring the camera to the part you left visible, draw near blocks [larger than far ones](/iris/studio/51-world-3d#turn-move-and-zoom), take the cuts back, show the whole object, or [save it](/iris/studio/47-download-blocks) as a picture, a schematic or an object |
-| 5 | **Import objects**, **Replace object** | Add objects from files, or swap the blocks of this one and keep its name |
-| 6 | **Place object** | Puts the object into a biome or region |
-| 7 | **Used by** | The files that place this object, each with the setting that names it. Click one to open it there |
-| 8 | Block states | Every kind of block in the object and how many there are |
+| 5 | **Compare** | Shows it [beside another object](/iris/studio/55-object-designer#compare-objects) |
+| 6 | **Place** | [Puts the object into a biome or region](#place-an-object-in-a-biome) |
+| 7 | **Add door**, **Add marker** | Mark a doorway of a room, so that Iris can join it to other rooms, or a spot for creatures. [Doors](/iris/studio/54b-doors) shows how |
+| 8 | **Replace object** | Swaps the blocks of this object for those of a file and keeps its name |
+| 9 | Block states | Every kind of block in the object and how many there are |
+| 10 | **Uses** | The files that place this object, each with the setting that names it. Click one to open it there |
 
-The line under the name gives the size from west to east, bottom to top and north to south. **Tile records** are blocks with contents, such as chests and signs.
+The line under the name gives the size from west to east, bottom to top and north to south. A *tile record* is a block with contents, such as a chest or a sign.
 
 An object with leaves also has **Fix leaves**, which [grows branches to leaves without a log](#fix-leaves).
-
-**Add door** above the preview marks a doorway of a room, so that Iris can join it to other rooms. [Doors](/iris/studio/54b-doors) shows how.
 
 ## Look inside an object
 
@@ -86,10 +82,10 @@ An object with leaves also has **Fix leaves**, which [grows branches to leaves w
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-look-editor.webm" aria-label="Choosing a tree, turning it, cutting its top off with the slider and marking one kind of block" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Trees → Young orange** and click **Design**. This tree belongs to the **Rolling hills** template.
+1. Open **Trees** in the tree and click **Young orange**. It belongs to the **Rolling hills** template.
 2. Hold the right mouse button and drag to turn the tree.
 3. Drag the slider at the right edge down. The layers above it disappear, and you see the branches between the leaves. **Surface** brings them back.
-4. Click a block in the list on the right. The preview marks all places where the object uses it. **Clear highlight** ends that, and **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
+4. Click a block in the list on the right. The preview marks all places where the object uses it. Another click ends that. **Inspect block** shows the block with its [states](/iris/studio/57-blocks-mods).
 
 ## Fix leaves
 
@@ -102,7 +98,7 @@ In Minecraft, a leaf stays only while a log is close: at most six blocks away, c
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-leaves-editor.webm" aria-label="Opening Fix leaves on an oak with a wide crown, hiding the leaves, comparing the new branches with the bare trunk and applying them" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the tree in **Pack**, click **Design** and then **Fix leaves**.
+1. Open the tree and click **Fix leaves**.
 2. Read the numbers. **Leaves without a log** shows how many there are now, and how many will be left.
 3. Click **Leaves** above the picture to hide them. **Fixed** and **Original** show the wood after and before.
 4. Click **Apply**. **Cancel** or `Esc` leaves the object as it is.
@@ -126,14 +122,14 @@ Check trees whose leaves barely touch each other. Every small group needs wood o
 
 ![The window Fix leaves with a list of trees, two of them with changes](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-leaves-several.webp)
 
-1. Open the [object grid](#the-object-grid) in **Pack** and choose a folder, or click **Select** and mark some objects.
+1. Open the [object grid](#the-object-grid) and choose a folder, or click **Select** and mark some objects.
 2. Click **Fix leaves**. The list shows what changes in each object. Those that stay as they are come last, with the reason: how many leaves have no log in reach, **All leaves near a log**, or **No leaves**.
 3. Click an object in the list to see it. The box beside it leaves the object out.
 4. Click **Apply to … objects**. One **Undo** takes all of it back.
 
-[Recipes](/iris/studio/56-procedural) have no such button. They [set the states of their leaves](/iris/17b-procedural-trees#leaf-decay) with every variant.
+[Procedural objects](/iris/studio/56-procedural) need no repair. They [set the states of their leaves](/iris/17b-procedural-trees#leaf-decay) with every variant.
 
-> The setting `preventLeafDecay` of the [Iris configuration](/iris/03-configuration#generator) is on by default and makes the leaves of saved objects persistent. Turn it off when their leaves shall fall after a tree is cut down. Recipes ignore it and use their own [`leafDecay`](/iris/17b-procedural-trees#leaf-decay).
+> The setting `preventLeafDecay` of the [Iris configuration](/iris/03-configuration#generator) is on by default and makes the leaves of saved objects persistent. Turn it off when their leaves shall fall after a tree is cut down. Procedural objects ignore it and use their own [`leafDecay`](/iris/17b-procedural-trees#leaf-decay).
 {.is-info}
 
 ## Import your own object
@@ -151,8 +147,8 @@ Studio takes three kinds of files:
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-import-editor.webm" aria-label="Choosing two schematic files, importing them into the folder outposts and seeing both in the object grid" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack**, click **New**, the plus at the top, and choose **Object**. In the list **Objects**, the plus is called **New object** and does the same. Choose one or more files. You can also drop files anywhere on the window of Studio.
-2. The panel **Import objects** lists every file with its size and its number of blocks. Beside **Folder**, choose a folder of the pack or type a name for another one.
+1. Click the plus beside **Objects** in the tree and open the tab **Import**. Click **Import objects** and choose one or more files. You can also drop files anywhere on the window of Studio.
+2. The panel **Import objects** lists every file with its size and its number of blocks. Beside **Folder**, choose a folder of the pack or type a name for another one. If the grid of **Objects** shows a folder, that one is chosen already.
 3. Click **Import 2 objects**. The grid opens at the folder with both selected, so **Place** is one click away. A single object opens in its editor.
 
 The name of the file becomes the name of the object: `forest-house.schem` in the folder `outposts` turns into `objects/outposts/forest-house.iob`.
@@ -178,14 +174,14 @@ Blocks that Minecraft renamed get their current name, so an older schematic with
 3. Choose the **Format**: **Schematic** for WorldEdit, **Iris object** for another pack.
 4. Click **Save ZIP**. A single object is saved as one file.
 
-The ZIP keeps the folders of the pack. A recipe is saved once for each marked variant, with its number in the name. In the browser these files end in `-sketch`, because Studio drew them. The [desktop app](/iris/studio/73-desktop-app) saves what Iris builds.
+The ZIP keeps the folders of the pack. A procedural object is saved once for each marked variant, with its number in the name. In the browser these files end in `-sketch`, because Studio drew them. The [desktop app](/iris/studio/73-desktop-app) saves what Iris builds.
 
 | You want to | Do this |
 |---|---|
 | Work on an object in Minecraft | Export it as a schematic, load it with WorldEdit, change it and save it. Then open the object and click **Replace object**. [Download blocks](/iris/studio/47-download-blocks) has the commands |
-| Swap the blocks of an object that is placed already | Open its tab **Design** and click **Replace object**. The name stays, so all placements show the other model |
-| Rename or copy one object | Click the three dots, **Manage resource**, above the preview |
-| Delete one object | Click the bin, **Delete resource**, beside them. Its [doors](/iris/studio/54b-doors) go with it |
+| Swap the blocks of an object that is placed already | Open it and click **Replace object**. The name stays, so all placements show the other model |
+| Rename or copy one object | Click the three dots beside it in the tree, then **Rename** or **Duplicate** |
+| Delete one object | Click **Delete** in the same menu. Its [doors](/iris/studio/54b-doors) go with it |
 
 ## Place an object in a biome
 
@@ -196,7 +192,7 @@ Iris builds the world in chunks, columns of 16 by 16 blocks. For every chunk it 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-place-editor.webm" aria-label="Placing a tree in the starter biome, raising the chance to 1 and the density to 4 and adding the placement" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the object and click **Place object**.
+1. Open the object and click **Place**.
 2. Choose the biome **Rolling hills**. A [biome](/iris/studio/01-concepts#biome) puts the object into its own land. A [region](/iris/studio/01-concepts#region) puts it into all of its biomes.
 3. Scroll on the picture to come closer.
 4. Type `1` in **Chance per chunk**. Every chunk gets a tree.
@@ -224,7 +220,7 @@ A biome shows its objects on **Design → Geography**, below **Vegetation and ob
 |---|---|---|---|
 | **Chance per chunk** | The chance that a chunk gets this object at all | `0.1`, from 0 to 1 | `0.1` is about every tenth chunk, `0.01` every hundredth. Use small values for landmarks and values near 1 for forests |
 | **Density per chunk** | How many times Iris tries in such a chunk | `1` | Chance times density is the average number per chunk. Every try lands on a spot of its own, and a try that finds no room is lost |
-| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart. It counts for the `objects` list and for the recipes under **proceduralObjects** |
+| **Spacing** | The least distance between two of them, in blocks | `0`, up to 128 | Above 0 each chunk has one try, and **Density per chunk** does not count. Use it to keep houses or giant trees apart. It counts for the `objects` list and for **proceduralObjects** |
 
 | Chance 0.1 | Chance 1 | Chance 1, density 4 |
 |---|---|---|
@@ -302,17 +298,16 @@ Set **Lowest headroom** a little above the height of the object, or it is cut of
 
 ## Every setting of a placement
 
-After **Add placement** you stand in the settings of the entry. You come back at any time: open the biome in **Pack**, click the tab **Settings**, then `objects`, then the entry.
+After **Add placement** you stand in the settings of the entry. You come back at any time: open the biome, click the tab **Settings**, then `objects`, then the entry.
 
-![The settings of a placement with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-settings.webp)
+![The settings of a placement with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-settings.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | Path | Where you are: the first entry in the list of objects of this biome |
-| 2 | **Search nested** | Searches in this entry and everything below it |
-| 3 | **Add property** | Adds a setting from a list |
-| 4 | **Find a setting** | Type a word such as `slope` |
-| 5 | **All**, **Set** | Shows all settings, or only those with a value of your own |
+| 1 | Path | Where you are: the first object of this biome. **Root** leads back to all settings of the biome |
+| 2 | **Add property** | Adds a setting from a list |
+| 3 | **Find a setting** | Type a word such as `slope`. It searches every level |
+| 4 | **All**, **Set** | Shows all settings, or only those with a value of your own |
 
 The gray lines under **Available settings** are unused. **Add** gives one a value, and the cross at the end of a line takes it away again. [Edit settings](/iris/studio/41-edit-settings) explains this page.
 
@@ -418,7 +413,7 @@ A spawn house or a monument needs one exact position. That is a setting of the d
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/objects-fixed-editor.webm" aria-label="Adding staticObjects to the dimension, choosing a tree and typing its x, y and z position" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Dimension** and click the tab **Settings**.
+1. Click **Dimension** in the tree and open the tab **Settings**.
 2. Type `staticObjects` in **Find a setting** and click **Add**.
 3. Click **Add item** at the top. The new entry **Item 1** opens.
 4. Click the name beside **object** and choose yours, for example **Young orange**.
@@ -445,7 +440,7 @@ A fixed object stands there whatever the land is like. Iris does not look for th
 
 In a dimension whose **environment** is `THE_END`, players fight the dragon. You decide where the end crystals that heal it stand.
 
-1. Open **Pack → Dimension** and click the tab **Settings**.
+1. Click **Dimension** in the tree and open the tab **Settings**.
 2. Type `dragonCrystals` in **Find a setting** and click **Add**. In a dimension without a dragon, the setting is not in the list.
 3. Click **Add item** at the top. The new entry **Item 1** opens.
 4. Click **position**. Click **Add** beside **x**, **y** and **z**, and type the block in which the crystal stands.
@@ -477,7 +472,7 @@ All of them open when the dragon dies for the first time. [Dragon gateways](/iri
 ## Remove an object
 
 - **From a biome:** open **Design → Geography** of the biome and click **Remove** in the row of the object. The object itself stays in the pack.
-- **From the pack:** open the object and click **Delete resource**, the bin above the preview. For several at once, mark them in [the grid](#work-on-several-objects). Look at **Used by** in the panel before you click **Delete**, and remove the placements there first. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
+- **From the pack:** click the three dots beside the object in the tree, then **Delete**. For several at once, mark them in [the grid](#work-on-several-objects). Look at **Used by** in the panel before you click **Delete**, and remove the placements there first. A placement whose object is missing puts nothing into the world, and [the check](/iris/studio/45-check-export) lists it as an error.
 
 Changes to a placement show in land that Iris has not made yet. Places where players have been keep what they have, see [Changes on a server](/iris/studio/71-server-changes).
 

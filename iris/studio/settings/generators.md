@@ -2,15 +2,15 @@
 title: "Settings: Generators"
 description: "The noise that makes hills, plains and sea floors"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, generators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A generator is noise that makes the ground go up and down. Biomes use it by name and decide how high it reaches, so one generator can serve a flat biome and a mountain. Studio calls it a [terrain shape](/iris/studio/58-noise). You find it under **Pack → Terrain shapes**.
+A generator is noise that makes the ground go up and down. Biomes use it by name and decide how high it reaches, so one generator can serve a flat biome and a mountain. Studio calls it a [terrain shape](/iris/studio/58-noise). You find it under **Terrain shapes**.
 
-Studio shows it in [Noise atlas](/iris/studio/68-noise-atlas) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Generators, noise and expressions](/iris/14-generators-noise).
 
 ## Example {#example}
 

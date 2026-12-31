@@ -2,7 +2,7 @@
 title: "Iris Studio: Pair a server"
 description: "Pair Studio with a running server by one link, then open and change its packs"
 published: true
-date: 2026-12-30T09:37:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, server, pairing"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -58,7 +58,7 @@ Click **Details** to see 4, 5 and 6. A link for certain packs also names them un
 
 Did the link reach you in another window, or do you use the desktop app? Then start in Studio:
 
-1. On the start page, click **Pair a server** under **Servers**. In a project of your own you also find it under **Iris → Connection**.
+1. On the start page, click **Pair a server** under **Servers**. In a project you also find it on the page **Connection**, near the end of the tree.
 2. Click **Copy** and run the command on the server.
 3. Paste the link into **Pairing link**. Studio reads it at once.
 
@@ -79,14 +79,13 @@ Did the link reach you in another window, or do you use the desktop app? Then st
 
 Every paired server stays on the start page with its packs. Pair as many servers as you like. Several people can pair with the same server, and one person can pair several browsers.
 
-![Two servers on the start page with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/servers.webp)
+![Two servers on the start page with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/servers.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | The server | Its name, with its state on the right. Click it to open its page |
 | 2 | A pack | Opens the pack. **Draft** beside it means that you changed something that the server does not have |
-| 3 | `...` | Opens the page of the server too |
-| 4 | **Pair a server** | Adds another server |
+| 3 | **Pair a server** | Adds another server |
 
 | State | What it means |
 |---|---|
@@ -99,21 +98,21 @@ A pack that you opened before is there at once, with your own changes in it. Stu
 
 ## The page of a server
 
-In a project from a server, click **Iris** in the sidebar, then **Connection**.
+In a project, click **Connection** in the tree, under **Iris**. The end of the line names the server that the project comes from. The page lists all your servers, and shows more about one of them below the list. Click another server to see that one.
 
 ![The page of a server with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/connection.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | State | See the table above |
-| 2 | **Packs** | The packs of the server. Click one to open it |
+| 2 | A pack | The packs of a server are below its name. Click one to open it |
 | 3 | **Allows** | What Studio may do on this server |
 | 4 | **Pairing ends** | The day on which the pairing ends if you do not use it until then |
 | 5 | **Forget server** | [Ends the pairing](#how-long-a-pairing-lasts) |
 
 **Details** has the address in use, the version of Iris, the fingerprint, the name of the pairing on the server and the name of your browser.
 
-Two more pages belong to the server. [Server changes](/iris/studio/71-server-changes) sends your changes and shows where somebody else changed the same file. [Monitor](/iris/studio/72-server-monitor) shows what Iris is doing.
+Two more lines of the tree belong to the server. [Server changes](/iris/studio/71-server-changes) sends your changes and shows where somebody else changed the same file. [Monitor](/iris/studio/72-server-monitor) shows what Iris is doing.
 
 ## When the server does not answer
 

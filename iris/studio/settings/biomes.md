@@ -2,15 +2,15 @@
 title: "Settings: Biomes"
 description: "One kind of landscape: ground, height, plants, objects"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, biomes"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A biome file describes one kind of landscape: how high the ground is, which blocks it is made of, and what grows on it. It is the file that you will open most often. In Studio you change it under **Pack → Biomes**, see [Geography](/iris/studio/52-geography) and [Materials](/iris/studio/53-palettes).
+A biome file describes one kind of landscape: how high the ground is, which blocks it is made of, and what grows on it. It is the file that you will open most often. In Studio you change it under **Biomes**, see [Geography](/iris/studio/52-geography) and [Materials](/iris/studio/53-palettes).
 
-Studio shows it in [Materials](/iris/studio/53-palettes) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Biomes](/iris/13-biomes).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Biomes](/iris/13-biomes).
 
 ## Example {#example}
 
@@ -97,11 +97,11 @@ The file `biomes/meadow.json`:
 | **Sea layers**<br>`seaLayers`{#seaLayers} | What fills the water of a sea biome, counted down from the surface, such as ice on top. Below the last layer comes the fluid of the dimension. | List. Each entry: [layer of the ground](#biomepalettelayer) | Empty |
 | **Decorators**<br>`decorators`{#decorators} | Small things that cover the ground: grass, flowers, cactus, kelp. | List. Each entry: [decorator](/iris/studio/settings/surface#decorator) | Empty |
 | **Objects**<br>`objects`{#objects} | The objects that Iris places in this biome, such as trees and rocks, with how often and where. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
-| **Procedural objects**<br>`proceduralObjects`{#proceduralObjects} | Recipes from the procedural folder that Iris scatters in this biome, after the objects list. | [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) | The defaults of [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) |
+| **Procedural objects**<br>`proceduralObjects`{#proceduralObjects} | Procedural objects from the procedural folder that Iris scatters in this biome, after the objects list. | [Scattered procedural objects](/iris/studio/settings/object-placement#proceduralobjects) | The defaults of [Scattered procedural objects](/iris/studio/settings/object-placement#proceduralobjects) |
 | **Structures**<br>`structures`{#structures} | Structures that Iris places in this biome, from your pack or from Minecraft, mods and datapacks. A cave biome places only those whose anchor starts them underground. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
 | **Floating child biomes**<br>`floatingChildBiomes`{#floatingChildBiomes} | Floating islands above this biome. Each entry names the biome that covers the island and sets its size, shape, height, rarity and water. At every spot one entry is drawn by rarity, unless [`mergeFloatingChildBiomes`](#mergeFloatingChildBiomes) is on. | List. Each entry: [floating island](#floatingchildbiomes) | Empty |
 | **Merge floating child biomes**<br>`mergeFloatingChildBiomes`{#mergeFloatingChildBiomes} | When true, all entries of [`floatingChildBiomes`](#floatingChildBiomes) can make islands at the same spot, stacked or grown into each other, instead of one entry that is drawn per spot. | `true` or `false` | `false` |
-| **Generators**<br>`generators`{#generators} | The generators that shape the height of this biome, counted from the water level of the dimension. Use negative numbers for the bottom of a sea. Iris blends them into the neighboring biomes. | List. Each entry: [generator of a biome](#biomegeneratorlink) | One entry with its defaults |
+| **Terrain shapes**<br>`generators`{#generators} | The terrain shapes that make the ground of this biome, counted from the water level of the dimension. Use negative numbers for the bottom of a sea. Iris blends them into the neighboring biomes. | List. Each entry: [terrain shape of a biome](#biomegeneratorlink) | One entry with its defaults |
 | **Terrain 3D**<br>`terrain3D`{#terrain3D} | Rock that sticks out and hollows below it: ledges, undercuts, arches and cracks on top of the shape that the generators give. | [3D terrain](#terrain3d) | Not set |
 | **Deposits**<br>`deposits`{#deposits} | Ores and other pockets of blocks under this biome, in addition to those of the region and the dimension. | List. Each entry: [deposit](/iris/studio/settings/surface#depositgenerator) | Empty |
 | **Surface ore replaceable blocks**<br>`surfaceOreReplaceableBlocks`{#surfaceOreReplaceableBlocks} | The blocks that an ore may replace at the surface in this biome, instead of the list in each deposit. An empty list keeps ores off the surface. | List of [blocks](/iris/studio/80-settings#block) | Not set |
@@ -225,27 +225,27 @@ Used by [Floating child biomes](#floatingChildBiomes).
 | **Local fluid height**<br>`localFluidHeight`{#floatingchildbiomes-localFluidHeight} | How high water stands above the base of the island. It fills every dip up to that height. Left out, there is no water. | Whole number | Not set |
 | **Fluid block**<br>`fluidBlock`{#floatingchildbiomes-fluidBlock} | The block that fills those dips. | [Block](/iris/studio/80-settings#block) | `minecraft:water` |
 | **Inherit decorators**<br>`inheritDecorators`{#floatingchildbiomes-inheritDecorators} | Uses the decorators of its biome on the top of the island. | `true` or `false` | `true` |
-| **Inherit objects**<br>`inheritObjects`{#floatingchildbiomes-inheritObjects} | Uses the objects and recipes of its biome on the top of the island. | `true` or `false` | `true` |
+| **Inherit objects**<br>`inheritObjects`{#floatingchildbiomes-inheritObjects} | Uses the objects of its biome, procedural ones included, on the top of the island. | `true` or `false` | `true` |
 | **Object shrink factor**<br>`objectShrinkFactor`{#floatingchildbiomes-objectShrinkFactor} | The size of all objects on the island. 1 leaves them as they are and 0.5 makes them half as large, so that a small island looks right. | Number, 0.01 to 1 | `1` |
 | **Extra objects**<br>`extraObjects`{#floatingchildbiomes-extraObjects} | More objects for the top of the island. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Floating objects**<br>`floatingObjects`{#floatingchildbiomes-floatingObjects} | Objects that float in the air by themselves. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Color**<br>`color`{#floatingchildbiomes-color} | The color of this island on maps. | Color, such as `#d08c3a` | Not set |
-| **Top object mode**<br>`topObjectMode`{#floatingchildbiomes-topObjectMode} | How [`topObjectOverrides`](#floatingchildbiomes-topObjectOverrides) works with the objects and recipes of the biome. `INHERIT_ONLY` uses only those of the biome, `MERGE` adds yours, and `REPLACE` uses only yours. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
+| **Top object mode**<br>`topObjectMode`{#floatingchildbiomes-topObjectMode} | How [`topObjectOverrides`](#floatingchildbiomes-topObjectOverrides) works with the objects of the biome. `INHERIT_ONLY` uses only those of the biome, `MERGE` adds yours, and `REPLACE` uses only yours. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
 | **Bottom object mode**<br>`bottomObjectMode`{#floatingchildbiomes-bottomObjectMode} | Whether [`bottomObjectOverrides`](#floatingchildbiomes-bottomObjectOverrides) is used. `INHERIT_ONLY` places nothing on the underside. `MERGE` and `REPLACE` both place your list. | `INHERIT_ONLY`, `MERGE` or `REPLACE`, see [what they do](/iris/studio/settings/values#values-overridemode) | `INHERIT_ONLY` |
 | **Top object overrides**<br>`topObjectOverrides`{#floatingchildbiomes-topObjectOverrides} | Objects for the top of the island, used the way [`topObjectMode`](#floatingchildbiomes-topObjectMode) says. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 | **Bottom object overrides**<br>`bottomObjectOverrides`{#floatingchildbiomes-bottomObjectOverrides} | Objects that hang from the underside of the island. Iris turns them upside down. Stairs, doors and slabs look wrong that way, so use blocks without a direction, such as logs, leaves, stone or ice. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
 
-## Generator of a biome {#biomegeneratorlink}
+## Terrain shape of a biome {#biomegeneratorlink}
 
-A generator, and how low and high the ground gets with it.
+A terrain shape, and how low and high the ground gets with it.
 
-Used by [Generators](#generators).
+Used by [Terrain shapes](#generators).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
 | **Min**<br>`min`{#biomegeneratorlink-min} | The lowest ground, in blocks above the water level. A minus puts it below. | Whole number, -2032 to 2032 | **Required.** Starts as `0` |
 | **Max**<br>`max`{#biomegeneratorlink-max} | The highest ground, in blocks above the water level. A minus puts it below. | Whole number, -2032 to 2032 | **Required.** Starts as `0` |
-| **Generator**<br>`generator`{#biomegeneratorlink-generator} | The generator, by its file name. | Name of a file in [`generators`](/iris/studio/settings/generators) | `default` |
+| **Terrain shape**<br>`generator`{#biomegeneratorlink-generator} | The generator, by its file name. | Name of a file in [`generators`](/iris/studio/settings/generators) | `default` |
 
 ## 3D terrain {#terrain3d}
 

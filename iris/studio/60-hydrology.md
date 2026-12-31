@@ -2,34 +2,33 @@
 title: "Iris Studio: Water"
 description: "Set the streams, rivers, waterfalls, ponds, lakes, sea inlets and cave water of your world, and see what each value does"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, hydrology, rivers, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The tab **Water** holds all water settings except the sea. You decide how much water there is, how wide and deep it gets and what its banks look like. Iris decides where it runs: rain collects in hollows, flows downhill and grows from a stream to a river on its way to the sea.
+The page **Water** holds all water settings of your world except the sea. You decide how much water there is, how wide and deep it gets and what its banks look like. Iris decides where it runs: rain collects in hollows, flows downhill and grows from a stream to a river on its way to the sea.
 
-Open it with **Pack → Water**. That is the water of the whole world, and the same as **Pack → Dimension → Design → Water**. A region and a biome have the tab, too, for [rules of their own](#rules-for-one-region-or-biome). On the layer **Rivers** of the [map](/iris/studio/50-maps#rivers), **Edit in Pack** or `E` leads here.
+Click **Water** in the tree to open it. A region and a biome have a tab **Water** on their own page, for [rules that count only there](#rules-for-one-region-or-biome). On the layer **Rivers** of the [map](/iris/studio/50-maps#rivers), the button **Edit water** leads here, too.
 
 The height of the sea is a setting of the world. See [Build limits](/iris/studio/52-geography#build-limits).
 
 ## The parts of the editor
 
-![The Water tab of a dimension with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/water-screen.webp)
+![The page Water with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/world/water-screen.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Geography**, **Materials**, **Water** | The three editors of a dimension. A region has **Geography** and **Water** |
-| 2 | **Water templates** | Ready groups of settings |
-| 3 | **Rivers map** | Opens the [map](/iris/studio/50-maps#rivers) with the layer **Rivers** |
-| 4 | **Channel**, **Pond**, **Cave room**, **Map**, **3D**, **Region caves** | What the preview shows. The button at the end saves it as a picture |
-| 5 | **stream**, **river**, **major** | Which size of river you edit |
-| 6 | Tabs | Groups of settings |
-| 7 | Settings | The values of the open tab |
-| 8 | **Effective policy** | The rules that apply here, and the files they come from |
+| 1 | **Water templates** | Ready groups of settings |
+| 2 | **Rivers map** | Opens the [map](/iris/studio/50-maps#rivers) with the layer **Rivers** |
+| 3 | **Channel**, **Pond**, **Cave room**, **Map**, **3D**, **Region caves** | What the preview shows. The arrow below the preview saves it as a picture |
+| 4 | **stream**, **river**, **major** | Which size of river you edit |
+| 5 | Tabs | Groups of settings |
+| 6 | Settings | The values of the open tab |
+| 7 | **Effective policy** | The rules that apply here, and the files they come from |
 
-**Channel** and **Pond** show a cut through one river or one pond, so that you can judge its shape without searching for one. **Map** and **3D** show real land. They open on the region that the 3D world showed last, or on the place of the map when you come from the layer **Rivers** with **Edit in Pack**. **Cave room** shows one cave with its water, and **Region caves** all caves of a region.
+**Channel** and **Pond** show a cut through one river or one pond, so that you can judge its shape without searching for one. **Map** and **3D** show real land. They open on the region that the 3D world showed last, or on the place of the map when you come from there with **Edit water**. **Cave room** shows one cave with its water, and **Region caves** all caves of a region.
 
 > The browser draws all of this as a sketch. Rivers run through valleys and join each other, ponds lie in hollows, and amount, size, banks and materials follow your settings. The finished world has its own courses. You see them in the [desktop app](/iris/studio/73-desktop-app) or in a [browser linked to it](/iris/studio/50-maps#get-exact-maps). [A few settings](#what-the-sketch-leaves-out) show only there.
 {.is-info}
@@ -41,7 +40,7 @@ The height of the sea is a setting of the world. See [Build limits](/iris/studio
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/water-template-editor.webm" aria-label="Opening Water templates, choosing Mountain stream, looking at the stony banks and undoing it" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Water** and click the tab **Channels**, then **stream** above the preview.
+1. Click **Water** in the tree, then the tab **Channels**, then **stream** above the preview.
 2. Click **Water templates** and choose **Mountain stream**.
 3. The banks turn from sand to cobblestone. The tab on the right shows the values that the template set.
 4. Click **Undo** at the top right to take the whole template back.
@@ -73,9 +72,9 @@ The quickest way to judge a setting is a place that has it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/water-find-editor.webm" aria-label="Clicking Cascade in the list of the Rivers layer, finding a river that drops in steps and opening the same place in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Views → Map**, choose the layer **Rivers** and click a kind of water in the list on the right, here **Cascade**. Everything else fades.
+1. Click **Map** in the tree, choose the layer **Rivers** and click a kind of water in the list on the right, here **Cascade**. Everything else fades.
 2. The number behind each kind is its share of the map. If it says 0.0%, move the map or go to another region. `<0.1%` means that there is a little, so look for thin lines.
-3. Click **View in 3D** and zoom in.
+3. Click a bright place on the map. Then click **View in 3D** at the top of the panel, and zoom in.
 
 | You are looking for | Where to look |
 |---|---|
@@ -84,7 +83,7 @@ The quickest way to judge a setting is a place that has it.
 | Pond, lake | **Rivers**, or **Water** on the layer **Biomes** for a larger area. Lakes are rare with the start values. The template **Lake country** makes more of them |
 | Mouth | **Rivers**, where a river meets the sea |
 | Sea inlet, grotto | **Rivers**. Inlets lie on low coasts, grottos in tall ones |
-| Cave pool, crevasse | **Region caves** with **Fluids only**, here or in the view [Caves](/iris/studio/62-cave-explorer) |
+| Cave pool, crevasse | **Region caves** with **Fluids only**, here or on the page of the [caves](/iris/studio/62-cave-explorer) |
 
 In the game, `/iris find river` takes you to each kind. See [Water inspection](/iris/36c-river-inspection).
 
@@ -373,7 +372,7 @@ Rivers do not have to be water. The tab **Fluids** is a list of named fluids, an
 1. Click **Add lava and crust**. The list gets `lava` and `crust`.
 2. Open **Channels**, **Ponds** or **Policy** and choose `lava` under **Fluid**.
 
-To fill all rivers and ponds at once, open **Policy** while the dimension is chosen in the list, and set **Fluid** there. The sea keeps its own fluid, and so do the mouths of rivers and the sea inlets:
+To fill all rivers and ponds at once, click **Water** in the tree, open **Policy** and set **Fluid** there. The sea keeps its own fluid, and so do the mouths of rivers and the sea inlets:
 
 | **Fluid** of the dimension: water | `lava` |
 |---|---|
@@ -390,9 +389,9 @@ A swamp should be wetter than a desert. The tab **Water** of a region or a biome
 <video src="https://media.volmitsoftware.com/iris-assets/studio/world/water-policy-editor.webm" aria-label="The water of a region gets the policy template Wetlands, and more rivers, streams and ponds appear on the map" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Views → Map** on the layer **Rivers** and [go to](/iris/studio/50-maps#position) land with little water, here X `680` and Z `760` with `1.25` blocks per pixel. Click **Edit in Pack**.
-2. Open **Pack → Regions → Starter** and click **Design**, then **Water**.
-3. Click **Map** above the preview. It shows the land you chose.
+1. Open the **Map** on the layer **Rivers** and [go to](/iris/studio/50-maps#position) land with little water, here X `680` and Z `760` with `1.25` blocks per pixel. Click **Edit water**, so that the previews show this land.
+2. Click **Regions** in the tree, then **Starter**, then the tab **Water**.
+3. Click **Map** above the preview.
 4. Click **Policy templates** and choose **Wetlands**. More rivers, streams and ponds appear on the map.
 5. Look at the arrows behind the values. A corner arrow marks a value that comes from the dimension. A round arrow marks a value of this region, and a click on it gives the value back to the dimension.
 
@@ -413,7 +412,7 @@ A swamp should be wetter than a desert. The tab **Water** of a region or a biome
 | **Shore width**, **Shore biomes** | A strip of another biome along the water, up to 31 blocks. It needs both | 0, none |
 | **Add water plant**, **No plants** | Plants of this area | From the tier or pond |
 
-**Inherit all** deletes the policy of this file. A biome asks its own policy first, then its region, then the dimension. **Dimension water** above the preview goes to the settings of the whole world.
+**Inherit all** deletes the policy of this file. A biome asks its own policy first, then its region, then the dimension. **Dimension water** above the preview goes to the page **Water** of the whole world.
 
 | Policy template | What it does |
 |---|---|

@@ -194,8 +194,8 @@ Arguments are positional.
 |---|---|
 | The share of each region, and the objects of an area | [World map](/iris/studio/50-maps) |
 | What a chest may hold | The page of a [loot table](/iris/studio/61-entities-loot) |
-| How much a noise costs | [Noise view](/iris/studio/68-noise-atlas) |
-| Whether the leaves of a tree decay | [Object view and object grid](/iris/studio/54-objects) |
+| How much a noise costs | [Noise atlas](/iris/studio/68-noise-atlas) |
+| Whether the leaves of a tree decay | The page of an object, and the [object grid](/iris/studio/54-objects#the-object-grid) |
 
 ## Pack workspace
 
@@ -326,7 +326,7 @@ A missing block of Minecraft takes the whole file with it, because half a biome 
 |--------|---------|
 | A palette with other blocks | The other blocks stay |
 | The only block of a layer, decorator, deposit or `edit` rule | That one entry is dropped, also when it is a [snippet](/iris/24-pack-mods-snippets) |
-| A material of a [recipe](/iris/17-procedural-objects) | The recipe is excluded, and placements and structures use their other objects |
+| A material of a [procedural object](/iris/17-procedural-objects) | The object is excluded, and placements and structures use their other objects |
 | A saved object | The placement uses its other objects |
 | The only block of a file in `blocks/`, or all blocks of the dimension's `rockPalette` or `fluidPalette` | The file is excluded |
 

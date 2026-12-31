@@ -2,51 +2,61 @@
 title: "Iris Studio: Noise atlas"
 description: "See every noise style of Iris and every terrain shape and noise design of your pack as a picture, and start a new one from a style"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, noise, generator, styles"
 editor: markdown
 dateCreated: 2026-12-24T23:45:00.000Z
 ---
 
-The **Noise atlas** is a wall of pictures. It shows every pattern that Iris can paint, and every [terrain shape](/iris/studio/01-concepts#generator) and noise design of your pack. You use it to find the pattern you have in mind when you do not know its name.
+The noise atlas is a wall of pictures. It shows every pattern that Iris can paint, and every [terrain shape](/iris/studio/01-concepts#generator) and noise design of your pack. You use it to find the pattern you have in mind when you do not know its name.
 
-Open it with **Noise atlas** under **Views** in the list on the left, or press `N`. It works with an empty pack too. If you wonder what these pictures have to do with hills, read [What noise is](/iris/studio/58-noise#what-noise-is) first.
+Three rows of the tree lead to the wall:
 
-Like every view, this one never changes your pack. **New terrain shape**, **New noise design** and **Edit in Pack** take you to **Pack**, where you make and change things.
+| Row | What the wall shows |
+|---|---|
+| **Noise styles**, key `N` | The 67 styles that Iris has. They are the same in every pack, also in an empty one |
+| **Terrain shapes** | The terrain shapes of your pack |
+| **Noise designs** | The noise designs of your pack |
+
+If you wonder what these pictures have to do with hills, read [What noise is](/iris/studio/58-noise#what-noise-is) first.
 
 ## Find a pattern
 
 <div class="studio-demo">
 <p><strong>From the whole wall to one pattern</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-find-editor.webm" aria-label="Scrolling the wall of noise pictures, choosing the family Hexagons, switching to the relief and clearing the filter with a search for smoke" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-find-editor.webm" aria-label="Scrolling the wall of noise styles, choosing the family Hexagons, switching to the relief and searching all styles for smoke" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Press `N`. The terrain shapes and noise designs of your pack come first, the styles of Iris follow.
+1. Press `N`, or click **Noise styles** in the tree.
 2. Scroll down. Each picture shows an area of 512 by 512 blocks, so you can compare the size of the shapes.
-3. Click **Hexagons** in the list of families. Only patterns made of hexagons stay.
+3. Click **All styles** beside the search and choose **Hexagons**. Only patterns made of hexagons stay.
 4. Click **3D**. The whole wall turns into small landscapes, where light places are high.
-5. Click **All**, then type `smoke` in **Search noise**. The styles with that word in their name or description remain.
+5. Click **Hexagons**, choose **All styles** again and type `smoke` in **Filter noise**. The styles with that word in their name or description remain.
 
-![The Noise atlas with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/atlas.webp)
+![The noise atlas with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/atlas.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Search noise** | Keeps the pictures whose name or description contains your text |
-| 2 | The families | **All** shows everything. **Terrain shapes** and **Noise designs** come from your pack. The others are [groups of styles](#the-families). The number says how many pictures a family has |
+| 1 | **Filter noise** | Keeps the pictures whose name or description contains your text |
+| 2 | The family | Has the name of what you see. A click opens the list of [families](#the-families) |
 | 3 | **Terrain**, **Signed**, **Grayscale** | The colors of all pictures. See [Read the picture](/iris/studio/58-noise#read-the-picture) |
 | 4 | **2D**, **3D** | All pictures flat from above, or all as a relief |
 | 5 | **Smaller pictures**, **Larger pictures** | Five sizes, from many small pictures to a few large ones |
-| 6 | The wall | Click a picture to open it |
-| 7 | The large picture | The picture you opened, with its own controls |
+| 6 | The wall | Click a style to see it large. Click a terrain shape or a noise design to open its page |
+| 7 | The large picture | The style you clicked, with its own controls |
+
+While the wall shows something from your pack, the field **Seed** stands beside the family. It is the seed of the world for these pictures and starts at 1337.
 
 A card that says **No picture** belongs to a noise design that only Iris can calculate, for example one that asks for the height of the land.
 
-On a narrow screen the button **All families** stands beside the search and opens the list of families. The large picture takes the whole view, and **Back** returns to the wall.
+In a narrow window the large picture takes the whole page, and **Back** returns to the wall.
 
 ### The families
 
 | Family | What is in it |
 |---|---|
+| **All noise** | Everything. Your own terrain shapes and noise designs come first, the styles of Iris follow |
+| **All styles** | The 67 styles of Iris |
 | **Terrain shapes**, **Noise designs** | What your pack already has |
 | **Utility** | `FLAT`, which is one value everywhere, and `STATIC`, which is random for every block |
 | **Smooth** | Soft hills, clouds, wisps and flowing folds |
@@ -56,7 +66,7 @@ On a narrow screen the button **All families** stands beside the search and open
 | **Patterns** | Figures that look designed, such as spirals, scales, wood and marble |
 | **Land shapes** | Landforms: plateaus, mountain chains, canyons, towers, dunes of snow and more. Most of them keep level ground to build on |
 
-[Choose a style](/iris/studio/58-noise#choose-a-style) shows the most useful ones, and the [Iris page](/iris/45-noise-atlas) has a line of text for each of the 67.
+The number below a family says how many pictures it has. [Choose a style](/iris/studio/58-noise#choose-a-style) shows the most useful ones, and the [Iris page](/iris/45-noise-atlas) has a line of text for each of the 67.
 
 ## Find out what a noise costs
 
@@ -67,10 +77,10 @@ Iris calculates noise for every column of the world, so a slow one makes every c
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-cost-editor.webm" aria-label="Measuring three terrain shapes, sorting them by cost and opening the list of biomes with their sums" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Terrain shapes** in the list of families, or leave it on **All**.
-2. Click **Measure cost** above the wall. The bar shows how far it is, and the cost of each noise appears under its name. The pictures you see in the list come first. **Cancel** stops the measuring and keeps what is there.
+1. Click **Terrain shapes** in the tree.
+2. Click **Measure cost** above the wall. The bar shows how far it is, and the cost of each noise appears under its name. The pictures on the wall come first, then all other noise. **Cancel** stops the measuring and keeps what is there.
 3. Click **Sort by cost**. The most expensive noise comes first.
-4. Click **Biomes** for a list of the biomes. Each one has the sum of the terrain shapes that it uses. Click a biome to open its terrain shapes in **Pack**.
+4. Click **Biomes** for a list of the biomes. Each one has the sum of the terrain shapes that it uses. Click a biome to open its list of terrain shapes in the settings.
 
 The unit is one layer of `SIMPLEX`, the plain noise that most others are made of. `3.4× simplex` means that Iris could calculate 3.4 layers of simplex in the same time. The simplex is measured again and again beside the others, so the numbers do not depend on how fast your computer is.
 
@@ -107,10 +117,8 @@ Scroll on the picture to zoom, and drag with the left mouse button to move.
 
 | Name on screen | What it does |
 |---|---|
-| **Previous noise**, **Next noise** | Opens the neighbor on the wall. Only pictures that match your search and family count |
-| **New terrain shape** | For a style. See [Use what you found](#use-what-you-found) |
-| **Edit in Pack** | For a terrain shape or a noise design. Opens it under **Pack**, where you change it. `E` does the same |
-| **Pop out** and the name | For a terrain shape or a noise design. Shows the large picture in a window of its own |
+| **Previous noise**, **Next noise** | Opens the neighboring style on the wall. Only styles that match your search and family count |
+| **New terrain shape** | Takes the style into your pack. See [Use what you found](#use-what-you-found) |
 | **Close** | Closes the large picture. `Esc` does the same |
 | **2D**, **3D** | Shows this picture flat or as a relief. The wall stays as it is |
 | **Fit range** | Stretches the colors from the smallest to the largest value in view |
@@ -118,19 +126,18 @@ Scroll on the picture to zoom, and drag with the left mouse button to move.
 | **Reset view** | Goes back to the middle of the world and to 512 blocks |
 | **Save noise image** | Downloads the picture |
 | **Copy name** | Copies the name, so you can paste it into a setting or a message |
-| **New noise design** | For a style. See [Use what you found](#use-what-you-found) |
-| **Sample with Iris** | For a noise design that needs a running world, with a [connected desktop app](/iris/studio/73-desktop-app). Iris calculates the picture |
+| **New noise design** | Makes a noise design from it. See [Use what you found](#use-what-you-found) |
 
 ### Settings
 
-These settings belong to the picture. The first three exist for styles only, because a terrain shape brings its own values.
+These settings belong to the picture. They do not change your pack.
 
 | Name on screen | What it does | Start with | What changes |
 |---|---|---|---|
 | **Zoom** | The size of the pattern | 1, at least 0.00001 | 2 makes every shape twice as wide |
 | **Octaves** | Adds smaller copies of the pattern on top | 1, from 1 to 16 | More [octaves](/iris/studio/58-noise#octaves) make the ground rougher and pull the values toward the middle |
 | **Exponent** | Bends the values | 1, from 0.01562 to 64 | Above 1 more low ground, below 1 more high ground |
-| **Seed** | Another arrangement of the same pattern | 0 for a style, 1337 for your own | For a style it is the seed of the layer. For a terrain shape or a noise design it is the seed of the world |
+| **Seed** | Another arrangement of the same pattern | 0 | The hills lie in other places. Their size and form stay |
 | **Span** | The width of the picture in blocks | 512, from 4 to 65536 | Large values show more land, small values show single steps |
 | **X**, **Z** | The block in the middle of the picture | 0, 0 | Moves the picture |
 | **3D height** | How tall the relief is drawn | 1, from 0.01 to 1.08 | Only the drawing. It is there while **3D** is on |
@@ -145,14 +152,13 @@ The pictures are exact, in the browser too: Studio draws them with the same nois
 
 <div class="studio-demo">
 <p><strong>Turn a style into a terrain shape</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-new-editor.webm" aria-label="Opening a style, setting its zoom to 2 and creating a terrain shape that opens in Pack" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/atlas-new-editor.webm" aria-label="Opening a style, setting its zoom to 2 and making a terrain shape from it and using that in a biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Open a style and set **Zoom**, **Octaves**, **Exponent** and **Seed** until you like the picture.
-2. Click **New terrain shape**. Studio goes to **Pack** and asks for a name.
-3. Type a name, or keep the name of the style, and click **Create**. The terrain shape opens on the tab **Design** with your settings.
-4. Add more layers there, and click **Use in biome** to [turn the noise into land](/iris/studio/58-noise#put-it-into-the-world).
+2. Click **New terrain shape**. Type a name, or keep the name of the style, and click **Create**. The terrain shape opens on the tab **Design** with your settings. You can add more layers there.
+3. To [turn the noise into land](/iris/studio/58-noise#put-it-into-the-world), click **Biomes** in the tree and open a biome.
+4. Click **Add terrain shape** below **Terrain offsets** and choose the new terrain shape.
+5. Type `90` in **Max** and press `Enter`. The highest places lie 90 blocks above the sea.
 
 **New noise design** makes a [noise design](/iris/studio/69-noise-designer) from the style instead, in the same way. Pick it when you want to calculate with several patterns. It takes over **Zoom**, **Octaves** and **Exponent**. The seed starts at 1, and you can change it there.
-
-To change something that is already in your pack, open its picture and click **Edit in Pack**.

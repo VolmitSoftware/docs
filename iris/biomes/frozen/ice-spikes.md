@@ -11,7 +11,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 Both packs use matching compact crooked spires, drift boulders, shard fans, frost blooms, and sprigs. Placement chances, variant seeds, dimensions, and support settings match. Large formations use continuous organic supports with a 96-block terrain scan. Underworld uses soul soil and bone for these forms.
 
-This biome places the large forms of the frozen recipes: tall crooked spires, wide shard fans, arches, overhangs and spirals. They stand closer together here than in the other frozen biomes, with snow drifts between them.
+This biome places the large forms of the frozen objects: tall crooked spires, wide shard fans, arches, overhangs and spirals. They stand closer together here than in the other frozen biomes, with snow drifts between them.
 
 | Overworld | Underworld |
 |---|---|
@@ -78,9 +78,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Rocks | `procedural/rocks/frost/pressure-ridge` |
 | Formations | `procedural/formations/ice/`: `large-iceberg`, `large-ice-fissure`, `large-ice-spiral`, `large-ice-overhang`, `large-ice-arch`, `large-crooked-ice-spire`, `snow-drift`, `large-ice-shard-fan` |

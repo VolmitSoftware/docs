@@ -2,7 +2,7 @@
 title: "Iris Studio: Projects and templates"
 description: "Open, copy and keep your projects, and reuse a biome or a whole world in another one"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, projects, templates, drafts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -52,9 +52,9 @@ The ZIP has to be the one from GitHub, unchanged.
 
 ### Update an official pack
 
-The project shows its state as the name of the pack and the short number of the commit on GitHub, such as **Overworld 7a4c9b4**. You find it in the line at the bottom of a wide window and among the buttons of **Overview**.
+The project shows its state as the name of the pack and the short number of the commit on GitHub, such as **Overworld 7a4c9b4**. You find it at the top right of **Overview**.
 
-Studio asks GitHub for a later state when you open the project, and again when you click the button. If there is one, the button reads **Update Overworld to c8aa75e**.
+Studio asks GitHub for a later state when you open the project, and again when you click the name. If there is one, the button reads **Update Overworld to c8aa75e**, and the line at the bottom of the window has the same button.
 
 1. Click **Update Overworld to** and the number. The website asks for **Download ZIP** and **Open ZIP** again.
 2. If you have not changed the pack, the update is done.
@@ -73,7 +73,7 @@ A copy that you make with **Duplicate** is a project of its own and gets no upda
 
 ## Recent projects
 
-Click a project to go on with it. Your tabs, your view, its layer and your place on the map come back.
+Click a project to go on with it. Your tabs, your page, the layer of the map and your place on it come back.
 
 Each project shows its name and the time of the last change. A linked project also shows the end of the path to its folder, and an official pack the short number of its commit.
 
@@ -93,8 +93,8 @@ The copy starts with a history of its own.
 
 The name in the list is the identifier of the dimension. To change it, open the project and rename its dimension:
 
-1. Press `Ctrl` + `E` (on a Mac `Command` + `E`). The settings of the dimension open.
-2. Click **Manage resource**, the three dots at the top right.
+1. Click **Dimension** in the tree.
+2. Click **More**, the three dots at the top right, then **Rename**.
 3. Type another **Name** and click **Rename**. Studio makes the identifier from it: `Red Hills` becomes `red-hills`.
 
 To change only the name that players read, change the setting `name` on the tab **Settings**.
@@ -129,7 +129,7 @@ You can open any Iris pack, no matter who made it or with which program.
 
 Studio works on a copy of a ZIP, and in the browser also on a copy of a folder. The original on your disk does not change until you export. In the [desktop app](/iris/studio/73-desktop-app), **Open folder** links the folder to the project: both have the same files from then on. [Linked folder](/iris/studio/73b-linked-folder) explains it.
 
-If the pack has more than one dimension, the one with the same name as the folder becomes the main dimension. For previews you can use another one: open **Pack → Dimension**, click it in the list, then click **Manage resource** and **Use for preview**.
+If the pack has more than one dimension, the one with the same name as the folder becomes the main dimension. The tree then has a list below **Dimension**. To see another one on the map and in all pictures, right-click it there and choose **Use as world**.
 
 ## Save a template
 
@@ -140,11 +140,11 @@ A template is something you want to use again: a tree, a biome, a cave or a whol
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/template-editor.webm" aria-label="Saving the meadow of Amber Hills as a template and adding it to a region of Red Dunes" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the project that has the biome, here `amber-hills`, and open **Pack → Biomes → Meadows**.
-2. Click **Manage resource**, then **Save as template**.
+1. Open the project that has the biome, here `amber-hills`. Click **Biomes** in the tree, then **Meadows**.
+2. Click **More**, the three dots at the top right, then **Save as template**.
 3. Type `Flower meadow` into **Template name** and click **Save template**.
 4. Open the other project, here `red-dunes`.
-5. Click **Overview**, then **My templates**, then **Flower meadow**.
+5. Click the plus beside **Biomes**, then **My templates**, then **Flower meadow**.
 6. Click **Add to region** and choose the region that gets the biome, here **Oasis country**. Leave **Biome role** on **Land**.
 7. Click **Add to project**. The biome comes with its trees, its flowers and everything else it needs.
 
@@ -159,11 +159,11 @@ A template is something you want to use again: a tree, a biome, a cave or a whol
 | **Filter parameters** | Finds a setting in this list |
 | **Save template** | Keeps it |
 
-To save the whole project, click **Export dimension** at the bottom right and then **Save as template**. This makes a world that you can start from again and again.
+To save the whole project, click **Dimension** in the tree, then **More** and **Save as template**. This makes a world that you can start from again and again.
 
 ## My templates
 
-Open it from the start page, from **Overview** or from the panel **New** under **Pack**.
+The start page has the button **My templates**, which shows all of them. The panel that a plus in the tree opens has it too, and shows those of its kind.
 
 ![The list of templates](https://media.volmitsoftware.com/iris-assets/studio/workspace/template-list.webp)
 
@@ -201,11 +201,11 @@ Like projects, templates stay on this device. Use **Export template ZIP** to mov
 
 **Browse Iris templates** opens the worlds that come with Studio, **Overworld** and **Underworld**. In a project of the End it opens **End** as well. You can take a single region, biome, cave, tree, building or loot table out of them.
 
-1. Click **My templates**, then **Browse Iris templates**.
-2. Choose **Overworld** or **Underworld**, then a type, for example **Regions**.
-3. Click **Cinder highlands**. The panel shows a picture and everything that comes with it.
+1. Click the plus beside the kind you want, for example beside **Regions**.
+2. Click **My templates**, then **Browse Iris templates**.
+3. Choose **Overworld** or **Underworld** and click **Cinder highlands**. The panel shows a picture and everything that comes with it.
 4. Choose your dimension under **Place in** and click **Add to project**.
 
-![Regions of the Overworld](https://media.volmitsoftware.com/iris-assets/studio/workspace/iris-templates.webp)
+![Biomes of the Overworld](https://media.volmitsoftware.com/iris-assets/studio/workspace/iris-templates.webp)
 
 This is the fastest way to a rich world. Start with a landscape you like, then add a region from here and change it until it is yours.
