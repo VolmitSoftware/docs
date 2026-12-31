@@ -282,6 +282,8 @@
 #root .v-application:has(.contents) .contents tr:last-child td { border-bottom: 0; }
 #root .v-application:has(.contents) .contents table thead:has(th:empty):not(:has(th:not(:empty))) { display: none; }
 #root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):has(thead th:first-child:empty) :where(th, td):first-child { width: 44px; min-width: 0; }
+#root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):not(:has(thead th:not(:empty))):has(tbody td:first-child img) { table-layout: fixed; }
+#root .v-application:has(.contents) .contents .table-container:not(:has(.spec-strip)) table:not(.volmit-link-table):not(:has(thead th:not(:empty))):has(tbody td:first-child img) :where(th, td):first-child { width: auto; }
 #root .v-application:has(.contents) .contents :where(code, pre, kbd, samp) { font-family: var(--volmit-mono) !important; font-size: 13px; }
 #root .v-application:has(.contents) .contents :where(h1, h2, h3, h4, h5, h6) code { font-size: .9em; }
 #root .v-application:has(.contents) .contents :not(pre) > code { padding: 2px 5px; border: 1px solid var(--volmit-line); border-radius: var(--volmit-radius-control); background: var(--volmit-surface-raised); color: var(--volmit-ink); box-shadow: none; white-space: break-spaces; }
