@@ -69,7 +69,7 @@ If the build fails, Adapt logs `Could not build the Adapt resource pack; players
 
 ## Pack zip
 
-Stock servers fetch the [published pack](https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip) automatically. For a manual install, download the same ZIP from Cloudflare or use [Adapt.Pack.zip on the GitHub prerelease](https://github.com/VolmitSoftware/Adapt/releases/download/ResourcePack/Adapt.Pack.zip). Put it directly in `plugins/Adapt/pack/` or `config/adapt/pack/` on a mod server, then restart.
+Stock servers fetch the published pack of their Adapt version automatically. For a manual install, download the ZIP with your Adapt version in its name from Cloudflare, such as [Adapt.Pack.v3.1.0.zip](https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.1.0.zip), or from the [GitHub prerelease](https://github.com/VolmitSoftware/Adapt/releases/tag/ResourcePack). Put it directly in `plugins/Adapt/pack/` or `config/adapt/pack/` on a mod server, then restart.
 
 When the server's own pack matches the stock content, Adapt checks local ZIPs in filename order. It uses the first valid ZIP that covers all required content, then tries the published copy if none fit. Adapt logs the reason it skips an incompatible ZIP. If neither source works, it uses its own pack.
 
@@ -117,7 +117,7 @@ A local ZIP takes priority over the published copy. Players then need a download
 | `pack.port` | `8164` | TCP port of the listener. `0` picks a free port at each start |
 | `pack.publicUrl` | `""` | Base address players download from, such as `http://play.example.com:8164`. Blank uses the bind address, or this machine's address when binding `0.0.0.0`. When that address is private, players connecting from the internet are not offered the pack |
 | `pack.externalUrl` | `""` | Address of a pack you host yourself. `{sha1}` is replaced with the pack hash. While set, players always download from it and the listener stays closed |
-| `pack.releaseUrl` | `"https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip"` | Full URL of the published pack. Leave blank to disable release downloads |
+| `pack.releaseUrl` | `"https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v{version}.zip"` | Full URL of the published pack. `{version}` is replaced with the Adapt version. Leave blank to disable release downloads |
 | `pack.promptKey` | `"adapt.pack.prompt"` | Message key of the prompt text while `pack.strongPrompt` is off. An unknown key uses `adapt.pack.prompt` |
 | `pack.export` | `true` | Writes the pack to `pack/export/` when its hash differs from the export already there |
 | `pack.merged` | `false` | Players get Adapt's files inside another pack. Adapt still builds and exports the pack, but neither serves nor offers it. See [Merged packs](#merged-packs) |
@@ -137,16 +137,16 @@ Players download the pack over HTTP, separately from the Minecraft connection. A
 
 ### Published copy
 
-Adapt 3.0.0 uses Cloudflare R2 by default. On upgrade, Adapt switches the previous official GitHub address and the old published URL template to this address. It preserves custom URLs and blank settings.
+Every Adapt version has its own pack on Cloudflare R2. Adapt puts its version in place of `{version}`, so updating Adapt also moves the server to the matching pack. On upgrade, Adapt switches the earlier official addresses to this one. It preserves custom URLs and blank settings.
 
 ```none
-https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip
+https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v{version}.zip
 ```
 
 Adapt fetches the pack at startup and every 12 hours. It skips the fetch when `pack.externalUrl` is set, `pack.releaseUrl` is blank, or `pack.merged` is enabled. A stock server can use a published pack that passes validation and contains everything the local pack needs. The client verifies the SHA-1 of the selected ZIP. When players can download directly from Cloudflare, the server needs no HTTP port for the pack.
 
 ```none
-Players download the Adapt pack from https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.0.0.zip.
+Players download the Adapt pack from https://media.volmitsoftware.com/packs/adapt/Adapt.Pack.v3.1.0.zip.
 ```
 
 The pack differs from the published one on a server with addon skills or addon art, and on a server where a built-in skill is turned off. Such a server hosts its own pack on the built-in listener.
