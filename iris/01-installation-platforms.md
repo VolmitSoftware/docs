@@ -2,16 +2,16 @@
 title: "Installation & Platforms"
 description: "Iris documentation: Installation & Platforms"
 published: true
-date: 2026-12-29T21:48:47.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Install the Iris jar matching your server platform and Minecraft version. Minecraft 1.21.1 mods use Java 21; the 26.x distributions use Java 25. Bukkit-family servers use the plugin jar; Fabric, Forge and NeoForge use their respective mod jars.
+Install the Iris jar matching your server platform and Minecraft version. Use Java 21 for Minecraft 1.20.1 and 1.21.1 mods and Java 25 for 26.x. Minecraft 1.20.1 has two jars, one for Fabric and one for Forge. Bukkit-family servers use the plugin jar; Fabric, Forge and NeoForge use their respective mod jars.
 
 Install a world pack with `/iris download`; startup does not download packs. Fresh Bukkit installations also need network access to download required libraries. Complete the pack and datapack restart prompts before creating a world.
 
-For 1.21.1, use a pack whose blocks exist on that version or define [dimension block fallbacks](/iris/11-dimensions#version-content-fallbacks-blockfallbacks). Content that requires unavailable blocks is excluded by the [pack compatibility gate](/iris/25-pack-management).
+For 1.20.1 and 1.21.1, use a pack whose blocks exist on that version or define [dimension block fallbacks](/iris/11-dimensions#version-content-fallbacks-blockfallbacks). Content that requires unavailable blocks is excluded by the [pack compatibility gate](/iris/25-pack-management).
 
 Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is already installed and you want a world, skip ahead.
 
@@ -19,28 +19,28 @@ Read this before [02 - Getting Started](/iris/02-getting-started). If Iris is al
 
 | Requirement | Value |
 |---|---|
-| Java | 21 for Minecraft 1.21.1 mods; 25 for 26.x |
+| Java | 21 for Minecraft 1.20.1 and 1.21.1 mods, 25 for 26.x |
 | Minecraft (plugin) | 26.1.2, 26.2, 26.3 and 26.4.1; one plugin jar supports all four. Use Folia through 26.3 |
-| Minecraft (mod) | 1.21.1, 26.1.2, 26.2, 26.3 and 26.4.1; separate jars for each game version and loader |
+| Minecraft (mod) | 1.20.1 (Fabric and Forge only), 1.21.1, 26.1.2, 26.2, 26.3 and 26.4.1; separate jars for each game version and loader |
 | Fabric Loader | 0.20.1+. The 26.4.1 jar uses Fabric API 0.170.0+26.4.1 |
-| Forge | 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3; 68.x for 26.4.1 (built against 26.4.1-68.0.1) |
+| Forge | 47.x for 1.20.1 (built against 47.4.32), 52.x for 1.21.1; 64.x for 26.1.2; 65.x for 26.2; 66.x for 26.3; 68.x for 26.4.1 (built against 26.4.1-68.0.1) |
 | NeoForge | 21.1.x for 1.21.1; 26.1.2.x for 26.1.2; 26.2.0.x for 26.2; 26.3.0.65-beta or newer for 26.3; 26.4.1.4-beta or newer for 26.4.1 |
 | Network | Outbound HTTP or HTTPS for pack downloads and fresh Bukkit library and native noise downloads. Retain `plugins/Iris/cache/libraries/` and `plugins/Iris/cache/natives/` for offline restarts; upgrades may require new downloads. Mod jars include their required libraries and native noise kernels |
 
 Before you replace an existing installation:
 
-1. Run `java -version` **on the server**. Confirm the server process uses Java 21 for 1.21.1 or Java 25 for 26.x.
+1. Run `java -version` **on the server**. Confirm the server process uses Java 21 for 1.20.1 or 1.21.1 and Java 25 for 26.x.
 2. Match the jar label to the platform and Minecraft version you run. For example, `Iris v<version> [CraftBukkit] 26.1.2-26.4.1.jar` supports the four listed plugin versions. Each mod jar names its loader, Minecraft version and loader version, such as `Iris v<version> [Fabric] 26.2+0.20.1.jar`, `Iris v<version> [Forge] 26.1.2+64.1.5.jar` or `Iris v<version> [NeoForge] 26.2+26.2.0.95.jar`.
 3. Stop the server cleanly.
 4. Back up the Iris jar/mod, the Iris data directory, and every Iris world you intend to keep.
 
 Install only one Iris platform jar in the `plugins/` or `mods/` folder.
 
-Native Billow noise is enabled by default when a compatible native library is available. Mod jars include it. The Bukkit jar downloads the library for your platform from GitHub on first start into `plugins/Iris/cache/natives/` and uses it only when it matches the checksum pinned in the jar. Start Java 25 with `--enable-native-access=ALL-UNNAMED` before `-jar` to allow it; unavailable native support uses Java sampling, which generates the same terrain more slowly. Minecraft 1.21.1 uses Java sampling and supports the Java 21 Vector API kernels. See [Configuration](/iris/03-configuration#native-billow-noise) and [Workspace builds](/volmlib/api/building).
+Native Billow noise is enabled by default when a compatible native library is available. Mod jars include it. The Bukkit jar downloads the library for your platform from GitHub on first start into `plugins/Iris/cache/natives/` and uses it only when it matches the checksum pinned in the jar. Start Java 25 with `--enable-native-access=ALL-UNNAMED` before `-jar` to allow it; unavailable native support uses Java sampling, which generates the same terrain more slowly. Minecraft 1.20.1 and 1.21.1 use Java sampling and support the Java 21 Vector API kernels. See [Configuration](/iris/03-configuration#native-billow-noise) and [Workspace builds](/volmlib/api/building).
 
 Iris automatically detects [GPU support](/iris/03-configuration#gpu-acceleration) on 64-bit Java 25. On Apple Silicon, use ARM64 Java for the bundled Metal support. Metal supports volumetric terrain, block surface checks, eligible simplex tunnels and caverns, and river searches. On macOS, Iris can also use the system OpenCL framework for drainage, river banks and tunnel bounds. Windows and Linux use OpenCL 1.2 drivers for tasks including dense river searches and simplex cavern rooms. Volumetric terrain and supported cave density calculations on OpenCL require double precision. On Bukkit 26.4 servers, Metal on Apple Silicon and OpenCL on Windows and Linux can also calculate biome boundaries. Iris also runs entirely on the CPU.
 
-For a local source build, run `./gradlew buildAll` from the Iris repository. It builds and verifies Bukkit and the Fabric, Forge, and NeoForge matrix, plus the API and SPI artifacts. Build one mod jar with `./gradlew verify<Loader><version>`, writing the version with underscores, for example `./gradlew verifyFabric26_2` or `./gradlew verifyNeoForge1_21_1`. Artifacts remain in the project and adapter build directories. Source builds require Java 25 and a Java 21 toolchain for the 1.21.1 target.
+For a local source build, run `./gradlew buildAll` from the Iris repository. It builds and verifies Bukkit and the Fabric, Forge, and NeoForge matrix, plus the API and SPI artifacts. Build one mod jar with `./gradlew verify<Loader><version>`, writing the version with underscores, for example `./gradlew verifyFabric26_2` or `./gradlew verifyNeoForge1_21_1`. Artifacts remain in the project and adapter build directories. Source builds require Java 25 and a Java 21 toolchain for the 1.20.1 and 1.21.1 targets. To build both 1.20.1 jars, run `./gradlew verifyFabric1_20_1 verifyForge1_20_1`.
 
 After registering the source workspace in Multiplexor, use `projects build iris --all-targets` to build the targets in separate source copies, or select one with `projects build iris --target fabric-26.3`. These builds identify the captured sources as `source-<SHA-256>` in the startup build stamp. Export and server delivery use explicit named destinations and a preview. See [Project builds](/servermultiplexor/13-project-builds).
 

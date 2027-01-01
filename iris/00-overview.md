@@ -2,12 +2,12 @@
 title: "Overview"
 description: "Iris documentation: Overview"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-Iris replaces the vanilla chunk generator. Terrain, biomes, caves, structures, objects, and entities come from editable JSON packs. The same engine is available as a Bukkit plugin and as a Fabric, Forge, or NeoForge mod. Java 25 is required, except for the Minecraft 1.21.1 mod jars, which use Java 21.
+Iris replaces the vanilla chunk generator. Terrain, biomes, caves, structures, objects, and entities come from editable JSON packs. The same engine is available as a Bukkit plugin and as a Fabric, Forge, or NeoForge mod. Java 25 is required, except for the Minecraft 1.20.1 and 1.21.1 mod jars, which use Java 21.
 
 The guides cover server operation and pack authoring. Pages `90` to `94` cover the Java API.
 
@@ -43,8 +43,8 @@ One plugin jar covers the Bukkit family. Each mod loader has its own jar for eac
 | Paper / Purpur / Leaf / Canvas | plugin jar | 26.1.2 – 26.4.1 | Nothing. This is the reference plugin target |
 | Spigot / CraftBukkit | plugin jar | 26.1.2 – 26.4.1 | Managed `iris:*` creation and generation. Exact vanilla-slot `/iris replace` is unavailable |
 | Folia | plugin jar | 26.1.2 – 26.3 | Use Folia through 26.3. `/iris create` creates managed worlds without a restart. See [01 - Installation & Platforms](/iris/01-installation-platforms) and [06 - Worlds & Lifecycle](/iris/06-worlds-lifecycle) |
-| Fabric | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4.1 | Server worldgen plus an optional client HUD. Requires Fabric Loader 0.20.1+ |
-| Forge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4.1 | Same. Forge 52.x, 64.x, 65.x, 66.x or 68.x, matching the Minecraft version |
+| Fabric | mod jar | 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3, 26.4.1 | Server worldgen plus an optional client HUD. Requires Fabric Loader 0.20.1+ |
+| Forge | mod jar | 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3, 26.4.1 | Same. Forge 47.x, 52.x, 64.x, 65.x, 66.x or 68.x, matching the Minecraft version |
 | NeoForge | mod jar | 1.21.1, 26.1.2, 26.2, 26.3, 26.4.1 | Same. NeoForge 21.1.x, 26.1.2.x, 26.2.0.x, 26.3.0.65-beta or newer, or 26.4.1.4-beta or newer |
 
 Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree felling uses `iris.treefeller`.

@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and mods"
 description: "Bring the ores, trees, biomes and blocks of mods and datapacks into a pack, name blocks and give them a replacement"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris, iris-studio, blocks, mods, datapacks, plugins, backup"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -25,7 +25,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 ## Add a mod or a datapack
 
-A mod is a `.jar` file. Mods for Fabric, Forge and NeoForge work. A datapack is a `.zip` file, or a folder with a `pack.mcmeta` in it.
+A mod is a `.jar` file. For Minecraft 1.20.1, use Fabric or Forge mods. For 1.21.1, you can also use NeoForge mods. A datapack is a `.zip` file, or a folder with a `pack.mcmeta` in it.
 
 <div class="studio-demo">
 <p><strong>An ore, a biome and two blocks of a mod</strong></p>

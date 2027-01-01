@@ -2,14 +2,14 @@
 title: "Platform Differences"
 description: "Iris documentation: Platform Differences"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
 Iris supports Bukkit-family servers, Fabric, Forge and NeoForge. Pack content is shared, while commands and file locations differ. Use the tables below when choosing a platform or moving a pack.
 
-The mod jars target Minecraft 1.21.1 on Java 21 and Minecraft 26.1.2, 26.2, 26.3 and 26.4.1 on Java 25. Fabric, Forge, and NeoForge each have a separate jar for each target. The Bukkit jar supports 26.1.2, 26.2, 26.3, and 26.4.1 on Java 25. Use Folia through 26.3.
+Fabric and Forge support Minecraft 1.20.1 and 1.21.1 on Java 21. NeoForge starts at 1.21.1. All three loaders support Minecraft 26.1.2, 26.2, 26.3 and 26.4.1 on Java 25. Choose the jar for your loader and Minecraft version. The Bukkit jar supports 26.1.2, 26.2, 26.3, and 26.4.1 on Java 25. Use Folia through 26.3.
 
 ## What actually differs
 
@@ -63,7 +63,7 @@ Replacement is available on Paper, Purpur, Leaf and Folia and requires a manual 
 | Open to any player | Nothing | All players: `help`, `version`, `info`, `worlds`, `height`, `metrics` (alias `measure`) |
 | Deliberately gated reads | — | `what`, `seed` and `accesslist` need gamemaster access. `worlds` shows the same list as `accesslist`, without the seed, to everybody |
 | Pair Iris Studio | `iris.editor.pair` (default `op`, part of `iris.all`). `iris.editor.commands` for links that may write console commands | Gamemaster access. Operator level 4 for links that may write console commands |
-| Tree feller | `iris.treefeller` (default `op`) | Fabric 26.1.2, 26.2, 26.3 and 26.4.1 use `irisworldgen:treefeller`; Fabric 1.21.1, Forge, and NeoForge use `irisworldgen.treefeller`. All default to gamemaster level |
+| Tree feller | `iris.treefeller` (default `op`) | Fabric 26.1.2, 26.2, 26.3 and 26.4.1 use `irisworldgen:treefeller`; Fabric 1.20.1 and 1.21.1, Forge, and NeoForge use `irisworldgen.treefeller`. All default to gamemaster level |
 | Help | Clickable command menu | Clickable help pages |
 | Find water | `/iris find river type=<type> [teleport=true]`; `teleport=false` prints the position | `/iris find river <type>`, always teleports |
 

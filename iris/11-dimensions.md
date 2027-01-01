@@ -2,7 +2,7 @@
 title: "Dimensions"
 description: "Iris documentation: Dimensions"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
@@ -171,7 +171,7 @@ World pack snapshots retain these values. Editing the authoring pack does not ch
 | `THE_END` | End, with the dragon fight, end gateways and exit portal |
 | `CUSTOM` | Overworld |
 
-`fullbright` is a shortcut for an `ambientLight` of `1.0`. It lights the world evenly with a white ambient light, so nothing is darker in one place than in another. On Minecraft 26.1.2 and newer, monsters that need darkness spawn there as they do in the base template. On 1.21.1 light and darkness are one number, so those monsters only come out of the spawners in structures.
+`fullbright` is a shortcut for an `ambientLight` of `1.0`. It lights the world evenly with a white ambient light, so nothing is darker in one place than in another. On Minecraft 26.1.2 and newer, monsters that need darkness spawn there as they do in the base template. On 1.20.1 and 1.21.1 light and darkness are one number, so those monsters only come out of the spawners in structures.
 
 Tri-state options are `DEFAULT`, `TRUE`, or `FALSE`. `DEFAULT` inherits from the base template. Numeric options use `-1` as "unset".
 
@@ -667,7 +667,7 @@ The border does not crop, clamp, or repeat an image map. Set the map's `outOfBou
 |-------|------|---------|------------------------------------|
 | `blockFallbacks` | `Map<String, String>` | empty | Substitute for a block key the running server does not have. Add an entry for every newer-version block the pack relies on that has a sensible older stand-in |
 
-Resolution order for any block key in the pack is: the live registry, then the blocks that Minecraft has renamed (`minecraft:grass` becomes `minecraft:short_grass`, without a message), then `blockFallbacks`, then the per-entry `backup` on the block definition itself. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback can lead to a block that has a fallback itself: with `red_shrub` to `bush` and `bush` to `fern`, Minecraft 26.2 places a bush and 1.21.1 a fern. A block counts as missing when no block of the chain exists on this server.
+Iris first checks the live registry, then tries the other name of a renamed block, then checks `blockFallbacks`, then the per-entry `backup` on the block definition itself. For example, `minecraft:short_grass` resolves to `minecraft:grass` on 1.20.1 and the reverse on later versions. A fallback is reported as a substitution in the startup listing so you can see it is being used. A fallback can lead to a block that has a fallback itself: with `red_shrub` to `bush` and `bush` to `fern`, Minecraft 26.2 places a bush and 1.21.1 a fern. A block counts as missing when no block of the chain exists on this server.
 
 Without a fallback, the biome, decorator, deposit, object, or placement that composes the missing block does not generate on that version. See [25 - Pack Management](/iris/25-pack-management) for the gate, the startup listing, and `/iris pack compat`.
 

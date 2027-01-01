@@ -2,7 +2,7 @@
 title: "Uninstalling Iris"
 description: "Remove Iris with its worlds, datapacks, and files, or reinstall it from a clean state"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T06:45:11.928Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-10-17T00:00:00.000Z
@@ -112,7 +112,7 @@ While Iris is still installed:
 3. If you used `/iris world mainworld`, complete [Main world preset](#main-world-preset) before you delete `config/irisworldgen/`.
 4. Delete the files and folders in the table below.
 5. Delete datapacks that you placed in `<level-root>/datapacks/` only for your Iris worlds.
-6. Remove the tree feller permission node from your permissions mod: `irisworldgen:treefeller` on Fabric 26.1.2, 26.2, 26.3, and 26.4.1, or `irisworldgen.treefeller` on Fabric 1.21.1, Forge, and NeoForge.
+6. Remove the tree feller permission node from your permissions mod: `irisworldgen:treefeller` on Fabric 26.1.2, 26.2, 26.3, and 26.4.1, or `irisworldgen.treefeller` on Fabric 1.20.1 and 1.21.1, Forge, and NeoForge.
 
 | Delete | Contents |
 |---|---|
