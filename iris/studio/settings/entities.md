@@ -2,15 +2,15 @@
 title: "Settings: Entities"
 description: "A mob with its name, equipment and abilities"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, entities"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-An entity file describes a mob: what kind it is, what it is called, what it wears, and what it drops. Spawners then say where and when it appears. Studio calls it a [creature](/iris/studio/61-entities-loot). You find it under **Pack → Creatures**.
+An entity file describes a mob: what kind it is, what it is called, what it wears, and what it drops. Spawners then say where and when it appears. Studio calls it a [creature](/iris/studio/61-entities-loot). You find it under **Creatures**.
 
-Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
 
 ## Example {#example}
 

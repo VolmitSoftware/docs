@@ -2,15 +2,15 @@
 title: "Settings: Regions"
 description: "A part of the world with its own set of biomes"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A region is a large part of the world with its own list of biomes, such as a stretch of hills or a coast. You touch it when a biome should appear, become rarer, or move to another part of the world. In Studio you change it under **Pack → Regions**, see [Geography](/iris/studio/52-geography).
+A region is a large part of the world with its own list of biomes, such as a stretch of hills or a coast. You touch it when a biome should appear, become rarer, or move to another part of the world. In Studio you change it under **Regions**, see [Geography](/iris/studio/52-geography).
 
-Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Regions](/iris/12-regions).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Regions](/iris/12-regions).
 
 ## Example {#example}
 
@@ -48,7 +48,7 @@ The file `regions/hills.json`:
 | **Rarity**<br>`rarity`{#rarity} | How rare the region is among the others in the dimension. 1 is the most common, and a higher number makes it rarer. | Whole number, 1 to 128 | `1` |
 | **Block drops**<br>`blockDrops`{#blockDrops} | Items that blocks drop when they are broken in this region. | List. Each entry: [block drops](/iris/studio/settings/loot#blockdrops) | Empty |
 | **Objects**<br>`objects`{#objects} | The objects that Iris places everywhere in this region, such as rocks, with how often and where. | List. Each entry: [object placement](/iris/studio/settings/object-placement#objectplacement) | Empty |
-| **Procedural objects**<br>`proceduralObjects`{#proceduralObjects} | Recipes from the procedural folder that Iris scatters across this region, after the objects list. | [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) | The defaults of [Scattered recipes](/iris/studio/settings/object-placement#proceduralobjects) |
+| **Procedural objects**<br>`proceduralObjects`{#proceduralObjects} | Procedural objects from the procedural folder that Iris scatters across this region, after the objects list. | [Scattered procedural objects](/iris/studio/settings/object-placement#proceduralobjects) | The defaults of [Scattered procedural objects](/iris/studio/settings/object-placement#proceduralobjects) |
 | **Structures**<br>`structures`{#structures} | Structures that Iris places in this region, from your pack or from Minecraft and its datapacks. | List. Each entry: [structure placement](/iris/studio/settings/structure-placement#structureplacement) | Empty |
 | **Shore height min**<br>`shoreHeightMin`{#shoreHeightMin} | The lowest that the shore reaches above the water, in blocks. | Number, 0 or more | `1.2` |
 | **Loot**<br>`loot`{#loot} | The loot tables that chests and other containers in this area use. | [Loot tables of an area](/iris/studio/settings/loot#lootreference) | The defaults of [Loot tables of an area](/iris/studio/settings/loot#lootreference) |

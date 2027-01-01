@@ -2,7 +2,7 @@
 title: "Iris Studio: Generated structures"
 description: "Make houses with rooms and furniture, then villages, castles, stone circles, dungeons and vaults that Iris arranges by your rules, and place them in the world"
 published: true
-date: 2026-12-30T12:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, structures, buildings, villages, castles, dungeons"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,14 +18,14 @@ A generated structure is a list of rules. You name the buildings, how many there
 | **Dungeon** | Rooms and corridors below the ground, on one or more floors: a crypt, a prison, a mine |
 | **Assembly** | Rooms you built yourself, joined door to door, on the ground, below it or both |
 
-Everything on this page happens in **Pack**. The structure and each of its buildings are files of their own:
+The structure and each of its buildings are files of their own. The tree on the left lists them under **Builds**, and shared parts under **Shared**:
 
-| What | Where **Pack** lists it | What it holds |
+| What | Its list | What it holds |
 |---|---|---|
 | The village, the castle, the dungeon | **Towns**, **Castles**, **Dungeons** and **Structures** | Which buildings, how many, roads, walls, themes |
-| A house, a tower, a well, a standing stone | **Recipes**, and **Building parts** as soon as a structure uses it | Size, walls, roof, rooms, furniture |
+| A house, a tower, a well, a standing stone | **Objects**, and **Building parts** as soon as a structure uses it | Size, walls, roof, rooms, furniture |
 | The doorways of a saved room | With the saved room, on its tab **Design** | Where [other rooms join](/iris/studio/54b-doors) |
-| A room, a theme, a field, a wall that several files share | **Shared settings** | One part of a structure or a recipe |
+| A room, a theme, a field, a wall that several files share | **Shared settings** | One part of a structure or of a procedural object |
 
 ## Make a house
 
@@ -34,10 +34,10 @@ Everything on this page happens in **Pack**. The structure and each of its build
 <video src="https://media.volmitsoftware.com/iris-assets/studio/structures/house-editor.webm" aria-label="Creating a cottage from the template, giving it more storeys and changing the roof of its oak theme" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack** and click the plus, **New**.
-2. Click **Recipe** and type `Hill cottage` under **Name**.
+1. Click the plus beside **Objects**.
+2. Type `Hill cottage` under **Name**.
 3. Click **Start with**, choose **Cottage** and click **Create**.
-4. The house opens in the **Design** tab. The small pictures are the eight variants of the recipe. Click one to look at it.
+4. The house opens in the **Design** tab. It has eight variants, and the small pictures show them. Click one to look at it.
 5. Click the pencil beside **Storeys**, type `2` under **Minimum value** and `3` under **Maximum value**, and click **Apply Storeys**.
 6. Open the **Themes** tab. The cottage has the themes `oak` and `spruce`, and every variant is built in one of them.
 7. Open **Materials** of `oak`, open the material with the role `roof`, and click its **Block** to choose another one.
@@ -56,13 +56,13 @@ These choices under **Start with** are buildings:
 | **Disassembling house** | A timber house with adjustable gaps between the floors |
 | **Ruined house** | An old house of cobblestone and dark oak, with broken walls and roof, vines and moss |
 
-A building without a template works too. Choose **Required fields only** under **Start with**, and in the **Design** tab add a part of the kind **Building**. [Building](/iris/studio/56-procedural#building) shows what each of its settings changes.
+A building without a template works too. Leave **Start with** on **Blank**, and in the **Design** tab click **Building** among the kinds of parts. [Building](/iris/studio/56-procedural#building) shows what each of its settings changes.
 
 ### Vary the lean, roof and furniture
 
 Choose **Weighted** in **Params** for an uneven mix. **Straight share** starts at 20% and **Crooked share** at 25%. The remaining 55% get a slight lean. Move either slider to change the mix. For example, set the first to 40% and the second to 10% to give half the houses a slight lean. These are chances for each draw. A small batch can have a different mix.
 
-In **Object graph**, select `crookedness` to see the same settings as **Pick** cutoffs. **Low** is the share of straight walls. **High** is the share of straight and slightly crooked walls together. The fixed lean buttons bypass the formula. The domed tower starts upright.
+Open **Graph** and select `crookedness` to see the same settings as **Pick** cutoffs. **Low** is the share of straight walls. **High** is the share of straight and slightly crooked walls together. The fixed lean buttons bypass the formula. The domed tower starts upright.
 
 <div class="studio-demo">
 <p><strong>Three wall angles on the same house</strong></p>
@@ -71,19 +71,19 @@ In **Object graph**, select `crookedness` to see the same settings as **Pick** c
 
 1. Make a **Crooked house** or **Domed tower** and open **Design → Params**. Keep one variant selected while you try **Straight**, **Slight** and **Crooked** under **Wall lean**. A narrow plot can limit how far the walls move.
 2. Choose **Mixed** to let Iris pick any of the three for each variant. For a street with only straight and slightly crooked houses, edit the range of `crookedness` below the buttons. Set the minimum to `0` and the maximum to `1`.
-3. Under **Roof bend**, try **Level**, **Gentle**, **Bent** or **Vary roof** on the same house. **Level** sets `roof_bend` and `roof_tilt` to zero. The pitch stays the same. **Vary roof** chooses a bend of two to four blocks and a tilt of zero to two. In **Parts**, select the **Building** and edit **Footprints**, **Roofs** and **Pitch**. Keep one entry to use the same shape every time, or add several for Iris to choose from.
+3. Under **Roof bend**, try **Level**, **Gentle**, **Bent** or **Vary roof** on the same house. **Level** sets `roof_bend` and `roof_tilt` to zero. The pitch stays the same. **Vary roof** chooses a bend of two to four blocks and a tilt of zero to two. Select the building in the list of parts and edit **Footprints**, **Roofs** and their **Pitch** on the tab **Part**. Keep one entry to use the same shape every time, or add several for Iris to choose from.
 4. Under **Furniture placement**, choose **Wall**, **Middle** or **Far wall** for the main furniture in each room. **Vary by house** rolls one of the three for the whole variant. Iris leaves space for doors, stairs and a path through the room. Lower `room_size` to divide large floors into smaller rooms.
-5. Under **Decor**, choose **Bare** to leave out optional furnishings. Loot chests can still appear. **Sparse**, **Furnished** and **Full** try to fit one, two or three main pieces per room. **Vary** picks a level for each variant. Edit the pieces under **Rooms → Furniture** and exterior details under **Materials → Decorations**.
-6. Choose **Reroll roof** for another roof from the list or **Reroll decor** to refurnish the rooms. A reroll keeps fixed values and redraws variable ones in that group. The recipe seed stays the same and a roll can repeat. Use **Undo** to return to the previous draw.
+5. Under **Decor**, choose **Bare** to leave out optional furnishings. Loot chests can still appear. **Sparse**, **Furnished** and **Full** try to fit one, two or three main pieces per room. **Vary** picks a level for each variant. Edit the pieces under **Furniture** of a room, and exterior details under **Decorations** on the tab **Materials**.
+6. Choose **Reroll roof** for another roof from the list or **Reroll decor** to refurnish the rooms. A reroll keeps fixed values and redraws variable ones in that group. The seed of the object stays the same and a roll can repeat. Use **Undo** to return to the previous draw.
 
-The four templates with these controls start with **Roof salt** and **Furniture salt** set to 1 under **Parts → Building**. Each reroll advances the corresponding number on buildings with independent draws. To opt into either control on an older recipe, set its salt to 1. The first change from zero can redraw the building. After that, roof choices draw separately from the floor count and window style. A roof that needs more space can still change how the building fits on the plot.
-6. On desktop, click **Generate variants** and lower **Object layer** to inspect the rooms. The browser sketch shows the exterior.
+The four templates with these controls start with **Roof salt** and **Furniture salt** set to 1 on the tab **Part** of the building. Each reroll advances the corresponding number on buildings with independent draws. To use either control on another house, set its salt to 1. The first change from zero can redraw the building. After that, roof choices draw separately from the floor count and window style. A roof that needs more space can still change how the building fits on the plot.
+In the desktop app, click **Generate variants** and lower **Object layer** to inspect the rooms. The browser sketch shows the exterior.
 
 ![Domed tower with Straight selected in Params](https://media.volmitsoftware.com/iris-assets/studio/structures/domed-tower.webp)
 
 The **Domed tower** starts straight. Its `roof_bend` moves the tip of the onion roof. The round dome stays centered. In the [built-in Domed buildings](/iris/46-overworld-structures#domed-places), the tower shafts use a separate param named `bow`.
 
-The same shortcuts work on the built-in Crooked houses under **Pack → Building parts**. They edit ordinary params. A custom range can leave all the buttons in a row unselected. If you rename those params or replace the links to them, use the individual settings below.
+The same shortcuts work on the built-in Crooked houses in the list **Building parts**. They edit ordinary params. A custom range can leave all the buttons in a row unselected. If you rename those params or replace the links to them, use the individual settings below.
 
 ### Grow and age a manor
 
@@ -92,7 +92,7 @@ The same shortcuts work on the built-in Crooked houses under **Pack → Building
 <video src="https://media.volmitsoftware.com/iris-assets/studio/structures/manor-editor.webm" width="1280" height="800" aria-label="Changing Age on the same variant adds wings and later breaks the house apart." autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-Choose **Branching manor** under **New → Recipe**. Select **Design → Params**. Move **Age** from 0 to 100% with the same variant selected. The slider writes `age` into the recipe, so moving it back restores the earlier stage. The template starts at 45%.
+Click the plus beside **Objects** and start with **Branching manor**. Open **Params**. Move **Age** from 0 to 100% with the same variant selected. The slider writes `age` into the object, so moving it back restores the earlier stage. The template starts at 45%.
 
 - At 20%, a wing grows from one or both sides. Each wing repeats the rule once. Edit **Depth** on its **Branches** part to change the number of repetitions. The wings share the main floor count minus one and draw their own windows and roofs.
 - At 35%, the rear tower appears on the variants whose `tower` value is 1. The **Pick** settings give it a 65% chance. Use `sides` to set the number of wing chains and `floors` to change the main house.
@@ -107,7 +107,7 @@ The parts have separate floor plans. Check their overlap, doors and stairs with 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/structures/disassembly-editor.webm" width="1280" height="800" aria-label="Floor gap separates the house into layers and returns them to the original position." autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-Make a **Disassembling house** and open **Params**. **Floor gap** writes a gap of 0 to 12 blocks between successive sections. It starts at 3. Set it to 0 for a complete house. In **Object graph**, select **Explode**. Its **Span** is 5 to match the storey height. If you change that height, change **Span** and the bottom of the mask to match.
+Make a **Disassembling house** and open **Params**. **Floor gap** writes a gap of 0 to 12 blocks between successive sections. It starts at 3. Set it to 0 for a complete house. In the **Graph**, select **Explode**. Its **Span** is 5 to match the storey height. If you change that height, change **Span** and the bottom of the mask to match.
 
 Both shortcuts control plain numbers. A range or a formula in place of the number leaves that control to the value editor.
 
@@ -119,7 +119,7 @@ Iris divides every floor into rooms and gives each one a use from your list, wit
 
 ![Two cottages cut open: the ground floor of one with a fireplace, and both floors of a larger one with six rooms](/iris-assets/procedural/building-rooms.png)
 
-Click the building in **Hierarchy** and scroll to **Rooms** on the right. The plus adds a room, and a click on a room opens it.
+Click the building in the list of parts and scroll to **Rooms** on the right. The plus adds a room, and a click on a room opens it.
 
 | A room | A piece of furniture |
 |---|---|
@@ -167,22 +167,22 @@ A theme is a set of materials with a name. Every building draws one, and a struc
 
 ### Use a room or a theme in several houses
 
-Turn it into a snippet, a file of its own under **Shared settings**. When you change it, every house that uses it follows.
+Turn it into a [shared setting](/iris/studio/41-edit-settings#shared-settings), a file of its own in the list **Shared settings**. When you change it, every house that uses it follows.
 
-1. In the **Design** tab, click the two arrows beside the room and choose **Snippet**.
+1. In the **Design** tab, click the two arrows beside the room and choose **Shared setting**.
 2. Click **Create shared procedural room** at the bottom.
 3. Type a name such as `Living room` and click **Create**. **Current settings** under **Start with** takes over the room as it is. The list of rooms then shows this name.
-4. In another house, add a room, click the two arrows beside it, choose **Snippet** and pick yours.
+4. In another house, add a room, click the two arrows beside it, choose **Shared setting** and pick yours.
 
-The arrow beside such a room opens its file. For a theme, click the three dots beside its name in the **Themes** tab. It opens in **Settings**, where the same two arrows stand beside it. A structure takes the same theme snippets under its own **Themes**.
+The arrow beside such a room opens its file. For a theme, click **All settings**, the second button beside its name in the **Themes** tab. It opens in **Settings**, where the same two arrows stand beside it. A structure takes the same shared themes under its own **Themes**.
 
-You can also start with the snippet. Click **New** and **Shared setting**, then click **Type** and choose **Procedural room**, **Procedural theme** or **Procedural furniture**. Its **Preview** shows a room without its walls, a small house in the theme, or one piece of furniture.
+You can also start with the shared setting. Click the plus beside **Shared settings** and choose **Procedural room**, **Procedural theme** or **Procedural furniture** under **Setting**. The picture on its page shows a room without its front walls, a small house in the theme, or one piece of furniture.
 
 ### Draw a building block by block
 
 Some shapes are easier to draw than to describe, such as a keep that bends to one side, or a tower that has fallen over. The part **Drawing** is made of layers, from the ground up, and you see each layer from above.
 
-1. In the **Design** tab of a recipe, click **Add root**, the plus beside **Hierarchy**, and choose **Drawing**.
+1. In the **Design** tab of a procedural object, click **Add part**, the plus above the list of parts, and choose **Drawing**.
 2. Click a symbol below the grid, then click a spot on the grid. Drag to draw a line.
 3. Click **Add layer** for the next layer up. **Duplicate layer** starts it as a copy.
 4. Click the plus behind the symbols, **Add symbol**, for another block. Give it a **Role** and a **Form**, such as `roof` and `STAIRS`, or a **Fixture**, such as a lantern.
@@ -200,11 +200,11 @@ Some shapes are easier to draw than to describe, such as a keep that bends to on
 | **Clear** | Makes the symbol take away what earlier parts placed there |
 | **Rows**, **Height**, **Right**, **Out** | The layer as text, how many blocks up it repeats, and how far it is moved |
 
-The grid grows when you draw on its edge. A drawing uses the materials and themes of its recipe, like a house.
+The grid grows when you draw on its edge. A drawing uses the materials and themes of its object, like a house.
 
-Every built part has **Mirror** and **Turn** under **Part**. **Mirror** swaps left and right.
+Every built part has **Mirror** and **Turn** at the end of the tab **Part**. **Mirror** swaps left and right.
 
-A drawing that several recipes use can be a **Procedural drawing** under **Shared settings**. Its **Design** tab has the same grid. [Draw a building by hand](/iris/17c-procedural-buildings#draw-a-building-by-hand) shows one as text.
+A drawing that several objects use can be a **Procedural drawing** under **Shared settings**. Its **Design** tab has the same grid. [Draw a building by hand](/iris/17c-procedural-buildings#draw-a-building-by-hand) shows one as text.
 
 ## Make a village
 
@@ -213,33 +213,33 @@ A drawing that several recipes use can be a **Procedural drawing** under **Share
 <video src="https://media.volmitsoftware.com/iris-assets/studio/structures/town-editor.webm" aria-label="Creating a hamlet from the template, setting the number of buildings and adding at most two barns" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. In **Pack**, click **New** and then **Town**. If you see the list of recipes, click the arrow **Back to Pack** first.
+1. Click the plus beside **Towns**.
 2. Type `Hamlet` under **Name**, click **Start with** and choose **Hamlet**.
-3. Click **Create**. Studio makes the village and a recipe for each of its buildings. The **Design** tab opens with a picture of every building.
+3. Click **Create**. Studio makes the village and a procedural object for each of its buildings. The **Design** tab opens and shows them side by side. Below that, **Objects** has a picture of each.
 4. Click the pencil beside **Count** and set how many buildings a village has.
 5. Open **Buildings** and click the plus. The new entry starts with the first object of your project.
 6. Open **Place** in the entry and click the name to choose another object, such as a barn.
 7. Type `2` under **Max**, so no village has more than two of them.
 
-A click on a picture opens the recipe of that building.
+A click on a picture opens that building.
 
-| Template | Kind in **New** | What it makes |
+| Template | List | What it makes |
 |---|---|---|
-| **Stone circle** | **Structure** | A ring of 9 to 14 standing stones around an altar |
-| **Hamlet** | **Town** | 8 to 12 cottages and a tower along two or three roads, with a well, lamps and wheat fields |
-| **Border fort** | **Castle** | A tower, three to five spruce houses and a well inside a stone wall |
-| **Crypt** | **Dungeon** | 6 to 8 rooms below the ground, with chests, pots and a skeleton spawner in the last room |
-| **Sunken vaults** | **Structure** | 9 to 13 halls, crossings, stairs and cells far below the ground, with one treasure room |
-| **Cloister** | **Structure** | A gatehouse with 7 to 11 covered walks, corners, cells and a chapel around it |
-| **Keep over crypts** | **Structure** | A house or a tower on the surface with vaults below its cellar |
+| **Stone circle** | **Structures** | A ring of 9 to 14 standing stones around an altar |
+| **Hamlet** | **Towns** | 8 to 12 cottages and a tower along two or three roads, with a well, lamps and wheat fields |
+| **Border fort** | **Castles** | A tower, three to five spruce houses and a well inside a stone wall |
+| **Crypt** | **Dungeons** | 6 to 8 rooms below the ground, with chests, pots and a skeleton spawner in the last room |
+| **Sunken vaults** | **Structures** | 9 to 13 halls, crossings, stairs and cells far below the ground, with one treasure room |
+| **Cloister** | **Structures** | A gatehouse with 7 to 11 covered walks, corners, cells and a chapel around it |
+| **Keep over crypts** | **Structures** | A house or a tower on the surface with vaults below its cellar |
 
 The last three are [assemblies](#assemblies). They bring their pieces as saved objects with doors.
 
 ### Start without a template
 
-![The kinds of files in the panel New resource](https://media.volmitsoftware.com/iris-assets/studio/structures/kinds.webp)
+![The choices of Start with for a new structure: Blank site, Blank assembly and four templates](https://media.volmitsoftware.com/iris-assets/studio/structures/kinds.webp)
 
-1. Click **New** and choose **Town**, **Castle** or **Dungeon**. For a stone circle, a graveyard or a camp, choose **Structure**. For an assembly, choose **Structure** and then **Assembly** under **Start with**.
+1. Click the plus beside **Towns**, **Castles** or **Dungeons**, and leave **Start with** on **Blank**. The plus beside **Structures** has **Blank site** for a stone circle, a graveyard or a camp, and **Blank assembly** for rooms you built yourself.
 2. Type a name and click **Create**. The structure starts with a house or another object of your project, so Iris can plan it at once.
 3. In the **Design** tab, open **Buildings**, **Main** or **Center** and choose your own object under **Place**. A dungeon needs none, because Iris builds its rooms from the theme. An assembly starts with an object of your pack that has [doors](/iris/studio/54b-doors), so set those first.
 
@@ -254,7 +254,7 @@ The row at the top of the **Structure** tab shows the kind: **Town**, **Compound
 
 | Name | What it does | Default |
 |---|---|---|
-| **Place** | The recipes and objects to choose from. Several in one entry share its weight and limits | |
+| **Place** | The objects to choose from. Several in one entry share its weight and limits | |
 | **Weight** | How often this entry is chosen compared to the others. 5 beside 1 gives five cottages to one tower | 1 |
 | **Min**, **Max** | How many there are at least and at most. Iris finds a place for the least number before anything else. 0 under **Max** sets no limit | 0 |
 | **Zone** | Where it may stand, from the middle (0) to the edge (1). `0` and `0.3` keeps shops at the square, `0.5` and `1` puts a watchtower outside. In a dungeon and an assembly it runs from the way in to the last room | 0 and 1 |
@@ -315,7 +315,7 @@ A walled town is larger. Raise **Radius in chunks** by two or three when you add
 
 #### Land that stays as it is
 
-`KEEP` under **Ground** is for one huge thing that sticks in the land, such as a stone hand. Iris levels and fills nothing, and the plants grow right up to the object. It digs only where the object holds `minecraft:cave_air` and where a recipe clears the inside of a box or a building, so rooms and shafts stay open.
+`KEEP` under **Ground** is for one huge thing that sticks in the land, such as a stone hand. Iris levels and fills nothing, and the plants grow right up to the object. It digs only where the object holds `minecraft:cave_air` and where a procedural object clears the inside of a box or a building, so rooms and shafts stay open.
 
 ![The choices of Ground: FOLLOW, SMOOTH, LEVEL and KEEP](https://media.volmitsoftware.com/iris-assets/studio/structures/ground-choices.webp)
 
@@ -340,11 +340,11 @@ Choose **Room graph**. The blue path follows the required connections from the f
 
 To conceal a side room, select a branch with no rooms after it and set **Chamber → Secret** to **1**. Iris closes its doorway with a patch of rubble. The entrance, the last room and any room leading to another required room stay open.
 
-Open **Encounters**. Set **Spawner budget** to the number of skeleton spawners to add. The preview gives deeper rooms more weight by the number of connections from the entrance. By default it counts only the path to the last room. **Include side rooms** also counts the named branches. The entrance and rooms from shared snippets stay clear of these additions.
+Open **Encounters**. Set **Spawner budget** to the number of skeleton spawners to add. The preview gives deeper rooms more weight by the number of connections from the entrance. By default it counts only the path to the last room. **Include side rooms** also counts the named branches. The entrance and rooms from shared settings stay clear of these additions.
 
 Review the proposed numbers and click **Add spawners**. This appends wall fixtures to the rooms in one edit. Existing furniture and the contents of the dungeon still apply. Change the mob under the room’s **Chamber → Furniture**. A fixture needs a free spot. **Undo** removes the additions together.
 
-Set **Loops** to zero to prevent shortcuts. **Count** above the route length allows extra side rooms. On desktop, click **Assemble** and inspect each level. Every required connection must fit. **Random route** removes the required rooms. See [room connections](/iris/21c-generated-structures#require-rooms-and-connections) for the recipe.
+Set **Loops** to zero to prevent shortcuts. **Count** above the route length allows extra side rooms. On desktop, click **Assemble** and inspect each level. Every required connection must fit. **Random route** removes the required rooms. See [room connections](/iris/21c-generated-structures#require-rooms-and-connections) for the same thing as text.
 
 ![The Design tab of a crypt with its settings](https://media.volmitsoftware.com/iris-assets/studio/structures/dungeon.webp)
 
@@ -366,7 +366,7 @@ Set **Loops** to zero to prevent shortcuts. **Count** above the route length all
 
 ### Assemblies
 
-![The Design tab of the sunken vaults with their pieces, the sketch of the whole and the settings](https://media.volmitsoftware.com/iris-assets/studio/structures/assembly.webp)
+![The Design tab of the sunken vaults with the sketch of the whole and the settings](https://media.volmitsoftware.com/iris-assets/studio/structures/assembly.webp)
 
 An assembly starts with one object and joins others to its doors, then to theirs. All of them are saved objects with [doors](/iris/studio/54b-doors). [Your own pieces](/iris/studio/63c-own-pieces) shows how to build them.
 
@@ -393,7 +393,7 @@ These stand at the end of the **Structure** tab:
 
 | Name | What it does |
 |---|---|
-| **Themes** | One theme for the whole structure. Every recipe in it follows, and so do walls and dungeon rooms |
+| **Themes** | One theme for the whole structure. Every procedural object in it follows, and so do walls and dungeon rooms |
 | **Decay** | How ruined it is, from 0 to 1. A range such as 0 to 0.7 gives every village its own, from lived in to fallen in |
 | **Blocks to next site** | How far its middle keeps from the middle of other structures that have this setting |
 | **Radius in chunks** | How far it may reach from its start. 5 is enough for a hamlet, a walled town needs 8 or more |
@@ -410,7 +410,7 @@ Villagers, guards and monsters come with the buildings. Give a room a piece of f
 
 ## See the whole plan
 
-The browser draws a picture of every object a structure names, and of the walls, rooms and corridors that Iris builds for it. For an assembly it also joins the pieces to one picture, **Assembly**. The slider **Decay** above the pictures shows the objects older, and the file stays as it is.
+The browser puts the buildings of a structure side by side and draws a picture of each below. The walls, rooms and corridors that Iris builds have pictures of their own. The pieces of an assembly are joined together. The slider **Decay** above the picture shows everything older, and the file stays as it is.
 
 The [desktop app](/iris/studio/73-desktop-app) shows the plan itself in the same place, in blocks or from above, and plans it again after every change. [Go through the plan](/iris/studio/63-structures#go-through-the-plan) explains its buttons.
 
@@ -442,10 +442,10 @@ The command takes the name in small letters with `-` between the words, such as 
 
 The Standard Overworld has finished towns, castles, dungeons and more. They are built from the same settings, so they are good to learn from and to change.
 
-1. Create a project from **Standard Overworld** and open **Pack**.
-2. Search for `plains-town` and open the structure. Its **Design** tab shows all buildings of the town.
-3. Change what you like. To keep the original, click **Duplicate resource** at the top first.
-4. Click a picture to change that building. **Used by** above its preview counts the structures that use it, because the change reaches all of them.
+1. Create a project from **Standard Overworld**.
+2. Open the arrow beside **Towns** and click **Plains town**. Its **Design** tab shows the buildings of the town.
+3. Change what you like. To keep the original, click the three dots beside its name first and then **Duplicate**.
+4. Click a picture under **Objects** to change that building. The change reaches every structure that uses it, and its tab **Uses** lists them.
 
 [Built-In Pack Structures](/iris/46-overworld-structures) lists all of them with the regions they stand in.
 

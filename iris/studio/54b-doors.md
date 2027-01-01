@@ -2,7 +2,7 @@
 title: "Iris Studio: Doors"
 description: "Mark the doorways and the markers of your own rooms and houses, so that Iris can join them and bring their creatures along"
 published: true
-date: 2026-12-25T18:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, objects, doors, structures, dungeons"
 editor: markdown
 dateCreated: 2026-12-25T00:00:00.000Z
@@ -19,7 +19,7 @@ Trees, rocks and camps need no doors. [Your own pieces](/iris/studio/63c-own-pie
 <video src="https://media.volmitsoftware.com/iris-assets/studio/structures/doors-set-editor.webm" aria-label="Clicking Add door and then the opening in a wall, after which a glass door of the same size stands in it" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the object in **Pack** and click its tab **Design**.
+1. Click the object in the tree. Rooms that a structure uses are under **Building parts**.
 2. Turn the picture with the right mouse button until you see the wall.
 3. Click **Add door** above the picture. The line beside it says **Click a side**.
 4. Click the opening. Studio measures it and puts a door of the same size there. In a closed wall you get a door 1 wide and 2 high. A click on the roof or the floor makes a door that leads up or down.
@@ -103,7 +103,7 @@ The list says what is wrong with it, and [Project issues](/iris/studio/45-check-
 | **Leads to 'none', which is nowhere, and to other kinds** | Take one of them out of **Leads to** |
 | **Is on no block of the object** | Move the marker to a block |
 | **Is on the same block as marker …** | Move one of the two. For several kinds of creatures, add spawners to one marker |
-| **Needs …** with the name of an object | The object of these doors is not in the pack. Bring it back, or delete the file under **Pack → Doors**, which lists such files |
+| **Needs …** with the name of an object | The object of these doors is not in the pack. Bring it back, or delete the file in the list **Doors**, which has only such files |
 
 [Project issues](/iris/studio/45-check-export#project-issues) also names doors that lead nowhere because no piece of the assembly fits them.
 
@@ -112,5 +112,3 @@ The list says what is wrong with it, and [Project issues](/iris/studio/45-check-
 Doors and markers of `objects/keep/hall.iob` share the file `doors/keep/hall.json`. It belongs to the object, so the lists and the search show only the object.
 
 Studio makes it with the first of them and deletes it with the last one. It goes along when you rename, copy or delete the object, and when you [save a structure as a template](/iris/studio/63c-own-pieces#keep-the-set-as-a-template). All settings are in the [reference](/iris/studio/settings/doors).
-
-In **Views → Objects**, an open object shows its doors, its markers and the list without the buttons that change them.

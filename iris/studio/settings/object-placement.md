@@ -2,7 +2,7 @@
 title: "Settings: Placing objects"
 description: "Where trees, rocks and houses stand, and how they meet the ground"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, object-placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -31,8 +31,8 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Place**<br>`place`{#objectplacement-place} | The objects to pick from. One is drawn for each spot. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
-| **Rotation**<br>`rotation`{#objectplacement-rotation} | How the object is turned. A recipe with stairs, slabs or other blocks that have a direction only turns by quarters. | [Rotation](#objectrotation) | The defaults of [Rotation](#objectrotation) |
+| **Place**<br>`place`{#objectplacement-place} | The objects to pick from. One is drawn for each spot. | List. Each entry: name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Rotation**<br>`rotation`{#objectplacement-rotation} | How the object is turned. A procedural object with stairs, slabs or other blocks that have a direction only turns by quarters. | [Rotation](#objectrotation) | The defaults of [Rotation](#objectrotation) |
 | **Mirror**<br>`mirror`{#objectplacement-mirror} | Whether the object can be flipped left to right. | `NONE` or `RANDOM`, see [what they do](#values-objectmirror) | `NONE` |
 | **Clamp**<br>`clamp`{#objectplacement-clamp} | The heights between which the object can be. | [Heights of an object](#objectlimit) | The defaults of [Heights of an object](#objectlimit) |
 | **Snow**<br>`snow`{#objectplacement-snow} | How deep the snow on top of the object can be, from 0 (none) to 1. | Number, 0 to 1 | `0` |
@@ -76,8 +76,8 @@ Used on the pages [Biomes](/iris/studio/settings/biomes), [Regions](/iris/studio
 | **Vanilla loot**<br>`vanillaLoot`{#objectplacement-vanillaLoot} | Loot tables of Minecraft for the chests of this object. | List. Each entry: [loot of Minecraft in an object](#objectvanillaloot) | Empty |
 | **Override global loot**<br>`overrideGlobalLoot`{#objectplacement-overrideGlobalLoot} | Uses only the loot of this placement and ignores the loot of the biome, the region and the dimension. | `true` or `false` | `false` |
 | **Trees**<br>`trees`{#objectplacement-trees} | The Minecraft trees that this object takes the place of when a player grows a sapling. | List. Each entry: [trees to replace](#tree) | Empty |
-| **Allowed collisions**<br>`allowedCollisions`{#objectplacement-allowedCollisions} | Objects that this one may overlap. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | Empty |
-| **Forbidden collisions**<br>`forbiddenCollisions`{#objectplacement-forbiddenCollisions} | Objects that this one may not overlap. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | Empty |
+| **Allowed collisions**<br>`allowedCollisions`{#objectplacement-allowedCollisions} | Objects that this one may overlap. | List. Each entry: name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | Empty |
+| **Forbidden collisions**<br>`forbiddenCollisions`{#objectplacement-forbiddenCollisions} | Objects that this one may not overlap. | List. Each entry: name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | Empty |
 | **Force place**<br>`forcePlace`{#objectplacement-forcePlace} | Places the object even where its other limits forbid it. | `true` or `false` | `false` |
 
 ## Rotation {#objectrotation}
@@ -257,7 +257,7 @@ Used by [Dimensions: Static objects](/iris/studio/settings/dimensions#staticObje
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Object**<br>`object`{#staticobject-object} | The object, by its name in the objects folder without `.iob`. | Name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Object**<br>`object`{#staticobject-object} | The object, by its name in the objects folder without `.iob`. | Name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
 | **Position**<br>`position`{#staticobject-position} | The place in the world for the origin of the object. | [Position](/iris/studio/settings/values#position) | **Required** |
 | **Regions**<br>`regions`{#staticobject-regions} | The object is placed only when the region at its X and Z is one of these, so the seed can choose between several landmarks. When the list is empty, any region will do. In a landmark, use several variants instead. | List. Each entry: name of a file in [`regions`](/iris/studio/settings/regions) | Empty |
 | **Rotation**<br>`rotation`{#staticobject-rotation} | How the object is turned around its origin, in degrees. | [Rotation at a fixed place](#staticobjectrotation) | The defaults of [Rotation at a fixed place](#staticobjectrotation) |
@@ -280,15 +280,15 @@ Used by [Object at a fixed place: Rotation](#staticobject-rotation).
 | **Y**<br>`y`{#staticobjectrotation-y} | Degrees around the Y axis, the upright one. | Number, -360 to 360 | `0` |
 | **Z**<br>`z`{#staticobjectrotation-z} | Degrees around the Z axis. | Number, -360 to 360 | `0` |
 
-## Scattered recipes {#proceduralobjects}
+## Scattered procedural objects {#proceduralobjects}
 
-Recipes that a biome or region scatters after the objects in its list.
+Procedural objects that a biome or region scatters after the objects in its list.
 
 Used by [Biomes: Procedural objects](/iris/studio/settings/biomes#proceduralObjects), [Regions: Procedural objects](/iris/studio/settings/regions#proceduralObjects).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Recipes**<br>`recipes`{#proceduralobjects-recipes} | The placements, each with a recipe from the procedural folder in place, like procedural/rocks/boulder. In a cave, a recipe with a param named room gets the free height there. | List. Each entry: [object placement](#objectplacement) | Empty |
+| **Placements**<br>`recipes`{#proceduralobjects-recipes} | The placements, each with a procedural object in place, like procedural/rocks/boulder. In a cave, one with a param named room gets the free height there. | List. Each entry: [object placement](#objectplacement) | Empty |
 
 ## Values to choose from {#choices}
 
@@ -340,7 +340,7 @@ Used by [Noise cave: Default object place mode](/iris/studio/settings/caves#cave
 
 | Value | What it does |
 |---|---|
-| `CENTER_HEIGHT` | Takes the height of the ground below the middle of the object and uses it for the whole object. An object of a recipe rests on the ground below its own lowest blocks instead, so nothing hangs over a slope. |
+| `CENTER_HEIGHT` | Takes the height of the ground below the middle of the object and uses it for the whole object. A procedural object rests on the ground below its own lowest blocks instead, so nothing hangs over a slope. |
 | `MAX_HEIGHT` | Uses the highest ground below the object. No part of it is buried, but it can stick out over a cliff. |
 | `FAST_MAX_HEIGHT` | Like `MAX_HEIGHT`, but measures only 4 points. |
 | `MIN_HEIGHT` | Uses the lowest ground below the object. No part of it sticks out over a cliff, but a lot of it can be buried. |

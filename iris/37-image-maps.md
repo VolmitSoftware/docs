@@ -190,7 +190,7 @@ Indexed palette PNGs and layouts outside this matrix are rejected rather than si
 
 ## Edit image maps in Iris Studio
 
-[Iris Studio](/iris/studio/59-image-maps) imports the PNG, writes the image map and binds it to a dimension. Open **Pack → Image maps**, choose a map and click the tab **Design**. Two pictures show the map while you change it:
+[Iris Studio](/iris/studio/59-image-maps) imports the PNG, writes the image map and binds it to a dimension. Click **Image maps** in the tree (`I`) and choose a map. On its tab **Design**, two pictures show the map while you change it:
 
 | Picture | What it shows |
 |---|---|
@@ -201,7 +201,7 @@ Indexed palette PNGs and layouts outside this matrix are rejected rather than si
 - **Chunks**, **Regions grid** and **World boundary** draw chunk lines, region file lines and the world border over the map.
 - **Replace image** puts another PNG in place of the open one. The image map, its legend and its bindings stay.
 
-**Views → Image maps** (`I`) shows the maps of a pack without changing anything. To see the land they make, open **3D world** in the [desktop app](/iris/studio/73-desktop-app).
+To see the land that the maps make, open **3D world** in the [desktop app](/iris/studio/73-desktop-app).
 
 ## Write the files by hand
 

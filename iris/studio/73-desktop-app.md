@@ -2,7 +2,7 @@
 title: "Iris Studio: Desktop app"
 description: "See the finished land instead of a sketch, let Iris check and build your pack, and lend Iris to the browser"
 published: true
-date: 2026-12-29T21:48:47.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, desktop, engine, datapack"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -19,7 +19,7 @@ The desktop app is Studio with Iris built in. The browser draws the ground, the 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/world-editor.webm" aria-label="Opening 3D world in the desktop app, watching Iris generate 1,024 chunks and turning the finished region" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open a project and click **3D world** under **Views**, or press `5`.
+1. Open a project and click **3D world** in the tree, or press `5`.
 2. An estimate of the land appears first. Iris then builds the real one over it, from the middle outward: the bare ground, and in a second round trees, structures, plants and ores. The line at the bottom counts the chunks of each round, such as **Terrain · 310 / 1,024 chunks** and **Details · 96 / 1,024 chunks**. A chunk is a column of 16 by 16 blocks.
 3. When the line says **1,024 chunks**, the land is complete. As long as it begins with **Estimate**, a part of the picture is not from Iris yet.
 4. Turn it with the right mouse button. [3D world](/iris/studio/51-world-3d) explains the other controls.
@@ -54,7 +54,7 @@ The layer **Rivers** always comes from Iris in the app. The other layers of the 
 </div>
 
 1. In **3D world**, click **Live region**. The region moves into a panel on the right.
-2. Press `E`, or click **Edit in Pack** above the picture. Your dimension opens. Click its tab **Settings**.
+2. Click **Dimension** in the tree, then its tab **Settings**. The region stays where it is.
 3. Change [`landChance`](/iris/studio/settings/dimensions#landChance), the share of land, from `0.68` to `0.35` and press `Enter`.
 4. The land that changes shows its new outline at once, and the rest keeps its picture. The line below counts the chunks while Iris builds them. The finished region has more sea.
 5. Click **Undo** at the top right to get the old land back.
@@ -63,7 +63,7 @@ The layer **Rivers** always comes from Iris in the app. The other layers of the 
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The setting | Any change in the project counts, in every view |
+| 1 | The setting | Any change in the project counts, wherever you make it |
 | 2 | **Refresh live region** | Builds the region again without a change |
 | 3 | **Close live region** | Takes the panel away |
 | 4 | The line at the bottom | Says what Iris is doing. **1,024 chunks** without anything before it means that you see your latest change |
@@ -72,18 +72,18 @@ If you change something while Iris is still building, it starts over with the ne
 
 ## Test the speed of a pack
 
-**Speed test** in Pack measures how long Iris works on one chunk, and which biomes, objects and structures take the time. [Check and export](/iris/studio/45-check-export#speed-test) explains the numbers.
+**Speed test**, under **Iris** in the tree, measures how long Iris works on one chunk, and which biomes, objects and structures take the time. [Check and export](/iris/studio/45-check-export#speed-test) explains the numbers.
 
 ## Check and build with Iris
 
-The page **Export dimension** has a group that the browser does not have: **Build with Iris**. Iris works with a copy, so none of these buttons changes your project.
+The page **Export** has a group that the browser does not have: **Build with Iris**. Iris works with a copy, so none of these buttons changes your project.
 
 <div class="studio-demo">
 <p><strong>Check the pack and compile it</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/build-editor.webm" aria-label="Validating a pack with Iris, compiling it into an .iris file and reading the report" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Export dimension** at the bottom right.
+1. Click **Export**, the last line of the tree.
 2. Click **Validate with Iris** and wait for the report. **Iris validation passed** means that a server can load the pack.
 3. Click **Close**, then **Compile .iris**.
 4. Leave **Minify JSON** on **True** and click **Build and review**.
@@ -151,19 +151,19 @@ The app and the browser keep their own pairings. To use a server in both, make t
 
 ## Share the preview with the browser
 
-Do you like to work in the browser and still want to see the finished land? The app can lend its Iris to a browser on the same computer. Maps, the 3D world and the pictures of trees and other resources are then made by Iris.
+Do you like to work in the browser and still want to see the finished land? The app can lend its Iris to a browser on the same computer. Maps, the 3D world and the pictures of trees and other things are then made by Iris.
 
 <div class="studio-demo">
 <p><strong>Pair the browser with the app</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/share-editor.webm" aria-label="Entering the code of the desktop app in the browser, after which the map and the 3D world come from Iris" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. In the browser, click **Export dimension**, then **Save ZIP**.
+1. In the browser, click **Export** in the tree, then **Save ZIP**.
 2. In the app, open that file with **Open ZIP**. Both sides need exactly the same project.
-3. In the app, click **Iris** in the sidebar, then **Connection**, and click **Share preview**. A code appears.
-4. In the browser, click **Iris**, then **Connection**.
+3. In the app, click **Connection** in the tree, under **Iris**, and click **Share preview**. A code appears.
+4. In the browser, open the page **Connection** too.
 5. Paste the code into **Preview code** and click **Connect preview**.
-6. The first line of the side **Iris** says **Iris on Studio desktop**. Go back to **Views**: Iris now makes the map and the 3D world. To see the finished rivers, open the layer **Rivers**.
+6. The page says **Studio desktop until** and a time. Go back to **Map**: Iris now makes the map and the 3D world. To see the finished rivers, open the layer **Rivers**.
 
 ![The page Connection in the browser with two numbered places](https://media.volmitsoftware.com/iris-assets/studio/server/share.webp)
 

@@ -2,7 +2,7 @@
 title: "Iris Studio: Load layers"
 description: "Read the map layers Object load, Decorator load and Layer load and find the biome that asks for the most work"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-30T00:00:00.000Z
 tags: "iris, iris-studio, load, objects, decorators, layers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -12,7 +12,7 @@ Three layers of the [map](/iris/studio/50-maps) color your world by the amount o
 
 | Layer | Key | What it looks at |
 |---|---|---|
-| **Object load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins, and [recipes](/iris/studio/56-procedural) that build them |
+| **Object load** | `F6` | [Objects](/iris/studio/01-concepts#object): trees, rocks, ruins, and [procedural objects](/iris/studio/56-procedural) that Studio builds from settings |
 | **Decorator load** | `F7` | [Decorators](/iris/studio/01-concepts#decorator): grass, flowers, mushrooms, single blocks on the ground |
 | **Layer load** | `F8` | [Layers](/iris/studio/01-concepts#layer): grass, dirt, stone and whatever lies below |
 
@@ -27,8 +27,8 @@ They read your settings. They do not measure time, so the same color can cost mo
 
 1. Press `M`, then click **Object load** at the end of the tabs above the map.
 2. Click a red place. The panel on the right names the biome.
-3. Click **Edit in Pack**, or press `E`. The biome opens.
-4. Go to **Vegetation and objects** on the part [Geography](/iris/studio/52-geography#the-other-settings-of-a-biome) of the tab **Design**. The tab **Settings** has the same entries under `objects`, `proceduralObjects` and `decorators`.
+3. Click its row in the panel, or the button with its name at the top right. The biome opens on **Design**.
+4. **Vegetation and objects** is on the tab [Geography](/iris/studio/52-geography#the-other-settings-of-a-biome). **Settings** has the same entries under `objects`, `proceduralObjects` and `decorators`.
 
 ![The layer Decorator load with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/load.webp)
 
@@ -44,7 +44,7 @@ Studio adds up one number for each biome:
 
 | Layer | The number behind the color |
 |---|---|
-| **Object load** | `density` × `chance` of every object entry and every recipe. This is about the number of tries per chunk |
+| **Object load** | `density` × `chance` of every object entry and every procedural object. This is about the number of tries per chunk |
 | **Decorator load** | `chance` of every decorator. A plant that grows several blocks tall counts with its `stackMax` |
 | **Layer load** | The number of layers |
 

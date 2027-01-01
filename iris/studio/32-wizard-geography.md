@@ -16,7 +16,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 |---|---|---|
 | 1 | **Terrain scale** | How wide hills, continents and oceans are |
 | 2 | **Land chance** | How much of the world is land |
-| 3 | **Generator seed** | Which hills you get from the same settings |
+| 3 | **Terrain seed** | Which hills you get from the same settings |
 | 4 | **World seed** | Which world the picture shows |
 | 5 | The map | The height of the land from above. Blue is everything up to the sea level, darker where it is deeper. Green is low land, brown and white are high. A river that lies above the sea is a narrow green groove |
 | 6 | The heights | The lowest, highest and average height on the map, and how much of it lies in each band |
@@ -44,7 +44,7 @@ This film uses **Rolling hills** without its ready-made regions and without rive
 
 <div class="studio-demo">
 <p><strong>From gentle hills to mountains with lakes</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard/geography-clip-editor.webm" aria-label="Raising the high offset, widening the terrain, lowering the low offset below zero and changing the generator seed while the 3D land follows" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/wizard/geography-clip-editor.webm" aria-label="Raising the high offset, widening the terrain, lowering the low offset below zero and changing the terrain seed while the 3D land follows" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Choose **Rolling hills** in **Foundation**. Open **Regions** and click **Clear regions**. Open **Water** and turn **Rivers, ponds and lakes** off.
@@ -52,7 +52,7 @@ This film uses **Rolling hills** without its ready-made regions and without rive
 3. Type `110` in **High offset**. The hills become mountains.
 4. Type `3` in **Terrain scale**. The mountains get wide and calm.
 5. Type `-40` in **Low offset**. The valleys sink below the sea and fill with water.
-6. Type `42` in **Generator seed**. You get other mountains with the same settings.
+6. Type `42` in **Terrain seed**. You get other mountains with the same settings.
 
 ## All settings
 
@@ -62,7 +62,7 @@ This film uses **Rolling hills** without its ready-made regions and without rive
 | **High offset** | The height of the hilltops, in blocks above the sea | From the foundation: 32 in **Rolling hills**, 96 in **Blank** | Higher and steeper hills | Flatter land. Below 0 all of it is under water | `generators[0].max` in `biomes/starter.json` |
 | **Terrain scale** | Stretches the land sideways | 1. **Continental** 2.6, **Fantasy** 1.6, **Tropical** 0.81, **Archipelago** 0.48 | Wider hills with softer slopes, bigger continents and oceans | Narrow, steep hills, many small islands and seas | `continentZoom` in the dimension, six times your number (left out for a **Blank** without coast, biomes or regions), and `zoom` in `generators/terrain.json` |
 | **Land chance** | The share of land, from 0 to 1 | From the foundation: 0.68 in **Rolling hills**, 0.31 in **Archipelago**, 1 in **Skylands** | More land. At 1 there is no ocean | More ocean. At 0 there is almost no land | `landChance` in the dimension |
-| **Generator seed** | Picks the shape of the hills | 310 | Any other number gives other hills at the same height. The coast stays | | `seed` in `generators/terrain.json` |
+| **Terrain seed** | Picks the shape of the hills | 310 | Any other number gives other hills at the same height. The coast stays | | `seed` in `generators/terrain.json` |
 | **World seed** | Picks the world that the picture shows | 1337 | Any other number shows another world with your settings | | Not in the pack. The server has a seed of its own |
 
 "The dimension" is the file `dimensions/<identifier>.json`. All its fields are listed under [Dimensions](/iris/studio/settings/dimensions), and those of the hills under [Generators](/iris/studio/settings/generators).
@@ -74,11 +74,11 @@ This film uses **Rolling hills** without its ready-made regions and without rive
 | **Low offset**, **High offset** | Whole numbers. **Low offset** must not be above **High offset**. The land has to fit between **Floor** and **Ceiling** |
 | **Terrain scale** | 0.01 to 85 |
 | **Land chance** | 0 to 1 |
-| **Generator seed**, **World seed** | Any whole number |
+| **Terrain seed**, **World seed** | Any whole number |
 
 The yellow sentence **Keep terrain above the floor and below the ceiling.** means that the sea level plus one of the offsets ends outside the world. Change the offsets if you see them, or change the height of the world in [World settings](/iris/studio/31-wizard-world).
 
-> **Generator seed**, and the width of the hills in **Terrain scale**, work on the starter biome and on [biomes of your own](/iris/studio/33-wizard-regions-biomes#your-own-biomes). The hills of ready-made regions keep their shape. If nothing seems to happen on the map, look at a place where the starter region is, or clear the regions for a moment. **Land chance**, and the size of land and sea in **Terrain scale**, work in the whole world.
+> **Terrain seed**, and the width of the hills in **Terrain scale**, work on the starter biome and on [biomes of your own](/iris/studio/33-wizard-regions-biomes#your-own-biomes). The hills of ready-made regions keep their shape. If nothing seems to happen on the map, look at a place where the starter region is, or clear the regions for a moment. **Land chance**, and the size of land and sea in **Terrain scale**, work in the whole world.
 {.is-info}
 
 ## What the settings change
@@ -117,11 +117,11 @@ Everything below the sea level fills with the fluid of the ocean. This makes lak
 |---|---|
 | ![Gentle hills](https://media.volmitsoftware.com/iris-assets/studio/wizard/high-32.webp) | ![A flat plain at one height](https://media.volmitsoftware.com/iris-assets/studio/wizard/flat-32.webp) |
 
-When both offsets are the same the land is completely flat, and **Generator seed** has no effect. **Blank** starts like this, with 96 in both fields. As long as all land of the design has this one height, Studio stores the generator as `generators/flat.json`. With an ocean, or with a biome of your own that has hills, it is `generators/terrain.json`, which makes soft slopes between the heights.
+When both offsets are the same the land is completely flat, and **Terrain seed** has no effect. **Blank** starts like this, with 96 in both fields. As long as all land of the design has this one height, Studio stores the terrain shape as `generators/flat.json`. With an ocean, or with a biome of your own that has hills, it is `generators/terrain.json`, which makes soft slopes between the heights.
 
-### Generator seed
+### Terrain seed
 
-| Generator seed 310 | Generator seed 42 |
+| Terrain seed 310 | Terrain seed 42 |
 |---|---|
 | ![Mountains with seed 310](https://media.volmitsoftware.com/iris-assets/studio/wizard/generator-seed-310.webp) | ![Other mountains with seed 42](https://media.volmitsoftware.com/iris-assets/studio/wizard/generator-seed-42.webp) |
 
@@ -196,7 +196,7 @@ With the foundation **End** the step has the same three fields in the group **St
 | 2 | **Maximum island Y** | The highest ground on the islands | 84. At most 240 blocks above **Floor**, and 24 below **Ceiling** | Islands spread over more height | Islands lie closer together | The same formula |
 | 3 | **Island threshold** | How rare islands are | 0.52, from 0 to 1 | Fewer and smaller islands | More and larger islands | `expressions/islands/edge.json` |
 
-**Terrain scale** makes the islands wider or narrower, and **Generator seed** gives other islands. The three files hold formulas with your numbers in them. [Write a formula](/iris/studio/58-noise#write-a-formula) shows how to change such a file after **Create project**.
+**Terrain scale** makes the islands wider or narrower, and **Terrain seed** gives other islands. The three files hold formulas with your numbers in them. [Write a formula](/iris/studio/58-noise#write-a-formula) shows how to change such a file after **Create project**.
 
 The map **Height** cannot show islands, because it knows one height for each place. Use **3D** to see them.
 

@@ -85,9 +85,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `mesa/dark` | Rocks | `procedural/rocks/mesa/dark-hoodoos`, `procedural/rocks/mesa/dark-balanced-rock` |
 | `mesa/cliffs` | Rocks | `procedural/rocks/mesa/dark-fin`, `procedural/rocks/mesa/dark-balanced-rock` |

@@ -2,15 +2,15 @@
 title: "Settings: Structures"
 description: "A village, a castle, a dungeon or a group of objects, built from rules"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structures"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A structure file holds a layout: the rules by which Iris builds a town, a walled compound, a dungeon, a single site or an assembly of your own pieces from objects and recipes. Biomes, regions and the dimension place it. In Studio you find it under **Pack → Castles**, **Dungeons**, **Towns** or **Structures**, depending on its layout, see [Structures](/iris/studio/63-structures) and [Generated structures](/iris/studio/63b-generated-structures).
+A structure file holds a layout: the rules by which Iris builds a town, a walled compound, a dungeon, a single site or an assembly of your own pieces from saved and procedural objects. Biomes, regions and the dimension place it. In Studio you find it under **Castles**, **Dungeons**, **Towns** or **Structures**, depending on its layout, see [Structures](/iris/studio/63-structures) and [Generated structures](/iris/studio/63b-generated-structures).
 
-Studio shows it in [Structures](/iris/studio/63-structures) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Structures overview](/iris/18-structures-overview).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Structures overview](/iris/18-structures-overview).
 
 ## Example {#example}
 
@@ -25,7 +25,7 @@ The file `structures/hamlet.json`:
 
 | Line | What it says |
 |---|---|
-| [`layout`](#layout) | A town with 5 to 8 buildings. Each of them is built from the recipe `procedural/hut.json`. |
+| [`layout`](#layout) | A town with 5 to 8 buildings. Each of them is built from the object `procedural/hut.json`. |
 | [`maxSizeChunks`](#maxSizeChunks) | It reaches at most 4 chunks from its middle. |
 
 ## Settings {#settings}

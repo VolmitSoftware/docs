@@ -52,9 +52,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Rocks | `procedural/rocks/seabed/black-smoker`; `procedural/rocks/volcanic/basalt-columns` |
 | Wrecks and sunken ruins | `procedural/shipwrecks/sunken-junk`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/warm-hamlet` |

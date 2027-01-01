@@ -22,7 +22,7 @@ Write a region file with a name and the dimension, and add the region to the `re
 
 `minecraft:overworld` means the overworld as your server has it. With Terralith installed, this region is Terralith. `minecraft:the_nether`, `minecraft:the_end` and the dimensions of datapacks and mods work the same way.
 
-In Iris Studio, open the region under **Pack → Regions → Design → Geography** and choose the dimension in the field [Land](/iris/studio/52-geography#land-from-another-dimension).
+In Iris Studio, click **Regions** in the tree and then the region. Open **Design → Geography** and choose the dimension in the field [Land](/iris/studio/52-geography#land-from-another-dimension).
 
 | Field | Default | Range | What it does |
 |---|---|---|---|

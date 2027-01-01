@@ -28,7 +28,7 @@ Generators are never embedded in biome JSON. A biome links them:
 
 ## Preview a generator
 
-Open the pack in [Iris Studio](/iris/studio), choose **Pack → Terrain shapes**, click a generator and then the tab **Design**. The picture follows every change you make. It has land colors, signed colors or plain grays, flat from above or as a relief that you can turn. [Noise](/iris/studio/58-noise) explains each control.
+Open the pack in [Iris Studio](/iris/studio), click **Terrain shapes** in the tree, then a generator and its tab **Design**. The picture follows every change you make. It has land colors, signed colors or plain grays, flat from above or as a relief that you can turn. [Noise](/iris/studio/58-noise) explains each control.
 
 The picture shows the generator alone. To see the land after the biome height bands, open **3D world** (`5`) or **Map** (`M`) in Iris Studio, or look at new chunks in a [studio world](/iris/25-pack-management#studio-worlds).
 

@@ -22,16 +22,16 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 
 <div class="studio-demo">
 <p><strong>Find a broken reference and repair it</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/issues-editor.webm" aria-label="Deleting a terrain shape, opening Project issues, looking at Repair and undoing the change" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/issues-editor.webm" aria-label="Deleting a terrain shape, clicking the red sign, looking at Repair and undoing the change" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Look at the top right. A yellow triangle means warnings, a red sign means errors. No sign means that Studio found nothing. This is how Pine Coast looks when you have done all lessons.
-2. Break something on purpose to see an error. Open **Pack → Terrain shapes → Hills**. Click the bin at the top right (**Delete resource**). The panel lists the four biomes that use the shape. Click **Delete**.
-3. The red sign appears. Click it. **Project issues** opens and lists everything, the errors first. Four biomes have lost their terrain shape. They have the same problem, so they share one line.
+2. Break something on purpose to see an error. Click **Terrain shapes** in the tree and then **Hills**. Click the three dots beside its name and choose **Delete**. The window lists the four biomes that use the shape. Click **Delete**.
+3. The red sign appears. Click it. **Overview** opens on its tab **Issues** and lists everything, the errors first. Four biomes have lost their terrain shape. They have the same problem, so they share one line.
 4. Read the line. It names what is missing, and below it says **4 places in 4 files**. Click it to see the four biomes. A click on one of them opens it at the setting that causes the error.
 5. Click **Undo** in the top bar. The terrain shape is back and the sign is gone.
 
-![Project issues with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/issues.webp)
+![The list of issues with three numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/issues.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -43,7 +43,7 @@ Pine Coast is complete. Before it goes to a server, you check it, save it and le
 
 A line with a warning has a crossed-out eye, **Ignore warning**, in place of **Repair**. It hides the line. **Show ignored** lists the hidden ones, and **Restore warning** beside a line makes it count again. A typical warning names a block that does not exist, or a setting whose name looks like a typing mistake.
 
-Studio also has advice about the design. A biome without plants is no mistake, but maybe you forgot them. You find such advice under **Design observations**, in the **Overview** and in **Export dimension**. Pine Coast has none.
+Studio also has advice about the design. A biome without plants is no mistake, but maybe you forgot them. You find such advice in **Overview** on the tab **Design observations**. The tab is there only when Studio has advice, so Pine Coast does not have it.
 
 ## What Studio cannot see
 
@@ -54,28 +54,31 @@ The check in the browser looks at the files: names, numbers, references, blocks 
 - whether a building looks right on a real slope
 - how creatures and chests behave
 
-The desktop app has Iris inside. It makes real chunks from your pack under **Iris → Iris checks**, and reports what goes wrong. In the browser this page asks for a code, which connects it to the desktop app on the same computer. [Iris checks](/iris/studio/66-iris-checks) shows both. You can also skip this step, since your own server makes the same land in the next lesson.
+The desktop app has Iris inside. It makes real chunks from your pack under **Iris checks**, and reports what goes wrong. In the browser this page has the button **Connect**. It leads to **Connection**, where you type a code from the desktop app on the same computer. [Iris checks](/iris/studio/66-iris-checks) shows both. You can also skip this step, since your own server makes the same land in the next lesson.
 
 ## Save the pack
 
 <div class="studio-demo">
 <p><strong>From the project to a ZIP</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/export-zip-editor.webm" aria-label="Opening Export, reading the result of the check and saving the ZIP" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/export-zip-editor.webm" aria-label="Reading the result of the check in Overview, opening Export and saving the ZIP" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Export dimension** at the bottom right, or press `Ctrl` + `S` (`Command` + `S` on a Mac).
-2. Read **Project health**. **Local reference checks passed.** means that every file the pack names is there.
+1. Click **Overview** in the tree. **No issues.** means that every file the pack names is there.
+2. Click **Export**, the last row of the tree, or press `Ctrl` + `S` (`Command` + `S` on a Mac).
 3. Click **Save ZIP**. Your browser downloads `pine-coast.zip`.
 
-![The export page with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/export.webp)
+![The export page with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/export.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Save ZIP** | Saves the whole pack for a server, for a friend or as a backup |
-| 2 | **Save as template** | Keeps this dimension on the start page as a starting point for others |
-| 3 | **Git handoff** | A file for people who keep their work in Git. You do not need it for playing |
-| 4 | **Region screenshot** | A picture of the land, for example for a server page |
-| 5 | The result | Green means ready. **Review issues** appears when there are errors |
+| 2 | **Git handoff** | A file for people who keep their work in Git. You do not need it for playing |
+| 3 | **VSCode and Zed files** | Adds files that help these two editors to check the pack, for people who also edit it by hand |
+| 4 | **Remove unused files** | Leaves out what no part of the pack uses |
+
+When the pack has an error, this page shows how many there are, and **Show errors** leads to them.
+
+To start another dimension from this one later, click **Dimension** in the tree, then the three dots at the top right and **Save as template**. For a picture of the land, for example for a server page, open **3D world**, click the arrow below the picture at the right (**Download**) and choose **Picture**.
 
 ## What is in the ZIP
 
@@ -90,7 +93,7 @@ pine-coast/
   generators/                    the shapes of hills, meadow and highlands
   caves/                         the cave halls and passages
   procedural/                    your pine, the boulders and the stones of the circle
-  snippet/                       blocks and parts that several recipes share
+  snippet/                       blocks and parts that several objects share
   objects/                       the lookout
   structures/                    the stone circle and the crypt
   spawners/, entities/           foxes and sheep
@@ -113,10 +116,10 @@ Studio remembers your steps while you work. A **named version** is a step you wa
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/versions-editor.webm" aria-label="Naming a version, making the highlands twice as high, comparing with the version and restoring it" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **History** in the top bar (the clock), then **Name version**.
+1. Click **History** in the tree. The newest step is on top. Click the pencil at the end of its line.
 2. Type a name that tells you what was good, for example `Before the storm hills`. Click **Save version**.
-3. Try something wild. Open **Pack → Biomes → Highlands** and click **Design**, then **Geography**. Type `272` in **Max** under **Terrain offsets** and press Enter. The highlands are twice as high.
-4. Open **History** again and click your version. You see what is different and which settings changed.
+3. Try something wild. Click **Highlands** under **Biomes**, then **Geography**. Type `272` in **Max** under **Terrain offsets** and press Enter. The highlands are twice as high.
+4. Open **History** again and click your version under **Named versions**. You see what is different and which settings changed.
 5. Click **Restore version** to bring the old state back. **Max** is `136` again.
 
 | Button | What it does |
@@ -131,7 +134,7 @@ Name a version before every big change, and one for every ZIP that goes to your 
 ## Check your work
 
 - The top bar shows no sign.
-- **Export dimension** says **Local reference checks passed.**
+- **Overview** says **No issues.**
 - `pine-coast.zip` is on your computer, and you can open it.
 - **History** has at least one named version.
 

@@ -33,7 +33,7 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 ## Overworld treatment
 
-Recipes build the `large-branch-coral`, `large-brain-coral` and `fan-coral` forms in both packs. Overworld uses coral blocks with living coral on them. Underworld keeps the shapes in magma and blackstone with shroomlights.
+Procedural objects build the `large-branch-coral`, `large-brain-coral` and `fan-coral` forms in both packs. Overworld uses coral blocks with living coral on them. Underworld keeps the shapes in magma and blackstone with shroomlights.
 
 Derivative `minecraft:warm_ocean`; vanilla derivative `minecraft:warm_ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`. Decorator blocks: `minecraft:kelp_plant`, `minecraft:seagrass`, `minecraft:tall_seagrass`. Registered biome: `overworld:ocean_warm`.
 
@@ -54,9 +54,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `ocean/warm` | Reef | `procedural/coral/large-branch-coral`, `procedural/coral/large-brain-coral`, `procedural/coral/fan-coral`; `procedural/reef/`: `coral-ridge`, `coral-head`, `table-coral`, `tube-sponge` |
 |  | Wrecks and sunken ruins | `procedural/shipwrecks/sunken-junk`, `procedural/shipwrecks/sunken-galleon`, `procedural/shipwrecks/sunken-cog`; `procedural/sunken-ruins/warm-town`, `procedural/sunken-ruins/warm-hamlet` |

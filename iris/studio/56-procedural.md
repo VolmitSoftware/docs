@@ -1,16 +1,16 @@
 ---
-title: "Iris Studio: Trees, rocks and buildings from recipes"
-description: "Grow trees, rocks, mushrooms, ruins and houses from recipes, with a picture of what each setting changes"
+title: "Iris Studio: Procedural objects"
+description: "Grow trees, rocks, mushrooms, ruins and houses that all look different, with a picture of what each setting changes"
 published: true
-date: 2026-12-30T12:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A recipe tells Iris how to build an object: which parts it has, how large they may get and which blocks they use. From one recipe Iris makes several variants, so a single file gives you a forest of different trees. You write recipes in **Pack**, on the tab **Design**, and watch them grow beside the settings.
+A procedural object is a plan and not a finished model: which parts it has, how large they may get and which blocks they use. Iris makes several variants from it, so a single file gives you a forest of different trees. You change it on its tab **Design** and watch it grow beside the settings.
 
-You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels are explained on [Recipe editor](/iris/studio/55-object-designer). This page is about what you can grow with it. [Wild builds](/iris/studio/56b-wild-builds) puts the parts together into a kraken, a sky island and homes in a tree.
+You don't need a finished idea to begin. Start from a template, change one number, look at the picture, and go on from there. The buttons and panels are explained on [Procedural object editor](/iris/studio/55-object-designer). This page is about what you can grow with it. [Wild builds](/iris/studio/56b-wild-builds) puts the parts together into a kraken, a sky island and homes in a tree.
 
 ## Grow your first tree
 
@@ -19,19 +19,19 @@ You don't need a finished idea to begin. Start from a template, change one numbe
 <video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-template-editor.webm" aria-label="Branching oak is chosen from the templates, gets a name, a longer trunk and other leaves" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Trees** and click **New tree**, the plus at the top of the list.
+1. Click the plus beside **Trees** in the tree on the left.
 2. Type `Blossom oak` in **Name**.
-3. Leave **Start with** on **Branching oak**. A click on it lists the other [templates](#the-templates).
-4. Click **Create**. The recipe opens on its tab **Design**. The preview shows variant 0, and the row of small pictures below it shows the others.
+3. Click **Start with** and choose **Branching oak**. The list has the other [templates](#the-templates), too. **Blank** starts with no parts.
+4. Click **Create**. The tree opens on its tab **Design**. The preview shows variant 0, and the row of small pictures below it shows the others.
 5. Click a small picture to look at that variant.
-6. Click **1 Stem · wood** in the **Hierarchy**, left of the preview. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
+6. Click **1 Stem · wood** in the list of parts. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
 7. Open the **Materials** tab, click the block of **crown**, search for `cherry_leaves` and click **Use block**.
 
 The tree is part of your project from step 4 on, but it doesn't stand anywhere yet. [Put it in a biome](#put-it-in-a-biome) does that.
 
 ## The templates
 
-A new recipe can start from one of these. The list is in **Start with** when you make a recipe, and behind **New template** above the preview of an open one. Each makes six variants.
+A new object can start from one of these. The list is in **Start with** when you make one. The plus beside **Trees** has the trees, and the plus beside **Objects** has everything else. **Plants and rocks** offers those that stand in nature. Each makes six variants.
 
 | | | |
 |---|---|---|
@@ -44,48 +44,47 @@ A new recipe can start from one of these. The list is in **Start with** when you
 
 ![A copper roof above a row of fitted windows](https://media.volmitsoftware.com/iris-assets/studio/blocks/template-fitted-gallery.webp)
 
-Choose **Fitted gallery** to repeat windows along a wall. **Span** controls the half width, **Bay** the space per window and **Damp** the threshold for moss. Open [the recipe editor](/iris/studio/55-object-designer#find-what-made-a-block) to inspect one of the copies.
+Choose **Fitted gallery** to repeat windows along a wall. **Span** controls the half width, **Bay** the space per window and **Damp** the threshold for moss. In [the editor](/iris/studio/55-object-designer#find-what-made-a-block) you can inspect one of the copies.
 
 Choose **Umbrella tree** for a flat crown with a wind bias. Change `size` to adjust the radius and the linked height together. Choose **Balloon tree** for a rounded crown on a swaying trunk. The trunk starts with a radius of 0.9 blocks so the wood stays connected along the curve. The `fullness` value ranges from 6 to 11 and controls **Inflate** on the leaves. Higher values can open gaps in the crown.
 
-The building templates are **Cottage**, **Crooked house**, **Domed tower**, **Mushroom house**, **Pagoda**, **Stone tower**, **Ruined house**, [**Branching manor** and **Disassembling house**](/iris/studio/63b-generated-structures#grow-and-age-a-manor). The Overworld and Rolling hills projects also bring finished houses under **Pack → Building parts**. Open one and use **Manage resource** to make a copy you can change.
+The building templates are **Cottage**, **Crooked house**, **Domed tower**, **Mushroom house**, **Pagoda**, **Stone tower**, **Ruined house**, [**Branching manor** and **Disassembling house**](/iris/studio/63b-generated-structures#grow-and-age-a-manor). The Overworld and Rolling hills projects also bring finished houses in the list **Building parts**. Click the three dots beside one and then **Duplicate** to get a copy you can change.
 
 Start from **Crooked house** to [vary the lean, roof and furniture](/iris/studio/63b-generated-structures#vary-the-lean-roof-and-furniture). **Domed tower** has the same shortcuts under **Params** and starts with upright walls.
 
 ## Seeds and variants
 
-In **Variants**, open **Variant gallery** to choose among up to twelve pictures per page. If the recipe has at least two independent params, choose **Favorite** on two sketches. **Breed copy** starts a new file with independent values taken in turn from each parent. The copy keeps calculations that depend on earlier values. A third favorite replaces the oldest. Favorites belong to the open recipe.
+Click **Variant gallery**, the grid beside **Sketch**, to choose among up to twelve pictures per page. If the object has at least two independent params, choose **Favorite** on two sketches. **Breed copy** starts a new file with independent values taken in turn from each parent. The copy keeps calculations that depend on earlier values. A third favorite replaces the oldest. Favorites belong to the open object.
 
-**Check 100 seeds** starts at the preview seed and checks sketch 0 at each consecutive seed. Select a flagged seed to inspect empty, clipped or disconnected shapes. The test follows shared block faces. Floating roofs and separate branches may be intentional. It uses approximate noise and cannot verify doors or player access. **Stop checks** keeps the results so far.
+**Check 100 seeds** on the tab **Variants** starts at the preview seed and checks sketch 0 at each consecutive seed. Select a flagged seed to inspect empty, clipped or disconnected shapes. The test follows shared block faces. Floating roofs and separate branches may be intentional. It uses approximate noise and cannot verify doors or player access. **Stop checks** keeps the results so far.
 
-A variant is one finished object. When Iris places a recipe, it picks one of its variants for each spot, and the placement can turn it and flip it. The variants of a recipe are always the same ones, on every server, because they all come from its seed: a number that decides everything that is left to chance.
+A variant is one finished object. When Iris places the object, it picks one of the variants for each spot, and the placement can turn it and flip it. The variants are always the same ones, on every server, because they all come from its seed: a number that decides everything that is left to chance.
 
 <div class="studio-demo">
 <p><strong>More variants, another seed and Mutate</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-variants-editor.webm" aria-label="A recipe gets twelve variants, another seed is tried and kept, and Mutate changes its amounts" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-variants-editor.webm" aria-label="A tree gets twelve variants, another seed is tried and kept, and Mutate changes its amounts" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Click the small pictures below the preview. The arrows beside **Sketch** show the next four.
 2. Open the **Variants** tab and type `12` under **Variants**.
 3. Type any number under **Preview seed**, such as `77`. All twelve change. Click **Use seed** to keep them, or **Reset preview** to go back.
 4. Click **Trunk** under **Mutation locks**, so the trunk keeps its length.
-5. Click **Mutate**. Every other amount in the recipe moves up or down by as much as 20%. Click it again for another try.
+5. Click **Mutate**. Every other amount in the object moves up or down by as much as 20%. Click it again for another try.
 6. Press `Ctrl` + `Z` to undo a try you don't like.
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
-| **Variants** | How many different objects the recipe has | 6, from 1 to 64 | More gives more variety in the world |
-| **Recipe seed** | The number all variants are made from | 1337 | Another number gives another set, with the same settings |
-| **Preview seed** | A seed to try. The recipe keeps its own until you click **Use seed** | the recipe seed | Only the preview |
-| **Vary seed** | The button above the preview. Writes a random seed into the recipe | | Another set at once. `Ctrl` + `Z` brings the old one back |
-| **Mutation locks** | The amounts **Mutate** must leave alone | none | One button for each kind of amount the recipe has |
+| **Variants** | How many different models Iris makes | 6, from 1 to 64 | More gives more variety in the world |
+| **Seed** | The number all variants are made from. The dice beside it, **New seed**, writes a random one | 1337. A template has its own | Another number gives another set, with the same settings |
+| **Preview seed** | A seed to try. The object keeps its own until you click **Use seed**. The plus tries the next number | the seed | Only the preview |
+| **Mutation locks** | The amounts **Mutate** must leave alone | none | One button for each kind of amount the object has |
 | **Mutate** | Changes all amounts that are not locked by up to 20% | | A relative of your object with other proportions |
 | **Unlock all** | Clears the locks | | |
 
 > Sizes, choices and themes are spread evenly over the variants. Twelve variants of a trunk of 4 to 12 blocks include short, middle and tall ones, and you will not get twelve short ones by bad luck.
 {.is-info}
 
-Below the buttons are the settings of the whole recipe.
+Below the buttons are the settings of the whole object.
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
@@ -101,22 +100,22 @@ Below the buttons are the settings of the whole recipe.
 
 <div class="studio-demo">
 <p><strong>A forest of your own trees</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-place-editor.webm" aria-label="The recipe is placed in a biome twice per chunk and the forest appears in the 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-place-editor.webm" aria-label="The tree is placed in a biome twice per chunk and the forest appears in the 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open the **Placement** tab and click **Place object**. All variants will be used. **Place #0** places only the variant you are looking at.
-2. Choose a biome, for example **Rolling hills**.
+1. Click **Place** above the preview.
+2. Choose a biome, for example **Rolling hills**. **All** under **Variants** uses every variant. The number beside it, such as **#0**, uses only the variant you are looking at.
 3. Type `1` under **Chance per chunk** and `2` under **Density per chunk**. That gives two trees in every chunk, a square of 16 by 16 blocks.
 4. Look at the result on the piece of land, then click **Add placement**.
-5. Open **Views → 3D world**. This biome has most of the first piece of land. Scroll to come closer.
+5. Click **3D world** in the tree. This biome has most of the first piece of land. Scroll to come closer.
 
-Everything about the placement, from chance to steep ground and water, is on [Objects](/iris/studio/54-objects#place-an-object-in-a-biome). The **Placement** tab also lists where the recipe is used, and how many blocks of each kind the variant has. Click a block to highlight it in the preview.
+Everything about the placement, from chance to steep ground and water, is on [Objects](/iris/studio/54-objects#place-an-object-in-a-biome). The tab **Uses** lists where the object is used. The end of the **Materials** tab says how many blocks of each kind the variant has. Click a block there to highlight it in the preview.
 
-A recipe can also go into a region, into the lists of a [structure](/iris/studio/63b-generated-structures#choose-what-stands-in-it), and into other recipes as an **Object** part.
+A procedural object can also go into a region, into the lists of a [structure](/iris/studio/63b-generated-structures#choose-what-stands-in-it), and into other objects as an **Object** part.
 
-## How a recipe is built
+## How an object is built
 
-A recipe is a tree of parts. The first parts stand on the ground. A part you add to another one as a child grows from it: from the tip of a stem, from the palm of a hand, or from the top of anything else. That is all there is to a tree: a stem, branches on the stem, and a clump of leaves on each branch.
+A procedural object is a tree of parts. The first parts stand on the ground. A part you add to another one as a child grows from it: from the tip of a stem, from the palm of a hand, or from the top of anything else. That is all there is to a tree: a stem, branches on the stem, and a clump of leaves on each branch.
 
 A part has one shape. These are the shapes in the **Add part** panel.
 
@@ -129,7 +128,7 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | [**Colony**](#colony) | A trunk whose branches look for free space | Whole trees, roots, coral |
 | [**Hand**](#hand) | A hand on an arm, in any pose | Giants in the hills, claws out of the ground, a hand that holds a tree |
 | [**Field**](#field) | A body cut from noise | Boulders, cliffs, layered and hollow rock |
-| [**Object**](#object) | Another recipe, or a saved object | A camp on a boulder, a group of rocks |
+| [**Object**](#object) | Another procedural object, or a saved one | A camp on a boulder, a group of rocks |
 | [**Box**](#box) | A square or round block, solid or hollow | Plinths, pyramids, rooms |
 | [**Wall**](#wall) | A straight wall | Gates, ruins, town walls |
 | [**Roof**](#roof) | A roof over its parent | Huts, shrines, towers |
@@ -139,9 +138,9 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | [**Drawing**](/iris/studio/63b-generated-structures#draw-a-building-block-by-block) | Layers that you draw from above | A keep that bends to one side, a tower that has fallen over |
 | [**Alternatives**](#alternatives) | One of several parts, drawn for each variant | Objects that differ in more than size |
 | **Group** | Nothing of its own. It holds other parts | Moving several parts together |
-| **Snippet** | A part that is saved as a file of its own | One part shared by many recipes, see [Snippets](/iris/24-pack-mods-snippets) |
+| **Shared setting** | A part that is saved as a file of its own | One part shared by many objects, see [Shared settings](/iris/studio/41-edit-settings#shared-settings) |
 
-Later parts are placed over earlier ones. To change the order, use the arrows below the hierarchy.
+Later parts are placed over earlier ones. To change the order, drag a part [up or down in the list](/iris/studio/55-object-designer#move-parts-in-the-list), or choose **Move up** or **Move down** in its menu, the three dots.
 
 ### Settings every part has
 
@@ -183,7 +182,7 @@ Five trunks with a crown that has a **Chance** of 0.5.
 
 ### Numbers
 
-Behind almost every number is a pencil. It opens the other ways to write it: a range that is drawn again for every copy, a curve, or a param that several numbers share. How the panel works is on [Recipe editor](/iris/studio/55-object-designer#numbers-ranges-and-curves).
+Behind almost every number is a pencil. It opens the other ways to write it: a range that is drawn again for every copy, a curve, or a param that several numbers share. How the panel works is on [Procedural object editor](/iris/studio/55-object-designer#numbers-ranges-and-curves).
 
 Angles are in degrees. For directions, 0 is south, 90 east, 180 north and 270 west. For **Pitch**, 90 is straight up, 0 level and -90 straight down. The front of an object looks south, and the placement turns the whole object.
 
@@ -278,7 +277,7 @@ A rounded body with its spot in the middle.
 
 ## Branches
 
-Grows copies of a part along its parent, so it needs a stem to grow from. The part that is copied appears below it in the hierarchy as **Copy**. Select that to change how each branch looks, and give it children for leaves.
+Grows copies of a part along its parent, so it needs a stem to grow from. The part that is copied appears below it in the list as **Copy**. Select that to change how each branch looks, and give it children for leaves.
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
@@ -433,7 +432,7 @@ The picture at the top opens the list of poses. Each is drawn with the settings 
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
-| **Into** and **Blend** | A second pose, and how far the hand is on the way to it | none | `0` to `0.7` in one recipe gives a row of hands that close more and more |
+| **Into** and **Blend** | A second pose, and how far the hand is on the way to it | none | `0` to `0.7` in one object gives a row of hands that close more and more |
 | **Side** | `LEFT`, `RIGHT` or `EITHER` | `EITHER` | |
 | **Size** | Blocks from the wrist to the longest fingertip | 12, from 2 to 128 | The arm and the fingers grow with it |
 | **Facing** | The direction the palm looks to | away from the middle, or random | |
@@ -573,9 +572,9 @@ A solid body that noise has worn down. Noise is a smooth random pattern, see [Co
 
 ## Object
 
-To place a linked generator, pick a recipe from this pack. Under **Instance inputs** you can set a different value for each named parameter on this copy. See [Link to a recipe in the pack](/iris/studio/55-object-designer#link-to-a-recipe-in-the-pack).
+If you pick a procedural object, you can set a different value for each of its params under **Instance inputs**, for this copy alone. See [Link to another object](/iris/studio/55-object-designer#link-to-another-object).
 
-Puts another recipe or a saved object of your pack into this one. It keeps its own blocks. In a cluster it makes groups: three boulders in a ring, or tents around a fire.
+Puts another object of your pack into this one, a procedural or a saved one. It keeps its own blocks. In a cluster it makes groups: three boulders in a ring, or tents around a fire.
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
@@ -762,11 +761,11 @@ Windows, doors, rooms and furniture have settings of their own. [Procedural buil
 
 ## Bend a tree or pull a house apart
 
-For floor separation choose **Object graph → Modifier → Explode**. Set **Span** to one storey in blocks. **Gap** opens the space between floors. Set **Pivot Y** to the first floor. Add a second modifier, **Collapse**, to let blocks fall onto the first support underneath. Add a **When** condition on decay to start the collapse at a chosen age. Drag **Decay** to preview the stages. **Reset decay** returns to the recipe's own value.
+For floor separation open **Graph**, click **Modifier** and choose **Explode**. Set **Span** to one storey in blocks. **Gap** opens the space between floors. Set **Pivot Y** to the first floor. Add a second modifier, **Collapse**, to let blocks fall onto the first support underneath. Add a **When** condition on decay to start the collapse at a chosen age. Drag **Decay** to preview the stages. **Reset decay** returns to the value of the object.
 
-For a twisted tower, choose **Twist**, set **Span** to its height and adjust **Degrees**. Use **Mask → Bottom** to leave the entrance alone. A roof-only mask can follow a different bend. Strong deformations can break stairs and separate neighbors. Inspect the result at several heights.
+For a twisted tower, choose **Twist**, set **Span** to its height and adjust **Degrees**. Set **Bottom** under **Mask** to leave the entrance alone. A roof-only mask can follow a different bend. Strong deformations can break stairs and separate neighbors. Inspect the result at several heights.
 
-Open **Design → Object graph**. A part sets the outline. A warp then moves blocks of the whole object. Try these starting shapes with **Bypass warp** and **Enable warp** to see how much the noise changes them.
+Open **Graph**. A part sets the outline. A warp then moves blocks of the whole object. Try these starting shapes with **Bypass warp** and **Enable warp** to see how much the noise changes them.
 
 | Shape | Parts | Warp |
 |---|---|---|
@@ -776,7 +775,7 @@ Open **Design → Object graph**. A part sets the outline. A warp then moves blo
 
 To make several stages of the same shape, add a [param](#params) for the distance and choose it with the pencil beside **X** under **Ranges and params**. Change that one value to try each stage. Each variant is a static object. For a clean gap between whole floors, put each floor in its own part and change its **Offset**.
 
-See [Edit the object graph](/iris/studio/55-object-designer#edit-the-object-graph) for connections, previews and noise designs, and [Warp an object with noise](/iris/17-procedural-objects#warp-an-object-with-noise) for a complete recipe.
+See [Edit the object graph](/iris/studio/55-object-designer#edit-the-object-graph) for connections, previews and noise designs, and [Warp an object with noise](/iris/17-procedural-objects#warp-an-object-with-noise) for a complete example.
 
 ## Blocks and materials
 
@@ -786,7 +785,7 @@ Parts don't name blocks. They name a role, such as `wood` or `leaves`, and the *
 2. Click the block beside **Block** and choose another one in the [block picker](/iris/studio/53-palettes#choose-a-block).
 3. To give a part a material of its own, click **Add role**, type a name and choose its block. Then select the part and choose the name under **Role**.
 
-The pencil beside a role renames it everywhere in the recipe. The three dots show all its settings, and the bin removes it.
+The pencil beside a role renames it everywhere in the object. The button next to it, **All settings**, opens the rest of its settings, and the bin removes it.
 
 | Name | What it does | Default | What changes |
 |------|--------------|---------|--------------|
@@ -863,13 +862,13 @@ A rule replaces some of the blocks of a material: moss on top of a rock, snow on
 
 ## Params
 
-A value node is a param with an optional **Formula**. Choose **Object graph → Value** for calculations, weighted choices and switches. The number on each node comes from the current sketch. [Connect a number to several settings](/iris/studio/55-object-designer#connect-a-number-to-several-settings) shows how to use it. See the [operations and inputs](/iris/17-procedural-objects#params-choices-and-themes) for B, C, Low and High.
+A value node is a param with an optional **Formula**. Click **Value** in the **Graph** for calculations, weighted choices and switches. The number on each node comes from the current sketch. [Connect a number to several settings](/iris/studio/55-object-designer#connect-a-number-to-several-settings) shows how to use it. See the [operations and inputs](/iris/17-procedural-objects#params-choices-and-themes) for B, C, Low and High.
 
 A param is a number with a name that several settings share. Say the trunk and the crown should grow together: make a param `size`, use it for the length of the trunk, and use it times 0.6 for the radius of the crown. A tall tree then always has a wide crown.
 
 1. Open the **Params** tab, click **Add param** and keep the name `size`.
 2. Click the pencil beside **Value**, choose **Range** and type `6` and `14`.
-3. Select the trunk in the hierarchy, click the pencil beside **Length**, choose **Param** and click **size**.
+3. Select the trunk in the list of parts, click the pencil beside **Length**, choose **Param** and click **size**.
 4. Do the same for the **Radius** of the crown, and type `0.6` under **Times**.
 
 | Name | What it does | Default |
@@ -886,7 +885,7 @@ A part with a **When** can ask for a param: with **Min** 10, it only grows in va
 
 A theme is a set of materials that belong together. Each variant draws one theme, and its materials replace those with the same role.
 
-![A recipe with three themes: variants in gray stone, sandstone and nether brick](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-themes.webp)
+![An object with three themes: variants in gray stone, sandstone and nether brick](https://media.volmitsoftware.com/iris-assets/studio/blocks/recipe-themes.webp)
 
 1. Open the **Themes** tab, click **Add theme** and type a name, such as `desert`.
 2. Add an entry under **Materials** for each role the theme changes, with the same role name and another block.
@@ -920,6 +919,6 @@ A generated structure can give all its buildings the same theme, so a village lo
 | **Rubble** | The share of fallen blocks that stays on the ground | 0.3 | |
 | **Overgrowth** | Decorations that grow over it | none | The more decay, the more of them |
 
-The **Decay** slider below the preview only changes the picture. It shows how any recipe looks as a ruin, also one without **Wear**. The cross beside it returns to the value of the recipe.
+The **Decay** slider below the preview only changes the picture. It shows how any object looks as a ruin, also one without **Wear**. The cross beside it returns to the value of the object.
 
-Every setting of a recipe, with its limits, is also listed in the [reference](/iris/studio/settings/procedural). The JSON behind it is explained on [Procedural objects](/iris/17-procedural-objects).
+Every setting of a procedural object, with its limits, is also listed in the [reference](/iris/studio/settings/procedural). The JSON behind it is explained on [Procedural objects](/iris/17-procedural-objects).

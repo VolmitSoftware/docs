@@ -2,7 +2,7 @@
 title: "Settings: Generated structures"
 description: "Towns, castles, stone circles, dungeons and buildings of your own pieces, made from rules"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, structure-layouts"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -37,7 +37,7 @@ Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Environment**<br>`environment`{#structurelayout-environment} | Values from shared maps, given to every recipe of the site before it calculates its own params. | List. Each entry: [shared environment value](#layoutfield) | Empty |
+| **Environment**<br>`environment`{#structurelayout-environment} | Values from shared maps, given to every procedural object of the site before it calculates its own params. | List. Each entry: [shared environment value](#layoutfield) | Empty |
 | **Themes**<br>`themes`{#structurelayout-themes} | Themes, one of which is drawn for the whole site and given to every procedural object in it. Empty leaves each object its own. | List. Each entry: [theme](/iris/studio/settings/procedural-parts#proceduraltheme) | Empty |
 | **Decay**<br>`decay`{#structurelayout-decay} | How decayed the site is, from 0 (intact) to 1 (only foundations), rolled once per site. Unset leaves each object its own. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 1 | Not set |
 | **Blocks to next site**<br>`apart`{#structurelayout-apart} | Blocks from the middle of this site to the middle of any other site that sets this too. The smaller number of the two counts, and the larger site stays. 0 lets sites stand side by side. | Whole number, 0 to 512 | `0` |
@@ -49,13 +49,13 @@ Used by [Structures: Layout](/iris/studio/settings/structures#layout).
 
 ## Shared environment value {#layoutfield}
 
-A number shared by recipes at a site. Use the same noise and seed across structures for a continuous map.
+A number shared by the procedural objects at a site. Use the same noise and seed across structures for a continuous map.
 
 Used by [Objects to choose from: District](#layoutpiece-district), [Layout: Environment](#structurelayout-environment).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Name**<br>`name`{#layoutfield-name} | A recipe param to set. Plot width, depth and cave room are reserved. | Text | **Required** |
+| **Name**<br>`name`{#layoutfield-name} | A param of the procedural objects to set. Plot width, depth and cave room are reserved. | Text | **Required** |
 | **Noise**<br>`noise`{#layoutfield-noise} | Noise sampled at the site center in world coordinates. Without a noise every site takes the low value. | [Noise style](/iris/studio/settings/noise#generatorstyle) | Not set |
 | **Seed**<br>`seed`{#layoutfield-seed} | A common seed for this map across all sites. | Whole number | `0` |
 | **Low**<br>`low`{#layoutfield-low} | The value where noise is zero, or the constant when there is no noise. | Number | `0` |
@@ -69,7 +69,7 @@ Used by [Layout: Town](#structurelayout-town).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Buildings**<br>`buildings`{#townlayout-buildings} | The buildings. Each faces a road. A recipe with the params width and depth gets a plot of its own size within their ranges. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
+| **Buildings**<br>`buildings`{#townlayout-buildings} | The buildings. Each faces a road. A procedural object with the params width and depth gets a plot of its own size within their ranges. | List. Each entry: [objects to choose from](#layoutpiece) | **Required** |
 | **Count**<br>`count`{#townlayout-count} | How many buildings the town has, if the land has room for them. It has more where the least numbers of the entries add up to more. About 5 make a hamlet and 35 a town. | [Number, range or curve](/iris/studio/settings/values#numbers), 1 to 200 | `[12, 18]` |
 | **Center**<br>`center`{#townlayout-center} | One of these stands in the middle of the square: a well, a market cross, a statue. Empty leaves the square open. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 | **Square**<br>`square`{#townlayout-square} | How wide the square is, in blocks. It is always wide enough for what stands in its middle. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 48 | `[13, 19]` |
@@ -97,7 +97,7 @@ Used on the page [Generated structures](/iris/studio/settings/structure-layouts)
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [recipe](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
+| **Place**<br>`place`{#layoutpiece-place} | The procedural objects or saved objects to choose from. Their front faces south. | List. Each entry: name of an object in `objects`, or of a [procedural object](/iris/studio/settings/procedural) with `procedural/` before it | **Required** |
 | **District**<br>`district`{#layoutpiece-district} | District overrides for a fitted building in a town or compound. Combine with Zone to give different areas their own numbers. | List. Each entry: [shared environment value](#layoutfield) | Empty |
 | **Weight**<br>`weight`{#layoutpiece-weight} | How often this entry is chosen compared to the others. | Whole number, 1 to 1000 | `1` |
 | **Sink**<br>`sink`{#layoutpiece-sink} | How many of its lowest layers go into the ground. Saved houses often keep their floor in the lowest layer, which needs 1. | Whole number, 0 to 16 | `0` |
@@ -203,7 +203,7 @@ Used by [Defensive wall: Towers](#layoutwall-towers).
 | **Rise**<br>`rise`{#walltowers-rise} | How much higher than the walk their tops are, in blocks. From 4 up they have a room the walk leads through. Every tower draws its own, those beside a gate take the most. | [Number, range or curve](/iris/studio/settings/values#numbers), 0 to 24 | `5` |
 | **Spacing**<br>`spacing`{#walltowers-spacing} | About how many blocks apart they stand along a long run. | Whole number, 8 to 128 | `28` |
 | **Roofs**<br>`roofs`{#walltowers-roofs} | Their roofs. Every tower draws one of those whose "when" holds, and paints it with the materials of the site's theme. Without any the tops are open. | List. Each entry: [roof](/iris/studio/settings/procedural-buildings#partroof) | Empty |
-| **Objects**<br>`objects`{#walltowers-objects} | Objects that stand in place of the generated towers. Their front faces into the site, and a recipe may read how high the walk is above their ground from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Objects**<br>`objects`{#walltowers-objects} | Objects that stand in place of the generated towers. Their front faces into the site, and a procedural object may read how high the walk is above their ground from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 
 ## Gates {#wallgates}
 
@@ -215,7 +215,7 @@ Used by [Defensive wall: Gates](#layoutwall-gates).
 |---|---|---|---|
 | **Width**<br>`width`{#wallgates-width} | How wide the way through is, in blocks. | Whole number, 1 to 9 | `3` |
 | **Flanked**<br>`flanked`{#wallgates-flanked} | If true two towers flank the way through. If false it is an arch in the wall. | `true` or `false` | `true` |
-| **Objects**<br>`objects`{#wallgates-objects} | Objects that stand in place of the generated gates, with the way through them in the middle. Their front faces out, and a recipe may read how high the walk is above the road from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
+| **Objects**<br>`objects`{#wallgates-objects} | Objects that stand in place of the generated gates, with the way through them in the middle. Their front faces out, and a procedural object may read how high the walk is above the road from its param rampart. | List. Each entry: [objects to choose from](#layoutpiece) | Empty |
 
 ## Moat {#wallmoat}
 
@@ -585,7 +585,7 @@ Used by [Compound: Ground](#compoundlayout-ground), [Site: Ground](#sitelayout-g
 | `FOLLOW` | Leaves the land as it is and gives every object its own small level patch. |
 | `SMOOTH` | Evens out bumps and dips, and still follows the slope. |
 | `LEVEL` | Cuts and fills the whole site to one height. |
-| `KEEP` | Leaves the land and its plants as they are and sets the objects into it, into water too. What is empty in an object stays land; cave air in an object and what a recipe clears dig the land out, so rooms and shafts stay open. Height, `maxSlope`, biome and caves are judged only where an object stands in the ground, so the rest of it may reach over cliffs, rivers and other biomes. Use it for single huge things, such as a colossus of rock, whose foot goes deep enough into the ground for the slope. It takes no path, floor, fence or doors, and only a site can have it. |
+| `KEEP` | Leaves the land and its plants as they are and sets the objects into it, into water too. What is empty in an object stays land; cave air in an object and what a procedural object clears dig the land out, so rooms and shafts stay open. Height, `maxSlope`, biome and caves are judged only where an object stands in the ground, so the rest of it may reach over cliffs, rivers and other biomes. Use it for single huge things, such as a colossus of rock, whose foot goes deep enough into the ground for the slope. It takes no path, floor, fence or doors, and only a site can have it. |
 
 ### Site, Pattern {#values-sitepattern}
 

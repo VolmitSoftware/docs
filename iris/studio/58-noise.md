@@ -2,15 +2,15 @@
 title: "Iris Studio: Terrain shapes"
 description: "Shape hills, ridges, cliffs and plains with the noise editor: styles, layers, every setting and terrain bands"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, noise, generator, terrain"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A terrain shape is a recipe for the form of the ground. The noise editor is where you write it, and where you see what every number does before you look at the finished land. The Iris pages and the files of a pack call a terrain shape a [generator](/iris/studio/01-concepts#generator).
+A terrain shape is the form of the ground: how wide its hills are, how steep, and what lies between them. The noise editor is where you set it, and where you see what every number does before you look at the finished land. The Iris pages and the files of a pack call a terrain shape a [generator](/iris/studio/01-concepts#generator).
 
-Open **Pack → Terrain shapes**, click one and then the tab **Design**. If you know a shape by its look and not by its name, find it in the [Noise atlas](/iris/studio/68-noise-atlas) (`N`) and click **Edit in Pack**.
+Click **Terrain shapes** in the tree. Its list unfolds, and a picture of every terrain shape of your pack stands beside it. Click a name or a picture. The terrain shape opens on the tab **Design**, which is the noise editor.
 
 ## What noise is
 
@@ -20,14 +20,14 @@ Noise is such a picture, painted by a formula. It looks random, and still neighb
 
 Now lift the light dots and leave the dark ones down. The gray picture turns into hills:
 
-| The numbers | The same numbers as height | The same recipe as land |
+| The numbers | The same numbers as height | The same numbers as land |
 |---|---|---|
 | ![Soft gray noise with light and dark areas](https://media.volmitsoftware.com/iris-assets/studio/generators/mix-big.webp) | ![The noise drawn as a relief with yellow hills and blue hollows](https://media.volmitsoftware.com/iris-assets/studio/generators/relief-hills.webp) | ![Green hills with small lakes between them](https://media.volmitsoftware.com/iris-assets/studio/generators/land-hills.webp) |
 
 Three things decide what your land looks like:
 
 1. **The pattern**: round hills, veins, cells, waves. This is the *style*.
-2. **The recipe**: how large the pattern is, how sharp, and what it is mixed with. This is the *terrain shape*.
+2. **The settings**: how large the pattern is, how sharp, and what it is mixed with. This is the *terrain shape*.
 3. **The height**: how many blocks lie between black and white. You set this for each biome, in its [terrain band](#put-it-into-the-world).
 
 <div class="studio-demo">
@@ -35,7 +35,7 @@ Three things decide what your land looks like:
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-look-editor.webm" aria-label="Opening a terrain shape, reading a light and a dark value and turning the picture into a relief" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Terrain shapes** and click one. Click **Design**.
+1. Click **Terrain shapes** in the tree, then the name of one.
 2. Click **Grayscale**. You see the plain numbers: black is 0, white is 1.
 3. Click a light place in the picture. The line below the picture shows its position and its value.
 4. Click a dark place. The value is smaller.
@@ -49,19 +49,27 @@ Three things decide what your land looks like:
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Every terrain shape of your pack. Click one to open it |
+| 1 | The list | The terrain shapes of your pack, below their row in the tree. Click one to open it |
 | 2 | **Terrain**, **Signed**, **Grayscale** | The colors of the picture. They change only what you see, never the world |
 | 3 | **2D**, **3D** | A flat picture from above, or a relief you can turn |
 | 4 | **Fit range**, **Measure area**, **Reset view** | Tools for looking. See [Read the picture](#read-the-picture) |
 | 5 | **Create heightmap**, **Save noise image** | Keep the picture as a file. **Pop out Preview** in the header opens it in its own window |
 | 6 | The picture | The noise around the middle of the world |
 | 7 | The values | How often each value appears, the smallest, the largest and the mean value |
-| 8 | **Use in biome** | Turns this noise into land. See [Put it into the world](#put-it-into-the-world) |
+| 8 | **Replace layers** | Five finished mixes to begin with. See [Start from a mix](#start-from-a-mix) |
 | 9 | **Layer**, **Output**, **View** | The settings: one layer, the mix of all layers, and the camera |
 | 10 | **Add layer** | Adds another pattern to the mix |
-| 11 | The tree | The layers of this terrain shape. Click one to edit it |
+| 11 | The layers | Everything that is in the mix. Click one to edit it |
 
-To make a new one, click **New** in the list and type a name. A [style from the Noise atlas](/iris/studio/68-noise-atlas#use-what-you-found) or a [noise design](/iris/studio/69-noise-designer) can become a terrain shape too.
+To make a new one, click the plus beside **Terrain shapes**. Type a name, choose what it starts with and click **Create**.
+
+| **Start with** | What you get |
+|---|---|
+| **Starter settings** | One layer of `SIMPLEX`: even, round hills |
+| **Blank** | No layer at all. The land is level until you click **Add layer** |
+| **Continents**, **Ridges**, **Valleys**, **Dunes**, **Eroded cliffs** | One of the [five mixes](#start-from-a-mix) |
+
+A [style from the noise atlas](/iris/studio/68-noise-atlas#use-what-you-found) or a [noise design](/iris/studio/69-noise-designer) can become a terrain shape too.
 
 ## Read the picture
 
@@ -83,7 +91,7 @@ Below the picture stands a small chart. Each bar counts how often a value appear
 
 The word **Exact** beside the numbers means that the picture shows the exact values. Studio uses the same noise code as Iris, in the browser too. While it still says **Refining…**, a coarse picture stands in. With **Solo** on, the word is **Layer**.
 
-Two things have no picture in the browser: a noise design that asks for something from the running world, such as the height of the land, and a layer that reads an [image map](/iris/studio/59-image-maps). With a [connected desktop app](/iris/studio/73-desktop-app) the button **Sample with Iris** asks Iris for it.
+The browser has no picture of a layer that reads an [image map](/iris/studio/59-image-maps). With a [connected desktop app](/iris/studio/73-desktop-app) the button **Sample with Iris** asks Iris for it. A noise design that asks for something from the running world, such as the height of the land, has no picture in Studio at all. The page says **No preview** and names what is missing. The pack is fine all the same.
 
 ### The View tab
 
@@ -91,7 +99,7 @@ Two things have no picture in the browser: a noise design that asks for somethin
 
 | Name on screen | What it does | Start with | What changes |
 |---|---|---|---|
-| **Preview seed** | The world seed for this picture | 1337 | Another number shows the same recipe in another world. Use it to check that your hills look good everywhere and not only here |
+| **Preview seed** | The world seed for this picture | 1337 | Another number shows the same terrain shape in another world. **Next sample** beside it picks a number for you. Use it to check that your hills look good everywhere and not only here |
 | **Center X**, **Center Z** | The block in the middle of the picture | 0, 0 | Moves the picture |
 | **Span in blocks** | The width of the picture | 512, from 4 to 65536 | Large values show whole continents, small values show single steps |
 | **3D height** | How tall the relief is drawn | 1, from 0.01 to 1.08 | Only the drawing. The height in the world comes from the biome |
@@ -113,7 +121,7 @@ The style is the pattern a layer starts with. There are 67 of them in seven fami
 4. Type `2` in **Style zoom** and press `Enter`. The veins are twice as far apart.
 5. Click **Undo** at the top right to go back.
 
-The [Noise atlas](/iris/studio/68-noise-atlas) shows all styles beside each other and lets you try them. The list on the Iris side, with a hint for each style, is in [Noise Atlas](/iris/45-noise-atlas).
+The [noise atlas](/iris/studio/68-noise-atlas) shows all styles beside each other and lets you try them. The list on the Iris side, with a hint for each style, is in [Noise Atlas](/iris/45-noise-atlas).
 
 ### Smooth land
 
@@ -184,7 +192,7 @@ These make land that looks designed, for example an alien planet or a desert.
 
 ## Start from a mix
 
-Under **Replace layers** stand five finished recipes. Each one replaces all layers of the open terrain shape. Click one, look, and change it from there. **Undo** brings your own layers back.
+Under **Replace layers** stand five finished mixes. Each one replaces all layers of the open terrain shape. Click one, look, and change it from there. **Undo** brings your own layers back. A new terrain shape can begin with the same five.
 
 <div class="studio-demo">
 <p><strong>Try the five templates</strong></p>
@@ -198,7 +206,7 @@ Under **Replace layers** stand five finished recipes. Each one replaces all laye
 
 ## Mix several layers
 
-A terrain shape can hold as many layers as you like. A common recipe has one large layer for the hills and one small, faint layer for the bumps on them.
+A terrain shape can hold as many layers as you like. A common mix has one large layer for the hills and one small, faint layer for the bumps on them.
 
 <div class="studio-demo">
 <p><strong>Put small bumps on wide hills</strong></p>
@@ -217,13 +225,13 @@ A terrain shape can hold as many layers as you like. A common recipe has one lar
 
 For fine detail an **Opacity** from 0.1 to 0.25 is a good start.
 
-The tree shows the layers from top to bottom. The buttons next to it work on the selected layer:
+The **Layer** tab lists the layers from top to bottom. The buttons around the list work on the selected layer:
 
 | Name on screen | What it does |
 |---|---|
 | **Add layer** | Adds a pattern to the mix |
 | **Add fracture** | Adds a layer *below* the selected one that shifts its picture. The shift is at most half a block, so you rarely see it. To bend a pattern use [style warp](#bend-a-pattern) |
-| **Move branch…** | Puts the layer, with everything below it, in another place of the tree |
+| **Move branch…** | Puts the layer, with everything below it, in another place of the list |
 | Arrow up, arrow down | Changes the order. The order of layers does not change the result, only the list |
 | **Duplicate noise** | Copies the layer. Give the copy another **Seed**, or it paints the same picture |
 | **Remove noise** | Deletes the layer |
@@ -244,7 +252,7 @@ With **Multiply** the result gets darker with every layer, because two numbers b
 
 ## Layer settings
 
-Click a layer in the tree to see these. All of them belong to the selected layer only.
+Click a layer in the list to see these. All of them belong to the selected layer only.
 
 | | |
 |---|---|
@@ -463,38 +471,40 @@ These settings lay a net of cells over the land and lower the inside of each cel
 
 ## Put it into the world
 
-A terrain shape is only a recipe. It becomes land when a [biome](/iris/studio/01-concepts#biome) uses it. The biome says how many blocks lie between black and white, and this range is called a *terrain band*.
+A terrain shape becomes land when a [biome](/iris/studio/01-concepts#biome) uses it. The biome says how many blocks lie between black and white, and this range is called a *terrain band*.
 
 <div class="studio-demo">
 <p><strong>Give a biome its hills</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-terrain-editor.webm" aria-label="Linking a terrain shape to a biome with a terrain band from minus 6 to 70 and looking at the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/noise-terrain-editor.webm" aria-label="Opening a flat biome, adding a terrain shape with a band from minus 6 to 70 and turning the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open your terrain shape on the tab **Design** and click **Use in biome**.
-2. Choose the biome.
-3. Type `-6` in **Minimum offset**. This is the lowest ground.
-4. Type `70` in **Maximum offset**. This is the highest ground.
-5. Read the line below. It follows while you type and tells you the finished heights, here `Y 57 to 133 at sea level 63`.
-6. Click **Add terrain band**.
-7. Open **Views → 3D world** to see the land.
+1. Click **Biomes** in the tree, then the biome. It opens on **Design → Geography**, with its land in 3D.
+2. Click **Add terrain shape** below **Terrain offsets** and choose your terrain shape.
+3. Type `-6` in **Min** and press `Enter`. This is the lowest ground.
+4. Type `70` in **Max** and press `Enter`. This is the highest ground.
+5. Read the line below. It tells you the finished heights, here `Y 57 to 133 at sea level 63`.
+6. Hold the right mouse button and drag to turn the land.
 
 | Name on screen | What it does | Start with and limits | What changes |
 |---|---|---|---|
-| **Minimum offset** | The height of black, in blocks above or below sea level | 4, from -2032 to 2032 | Below 0 the lowest ground is under water |
-| **Maximum offset** | The height of white | 42, from -2032 to 2032 | Raises the peaks. The distance to the minimum decides how steep the land is. With the same number in both the land is level |
+| **Terrain shape** | The pattern of this band. The button behind it opens the terrain shape | | Another shape with the same heights |
+| **Min** | The height of black, in blocks above or below sea level | 2, from -2032 to 2032 | Below 0 the lowest ground is under water |
+| **Max** | The height of white | 8, from -2032 to 2032 | Raises the peaks. The distance to the minimum decides how steep the land is. With the same number in both the land is level |
+
+A new band goes only from 2 to 8, so the land looks almost flat until you raise **Max**.
 
 | 4 to 16 | 4 to 54 | 4 to 150 | -50 to 40 |
 |---|---|---|---|
 | ![Almost flat land](https://media.volmitsoftware.com/iris-assets/studio/generators/land-low.webp) | ![Hills](https://media.volmitsoftware.com/iris-assets/studio/generators/land-mid.webp) | ![High steep mountains](https://media.volmitsoftware.com/iris-assets/studio/generators/land-high.webp) | ![Islands in a sea](https://media.volmitsoftware.com/iris-assets/studio/generators/land-sea.webp) |
 | Plains | Hills | Mountains | Islands and bays |
 
-If the biome already uses the terrain shape, the button is called **Update terrain band**. **Open biome** takes you to the biome. On its tab **Design → Geography** you find the same band under [Terrain offsets](/iris/studio/52-geography#a-biome).
+The page of the biome shows this biome alone. Click **3D world** in the tree, or press `5`, to see it among its neighbors. [Geography](/iris/studio/52-geography#a-biome) explains the other settings of a biome.
 
 In Minecraft, land that is already made keeps its blocks. Look at a part of the world where nobody has been, or make a fresh world.
 
-**Used by** under the picture shows up to twelve places that use this terrain shape, each with the setting that does it. Click a line to go to that setting. A terrain shape can serve many biomes, and each biome has its own band. Changing the terrain shape changes all of them.
+The tab [**Uses**](/iris/studio/64-pack-references) of a terrain shape names every biome that uses it. Click a line to go to that setting. A terrain shape can serve many biomes, and each biome has its own band. Changing the terrain shape changes all of them.
 
-A biome can use more than one terrain shape. Their heights add up: two bands of 4 to 40 make land from 8 to 80.
+A biome can use more than one terrain shape. Click **Add terrain shape** again for the next one. Their heights add up: two bands of 4 to 40 make land from 8 to 80. To take one away, open **Settings** and remove it from the list `generators`.
 
 ### What else uses noise
 

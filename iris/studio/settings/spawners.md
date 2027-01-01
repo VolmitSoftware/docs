@@ -2,15 +2,15 @@
 title: "Settings: Spawners"
 description: "Where, when and how often mobs appear"
 published: true
-date: 2026-12-25T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, spawners"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A spawner lists mobs and says when they appear, how many of them, and in which weather. Biomes, regions, dimensions and markers name the spawners that work there. Studio calls it a [spawn group](/iris/studio/61-entities-loot). You find it under **Pack → Spawns**.
+A spawner lists mobs and says when they appear, how many of them, and in which weather. Biomes, regions, dimensions and markers name the spawners that work there. Studio calls it a [spawn group](/iris/studio/61-entities-loot). You find it under **Spawns**.
 
-Studio edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Entities and spawners](/iris/23b-entities-spawners).
 
 ## Example {#example}
 

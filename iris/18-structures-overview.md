@@ -17,7 +17,7 @@ Iris can place three kinds of builds: objects for single builds, Iris structures
 
 ## Objects
 
-An object is one `.iob` file, or one [recipe](/iris/17-procedural-objects) that Iris builds objects from. An entry in the `objects[]` list of a biome or region places it. Iris rolls a chance per chunk, then tries that many places at random. Objects have the most tools for fitting terrain: stilts, terrain that rises to meet the build, painted ground, cave floors and ceilings, snow, block replacement, loot and entity markers.
+An object is one `.iob` file, or one [procedural object](/iris/17-procedural-objects) that Iris builds objects from. An entry in the `objects[]` list of a biome or region places it. Iris rolls a chance per chunk, then tries that many places at random. Objects have the most tools for fitting terrain: stilts, terrain that rises to meet the build, painted ground, cave floors and ceilings, snow, block replacement, loot and entity markers.
 
 Use an object when the build stays the same and you mostly care about where it stands and how it sits.
 
@@ -43,7 +43,7 @@ Objects belong to biomes and regions. A dimension has no `objects[]`.
 
 ## Iris structures
 
-An Iris structure is a file in `structures/` with a `layout`. The layout describes a town, a walled compound, a site of arranged objects, a dungeon or an assembly. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. An assembly joins saved halls, stairs and rooms at their [doors](/iris/21c-generated-structures#object-doors), above or under the ground. The buildings are saved objects or [recipes](/iris/17c-procedural-buildings). The built-in Overworld and Underworld use layouts for all their towns, castles and dungeons, listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
+An Iris structure is a file in `structures/` with a `layout`. The layout describes a town, a walled compound, a site of arranged objects, a dungeon or an assembly. Iris finds level ground, lays roads and walls, and places your buildings on plots. For a dungeon it digs rooms and corridors into the rock. An assembly joins saved halls, stairs and rooms at their [doors](/iris/21c-generated-structures#object-doors), above or under the ground. The buildings are saved objects or [procedural objects](/iris/17c-procedural-buildings). The built-in Overworld and Underworld use layouts for all their towns, castles and dungeons, listed in [46 - Built-In Pack Structures](/iris/46-overworld-structures).
 
 ```json
 {
@@ -106,7 +106,7 @@ This dimension turns vanilla villages off and places plains villages on a grid o
 | Scatter trees, rocks, ruins or clutter across a biome | Object and `objects[]` | [20 - Object Placement](/iris/20-object-placement) |
 | Put pack loot in the chests of an object | Placement `loot` or `vanillaLoot` | [20 - Object Placement](/iris/20-object-placement) |
 | Spawn mobs from a placed build | Placement `markers[]` and a `markers/` file | [20 - Object Placement](/iris/20-object-placement) |
-| Trees, rocks and houses that differ without building each one | Recipe in `procedural/` | [17 - Procedural Objects](/iris/17-procedural-objects) |
+| Trees, rocks and houses that differ without building each one | Procedural object in `procedural/` | [17 - Procedural Objects](/iris/17-procedural-objects) |
 | Town, fort, castle, graveyard, stone circle, crypt or mine | Structure with a `layout` | [21c - Generated Structures](/iris/21c-generated-structures) |
 | Halls and rooms built by hand, joined differently at every site | Doors in `doors/` and an `assembly` layout | [21c - Generated Structures](/iris/21c-generated-structures#assemblies) |
 | A vanilla structure sits badly in Iris terrain | `importedStructures.adjustments` | [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks#adjust-a-structure) |

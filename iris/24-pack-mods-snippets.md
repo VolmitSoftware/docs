@@ -195,11 +195,11 @@ Each value is the folder name under `snippet/` and the required prefix for refer
 | `procedural-drawing` | Building or piece drawn by hand, see [17c - Procedural Buildings](/iris/17c-procedural-buildings#draw-a-building-by-hand) |
 | `procedural-fixture` | Block with loot, a spawner, a sign or a marker, see [17 - Procedural Objects](/iris/17-procedural-objects) |
 | `procedural-furniture` | Piece of furniture, see [17c - Procedural Buildings](/iris/17c-procedural-buildings) |
-| `procedural-material` | Material of a recipe |
+| `procedural-material` | Material of a procedural object |
 | `procedural-objects` | Procedural objects of a biome or region |
-| `procedural-part` | Part of a recipe |
+| `procedural-part` | Part of a procedural object |
 | `procedural-room` | Kind of room in a building |
-| `procedural-theme` | Theme of a recipe or a generated structure |
+| `procedural-theme` | Theme of a procedural object or a generated structure |
 | `range` | Range |
 | `rate` | Rate |
 | `shaped-style` | Shaped generator style |

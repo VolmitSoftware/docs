@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Look at a town, a castle or a dungeon, go through its plan step by step, and choose where in the world it may stand"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, structures, villages, dungeons, placement"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -10,28 +10,26 @@ dateCreated: 2026-12-24T00:00:00.000Z
 
 A structure is a place that Iris puts together from several buildings or rooms: a village with its roads, a castle inside its wall, a crypt under the ground. Its file holds rules, and Iris makes a plan from them for every spot in the world. This page shows how to look at such a plan and how to set where structures stand. [Generated structures](/iris/studio/63b-generated-structures) shows how to make one and change it, and [Your own pieces](/iris/studio/63c-own-pieces) how to build its rooms by hand.
 
-Studio has two places for structures:
-
-| Place | What you do there |
-|---|---|
-| **Views → Structures**, key `J` | Look at a structure, and see on a map where it may stand. A click changes nothing |
-| **Pack → Castles**, **Dungeons**, **Towns** and **Structures**, tab **Design** | The same two pictures with the settings beside them. **Edit in Pack**, or `E`, leads there from the view |
-
-Both have the tabs **Structure** and **Placement**.
+The tree on the left has four lists for them under **Builds**: **Towns**, **Castles**, **Dungeons** and **Structures**. The key `J` opens **Structures**. The tab **Design** of a structure has its picture, and beside it the tabs **Structure** and **Placement** with the settings.
 
 ## Look at a structure
 
-![Views, Structures with a hamlet and five numbered places](https://media.volmitsoftware.com/iris-assets/studio/structures/view.webp)
+![The page of a hamlet with eight numbered places](https://media.volmitsoftware.com/iris-assets/studio/structures/view.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The list | Every castle, dungeon, town and other structure of the pack. Its picture has the theme, the wear and the wall of the structure. Click one to look at it |
-| 2 | **Structure**, **Placement** | The buildings, or the map with the places |
-| 3 | **Decay** | Shows everything older. This changes only the picture. **Reset decay** goes back to the value in the file |
-| 4 | A picture | One building of the structure. Click it to open its file. **Missing** in place of a picture means that the pack does not have this file |
-| 5 | **Edit in Pack** | Opens the structure with its settings |
+| 1 | The list | The towns of the pack. The picture beside a name has the theme, the wear and the wall of the structure. Click one to open it |
+| 2 | **Structure**, **Placement** | The settings of the structure, or [the map with its places](#where-it-may-stand) |
+| 3 | **Assembly seed** | The number that decides which buildings you see. The plus, **Next seed**, tries the next one |
+| 4 | **Decay** | Shows everything older. This changes only the picture. **Reset decay** goes back to the value in the file |
+| 5 | **Footprint**, **Textured model**, **Cutaway** | The plan from above, the blocks, and the blocks without their upper half |
+| 6 | The picture | Hold the right mouse button and drag to turn it |
+| 7 | The timeline | The buildings one after another. **Start** goes to the first one, **Final layout** shows all |
+| 8 | The building of this step | Click it to open its file |
 
-In the browser Studio draws each building on its own, with the theme and the wear of the structure, and the walls, rooms and corridors that Iris builds for the structure. An [assembly](/iris/studio/63b-generated-structures#assemblies) also has a picture of its pieces joined together. **Sketch** and the number of objects above the pictures tell you that you see this. For the whole place with its roads and its ground you need the [desktop app](/iris/studio/73-desktop-app), or a [browser linked to it](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). There Iris makes the plan, as it does in the world.
+Below that, **Objects** has a picture of every building. Click one to open it. **Missing** in place of a picture means that the pack does not have this file. The walls, rooms and corridors that Iris builds itself are under **Built by the layout**.
+
+In the browser Studio puts the buildings side by side, with the theme and the wear of the structure. The pieces of an [assembly](/iris/studio/63b-generated-structures#assemblies) are joined together. A dungeon has only pictures of its rooms. **Sketch** and the number of objects above the picture tell you that you see this. For the whole place with its roads and its ground you need the [desktop app](/iris/studio/73-desktop-app), or a [browser linked to it](/iris/studio/73-desktop-app#share-the-preview-with-the-browser). There Iris makes the plan, as it does in the world.
 
 ## Go through the plan
 
@@ -40,7 +38,7 @@ In the browser Studio draws each building on its own, with the theme and the wea
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/plan-editor.webm" aria-label="Opening a hamlet in the desktop app, switching to the footprint, going through the plan step by step, trying another seed, looking into a crypt and seeing vaults on several levels from the side" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. In the desktop app, press `J` and click a structure in the list. Iris plans it on level ground, and the picture shows it in blocks. Hold the right mouse button and drag to turn it.
+1. In the desktop app, open a structure in the tree. Iris plans it on level ground, and the picture shows it in blocks. Hold the right mouse button and drag to turn it.
 2. Click **Footprint** to see it from above, or **Side** to see it from the south.
 3. Click **Start**. Only the first building is there. Click **Next** a few times, and each click adds the next one.
 4. Click **Final layout** to see everything again.
@@ -68,7 +66,7 @@ The line below the buttons names the building of the present step. Click it to o
 
 Where pieces lie above one another, every further click takes the next one below.
 
-**Save structure image**, the small arrow at the top of **Footprint** and **Side**, saves the plan you see as a PNG file.
+With **Footprint** and **Side**, **Save structure image**, the arrow beside **Assembly seed**, saves the plan you see as a PNG file.
 
 ### Look into a dungeon
 
@@ -119,7 +117,7 @@ Hills, water and trees are not part of this plan. In the world Iris arranges the
 
 ## Where it may stand
 
-A structure appears in the world when a dimension, a region or a biome places it. The tab **Placement** shows the map of these places, and in **Pack** also their settings. [Place it in the world](/iris/studio/63b-generated-structures#place-it-in-the-world) adds the first one.
+A structure appears in the world when a dimension, a region or a biome places it. The tab **Placement** shows the map of these places and their settings. [Place it in the world](/iris/studio/63b-generated-structures#place-it-in-the-world) adds the first one.
 
 ![The Placement tab of a structure with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/structures/placement.webp)
 
@@ -159,4 +157,4 @@ Keep the spacing well above twice the **Radius in chunks** of the structure. Whe
 
 A change applies to land that does not exist yet. [Natural placement](/iris/18-structures-overview#natural-placement) has the rules behind these settings, and [Placing structures](/iris/studio/settings/structure-placement) lists the ones without a field here, such as supports below a structure.
 
-Villages, strongholds and other structures of Minecraft are not in this view. [Native structures](/iris/22-native-structures-datapacks) shows how to place them, move them or leave them out. An eye of ender or a map can lead to a structure of your pack instead: click **Stands in for** at the end of its **Structure** tab.
+Villages, strongholds and other structures of Minecraft are not in these lists. [Native structures](/iris/22-native-structures-datapacks) shows how to place them, move them or leave them out. An eye of ender or a map can lead to a structure of your pack instead: click **Stands in for** at the end of its **Structure** tab.

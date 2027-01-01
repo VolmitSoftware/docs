@@ -7,11 +7,11 @@ tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
-In this guide you build a timber house, starting with four bare walls. At the end, one recipe gives you twelve different houses with furnished rooms, in three kinds of wood and stone, and the same houses as ruins.
+In this guide you build a timber house, starting with four bare walls. At the end, one procedural object gives you twelve different houses with furnished rooms, in three kinds of wood and stone, and the same houses as ruins.
 
-![Three crooked houses from one recipe: a white timber house, a brick house with a slate roof and a wooden house with a copper roof](https://media.volmitsoftware.com/iris-assets/procedural/guide/04-houses.webp)
+![Three crooked houses from one procedural object: a white timber house, a brick house with a slate roof and a wooden house with a copper roof](https://media.volmitsoftware.com/iris-assets/procedural/guide/04-houses.webp)
 
-You need to know what a role, a range and a variant are. [Your First Recipe](/iris/procedural/01-first-recipe) explains them.
+You need to know what a role, a range and a variant are. [Your First Procedural Object](/iris/procedural/01-first-object) explains them.
 
 ## Put up four walls
 
@@ -467,7 +467,7 @@ And a wooden one with a roof of old copper, `snippet/procedural-theme/looks/pine
 }
 ```
 
-In the recipe, the themes take the place of the long list. A recipe must have one material of its own, so `wall` stays.
+In the object, the themes take the place of the long list. A procedural object must have one material of its own, so `wall` stays.
 
 ```json
 {
@@ -486,7 +486,7 @@ Every house draws one of the three. A village can choose for all of its houses a
 
 ## Let it fall into ruin
 
-Add `wear` at the end of the recipe, below `parts`.
+Add `wear` at the end of the object, below `parts`.
 
 ```json
 {
@@ -606,9 +606,9 @@ The more a house leans, the more it needs around it. For its size, start with a 
 
 ## In Iris Studio
 
-1. Open **Pack**, click **New**, the plus beside the search, and choose **Recipe**. Under **Start with**, choose **Cottage** for a finished house, or **Required fields only** and then a part of the kind **Building** to start with bare walls.
-2. Click the building in the **Hierarchy**. All the fields above stand on the right, and the small pictures below show the variants after every change. The pencil beside **Storeys** turns the number into a range.
-3. The plus beside **Rooms** adds a room. The two arrows beside it make it a file of its own, under **Snippet**.
+1. Click the plus beside **Objects**. Under **Start with**, choose **Cottage** for a finished house. To start with bare walls, leave it on **Blank** and add a part of the kind **Building**.
+2. Click the building in the list **Parts**. All the fields above stand on the right, and the small pictures below show the variants after every change. The pencil beside **Storeys** turns the number into a range.
+3. The plus beside **Rooms** adds a room. The two arrows beside it make it a file of its own, under **Shared setting**.
 4. The **Themes** tab has **Add theme**, and each theme has its **Materials**.
 
 The sketch in the browser leaves out rooms and furniture. The [desktop app](/iris/studio/73-desktop-app) builds the real house, and its slider **Object layer** takes the upper floors off. [Make a house](/iris/studio/63b-generated-structures#make-a-house) shows all of it in pictures.

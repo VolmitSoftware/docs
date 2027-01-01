@@ -79,7 +79,7 @@ Use `/iris`, `/ir`, or `/irs`. Most commands require `iris.all`; survival tree f
 | Image-map encodings | Grayscale and RGB heights, color legends, tolerance, alpha, and mask composition | [38 - Image Map Encodings](/iris/38-image-map-encodings) |
 | Image-map reference | Complete JSON, axes, transforms, sampling, and `worldBoundary` | [43 - Image Map Configuration & Coordinates](/iris/43-image-map-config-coordinates) |
 | Surfaces | Decorators, deposits, palettes | [16 - Surfaces, Decorators & Deposits](/iris/16-surfaces-decorators-deposits) |
-| Procedural objects | Recipes for rocks, mushrooms, coral, crystals, ruins and other objects built from parts | [17 - Procedural Objects](/iris/17-procedural-objects) |
+| Procedural objects | Rocks, mushrooms, coral, crystals, ruins and other objects built from parts | [17 - Procedural Objects](/iris/17-procedural-objects) |
 | Procedural trees | Crowns, roots, leaf decay, tree felling, saplings | [17b - Procedural Trees](/iris/17b-procedural-trees) |
 | Procedural buildings | Houses and towers with rooms, furniture, themes and decay | [17c - Procedural Buildings](/iris/17c-procedural-buildings) |
 | Structures overview | Objects, Iris structures and native structures | [18 - Structures Overview](/iris/18-structures-overview) |

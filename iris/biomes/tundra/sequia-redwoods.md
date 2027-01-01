@@ -90,9 +90,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks, except where a row names the pack.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `tundra/sequia-redwoods` | Trees | `procedural/trees/tundra/giant-sequoia`, `procedural/trees/tundra/young-sequoia`, `procedural/trees/tundra/broken-sequoia` |
 |  | Undergrowth, Overworld | `procedural/undergrowth/tundra/bracken`, `procedural/undergrowth/tundra/hollow-redwood` |

@@ -149,7 +149,7 @@ World pack snapshots retain these values. Editing the authoring pack does not ch
 
 ## Environment and dimension-type options
 
-`environment` picks the vanilla dimension template Iris starts from; `dimensionOptions` overrides individual attributes of it. Together they control sky, fog, ambient light, portal scale, whether beds work, whether raids can start, and the rest of the dimension-type surface. **They do not change terrain.** Recipes are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
+`environment` picks the vanilla dimension template Iris starts from; `dimensionOptions` overrides individual attributes of it. Together they control sky, fog, ambient light, portal scale, whether beds work, whether raids can start, and the rest of the dimension-type surface. **They do not change terrain.** Examples are in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough).
 
 ```json
 {
@@ -423,8 +423,8 @@ These fields control decoration, terrain smoothing and object placement. All of 
 | `postProcessingWalls` | boolean | `true` | Lets the post pass paint wall blocks against exposed faces |
 | `requireObjectSurfaceSupport` | boolean | `true` | Refuses to place surface objects and trees that would hang over a carved opening. If you turn it off, floating buildings appear above caves. The per-placement flag can only opt out further. It never overrides this on |
 | `objectSurfaceSupportBuffer` | int | `2` | Minimum solid blocks required beneath a surface placement, 0 to 16. The effective value is the larger of this and the placement own buffer. Raising it hardens every placement in the dimension at once |
-| `preventLeafDecay` | boolean | `false` | Marks the leaves of saved objects persistent, so they never decay when the supporting log is removed. Turn it on for packs whose saved trees have unusual leaf-to-log distances. Recipes use their own `leafDecay` |
-| `treeSettings` | `IrisTreeSettings` | disabled default | Overrides vanilla sapling growth with pack objects. Off until `enabled` is true. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). Fields in [17b - Procedural Trees](/iris/17b-procedural-trees) |
+| `preventLeafDecay` | boolean | `false` | Marks the leaves of saved objects persistent, so they never decay when the supporting log is removed. Turn it on for packs whose saved trees have unusual leaf-to-log distances. Procedural objects use their own `leafDecay` |
+| `treeSettings` | `IrisTreeSettings` | disabled default | Overrides vanilla sapling growth with pack objects. Off until `enabled` is true. Example in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough). Fields in [17b - Procedural Trees](/iris/17b-procedural-trees) |
 
 ## Default object scale
 
@@ -536,8 +536,8 @@ Dimension-level `structures` entries are Iris placements considered everywhere i
 | Field | Type | Default | What it does and when to change it |
 |-------|------|---------|------------------------------------|
 | `structures` | `IrisStructurePlacement[]` | empty | Iris structure placements at dimension scope. Use this for content that must exist regardless of biome, such as one castle type for the whole world or a native structure at a height you choose |
-| `importedStructures` | `IrisImportedStructureControl` | default | Allow/deny and Y-adjustment rules for every registered native structure. Every registered structure generates by default. Deny families with `disabled`, one complete key with `disabledExact`. `frequencyOverrides` changes how often a structure set appears. `adjustments` can shift, band, encase, or stilt a structure into Iris terrain. Recipes in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
-| `importedFeatures` | `IrisImportedFeatureControl` | mods only | Which ores, trees, plants, springs, geodes and snow layers of Minecraft, mods and datapacks generate on Iris terrain. Those of mods and datapacks do unless `mods` is false. Those of Minecraft do when `enabled` is true, in the `steps` you choose. Filter both by `disabled` families, `disabledExact` keys and per-biome `biomeRules`. Carvers are never imported. Recipe in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
+| `importedStructures` | `IrisImportedStructureControl` | default | Allow/deny and Y-adjustment rules for every registered native structure. Every registered structure generates by default. Deny families with `disabled`, one complete key with `disabledExact`. `frequencyOverrides` changes how often a structure set appears. `adjustments` can shift, band, encase, or stilt a structure into Iris terrain. Examples in [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) |
+| `importedFeatures` | `IrisImportedFeatureControl` | mods only | Which ores, trees, plants, springs, geodes and snow layers of Minecraft, mods and datapacks generate on Iris terrain. Those of mods and datapacks do unless `mods` is false. Those of Minecraft do when `enabled` is true, in the `steps` you choose. Filter both by `disabled` families, `disabledExact` keys and per-biome `biomeRules`. Carvers are never imported. Example in [35 - Vanilla Passthrough](/iris/35-vanilla-passthrough) |
 
 The fields of a placement are in [18 - Structures Overview](/iris/18-structures-overview#natural-placement). [22 - Native Structures & Datapacks](/iris/22-native-structures-datapacks) covers vanilla and datapack structures.
 
@@ -561,7 +561,7 @@ If the referenced key cannot be loaded, Iris warns and skips upper terrain. It d
 | `upperDimension` | string | `"none"` | Load key of the dimension whose terrain becomes the ceiling. Self-reference is allowed and produces a mirrored world |
 | `upperDimensionGap` | int | `32` | Minimum vertical distance between the lower and upper solid surfaces, 0 to 256. A distance of 32 leaves 31 air blocks. Clipping into a `terrain3D` opening can move the upper face farther away |
 | `upperDimensionCarving` | boolean | `false` | Lets cave carving cut through the ceiling terrain. When false, the cave carver leaves upper terrain unchanged; intrinsic biome `terrain3D` openings remain |
-| `upperDimensionObjects` | boolean | `false` | Lets the surface objects and recipes of the biomes and regions of the upper dimension place in the upper zone. False protects the ceiling from trees and structures |
+| `upperDimensionObjects` | boolean | `false` | Lets the surface objects of the biomes and regions of the upper dimension, procedural ones included, place in the upper zone. False protects the ceiling from trees and structures |
 | `upperObjectsForcePlace` | boolean | `false` | Upper objects ignore slope, underwater, clamp, collision, and carving restrictions. Lower-dimension objects always place first. If you enable this, upper objects can clip through them |
 
 Biome `terrain3D` also shapes the referenced upper terrain: Iris mirrors the solid spans, openings included, into the ceiling space, and each span uses its source height and slope to select surface layers and locked layer patterns.

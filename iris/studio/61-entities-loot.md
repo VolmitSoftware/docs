@@ -2,15 +2,15 @@
 title: "Iris Studio: Creatures and loot"
 description: "Add creatures to your dimension, decide when and where they appear, and choose what they drop and what chests hold"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, entities, spawners, loot, markers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-The group **Life** in **Pack** holds everything that lives in your dimension and everything a player can find there. You use it to make a night guard for one forest, to give him a sword, and to decide what lies in the chest behind him.
+The group **Life** in the tree on the left holds everything that lives in your dimension and everything a player can find there. You use it to make a night guard for one forest, to give him a sword, and to decide what lies in the chest behind him.
 
-It has four lists: **Creatures**, **Spawns**, **Loot** and **Markers**. Each one appears as soon as it has an entry. The tab **Design** of an entry is its editor.
+It has four lists: **Creatures**, **Spawns**, **Loot** and **Markers**. The arrow beside a list opens it, and the plus makes a new entry. The tab **Design** of an entry is its editor.
 
 ## Four things that work together
 
@@ -27,74 +27,74 @@ Iris adds its creatures to the ones Minecraft makes by itself. A biome keeps the
 
 ## Make a group of creatures
 
-**Create spawn group** makes all of them in one step.
+A new spawn group can bring its creature and its loot along, so that you make all of them in one step.
 
 <div class="studio-demo">
 <p><strong>A night guard for one forest</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-group-editor.webm" aria-label="Creating a spawn group from the Night patrol preset with a name, a biome and its own drops" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-group-editor.webm" aria-label="Making a spawn group with Night patrol, a name, a biome and its own drops" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack** and then **New**, the plus beside the search. Click **Spawn group** and then **Spawn templates**. On the tab **Design** of any creature, spawn group, loot table or marker, **Create spawn group** opens the same panel.
-2. Click **Night patrol**. The fields below fill in.
+1. Click the plus beside **Spawns**.
+2. Choose **Night patrol** under **Start with**. The fields below fill in.
 3. Type `Hill guard` in **Name**.
 4. Type `Hill Guard` in **Name tag**.
 5. Click **Spawn in** and choose the biome.
 6. Switch on **Replace vanilla drops** if the creature should drop something else than usual.
-7. Click **Create linked resources**.
+7. Click **Create**.
 
-The spawner opens, already connected to the entity, the loot table and the biome.
+The spawn group opens, already connected to the creature, the loot table and the biome.
 
 | Name on screen | What it does | What changes |
 |---|---|---|
-| **Grazing sheep** | Up to 4 sheep between 6 and 18 o'clock | Presets only fill in the fields. You can change every one of them |
+| **Blank** | An empty spawn group without a creature | The fields from **Creature** down appear with one of the others |
+| **Grazing sheep** | Up to 4 sheep between 6 and 18 o'clock | It fills in the fields, and you can change every one of them. The same goes for the next four |
 | **Woodland foxes** | Up to 2 foxes from 18 to 6 | |
 | **Night patrol** | Up to 2 skeletons from 20 to 5 | |
 | **Cave spiders** | Up to 3 cave spiders underground, at any hour | |
 | **School of fish** | Up to 5 cod in water, at any hour | |
-| **Name** | The name of everything the panel makes | |
+| **Name** | The name of everything you make here | |
 | **Name tag** | The name over the head | Leave it empty for an ordinary animal |
 | **Creature** | The kind of creature | |
 | **Position** | On land, in caves, in water or at the beach | See [Where they appear](#where-they-appear) |
 | **Surface** | The ground the creature needs | See [Surface](#creature) |
-| **Spawn in** | The dimension, region or biome that carries the spawner | A biome keeps the creature in one landscape. The dimension puts it everywhere the position fits |
+| **Spawn in** | The dimension, region or biome that carries the spawn group | A biome keeps the creature in one landscape. The dimension puts it everywhere the position fits |
 | **Initial population** | Places the group once, when a piece of the world is made | Good for herds and villagers. The hours do not count then, and killed creatures do not come back |
 | **Use object marker** | Ties the group to a block in an object | Replaces **Spawn in**. You [mark the block](#put-a-creature-on-a-certain-block) afterwards |
 | **Replace vanilla drops** | Makes a loot table with one item | The **Drop item** appears below |
 
-The colored strip shows the active hours, and the line under it counts the new entries.
+The colored strip shows the active hours, and the line under it counts the new files.
 
 ## Decide when they appear
 
 <div class="studio-demo">
 <p><strong>Hours, light and group size</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-spawner-editor.webm" aria-label="Setting the hours, the light limit, the chunk limit and the group size of a spawner and adding a second creature" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-spawner-editor.webm" aria-label="Setting the hours, the light limit, the chunk limit and the group size and adding a second creature" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Spawns**, choose the group and click **Design**.
+1. Open the arrow beside **Spawns** and click the group.
 2. Click **Night**. The strip shows 18 to 6.
 3. Type `7` in **Light max** and press `Enter`. The guards stay away from torches.
 4. Type `3` in **Chunk limit** and press `Enter`.
 5. Type `3` in **Max** next to the guard and press `Enter`. A group now has up to three.
 6. Click the plus next to **Ongoing spawns** and choose a second creature.
 
-![A spawner with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/spawner.webp)
+![A spawn group with numbered places](https://media.volmitsoftware.com/iris-assets/studio/generators/spawner.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | The list | All spawn groups of the pack |
-| 2 | **Create spawn group** | Makes a complete group |
-| 3 | The hours | Colored hours are active |
-| 4 | **Ongoing spawns** | Creatures that keep coming. The plus adds one |
-| 5 | **Initial population** | Creatures that are placed once, when the land is made |
-| 6 | **Group** | On land, in caves, in water or at the beach |
-| 7 | **Chunk limit** | How many may be in one chunk |
-| 8 | **Day**, **Night**, **Any time** | Fills in the hours |
-| 9 | **Light min**, **Light max** | The light in which they appear |
-| 10 | **Add maximum rate per chunk** | A pause between two groups |
+| 2 | The hours | Colored hours are active |
+| 3 | **Ongoing spawns** | Creatures that keep coming. The plus adds one |
+| 4 | **Initial population** | Creatures that are placed once, when the land is made |
+| 5 | **Group** | On land, in caves, in water or at the beach |
+| 6 | **Chunk limit** | How many may be in one chunk |
+| 7 | **Day**, **Night**, **Any time** | Fills in the hours |
+| 8 | **Light min**, **Light max** | The light in which they appear |
+| 9 | **Add maximum rate per chunk** | A pause between two groups |
 
 ### How Iris picks a creature
 
-About twice a second Iris looks at some of the chunks near players. For each one it collects every spawner of the dimension, the region and the biome, and drops those whose hour, weather, light, rate or limit does not fit. From the rest it picks *one* entry and places its group. Nothing appears while the game rule for mob spawning is off.
+About twice a second Iris looks at some of the chunks near players. For each one it collects every spawn group of the dimension, the region and the biome, and drops those whose hour, weather, light, rate or limit does not fit. From the rest it picks *one* entry and places its group. Nothing appears while the game rule for mob spawning is off.
 
 ### The entries
 
@@ -102,7 +102,7 @@ About twice a second Iris looks at some of the chunks near players. For each one
 |---|---|---|---|
 | **Entity 1**, **Entity 2** … | The creature | | |
 | **Min**, **Max** | The size of a group | 1 and 1, at least 1 | Iris tries that many places. A creature without a suitable place is left out, so a group can be smaller |
-| **Rarity** | How seldom this entry is picked | 1, at least 1 | 1 is the most common. An entry with 5 is picked a fifth as often as one with 1. Entries of all spawners in the area compete with each other |
+| **1 in** | How seldom this entry is picked | 1, at least 1 | 1 is the most common. An entry with 5 is picked a fifth as often as one with 1. Entries of all spawn groups in the area compete with each other |
 
 ### Where they appear
 
@@ -113,7 +113,7 @@ About twice a second Iris looks at some of the chunks near players. For each one
 | `UNDERWATER` | Between the sea floor and the surface | Only in sea biomes |
 | `BEACH` | The same, for shallow water | Only in shore biomes |
 
-A spawner on a region or a biome skips the last column, because you already chose the place.
+A spawn group on a region or a biome skips the last column, because you already chose the place.
 
 ### The gates
 
@@ -128,31 +128,31 @@ A spawner on a region or a biome skips the last column, because you already chos
 
 **Initial population** ignores hours, light, weather and rates. It still needs a suitable place.
 
-### Connect a spawner
+### Connect a spawn group
 
-The end of the page shows **Used by** and **Uses**: what carries this spawner, and which creatures it brings. Click a line to go there. If nothing carries it, Studio says **Not used**. Click **Assign spawner** and choose a dimension, a region or a biome.
+The tab **Uses** shows what carries this spawn group, and which creatures it brings. Click a line to go there. If nothing carries it, its **Design** says **Not used**. Click **Assign spawn group** there and choose a dimension, a region or a biome.
 
 ## Dress and name a creature
 
 <div class="studio-demo">
 <p><strong>Give the guard a sword</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-entity-editor.webm" aria-label="Giving an entity an iron sword with a chance of one in three and making it glow" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-entity-editor.webm" aria-label="Giving a creature an iron sword with a chance of one in three and making it glow" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Creatures**, choose the creature and click **Design**.
+1. Open the arrow beside **Creatures** and click the creature.
 2. Click **Main hand**, type `iron_sword` and click the item.
 3. Type `3` in **1 in** and press `Enter`. One of three guards carries the sword.
 4. Switch on **Glowing**. Players see the outline of the guard through walls.
 
 A switch shows **True** when it is on and **False** when it is off.
 
-![An entity with its equipment and its settings](https://media.volmitsoftware.com/iris-assets/studio/generators/entity.webp)
+![A creature with its equipment and its settings](https://media.volmitsoftware.com/iris-assets/studio/generators/entity.webp)
 
 ### Equipment
 
 **Helmet**, **Chestplate**, **Leggings**, **Boots**, **Main hand** and **Off hand** each take one item. **1 in** is the chance that the slot is filled: 1 is always, 5 is every fifth creature. The cross empties the slot. **Edit Main hand** opens the full settings of the item, for example its enchantments. They are the same as for [an item in a chest](#item-details).
 
-**Drop tables** is the loot the creature leaves when it dies. As soon as one table is there, this creature leaves none of its usual drops. Creatures that Minecraft makes by itself keep theirs. Two creatures that appeared on the same block drop the same items. Different minimum and maximum amounts make up for that.
+**Drop tables** is the loot the creature leaves when it dies. The items of these tables stand below it. As soon as one table is there, this creature leaves none of its usual drops. Creatures that Minecraft makes by itself keep theirs. Two creatures that appeared on the same block drop the same items. Different minimum and maximum amounts make up for that.
 
 ### Creature
 
@@ -206,7 +206,7 @@ A loot table is a list of items and the rules for drawing from it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-loot-editor.webm" aria-label="Adding an emerald with a chance of one in eight and changing the number of picks and attempts" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Loot**, choose the table and click **Design**.
+1. Open the arrow beside **Loot** and click the table. **Sample drops** under **Start with** makes a new one with an item in it.
 2. Click **Add item**, type `emerald` and click it.
 3. Type `8` in **1 in** next to the emerald and press `Enter`.
 4. Type `3` in **Maximum picks** and `16` in **Attempts**, and press `Enter` after each.
@@ -220,15 +220,15 @@ A loot table is a list of items and the rules for drawing from it.
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-chest-editor.webm" aria-label="Rolling the chest of a loot table four times and raising its picks, which puts more into the same chest" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-A chest with 27 slots stands above the list and shows what the table gives. **Roll** shows the next chest.
+A chest with 27 slots stands above the items and shows what the table gives. **Roll** shows the next chest.
 
 The chest follows every edit of the table. It stays the same chest, so you see what the edit changes in it. A chest that gets nothing is marked **Empty**.
 
-Each item of the list says in how many chests it is, for example `37.3% of chests`. Studio counts that in 1,000 chests. An item with `0% of chests` was in none of them, so it is very rare or never drawn.
+Each item says in how many chests it is, for example `37.3% of chests`. Studio counts that in 1,000 chests. An item with `0% of chests` was in none of them, so it is very rare or never drawn.
 
 Every item has its picture. Leather armor and shields have the color from their [details](#item-details). An item that Studio does not know, such as one of a server plugin, has a small white or black box instead. Point at a slot to read the name and the amount.
 
-The tab **Preview** and the small preview next to **Settings** have the same chest. The bar under each item there is as long as its share of chests.
+The small preview next to **Settings** has the same chest. The bar under each item there is as long as its share of chests. **Pop out Preview** puts it into a window of its own, and **Download** beside **Add item** saves the table as a picture.
 
 The chest holds only this table. In a world, several tables can apply to a chest, see [Where the loot goes](#where-the-loot-goes).
 
@@ -278,7 +278,7 @@ The pencil next to an item opens all of its settings.
 |---|---|---|
 | Dimension, region or biome | `loot` | Every chest, barrel, dispenser and similar block that comes with the land there |
 | An object in a biome | `loot` of the [placement](/iris/20-object-placement) | Only the chests of this object |
-| An entity | **Drop tables** | What the creature leaves behind |
+| A creature | **Drop tables** | What it leaves behind |
 | Dimension, region or biome | `blockDrops` | What a broken block gives, for example gravel |
 
 If several places give loot for the same chest, the `mode` of each decides:
@@ -294,23 +294,23 @@ If several places give loot for the same chest, the `mode` of each decides:
 
 ## Put a creature on a certain block
 
-A marker binds a spawner to a block inside an [object](/iris/studio/01-concepts#object). The guards of a shrine then stand in the shrine and not somewhere in the forest.
+A marker ties a spawn group to a block inside an [object](/iris/studio/01-concepts#object). The guards of a shrine then stand in the shrine and not somewhere in the forest.
 
 <div class="studio-demo">
 <p><strong>Mark a block in a shrine</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-marker-editor.webm" aria-label="Choosing an object placement and marking its chiseled stone bricks for a spawner" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/people-marker-editor.webm" aria-label="Choosing an object placement and marking its chiseled stone bricks" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Make a marker, for example with **Create spawn group** and **Use object marker**, and open it.
+1. Make a [spawn group](#make-a-group-of-creatures) and switch on **Use object marker**. The new marker opens. For a spawn group you have already, click the plus beside **Markers** and add it under **Spawn groups**.
 2. Click **Tag placement block**.
 3. Choose the biome or region and the object placement. The object has to be placed there already.
-4. Studio lists the blocks of the object and how many there are. Click the block you want. A block that occurs once is the best choice.
+4. Studio lists the blocks of the object and how many there are. Click the block you want. A block that occurs once is the best choice. **Browse other blocks** opens the list of all blocks.
 
-![A marker with its spawner and its settings](https://media.volmitsoftware.com/iris-assets/studio/generators/marker.webp)
+![A marker with its spawn group and its settings](https://media.volmitsoftware.com/iris-assets/studio/generators/marker.webp)
 
 | Name on screen | What it does | Default and limits | What changes |
 |---|---|---|---|
-| **Spawners** | The spawners of this spot. Iris picks one each time | | |
+| **Spawn groups** | The spawn groups of this spot. Iris picks one each time. Their creatures stand below | | |
 | **Empty above** | Needs two free blocks above the marked block | on | A marker whose space is filled in is removed |
 | **Remove on change** | A player who breaks the block ends the marker | on | Off keeps it working after the block is gone |
 | **Exhaustion chance** | The chance that the marker is used up when it works | 0, from 0 to 1 | 0 brings creatures again and again, 0.25 about four times, 1 only once |

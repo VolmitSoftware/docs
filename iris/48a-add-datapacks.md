@@ -79,7 +79,7 @@ When you change the pack, the studio world reloads it. Another datapack needs an
 
 The app does not read the folder of your server by itself. There are two ways to give it a datapack:
 
-- **From a file.** Open **Pack → Mods and datapacks**, click **Add mod or datapack** and choose the ZIP, or drop it anywhere on Studio.
+- **From a file.** Click **Mods and datapacks** in the tree, then **Add mod or datapack**, and choose the ZIP, or drop it anywhere on Studio.
 - **From your server.** [Pair the server](/iris/studio/70-connect-server) that has the datapack and open its pack. Its datapacks stand under **On the server**. Click **Add** beside the one you want. This way Studio also knows where its biomes lie and what ground they have.
 
 You then choose what your pack takes from it. [Blocks and mods](/iris/studio/57-blocks-mods) shows each step.

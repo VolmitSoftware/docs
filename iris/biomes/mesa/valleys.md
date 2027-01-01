@@ -73,9 +73,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Trees | `procedural/trees/mesa/joshua-tree`, `procedural/trees/mesa/young-joshua-tree` |
 | Undergrowth | `procedural/undergrowth/hot/cactus-garden` |

@@ -116,9 +116,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Fungi | `procedural/fungi/carving/bank-fungi`, `procedural/fungi/carving/small-bank-fungi` |
 | Formations | `procedural/formations/carving/travertine-banks`, `procedural/formations/carving/travertine-pendants` |

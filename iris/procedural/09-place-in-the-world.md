@@ -1,20 +1,20 @@
 ---
 title: "Place It in the World"
-description: "Put recipes and structures into your biomes, set how many there are and where they stand, look at them in the game, and fill them with loot and creatures"
+description: "Put procedural objects and structures into your biomes, set how many there are and where they stand, look at them in the game, and fill them with loot and creatures"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
 
-A recipe or a structure is only a plan until something in your pack places it. This page puts trees and rocks into a biome, spreads a small structure over the land and gives it loot and sheep. It works the same for everything the other guides make.
+A procedural object or a structure is only a plan until something in your pack places it. This page puts trees and rocks into a biome, spreads a small structure over the land and gives it loot and sheep. It works the same for everything the other guides make.
 
 ![A meadow with scattered maples and mossy boulders. In front stands a sheepfold: a ring of cobblestone walls with a roof, hay and a lantern](https://media.volmitsoftware.com/iris-assets/procedural/guide/09-result.webp)
 
 The examples place a maple, a boulder and a sheepfold, whose files are [further down](#the-files-of-the-example). For something of your own, write its key instead: `procedural/trees/old-oak` stands for the file `procedural/trees/old-oak.json`.
 
-## Put a recipe in a biome
+## Put a procedural object in a biome
 
 Open the file of a biome in the folder `biomes/` and add an `objects` list, or add the entry to the list that is there:
 
@@ -70,7 +70,7 @@ With a `density`, each tree stands at a random spot, and some touch. Two setting
 
 `chanceStyle` multiplies the chance with a noise, so some places get many and others none. A larger `zoom` makes larger groves.
 
-## Mix several recipes
+## Mix several procedural objects
 
 Each time, Iris picks one key of the `place` list, all equally often. Write a key twice to get it twice as often. The meadow at the top uses this entry:
 
@@ -86,7 +86,7 @@ Each time, Iris picks one key of the `place` list, all equally often. Write a ke
 }
 ```
 
-Give a recipe an entry of its own when it needs other numbers or other ground.
+Give a procedural object an entry of its own when it needs other numbers or other ground.
 
 ## Choose the ground
 
@@ -179,7 +179,7 @@ Open the pack in a studio world. It is a world for trying things out, and closin
 
 | To | Type |
 |----|------|
-| put down a recipe where you look | `/iris object paste procedural/meadow/maple` |
+| put down a procedural object where you look | `/iris object paste procedural/meadow/maple` |
 | build a structure where you stand | `/iris structure place <dimension> sheepfold`, on mod loaders `/iris structure place sheepfold` |
 | take back what you put down | `/iris object undo` |
 | go to the nearest one | `/iris goto structure sheepfold` or `/iris goto object procedural/meadow/maple` |
@@ -190,7 +190,7 @@ Minecraft's own `/locate structure` finds your structure when it [stands in](/ir
 
 ## Put loot in it
 
-A chest or barrel in a recipe takes `loot`. The barrel of the sheepfold names a table of the pack:
+A chest or barrel in a procedural object takes `loot`. The barrel of the sheepfold names a table of the pack:
 
 ```json
 {"symbol": "b", "fixture": {"block": "minecraft:barrel[facing=up]", "loot": ["meadow/shepherd"]}}
@@ -251,7 +251,7 @@ The creature itself, `entities/meadow/sheep.json`:
 }
 ```
 
-`initialSpawns` come once, when the land is new. For guards or monsters that return, list them under `spawns` and set a [rate](/iris/23b-entities-spawners#spawners-irisspawner), or put a `minecraft:spawner` into the recipe as a fixture with `"spawner": "minecraft:zombie"`.
+`initialSpawns` come once, when the land is new. For guards or monsters that return, list them under `spawns` and set a [rate](/iris/23b-entities-spawners#spawners-irisspawner), or put a `minecraft:spawner` into the object as a fixture with `"spawner": "minecraft:zombie"`.
 
 ## The files of the example
 
@@ -418,17 +418,17 @@ The structure puts the sheepfold on level ground, with a few trees and boulders 
 
 ## In Iris Studio
 
-For a recipe, open it, click the tab **Placement**, then **Place object**, and choose a biome or region.
+For a procedural object, open it, click **Place** above the preview, and choose a biome or region.
 
 ![The panel for placing an object in Iris Studio, with a preview of the land and six numbered settings](https://media.volmitsoftware.com/iris-assets/studio/course2/placement-panel.webp)
 
 **Chance per chunk** (1), **Spacing** (2) and **Density per chunk** (3) are `chance`, `separation` and `density`. Below **Surface** (4) you choose ground, water or caves, and **Placement mode** (5) is `mode`. **Add placement** (6) writes the entry into the file.
 
-For a structure, open it, click **Design**, then **Placement**.
+For a structure, open it and click the tab **Placement** beside its picture.
 
 ![The placement of a hamlet in Iris Studio, with a dot on the map for every spot where one may start](https://media.volmitsoftware.com/iris-assets/studio/structures/placement.webp)
 
-**Add placement** (4) asks for the region, biome or dimension. The dots on the map (2) are the spots Iris tries with this world seed (1), and they move as you change **Spacing in chunks** (5). **View in 3D** (3) shows the land around a spot you clicked. In **Views**, the view **Structures** shows the spots of all structures of the pack on one map.
+**Add placement** (4) asks for the region, biome or dimension. The dots on the map (2) are the spots Iris tries with this world seed (1), and they move as you change **Spacing in chunks** (5). **View in 3D** (3) shows the land around a spot you clicked.
 
 ## Next
 

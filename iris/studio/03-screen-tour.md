@@ -1,8 +1,8 @@
 ---
 title: "Iris Studio: Screen tour"
-description: "Every part of the screen in Iris Studio: the start page, the design steps and the workspace"
+description: "Every part of the screen in Iris Studio: the start page, the design steps, the tree and the page of a thing"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -68,120 +68,175 @@ After **Create project**, and whenever you open a project, you are here.
 
 <div class="studio-demo">
 <p><strong>Around the workspace in a minute</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/learn/tour-editor.webm" aria-label="The sidebar with its views, the 3D world, the pack, the Iris side, the top bar and the bottom bar" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/learn/tour-editor.webm" aria-label="The tree, the map, the 3D world, the page of a biome, the search, undo, the bottom bar and Export" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. The sidebar on the left lists **Views**. The work area in the middle shows the view you picked. At first that is the **Map** of [biomes](/iris/studio/01-concepts#biome).
-2. Click **3D world**. The work area changes and shows the land itself.
-3. Click a hill and then **Edit in Pack** at the top right. The biome under your click opens with its settings.
-4. **Pack** at the top of the sidebar is now active. It lists everything the dimension is made of, from regions and biomes to buildings and creatures. **Show in Views** takes you back to the picture.
-5. The top bar has **Search everywhere**, **Undo** and **Redo**. The bottom bar shows **Draft saved** and has the button **Export dimension**.
-6. Click **Projects** at the top left to go back to the start page. The project waits under **Recent projects**.
+1. The tree on the left lists everything the dimension is made of. The page beside it shows what you picked there. At first that is the **Map** of [biomes](/iris/studio/01-concepts#biome).
+2. Click **3D world**. The page changes and shows the land itself.
+3. Click a hill. A panel on the right tells what is there: the region, the biome, the trees.
+4. Click the button above the panel. It has the name of the biome and opens its page. A picture is in the middle, and what you can change is on the right.
+5. Look at the tree again. The list **Biomes** is open and your biome is marked in it.
+6. Type a word into **Search** over the tree to find anything by its name.
+7. **Undo** and **Redo** are at the top right. The bottom bar shows **Draft saved**.
+8. **Export** is the last row of the tree. It saves the pack.
+9. Click **Projects** at the top left to go back to the start page. The project waits under **Recent projects**.
 
 ![The workspace with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/workspace.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | The top bar, or toolbar | Buttons for the whole project and for the open map |
-| 2 | The sidebar | It has three sides. **Views** shows the dimension in pictures, **Pack** has everything you can change, and **Iris** has what needs Iris to run or a server |
-| 3 | The work area | The view or the thing you opened |
-| 4 | The side panel, or details | More about what is in the work area. On maps this is the list of biomes with the share of each one |
-| 5 | The bottom bar, or status bar | What the pointer is over, whether your work is saved, and export |
+| 1 | The top bar, or toolbar | Buttons for the whole project |
+| 2 | The tree, in the sidebar | Everything the project has, from the map to the export. [More below](#the-tree) |
+| 3 | The page | What you clicked in the tree. [More below](#the-page-of-a-thing) |
+| 4 | The side panel, or details | More about what is on the page. On maps this is the list of biomes with the share of each one |
+| 5 | The bottom bar, or status bar | What the pointer is over, and whether your work is saved |
 
-On the map of biomes, water lies over the colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water. **Water** in the top bar (`W`) hides it.
+On the map of biomes, water lies over the colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water. **Water** at the top right of the map (`W`) hides it.
 
-A useful rule for all pages of this guide: **Views** shows, **Pack** changes. Nothing you do in a view alters the dimension, so you can click around there without fear. When you see something you want different, **Edit in Pack** (`E`) opens it.
+Looking at things never changes them. The dimension changes when you edit a value, and **Undo** takes that back. So you can click around without fear.
 
 Drag the edge of the sidebar or of a side panel to change its width.
 
-### The top bar
+## The tree
 
-![The top bar in two halves with ten numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/top-bar.webp)
+Everything in a project has one row in the tree, and a click on the row opens its page.
+
+![The tree with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/tree.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Toggle sidebar** | Hides the sidebar for more room, and shows it again |
+| 1 | **Search** | [Finds things, pages and settings](#search-in-the-tree) |
+| 2 | A group | Rows that belong together. Click the word to fold them away, and again to bring them back |
+| 3 | A row with one page | Click **Map** and you see the map |
+| 4 | The arrow | This row has a list. The arrow opens and folds it. A click on the row itself also opens [the page of the list](#the-page-of-a-list) |
+| 5 | The end of a row | The number says how many things the list has. **Sort and filter** is there while the list is open. The plus [makes a new one](#make-something-new) |
+| 6 | A thing | Here the region **Golden orchards**. Click it to open [its page](#the-page-of-a-thing). The marked row is the page you are on |
+| 7 | The three dots | The [menu of the thing](#rename-copy-and-delete). They appear when the pointer is on its row. A right click opens the same menu |
+
+Only one list is open at a time. When you open another one, the first one folds. **Sort and filter** sorts a list from A to Z with **By name**, or puts first what the most other things use with **By use**. Lists with several types can also show one of them.
+
+### What is in the tree
+
+The keys in the table open the page from anywhere, as long as the cursor is not in a field.
+
+| Group | Rows |
+|---|---|
+| **World** | **Map** (`M`) shows the land from above and **3D world** (`5`) shows it in blocks. **Dimension**, **Regions** and **Biomes** are the parts of the world. [Maps](/iris/studio/50-maps), [3D world](/iris/studio/51-world-3d), [Geography](/iris/studio/52-geography) |
+| **Land** | **Terrain shapes** and **Noise designs** shape the ground, and **Noise styles** (`N`) shows every pattern that Iris can draw. **Image maps** (`I`), **Water** and **Caves** (`C`). [Terrain shapes](/iris/studio/58-noise), [Noise atlas](/iris/studio/68-noise-atlas), [Image maps](/iris/studio/59-image-maps), [Water](/iris/studio/60-hydrology), [Caves](/iris/studio/62-cave-explorer) |
+| **Nature** | **Trees**, and **Plants and rocks**. [Procedural objects](/iris/studio/56-procedural) |
+| **Builds** | **Objects** (`O`) are single models. **Towns**, **Castles**, **Dungeons** and **Structures** (`J`) are places made of many. **Building parts** has their houses and rooms, and **Doors** the doorways that no object owns. [Objects](/iris/studio/54-objects), [Structures](/iris/studio/63-structures) |
+| **Life** | **Creatures**, **Spawns**, **Loot** and **Markers**. [Creatures and loot](/iris/studio/61-entities-loot) |
+| **Shared** | **Shared settings** are parts that several files use. **Blocks**, **Mods and datapacks** and **Other files**. [Blocks and mods](/iris/studio/57-blocks-mods) |
+| **Iris** | What Iris does itself, and the connection to a server: **Iris checks** (`F9`), **Connection**, **Server changes** and **Monitor**. The app also has **Speed test** and **Agent access (MCP)**. [Iris checks](/iris/studio/66-iris-checks), [Pair a server](/iris/studio/70-connect-server) |
+| **Project** | **Overview** lists mistakes and hints, **History** has earlier states, and **Export** (`Ctrl` + `S`) saves the pack. The app also has **Linked folder**. [Check and export](/iris/studio/45-check-export), [Search and history](/iris/studio/43-search-history) |
+
+The rows are the same in every project. A list without anything in it has the number 0. **Dimension** and **Water** open at once, because there is one of each. A project with a second dimension has a list there too.
+
+**Connection** says in its row what is connected, such as the name of a server or **Not connected**. **Overview** shows how many mistakes and warnings there are.
+
+[Workspace](/iris/studio/40-workspace#the-tree) goes through the rows one by one and names their folders in the pack.
+
+### Search in the tree
+
+`Ctrl` + `K` (`Command` + `K` on a Mac) puts the cursor into **Search**. While you type, the tree shows only what fits.
+
+![The tree with the word meadow in its search](https://media.volmitsoftware.com/iris-assets/studio/learn/search.webp)
+
+The things are in their lists: a biome under **Biomes**, a boulder under **Objects**. Pages are found as well, for example with `export`. The group **Settings** at the end has every setting with this word, and the thing it belongs to.
+
+Click a row, or choose one with the arrow keys and press `Enter`. The **x** in the field, or `Escape`, brings the whole tree back.
+
+### Make something new
+
+Click the plus beside a list. A panel asks for a name.
+
+![The panel New biome with a name, the choice Start with and a preview](https://media.volmitsoftware.com/iris-assets/studio/learn/panel.webp)
+
+**Start with** says what the new thing begins as. Most things start **Blank**. The other choices are templates, which you change afterwards. A dimension and a terrain shape begin with **Starter settings**, so that there is land at once. **My templates** has what you [saved yourself](/iris/studio/44-projects-templates#my-templates).
+
+**Building parts**, **Doors** and **Other files** have no plus. Their things come with structures, objects and packs.
+
+### Rename, copy and delete
+
+The three dots on a row, a right click on it and **More** on the page of the thing open the same menu:
+
+| Name | What it does |
+|---|---|
+| **Rename** | Gives the thing another name. Everything that uses it follows |
+| **Duplicate** | Makes a copy with a name of its own |
+| **Save as template** | Keeps the thing for other projects |
+| **Download** | Saves the file of this one thing |
+| **Delete** | Takes it out of the project. The panel first lists what uses it. **Undo** brings it back |
+
+## The page of a list
+
+Click **Biomes** and the page shows all of them as pictures. The number below a name says how many other things use it. Click a picture to open the thing.
+
+**Objects**, **Trees**, **Plants and rocks** and **Building parts** have a larger [grid](/iris/studio/54-objects#the-object-grid) that you can filter by name and by folder. **Terrain shapes**, **Noise designs** and **Noise styles** are pages of the [noise atlas](/iris/studio/68-noise-atlas).
+
+## The page of a thing
+
+Every thing has one page: a biome, a tree, a town, a loot table. All of them are built the same way.
+
+![The page of the biome Meadows with seven numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/page.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Back** and the name | **Back** goes to what you looked at before |
+| 2 | The tabs of the page | **Design**, **Settings**, **Source** and **Uses**. The table below explains them |
+| 3 | **Pop out Preview** | Moves the picture into a window of its own. **Dock Preview** brings it back |
+| 4 | **More** | [Rename, copy and delete](#rename-copy-and-delete) |
+| 5 | The parts of the design | Some things have several. A biome has **Geography**, **Materials** and **Water** |
+| 6 | The picture | What the thing makes in the world. It follows every change |
+| 7 | The editor | The values you change most often, with names and pictures |
+
+| Tab | What it is for |
+|---|---|
+| **Design** | A large picture and an editor made for this kind of thing. Start here |
+| **Settings** | [Every setting](#the-tab-settings) of the thing in one list, also the rare ones |
+| **Source** | The text of the file. You can read it, and change it on the other tabs |
+| **Uses** | **Used by** lists what needs this thing, and **Uses** lists what it needs. Click one to go there |
+
+When several things are open, each one has a tab above the page. Press the mouse wheel on a tab to close it.
+
+### The tab Settings
+
+![The settings of the biome Meadows with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/editor.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Add property** | Lists all settings the thing does not have yet |
+| 2 | **Find a setting** | Shows only the settings with this word (`Ctrl` + `F`). **All** and **Set** switch between every setting and those that are filled in |
+| 3 | The settings | One row for each. Change the value on the right. The **x** removes the setting, and Iris uses its default again |
+| 4 | **Available settings** | What you can still add. Click **Add** at the end of the row |
+| 5 | The preview | A small picture that follows your changes. **Expand preview** opens it on **Design** |
+
+[Change settings](/iris/studio/41-edit-settings) explains how to change, find and add settings.
+
+## The top bar
+
+![The top bar in two halves with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/top-bar.webp)
+
+| | Name | What it does |
+|---|---|---|
+| 1 | **Toggle sidebar** | Hides the tree for more room, and shows it again |
 | 2 | **Projects** | Back to the start page |
 | 3 | The project | The identifier of the open dimension |
-| 4 | Map buttons | Only on the map: **Refresh**, **Reset zoom**, **Grid**, **Shading**, **Borders** and, on the layer **Biomes**, **Water**. [Maps](/iris/studio/50-maps) explains them |
-| 5 | **Overview** | Says whether the pack is ready to export, and has buttons for the most common next steps |
-| 6 | **History** | Earlier states of the project. You can compare them and go back. In the app, **Linked folder** is beside it and connects the project with a [folder on your computer](/iris/studio/73b-linked-folder) |
-| 7 | **Project issues** | Appears only when there is something to look at. A yellow triangle is a hint, a red sign is a mistake that must be fixed before you export. [Check and export](/iris/studio/45-check-export) explains the list |
-| 8 | **Search everywhere** | Finds everything in the pack by its name, and settings and actions too. `Ctrl` + `K` opens it too (`Command` + `K` on a Mac) |
-| 9 | **Undo** and **Redo** | One change back, or forward again. `Ctrl` + `Z` and `Ctrl` + `Y` |
-| 10 | **Theme** | Dark or light colors |
+| 4 | **Project issues** | Appears only when there is something to look at. A yellow triangle is a hint, a red sign is a mistake that must be fixed before you export. Click it for the list. [Check and export](/iris/studio/45-check-export) explains it |
+| 5 | **Undo** and **Redo** | One change back, or forward again. `Ctrl` + `Z` and `Ctrl` + `Y` |
+| 6 | **Theme** | Dark or light colors |
 
-### Views
-
-![The Views side of the sidebar](https://media.volmitsoftware.com/iris-assets/studio/learn/views.webp)
-
-The small letter or number on the right is the key that opens the view.
-
-| Group | View | What you see |
-|---|---|---|
-| **World** | **Map** (`M`) | The land from above. Tabs over the map switch between biomes, regions, height, rivers and more. [Maps](/iris/studio/50-maps) |
-| | **3D world** (`5`) | A piece of the land built from blocks. [3D world](/iris/studio/51-world-3d) |
-| | **Caves** (`C`) | The caves of a region, or one kind of cave alone. [Caves](/iris/studio/62-cave-explorer) |
-| **Shapes** | **Noise atlas** (`N`) | Every pattern that Iris can draw, and the terrain shapes of your pack. [Noise atlas](/iris/studio/68-noise-atlas) |
-| | **Image maps** (`I`) | The pictures that shape land. [Image maps](/iris/studio/59-image-maps) |
-| **Blocks** | **Materials** (`P`) | The blocks that a biome is made of, from the grass down. [Materials](/iris/studio/53-palettes) |
-| | **Objects** (`O`) | A grid with trees, rocks and other models, and the recipes that grow them. [Objects](/iris/studio/54-objects) |
-| **Buildings** | **Structures** (`J`) | Castles, towns, dungeons and stone circles, and where they may stand. [Structures](/iris/studio/63-structures) |
-
-Most views have a list with pictures on their left, where you choose what to look at. In a narrow window that list is behind the button **Choose from** in the header.
-
-The header above the picture is the same everywhere. **Edit in Pack** opens the thing you see. On the map and in **3D world** that is the thing under your last click, and before the first click it is the dimension. In most views the button beside it moves the picture into its own window, and **Dock** brings it back. The map has no such button.
-
-### Pack and the editor
-
-![The Pack side and an open biome with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/editor.webp)
-
-**Pack** sorts everything by what it is, and the number behind a name counts what you have of it.
-
-| Group | What is in it |
-|---|---|
-| **World** | **Dimension**, **Regions**, **Biomes** |
-| **Land** | **Terrain shapes**, **Noise designs**, **Image maps**, **Water**, **Caves** |
-| **Nature** | **Trees**, **Plants and rocks**, **Objects**, **Recipes** |
-| **Buildings** | **Castles**, **Dungeons**, **Towns**, **Structures**, **Building parts** |
-| **Life** | **Creatures**, **Spawns**, **Loot**, **Markers** |
-| **Shared** | **Shared settings**, **Blocks**, **Mods and datapacks** |
-
-A kind that your pack does not use is not in the list, except for **Water** and **Mods and datapacks**. The button **New** makes one of any kind. **Dimension** and **Water** open at once, because there is one of each. Every other kind opens a list with a picture for each entry. **By name** sorts it from A to Z. **By use** puts first what the most other things use, with the number behind it. **Back to Pack** returns to the kinds.
-
-| | Name | What it does |
-|---|---|---|
-| 1 | The search | Finds an entry by its name. The plus sign makes a new one |
-| 2 | The list | Click an entry to open it |
-| 3 | The tabs of the entry | **Settings** for all values, **Preview** for a picture, **Design** for an editor made for this kind of thing, **Source** for the text and **Uses** for what is connected to it |
-| 4 | The settings | One row for each setting. Change a value on the right. The **x** removes the setting, and Iris uses its default again |
-| 5 | The preview | A small picture that follows your changes |
-
-**Show in Views** (`V`) in the header opens the picture of the entry in **Views**. Creatures, loot and other things without a view do not have it.
-
-[Change settings](/iris/studio/41-edit-settings) explains how to change, find and add settings. When several things are open, each one has a tab above the work area. Press the mouse wheel on a tab to close it.
-
-### Iris
-
-The third side has the work that Iris does itself, and the connection to a server. The line at the top says what is connected, for example **Iris on this computer** in the app. When it says **Not connected**, click **Connect** beside it.
-
-| Page | For |
-|---|---|
-| **Iris checks** | Lets Iris build single chunks or a region from your pack. [Iris checks](/iris/studio/66-iris-checks) |
-| **Pregeneration** (`F9`) | Builds many chunks at once. [Pregeneration](/iris/studio/65-pregeneration) |
-| **Connection** | Connects a browser with the app, and shows your paired servers. [Pair a server](/iris/studio/70-connect-server) |
-| **Server changes** | Compares your draft with the server and sends your changes. [Server changes](/iris/studio/71-server-changes) |
-| **Monitor** | Shows how the server is doing. [Server monitor](/iris/studio/72-server-monitor) |
-
-### The buttons on a map
+## The buttons on a map
 
 ![The buttons in the corner of a map, with the scale beside them](https://media.volmitsoftware.com/iris-assets/studio/learn/map-tools.webp)
 
-From left to right: **Zoom in**, **Zoom out**, **Position**, **Legend** and **Objects in view**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. **Objects in view** puts the [objects of the area](/iris/studio/50-maps#objects-of-the-area) in its place. The app has one more button, [**Exact map**](/iris/studio/73-desktop-app#exact-maps). The text beside them is the scale. A larger number shows more land.
+From left to right: **Zoom in**, **Zoom out**, **Reset zoom**, **Position**, **Legend**, **Objects in view**, **Refresh** and **Download**. **Position** moves the map to coordinates you type and changes the [seed](/iris/studio/01-concepts#seed). **Legend** hides or shows the side panel. **Objects in view** puts the [objects of the area](/iris/studio/50-maps#objects-of-the-area) in its place. **Download** saves the map as a picture. The app has one more button, [**Exact map**](/iris/studio/73-desktop-app#exact-maps). The text beside them is the scale. A larger number shows more land.
 
-### The bottom bar
+Over the map are the layers, such as **Biomes** and **Height**, and four switches: **Grid**, **Shading**, **Borders** and **Water**. [Maps](/iris/studio/50-maps) explains them.
 
-![The bottom bar in two halves with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/status-bar.webp)
+## The bottom bar
+
+![The bottom bar in two halves with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/learn/status-bar.webp)
 
 | | Name | What it does |
 |---|---|---|
@@ -189,27 +244,21 @@ From left to right: **Zoom in**, **Zoom out**, **Position**, **Legend** and **Ob
 | 2 | Under the pointer | On a map: the biome and the [coordinates](/iris/studio/01-concepts#block-coordinates) you point at. While Studio works on something, the progress and **Cancel** appear here |
 | 3 | **Draft saved** | Your last change is stored on this computer. It reads **Saving draft…** for a moment after each change. With a linked folder it reads **Saved** and **Saving…** |
 | 4 | The center | The coordinates in the middle of the map |
-| 5 | **Export dimension** | Checks the pack and saves it as a ZIP. `Ctrl` + `S` opens it too |
-| 6 | **Shortcuts** | The list of all keys. `/` opens it too |
+| 5 | **Shortcuts** | The list of all keys. `/` opens it too |
 
 More buttons appear here when they are needed:
 
 | Button | When |
 |---|---|
 | **Unsaved** | Your browser or disk refused to store the project. Click it to try again or to save a ZIP |
-| **Textures offline** | The pictures of blocks and items could not be loaded. Studio tries again by itself. Click it to try at once |
-| **… not reachable**, **… conflict with …** and others | The [server](/iris/studio/70-connect-server#when-the-server-does-not-answer) of the open project needs you, or Studio is reading from it. The button leads to the page with the details |
+| **Textures offline** | The pictures of blocks and items could not be loaded. Studio tries again by itself. To try at once, click it, then **Retry** |
+| **… not reachable**, **… conflicts with …** and others | The [server](/iris/studio/70-connect-server#when-the-server-does-not-answer) of the open project needs you, or Studio is reading from it. The button leads to the page with the details |
 | **Folder not saved**, **… conflicts** and others | The [linked folder](/iris/studio/73b-linked-folder#is-everything-saved) needs you |
-| **Overworld 7a4c9b4** and similar | The project is an [official pack](/iris/studio/44-projects-templates#official-packs). The button names the state it has from GitHub, and reads **Update Overworld to c8aa75e** when there is a later one |
-| **Agent access (MCP)** | Only in the app. Lets [other programs](/iris/studio/74-mcp) edit the project |
+| **Update Overworld to c8aa75e** and similar | The project is an [official pack](/iris/studio/44-projects-templates#official-packs), and there is a later state on GitHub. The button opens **Overview**, where you update it |
 
 ## Panels and messages
 
-Some buttons open a panel over the work area, and the rest of the screen gets darker.
-
-![The Search everywhere panel with results for meadow](https://media.volmitsoftware.com/iris-assets/studio/learn/panel.webp)
-
-Close a panel with the **x** in its corner, with `Escape` or with a click beside it.
+Some buttons open a panel over the page, and the rest of the screen gets darker. The [panel for a new biome](#make-something-new) is one of them. Close a panel with the **x** in its corner, with `Escape` or with a click beside it.
 
 A message appears at the bottom right when Studio has finished something or could not do it. The **x** takes it away.
 
@@ -225,13 +274,13 @@ A message appears at the bottom right when Studio has finished something or coul
 
 Studio fits itself to a small window. The parts are the same and sit in other places.
 
-![Four phone screens: the start page, the design steps, the workspace and the open sidebar](https://media.volmitsoftware.com/iris-assets/studio/learn/phone.webp)
+![Four phone screens: the start page, the design steps, the map and the open tree](https://media.volmitsoftware.com/iris-assets/studio/learn/phone.webp)
 
 | | Screen | What is different |
 |---|---|---|
 | 1 | Start page | One column. The preview comes after the list of templates |
 | 2 | Design steps | The steps are buttons at the top, and the preview is below the settings |
-| 3 | Workspace | The map fills the screen. **Legend** opens the list of biomes as a panel, and **Theme** moves to the bottom bar |
-| 4 | Sidebar | Hidden until you press **Toggle sidebar** at the top left |
+| 3 | Workspace | The page fills the screen. The layers of the map are behind one button, **Legend** opens the list of biomes as a panel, and **Theme** is in the bottom bar |
+| 4 | The tree | Hidden until you press **Toggle sidebar** at the top left |
 
 A phone is good for looking something up. For designing, use a computer: turning the land in 3D needs a right mouse button.

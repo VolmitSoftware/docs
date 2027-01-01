@@ -1,25 +1,25 @@
 ---
 title: "Procedural Objects"
-description: "Write recipes for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
+description: "Write procedural objects for trees, rocks, crystals, ruins and other objects that Iris builds from parts"
 published: true
 date: 2026-12-30T09:37:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-09T00:00:00.000Z
 ---
-A procedural object is a recipe instead of a saved model. The recipe says which parts the object has, how large they may be and which blocks they use. Iris builds a set of variants from it, so one small file gives a forest of different trees or a field of different boulders.
+A procedural object is described by its parts instead of saved block by block. Its file says which parts it has, how large they may be and which blocks they use. Iris builds a set of variants from it, so one small file gives a forest of different trees or a field of different boulders.
 
-Each recipe is one file in the pack's `procedural/` folder. Its path is its key: `procedural/rocks/mossy-boulder.json` is placed as `procedural/rocks/mossy-boulder`, anywhere a saved object can be placed. A path can't be used twice, so don't also keep a model at `objects/procedural/rocks/mossy-boulder.iob`.
+Each procedural object is one file in the pack's `procedural/` folder. Its path is its key: `procedural/rocks/mossy-boulder.json` is placed as `procedural/rocks/mossy-boulder`, anywhere a saved object can be placed. A path can't be used twice, so don't also keep a model at `objects/procedural/rocks/mossy-boulder.iob`.
 
-The [guides](/iris/procedural) build one thing at a time from an empty file, with a picture of every step. This page lists everything a recipe can do. Two kinds of recipe have pages of their own:
+The [guides](/iris/procedural) build one thing at a time from an empty file, with a picture of every step. This page lists everything a procedural object can do. Two kinds of procedural object have pages of their own:
 
 - [17b - Procedural Trees](/iris/17b-procedural-trees) for crowns, roots, leaf decay and tree felling.
 - [17c - Procedural Buildings](/iris/17c-procedural-buildings) for houses, towers, rooms and furniture.
 {.links-list}
 
-Iris Studio has [templates for recipes](/iris/studio/56-procedural) and a [recipe editor](/iris/studio/55-object-designer) with a live preview. [Generated structures](/iris/studio/63b-generated-structures) in its guide goes from one house to a whole village. The settings list for [recipes](/iris/studio/settings/procedural) has every key with its default and its limits.
+Iris Studio has [templates for procedural objects](/iris/studio/56-procedural) and a [procedural object editor](/iris/studio/55-object-designer) with a live preview. [Generated structures](/iris/studio/63b-generated-structures) in its guide goes from one house to a whole village. The settings list for [procedural objects](/iris/studio/settings/procedural) has every key with its default and its limits.
 
-## Make your first recipe
+## Make your first procedural object
 
 Save this as `procedural/rocks/mossy-boulder.json`.
 
@@ -78,11 +78,11 @@ To look at one without searching for it, use `/iris object paste procedural/rock
 
 Two attempts in 40% of the chunks put down one of the six boulders each. To always get the same one, add its number: `procedural/rocks/mossy-boulder#2` is the third boulder, since counting starts at 0.
 
-A placement can mix recipes and saved models in one `place` list. Regions, structures and other recipes use the same keys.
+A placement can mix procedural objects and saved models in one `place` list. Regions, structures and other procedural objects use the same keys.
 
-## How a recipe grows
+## How a procedural object grows
 
-A recipe is a tree of parts. Root parts stand on the ground at the middle of the object. A part in the `children` of another part grows from that part: from the tip of a stem, from the palm of a hand, or from the top of anything else.
+A procedural object is a tree of parts. Root parts stand on the ground at the middle of the object. A part in the `children` of another part grows from that part: from the tip of a stem, from the palm of a hand, or from the top of anything else.
 
 Parts are placed in the order you write them, and a later part replaces the blocks of an earlier one. Every part may set these fields next to its shape.
 
@@ -143,7 +143,7 @@ Directions are in degrees: 0 is south, 90 east, 180 north and 270 west. The fron
 
 ## Numbers
 
-Almost every number in a recipe can be written in several ways.
+Almost every number in a procedural object can be written in several ways.
 
 | Write | Meaning |
 |-------|---------|
@@ -169,7 +169,7 @@ What a curve runs along depends on the field. Fields such as `taper` and `leanCu
 
 ## Parts
 
-A part has one shape. This is what most of them look like, with recipes below.
+A part has one shape. This is what most of them look like, with examples below.
 
 ![Twelve small objects, one for each kind of part: stem, blob, field, colony, branches, cluster, box, wall, roof, steps, blocks and building](/iris-assets/procedural/part-kinds.png)
 
@@ -182,7 +182,7 @@ A part has one shape. This is what most of them look like, with recipes below.
 | `hand` | Hands on arms in any pose, from a few blocks to giants of more than 100 |
 | `branches` | Copies of a part along its parent |
 | `cluster` | Copies of a part around a spot, in rows, or over a surface |
-| `object` | Another recipe or a saved model inside this one |
+| `object` | Another procedural object or a saved model inside this one |
 | `box`, `wall`, `roof`, `steps` | Plinths, pyramids, rooms, gates, shrines, ruins |
 | `blocks` | Single blocks where you want them: signposts, benches, stalls |
 | `building` | A whole house or tower, see [17c](/iris/17c-procedural-buildings) |
@@ -615,7 +615,7 @@ A solid cut from noise. It is the part for natural rock, and nothing it leaves f
 
 ### Object
 
-Places another recipe or a saved model from the same pack. Set `place` to a list of keys. `facing` turns its front to a direction, in quarter turns, and `mirror: "RANDOM"` flips half of the copies left to right. The object keeps its own blocks. Give the part a `role` when rules, decorations or a `SURFACE` cluster have to find it.
+Places another procedural object or a saved model from the same pack. Set `place` to a list of keys. `facing` turns its front to a direction, in quarter turns, and `mirror: "RANDOM"` flips half of the copies left to right. The object keeps its own blocks. Give the part a `role` when rules, decorations or a `SURFACE` cluster have to find it.
 
 Save this group of three boulders as `procedural/rocks/boulder-group.json`.
 
@@ -639,7 +639,7 @@ Save this group of three boulders as `procedural/rocks/boulder-group.json`.
 }
 ```
 
-#### Give a linked recipe its own inputs
+#### Give a linked procedural object its own inputs
 
 Save this pier as `procedural/build/pier.json`. Its height is a named parameter.
 
@@ -651,7 +651,7 @@ Save this pier as `procedural/build/pier.json`. Its height is a named parameter.
 }
 ```
 
-In a second recipe, give each reference a different value for `rise`. Save it as `procedural/build/terrace.json` and use `/iris object paste procedural/build/terrace` to place both piers.
+In a second procedural object, give each reference a different value for `rise`. Save it as `procedural/build/terrace.json` and use `/iris object paste procedural/build/terrace` to place both piers.
 
 ```json
 {
@@ -663,7 +663,7 @@ In a second recipe, give each reference a different value for `rise`. Save it as
 }
 ```
 
-Each name must exist in the linked recipe and appear only once per reference. A value can use a parameter of the parent. Omit an input to keep the source recipe's own value. Keep the link chain free of cycles.
+Each name must exist in the linked procedural object and appear only once per reference. A value can use a parameter of the parent. Omit an input to keep the source procedural object's own value. Keep the link chain free of cycles.
 
 ### Box, wall, roof and steps
 
@@ -859,7 +859,7 @@ Iris grows all the parts, applies up to eight warps in list order, then paints t
 | `x`, `y`, `z` | `3`, `0`, `3` | Movement on each axis from −32 to 32 blocks. Negative amounts reverse the direction. Values below half in the noise move blocks in the negative direction, values above half in the positive direction |
 | `fade` | `5` | Height from 0 to 256 where horizontal movement reaches full strength. A positive fade keeps the base still sideways. Zero moves the base too |
 
-Distances and fade accept [numbers](#numbers), including ranges and params. Each is sampled once per warp at position 0. With a `rootRole`, columns containing that role at or below the origin keep their height. For a building with a level floor, leave `y` at zero. Strong shifts can separate neighboring blocks, including doors, stairs and thin branches. Anchors and block contents move with their blocks. The finished shape still has to fit the [recipe limits](#recipe-fields).
+Distances and fade accept [numbers](#numbers), including ranges and params. Each is sampled once per warp at position 0. With a `rootRole`, columns containing that role at or below the origin keep their height. For a building with a level floor, leave `y` at zero. Strong shifts can separate neighboring blocks, including doors, stairs and thin branches. Anchors and block contents move with their blocks. The finished shape still has to fit the [procedural object limits](#procedural-object-fields).
 
 ### Apply a modifier to part of an object
 
@@ -976,9 +976,9 @@ An input can use a param listed earlier. Iris applies `formula` to `value`, `b` 
 | `PICK` | Draw the main value, B or C with cutoffs `low` and `high`, default 0.2 and 0.75 |
 | `TRIANGLE` | Draw between the value and B, favoring the middle |
 
-These make the variants of one recipe differ in more than size.
+These make the variants of one procedural object differ in more than size.
 
-A param is a number with a name, drawn once per variant. Every value that uses it stays in proportion. `whole: true` keeps it a whole number. A param may use the ones listed before it. Objects in a [structure layout](/iris/21c-generated-structures) get the size of their plot in the params `width` and `depth`, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). In a cave, objects placed through `proceduralObjects.recipes` get the free height from floor to ceiling in the param `room`, so `"length": {"param": "room", "times": 0.5}` grows half as tall as the cave. Set `headroom` on the placement to the cave heights the recipe suits, because Iris grows it for every height allowed there when the world starts.
+A param is a number with a name, drawn once per variant. Every value that uses it stays in proportion. `whole: true` keeps it a whole number. A param may use the ones listed before it. Objects in a [structure layout](/iris/21c-generated-structures) get the size of their plot in the params `width` and `depth`, see [Fit a plot](/iris/17c-procedural-buildings#fit-a-plot). In a cave, objects placed through `proceduralObjects.recipes` get the free height from floor to ceiling in the param `room`, so `"length": {"param": "room", "times": 0.5}` grows half as tall as the cave. Set `headroom` on the placement to the cave heights the object suits, because Iris grows it for every height allowed there when the world starts.
 
 `choose` holds alternatives, each with a `weight` (1) and a `part`. One of them grows. An alternative whose part is `{}` grows nothing.
 
@@ -1059,7 +1059,7 @@ The shrine above at a decay of 0, 0.2, 0.5 and 0.8.
 | `rubble` | `0.3` | The share of fallen blocks that stays as rubble |
 | `overgrowth` | none | [Decorations](#decorations) that grow over it. Their chance is scaled by the decay |
 
-A structure layout can set the decay for all its objects, so a whole village is equally old. That also works for recipes without `wear`.
+A structure layout can set the decay for all its objects, so a whole village is equally old. That also works for procedural objects without `wear`.
 
 ## Decorations
 
@@ -1126,13 +1126,13 @@ Pack loot goes into chests, barrels, dispensers, droppers, hoppers and shulker b
 
 ## Variants and mirroring
 
-`variants` sets how many different objects a recipe has, from 1 to 64. The same `seed` and settings always give the same objects, on every server.
+`variants` sets how many different objects a procedural object has, from 1 to 64. The same `seed` and settings always give the same objects, on every server.
 
-Two settings on the placement add more variety: `rotation` turns each object, and `mirror: "RANDOM"` flips half of them left to right. A recipe with stairs, slabs, buds, vines or other blocks that have a shape or a side only turns by quarters, so these blocks still line up. A flipped object keeps its front. Leave mirroring off for objects with text or a fixed handedness. Both are described on [20 - Object Placement](/iris/20-object-placement).
+Two settings on the placement add more variety: `rotation` turns each object, and `mirror: "RANDOM"` flips half of them left to right. A procedural object with stairs, slabs, buds, vines or other blocks that have a shape or a side only turns by quarters, so these blocks still line up. A flipped object keeps its front. Leave mirroring off for objects with text or a fixed handedness. Both are described on [20 - Object Placement](/iris/20-object-placement).
 
 ## Reuse pieces with snippets
 
-A part, drawing, material, theme, room, piece of furniture or fixture that several recipes share can live in a [snippet](/iris/24-pack-mods-snippets). Save the bark once, as `snippet/procedural-material/weathered-bark.json`:
+A part, drawing, material, theme, room, piece of furniture or fixture that several procedural objects share can live in a [snippet](/iris/24-pack-mods-snippets). Save the bark once, as `snippet/procedural-material/weathered-bark.json`:
 
 ```json
 {
@@ -1145,9 +1145,9 @@ A part, drawing, material, theme, room, piece of furniture or fixture that sever
 }
 ```
 
-Then write `"snippet/procedural-material/weathered-bark"` in the place of a material in any recipe. The folders are `procedural-part`, `procedural-material`, `procedural-theme`, `procedural-room`, `procedural-furniture`, `procedural-fixture` and `procedural-drawing`.
+Then write `"snippet/procedural-material/weathered-bark"` in the place of a material in any procedural object. The folders are `procedural-part`, `procedural-material`, `procedural-theme`, `procedural-room`, `procedural-furniture`, `procedural-fixture` and `procedural-drawing`.
 
-## Recipe fields
+## Procedural object fields
 
 | Field | Default | What it does |
 |-------|---------|--------------|
@@ -1166,11 +1166,11 @@ Then write `"snippet/procedural-material/weathered-bark"` in the place of a mate
 | `sink` | `0` | The share of the height that goes into the ground, from 0 to 1 |
 | `rootRole`, `canopyRole`, `rootExtension` | none, none, `4` | How a tree meets the ground, see [Roots](/iris/17b-procedural-trees#roots) |
 
-Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a recipe that doesn't load, with the part that is wrong. `/iris pack validate` also warns about recipes with loose blocks. Only this command looks for them, as it has to draw every recipe; server starts, downloads, new worlds and hotloads skip it.
+Limits for one variant: 16,384 parts with all copies, 256 copies in one `branches` or `cluster`, 24 levels of nesting, and 256 blocks from the middle in any direction. Pack validation reports a procedural object that doesn't load, with the part that is wrong. `/iris pack validate` also warns about procedural objects with loose blocks. Only this command looks for them, as it has to draw every procedural object; server starts, downloads, new worlds and hotloads skip it.
 
 ### Loose blocks
 
-After the file of the recipe, the warning names the variants, then the number of loose blocks in the first of them and the position of the lowest one, counted from the middle of the object at ground level:
+After the file of the object, the warning names the variants, then the number of loose blocks in the first of them and the position of the lowest one, counted from the middle of the object at ground level:
 
 ```none
 blocks of #0, #3 hold on only by an edge or corner; #0 has 8, the first at right 2, up 8, out 6; joined connects them
@@ -1178,7 +1178,7 @@ blocks of #0, #3 hold on only by an edge or corner; #0 has 8, the first at right
 
 | The line says | What it means | What to do |
 |---------------|---------------|------------|
-| `hold on only by an edge or corner` … `joined connects them` | The blocks meet the rest of the object only diagonally | Set `joined` to `true` for the part or the recipe |
+| `hold on only by an edge or corner` … `joined connects them` | The blocks meet the rest of the object only diagonally | Set `joined` to `true` for the part or the object |
 | `hold on only by an edge or corner` | A piece hangs on by a quarter of its blocks or fewer, and `joined` would not connect it | Move the part closer, or make it larger |
 | `touch nothing` | The blocks are apart from the object | Move the part, or lead another part to it |
 
@@ -1186,7 +1186,7 @@ Curved shapes whose steps meet at the edges aren't reported when `joined` would 
 
 ## Which parts make what
 
-Every shape is a recipe of its own, and biomes and regions only list where it goes. If you are after a familiar kind of object, start from these parts.
+Every shape is a procedural object of its own, and biomes and regions only list where it goes. If you are after a familiar kind of object, start from these parts.
 
 | Object | Parts |
 |--------|-------|

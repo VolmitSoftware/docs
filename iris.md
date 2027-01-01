@@ -49,12 +49,12 @@ Use Iris commands to create and remove worlds. For Multiverse commands and suppo
 
 ## Procedural content
 
-- [Procedural Content *Trees, houses, villages and dungeons from recipes*](/iris/procedural)
+- [Procedural Content *Trees, houses, villages and dungeons from procedural objects*](/iris/procedural)
 {.links-list}
 
 ### Make your own
 
-- [Your First Recipe](/iris/procedural/01-first-recipe)
+- [Your First Procedural Object](/iris/procedural/01-first-object)
 - [Make a Tree](/iris/procedural/02-trees)
 - [Make Rocks, Mushrooms and Logs](/iris/procedural/03-rocks-and-plants)
 - [Make Hands and Arms](/iris/procedural/10-hands-and-arms)

@@ -2,7 +2,7 @@
 title: "Iris Studio: Underground"
 description: "Choose the caves of a dimension in the Underground step and look inside them"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, wizard, caves"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -30,7 +30,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 2. Click **Pillar halls**. The preview shows a cube of rock with a cave in it. The roof is cut off, so that you can look in.
 3. Hold the right mouse button on the picture and drag to turn it. Scroll to come closer.
 4. Click **Flooded chambers** and **Fungal caverns** to compare them. The picture always shows a cube of 64 blocks, at a place where the layout is easy to see.
-5. Click **Region caves**. This view takes the rock away and shows only the hollow space below 512 by 512 blocks.
+5. Click **Region caves**. This picture takes the rock away and shows only the hollow space below 512 by 512 blocks.
 6. Click **Winding passages**. The same rock holds a net of tunnels instead.
 
 At the start, caves are on for every foundation except Blank, Rolling hills and Skylands. The layout is **Pillar halls**, **Magma tubes** for Volcanic and Underworld, and **Fungal caverns** for Cavernous.
@@ -141,4 +141,4 @@ Two foundations add something. Cavernous and Underworld have a second layer of r
 
 ## Change it later
 
-After **Create project**, the cave is under **Pack → Caves** with the name **Halls**. Its tab **Design** is the [cave editor](/iris/studio/62-cave-explorer). Width, height, depth, the space between pillars, their forms, water and lava all have their own fields there, and you can add a second layout beside the first. [Caves and carving](/iris/15-caves-carving) explains every field, and [Underground rooms](/iris/15b-subterrain-features) explains the landmarks.
+After **Create project**, the cave is under **Caves** in the tree, with the name **Halls**. Its tab **Design** is the [cave editor](/iris/studio/62-cave-explorer). Width, height, depth, the space between pillars, their forms, water and lava all have their own fields there, and you can add a second layout beside the first. [Caves and carving](/iris/15-caves-carving) explains every field, and [Underground rooms](/iris/15b-subterrain-features) explains the landmarks.

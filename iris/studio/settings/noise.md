@@ -2,7 +2,7 @@
 title: "Settings: Noise and blending"
 description: "Noise styles, ranges with noise, and how heights are blended"
 published: true
-date: 2026-12-30T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, noise"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -16,7 +16,7 @@ How it works in the world is on [Noise Atlas](/iris/45-noise-atlas).
 
 A kind of noise with its size and shape. It is used wherever something in the pack should vary from place to place. The name of the style alone works too, such as `"SIMPLEX"`.
 
-Used on the pages [Biomes](/iris/studio/settings/biomes), [Dimensions](/iris/studio/settings/dimensions), [Caves](/iris/studio/settings/caves), [Ground, plants and ores](/iris/studio/settings/surface), [Rivers, ponds and lakes](/iris/studio/settings/water), [Expressions](/iris/studio/settings/expressions), [Noise and blending](/iris/studio/settings/noise), [Generators](/iris/studio/settings/generators), [Parts of a recipe](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing objects](/iris/studio/settings/object-placement).
+Used on the pages [Biomes](/iris/studio/settings/biomes), [Dimensions](/iris/studio/settings/dimensions), [Caves](/iris/studio/settings/caves), [Ground, plants and ores](/iris/studio/settings/surface), [Rivers, ponds and lakes](/iris/studio/settings/water), [Expressions](/iris/studio/settings/expressions), [Noise and blending](/iris/studio/settings/noise), [Generators](/iris/studio/settings/generators), [Parts of a procedural object](/iris/studio/settings/procedural-parts), [Generated structures](/iris/studio/settings/structure-layouts), [Placing objects](/iris/studio/settings/object-placement).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|

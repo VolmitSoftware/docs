@@ -2,7 +2,7 @@
 title: "Iris Studio: Watch a server"
 description: "See what Iris is doing on a paired server and control a running pregeneration"
 published: true
-date: 2026-12-30T09:37:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, server, pregeneration, diagnostics"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -32,8 +32,7 @@ The watch URL identifies one server and job. It contains no pairing secret. If t
 <video src="https://media.volmitsoftware.com/iris-assets/studio/server/monitor-editor.webm" aria-label="The page Monitor with a running pregeneration that is paused and resumed" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Iris** in the sidebar.
-2. Click **Monitor**.
+Click **Monitor** in the tree, under **Iris**.
 
 The numbers follow the server by themselves. The line at the top names the server and the version of Iris on it. If the server does not answer, the page says **Not reachable** and goes on by itself when the server is back.
 

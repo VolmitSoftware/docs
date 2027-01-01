@@ -304,10 +304,10 @@ A generated dungeon digs its own rooms and brings stairs from the surface. It al
 
 ## In Iris Studio
 
-1. In **Pack**, click **New**, choose **Structure**, then **Sunken vaults** under **Start with**. With the name `My vaults` you get the files of this page.
+1. Click the plus beside **Structures** and choose **Sunken vaults** under **Start with**. With the name `My vaults` you get the files of this page.
 2. Export the pieces, change them in Minecraft and import them again. [Structures from your own pieces](/iris/studio/63c-own-pieces) shows the whole round.
 3. Open the structure and its list **Pieces**. The plus adds a piece, and **Weight**, **Min**, **Max** and **Zone** are the fields from above.
-4. The picture **Assembly** shows the joined pieces. In the desktop app Iris plans the site, and the list **Refused** says which pieces found no place.
+4. The picture on the tab **Design** shows the joined pieces. In the desktop app Iris plans the site, and the list **Refused** says which pieces found no place.
 
 <div class="studio-demo">
 <p><strong>A doorway with one click</strong></p>

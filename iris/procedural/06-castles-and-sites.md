@@ -7,7 +7,7 @@ tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
-In this guide you set up a trappers' camp and then build a castle with towers, a moat and a yard full of houses. Both are structures: files that say which recipes stand together. Iris plans every camp and every castle anew, to fit the land.
+In this guide you set up a trappers' camp and then build a castle with towers, a moat and a yard full of houses. Both are structures: files that say which procedural objects stand together. Iris plans every camp and every castle anew, to fit the land.
 
 ![A camp with striped tents around a fire, a castle with a moat, the same castle as a ruin, and the castle inside a wooden palisade](https://media.volmitsoftware.com/iris-assets/procedural/guide/06-both.webp)
 
@@ -16,7 +16,7 @@ There are two kinds of plan:
 - A **site** arranges things around a middle, such as tents around a fire, graves in rows or stones in a circle.
 - A **compound** puts buildings inside a wall, such as a castle, a fort or a monastery.
 
-You need to know what a part, a role and a variant are, from [Your First Recipe](/iris/procedural/01-first-recipe). The keep and the houses of the castle are explained in [Make a House](/iris/procedural/04-houses).
+You need to know what a part, a role and a variant are, from [Your First Procedural Object](/iris/procedural/01-first-object). The keep and the houses of the castle are explained in [Make a House](/iris/procedural/04-houses).
 
 ## Pitch the tents
 
@@ -147,7 +147,7 @@ Now put them together. Save this as `structures/trapper-camp.json`.
 
 ## Add the supplies
 
-`choose` picks one of several parts, so one recipe makes barrels, a drying rack, a pile of logs or a workbench. Save it as `procedural/camp/supplies.json`.
+`choose` picks one of several parts, so one procedural object makes barrels, a drying rack, a pile of logs or a workbench. Save it as `procedural/camp/supplies.json`.
 
 ```json
 {
@@ -742,11 +742,11 @@ For a graveyard or a stone circle, change `pattern` to `GRID` or `RING`. All fou
 
 ## In Iris Studio
 
-1. Open **Pack**, click **New** and choose **Castle**. **Border fort** under **Start with** is a finished one to change. For a camp, choose **Structure** and start with **Stone circle**.
-2. The **Design** tab has the lists **Main**, **Buildings** and **Center**, or **Objects** and **Center** for a camp. The plus adds an entry, and **Place** chooses the recipe.
+1. Click the plus beside **Castles**. **Border fort** under **Start with** is a finished one to change. For a camp, click the plus beside **Structures** and start with **Stone circle**.
+2. The **Design** tab has the lists **Main**, **Buildings** and **Center**, or **Objects** and **Center** for a camp. The plus adds an entry, and **Place** chooses the object.
 3. **Wall** holds the towers, the gates and the moat.
 4. **Themes** and **Decay** are at the end of the **Structure** tab. The slider **Decay** above the pictures shows the buildings older and changes nothing in the file.
-5. To draw a tent, open a recipe, click **Add root** and choose **Drawing**. You paint each layer on a grid.
+5. To draw a tent, open a procedural object, click **Add part** and choose **Drawing**. You paint each layer on a grid.
 
 The [desktop app](/iris/studio/73-desktop-app) shows the whole castle with its wall and plans it again after every change. [Forts and castles](/iris/studio/63b-generated-structures#forts-and-castles) lists the names of all settings.
 

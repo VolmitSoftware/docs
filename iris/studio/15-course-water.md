@@ -2,7 +2,7 @@
 title: "Course 5: Water"
 description: "Give Pine Coast a river, streams, lakes and ponds, and learn what decides where water runs"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, course, water, rivers, lakes, sea"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -29,8 +29,8 @@ Two things decide what the sea looks like, and you have set both:
 
 | What | Where it is | Value in Pine Coast | Another value |
 |---|---|---|---|
-| How high the water stands | **Pack → Dimension → Design**, **Build limits**, **Sea level** | `63` | Every biome counts its height from here. With `75` sea and land both rise by 12 blocks, and the coast stays where it is |
-| How deep the bottom lies | **Pack → Biomes → Sea → Design**, **Min** and **Max** | `-36` and `-6` | `-12` and `-3` is a shallow sea that players can walk through in places. `-60` and `-20` is a dark one |
+| How high the water stands | **Dimension** in the tree, **Design**, **Geography**, **Build limits**, **Sea level** | `63` | Every biome counts its height from here. With `75` sea and land both rise by 12 blocks, and the coast stays where it is |
+| How deep the bottom lies | **Biomes** in the tree, **Sea**, **Design**, **Geography**, **Min** and **Max** | `-36` and `-6` | `-12` and `-3` is a shallow sea that players can walk through in places. `-60` and `-20` is a dark one |
 
 > To get more sea, do not raise the sea level. Lower **Land chance** in the dimension, as you saw in [lesson 3](/iris/studio/13-course-biomes#how-large-everything-is).
 {.is-info}
@@ -39,20 +39,20 @@ Two things decide what the sea looks like, and you have set both:
 
 <div class="studio-demo">
 <p><strong>Turn water on with Winding river</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/river-editor.webm" aria-label="Opening Water in Pack, choosing Winding river in Water templates and opening 3D" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/river-editor.webm" aria-label="Clicking Water in the tree, choosing Winding river in Water templates and opening 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **Water**. The water settings of the dimension open.
+1. Click **Water** in the tree. The water settings of the dimension open.
 2. A line says **Hydrology is off in Pine Coast.** That is why there is no river yet. You could switch it on with **Enable hydrology** beside it, and the template in the next step does it for you.
 3. Click **Water templates** and choose **Winding river**. It turns water on and gives the river long bends, a stony bed and flat ground beside it.
 4. Click **3D** above the preview to see the land with its water.
 
-![The Water editor with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/hydrology.webp)
+![The page Water with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/hydrology.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Water templates** | Ready groups of settings. You can use several, one after the other |
-| 2 | **Channel**, **Pond**, **Map**, **3D** | What the preview shows. **Channel** cuts through one river, so you see its bed and banks |
+| 2 | **Channel** to **Region caves** | What the preview shows. **Channel** cuts through one river, so you see its bed and banks. **3D** shows the land with its water |
 | 3 | **stream**, **river**, **major** | The size you are changing |
 | 4 | The tabs | **Climate** is about how much water there is, **Channels** about flowing water, **Ponds** about ponds and lakes |
 | 5 | **Catchment** | The land that has to drain to a place before this size begins, in square blocks |
@@ -102,7 +102,7 @@ Scroll up and open the tab **Climate**. The first number, **Water density**, is 
 
 At `1` every place where water could be has water. At `0.3` Iris keeps about a third of them, and at `0` none. Pine Coast stays at `1`, because a northern coast is wet and because a river is the easiest way for players to find their way home.
 
-Rain also depends on the biome. You have already set it: **Climate** in the window **Create biome** gave the meadow **Temperate** and the highlands **Polar**. Open **Highlands** under **Pack → Biomes**, click **Design** and the tab **Geography**, and scroll to **Local climate** to see the two numbers behind it.
+Rain also depends on the biome. You have already set it: **Climate** in the window **New biome** gave the meadow **Temperate** and the highlands **Polar**. Click **Biomes** in the tree, then **Highlands**, **Design** and **Geography**, and scroll down on the right to **Local climate**. There are the two numbers behind it.
 
 | Biome | **Rainfall** | **Pond density** | What it means |
 |---|---|---|---|
@@ -111,7 +111,7 @@ Rain also depends on the biome. You have already set it: **Climate** in the wind
 
 Press **Tropical** for the meadow if you want it wet: more streams, and more than twice as many ponds.
 
-[Water](/iris/studio/60-hydrology) explains every setting of this editor, and [Rivers](/iris/36-rivers) in the Iris guide shows deltas, gorges and waterfalls.
+[Water](/iris/studio/60-hydrology) explains every setting of this page, and [Rivers](/iris/36-rivers) in the Iris guide shows deltas, gorges and waterfalls.
 
 ## Find your river
 
@@ -120,12 +120,12 @@ Press **Tropical** for the meadow if you want it wet: more streams, and more tha
 
 <div class="studio-demo">
 <p><strong>From the Rivers map to the river bank</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/find-river-editor.webm" aria-label="Opening the Rivers map, clicking River in the list and opening the middle of the map in 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/find-river-editor.webm" aria-label="Opening the Rivers map, clicking River in the list, then a river on the map, and opening that place in 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Rivers map** above the picture, or press `4`. The view **Map** opens with the layer **Rivers**. The land is dark, so the water stands out.
+1. Click **Rivers map** above the picture, or press `4`. **Map** opens with the layer **Rivers**. The land is dark, so the water stands out.
 2. Click **River** in the list on the right. Everything else fades.
-3. Click **View in 3D**, the cube below the list. **3D world** opens with the middle of the map as blocks, a square of 512 by 512.
+3. Click the river on the map. A panel for this place opens at the top right. Click **View in 3D**, the cube in its first line. **3D world** opens with the land around the river as blocks, a square of 512 by 512.
 
 ![The Rivers map with a wide river, streams, ponds and purple grottos](https://media.volmitsoftware.com/iris-assets/studio/course/rivers-map.webp)
 
@@ -133,7 +133,7 @@ The purple lines are **grottos**, sea caves in the tall parts of the coast.
 
 ## Check your work
 
-- Open **Pack → Water** and the tab **Climate**: **Enable hydrology** is on.
+- Click **Water** in the tree and open the tab **Climate**: **Enable hydrology** is on.
 - The map layer **Rivers** shows streams, at least one river, and a pond or a lake. If the map has none, open **3D world**, click the arrows beside **Seed** and go back to **Rivers**.
 - There is no **Project issues** sign at the top right.
 

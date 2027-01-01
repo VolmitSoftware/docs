@@ -317,7 +317,7 @@ See [07 - Pregeneration](/iris/07-pregeneration).
 | `undo` | `u` | Both | `[amount=1]` | Undo pastes |
 | `we` | | **Bukkit** | — | Wand plus import of the WorldEdit selection |
 
-The [object view and the object grid](/iris/studio/54-objects) of Iris Studio fix trees whose leaves would decay.
+**Fix leaves** in Iris Studio repairs [objects](/iris/studio/54-objects) whose leaves would decay, one at a time or many at once.
 
 ---
 

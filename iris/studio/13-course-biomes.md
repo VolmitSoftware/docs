@@ -2,7 +2,7 @@
 title: "Course 3: Biomes"
 description: "Divide the land into pine forest, meadow, highlands, beach and sea, and choose how large they are"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, course, biomes, regions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -47,12 +47,12 @@ So the sea is not a hole in the land that fills up. It is a biome with ground be
 
 <div class="studio-demo">
 <p><strong>Rename the region and the biome</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/names-editor.webm" aria-label="Renaming the region Starter to Lowlands and the biome Starter Plains to Pine Forest with Manage resource" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/names-editor.webm" aria-label="Renaming the region Starter to Lowlands and the biome Starter Plains to Pine Forest with the three dots of their lines" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **Regions**, then **Starter**.
-2. Click **Manage resource**, the three dots at the top right. Type `Lowlands` in **Name** and click **Rename**. The dimension, which refers to this region, learns the new name by itself.
-3. Click **Back to Pack**, then **Biomes**, then **Starter Plains**, and rename it to `Pine Forest` in the same way.
+1. Click **Regions** in the tree and then **Starter**.
+2. Click the three dots in its line and then **Rename**. Type `Lowlands` in **Name** and click **Rename**. The dimension, which refers to this region, learns the new name by itself.
+3. Click **Biomes**, then **Starter Plains**, and rename it to `Pine Forest` in the same way.
 
 A name is for you. Studio makes the file name from it, with small letters and hyphens: this biome is now the file `pine-forest.json`. Commands on the server use the file name.
 
@@ -63,7 +63,7 @@ A name is for you. Studio makes the file name from it, with small letters and hy
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/forest-editor.webm" aria-label="Setting the Minecraft biome taiga and the heights 3 to 46 of the pine forest" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Design** in the header of **Pine Forest**, then the tab **Geography** below it.
+1. Stay on the page of **Pine Forest**. **Design** is open with its tab **Geography**. The land of the forest is in the middle, and its settings are on the right.
 2. Click the choice behind **Biome**, type `taiga` and click **minecraft:taiga**.
 3. Do the same behind **Vanilla biome**.
 4. Type `3` in **Min** and `46` in **Max** under **Terrain offsets**.
@@ -77,29 +77,30 @@ A name is for you. Studio makes the file name from it, with small letters and hy
 
 ## Meadow
 
-A new biome is quickest with **Create biome**. It fills in a whole landscape, and you change what does not fit.
+A new biome is quickest when you start with a finished landscape. It fills in every setting, and you change what does not fit.
 
 <div class="studio-demo">
 <p><strong>Create the meadow</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/meadow-editor.webm" aria-label="Opening Create biome in the lowlands, choosing Meadow, naming it and leaving out the plants" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/meadow-editor.webm" aria-label="Opening the window New biome with the plus beside Biomes, naming the biome, starting with Meadow and leaving out the plants" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Lowlands** under **Pack → Regions** and click **Design**. The map shows its biomes. Click **Create biome** above it.
-2. Click **Meadow**. The form fills in and the preview shows low green land.
-3. Type `Meadow` in **Name**.
-4. Choose **None** behind **Ground cover**. Plants get [a lesson of their own](/iris/studio/17-course-plants).
-5. Click **Create biome** at the bottom.
+1. Click the plus beside **Biomes** in the tree. The window **New biome** opens.
+2. Type `Meadow` in **Name**.
+3. Click the choice behind **Start with** and take **Meadow**. The form fills in and the preview shows low, flat land.
+4. Look at **Land region**. It says **Lowlands**, so this region gets the meadow.
+5. Choose **None** behind **Ground cover**. Plants get [a lesson of their own](/iris/studio/17-course-plants).
+6. Click **Create**. The page of the meadow opens. Its ground is still brown in places. [Lesson 4](/iris/studio/14-course-materials) turns it green.
 
-![The Create biome window with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/create-biome.webp)
+![The New biome window with six numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/create-biome.webp)
 
 | | Name | What it does | Value for the meadow |
 |---|---|---|---|
-| 1 | The landscapes | Fill in the whole form | **Meadow** |
-| 2 | **In region** | Shows the biome between its neighbors. **Biome only** shows it alone | |
-| 3 | **Name** | What the biome is called | `Meadow` |
-| 4 | **Land region** | The region that gets the biome | **Lowlands** |
-| 5 | **Terrain** | The shape and height of the ground. Studio makes a terrain shape for it | **Low meadow**, 2 to 6 blocks above the sea |
-| 6 | **Climate** | How much rain falls, for the rivers of [lesson 5](/iris/studio/15-course-water) | **Temperate** |
+| 1 | **Name** | What the biome is called | `Meadow` |
+| 2 | **Start with** | A landscape that fills in the whole form | **Meadow** |
+| 3 | **Land region** | The region that gets the biome | **Lowlands** |
+| 4 | **Terrain** | The shape and height of the ground. Studio makes a terrain shape for it | **Low meadow**, 2 to 6 blocks above the sea |
+| 5 | **Climate** | How much rain falls, for the rivers of [lesson 5](/iris/studio/15-course-water) | **Temperate** |
+| 6 | **In region** | Shows the biome between its neighbors. **Biome only** shows it alone | |
 
 **Low meadow** is almost flat. That is on purpose: after hilly forest an open plain feels wide, and it is the best place to build.
 
@@ -112,24 +113,23 @@ The forest still stands in the lists **Sea biomes** and **Shore biomes** of the 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/sea-editor.webm" aria-label="Adding a sea biome to the lowlands, removing the forest from the list Sea biomes and setting heights below zero" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Lowlands** again. Click the plus beside **Sea biomes** and then **Create biome** at the bottom of the list.
+1. Click **Regions** in the tree and then **Lowlands**. The lists of its biomes are on the right. Click the plus beside **Sea biomes** and then **Create biome** at the bottom of the list.
 2. Type `Sea` in **Name** and click **Create**.
 3. The list **Sea biomes** has two entries. Click the X at the end of the line **Pine Forest**, so that only **Sea** is left. Otherwise forest also grows on the bottom of the sea. The small cross before the number is not a button. It means "times".
-4. Click **Sea** in the list. Its own page opens, with the tab **Geography** in front.
+4. Click **Sea** in the list. Its own page opens.
 5. Choose **minecraft:cold_ocean** in **Biome** and in **Vanilla biome**.
 6. Type `-36` in **Min** and `-6` in **Max**.
 
-Now do the same for the beach. Use the plus beside **Shore biomes**, the name `Beach`, the biome **minecraft:beach**, and the heights `0` and `3`. Take **Pine Forest** out of the list **Shore biomes**.
+Now open **Lowlands** again and do the same for the beach. Use the plus beside **Shore biomes**, the name `Beach`, the biome **minecraft:beach**, and the heights `0` and `3`. Take **Pine Forest** out of the list **Shore biomes**.
 
-![The region Lowlands with five numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/region-panel.webp)
+![The region Lowlands with four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course/region-panel.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Create biome** | Makes a land biome and adds it to this region |
-| 2 | **Land biomes** | The biomes on dry ground |
-| 3 | **Sea biomes** | The biomes below the water line |
-| 4 | **Shore biomes** | The strip between the two |
-| 5 | The X at the end of a line | Takes the biome out of the list. The biome stays in the pack, and `Ctrl` + `Z` puts the entry back |
+| 1 | The plus of **Land biomes** | Adds a biome for dry ground |
+| 2 | The plus of **Sea biomes** | Adds a biome for the ground below the water line |
+| 3 | The plus of **Shore biomes** | Adds a biome for the strip between the two |
+| 4 | The X at the end of a line | Takes the biome out of the list. The biome stays in the pack, and `Ctrl` + `Z` puts the entry back |
 
 | Biome | **Min** | **Max** | Why |
 |---|---|---|---|
@@ -142,22 +142,22 @@ The mountains get a region of their own. That way they stand together in some pa
 
 <div class="studio-demo">
 <p><strong>A second region</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/region-editor.webm" aria-label="Opening the dimension on its Design tab and creating the region Uplands with the pine forest as its first biome" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/region-editor.webm" aria-label="Making the region Uplands with the plus beside Regions and the pine forest as its first biome" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **Dimension**, then **Design**. Click **Create region** above the map.
+1. Click the plus beside **Regions** in the tree. The window **New region** opens.
 2. Type `Uplands` in **Name**. **First land biome** is already **Pine Forest**.
-3. Click **Create region**.
+3. Click **Create**.
 
 <div class="studio-demo">
 <p><strong>Mountains for the uplands</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/highlands-editor.webm" aria-label="Creating the biome Highlands with the terrain Mountain range in the uplands, then adding the sea and the beach to the region" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. The new region is open. Click **Create biome** and then **Forest**.
-2. Type `Highlands` in **Name**.
+1. The new region is open. Click the plus beside **Biomes**.
+2. Type `Highlands` in **Name** and take **Forest** behind **Start with**. **Land region** says **Uplands**, because this region is open. If it names another one, choose **Uplands** there.
 3. Choose **Mountain range** in **Terrain**, **Polar** in **Climate** and `minecraft:windswept_hills` in **Minecraft biome**.
-4. Choose **None** in **Object** and **Ground cover**. Click **Create biome**.
+4. Choose **None** in **Object** and **Ground cover**. Click **Create**.
 5. Open the region **Uplands** again. Click the plus beside **Sea biomes** and choose **Sea**. Click the plus beside **Shore biomes** and choose **Beach**.
 
 | **Terrain** | Blocks above the sea | What it looks like |
@@ -182,10 +182,10 @@ Studio gives every biome a color for the maps. The pine forest gets a blue, so i
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course/colors-editor.webm" aria-label="Adding the setting color to the pine forest, typing a hex color and looking at the map" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pine Forest** under **Pack → Biomes** and click the tab **Settings**. It lists every setting of the biome.
+1. Click **Biomes** in the tree, then **Pine Forest**, then the tab **Settings**. It lists every setting of the biome.
 2. Type `color` in **Find a setting** and click the line **color**. The window **Color** opens.
 3. Type `#2F6B46` in **Hex color** and press Enter. Click **Use color**.
-4. Click **Meadow** in the list on the left and do steps 2 and 3 again. Then do the other three.
+4. Click **Meadow** in the tree, then **Settings**, and do steps 2 and 3 again. Then do the other three.
 
 | Biome | Color |
 |---|---|
@@ -197,22 +197,22 @@ Studio gives every biome a color for the maps. The pine forest gets a blue, so i
 
 ## How large everything is
 
-Click **Views** and then **Map**. All five biomes are there, in small patches: a walk of one minute leads through a forest, a meadow and across a bay. That can be fun. Pine Coast should feel wide, so it gets larger numbers.
+Click **Map** in the tree. All five biomes are there, in small patches: a walk of one minute leads through a forest, a meadow and across a bay. That can be fun. Pine Coast should feel wide, so it gets larger numbers.
 
-A biome that is missing here stands in no list. Open its region in **Pack** and add it with the plus beside **Land biomes**, **Sea biomes** or **Shore biomes**.
+A biome that is missing here stands in no list. Open its region in the tree and add it with the plus beside **Land biomes**, **Sea biomes** or **Shore biomes**.
 
 <div class="studio-demo">
 <p><strong>From patches to a coast</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course/sizes-editor.webm" aria-label="Setting Land chance to 0.8, Continent zoom to 4, Region zoom to 8 and Biome zoom to 4 while the map changes" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course/sizes-editor.webm" aria-label="Setting Land chance to 0.8, Continent zoom to 4, Region zoom to 8 and Biome zoom to 4 while the map changes, and Shore width to 5 in both regions" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Dimension** and click **Design**. The group **Geography** is on the right, below **World settings**. The map beside it shows only the two regions, so you see most of the effect in step 7.
+1. Click **Dimension** in the tree. The group **Geography** is on the right, below **World settings**. Click **Biome map**, the small tree above the picture. Now the picture shows the biomes, and it follows every number you type.
 2. Type `0.8` in **Land chance** and press Enter. More of the world is land.
 3. Type `4` in **Continent zoom**. Land and sea become larger.
-4. Type `8` in **Region zoom**. The lowlands and the uplands reach further, and the map shows it.
+4. Type `8` in **Region zoom**. The lowlands and the uplands reach further.
 5. Type `4` in **Biome zoom**. Forests and meadows become larger inside their regions.
-6. Click **Lowlands** in the list **Regions** on the right, scroll down to **Biome scale** and type `5` in **Shore width**. Do the same in **Uplands**.
-7. Click **Map** in **Views** to see the result: wide land, long coasts and a few large biomes.
+6. Open the region **Lowlands**, scroll down on the right to **Biome scale** and type `5` in **Shore width**. Do the same in **Uplands**.
+7. Click **Map** in the tree to see the result: wide land, long coasts and a few large biomes.
 
 | Name | What it does | Starts with | Pine Coast | Higher | Lower |
 |---|---|---|---|---|---|
@@ -244,9 +244,9 @@ Keep **Region zoom** larger than **Biome zoom**. A region that is smaller than i
 
 ![The map of biomes with its legend](https://media.volmitsoftware.com/iris-assets/studio/course/biomes-map.webp)
 
-- **Map** in **Views** shows five colors, and the list on the right names all five biomes.
+- **Map** shows five colors, and the list on the right names all five biomes.
 - **3D world** shows hills and high mountains. Click the arrows beside **Seed** until you come to a bay. The beach is still green and gets its sand in the next lesson.
-- There is no **Project issues** sign at the top right. **Design observations** in **Overview** lists the three land biomes, because they have no vegetation yet.
+- There is no **Project issues** sign at the top right. The tab **Design observations** in **Overview** lists the three land biomes, because they have no vegetation yet.
 
 Save a ZIP and rename it to `pine-coast-3.zip`.
 

@@ -47,7 +47,7 @@ The slope gate uses rise divided by horizontal distance. Strength reaches its co
 The table lists each profile’s density and crack noise. Active deformation starts above fluid level plus 8 blocks and fades across 24 blocks of base elevation.
 Each pack retains its own materials, decoration, objects, and ores. Floating islands keep their separate shape settings.
 
-The named tree recipes use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
+The procedural trees use `heartwood` for ground contact and `crown` for foliage. Roots can extend up to four blocks to meet the terrain.
 
 ## Overworld treatment
 
@@ -77,9 +77,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `estranged/emberbark-woods` | Trees | `procedural/trees/estranged/emberbark`, `procedural/trees/estranged/tall-emberbark` |
 |  | Undergrowth | `procedural/undergrowth/tundra/autumn-bramble` |
@@ -105,7 +105,7 @@ In that immediate child choice it contributes `1` of `2` slots (50.00%); later c
 - **Overworld:** `minecraft:forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:short_grass`, `minecraft:fern`, `minecraft:torchflower`, `minecraft:orange_tulip`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
 - **Underworld:** `minecraft:warped_forest` identity; surface 1 block: `minecraft:warped_nylium`, `minecraft:netherrack`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:blackstone`; ground cover `minecraft:warped_roots`, `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:fire`.
 
-Flame poplars stand close together here in young and full-grown forms. Charred trees, fallen trunks and stumps stand among them, with burning bushes and river stones between. The grove uses recipes only and places no saved trees.
+Flame poplars stand close together here in young and full-grown forms. Charred trees, fallen trunks and stumps stand among them, with burning bushes and river stones between. The grove uses procedural objects only and places no saved trees.
 
 ```none
 /iris find biome estranged/emberbark-poplar-grove

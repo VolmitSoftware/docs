@@ -2,7 +2,7 @@
 title: "Iris Studio: Noise designer"
 description: "Put noises on a canvas, connect them with operations and use the result as the ground of a biome"
 published: true
-date: 2026-12-24T23:45:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, noise, expression, generator, terrain"
 editor: markdown
 dateCreated: 2026-12-24T23:45:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-24T23:45:00.000Z
 
 In the noise designer you build your own [noise](/iris/studio/01-concepts#noise). You put patterns on a canvas as small boxes, draw lines between them, and see at once what comes out. One box holds soft hills, another holds rough ground, a third mixes them.
 
-What you make here is called a *noise design*. The designer is its **Design** tab. You find your designs under **Pack → Noise designs**.
+What you make here is called a *noise design*. The designer is its tab **Design**. Click **Noise designs** in the tree to see all of yours, then click one to open it.
 
 ![A design with seven nodes, its picture and the settings of one node](https://media.volmitsoftware.com/iris-assets/studio/generators/designer.webp)
 
@@ -23,7 +23,7 @@ If you have never worked with noise, read [What noise is](/iris/studio/58-noise#
 <video src="https://media.volmitsoftware.com/iris-assets/studio/generators/designer-first-editor.webm" aria-label="Making a new noise design, adding SIMPLEX and CLOUDS, setting the amount of the blend and turning the result into a relief" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Press `Ctrl K` (`Cmd K` on a Mac), type `New noise design` and press `Enter`. Type `Hills` in **Name** and click **Create**. The design opens with an empty canvas.
+1. Click the plus beside **Noise designs** in the tree. Type `Hills` in **Name** and click **Create**. The design opens and offers six [finished mixes](#start-from-a-mix). This time you build your own.
 2. Click **Add noise**. Type `simplex` in **Search choices** and click **SIMPLEX**. A box called *simplex* appears, with a line to the box *Result*.
 3. Type `5` in **Zoom** and press `Enter`. The hills are five times as wide.
 4. Click **Add noise** again and choose **CLOUDS**, a style with finer detail. The designer puts a *Blend* between the two noises.
@@ -41,13 +41,13 @@ The hills are finished. Next they go into the world:
 
 <div class="studio-demo">
 <p><strong>Give the hills to a biome</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/designer-biome-editor.webm" aria-label="Using a design as terrain shape, choosing a biome, setting the terrain band and looking at the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/generators/designer-biome-editor.webm" aria-label="Using a design as terrain shape, adding it to a biome with a band from 4 to 70 and turning the land in 3D" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 11. Click **Use as terrain shape**. The name of the design stands in **Name** already. Click **Create**. The new [terrain shape](/iris/studio/01-concepts#generator) opens.
-12. Click **Use in biome** and choose a biome.
-13. Type `4` in **Minimum offset** and `70` in **Maximum offset**. The ground of the biome now lies between 4 and 70 blocks above sea level.
-14. Click **Add terrain band**, then open **3D world** to see your land.
+12. Click **Biomes** in the tree and open the biome that gets this ground.
+13. Click **Add terrain shape** below **Terrain offsets** and choose **Hills**.
+14. Type `4` in **Min** and `70` in **Max**, and press `Enter` after each. The ground of the biome now lies between 4 and 70 blocks above sea level, and the picture beside it is your land.
 
 Changes to the design reach the biome by themselves. The terrain shape only points to the design, so you never have to do steps 11 to 14 again for the same hills.
 
@@ -69,6 +69,17 @@ An empty design shows six finished mixes as land. Click one to put its boxes on 
 
 ![The six mixes as relief pictures](https://media.volmitsoftware.com/iris-assets/studio/generators/designer-mixes.webp)
 
+The panel **New noise design** has more to begin with. These are formulas without any chance in them, so they look the same everywhere and with every seed:
+
+| **Start with** | What you get |
+|---|---|
+| **Blank** | The empty design with the six mixes |
+| **Rings** | Round waves around the middle of the world |
+| **Ripples** | Even bumps in rows |
+| **Ridges** | Long wavy crests side by side |
+| **Terraces** | Even hills cut into steps |
+| **Island** | One round island in the middle of the world, with a radius of 195 blocks |
+
 ## The screen
 
 | Name on screen | What it does |
@@ -78,7 +89,7 @@ An empty design shows six finished mixes as land. Click one to put its boxes on 
 | **Arrange** | Puts all boxes in order, from left to right. It stays on until you move a box yourself |
 | **Zoom out**, **Zoom in** | Change the size of the boxes on the canvas |
 | **Show all nodes** | Moves the canvas so that every box is visible |
-| **Use as terrain shape** | Makes a terrain shape from the design. If one uses the design already, the button opens it. If several do, you choose one |
+| **Use as terrain shape** | Puts the design into the world. See [below](#use-as-terrain-shape) |
 | The canvas | Your boxes and lines |
 | **Result** | The large picture of what comes out at the end |
 | The settings on the right | The selected node. When nothing is selected they show the result, the formula and the preview |
@@ -228,7 +239,9 @@ These nodes have no inputs.
 | **Engine value** | A number of the running world, such as its lowest height |
 | **Engine stream** | A value of the running world for each place, such as the slope |
 
-*Engine value* and *Engine stream* have no picture, because Studio has no running world to ask. The node says **Needs a world**, and so does every node after it.
+*Engine value* and *Engine stream* take their numbers from a running world, so they have no small picture. The node says **Needs a world**, and so does every node after it. The large picture says **No preview** then, in the browser and in the desktop app. The design works in the world all the same.
+
+A noise that reads an [image map](/iris/studio/59-image-maps) has no small picture either. Its large picture comes from Iris: in the [desktop app](/iris/studio/73-desktop-app) at once, and in a browser connected with it after a click on **Sample with Iris**.
 
 ## The result
 
@@ -236,9 +249,11 @@ These nodes have no inputs.
 |---|---|
 | **Terrain**, **Signed**, **Grayscale** | The colors of all pictures. They never change the world |
 | **2D**, **3D** | A flat picture or a relief you can turn with the right mouse button |
+| **Fit range** | Stretches the colors from the smallest to the largest value in view. The noise stays the same |
 | **Measure area** | Drag over a part of the picture to read only its values |
 | **Reset view** | Back to the middle of the world |
 | **Save noise image** | Downloads the picture |
+| **Sample with Iris** | Asks Iris for the picture of a design that reads an [image map](/iris/studio/59-image-maps). It is there in a browser with a [connected desktop app](/iris/studio/73-desktop-app) |
 | **Enlarge the result**, **Show the nodes** | Gives the picture the whole height, and brings the canvas back |
 
 The chart and the numbers below the picture are explained under [Read the picture](/iris/studio/58-noise#read-the-picture).
@@ -260,16 +275,16 @@ Click the empty canvas to see these settings.
 
 | Name on screen | What it does | Start with and limits |
 |---|---|---|
-| **Seed** | The world seed for the pictures | 1337 |
+| **Seed** | The world seed for the pictures. **Next sample** beside it picks another one | 1337 |
 | **Span** | How many blocks fit into the width of the picture | 1024, from 4 to 65536 |
 | **Center X**, **Center Z** | The block in the middle | 0, 0 |
 | **3D height** | How tall the relief is drawn. The world does not change | 0.45, from 0.01 to 1.08 |
 
-**Used by** lists the terrain shapes that use this design.
+The tab [**Uses**](/iris/studio/64-pack-references) names the terrain shapes that use this design.
 
 ## Use as terrain shape
 
-A biome takes its ground from terrain shapes. **Use as terrain shape** makes one that has your design as its only layer. The way back is **Edit noise design** in the **Layer** tab of the terrain shape.
+A biome takes its ground from terrain shapes. **Use as terrain shape** makes one that has your design as its only layer. When one uses the design already, the button opens it. When several do, you choose one. The way back is **Edit noise design** in the **Layer** tab of the terrain shape.
 
 ## The formula
 
@@ -292,7 +307,7 @@ A formula is the shortest way to an exact form. This one makes a round island in
 max(0, 1 - sqrt(x*x + y*y) / 240)
 ```
 
-1. Make a new noise design with the name `Island`.
+1. Click the plus beside **Noise designs** and make a design with the name `Island`.
 2. Type the formula into **Formula** on the right and click **Apply formula**. The boxes appear, and the picture shows a light spot in the middle.
 3. Click the box *Divide* on the canvas and type `400` in **B**. The island grows.
 

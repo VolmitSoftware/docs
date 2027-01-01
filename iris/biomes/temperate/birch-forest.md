@@ -76,9 +76,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `temperate/birch-forest` | Undergrowth | `procedural/undergrowth/temperate/mossy-log` |
 |  | Fungi | `procedural/fungi/surface/fairy-ring` |
@@ -132,7 +132,7 @@ In that immediate child choice it contributes `4` of `12` slots (33.33%); later 
 - **Overworld:** `minecraft:birch_forest` identity; surface 1 block: `minecraft:grass_block`, `minecraft:coarse_dirt`, `minecraft:podzol`; 2-4 blocks: `minecraft:dirt`, `minecraft:coarse_dirt`; 6-18 blocks: `minecraft:stone`, `minecraft:andesite`; ground cover `minecraft:leaf_litter`, `minecraft:red_shrub`, `minecraft:fern`, `minecraft:short_grass`, `minecraft:dandelion`, `minecraft:oxeye_daisy`, `minecraft:azure_bluet`, `minecraft:brown_mushroom`, `minecraft:red_mushroom`.
 - **Underworld:** `minecraft:nether_wastes` identity; surface 1 block: `minecraft:crimson_nylium`, `minecraft:netherrack`, `minecraft:gravel`; 2-4 blocks: `minecraft:netherrack`; 6-18 blocks: `minecraft:netherrack`, `minecraft:basalt`; ground cover `minecraft:crimson_roots`, `minecraft:crimson_fungus`, `minecraft:warped_fungus`.
 
-Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four recipes add young, mature, leaning and forked poplars between them.
+Saved poplars from `trees/poplar/` make up most of the forest: young, mature, leaning, forked and broken trees, fallen trunks and stumps. Four procedural trees add young, mature, leaning and forked poplars between them.
 
 ```none
 /iris find biome temperate/golden-poplar-grove

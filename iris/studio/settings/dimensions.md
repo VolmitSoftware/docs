@@ -2,15 +2,15 @@
 title: "Settings: Dimensions"
 description: "The world itself: size, water level, regions, caves, rivers"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, dimensions"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
 ---
 
-A dimension file is the start of a world: it sets how high the world is, where the water stands, and which regions it is made of. You touch it when you change something about the whole world, such as the size of continents or the rivers. In Studio you change it under **Pack → Dimension**, see [Geography](/iris/studio/52-geography) and [Water](/iris/studio/60-hydrology).
+A dimension file is the start of a world: it sets how high the world is, where the water stands, and which regions it is made of. You touch it when you change something about the whole world, such as the size of continents or the rivers. In Studio you change it under **Dimension**, see [Geography](/iris/studio/52-geography) and [Water](/iris/studio/60-hydrology).
 
-Studio shows it in [Materials](/iris/studio/53-palettes) and edits it in the [Settings](/iris/studio/41-edit-settings) tab. How it works in the world is on [Dimensions](/iris/11-dimensions).
+The [Settings](/iris/studio/41-edit-settings) tab of its page in Studio lists all of them. How it works in the world is on [Dimensions](/iris/11-dimensions).
 
 ## Example {#example}
 
@@ -130,7 +130,7 @@ The file `dimensions/amber-hills.json`:
 | **Continent zoom**<br>`continentZoom`{#continentZoom} | The size of land masses and seas. A higher number makes them wider. | Number, 0.0001 to 512 | `1` |
 | **Region zoom**<br>`regionZoom`{#regionZoom} | The size of the regions. A higher number makes them wider. | Number, 0.0001 to 512 | `1` |
 | **Use mantle**<br>`useMantle`{#useMantle} | Whether Iris runs the steps that need more than one column of blocks: objects, structures, shaped caves and rivers. Turn it off only for tests. | `true` or `false` | `true` |
-| **Prevent leaf decay**<br>`preventLeafDecay`{#preventLeafDecay} | Keeps the leaves of saved objects from decaying. Recipes use their own `leafDecay`. | `true` or `false` | `false` |
+| **Prevent leaf decay**<br>`preventLeafDecay`{#preventLeafDecay} | Keeps the leaves of saved objects from decaying. Procedural objects use their own `leafDecay`. | `true` or `false` | `false` |
 | **Deposits**<br>`deposits`{#deposits} | Ores and other pockets of blocks for the whole dimension. | List. Each entry: [deposit](/iris/studio/settings/surface#depositgenerator) | Empty |
 | **Deposit variants**<br>`depositVariants`{#depositVariants} | Swaps ores between two heights in the whole dimension. The rules of the biome and the region come first, and the first rule that fits wins. | List. Each entry: [swapped ores](/iris/studio/settings/surface#depositvariant) | Empty |
 | **Overlay noise**<br>`overlayNoise`{#overlayNoise} | More noise that is added to the height of the finished ground. | List. Each entry: [noise between two heights](/iris/studio/settings/noise#shapedgeneratorstyle) | Empty |

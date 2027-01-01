@@ -71,13 +71,13 @@ Ordinary wildlife and hostile mobs follow the native spawn tables of the selecte
 
 ## Trees, rocks and colors
 
-Biomes place trees, rocks, undergrowth, crystals and remains from [recipes](/iris/17-procedural-objects) under `procedural/`. Underworld uses the same recipe keys in Nether blocks, apart from the shipwrecks on its shores. A few birch, pale oak, poplar and mushroom biomes add saved models from `objects/`. The page of a biome lists both under **Procedural objects**, and [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) has the trees of all biomes in one place.
+Biomes place trees, rocks, undergrowth, crystals and remains from [procedural objects](/iris/17-procedural-objects) under `procedural/`. Underworld uses the same object keys in Nether blocks, apart from the shipwrecks on its shores. A few birch, pale oak, poplar and mushroom biomes add saved models from `objects/`. The page of a biome lists both under **Procedural objects**, and [17b - Procedural Trees](/iris/17b-procedural-trees#trees-of-the-built-in-packs) has the trees of all biomes in one place.
 
 Each biome also sets its own sky, fog, water, water fog, grass and foliage colors in `customDerivitives`. The table **Colors** on its page has the values of both packs. The Deep Dark keeps the Minecraft colors in Overworld.
 
 ## Relationship to Underworld
 
-Overworld is the geometry authority. Shape changes to its dimension transforms, region and biome selection, terrain generators, cave profiles, children, or floating islands are mirrored into Underworld so equal seeds remain coordinate-compatible. The shapes, placement chances, seeds and support settings of recipes also follow Overworld. Materials, derivatives, colors, ambience, ecology, ores, deposits, and structures keep their dimension-specific treatment.
+Overworld is the geometry authority. Shape changes to its dimension transforms, region and biome selection, terrain generators, cave profiles, children, or floating islands are mirrored into Underworld so equal seeds remain coordinate-compatible. The shapes, placement chances, seeds and support settings of procedural objects also follow Overworld. Materials, derivatives, colors, ambience, ecology, ores, deposits, and structures keep their dimension-specific treatment.
 
 Overworld and Underworld share lowercase active terrain keys, including `mountain/cute_cliffs` and `mountain/cute_cliffs+`. Their terrain selector lists match, including Estranged shores and wetland rarity weights.
 

@@ -2,7 +2,7 @@
 title: "Course 7: Plants and Trees"
 description: "Fill the bare land with grass, flowers, pines, boulders and sea plants"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, course, plants, trees, decorators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -15,7 +15,7 @@ Pine Coast has land, water and caves, but nothing grows on it. In this lesson yo
 
 - **Ground cover**: small plants that take up one or two blocks, such as grass, ferns and flowers. Iris calls one set of them a **decorator**.
 - **Object**: something made of many blocks, such as a tree or a boulder. Iris puts copies of it into the land.
-- **Procedural object**: an object that Studio builds from a recipe. One recipe gives several trees that look alike but are not the same.
+- **Procedural object**: an object that Studio builds from parts, such as a stem and a crown. One of them gives several trees that look alike but are not the same.
 - **Chunk**: a piece of land 16 by 16 blocks. Iris decides chunk by chunk how many objects it plants.
 - **Chance**: how often something happens, from `0` to `1`. `0.1` is one time in ten, `1` is always.
 
@@ -25,11 +25,11 @@ Plants and objects belong to a biome. A fern you add to the pine forest does not
 
 <div class="studio-demo">
 <p><strong>Add ferns to the pine forest</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/ferns-editor.webm" aria-label="Opening the design of the pine forest, adding Forest ferns, raising the chance and walking through the result" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/ferns-editor.webm" aria-label="Opening the pine forest in the tree, adding Forest ferns, raising the chance and walking through the result" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Biomes → Pine Forest** and click **Design**, then the tab **Geography** below it.
-2. On the right, scroll to **Vegetation and objects** and click **Add ground cover**. Choose **Forest ferns**.
+1. Click **Biomes** in the tree and then **Pine Forest**. It opens on its tab **Design**. Click **Geography** below it.
+2. On the right, under **Vegetation and objects**, click **Add ground cover**. Choose **Forest ferns**.
 3. The set opens with its settings. Type `0.4` in **Chance** and press Enter.
 4. Click **Walk around** (the footprints under the picture). Move with `W`, `A`, `S` and `D` and hold the mouse button to look around. Press Escape to leave.
 
@@ -42,7 +42,7 @@ Plants and objects belong to a biome. A fern you add to the pine forest does not
 | 3 | **Chance** | How much of the ground gets a plant | `0.24` for ferns | Higher gives a thicker carpet. Above `0.6` you hardly see the ground. `0.01` is one block in a hundred, and you hardly see the plants |
 | 4 | **Blocks** | The plants in the set. The number behind **×** is the share of each one | Each `1` | Fern `3` and grass `1` gives three ferns for every tuft of grass |
 | 5 | **Stack** | How many blocks high a plant grows, from **Min** to **Max** | `1` and `1` | Only for plants that grow upwards, such as kelp or sugar cane |
-| 6 | The picture with a name | How the plants spread over the land | `STATIC` | `STATIC` spreads them evenly. A style such as `SIMPLEX` makes patches |
+| 6 | **Spread** | How the plants spread over the land | `STATIC` | `STATIC` spreads them evenly. A style such as `SIMPLEX` makes patches |
 | 7 | **Remove** (the X) | Takes the set away | | |
 
 The same place with two chances:
@@ -60,9 +60,9 @@ Each biome can have as many sets as you like, and they share the ground. Where t
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/flowers-editor.webm" aria-label="Adding Meadow grass and Wildflowers to the meadow and changing the style, the chance, the spread zoom and the patch fill of the flowers" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Meadow** in the list on the left, then **Design** and **Geography**. Turn the mouse wheel over the picture until the meadow fills it.
+1. Click **Meadow** in the tree, then **Geography**. Turn the mouse wheel over the picture until the meadow fills it.
 2. Click **Add ground cover** and choose **Meadow grass**. Do it again and choose **Wildflowers**.
-3. The flowers are spread evenly, like sprinkles on a cake. Click the picture named **STATIC**, type `SIMPLEX` and click the entry **SIMPLEX**. The flowers disappear, because the chance is too low for this pattern.
+3. The flowers are spread evenly, like sprinkles on a cake. Click **Spread**, which says **STATIC**, type `SIMPLEX` and click the entry **SIMPLEX**. The flowers disappear, because the chance is too low for this pattern.
 4. Type `0.3` in **Chance** and press Enter. The flowers are back, and they grow in patches.
 5. Type `0.7` in **Spread zoom**, the field that appeared below **SIMPLEX**, and press Enter. The patches get smaller, and there are more of them.
 6. **Patch fill** starts at `0.3`, so there is grass between the flowers of a patch. With `0.9` the middle of a patch is almost full of flowers.
@@ -95,29 +95,29 @@ Why does the chance have to change? The style gives every block a number from `0
 
 ## Build a pine
 
-Trees are objects. You can take a ready-made one or let Studio build one from a recipe. Start with a recipe, because one recipe gives you six different pines.
+Trees are objects. You can take a ready-made one or let Studio build one from parts. Start with your own, because Studio makes six different pines of it.
 
 <div class="studio-demo">
-<p><strong>A pine from a recipe</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/pine-editor.webm" aria-label="Creating a tree in Pack, naming it Pine, choosing Tall spruce and removing the branches" autoplay muted loop playsinline controls preload="metadata"></video>
+<p><strong>A pine of your own</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/slim-pine-editor.webm" aria-label="Making a new tree with the plus beside Trees, naming it Pine, starting with Tall spruce and removing the branches" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Pack**, then **New**, the plus beside **Search pack**, and then **Tree**.
-2. Type `Pine` in **Name**. Click the box beside **Start with** and choose **Tall spruce**.
-3. Click **Create**. The tree opens on its tab **Design**, with its parts listed under **Hierarchy**: a stem, branches with a crown on each, and one big crown. In a wide window this list stands left of the tree, in a narrow one at the top right as in the picture below.
-4. A pine on a windy coast is slim. Click **1 Branches** and then the bin (**Remove part**).
-5. Click the small pictures under **Sketch · 6 variants** to see the six trees this recipe makes.
+1. Click the plus beside **Trees** in the tree on the left. The window **New tree** opens on **Procedural**.
+2. Type `Pine` in **Name**. Click the box beside **Start with** and choose **Tall spruce**. **Blank** would start without any part.
+3. Click **Create**. The pine opens on its tab **Design**. **Parts**, left of the picture, lists what it is made of: a stem, branches with a crown on each, and one big crown. In a narrower window this list stands on the right, and in a small one or on a phone it is below the picture.
+4. A pine on a windy coast is slim. Click **1 Branches**, then the three dots in its line, and choose **Delete**.
+5. Click the small pictures under **Sketch · 6 variants** to see the different trees. The arrows beside the heading show more of them.
 
-![The designer with a slim pine and four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/pine-designer.webp)
+![The designer with a slim pine and four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/slim-pine-parts.webp)
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **New template** | Starts another recipe: other trees, bushes, boulders, arches, mushrooms |
-| 2 | **Hierarchy** | The parts the tree is made of |
+| 1 | **Add part** | Adds one more part to the tree |
+| 2 | **Parts** | The parts the tree is made of |
 | 3 | **Sketch · 6 variants** | The different trees. Iris picks one of them for every place |
-| 4 | **Placement** | Puts the tree into a biome |
+| 4 | **Place** | Puts the tree into a biome |
 
-[Recipes](/iris/studio/56-procedural) explains every part. For now, this pine is good enough to plant. A recipe grows nowhere until a biome places it, and that is the next step.
+[Procedural objects](/iris/studio/56-procedural) explains every part. For now, this pine is good enough to plant. A tree grows nowhere until a biome places it, and that is the next step.
 
 ## Plant a forest
 
@@ -126,8 +126,8 @@ Trees are objects. You can take a ready-made one or let Studio build one from a 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/forest-editor.webm" aria-label="Placing the pine in the pine forest with a chance of 1 and a density of 3" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Placement**, the last tab on the right. In a narrow window its name may be cut off. Then click **Place object**.
-2. Choose **Pine Forest**. **Object placement** opens and shows a piece of the forest with the trees in it. The picture follows every number you type.
+1. Click **Place** above the picture of the pine.
+2. Choose **Pine Forest**. **Object placement** opens and shows a piece of the forest with the trees in it. The picture follows every number you type. Leave **Variants** on **All**, and all six pines grow.
 3. Type `1` in **Chance per chunk** and press Enter. Every chunk gets trees now.
 4. Type `3` in **Density per chunk** and press Enter.
 5. Click **Add placement**. The window closes and Studio opens **Pine Forest**, the biome that holds the placement.
@@ -149,23 +149,23 @@ Trees are objects. You can take a ready-made one or let Studio build one from a 
 
 The same pine may grow in several biomes. Give it to the highlands too, and the forest thins out towards the peaks instead of stopping at a line:
 
-1. Open **Pack → Trees → Pine** and click **Design**.
-2. Click **Placement** and **Place object** and choose **Highlands**.
+1. Click **Trees** in the tree and then **Pine**.
+2. Click **Place** and choose **Highlands**.
 3. Type `0.3` in **Chance per chunk** and leave **Density per chunk** at `1`. Click **Add placement**.
 
 ## Add boulders from the library
 
-You do not have to build everything. Studio brings the recipes of the big Iris worlds with it, and boulders are among them.
+You do not have to build everything. Studio brings the objects of the big Iris worlds with it, and boulders are among them.
 
 <div class="studio-demo">
 <p><strong>Ready-made boulders for the highlands</strong></p>
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/rocks-editor.webm" aria-label="Finding a boulder in the Iris templates and adding it to the highlands" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Overview** in the top bar, then **My templates** and **Browse Iris templates**.
-2. Click **Recipes** and type `boulder` in **Find an Iris template**. Click **Boulder nest · Frost**, a group of snowy rocks.
+1. Click the plus beside **Plants and rocks**, then **My templates** and **Browse Iris templates**.
+2. Click **Procedural** and type `boulder` in **Find an Iris template**. Click **Boulder nest · Frost**, a group of snowy rocks.
 3. Click **Leave unassigned** beside **Place in** and choose **Highlands**.
-4. Click **Add to project**. Studio copies the recipe into your pack, adds a placement with a chance of `0.1` and opens the recipe.
+4. Click **Add to project**. Studio copies the boulders into your pack, adds a placement with a chance of `0.1` and opens them. They are under **Plants and rocks** in the tree.
 
 A copy belongs to you. Changing it does not change the library, and the pack works on every server without anything else.
 
@@ -178,9 +178,9 @@ The sea floor is a biome like any other. Only the **Place** of the plants is dif
 <video src="https://media.volmitsoftware.com/iris-assets/studio/course2/kelp-editor.webm" aria-label="Adding a set to the sea, choosing SEA_FLOOR, changing the block to kelp_plant and making it 3 to 12 blocks high" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Biomes → Sea** and click **Design**, then **Geography**. Click **Add ground cover** and choose **Meadow grass**. It is only a set to start from.
+1. Click **Sea** under **Biomes**, then **Geography**. Click **Add ground cover** and choose **Meadow grass**. It is only a set to start from.
 2. Click the box beside **Place** and choose `SEA_FLOOR`.
-3. Click the picture of the grass. The block list opens. Type `kelp` in **Find a block**, click **kelp plant** and then **Use block**. Do not take **kelp**, which is only the tip of the plant.
+3. Click the picture of the grass under **Blocks**. The block list opens. Type `kelp` in **Find a block**, click **kelp plant** and then **Use block**. Do not take **kelp**, which is only the tip of the plant.
 4. Type `3` and `12` in **Stack**. Each kelp grows between 3 and 12 blocks high. A group named **Tip** appears below. Leave it empty, and the top uses the same block as the rest.
 5. Type `0.1` in **Chance** and press Enter.
 
@@ -204,9 +204,9 @@ You will add things that do not fit. Nothing is lost: every change can go back.
 
 | You want to remove | Do this |
 |---|---|
-| A set of plants | Open the biome, click **Design** and **Geography**, and click the X (**Remove cover 2**) at the end of its line |
+| A set of plants | Open the biome, click **Geography**, and click the X (**Remove cover 2**) at the end of its line |
 | A tree or a boulder from one biome | The same place. Objects stand above the plants under **Vegetation and objects**, each with its own X |
-| The tree itself, everywhere | Remove it from the biomes first. Then open it in **Pack**, click the bin at the top right (**Delete resource**) and then **Delete** |
+| The tree itself, everywhere | Remove it from the biomes first. Then click the three dots beside its name in the tree and choose **Delete**. Click **Delete** once more in the window, which also names the biomes that still use it |
 | Your last step | **Undo** in the top bar, or `Ctrl` + `Z` (`Command` + `Z` on a Mac) |
 
 The X takes the plant out of the biome and leaves its file in the pack. You can place it again at any time.
@@ -215,8 +215,8 @@ The X takes the plant out of the biome and leaves its file in the pack. You can 
 
 - **Vegetation and objects** shows two sets of plants in **Meadow**, one in **Pine Forest** and two in **Sea**.
 - The same group lists **Pine** in **Pine Forest**, and **Pine** and **Boulder nest frost** in **Highlands**.
-- Click **Views** and **3D world**. At the bottom right, click the arrow beside the footprints and then a piece of open ground between the pines. You stand there and see pines, ferns between them and the ground here and there. Escape ends the walk.
-- Click **Overview** in the top bar. Before this lesson it had three **Design observations**, one for each land biome without vegetation. They are gone.
+- Click **3D world** in the tree. At the bottom right, click the arrow beside the footprints and then a piece of open ground between the pines. You stand there and see pines, ferns between them and the ground here and there. Escape ends the walk.
+- Click **Overview** in the tree. Before this lesson it had a tab **Design observations** with three entries, one for each land biome without vegetation. The tab is gone.
 
 Save a ZIP and rename it to `pine-coast-7.zip`.
 

@@ -1,17 +1,17 @@
 ---
 title: "Make Rocks, Mushrooms and Logs"
-description: "Four recipes to copy: mossy rock spires, a giant toadstool, a hollow fallen log and a burst of crystals"
+description: "Four procedural objects to copy: mossy rock spires, a giant toadstool, a hollow fallen log and a burst of crystals"
 published: true
 date: 2026-12-27T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
-A forest is more than its trees. This page has four short recipes for what stands and lies between them, and for a cave. You build the rock in three steps, and the others come as whole files with the numbers to turn.
+A forest is more than its trees. This page has four short procedural objects for what stands and lies between them, and for a cave. You build the rock in three steps, and the others come as whole files with the numbers to turn.
 
 ![A mossy rock spire, a red toadstool with small ones around it, a hollow log and a purple crystal](https://media.volmitsoftware.com/iris-assets/procedural/guide/03-all.webp)
 
-If `role`, `children` or `[2, 5]` tell you nothing yet, read [Your First Recipe](/iris/procedural/01-first-recipe) first.
+If `role`, `children` or `[2, 5]` tell you nothing yet, read [Your First Procedural Object](/iris/procedural/01-first-object) first.
 
 ## Raise a rock
 
@@ -325,16 +325,16 @@ Stems with six sides that run to a point are crystals. Save this as `procedural/
 
 These four come from the tables above. The same parts make corals, arches and basalt columns too. [Which parts make what](/iris/17-procedural-objects#which-parts-make-what) says how.
 
-To place them, add an entry for each to a biome, as for the [stump](/iris/procedural/01-first-recipe#put-it-into-a-biome). The crystals belong in caves, which [Place It in the World](/iris/procedural/09-place-in-the-world) shows.
+To place them, add an entry for each to a biome, as for the [stump](/iris/procedural/01-first-object#put-it-into-a-biome). The crystals belong in caves, which [Place It in the World](/iris/procedural/09-place-in-the-world) shows.
 
 ## In Iris Studio
 
-1. Click **New** in **Pack**, choose **Recipe** and pick a template under **Start with**. **Boulder**, **Crystal fan** and **Giant mushroom** are close to the recipes above.
-2. **Bands**, **Palette** and **Rules** are behind the three dots of a role on the **Materials** tab.
+1. Click the plus beside **Plants and rocks** and pick a template under **Start with**. **Boulder**, **Crystal fan** and **Giant mushroom** are close to the objects above.
+2. **Palette**, **Bands** and **Rules** are below each role on the **Materials** tab.
 3. For the hollow log, add a **Stem** as a child of the log and set its **Mode** to `CARVE`.
 4. A **Cluster** with the layout `SURFACE` has the field **On**, where you choose the role it covers.
 
-The preview in the browser mixes the blocks of a palette without the layers. The [desktop app](/iris/studio/73-desktop-app) shows them with **Generate variants**. [Recipes](/iris/studio/56-procedural#field) has a picture of every setting of a field.
+The preview in the browser mixes the blocks of a palette without the layers. The [desktop app](/iris/studio/73-desktop-app) shows them with **Generate variants**. [Procedural objects](/iris/studio/56-procedural#field) has a picture of every setting of a field.
 
 ## Next
 

@@ -35,7 +35,7 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`; slo
 
 Overworld aquatic mobs follow this biome's native derivative spawn table. See [Temperate ecology](/iris/biomes/temperate#ecology).
 
-Recipes build the `branch-coral` and `brain-coral` forms in both packs. Overworld uses coral blocks with living coral on them. Underworld keeps the shapes in magma and blackstone with shroomlights.
+Procedural objects build the `branch-coral` and `brain-coral` forms in both packs. Overworld uses coral blocks with living coral on them. Underworld keeps the shapes in magma and blackstone with shroomlights.
 
 Derivative `minecraft:lukewarm_ocean`; vanilla derivative `minecraft:ocean`. Primary sea palette: `minecraft:sand`, `minecraft:clay`, `minecraft:gravel`, `minecraft:dirt`, `minecraft:coarse_dirt`. Decorator blocks: `minecraft:soul_sand`, `minecraft:magma_block`, `minecraft:seagrass`, `minecraft:tall_seagrass`, `minecraft:kelp_plant`, `minecraft:sea_pickle`. Registered biome: `overworld:temperate_sea_ocean`.
 
@@ -54,9 +54,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Kind | Recipes |
+| Kind | Objects |
 |---|---|
 | Rocks | `procedural/rocks/seabed/seabed-stones`; `procedural/rocks/coast/sea-stack` |
 | Reef | `procedural/coral/branch-coral`, `procedural/coral/brain-coral`; `procedural/reef/coral-ridge` |

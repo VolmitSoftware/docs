@@ -41,7 +41,7 @@ Biome and region `rarity` values contribute relative weight as `1 / rarity`. Eac
 
 ## Shared paired behavior
 
-Both packs use the same shoreline load keys, generator bands and recipes. Only the shipwrecks differ: they lie stranded on Overworld shores and sunken on Underworld shores. Overworld treatments use sand, sandstone, dirt, grass, snow, ice, stone, mushroom or color-specific shore materials. Underworld treatments retain the geometric identity but replace those surfaces, plants and rocks with blackstone, basalt, soul materials, magma and Nether fungi, and add ash effects and their own biome colors. The Underworld shore files also attach Nether surface/cave spawners.
+Both packs use the same shoreline load keys, generator bands and procedural objects. Only the shipwrecks differ: they lie stranded on Overworld shores and sunken on Underworld shores. Overworld treatments use sand, sandstone, dirt, grass, snow, ice, stone, mushroom or color-specific shore materials. Underworld treatments retain the geometric identity but replace those surfaces, plants and rocks with blackstone, basalt, soul materials, magma and Nether fungi, and add ash effects and their own biome colors. The Underworld shore files also attach Nether surface/cave spawners.
 
 ## Pictures
 
@@ -185,9 +185,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `fallen/shore/fingertip-beach` | Hands and bones | `procedural/fallen/shore/fingertips`; `procedural/fallen/bones/finger-bones`, `procedural/fallen/bones/lone-rib` |
 | `frozen/shore/beach` | Rocks | `procedural/rocks/frost/pressure-ridge` |

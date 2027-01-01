@@ -2,7 +2,7 @@
 title: "Iris Studio: Structures"
 description: "Add villages, dungeons, landmarks, loot and night creatures in the Structures step"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, wizard, structures, loot"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -58,9 +58,9 @@ Three more templates join rooms door to door, so every place has other halls and
 
 [Assemblies](/iris/21c-generated-structures#assemblies) has pictures of all three. Their rooms are saved objects, and you can [change them in Minecraft](/iris/studio/63c-own-pieces).
 
-The preview shows the buildings and not the finished plan. After creating the project, the [desktop app](/iris/studio/73-desktop-app) shows the whole place under **Views → [Structures](/iris/studio/63-structures#go-through-the-plan)**.
+The preview shows the buildings and not the finished plan. After creating the project, the [desktop app](/iris/studio/73-desktop-app) shows the whole place [on its page](/iris/studio/63-structures#go-through-the-plan).
 
-You can have one template in this step. Add more of them later with **New** in **Pack**, as [Generated structures](/iris/studio/63b-generated-structures#make-a-village) shows.
+You can have one template in this step. Add more of them later with the plus beside **Towns**, **Castles**, **Dungeons** or **Structures** in the tree, as [Generated structures](/iris/studio/63b-generated-structures#make-a-village) shows.
 
 ### How far apart
 
@@ -117,7 +117,7 @@ The switch **Generated buildings, ruins and dungeons** keeps them all or removes
 
 Kinds in one row take turns: in every square of 42 by 42 chunks Iris picks a stone circle, a henge, a graveyard, a temple, a camp or another kind of that row. Structures that look alike [keep apart](/iris/18-structures-overview#structures-that-look-alike). No region has all of them. Magnetic badlands has only a shattered gate and the places below the ground.
 
-These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open it under **Views → [Structures](/iris/studio/63-structures)** after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
+These buildings do not appear in the 3D previews of the browser. The samples on the start page have them: click **Rolling hills** or **Continental** there and look for the walled town. To see one from your own dimension, open its [page](/iris/studio/63-structures) after creating the project, or look at the land in the [desktop app](/iris/studio/73-desktop-app). [Generated structures](/iris/21c-generated-structures) explains the rules behind them.
 
 ## Add landmarks
 
@@ -139,7 +139,7 @@ A landmark is one finished model that stands alone in the landscape.
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Overworld**, **Underworld**, **End** | A list for each pack. You can mix them. **End** is there only in a design from that foundation |
+| 1 | **Overworld**, **Underworld**, **End** | A list for each pack. You can mix them. |
 | 2 | A set | Click it to look at it |
 | 3 | **Model 1**, **Model 2** | The models of the set. Iris picks one each time |
 | 4 | **Add set**, **Remove set** | Puts the set into your choice, or takes it out |
@@ -223,8 +223,8 @@ Villages, strongholds and temples of Minecraft are not part of this step. The se
 
 | I want | Where |
 |---|---|
-| Another spacing, or a structure in one biome only | **Pack → Towns**, **Castles**, **Dungeons** or **Structures**, tab **[Placement](/iris/studio/63-structures#where-it-may-stand)** |
+| Another spacing, or a structure in one biome only | **Towns**, **Castles**, **Dungeons** or **Structures** in the tree, tab **[Placement](/iris/studio/63-structures#where-it-may-stand)** |
 | Villages that keep off mountains | **Min height** and **Max height** on the same tab |
 | Other buildings, more of them, or a wall | The same place, tab **[Structure](/iris/studio/63b-generated-structures#choose-what-stands-in-it)** |
-| Another look for a house | **Pack → [Building parts](/iris/studio/63b-generated-structures#make-a-house)**, and [Procedural buildings](/iris/17c-procedural-buildings) |
-| Other things in the chests | **Pack → [Loot](/iris/studio/61-entities-loot)** |
+| Another look for a house | **[Building parts](/iris/studio/63b-generated-structures#make-a-house)**, and [Procedural buildings](/iris/17c-procedural-buildings) |
+| Other things in the chests | **[Loot](/iris/studio/61-entities-loot)** |

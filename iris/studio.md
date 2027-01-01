@@ -2,7 +2,7 @@
 title: "Iris Studio"
 description: "Design Minecraft dimensions for Iris in your browser or in a desktop app"
 published: true
-date: 2026-12-30T12:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -14,10 +14,10 @@ Iris Studio is an editor for Minecraft worlds. You choose the land, water, plant
 
 <div class="studio-demo">
 <p><strong>A dimension comes together</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/learn/intro-editor.webm" aria-label="Dry, bare land in the design steps gets rivers and then a forest, and the whole design turns in the 3D world view" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/learn/intro-editor.webm" aria-label="Dry, bare land in the design steps gets rivers and then a forest, and the whole design turns in the 3D world" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-The clip starts with the bare land of a [template](/iris/studio/01-concepts#template). One switch in the step **Water** adds rivers and lakes, and one in **Vegetation** adds the forest. The last part shows the whole design in the view **3D world**.
+The clip starts with the bare land of a [template](/iris/studio/01-concepts#template). One switch in the step **Water** adds rivers and lakes, and one in **Vegetation** adds the forest. The last part shows the whole design in **3D world**.
 
 If you have never made a world before, start with [Your first dimension](/iris/studio/10-first-dimension). It takes about five minutes.
 
@@ -70,7 +70,7 @@ If you have never made a world before, start with [Your first dimension](/iris/s
 
 ## The workspace
 
-- [Workspace *Sidebar, tabs and panels*](/iris/studio/40-workspace)
+- [Workspace *The tree, pages and panels*](/iris/studio/40-workspace)
 - [Change settings *Edit, add and remove values*](/iris/studio/41-edit-settings)
 - [Blocks and references *Pick blocks and link entries*](/iris/studio/42-blocks-references)
 - [Search and history *Find things and go back*](/iris/studio/43-search-history)
@@ -80,36 +80,46 @@ If you have never made a world before, start with [Your first dimension](/iris/s
 - [Download blocks *Buildings and land for WorldEdit*](/iris/studio/47-download-blocks)
 {.links-list}
 
-## Views
+The next lists follow the [tree](/iris/studio/03-screen-tour#the-tree) of the workspace.
 
-The side **Views** shows what your pack makes. Nothing changes there. The views of materials, objects, structures, caves and image maps are on the pages of their editors below.
+## World
 
 - [Map *Biomes, regions, height and rivers from above*](/iris/studio/50-maps)
-- [3D world *Fly and walk through the land*](/iris/studio/51-world-3d)
-- [Noise atlas *Every noise as a picture and as land*](/iris/studio/68-noise-atlas)
 - [Load layers *Estimates of how much a pack places where*](/iris/studio/67-load-views)
+- [3D world *Fly and walk through the land*](/iris/studio/51-world-3d)
+- [Geography *Arrange regions and biomes*](/iris/studio/52-geography)
+- [Materials *The blocks of the ground*](/iris/studio/53-palettes)
 {.links-list}
 
-## Editors in Pack
+## Land
 
-The side **Pack** changes things. Each page shows the editor and the view that belongs to it.
-
-- [Geography *Arrange regions and biomes*](/iris/studio/52-geography)
 - [Terrain shapes *Draw the shape of the land*](/iris/studio/58-noise)
 - [Noise designer *Mix several noises into one*](/iris/studio/69-noise-designer)
-- [Materials *The blocks of the ground*](/iris/studio/53-palettes)
+- [Noise atlas *Every noise as a picture and as land*](/iris/studio/68-noise-atlas)
+- [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
 - [Water *Rivers, lakes and coasts in detail*](/iris/studio/60-hydrology)
 - [Caves *Look inside the ground and shape it*](/iris/studio/62-cave-explorer)
+{.links-list}
+
+## Nature and builds
+
 - [Objects *Find, import and export trees, rocks and other models*](/iris/studio/54-objects)
-- [Doors *Say where rooms and buildings join*](/iris/studio/54b-doors)
-- [Recipe editor *Build a model from parts*](/iris/studio/55-object-designer)
-- [Recipes *Trees, rocks and buildings that vary*](/iris/studio/56-procedural)
+- [Procedural object editor *Build a model from parts*](/iris/studio/55-object-designer)
+- [Procedural objects *Trees, rocks and buildings that vary*](/iris/studio/56-procedural)
 - [Wild builds *A kraken, a witch tower and whole towns, step by step*](/iris/studio/56b-wild-builds)
 - [Structures *Look at a plan and choose where it stands*](/iris/studio/63-structures)
 - [Generated structures *Make houses, villages, castles and dungeons*](/iris/studio/63b-generated-structures)
 - [Structures from your own pieces *Build parts in Minecraft and let Iris combine them*](/iris/studio/63c-own-pieces)
+- [Doors *Say where rooms and buildings join*](/iris/studio/54b-doors)
+{.links-list}
+
+## Life
+
 - [Creatures and loot *Mobs, spawns and treasure*](/iris/studio/61-entities-loot)
-- [Image maps *Use a picture as a map*](/iris/studio/59-image-maps)
+{.links-list}
+
+## Shared
+
 - [Blocks and mods *Mods and datapacks in your pack, and blocks with a backup*](/iris/studio/57-blocks-mods)
 - [Uses *What needs what*](/iris/studio/64-pack-references)
 {.links-list}

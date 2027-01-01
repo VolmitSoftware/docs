@@ -2,7 +2,7 @@
 title: "Iris Studio: Blocks and references"
 description: "Pick blocks and their states, connect one thing with another, and make what is missing on the way"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, blocks, references, mods"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -17,11 +17,11 @@ Two kinds of values come up all the time. One is a block, such as grass or stone
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/pick-block-editor.webm" aria-label="Replacing the grass of a biome with podzol in the block picker" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Biomes → Rolling hills** and click the tab **Settings**.
+1. Click **Biomes** in the tree, then **Rolling hills**, and open the tab **Settings**.
 2. Click `layers`, then **Item 1**, then `palette`. A palette is the list of blocks a layer is made of. This one holds one block, `minecraft:grass_block`.
 3. Click `minecraft:grass_block` to open the entry, then click the value of `block`. The list of all blocks opens.
 4. Type `podzol` into **Find a block** and click **podzol**.
-5. Click **Use block**. The preview shows the new ground.
+5. Click **Use block**. The preview shows the biome with its new ground.
 
 ![The block picker with numbered places](https://media.volmitsoftware.com/iris-assets/studio/workspace/block-picker.webp)
 
@@ -79,14 +79,14 @@ In the [wizard](/iris/studio/30-wizard-project) you can choose from the blocks o
 
 If you use the same roof block with the same states in twenty places, give it a name. Then you can change all twenty at once.
 
-1. Click **New** in **Pack**, choose **Block**, type `Roof` into **Name** and click **Create**.
-2. Click **Edit block and states**, choose `oak_stairs`, set `facing` and click **Use block**.
-3. Wherever you choose a block, click **Pack blocks** in the list. It shows the blocks of your project only.
+1. Click the plus beside **Blocks**, near the end of the tree. Type `Roof` into **Name** and click **Create**.
+2. On the tab **Design**, click the block. Choose `oak_stairs`, set `facing` and click **Use block**.
+3. Wherever you choose a block, click **Pack blocks** above the list. It then shows only the blocks of your project.
 4. Click **Roof** and then **Use block**.
 
 A setting that uses **Roof** takes over its states. Under **Block states** you see **Inherits**, followed by the block behind the name. Set a state to change it in this one place only.
 
-**Choose backup** in the block names a second block for Minecraft versions that do not have the first one. [Blocks and mods](/iris/studio/57-blocks-mods) has the rest.
+**Choose backup** on the page of the block names a second block for Minecraft versions that do not have the first one. [Blocks and mods](/iris/studio/57-blocks-mods) has the rest.
 
 ## Choose something else in the pack
 
@@ -97,7 +97,7 @@ A region lists its biomes, a biome its trees, a chest its loot table. Each of th
 <video src="https://media.volmitsoftware.com/iris-assets/studio/workspace/reference-editor.webm" aria-label="Replacing the biome of a region, opening the biome from there and going back" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Open **Pack → Regions → Starter**, click **Settings** and then `landBiomes`. These are the biomes that grow on land.
+1. Click **Regions** in the tree, then **Starter**. Open **Settings** and click `landBiomes`. These are the biomes that grow on land.
 2. Click the name **Rolling hills** in **Item 1**. A list shows every biome of the project with its picture.
 3. Type `flower` and click **Temperate Flower Forest**.
 4. Click the arrow out of a box to open the biome.
@@ -105,7 +105,7 @@ A region lists its biomes, a biome its trees, a chest its loot table. Each of th
 
 ![The list of biomes for a reference](https://media.volmitsoftware.com/iris-assets/studio/workspace/reference-picker.webp)
 
-The list only offers what fits. A biome setting shows biomes, a loot setting shows loot tables. For an object it offers the saved objects and the recipes.
+The list only offers what fits. A biome setting shows biomes, a loot setting shows loot tables. For an object it offers saved and procedural objects.
 
 To add an entry in place of changing one, click **Add item**. If there are two forms, Studio asks which one you want:
 
@@ -132,6 +132,6 @@ The biome exists, and the region already uses it. One **Undo** takes back both.
 
 ## When a reference is broken
 
-A reference is broken when the thing it names is not there, for example after you deleted it. The name turns red, and **Project issues** at the top right turns red too. [Repair a missing file](/iris/studio/45-check-export#repair-a-missing-file) shows how to fix it.
+A reference is broken when the thing it names is not there, for example after you deleted it. The name turns red, and a red sign, **Project issues**, appears at the top right. [Repair a missing file](/iris/studio/45-check-export#repair-a-missing-file) shows how to fix it.
 
-To find out where a biome, a tree or a table is used before you change it, open it and click [Uses](/iris/studio/40-workspace#see-what-points-where).
+To find out where a biome, a tree or a table is used before you change it, open it and look at the tab [Uses](/iris/studio/40-workspace#see-what-points-where).

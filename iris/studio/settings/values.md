@@ -2,7 +2,7 @@
 title: "Settings: Numbers, ranges and positions"
 description: "Small values that many files share"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, values"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -13,7 +13,7 @@ These are the small building blocks of other settings: a number, a range from lo
 
 ## Number, range or curve {#numbers}
 
-The settings of [recipes](/iris/studio/settings/procedural) and [generated structures](/iris/studio/settings/structure-layouts) take more than plain numbers. Wherever a table says "number, range or curve", you can choose one of these forms. In Studio you pick the form in the menu next to the value.
+The settings of [procedural objects](/iris/studio/settings/procedural) and [generated structures](/iris/studio/settings/structure-layouts) take more than plain numbers. Wherever a table says "number, range or curve", you can choose one of these forms. In Studio you pick the form in the menu next to the value.
 
 | Name in Studio | What it does | Written as |
 |---|---|---|

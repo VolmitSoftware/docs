@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Design the rivers, ponds, lakes, sea and beaches of a dimension in the Water step"
 published: true
-date: 2026-12-28T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, wizard, water, rivers"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,7 +18,7 @@ dateCreated: 2026-12-24T00:00:00.000Z
 | 2 | **Density (0–1)** | How much of the possible water appears |
 | 3 | **Climate zones** | Splits the land into wet and dry parts |
 | 4 | **Streams and rivers**, **Ponds and lakes** | Water or lava, chosen separately |
-| 5 | **Water templates** | Eight ready-made styles of water. You can combine them |
+| 5 | **Water templates** | Seven ready-made styles of water. You can combine them |
 | 6 | **Map**, **Surface**, **Height**, **3D** | Four ways to look at the result |
 
 Scroll down in the step for **Biome water policies** and **Ocean and shore**.
@@ -154,7 +154,7 @@ A sea cave with side passages appears behind the coast, in purple. The arms of t
 
 ### What they do to a river bed
 
-**Mountain stream** and **Winding river** also change what you see in a cut through the water. This is what Studio shows later under **Pack → [Water](/iris/studio/60-hydrology)**:
+**Mountain stream** and **Winding river** also change what you see in a cut through the water. This is what Studio shows later on the page [Water](/iris/studio/60-hydrology):
 
 | A stream | A stream with **Mountain stream** |
 |---|---|
@@ -174,7 +174,7 @@ And this is land that Iris made with them. You find these samples on the start p
 |---|---|
 | ![Sandy islands in a deep blue sea, one of them with a forest and a walled town](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-archipelago.webp) | ![A snowy forest below a white mountain, between a frozen sea and a frozen lake](https://media.volmitsoftware.com/iris-assets/studio/wizard2/iris-frozen.webp) |
 
-A switched-off template does not remove a kind of water. Iris then uses its own values. A coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off under **Pack → [Water](/iris/studio/60-hydrology)** after creating the project.
+A switched-off template does not remove a kind of water. Iris then uses its own values. A coast still gets arms of the sea and sea caves. The templates make more of them, or larger ones. To remove one kind completely, turn it off in **[Water](/iris/studio/60-hydrology)** in the tree after creating the project.
 
 All values of a template go into the `hydrology` part of `dimensions/<identifier>.json`. [Hydrology](/iris/36-rivers) lists every field.
 
@@ -289,4 +289,4 @@ The height of the water comes from **Sea level** in [World settings](/iris/studi
 
 ## Change it later
 
-After **Create project**, all of this is under **Pack → [Water](/iris/studio/60-hydrology)**, with many more settings: width and depth of every river size, banks, water plants, waterfalls, caves under the sea. The button **Water templates** there offers the same eight templates. The sea and its beach are ordinary biomes. Open them under **Pack → Biomes**, where **Design** has a tab [Materials](/iris/studio/53-palettes) for their blocks and a tab [Geography](/iris/studio/52-geography) for their heights.
+After **Create project**, all of this is in **[Water](/iris/studio/60-hydrology)** in the tree, with many more settings: width and depth of every river size, banks, water plants, waterfalls, caves under the sea. The button **Water templates** there offers the same seven templates. The sea and its beach are ordinary biomes. Open them under **Biomes** in the tree, where **Design** has a tab [Materials](/iris/studio/53-palettes) for their blocks and a tab [Geography](/iris/studio/52-geography) for their heights.

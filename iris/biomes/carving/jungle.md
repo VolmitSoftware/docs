@@ -12,7 +12,7 @@ dateCreated: 2026-08-27T00:00:00.000Z
 
 The noise profiles in this family disable standalone cave aquifers. Overworld cave pools use water above Y −114 and lava at or below it unless a fluid policy applies. Underworld cave pools use lava. The profiles retain their separate deep-lava permission.
 
-Cavern figs and taro with broad leaves fill the main cavern and its child, with moss pillows and mossy rubble between them. The recipes ask for enough headroom, so low passages stay open.
+Cavern figs and taro with broad leaves fill the main cavern and its child, with moss pillows and mossy rubble between them. They ask for enough headroom, so low passages stay open.
 
 | Overworld | Underworld |
 |---|---|
@@ -75,9 +75,9 @@ The `customDerivitives` of each [biome file](/iris/13-biomes) set these colors.
 
 ## Procedural objects
 
-Both packs place these [recipes](/iris/17-procedural-objects) under the same keys, each in its own blocks.
+Both packs place these [procedural objects](/iris/17-procedural-objects) under the same keys, each in its own blocks.
 
-| Biome | Kind | Recipes |
+| Biome | Kind | Objects |
 |---|---|---|
 | `carving/jungle`, `carving/jungle-child` | Undergrowth | `procedural/undergrowth/cave/cavern-fig`, `procedural/undergrowth/cave/cavern-taro`, `procedural/undergrowth/cave/moss-pillows` |
 |  | Rocks | `procedural/rocks/cavern/moss-rubble` |

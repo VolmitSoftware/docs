@@ -2,7 +2,7 @@
 title: "Iris Studio: Your first dimension"
 description: "Make a Minecraft dimension from a template, look at it in 3D and save it as a pack"
 published: true
-date: 2026-12-26T00:00:00.000Z
+date: 2026-12-31T00:00:00.000Z
 tags: "iris, iris-studio, tutorial, beginner"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -46,21 +46,23 @@ The workspace opens. This is where you change and check your dimension from now 
 
 | | Name | What it does |
 |---|---|---|
-| 1 | **Views** | Pictures of your dimension: the map, the 3D land, blocks, caves and more. The small key on the right opens the view from the keyboard |
-| 2 | **Pack** | Everything your dimension is made of, sorted by kind. Here you change things. The side **Iris** next to it is for a server and for Iris itself, and you do not need it yet |
-| 3 | **Search everywhere** | Finds a biome, a tree or a setting by its name |
-| 4 | **Export dimension** | Checks the pack and saves it |
+| 1 | **Search** | Finds a biome, a tree or a setting by its name |
+| 2 | The tree | Everything your dimension is made of, sorted by kind. Click a row to open its page. The group **Iris** further down is for a server and for Iris itself, and you do not need it yet |
+| 3 | The page | What you clicked in the tree. At first this is **Map**, your world from above |
+| 4 | The side panel | On the map it lists the biomes you see |
 
-The map in the middle shows your world from above. Every color in the list on the right is a biome, which is a kind of landscape such as a forest or a meadow. The number beside it says how much of the map it covers. Water lies over these colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water.
+Every color in the list on the right is a biome, which is a kind of landscape such as a forest or a meadow. The number beside it says how much of the map it covers. Water lies over these colors: blue for the sea, rivers and ponds, teal for narrow arms of the sea and purple for caves with water.
+
+[The tree](/iris/studio/03-screen-tour#the-tree) explains every row.
 
 ## Look at the land
 
 <div class="studio-demo">
 <p><strong>Fly around your dimension</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/first/look-editor.webm" aria-label="Opening the 3D world view, turning the land, coming closer and moving to the next piece of land" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/first/look-editor.webm" aria-label="Opening 3D world, turning the land, coming closer and moving to the next piece of land" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **3D world** in the list on the left, or press `5`.
+1. Click **3D world** in the tree, or press `5`.
 2. Hold the right mouse button and drag to turn the land.
 3. Scroll to come closer. Hold the left mouse button and drag to move the land.
 4. Click the arrows beside **Seed** to go to the land next door. Each piece is 512 by 512 blocks.
@@ -76,7 +78,7 @@ The number in **Seed** decides which version of the landscape you get. The same 
 <video src="https://media.volmitsoftware.com/iris-assets/studio/first/save-editor.webm" aria-label="Opening Export, saving the pack as a ZIP and going back to the start page" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
-1. Click **Export dimension** at the bottom right, or press `Ctrl` + `S` (`Command` + `S` on a Mac).
+1. Scroll the tree to its end and click **Export**, or press `Ctrl` + `S` (`Command` + `S` on a Mac).
 2. Click **Save ZIP**. Your browser downloads `amber-hills.zip` with the whole pack inside.
 3. Click **Projects** (the folder at the top left) to go back to the start page. Your dimension waits there under **Recent projects**.
 
