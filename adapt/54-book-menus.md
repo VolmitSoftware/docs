@@ -216,6 +216,8 @@ Adapt rewrites the export only when the pack's hash differs from `adapt-pack.sha
 
 ## Merged packs
 
+ItemsAdder, Nexo, CraftEngine, and Oraxen do not need a merge. With `pack.merged = false`, players load Adapt's pack next to the other plugin's pack, the client loads the two faster than one merged pack, and the other plugin does not have to zip Adapt's files. Merge only when players must get a single download.
+
 Set `pack.merged = true` when players get Adapt's files inside another server pack, such as one built by Nexo, ItemsAdder, or CraftEngine, or the pack set in `server.properties`. Adapt then logs `pack.merged is on: the Adapt pack is not offered; players get book menus once their client loads a server pack.`
 
 1. Add Adapt's files to the other pack the way that plugin imports external packs:
