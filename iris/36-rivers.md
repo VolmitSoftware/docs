@@ -2,7 +2,7 @@
 title: "Hydrology"
 description: "Rivers, streams, ponds, lakes, sea inlets, grottos and cave pools that follow the terrain: the dimension's hydrology settings, wet and dry climate zones, terrain shaping, bank styles and materials"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris"
 editor: markdown
 dateCreated: 2026-08-22T00:00:00.000Z
@@ -166,8 +166,10 @@ These settings shape every channel:
 | `meander.bendLength` | `[38, 230]` | Shortest and longest pair of bends in blocks, within `24..320`. Only for `WINDING` |
 | `bed.shape` | `BOWL` | `BOWL` is deepest at the middle. `SHALLOW` keeps shallow water along both banks |
 | `bed.noise` | `0` | Extra unevenness of the bed in blocks, `0..4`. The bed stays at least one block under the water |
-| `source.growth` | `24` | Blocks over which a channel grows from nothing to its full width, `8..320`. Above `24` it keeps growing past the places where smaller channels join it |
+| `source.growth` | `24` | Distance from the spring to full channel width in blocks, `8..320`. Above `24` the channel keeps growing past the places where smaller channels join it |
 | `source.minLength` | `0` | Shortest channel in blocks, `0..320`; shorter ones are left out |
+
+A stream that starts on land opens in a small spring pool, usually 3 to 5 blocks across. Water leaves the pool through a narrower run and widens as it flows downhill. The upper limit of `halfWidth` can keep a spring smaller, and `CONTOUR` lets the water spread over low banks. A channel flowing out of a pond or lake uses its existing outlet. The spring belongs to the stream, so `ponds` settings do not control it.
 
 These need edge `CONTOUR`. Each part except `contour` has an `enabled` switch that is off by default:
 

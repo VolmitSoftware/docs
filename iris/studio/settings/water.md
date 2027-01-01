@@ -2,7 +2,7 @@
 title: "Settings: Rivers, ponds and lakes"
 description: "Rivers, ponds and lakes of a dimension"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, reference, settings, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -230,7 +230,7 @@ Used by [River size: Source](#hydrologytier-source).
 
 | Setting | What it does | Value | When left out |
 |---|---|---|---|
-| **Growth**<br>`growth`{#hydrologysource-growth} | Blocks over which a channel grows from nothing to its full width. Above 24 it keeps growing past the places where smaller channels join it. | Whole number, 8 to 320 | `24` |
+| **Growth**<br>`growth`{#hydrologysource-growth} | Blocks over which a channel grows to its full width after starting in a small spring pool. Above 24 it keeps growing past the places where smaller channels join it. | Whole number, 8 to 320 | `24` |
 | **Min length**<br>`minLength`{#hydrologysource-minLength} | Shortest channel in blocks, from its source to the edge of the channel it joins. Shorter ones are left out. 0 keeps every channel. | Whole number, 0 to 320 | `0` |
 
 ## Bends {#hydrologymeander}

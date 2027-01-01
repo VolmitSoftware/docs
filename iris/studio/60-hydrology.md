@@ -2,7 +2,7 @@
 title: "Iris Studio: Water"
 description: "Set the streams, rivers, waterfalls, ponds, lakes, sea inlets and cave water of your world, and see what each value does"
 published: true
-date: 2026-12-31T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, hydrology, rivers, water"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -196,7 +196,7 @@ With **Edge** on **CONTOUR**, the water also fills low ground beside it, so its 
 |---|---|---|
 | **Bends** | The curves. **SINE** is gentle, **KINOSHITA** leans the bends downstream, **WINDING** draws long loops | **Wavelength** (11) is the length of a pair of bends in river widths. Lower gives tighter bends |
 | **Bed** | **BOWL** is deepest in the middle, **SHALLOW** keeps shallow water along both sides | **Noise** (0) makes the bed uneven, up to 4 blocks |
-| **Source** | How a channel begins | **Growth** (24) is the distance in blocks to its full width. **Min length** (0) leaves out shorter channels |
+| **Source** | A stream starts in a small spring pool, usually 3 to 5 blocks across. Channels leaving a pond or lake use its outlet instead. | **Growth** (24) sets the distance in blocks from the spring to full width. **Min length** (0) leaves out shorter channels |
 | **Contour** | How far the water may spread | **Spread** (1.35) and **Wobble** (0.2). Higher gives a more uneven shore |
 | **Riverbed** | A stony bed that is wider than the water, with islands | **Water** (0.3) is the share of the bed that is wet. **Arms** (0.6) is how often the river splits |
 | **Valley** | Flat ground and soft sides along the river | **Plain** (4) is the flat part in blocks, **Slope** (0.24) the steepness of the sides, **Reach** (30) how far the valley goes |
