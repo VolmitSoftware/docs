@@ -2,7 +2,7 @@
 title: "Iris Studio: Every button and field"
 description: "What each button, field and list in Iris Studio does, by the part of the window it is in"
 published: true
-date: 2026-12-31T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, reference, controls"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -1024,6 +1024,8 @@ Explained on [Procedural objects](/iris/studio/55-object-designer).
 | **Middle** | Favors the middle of each room for the main furniture. |
 | **Mixed** | Lets each variant choose straight, slightly leaning or crooked walls. |
 | **Modifier** | Adds a stage to the object graph. |
+| **Move …** | Asks before an option leaves its **Alternatives** and loses its **Weight**. It names everything that would be lost. |
+| **Move and discard** | Moves the part and drops the settings that the window names. **Undo** brings them back. |
 | **Move down** | Moves the part one place down among the parts beside it. |
 | **Move part** | Moves the selected part, with everything on it, under another part or to the top of the tree. |
 | **Move to** | Opens the list **Move part**. |
@@ -1084,7 +1086,7 @@ Explained on [Procedural objects](/iris/studio/55-object-designer).
 | **Save as object** | Opens the window that makes a procedural object of its own from the part. |
 | **Save part** | Opens the window that keeps the selected part, with everything on it. |
 | **Save to library** | Keeps the part with the materials and the params that it uses. **Add part** lists it under **Saved parts**. |
-| **Select …** | Selects that part and shows its settings under **Parts**. |
+| **Select …** | Selects that part and shows its settings under **Part**. Drag it between two parts to change the order, or onto a part to let it grow there. |
 | **Select … …** | Selects a node and shows its settings under **Part**. |
 | **Set …** | Gives this copy its own value for a param of the linked object. |
 | **Shape** | Returns to the shape controls from a noise input. |

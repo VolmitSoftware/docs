@@ -2,7 +2,7 @@
 title: "Iris Studio: Procedural objects"
 description: "Grow trees, rocks, mushrooms, ruins and houses that all look different, with a picture of what each setting changes"
 published: true
-date: 2026-12-31T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, trees, buildings"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -24,7 +24,7 @@ You don't need a finished idea to begin. Start from a template, change one numbe
 3. Click **Start with** and choose **Branching oak**. The list has the other [templates](#the-templates), too. **Blank** starts with no parts.
 4. Click **Create**. The tree opens on its tab **Design**. The preview shows variant 0, and the row of small pictures below it shows the others.
 5. Click a small picture to look at that variant.
-6. Click **1 Stem · wood** in the list of parts, left of the preview. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
+6. Click **1 Stem · wood** in the list of parts. That is the trunk. Click the pencil beside **Length**, type `16` under **Maximum value** and `12` under **Minimum value**, and click **Apply Length**. Every trunk is between 12 and 16 blocks long.
 7. Open the **Materials** tab, click the block of **crown**, search for `cherry_leaves` and click **Use block**.
 
 The tree is part of your project from step 4 on, but it doesn't stand anywhere yet. [Put it in a biome](#put-it-in-a-biome) does that.
@@ -140,7 +140,7 @@ A part has one shape. These are the shapes in the **Add part** panel.
 | **Group** | Nothing of its own. It holds other parts | Moving several parts together |
 | **Shared setting** | A part that is saved as a file of its own | One part shared by many objects, see [Shared settings](/iris/studio/41-edit-settings#shared-settings) |
 
-Later parts are placed over earlier ones. To change the order, choose **Move up** or **Move down** in the menu of a part, the three dots.
+Later parts are placed over earlier ones. To change the order, drag a part [up or down in the list](/iris/studio/55-object-designer#move-parts-in-the-list), or choose **Move up** or **Move down** in its menu, the three dots.
 
 ### Settings every part has
 

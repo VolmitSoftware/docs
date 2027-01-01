@@ -2,7 +2,7 @@
 title: "Course 7: Plants and Trees"
 description: "Fill the bare land with grass, flowers, pines, boulders and sea plants"
 published: true
-date: 2026-12-27T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, course, plants, trees, decorators"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -99,16 +99,16 @@ Trees are objects. You can take a ready-made one or let Studio build one from pa
 
 <div class="studio-demo">
 <p><strong>A pine of your own</strong></p>
-<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/pine-editor.webm" aria-label="Making a new tree with the plus beside Trees, naming it Pine, starting with Tall spruce and removing the branches" autoplay muted loop playsinline controls preload="metadata"></video>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/course2/slim-pine-editor.webm" aria-label="Making a new tree with the plus beside Trees, naming it Pine, starting with Tall spruce and removing the branches" autoplay muted loop playsinline controls preload="metadata"></video>
 </div>
 
 1. Click the plus beside **Trees** in the tree on the left. The window **New tree** opens on **Procedural**.
 2. Type `Pine` in **Name**. Click the box beside **Start with** and choose **Tall spruce**. **Blank** would start without any part.
-3. Click **Create**. The pine opens on its tab **Design**. **Parts**, left of the picture, lists what it is made of: a stem, branches with a crown on each, and one big crown. In a narrow window this list stands on the right.
-4. A pine on a windy coast is slim. Click **1 Branches** and then the bin at the end of its line.
+3. Click **Create**. The pine opens on its tab **Design**. **Parts**, left of the picture, lists what it is made of: a stem, branches with a crown on each, and one big crown. In a narrower window this list stands on the right, and in a small one or on a phone it is below the picture.
+4. A pine on a windy coast is slim. Click **1 Branches**, then the three dots in its line, and choose **Delete**.
 5. Click the small pictures under **Sketch · 6 variants** to see the different trees. The arrows beside the heading show more of them.
 
-![The designer with a slim pine and four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/pine-designer.webp)
+![The designer with a slim pine and four numbered places](https://media.volmitsoftware.com/iris-assets/studio/course2/slim-pine-parts.webp)
 
 | | Name | What it does |
 |---|---|---|

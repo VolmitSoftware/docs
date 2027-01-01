@@ -2,7 +2,7 @@
 title: "Iris Studio: Keyboard and mouse"
 description: "Every key and every mouse movement that Iris Studio understands"
 published: true
-date: 2026-12-31T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, shortcuts, keyboard, mouse"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -26,7 +26,7 @@ You can do everything in Studio with the mouse. The keys on this page are faster
 
 On a Mac, use `Command` wherever this page says `Ctrl`. Both work.
 
-![The list of shortcuts in Studio](https://media.volmitsoftware.com/iris-assets/studio/workspace/shortcuts.webp)
+![The list of shortcuts in Studio](https://media.volmitsoftware.com/iris-assets/studio/workspace/shortcut-list.webp)
 
 ## The whole project
 
@@ -168,6 +168,19 @@ This is for every panel with a **Search choices** field, such as the list of bio
 | Click in **2D** | Shows the value at this point |
 | Drag with the left button while **Measure area** is on | Measures a part of the picture. Move it with the middle button then, and clear the area with a right-click |
 
+## Parts of a procedural object
+
+This is for the selected part in the [list of parts](/iris/studio/55-object-designer#move-parts-in-the-list) of a procedural object.
+
+| Keys or mouse | What happens |
+|---|---|
+| `Ctrl` + up or down arrow | Moves the part up or down among its neighbors |
+| `Ctrl` + right arrow | Puts it onto the neighbor above it, after the parts that grow there |
+| `Ctrl` + left arrow | Takes it out of its parent and puts it after that one |
+| `Delete` or `Backspace` | Deletes it, with everything that grows from it |
+| Drag a row of the list | Moves the part to another place or onto another part |
+| Right-click on a row | Opens the menu of the part |
+
 ## Noise designer
 
 This is for the [tree of blocks](/iris/studio/69-noise-designer) on the tab **Design** of a noise design.
@@ -182,13 +195,14 @@ This is for the [tree of blocks](/iris/studio/69-noise-designer) on the tab **De
 
 `Esc` closes one thing at a time, in this order:
 
-1. An open panel
-2. The block picker
-3. The tree in a narrow window
-4. The search above the tree, while the cursor is in it
-5. The choice of a place for a [door](/iris/studio/54b-doors)
-6. **Find a setting**, then one level of the open entry under **Settings**
-7. The open noise style, back to all of them
-8. A selection in the [grid of objects](/iris/studio/54-objects#the-object-grid)
-9. A highlight or a chosen place on the map
-10. A generation that is running
+1. A part that you are dragging
+2. An open panel
+3. The block picker
+4. The tree in a narrow window
+5. The search above the tree, while the cursor is in it
+6. The choice of a place for a [door](/iris/studio/54b-doors)
+7. **Find a setting**, then one level of the open entry under **Settings**
+8. The open noise style, back to all of them
+9. A selection in the [grid of objects](/iris/studio/54-objects#the-object-grid)
+10. A highlight or a chosen place on the map
+11. A generation that is running

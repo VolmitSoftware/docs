@@ -2,7 +2,7 @@
 title: "Iris Studio: Procedural object editor"
 description: "Connect parts in the object graph, warp a tree or a house with noise and compare variants"
 published: true
-date: 2026-12-31T00:00:00.000Z
+date: 2027-01-01T00:00:00.000Z
 tags: "iris, iris-studio, objects, procedural, designer, compare"
 editor: markdown
 dateCreated: 2026-12-24T00:00:00.000Z
@@ -18,14 +18,14 @@ This page explains the editor. [Procedural objects](/iris/studio/56-procedural) 
 
 ## The editor at a glance
 
-![The editor with a red mushroom open and ten numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer.webp)
+![The editor with a red mushroom open and ten numbered places](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-overview.webp)
 
 | | Name | What it does |
 |---|---|---|
 | 1 | **Parts**, **Graph** | The parts as a list, or as a [graph](#edit-the-object-graph) with wires, noise warps and formulas |
 | 2 | **Add part**, **Add child** | Put another part on the ground, or onto the selected part |
 | 3 | **Whole model**, **Subtree** | Show everything, or only the selected part and what grows from it |
-| 4 | The parts | A part that is indented grows from the one above it. The three dots of a row have [its tools](#add-move-and-remove-parts), and the bin deletes it |
+| 4 | The parts | A part that is indented grows from the one above it. Drag a row to [move the part](#move-parts-in-the-list). The three dots of the selected row have [its tools](#add-move-and-remove-parts) |
 | 5 | **Compare**, **Place** | Show [another object beside it](#compare-objects), or [put it into a biome](/iris/studio/56-procedural#put-it-in-a-biome) |
 | 6 | Preview | The chosen variant. Hold the right mouse button to turn it, drag with the left one to move it, scroll to come closer |
 | 7 | **Decay** | Shows the object as a ruin, from 0% to 100%. Only the picture changes. **Reset decay** goes back to the value of the object |
@@ -61,7 +61,7 @@ Open an object and click **Graph** above the list of parts. Follow the wires fro
 </div>
 
 1. Click a part to edit its settings. **Add child** grows another part on it. **Add part** starts a separate one on the ground.
-2. Drag the dot on the right of a part onto its new parent to move that branch. Drop it on **Parts** to put it on the ground. In the list of parts, **Move to** offers the same choices. A branch cannot grow on itself, and a part that supplies a required copy stays attached.
+2. Drag the dot on the right of a part onto its new parent to move that branch. Drop it on **Parts** to put it on the ground. In the list of parts, [drag the row](#move-parts-in-the-list) or use **Move to**. A branch cannot grow on itself, and a part that supplies a required copy stays attached.
 3. Click **Add warp**. Studio connects a **Noise** node to a **Warp** node. Under **Displacement**, drag **Shift X** or **Shift Z** to bend rows sideways. **Shift Y** lifts and lowers whole columns. Raise **Base fade** to keep more of the foot steady. **Undo** reverses a continuous slider adjustment in one step. Under **Ranges and params**, type a distance or click the pencil to give the variants different distances.
 4. Select **Noise** or click **Edit warp noise**. Light areas in the noise picture move blocks in the positive direction of each axis, dark areas the other way. Choose a style and adjust **Zoom**. For domain warping, add **Fracture** and set its noise and **Multiplier** to bend the first pattern before it moves the shape.
 5. Click **Bypass warp** to check the original shape and **Enable warp** to bring the effect back. The arrows beside the variant number change the model. Select a part and click **Subtree** to see its branch alone.
@@ -162,7 +162,7 @@ For three shapes, **Add child** asks at the top where the part goes:
 
 The three dots in the row of a part, or a right-click on it, open its menu. Everything there counts for the part together with what grows from it.
 
-![The list of parts with the menu of one part open, from Duplicate to Delete](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-menu.webp)
+![The list of parts with the menu of one part open, from Duplicate to Delete](https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-part-menu.webp)
 
 | Name | What it does | Good to know |
 |---|---|---|
@@ -170,11 +170,40 @@ The three dots in the row of a part, or a right-click on it, open its menu. Ever
 | **Bypass**, **Enable** | Leave the part out, or bring it back | The part stays in the list with all its settings |
 | **Reroll** | Draws its ranges and chances again | The other parts stay as they are |
 | **Move up**, **Move down** | Change its place among its neighbors | Parts further down are placed later and replace the blocks of earlier ones, unless their **Mode** is `FILL` |
-| **Move to** | Attaches it to another part. A list shows every place it fits, and **Root** puts it on the ground | Its settings stay. Its size can still change when it depends on its parent, as with **Length scale** |
+| **Move to** | Attaches it to another part. A list shows every place it fits, and **Root** puts it on the ground | Its settings stay. Only an option can [lose its **Weight**](#move-parts-in-the-list), and Studio asks first. Its size can still change when it depends on its parent, as with **Length scale** |
 | **Save part** | Keeps it for [other objects](#use-a-part-again) | |
-| **Delete** | Takes it out. The bin in the row and the key `Delete` do the same | `Ctrl` + `Z` brings it back |
+| **Delete** | Takes it out. The key `Delete` does the same for the selected part | `Ctrl` + `Z` brings it back |
 
 A gray entry does not apply. The part that **Branches** copies cannot be moved or deleted, for example, because branches need one.
+
+### Move parts in the list
+
+<div class="studio-demo">
+<p><strong>Put the lights onto the cap</strong></p>
+<video src="https://media.volmitsoftware.com/iris-assets/studio/blocks/designer-arrange-editor.webm" width="1280" height="800" aria-label="Dragging the lights of a mushroom onto its cap in the list of parts, changing the order of two stems, undoing that and doing it again with the keyboard" autoplay muted loop playsinline controls preload="metadata"></video>
+</div>
+
+Drag a row with the left mouse button. Everything that grows from the part comes along, and the part is selected afterwards.
+
+| Drop it | What happens |
+|---|---|
+| Between two rows, on the line | The part goes to this place. The line is indented as far as the part will be |
+| On a row with a frame around it | The part grows from that one, after the others that grow there. The row shows **Option** when the part joins **Alternatives**, and **Child** otherwise. A folded part opens |
+| On **Root**, the last row while you drag, or below it | The part stands on the ground, after all the others |
+
+Hold the part at the upper or lower edge of a long list to scroll it. `Esc` cancels the drag. Without a line or a frame, the part is already in that place or cannot go there. If you let go where it cannot go, a message in the lower right corner says why. Every move is one step for **Undo**.
+
+With the keyboard, hold `Ctrl` (on a Mac `Command`) and press an arrow key. Up and down change the order. Right puts the part onto the one before it on the same level and under the same parent, even when children of that one are listed in between. Left takes it out of its parent and puts it after that one. On a touch screen, select the part and use the three dots.
+
+An option keeps its **Weight** when you sort it or drag it to other **Alternatives**. Anywhere else a part has no weight, so Studio asks before the move and names what it discards. **Move and discard** moves the part, and **Cancel** leaves everything as it was. Studio does not ask when the weight is 1 and the option has no other fields in the file besides its part.
+
+The last option cannot leave its **Alternatives**, and the part that **Branches** or **Cluster** copies cannot leave that group.
+
+You can move the only child out of a **Group**. Iris does not accept an empty group, so the preview shows **add a shape or a child** until you do one of the two.
+
+A [shared setting](/iris/studio/41-edit-settings#shared-settings) keeps its own children and takes no others. Parts nest up to 24 levels deep, and the parts in a shared setting count too.
+
+### Roles in the list
 
 Give a part a **Role** early on. Parts with the same role are made of the same blocks, so two parts that should differ need two roles. The list shows the role behind the shape, such as **1 Stem · stalk**, and that is easier to read than a list of ten stems.
 
